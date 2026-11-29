@@ -149,3 +149,11 @@ class TestButtonsAndHomepages(unittest.TestCase):
                 '<div class="tgme_widget_message_inline_keyboard"><a class="tgme_widget_message_inline_button" '
                 'href="https://amzn.to/abc">Buy</a></div></div>')
         self.assertEqual(leads.parse_channel(html), [("c/1", ["https://amzn.to/abc"])])
+
+
+class TestAmzlinks(unittest.TestCase):
+    def test_link_amazon_via_amzlinks_reaches_the_asin(self):
+        pages = {"https://link.amazon/B06aUrYdd": R(302, "https://amzlinks.in/x1"),
+                 "https://amzlinks.in/x1": R(302, "https://www.amazon.eg/dp/B0AMZLINK1?tag=t")}
+        tr = []
+        self.assertEqual(leads.resolve_asin("https://link.amazon/B06aUrYdd", get=pages.__getitem__, trace=tr), "B0AMZLINK1")
