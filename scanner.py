@@ -329,8 +329,9 @@ def build_lead_cards(s, seen, ctx, prod_cache):
         for pid, urls in new:
             found = []
             for u in urls[:4]:
-                a = leads.resolve_asin(u)
-                print(f"[leads] {pid}: {u} -> {a or 'not an amazon.eg product'}")
+                trace = []
+                a = leads.resolve_asin(u, trace=trace)
+                print(f"[leads] {pid}: {u} -> {a or 'not an amazon.eg product'} | {' ; '.join(trace)}")
                 if a and a not in found:
                     found.append(a)
             book["posts"][pid] = now

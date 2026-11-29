@@ -34,14 +34,19 @@ def parse_channel(html, limit=30):
         if not pid or body is None:
             continue
         urls = []
-        for a in body.select("a[href]"):
-            u = a["href"].strip()
-            if u.startswith("http") and urlparse(u).netloc.lower() != "t.me" and u not in urls:
+
+        def add(u):
+            u = (u or "").strip()
+            p = urlparse(u)
+            if (u.startswith("http") and p.netloc.lower() != "t.me" and u not in urls
+                    and (p.path.strip("/") or p.query)):          # a bare homepage is no product
                 urls.append(u)
+        # links in the text AND the inline buttons under the post (deal channels put the product there)
+        for a in msg.select(".tgme_widget_message_text a[href], .tgme_widget_message_inline_keyboard a[href], "
+                            ".tgme_widget_message_inline_button[href]"):
+            add(a.get("href"))
         for u in URL_RE.findall(body.get_text(" ")):
-            u = u.rstrip(".,)")
-            if urlparse(u).netloc.lower() != "t.me" and u not in urls:
-                urls.append(u)
+            add(u.rstrip(".,)"))
         if urls:
             posts.append((pid, urls))
     return posts[-limit:]
