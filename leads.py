@@ -7,7 +7,7 @@ our own words, card and affiliate link. Short links are followed one hop at a ti
 and ONLY across a fixed list of redirect hosts; Amazon pages are never fetched here.
 """
 import re
-from urllib.parse import urljoin, urlparse
+from urllib.parse import unquote, urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -47,27 +47,48 @@ def parse_channel(html, limit=30):
     return posts[-limit:]
 
 
-def resolve_asin(url, get=None, max_hops=5):
+def _links_in(body):
+    """URLs inside a page body, also when escaped (https:\\/\\/...) or percent-encoded."""
+    body = (body or "")[:300000].replace("\\/", "/").replace("&amp;", "&")
+    found = URL_RE.findall(body) + URL_RE.findall(unquote(body))
+    return [u.rstrip(".,);\\") for u in found]
+
+
+def resolve_asin(url, get=None, max_hops=5, trace=None):
     """Follow redirects by hand. Returns an ASIN when the chain reaches amazon.eg, else None.
-    The amazon.eg page itself is never requested."""
+    The amazon.eg page itself is never requested. `trace` collects what each hop answered,
+    so the log can explain a failure."""
     get = get or (lambda u: requests.get(u, headers=UA, timeout=15, allow_redirects=False))
+    note = trace.append if trace is not None else (lambda _: None)
     for _ in range(max_hops):
         host = urlparse(url).netloc.lower()
         if host in AMAZON_HOSTS:
             return asin_from(url)
         if host not in REDIRECT_HOSTS:
+            note(f"left to {host or url[:40]}")
             return None
         try:
             r = get(url)
-        except requests.RequestException:
+        except requests.RequestException as e:
+            note(f"{host}: request failed ({type(e).__name__})")
             return None
         loc = r.headers.get("Location")
+        note(f"{host}: HTTP {r.status_code}" + (f" -> {urlparse(loc).netloc or loc[:30]}" if loc else ""))
         if r.status_code in (301, 302, 303, 307, 308) and loc:
             url = urljoin(url, loc)
             continue
         # no HTTP redirect: some shorteners redirect with a meta refresh / script
-        for u in URL_RE.findall((r.text or "")[:200000]):
+        links = _links_in(r.text)
+        for u in links:
             if urlparse(u).netloc.lower() in AMAZON_HOSTS and asin_from(u):
                 return asin_from(u)
-        return None
+        for u in links:      # a shortener of Amazon's own inside the page
+            if urlparse(u).netloc.lower() in REDIRECT_HOSTS and urlparse(u).netloc.lower() != host:
+                url = u
+                break
+        else:
+            hosts = sorted({urlparse(u).netloc.lower() for u in links})[:5]
+            note(f"page has no amazon link (body {len(r.text or '')} bytes, hosts in page: {hosts})")
+            return None
+    note("too many hops")
     return None

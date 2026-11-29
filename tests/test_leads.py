@@ -118,3 +118,19 @@ class TestLeadDiscountRule(MainBase):
         self.run_main({"min_discount": 30})
         self.assertNotIn("B0LEAD", self.out)
         self.assertEqual(scanner.is_deal(900, 1000, {"min_list_price": 0, "min_discount": 30}), None)
+
+
+class TestResolverDiagnostics(unittest.TestCase):
+    def test_escaped_json_redirect_and_trace(self):
+        page = R(200, text='<script>location="https:\\/\\/www.amazon.eg\\/dp\\/B0ESCAPED1?tag=x"</script>')
+        tr = []
+        self.assertEqual(leads.resolve_asin("https://3rrood.com/z", get=lambda u: page, trace=tr), "B0ESCAPED1")
+        self.assertIn("HTTP 200", tr[0])
+
+    def test_page_with_shortener_inside_is_followed_and_failure_is_explained(self):
+        pages = {"https://3rrood.com/z": R(200, text='go: https://amzn.eu/d/abc'),
+                 "https://amzn.eu/d/abc": R(302, "https://www.amazon.eg/dp/B0INSIDE01")}
+        self.assertEqual(leads.resolve_asin("https://3rrood.com/z", get=pages.__getitem__), "B0INSIDE01")
+        tr = []
+        self.assertIsNone(leads.resolve_asin("https://3rrood.com/q", get=lambda u: R(403, text="blocked"), trace=tr))
+        self.assertTrue(any("403" in x for x in tr) and any("no amazon link" in x for x in tr))
