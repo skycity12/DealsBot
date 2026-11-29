@@ -29,6 +29,7 @@ import botstate
 import categories as cats
 import facebook_formatter as fbf
 import facebook_publisher as fbp
+import leads
 import promos
 import splitter
 import weekly
@@ -284,6 +285,86 @@ def page_title(html):
     return el.get_text(" ", strip=True) if el else None
 
 
+def product_card(html, asin):
+    """(asin, title, price, list_price, image) read from a product page, or None."""
+    soup = BeautifulSoup(html, "html.parser")
+    title, price = page_title(html), page_price(html)
+    if not title or not price:
+        return None
+    list_price = None
+    for sel in (".basisPrice .a-offscreen", "span.a-price.a-text-price .a-offscreen", "#listPrice"):
+        el = soup.select_one(sel)
+        if el:
+            lp = parse_price(el.get_text())
+            if lp:
+                list_price = lp
+                break
+    img = soup.select_one("#landingImage")
+    image = (img.get("data-old-hires") or img.get("src")) if img else None
+    if not image:
+        og = soup.select_one('meta[property="og:image"]')
+        image = og.get("content") if og else None
+    return (asin, title, price, list_price, image or "")
+
+
+def build_lead_cards(s, seen, ctx, prod_cache):
+    """Resolve new posts of the lead channels to ASINs, fetch each product page once
+    (reused by the seller check) and return cards for the normal pipeline."""
+    chans = s.get("lead_channels") or []
+    if not chans:
+        return []
+    book = seen.setdefault("leads", {"posts": {}, "asins": {}})
+    now = time.time()
+    for ch in chans:
+        try:
+            r = requests.get(f"https://t.me/s/{ch}", headers=leads.UA, timeout=20)
+            posts = leads.parse_channel(r.text, s["lead_posts_per_run"]) if r.status_code == 200 else []
+            if r.status_code != 200:
+                print(f"[leads] {ch}: HTTP {r.status_code}")
+        except requests.RequestException as e:
+            print(f"[leads] {ch}: {e}")
+            continue
+        new = [(pid, urls) for pid, urls in posts if pid not in book["posts"]]
+        print(f"[leads] {ch}: {len(posts)} posts read, {len(new)} new")
+        for pid, urls in new:
+            found = []
+            for u in urls[:4]:
+                a = leads.resolve_asin(u)
+                print(f"[leads] {pid}: {u} -> {a or 'not an amazon.eg product'}")
+                if a and a not in found:
+                    found.append(a)
+            book["posts"][pid] = now
+            for a in found:
+                book["asins"].setdefault(a, {"t": now, "done": False})
+    cut = now - 3 * 86400
+    book["posts"] = {k: v for k, v in book["posts"].items() if v > cut}
+    book["asins"] = {k: v for k, v in book["asins"].items() if v["t"] > cut}
+    cards, fetched = [], 0
+    for asin, rec in list(book["asins"].items()):
+        if rec.get("done"):
+            continue
+        if fetched >= s["lead_max_checks"]:
+            break
+        fetched += 1
+        try:
+            time.sleep(random.uniform(3, 6))
+            html = fetch_page(f"{DOMAIN}/dp/{asin}")
+        except Exception as e:
+            print(f"[leads] {asin}: product page failed ({e})")
+            if "CAPTCHA" in str(e):
+                break
+            continue
+        rec["done"] = True
+        card = product_card(html, asin)
+        if not card:
+            print(f"[leads] {asin}: could not read title/price from the page")
+            continue
+        prod_cache[asin] = html
+        cards.append(card)
+        print(f"[leads] {asin}: {card[2]:g} (list {card[3]}) | {card[1][:60]}")
+    return cards
+
+
 def is_deal(price, list_price, s):
     """Return the discount percentage if this is a crazy deal, else None."""
     if not list_price or list_price <= price:
@@ -326,7 +407,7 @@ DEFAULT_TAGS = {
 
 def tags_for(source, s):
     """Hashtags based on the search keyword of the source URL."""
-    kw = parse_qs(urlparse(source).query).get("k", [""])[0].lower()
+    kw = parse_qs(urlparse(source).query).get("k", [""])[0].lower()   # "" for lead cards
     tags = {**DEFAULT_TAGS, **s.get("hashtags", {})}
     for key, val in tags.items():
         if key in kw:
@@ -883,6 +964,9 @@ def main():
         "weekly_live": False,       # weekly digest/pin/poll; also needs dry_run=false
         "growth_mode": True,        # links WITHOUT the affiliate tag (tag stays in config)
         "facebook_show_prices": False,   # only used when facebook_mirror_telegram is false
+        "lead_channels": [],               # public Telegram channels to take product codes from (empty = off)
+        "lead_posts_per_run": 20,          # newest posts read per channel per run
+        "lead_max_checks": 8,              # product pages opened for leads per run
         "split_mode": "split",             # split = deals divided between platforms; mirror = Facebook repeats Telegram's posts (up to fb_per_run per run)
         "promo_deals": "log",              # off | log (detect + log only) | on (publish them)
         "promo_min_effective_discount": 25,  # buy1get1=50, buy2get1=33, buy1+50%off 2nd=25
@@ -960,16 +1044,24 @@ def main():
         stop_all = True
         why = "quiet hours" if quiet_now else "daily caps reached"
         print(f"[idle] {why} on both platforms -> no Amazon requests this run")
-    for source in config["sources"]:
+    prod_cache = {}
+    lead_cards = []
+    if s.get("lead_channels") and not stop_all:
+        try:
+            lead_cards = build_lead_cards(s, seen, ctx, prod_cache)
+        except Exception:
+            print("[leads] ERROR (normal scanning continues):\n" + traceback.format_exc())
+    for source in (["leads:"] if lead_cards else []) + list(config["sources"]):
         if len(pending) >= per_run_total or stop_all:
             break
-        for page in range(1, s["pages_per_source"] + 1):
+        is_lead = source == "leads:"
+        for page in range(1, 2 if is_lead else s["pages_per_source"] + 1):
             if len(pending) >= per_run_total:
                 break
-            url = paged(source, page)
-            pages_tried += 1
+            url = source if is_lead else paged(source, page)
+            pages_tried += 0 if is_lead else 1
             try:
-                html = fetch_page(url)
+                html = "" if is_lead else fetch_page(url)
             except Exception as e:
                 print(f"[x] {url}: {e}")
                 failures += 1
@@ -981,7 +1073,7 @@ def main():
                         break
                 time.sleep(random.uniform(4, 8))
                 continue
-            cards = parse_cards(html)
+            cards = lead_cards if is_lead else parse_cards(html)
             if not cards:
                 # HTTP was fine but there are no products: usually an Amazon block /
                 # robot-check / consent page, not real results. Count it as a failure.
@@ -1072,7 +1164,7 @@ def main():
                         checks += 1
                         try:
                             time.sleep(random.uniform(3, 6))
-                            prod_html = fetch_page(f"{DOMAIN}/dp/{asin}")
+                            prod_html = prod_cache.pop(asin, None) or fetch_page(f"{DOMAIN}/dp/{asin}")
                             seller_cache[asin] = fulfillment_info(prod_html)
                             live_cache[asin] = page_price(prod_html)
                             full = page_title(prod_html)
