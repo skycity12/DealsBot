@@ -1,15 +1,15 @@
 {
   "settings": {
     "min_discount": 30,
-    "suspicious_discount": 90,
+    "suspicious_discount": 70,
     "min_list_price": 0,
-    "pages_per_source": 3,
+    "pages_per_source": 4,
     "only_sold_by_amazon": false,
     "require_shipped_by_amazon": true,
     "max_product_checks": 80,
     "delay_between_posts": [
-      30,
-      40
+      20,
+      30
     ],
     "affiliate_tag": "offershunte0f-21",
     "channel_handle": "@OffersHunter2026",
@@ -28,7 +28,7 @@
     "split_mode": "mirror",
     "fb_max_per_day": 40,
     "fb_delay_between_posts": [
-      15,
+      20,
       30
     ],
     "facebook_show_prices": true,
