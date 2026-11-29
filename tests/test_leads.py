@@ -134,3 +134,9 @@ class TestResolverDiagnostics(unittest.TestCase):
         tr = []
         self.assertIsNone(leads.resolve_asin("https://3rrood.com/q", get=lambda u: R(403, text="blocked"), trace=tr))
         self.assertTrue(any("403" in x for x in tr) and any("no amazon link" in x for x in tr))
+
+
+class TestLinkAmazon(unittest.TestCase):
+    def test_link_amazon_short_link_is_followed(self):
+        pages = {"https://link.amazon/B0eAm7PJu": R(301, "https://www.amazon.eg/dp/B0LINKAMZ1?th=1")}
+        self.assertEqual(leads.resolve_asin("https://link.amazon/B0eAm7PJu", get=pages.__getitem__), "B0LINKAMZ1")

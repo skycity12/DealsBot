@@ -12,7 +12,7 @@ from urllib.parse import unquote, urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
 
-REDIRECT_HOSTS = {"3rrood.com", "www.3rrood.com", "amzn.eu", "amzn.to", "a.co", "amzn.com"}
+REDIRECT_HOSTS = {"3rrood.com", "www.3rrood.com", "amzn.eu", "amzn.to", "a.co", "amzn.com", "link.amazon"}
 AMAZON_HOSTS = {"amazon.eg", "www.amazon.eg"}
 ASIN_RE = re.compile(r"/(?:dp|gp/product|gp/aw/d)/([A-Z0-9]{10})(?:[/?#]|$)")
 URL_RE = re.compile(r"https?://[^\s\"'<>]+")
