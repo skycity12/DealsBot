@@ -140,3 +140,12 @@ class TestLinkAmazon(unittest.TestCase):
     def test_link_amazon_short_link_is_followed(self):
         pages = {"https://link.amazon/B0eAm7PJu": R(301, "https://www.amazon.eg/dp/B0LINKAMZ1?th=1")}
         self.assertEqual(leads.resolve_asin("https://link.amazon/B0eAm7PJu", get=pages.__getitem__), "B0LINKAMZ1")
+
+
+class TestButtonsAndHomepages(unittest.TestCase):
+    def test_inline_button_links_are_read_and_bare_homepages_ignored(self):
+        html = ('<div class="tgme_widget_message" data-post="c/1"><div class="tgme_widget_message_text">'
+                'deal <a href="http://Amazon.eg/">Amazon.eg</a></div>'
+                '<div class="tgme_widget_message_inline_keyboard"><a class="tgme_widget_message_inline_button" '
+                'href="https://amzn.to/abc">Buy</a></div></div>')
+        self.assertEqual(leads.parse_channel(html), [("c/1", ["https://amzn.to/abc"])])
