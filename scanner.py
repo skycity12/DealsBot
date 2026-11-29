@@ -29,7 +29,10 @@ import botstate
 import categories as cats
 import facebook_formatter as fbf
 import facebook_publisher as fbp
-import leads
+try:
+    import leads          # optional: only needed when settings.lead_channels is used
+except ImportError:
+    leads = None
 import promos
 import splitter
 import weekly
@@ -312,6 +315,9 @@ def build_lead_cards(s, seen, ctx, prod_cache):
     (reused by the seller check) and return cards for the normal pipeline."""
     chans = s.get("lead_channels") or []
     if not chans:
+        return []
+    if leads is None:
+        print("[leads] leads.py is missing from the repository -> lead channels skipped")
         return []
     book = seen.setdefault("leads", {"posts": {}, "asins": {}})
     now = time.time()
