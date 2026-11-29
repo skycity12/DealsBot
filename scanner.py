@@ -966,6 +966,7 @@ def main():
         "facebook_show_prices": False,   # only used when facebook_mirror_telegram is false
         "lead_channels": [],               # public Telegram channels to take product codes from (empty = off)
         "lead_posts_per_run": 20,          # newest posts read per channel per run
+        "lead_min_discount": 1,            # minimum discount for deals that come from lead channels (the 30% min_discount applies to Amazon scanning only)
         "lead_max_checks": 8,              # product pages opened for leads per run
         "split_mode": "split",             # split = deals divided between platforms; mirror = Facebook repeats Telegram's posts (up to fb_per_run per run)
         "promo_deals": "log",              # off | log (detect + log only) | on (publish them)
@@ -1111,7 +1112,8 @@ def main():
                 promo = promo_map.get(asin) if s["promo_deals"] == "on" else None
                 if promo and promo["effective"] < s["promo_min_effective_discount"]:
                     promo = None
-                discount = is_deal(price, list_price, s)
+                s_min = {**s, "min_discount": s["lead_min_discount"]} if is_lead else s   # 30% rule is for Amazon scanning only
+                discount = is_deal(price, list_price, s_min)
                 promo_only = False
                 if discount is None:
                     if promo is None:
@@ -1218,7 +1220,7 @@ def main():
                         print(f"[price] {asin}: page {live:g} != search {price:g} -> using page price")
                         price = live
                         if not promo_only:
-                            discount = is_deal(price, list_price, s)
+                            discount = is_deal(price, list_price, s_min)
                             if discount is None:
                                 print(f"[skip] {asin}: no longer a deal at the page price")
                                 continue

@@ -94,3 +94,27 @@ class TestLeadsInMain(MainBase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestLeadDiscountRule(MainBase):
+    def test_lead_with_small_discount_posts_but_amazon_scan_still_needs_30(self):
+        prod = ('<span id="productTitle">Small Deal Pot</span>'
+                '<span class="priceToPay"><span class="a-offscreen">EGP 900</span></span>'
+                '<span class="basisPrice"><span class="a-offscreen">EGP 1,000</span></span>'
+                '<img id="landingImage" src="http://i/x.jpg">'
+                '<a id="sellerProfileTriggerId">Shop</a>'
+                '<div id="fulfillerInfoFeature_feature_div">Ships from Amazon</div>')
+        fetch = lambda url, retries=4: prod if "B0LEAD00001" in url else "<html></html>"   # noqa: E731
+        page = type("P", (), {"status_code": 200, "text": CHANNEL})()
+        nets = [mock.patch.object(leads, "resolve_asin", side_effect=lambda u, **k: "B0LEAD00001" if "AAA" in u else None),
+                mock.patch.object(scanner.requests, "get", return_value=page),
+                mock.patch.object(scanner, "make_card_bytes", return_value=None),
+                mock.patch.object(scanner, "send_deal", return_value="photo")]
+        self.cfg["sources"] = []
+        self.run_main({"lead_channels": ["deals_me"], "dry_run": False}, fetch=fetch, net=nets)
+        self.assertIn("[post][telegram] B0LEAD00001", self.out)     # 10% off, posted
+
+    def test_amazon_scan_still_needs_30(self):
+        self.run_main({"min_discount": 30})
+        self.assertNotIn("B0LEAD", self.out)
+        self.assertEqual(scanner.is_deal(900, 1000, {"min_list_price": 0, "min_discount": 30}), None)
