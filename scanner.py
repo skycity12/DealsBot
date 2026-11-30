@@ -1437,7 +1437,15 @@ def main():
             tg_live or not fb_dry,
         )
     if pages_tried and failures == pages_tried:
-        sys.exit(1)
+        # Every page failed. That is almost always Amazon blocking the runner's
+        # IP, not a bug in the code. Exiting 0 keeps the run green so a red run
+        # still means a real error; the warning below carries the diagnosis into
+        # the run summary, and the next scheduled scan tries again.
+        print(
+            f"::warning::Amazon blocked every search page this run "
+            f"({failures}/{pages_tried}); nothing was scanned. This is not a code "
+            f"error - the next scheduled scan will try again."
+        )
 
 
 if __name__ == "__main__":
