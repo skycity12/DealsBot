@@ -274,6 +274,14 @@ def cached_fulfillment(cand, s):
     }
 
 
+UNAVAILABLE_MARKERS = ("Currently unavailable", "غير متوفر حالياً", 'id="outOfStock"')
+
+
+def page_unavailable(html):
+    """True only when the product page says the item cannot be bought right now."""
+    return any(m in (html or "") for m in UNAVAILABLE_MARKERS)
+
+
 def page_price(html):
     """Current price shown on the product page (None if not readable)."""
     soup = BeautifulSoup(html, "html.parser")
@@ -378,6 +386,9 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                 break
             continue
         rec["done"] = True
+        if page_unavailable(html):
+            print(f"[leads] {asin}: product page says unavailable -> skipped")
+            continue
         card = product_card(html, asin)
         if not card and s.get("lead_price_fallback", True):
             # The product page sometimes comes back without a buybox price (no
@@ -499,8 +510,8 @@ def build_caption(title, price, list_price, discount, s, tags, seller=None, cate
         head = "🏷️ <b>سعر لقطة</b>"
         price_lines = [f"✅ السعر: <b>{price:,.0f} جنيه</b>",
                        f"🎯 أقل من {s.get('lead_cheap_max_price', 300):,.0f} جنيه"]
-    elif list_price is None:      # promotion-only deal: no price discount to show
-        head = "🎁 <b>عرض باقة</b>"
+    elif list_price is None or discount <= 0:   # no discount to show (promo or mirrored lead)
+        head = "🎁 <b>عرض باقة</b>" if promo else "💰 <b>عرض النهاردة</b>"
         price_lines = [f"✅ السعر: <b>{price:,.0f} جنيه</b>"]
     else:
         head = headline(discount, s)
@@ -869,7 +880,8 @@ def publish_telegram(deals, ctx):
         )
         # dry-run: no image download/upload at all; a promotion-only deal has no
         # price discount to draw, so it goes out with the product photo instead
-        card = None if (DRY_RUN or d.get("promo_only") or d.get("cheap_only")) else make_card_bytes(
+        card = None if (DRY_RUN or d.get("promo_only") or d.get("cheap_only")
+                       or d.get("discount", 1) <= 0) else make_card_bytes(
             d["image"], d["discount"], d["price"], d["list_price"], d["s_deal"]
         )
         mode = send_deal(caption, d["image"], card, d["link"], s.get("channel_handle", ""))
@@ -993,6 +1005,20 @@ def publish_facebook(deals, ctx):
 
 def main():
     config = json.loads(CONFIG_FILE.read_text(encoding="utf-8"))
+    leads_only = "--leads-only" in sys.argv
+    if leads_only:      # fast run: lead channels only, no Amazon search pages
+        config["sources"] = []
+        print("[leads] leads-only run: Amazon search sources disabled")
+    # Two workflows share one config: the env lets each run pick its own mode.
+    # LEAD_CHANNELS="" turns leads off for the Amazon scan run; LEAD_CHANNELS="A,B"
+    # overrides the list; LEAD_MIRROR_ALL=true mirrors every lead post.
+    cfg_settings = config.setdefault("settings", {})
+    if "LEAD_CHANNELS" in os.environ:
+        cfg_settings["lead_channels"] = [c.strip() for c in os.environ["LEAD_CHANNELS"].split(",") if c.strip()]
+        print(f"[leads] channels from env: {cfg_settings['lead_channels'] or 'none'}")
+    if "LEAD_MIRROR_ALL" in os.environ:
+        cfg_settings["lead_mirror_all"] = os.environ["LEAD_MIRROR_ALL"].strip().lower() in ("1", "true", "yes", "on")
+        print(f"[leads] mirror_all from env: {cfg_settings['lead_mirror_all']}")
     s = {
         "min_discount": 30,
         "suspicious_discount": 90,
@@ -1171,6 +1197,11 @@ def main():
                 )
                 if cheap_only:
                     discount = 0
+                # lead_mirror_all: every lead-channel product goes out, discount or not.
+                # The discount shown is the real one when the page has a list price.
+                mirror_only = bool(is_lead and discount is None and s.get("lead_mirror_all"))
+                if mirror_only:
+                    discount = round((1 - price / list_price) * 100) if list_price and list_price > price else 0
                 if discount is None:
                     if promo is None:
                         continue
@@ -1275,7 +1306,7 @@ def main():
                     if live and abs(live - price) / price > 0.03:
                         print(f"[price] {asin}: page {live:g} != search {price:g} -> using page price")
                         price = live
-                        if not promo_only and not cheap_only:
+                        if not promo_only and not cheap_only and not mirror_only:
                             discount = is_deal(price, list_price, s_min)
                             if discount is None:
                                 print(f"[skip] {asin}: no longer a deal at the page price")
@@ -1297,6 +1328,7 @@ def main():
                     "cat": cat, "info": info, "source": source, "fp": fp,
                     "s_deal": s_deal, "cand": cand,
                     "promo": promo, "promo_only": promo_only, "cheap_only": cheap_only,
+                    "mirror_only": mirror_only,
                 })
             time.sleep(random.uniform(4, 9))
 
@@ -1339,7 +1371,7 @@ def main():
                    "facebook_meta": ctx["fb_meta"]},
         )
         client = weekly.make_client(weekly_live, TOKEN, print)
-        status = weekly.run_weekly(
+        status = "skipped (leads-only run)" if leads_only else weekly.run_weekly(
             config, {**s, "channel_id": CHANNEL_ID}, state_file=state_file,
             live=weekly_live, client=client, link_fn=lambda a: product_link(a, s),
             handle=s.get("channel_handle", ""), log=print,
