@@ -1,7 +1,6 @@
-# DRAFT FOR REVIEW ONLY - NOT ACTIVE (lives in docs/, not .github/workflows/).
-# The ONLY differences from the current .github/workflows/track.yml are marked "CHANGED".
-# Schedule, secrets and concurrency are identical. If you approve, copy this file
-# over .github/workflows/track.yml yourself.
+# Amazon scan workflow: every 30 minutes, Amazon search pages only.
+# Lead channels are NOT read here; the leads.yml workflow handles them.
+# Both share the concurrency group "deal-scanner" so state never races.
 name: Amazon Deal Scanner
 
 on:
@@ -36,7 +35,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
-          # CHANGED: Facebook secrets (add them under Settings > Secrets yourself).
+          LEAD_CHANNELS: ""            # empty = no lead channels in this run
           # FB_DRY_RUN stays "true" until YOU decide otherwise; the bot also stays
           # in dry-run while scanner_config.json has dry_run=true.
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
@@ -44,13 +43,12 @@ jobs:
           FB_APP_ID: ${{ secrets.FB_APP_ID }}
           FB_APP_SECRET: ${{ secrets.FB_APP_SECRET }}
           FB_DRY_RUN: ${{ secrets.FB_DRY_RUN || 'true' }}
-        run: python -u scanner.py          # CHANGED: -u so logs appear live
+        run: python -u scanner.py
       - name: Save memory of posted deals (seen.json + bot state)
         if: always()
         run: |
           git config user.name "price-bot"
           git config user.email "bot@users.noreply.github.com"
-          # CHANGED: also persist the bot state files (they only exist when written).
           # Without this, candidates / message ids / poll state are lost between runs.
           git add seen.json 2>/dev/null || true
           for f in bot_state.json bot_state.dryrun.json; do [ -f "$f" ] && git add "$f"; done
