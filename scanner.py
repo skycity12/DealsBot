@@ -1366,11 +1366,12 @@ def main():
                         continue
                     cand["deferred"] = False
                 if is_lead:
-                    # Leads mirror every new AzDeals post, but a repeat of the same
-                    # product at the same price we last posted is skipped; a different
-                    # price (up or down) goes out again.
+                    # Leads mirror every new AzDeals post, but a product we already
+                    # posted goes out again only when its price is LOWER than the last
+                    # price we posted (same or higher price: skipped). Never posted
+                    # before: always goes out.
                     prev = seen["asins"].get(asin)
-                    if prev and abs(price - prev["price"]) < 0.01:
+                    if prev and price >= prev["price"] - 0.01:
                         continue
                 elif already_posted(asin, price, seen, st0["posted"], s):
                     continue  # posted on a platform recently (no real new price drop)
