@@ -494,9 +494,15 @@ def headline(discount, s):
 def seller_lines(seller, old_price_warning=True):
     """Caption lines saying clearly who sells the item. seller=None keeps the
     old behaviour (sold by Amazon)."""
-    if not seller or seller.get("amazon_sold"):
+    if not seller or seller.get("amazon_sold") is True:
         return ["🏪 البائع: أمازون ✅ · 📦 الشحن من أمازون"]
     name = html_escape(seller.get("seller") or "بائع تاني", quote=False)
+    if seller.get("amazon_sold") is None:
+        # The page never said clearly who sells it (Amazon's buybox was missing or
+        # unreadable). Name the seller we could read, but do not claim it is a
+        # third party and do not add the third-party price warning: on 30 Nov that
+        # printed "البائع: Amazon (مش أمازون)" for items whose seller was Amazon.
+        return [f"🏪 البائع: <b>{name}</b> · 📦 الشحن من أمازون"]
     return [
         f"🏪 البائع: <b>{name}</b> (مش أمازون)",
         "📦 الشحن من أمازون",
