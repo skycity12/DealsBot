@@ -618,8 +618,11 @@ def _hex(c):
     return tuple(int(c[i:i + 2], 16) for i in (1, 3, 5))
 
 
-def make_card(product_img, discount, price, list_price, handle, s):
-    """1080x1080 branded card: product photo + big discount badge + prices."""
+def make_card(product_img, discount, price, list_price, handle, s, cheap=False):
+    """1080x1080 branded card: product photo + big badge + prices.
+
+    Same template for every post: scan deals show the discount badge, lead items
+    with no discount (mirror-all, cheap leads) show a DEAL badge instead."""
     W = H = 1080
     bg = Image.new("RGB", (W, H), SEA)
     d = ImageDraw.Draw(bg)
@@ -634,36 +637,42 @@ def make_card(product_img, discount, price, list_price, handle, s):
     img.thumbnail((panel[2] - panel[0] - 70, panel[3] - panel[1] - 70))
     bg.paste(img, ((panel[0] + panel[2] - img.width) // 2, (panel[1] + panel[3] - img.height) // 2))
 
-    # discount badge (colour by strength)
-    if discount >= s["suspicious_discount"]:
-        color = PURPLE
-    elif discount >= 75:
-        color = RED
+    # badge: discount percentage, or DEAL when there is no discount to show
+    has_discount = bool(list_price) and list_price > price and discount > 0
+    if has_discount:
+        if discount >= s["suspicious_discount"]:
+            color = PURPLE
+        elif discount >= 75:
+            color = RED
+        else:
+            color = ORANGE
+        txt = f"-{discount:.0f}%"
     else:
-        color = ORANGE
+        color = GREEN if cheap else ORANGE
+        txt = "DEAL"
     cx, cy, r = 175, 175, 125
     d.ellipse([cx - r - 10, cy - r - 10, cx + r + 10, cy + r + 10], fill="white")
     d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=color)
-    txt = f"-{discount:.0f}%"
     d.text((cx, cy), txt, font=_font(70 if len(txt) <= 4 else 56), fill="white", anchor="mm")
 
     # prices
     d.text((60, 715), "NOW", font=_font(34), fill=SOFT, anchor="la")
     d.text((60, 755), f"{price:,.0f} EGP", font=_font(112), fill=SUN, anchor="la")
-    old = f"{list_price:,.0f} EGP"
-    f_old = _font(50)
-    d.text((60, 890), old, font=f_old, fill=SOFT, anchor="la")
-    b = d.textbbox((60, 890), old, font=f_old, anchor="la")
-    ym = (b[1] + b[3]) // 2
-    d.line([(b[0] - 6, ym), (b[2] + 6, ym)], fill=RED, width=6)
+    if has_discount:
+        old = f"{list_price:,.0f} EGP"
+        f_old = _font(50)
+        d.text((60, 890), old, font=f_old, fill=SOFT, anchor="la")
+        b = d.textbbox((60, 890), old, font=f_old, anchor="la")
+        ym = (b[1] + b[3]) // 2
+        d.line([(b[0] - 6, ym), (b[2] + 6, ym)], fill=RED, width=6)
 
-    save = f"SAVE {list_price - price:,.0f} EGP"
-    f = _font(42)
-    sb = d.textbbox((0, 0), save, font=f, anchor="la")
-    w, h = sb[2] - sb[0], sb[3] - sb[1]
-    x1, y1 = 1020 - w - 60, 885
-    d.rounded_rectangle([x1, y1, 1020, y1 + h + 36], radius=30, fill=GREEN)
-    d.text(((x1 + 1020) // 2, y1 + (h + 36) // 2), save, font=f, fill=NAVY, anchor="mm")
+        save = f"SAVE {list_price - price:,.0f} EGP"
+        f = _font(42)
+        sb = d.textbbox((0, 0), save, font=f, anchor="la")
+        w, h = sb[2] - sb[0], sb[3] - sb[1]
+        x1, y1 = 1020 - w - 60, 885
+        d.rounded_rectangle([x1, y1, 1020, y1 + h + 36], radius=30, fill=GREEN)
+        d.text(((x1 + 1020) // 2, y1 + (h + 36) // 2), save, font=f, fill=NAVY, anchor="mm")
 
     # footer: logo + handle
     lg = _logo_circle(88)
@@ -677,13 +686,13 @@ def make_card(product_img, discount, price, list_price, handle, s):
     return out.getvalue()
 
 
-def make_card_bytes(image_url, discount, price, list_price, s):
+def make_card_bytes(image_url, discount, price, list_price, s, cheap=False):
     try:
         img = download_image(image_url)
         if img is None:
             print(f"[card] FAILED: could not download product image ({image_url})")
             return None
-        data = make_card(img, discount, price, list_price, s.get("channel_handle", ""), s)
+        data = make_card(img, discount, price, list_price, s.get("channel_handle", ""), s, cheap=cheap)
         print(f"[card] ok ({len(data) // 1024} KB)")
         return data
     except Exception as e:
@@ -896,11 +905,12 @@ def publish_telegram(deals, ctx):
             tags_for(d["source"], s), d["info"], d["cat"], promo=d.get("promo"),
             cheap=d.get("cheap_only", False),
         )
-        # dry-run: no image download/upload at all; a promotion-only deal has no
-        # price discount to draw, so it goes out with the product photo instead
-        card = None if (DRY_RUN or d.get("promo_only") or d.get("cheap_only")
-                       or d.get("discount", 1) <= 0) else make_card_bytes(
-            d["image"], d["discount"], d["price"], d["list_price"], d["s_deal"]
+        # dry-run: no image download/upload at all. Everything else gets the same
+        # branded card, including lead items with no discount (the card shows a
+        # DEAL badge instead of a percentage), so every post looks the same.
+        card = None if DRY_RUN else make_card_bytes(
+            d["image"], d.get("discount") or 0, d["price"], d.get("list_price"),
+            d["s_deal"], cheap=bool(d.get("cheap_only"))
         )
         mode = send_deal(caption, d["image"], card, d["link"], s.get("channel_handle", ""))
         print(f"[post][telegram] {d['asin']} mode={mode} | {d['title'][:60]}")
