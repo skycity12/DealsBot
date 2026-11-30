@@ -36,6 +36,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
           LEAD_CHANNELS: ""            # empty = no lead channels in this run
+          SEEN_EXTRA: "seen.leads.json"  # read the leads run's memory too (never repost)
           # FB_DRY_RUN stays "true" until YOU decide otherwise; the bot also stays
           # in dry-run while scanner_config.json has dry_run=true.
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
@@ -51,7 +52,7 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           # Without this, candidates / message ids / poll state are lost between runs.
           git add seen.json 2>/dev/null || true
-          for f in bot_state.json bot_state.dryrun.json; do [ -f "$f" ] && git add "$f"; done
+          for f in bot_state.json bot_state.leads.json bot_state.dryrun.json; do [ -f "$f" ] && git add "$f"; done
           if git diff --staged --quiet; then echo "memory unchanged"; exit 0; fi
           git commit -m "update memory of posted deals"
           for i in 1 2 3; do
