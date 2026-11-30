@@ -295,6 +295,14 @@ def page_price(html):
         ".priceToPay .a-offscreen",
         "#corePrice_feature_div .priceToPay .a-offscreen",
         "#corePriceDisplay_desktop_feature_div .priceToPay .a-offscreen",
+        # layouts without .priceToPay (phones, some variant pages): the main price
+        # block only, never the strike-through list price or other widgets
+        "#corePrice_feature_div .a-price:not(.a-text-price) .a-offscreen",
+        "#corePriceDisplay_desktop_feature_div .a-price:not(.a-text-price) .a-offscreen",
+        "#apex_desktop .a-price:not(.a-text-price) .a-offscreen",
+        "#price_inside_buybox",
+        "#priceblock_ourprice",
+        "#priceblock_dealprice",
     ):
         el = soup.select_one(sel)
         if el:
@@ -302,6 +310,20 @@ def page_price(html):
             if p:
                 return p
     return None
+
+
+def page_price_debug(html):
+    """One line saying why no price was found (what the page has instead)."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    av = soup.select_one("#availability")
+    return (
+        f"corePrice={'y' if soup.select_one('#corePrice_feature_div') else 'n'} "
+        f"apex={'y' if soup.select_one('#apex_desktop') else 'n'} "
+        f"buybox={'y' if soup.select_one('#buybox') else 'n'} "
+        f"a-price={len(soup.select('.a-price'))} "
+        f"addToCart={'y' if soup.select_one('#add-to-cart-button') else 'n'} "
+        f"availability={(av.get_text(' ', strip=True)[:60] if av else '-')!r}"
+    )
 
 
 def page_title(html):
@@ -380,6 +402,7 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                     # channel is mirrored, even when the same ASIN was posted or
                     # checked before. Re-queue it for this post.
                     rec["done"] = False
+                    rec["tries"] = 0
                     rec["t"] = now
     cut = now - 3 * 86400
     book["posts"] = {k: v for k, v in book["posts"].items() if v > cut}
@@ -424,6 +447,15 @@ def build_lead_cards(s, seen, ctx, prod_cache):
             except Exception as e:
                 print(f"[leads] {asin}: search fallback failed ({e})")
         if not card:
+            # An unreadable price is often temporary (Amazon served a variant of the
+            # page without the buybox): keep the ASIN queued and try again on the
+            # next runs instead of dropping it for good. Give up after 6 tries.
+            rec["tries"] = rec.get("tries", 0) + 1
+            if rec["tries"] < 6:
+                rec["done"] = False
+                print(f"[leads] {asin}: unreadable price, try {rec['tries']}/6 -> stays queued | {page_price_debug(html)}")
+            else:
+                print(f"[leads] {asin}: unreadable price after 6 tries -> dropped | {page_price_debug(html)}")
             soup = BeautifulSoup(html, "html.parser")
             print(f"[leads] {asin}: could not read title/price from the page | {len(html)} bytes | "
                   f"title={'yes' if soup.select_one('#productTitle') else 'no'} "
