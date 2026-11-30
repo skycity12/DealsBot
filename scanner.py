@@ -330,6 +330,14 @@ def build_lead_cards(s, seen, ctx, prod_cache):
     book = seen.setdefault("leads", {"posts": {}, "asins": {}})
     now = time.time()
     for ch in chans:
+        # accept "AzDealsEG", "@AzDealsEG" or "https://t.me/AzDealsEG"
+        ch = str(ch).strip()
+        for prefix in ("https://t.me/", "http://t.me/", "t.me/", "@"):
+            if ch.startswith(prefix):
+                ch = ch[len(prefix):]
+        ch = ch.strip("/").split("?")[0].strip()
+        if not ch:
+            continue
         try:
             r = requests.get(f"https://t.me/s/{ch}", headers=leads.UA, timeout=20)
             posts = leads.parse_channel(r.text, s["lead_posts_per_run"]) if r.status_code == 200 else []
@@ -371,6 +379,21 @@ def build_lead_cards(s, seen, ctx, prod_cache):
             continue
         rec["done"] = True
         card = product_card(html, asin)
+        if not card and s.get("lead_price_fallback", True):
+            # The product page sometimes comes back without a buybox price (no
+            # location/session): the price is still on the search page for the ASIN.
+            # Title/price come from search; the shipping check keeps using the
+            # product page already cached below.
+            try:
+                time.sleep(random.uniform(2, 4))
+                search_html = fetch_page(f"{DOMAIN}/s?k={asin}")
+                for c in parse_cards(search_html):
+                    if c[0] == asin:
+                        card = c
+                        print(f"[leads] {asin}: no price on the product page -> search price {c[2]:g}")
+                        break
+            except Exception as e:
+                print(f"[leads] {asin}: search fallback failed ({e})")
         if not card:
             soup = BeautifulSoup(html, "html.parser")
             print(f"[leads] {asin}: could not read title/price from the page | {len(html)} bytes | "
@@ -470,9 +493,13 @@ def disclosure_text(s):
 
 
 def build_caption(title, price, list_price, discount, s, tags, seller=None, category=None,
-                  buy_link=None, promo=None, channel_link=None):
+                  buy_link=None, promo=None, channel_link=None, cheap=False):
     t = html_escape(title if len(title) <= 130 else title[:127].rstrip() + "...", quote=False)
-    if list_price is None:        # promotion-only deal: no price discount to show
+    if cheap:                     # lead-channel item under the cheap threshold: no discount needed
+        head = "🏷️ <b>سعر لقطة</b>"
+        price_lines = [f"✅ السعر: <b>{price:,.0f} جنيه</b>",
+                       f"🎯 أقل من {s.get('lead_cheap_max_price', 300):,.0f} جنيه"]
+    elif list_price is None:      # promotion-only deal: no price discount to show
         head = "🎁 <b>عرض باقة</b>"
         price_lines = [f"✅ السعر: <b>{price:,.0f} جنيه</b>"]
     else:
@@ -838,10 +865,11 @@ def publish_telegram(deals, ctx):
         caption = build_caption(
             d["title"], d["price"], d["list_price"], d["discount"], d["s_deal"],
             tags_for(d["source"], s), d["info"], d["cat"], promo=d.get("promo"),
+            cheap=d.get("cheap_only", False),
         )
         # dry-run: no image download/upload at all; a promotion-only deal has no
         # price discount to draw, so it goes out with the product photo instead
-        card = None if (DRY_RUN or d.get("promo_only")) else make_card_bytes(
+        card = None if (DRY_RUN or d.get("promo_only") or d.get("cheap_only")) else make_card_bytes(
             d["image"], d["discount"], d["price"], d["list_price"], d["s_deal"]
         )
         mode = send_deal(caption, d["image"], card, d["link"], s.get("channel_handle", ""))
@@ -935,6 +963,7 @@ def publish_facebook(deals, ctx):
                 d["title"], d["price"], d["list_price"], d["discount"], d["s_deal"],
                 tags_for(d["source"], s), d["info"], d["cat"], buy_link=d["link"],
                 promo=d.get("promo"), channel_link=channel_link,
+                cheap=d.get("cheap_only", False),
             )
             text = fbf.mirror_telegram_post(caption, affiliate_on(s), disclosure)
             if not fb_dry and not d.get("promo_only"):   # dry-run: no image download at all
@@ -1134,6 +1163,14 @@ def main():
                 s_min = {**s, "min_discount": s["lead_min_discount"]} if is_lead else s   # 30% rule is for Amazon scanning only
                 discount = is_deal(price, list_price, s_min)
                 promo_only = False
+                # a lead-channel product under lead_cheap_max_price is posted even
+                # with no discount (owner's rule: cheap loot always goes out)
+                cheap_only = bool(
+                    is_lead and discount is None and price
+                    and price <= s.get("lead_cheap_max_price", 0)
+                )
+                if cheap_only:
+                    discount = 0
                 if discount is None:
                     if promo is None:
                         continue
@@ -1238,7 +1275,7 @@ def main():
                     if live and abs(live - price) / price > 0.03:
                         print(f"[price] {asin}: page {live:g} != search {price:g} -> using page price")
                         price = live
-                        if not promo_only:
+                        if not promo_only and not cheap_only:
                             discount = is_deal(price, list_price, s_min)
                             if discount is None:
                                 print(f"[skip] {asin}: no longer a deal at the page price")
@@ -1259,7 +1296,7 @@ def main():
                     "discount": discount, "image": image, "link": product_link(asin, s),
                     "cat": cat, "info": info, "source": source, "fp": fp,
                     "s_deal": s_deal, "cand": cand,
-                    "promo": promo, "promo_only": promo_only,
+                    "promo": promo, "promo_only": promo_only, "cheap_only": cheap_only,
                 })
             time.sleep(random.uniform(4, 9))
 

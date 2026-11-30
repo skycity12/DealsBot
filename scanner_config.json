@@ -12,7 +12,9 @@
       30
     ],
     "affiliate_tag": "offershunte0f-21",
-    "lead_channels": [],
+    "lead_channels": [
+      "AzDealsEG"
+    ],
     "channel_handle": "@OffersHunter2026",
     "channel_footer": "📢 اشترك في «صيّاد العروض» عشان توصلك أقوى العروض أول بأول",
     "dry_run": false,
@@ -55,7 +57,10 @@
       "tea": "#شاي #مشروبات",
       "olive oil": "#زيت_زيتون #اكل",
       "nuts": "#مكسرات #اكل"
-    }
+    },
+    "lead_min_discount": 30,
+    "lead_max_checks": 5,
+    "lead_cheap_max_price": 300
   },
   "sources": [
     "https://www.amazon.eg/s?k=laptop",
