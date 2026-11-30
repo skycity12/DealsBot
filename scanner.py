@@ -372,7 +372,15 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                     found.append(a)
             book["posts"][pid] = now
             for a in found:
-                book["asins"].setdefault(a, {"t": now, "done": False})
+                rec = book["asins"].get(a)
+                if rec is None:
+                    book["asins"][a] = {"t": now, "done": False}
+                elif rec.get("done"):
+                    # Dedupe by post id, not by ASIN: every new post in the lead
+                    # channel is mirrored, even when the same ASIN was posted or
+                    # checked before. Re-queue it for this post.
+                    rec["done"] = False
+                    rec["t"] = now
     cut = now - 3 * 86400
     book["posts"] = {k: v for k, v in book["posts"].items() if v > cut}
     book["asins"] = {k: v for k, v in book["asins"].items() if v["t"] > cut}
@@ -1261,7 +1269,10 @@ def main():
                         bump(ctx, "skip_deferred_waiting")
                         continue
                     cand["deferred"] = False
-                if already_posted(asin, price, seen, st0["posted"], s):
+                # Lead cards are deduped by AzDeals post id in build_lead_cards, so a
+                # repeat post of the same ASIN still goes out; the seen.json price
+                # rule stays for the normal Amazon scan.
+                if not is_lead and already_posted(asin, price, seen, st0["posted"], s):
                     continue  # posted on a platform recently (no real new price drop)
                 if len(pending) >= per_run_total or any(p["asin"] == asin for p in pending):
                     continue
