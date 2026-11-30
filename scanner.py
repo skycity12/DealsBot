@@ -16,7 +16,10 @@ from bs4 import BeautifulSoup
 
 BASE = Path(__file__).parent
 CONFIG_FILE = BASE / "scanner_config.json"
-SEEN_FILE = BASE / "seen.json"
+SEEN_FILE = Path(os.environ.get("SEEN_FILE") or (BASE / "seen.json"))
+# Extra read-only seen files (e.g. the other workflow's), so a deal posted by
+# the Amazon scan is never reposted by the leads run and vice versa.
+SEEN_EXTRA = [Path(x.strip()) for x in (os.environ.get("SEEN_EXTRA") or "").split(",") if x.strip()]
 
 from html import escape as html_escape
 from io import BytesIO
@@ -769,6 +772,17 @@ def load_seen():
         }
     raw.setdefault("fps", {})
     raw.setdefault("unknown", {})   # asin -> {"n": strikes, "t": last failure}
+    for _extra in SEEN_EXTRA:      # merge the other workflow's memory (read-only)
+        try:
+            _other = json.loads(Path(_extra).read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        for _a, _v in (_other.get("asins") or {}).items():
+            _cur = raw["asins"].get(_a)
+            if not _cur or _v.get("t", 0) > _cur.get("t", 0):
+                raw["asins"][_a] = _v
+        for _f, _t in (_other.get("fps") or {}).items():
+            raw["fps"][_f] = max(_t, raw["fps"].get(_f, 0))
     cutoff = now - 60 * 86400  # forget things older than 60 days
     raw["asins"] = {k: v for k, v in raw["asins"].items() if v.get("t", 0) > cutoff}
     raw["fps"] = {k: t for k, t in raw["fps"].items() if t > cutoff}
@@ -1070,7 +1084,8 @@ def main():
     tg_live = (not DRY_RUN) and bool(TOKEN) and bool(CHANNEL_ID or CHAT_ID)
     weekly_live = (not DRY_RUN) and bool(s["weekly_live"]) and bool(TOKEN) and bool(CHANNEL_ID)
     any_live = tg_live or weekly_live or not fb_dry
-    state_file = botstate.state_path(BASE, any_live)   # prod vs dry-run state
+    _env_state = os.environ.get("STATE_FILE")   # lets a second workflow keep its own state
+    state_file = Path(_env_state) if _env_state else botstate.state_path(BASE, any_live)
     print(f"scanner version: {SCRIPT_VERSION}")
     print(
         f"mode: dry_run={DRY_RUN} telegram_live={tg_live} facebook_live={not fb_dry} "
