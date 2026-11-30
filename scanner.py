@@ -1269,10 +1269,14 @@ def main():
                         bump(ctx, "skip_deferred_waiting")
                         continue
                     cand["deferred"] = False
-                # Lead cards are deduped by AzDeals post id in build_lead_cards, so a
-                # repeat post of the same ASIN still goes out; the seen.json price
-                # rule stays for the normal Amazon scan.
-                if not is_lead and already_posted(asin, price, seen, st0["posted"], s):
+                if is_lead:
+                    # Leads mirror every new AzDeals post, but a repeat of the same
+                    # product at the same price we last posted is skipped; a different
+                    # price (up or down) goes out again.
+                    prev = seen["asins"].get(asin)
+                    if prev and abs(price - prev["price"]) < 0.01:
+                        continue
+                elif already_posted(asin, price, seen, st0["posted"], s):
                     continue  # posted on a platform recently (no real new price drop)
                 if len(pending) >= per_run_total or any(p["asin"] == asin for p in pending):
                     continue
