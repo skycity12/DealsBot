@@ -63,6 +63,14 @@ def parse_price(text):
         return None
 
 
+SPONSORED_PREFIX = re.compile(r"^\s*(الإعلان المدعوم|إعلان مدعوم|Sponsored Ad|Sponsored)\s*[-–:|]*\s*", re.I)
+
+
+def clean_title(title):
+    """Amazon prefixes sponsored results with 'الإعلان المدعوم - ': not part of the product name."""
+    return SPONSORED_PREFIX.sub("", title or "").strip()
+
+
 def parse_cards(html):
     """Extract (asin, title, price, list_price) from a search/listing page."""
     soup = BeautifulSoup(html, "html.parser")
@@ -89,7 +97,7 @@ def parse_cards(html):
             candidates.append((title_el.get("aria-label") or "").strip())
         if img_el:
             candidates.append((img_el.get("alt") or "").strip())
-        title = max(candidates, key=len, default="") or asin
+        title = clean_title(max(candidates, key=len, default="")) or asin
         image = img_el.get("src") if img_el else None
         items.append((asin, title, price, list_price, image))
     return items
