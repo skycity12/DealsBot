@@ -178,6 +178,9 @@ SHIPS_FROM = (
     r"(ships from|shipped by|fulfilled by|يشحن من|الشحن من|يتم الشحن من|"
     r"تشحن من|شحن من|يتم الشحن بواسطة|الشحن بواسطة|شحن بواسطة)"
 )
+# Arabic/English word that sits between "ships from" and the name:
+# "الشحن من قبل Amazon" (shipped by Amazon) is the same as "الشحن من Amazon".
+SHIP_CONNECTOR = r"(?:\s*(?:قبل|بواسطة|عن طريق|by|via))?"
 
 
 def _buybox_blob(soup):
@@ -227,7 +230,7 @@ def fulfillment_info(html):
     amazon_sold = seller_is_amazon(html)
     soup = BeautifulSoup(html, "html.parser")
     blob = _buybox_blob(soup)
-    if re.search(SHIPS_FROM + r"[^A-Za-z؀-ۿ]{0,6}" + AMAZON_NAME, blob, re.I):
+    if re.search(SHIPS_FROM + SHIP_CONNECTOR + r"[^A-Za-z؀-ۿ]{0,6}" + AMAZON_NAME, blob, re.I):
         shipped = True            # structured buybox says Amazon ships
     elif re.search(SHIPS_FROM, blob, re.I):
         shipped = False           # a "ships from" line exists and it isn't Amazon
