@@ -386,7 +386,11 @@ def build_lead_cards(s, seen, ctx, prod_cache):
         except Exception as e:
             print(f"[leads] {asin}: product page failed ({e})")
             if "CAPTCHA" in str(e):
-                break
+                # One blocked product page used to abort every remaining check in
+                # this run, so a single block killed the whole cycle. Move on to
+                # the next ASIN instead (never retry the blocked page itself).
+                time.sleep(random.uniform(4, 8))
+                continue
             continue
         rec["done"] = True
         if page_unavailable(html):
