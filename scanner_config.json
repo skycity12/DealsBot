@@ -3,7 +3,7 @@
     "min_discount": 30,
     "suspicious_discount": 70,
     "min_list_price": 0,
-    "pages_per_source": 3,
+    "pages_per_source": 2,
     "only_sold_by_amazon": false,
     "require_shipped_by_amazon": true,
     "max_product_checks": 80,
@@ -37,7 +37,25 @@
     "fb_hashtags": "#عروض_امازون #خصومات",
     "affiliate_disclosure": "",
     "recheck_seller_days": 7,
-    "unknown_strikes_skip": 3
+    "unknown_strikes_skip": 3,
+    "hashtags": {
+      "tablet": "#تابلت #اجهزة_لوحية",
+      "refrigerator": "#ثلاجات #اجهزة_منزلية",
+      "washing machine": "#غسالات #اجهزة_منزلية",
+      "vacuum cleaner": "#مكنسة #اجهزة_منزلية",
+      "coffee machine": "#قهوة #اجهزة_منزلية",
+      "blender": "#خلاطات #مطبخ",
+      "bluetooth speaker": "#سماعات_بلوتوث #صوتيات",
+      "backpack": "#شنط",
+      "sports": "#رياضة",
+      "baby": "#اطفال #مستلزمات_اطفال",
+      "snacks": "#سناكس #اكل",
+      "chocolate": "#شوكولاتة #اكل",
+      "coffee": "#قهوة #مشروبات",
+      "tea": "#شاي #مشروبات",
+      "olive oil": "#زيت_زيتون #اكل",
+      "nuts": "#مكسرات #اكل"
+    }
   },
   "sources": [
     "https://www.amazon.eg/s?k=laptop",
@@ -51,7 +69,23 @@
     "https://www.amazon.eg/s?k=kitchen",
     "https://www.amazon.eg/s?k=toys",
     "https://www.amazon.eg/s?k=beauty",
-    "https://www.amazon.eg/s?k=home+appliances"
+    "https://www.amazon.eg/s?k=home+appliances",
+    "https://www.amazon.eg/s?k=tablet",
+    "https://www.amazon.eg/s?k=refrigerator",
+    "https://www.amazon.eg/s?k=washing+machine",
+    "https://www.amazon.eg/s?k=vacuum+cleaner",
+    "https://www.amazon.eg/s?k=coffee+machine",
+    "https://www.amazon.eg/s?k=blender",
+    "https://www.amazon.eg/s?k=bluetooth+speaker",
+    "https://www.amazon.eg/s?k=backpack",
+    "https://www.amazon.eg/s?k=sports",
+    "https://www.amazon.eg/s?k=baby",
+    "https://www.amazon.eg/s?k=snacks",
+    "https://www.amazon.eg/s?k=chocolate",
+    "https://www.amazon.eg/s?k=coffee",
+    "https://www.amazon.eg/s?k=tea",
+    "https://www.amazon.eg/s?k=olive+oil",
+    "https://www.amazon.eg/s?k=nuts"
   ],
   "categories": [
     {
