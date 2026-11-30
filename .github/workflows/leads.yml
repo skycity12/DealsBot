@@ -23,6 +23,11 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
+        with:
+          # always the newest main: a run queued behind another one used to start
+          # from the commit that was current when it was queued, without the
+          # other run's memory, and reposted the same deals
+          ref: main
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
