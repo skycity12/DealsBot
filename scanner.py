@@ -372,7 +372,11 @@ def build_lead_cards(s, seen, ctx, prod_cache):
         rec["done"] = True
         card = product_card(html, asin)
         if not card:
-            print(f"[leads] {asin}: could not read title/price from the page")
+            soup = BeautifulSoup(html, "html.parser")
+            print(f"[leads] {asin}: could not read title/price from the page | {len(html)} bytes | "
+                  f"title={'yes' if soup.select_one('#productTitle') else 'no'} "
+                  f"price={'yes' if page_price(html) else 'no'} "
+                  f"blocked={amazon_verify.looks_blocked(html)} | {page_hint(html)}")
             continue
         prod_cache[asin] = html
         cards.append(card)
