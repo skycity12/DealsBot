@@ -1,5 +1,4 @@
 # Leads workflow: every 5 minutes, the AzDealsEG channel only, mirror-all on.
-# Posts to Telegram ONLY - the Facebook mirror is disabled for this run.
 # No Amazon search pages, so a run takes about 1-3 minutes.
 # Shares the concurrency group "deal-scanner" with track.yml: the two never write
 # bot_state.json / seen.json at the same time. A leads cycle that lands while the
@@ -15,8 +14,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: deal-scanner
-  cancel-in-progress: false
+  group: deal-leads        # its own queue: a 5-minute tick no longer waits behind
+  cancel-in-progress: false # the 14-minute Amazon scan
 
 jobs:
   leads:
@@ -34,20 +33,27 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
-          # Telegram ONLY: no Facebook secrets are passed to this run and the
-          # dry-run flag is hard-coded on, so nothing can reach the Facebook page
-          # even if the repo secret FB_DRY_RUN is set to false.
-          FB_DRY_RUN: "true"
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FB_APP_ID: ${{ secrets.FB_APP_ID }}
+          FB_APP_SECRET: ${{ secrets.FB_APP_SECRET }}
+          FB_DRY_RUN: ${{ secrets.FB_DRY_RUN || 'true' }}
           LEAD_CHANNELS: "AzDealsEG"
           LEAD_MIRROR_ALL: "true"
+          # Separate state files so this run and the Amazon scan never overwrite
+          # each other's memory; each also reads the other's seen.json, so a deal
+          # posted by one is never reposted by the other.
+          SEEN_FILE: "seen.leads.json"
+          SEEN_EXTRA: "seen.json"
+          STATE_FILE: "bot_state.leads.json"
         run: python -u scanner.py --leads-only
       - name: Save memory of posted deals (seen.json + bot state)
         if: always()
         run: |
           git config user.name "price-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add seen.json 2>/dev/null || true
-          for f in bot_state.json bot_state.dryrun.json; do [ -f "$f" ] && git add "$f"; done
+          git add seen.leads.json 2>/dev/null || true
+          for f in bot_state.leads.json bot_state.dryrun.json; do [ -f "$f" ] && git add "$f"; done
           if git diff --staged --quiet; then echo "memory unchanged"; exit 0; fi
           git commit -m "update memory of posted deals"
           for i in 1 2 3; do
