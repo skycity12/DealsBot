@@ -354,6 +354,48 @@ def product_card(html, asin):
     return (asin, title, price, list_price, image or "")
 
 
+LEAD_FALLBACK = {}   # asin -> seller info, for leads priced from the AzDealsEG post itself
+
+_AR_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩٫٬،", "0123456789.,,")
+
+
+def post_deal_info(channel_html):
+    """{post_id: (price, sold_by_amazon)} read from the text of the channel posts
+    ("السعر: ٥,٠٠٠ ج.م" and "البائع: Amazon.eg"). Used ONLY as a last-resort price
+    when the Amazon page itself shows none."""
+    out = {}
+    soup = BeautifulSoup(channel_html or "", "html.parser")
+    for msg in soup.select(".tgme_widget_message"):
+        pid = msg.get("data-post")
+        body = msg.select_one(".tgme_widget_message_text")
+        if not pid or body is None:
+            continue
+        text = body.get_text("\n").translate(_AR_DIGITS)
+        m = re.search(r"السعر\s*:\s*([0-9][0-9,]*(?:\.[0-9]+)?)", text)
+        if not m:
+            continue
+        try:
+            price = float(m.group(1).replace(",", ""))
+        except ValueError:
+            continue
+        sm = re.search(r"البائع\s*:\s*([^\n]+)", text)
+        seller = sm.group(1) if sm else ""
+        amazon = bool(re.search(r"amazon|أمازون|امازون", seller, re.I)) and "مش أمازون" not in seller
+        if price > 0:
+            out[pid] = (price, amazon)
+    return out
+
+
+def page_image(html):
+    soup = BeautifulSoup(html or "", "html.parser")
+    img = soup.select_one("#landingImage")
+    image = (img.get("data-old-hires") or img.get("src")) if img else None
+    if not image:
+        og = soup.select_one('meta[property="og:image"]')
+        image = og.get("content") if og else None
+    return image or ""
+
+
 def build_lead_cards(s, seen, ctx, prod_cache):
     """Resolve new posts of the lead channels to ASINs, fetch each product page once
     (reused by the seller check) and return cards for the normal pipeline."""
@@ -377,6 +419,7 @@ def build_lead_cards(s, seen, ctx, prod_cache):
         try:
             r = requests.get(f"https://t.me/s/{ch}", headers=leads.UA, timeout=20)
             posts = leads.parse_channel(r.text, s["lead_posts_per_run"]) if r.status_code == 200 else []
+            post_info = post_deal_info(r.text) if r.status_code == 200 else {}
             if r.status_code != 200:
                 print(f"[leads] {ch}: HTTP {r.status_code}")
         except requests.RequestException as e:
@@ -395,8 +438,12 @@ def build_lead_cards(s, seen, ctx, prod_cache):
             book["posts"][pid] = now
             for a in found:
                 rec = book["asins"].get(a)
+                if rec is not None and pid in post_info:
+                    rec["az_price"], rec["az_amazon"] = post_info[pid]
                 if rec is None:
                     book["asins"][a] = {"t": now, "done": False}
+                    if pid in post_info:
+                        book["asins"][a]["az_price"], book["asins"][a]["az_amazon"] = post_info[pid]
                 elif rec.get("done"):
                     # Dedupe by post id, not by ASIN: every new post in the lead
                     # channel is mirrored, even when the same ASIN was posted or
@@ -451,6 +498,23 @@ def build_lead_cards(s, seen, ctx, prod_cache):
             # page without the buybox): keep the ASIN queued and try again on the
             # next runs instead of dropping it for good. Give up after 6 tries.
             rec["tries"] = rec.get("tries", 0) + 1
+            title_only = page_title(html)
+            if (rec["tries"] >= 3 and title_only and rec.get("az_price") and rec.get("az_amazon")
+                    and s.get("lead_post_price_fallback", True)):
+                # The page still shows no price after the retries. Last resort (owner
+                # approved): use the price written in the AzDealsEG post, sold by
+                # Amazon per that post. No list price -> the caption shows only the
+                # current price, never a "was" price or a discount.
+                rec["done"] = True
+                card = (asin, title_only, float(rec["az_price"]), None, page_image(html))
+                LEAD_FALLBACK[asin] = {
+                    "amazon_sold": True, "seller": "Amazon.eg", "shipped_by_amazon": True,
+                    "evidence": "AzDealsEG post: seller Amazon.eg, price from the post (page shows none)",
+                }
+                cards.append(card)
+                print(f"[leads] {asin}: Amazon page has no price after {rec['tries']} tries -> "
+                      f"using the AzDealsEG post price {card[2]:g} | {title_only[:60]}")
+                continue
             if rec["tries"] < 6:
                 rec["done"] = False
                 print(f"[leads] {asin}: unreadable price, try {rec['tries']}/6 -> stays queued | {page_price_debug(html)}")
@@ -1315,6 +1379,8 @@ def main():
                 info = None
                 s_deal = s
                 if s["only_sold_by_amazon"] or s["require_shipped_by_amazon"]:
+                    if asin in LEAD_FALLBACK:
+                        seller_cache[asin] = LEAD_FALLBACK[asin]
                     if asin not in seller_cache:
                         # reuse the verdict stored in bot_state: only NEW items cost
                         # a product-page fetch (was: every item, every run -> block)
@@ -1401,7 +1467,7 @@ def main():
                         # inflated: never label them "possible price error"
                         s_deal = {**s, "suspicious_discount": 1000}
                 cat = cats.classify(title, categories)
-                if info is not None:   # passed the seller/shipping checks
+                if info is not None and asin not in LEAD_FALLBACK:   # passed the seller/shipping checks
                     weekly.mark_verified(cand, info, title_cache.get(asin), cat["name"])
                 fp = fingerprint(title, price)
                 if fp in seen["fps"] and is_recent(seen["fps"][fp], s["repost_after_days"]):
