@@ -117,3 +117,14 @@ class TestDisclosureOptOut(unittest.TestCase):
         self.assertEqual(scanner.disclosure_text({"affiliate_disclosure": ""}), "")
         self.assertEqual(scanner.disclosure_text({}), scanner.DEFAULT_DISCLOSURE)
         self.assertEqual(scanner.disclosure_text({"affiliate_disclosure": "x"}), "x")
+
+
+class TestSponsoredPrefix(unittest.TestCase):
+    def test_sponsored_prefix_removed_from_titles(self):
+        import scanner
+        self.assertEqual(scanner.clean_title("الإعلان المدعوم - سالوبيت قصير للأولاد"), "سالوبيت قصير للأولاد")
+        self.assertEqual(scanner.clean_title("Sponsored Ad - Pot 5L"), "Pot 5L")
+        self.assertEqual(scanner.clean_title("سالوبيت عادي"), "سالوبيت عادي")
+        html = ('<div data-asin="B0SPONS001"><h2><span>الإعلان المدعوم - سالوبيت</span></h2>'
+                '<span class="a-price"><span class="a-offscreen">EGP700</span></span></div>')
+        self.assertEqual(scanner.parse_cards(html)[0][1], "سالوبيت")
