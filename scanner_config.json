@@ -22,8 +22,8 @@
     "timezone": "Africa/Cairo",
     "max_alerts_per_day": 200,
     "quiet_hours": {
-      "start": "00:00",
-      "end": "00:00"
+      "start": "01:00",
+      "end": "08:00"
     },
     "growth_mode": false,
     "telegram_per_run": 10,
