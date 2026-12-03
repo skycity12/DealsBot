@@ -1365,6 +1365,10 @@ def main():
                         bump(ctx, "skip_deferred_waiting")
                         continue
                     cand["deferred"] = False
+                _prev_day = seen["asins"].get(asin)
+                if _prev_day and datetime.fromtimestamp(_prev_day["t"], tz).date() == datetime.now(tz).date():
+                    bump(ctx, "skip_posted_today")
+                    continue   # owner rule: never the same product twice in one Cairo calendar day
                 if is_lead:
                     # Leads mirror every new AzDeals post, but a product we already
                     # posted goes out again only when its price is LOWER than the last
