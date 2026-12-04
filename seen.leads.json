@@ -5858,7 +5858,9 @@
    "AmazonEgyptOffers/23378": 1796382912.514509,
    "Deals3alMashy/18249": 1796384115.1873116,
    "Deals3alMashy/18250": 1796384413.7879965,
-   "AmazonEgyptOffers/23379": 1796384413.7879965
+   "AmazonEgyptOffers/23379": 1796384413.7879965,
+   "AzDealsEG/10677": 1796385311.0262551,
+   "AmazonEgyptOffers/23380": 1796385311.0262551
   },
   "asins": {
    "B09TQ1KGW3": {
@@ -7681,10 +7683,11 @@
     "az_amazon": true
    },
    "B01FI18W96": {
-    "t": 1796374513.7553744,
-    "done": true,
+    "t": 1796385311.0262551,
+    "done": false,
     "az_price": 82.0,
-    "az_amazon": true
+    "az_amazon": true,
+    "tries": 0
    },
    "B0DHVR7TB9": {
     "t": 1796375111.2608387,
@@ -7795,6 +7798,10 @@
    },
    "B0F9CCKQBB": {
     "t": 1796384413.7879965,
+    "done": false
+   },
+   "B0095VADIY": {
+    "t": 1796385311.0262551,
     "done": false
    }
   }
