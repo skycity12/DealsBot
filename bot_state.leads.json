@@ -2354,19 +2354,21 @@
    "verified_at": "2026-12-07T13:56:02+00:00"
   },
   "B08WJJ1YZF": {
-   "amazon_sold": null,
+   "amazon_sold": true,
    "asin": "B08WJJ1YZF",
    "category": "أجهزة منزلية",
    "days": [
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-07"
    ],
    "deferred": false,
    "first_seen": "2026-12-05T16:25:26+00:00",
-   "last_seen": "2026-12-05T18:30:27+00:00",
+   "last_seen": "2026-12-07T17:10:28+00:00",
    "name": "محضر طعام دبل فورس من مولينكس، 1000 واط، 27 وظيفة، اسود ابيض - FP823125",
    "seller": null,
-   "shipped_by_amazon": null,
-   "verified": null
+   "shipped_by_amazon": true,
+   "verified": true,
+   "verified_at": "2026-12-07T17:10:32+00:00"
   },
   "B08WJJ61WM": {
    "amazon_sold": true,
@@ -6102,6 +6104,22 @@
    "shipped_by_amazon": true,
    "verified": true,
    "verified_at": "2026-12-04T06:37:57+00:00"
+  },
+  "B0BXSWSJ34": {
+   "amazon_sold": true,
+   "asin": "B0BXSWSJ34",
+   "category": "أجهزة منزلية",
+   "days": [
+    "2026-12-07"
+   ],
+   "deferred": false,
+   "first_seen": "2026-12-07T17:10:32+00:00",
+   "last_seen": "2026-12-07T17:10:32+00:00",
+   "name": "جهاز تكييف اتش دبليو اوبتيماكس 2.25 حصان من كاريير - مكيف هواء استوائي ذكي للتبريد والتسخين، يدعم الواي فاي",
+   "seller": null,
+   "shipped_by_amazon": true,
+   "verified": true,
+   "verified_at": "2026-12-07T17:10:36+00:00"
   },
   "B0BXTBC71X": {
    "amazon_sold": true,
@@ -14537,7 +14555,7 @@
   }
  },
  "daily": {
-  "count": 90,
+  "count": 92,
   "date": "2026-12-07",
   "fb_count": 0
  },
