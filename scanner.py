@@ -8,7 +8,7 @@ import re
 import sys
 import time
 import traceback
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -1049,6 +1049,28 @@ def publish_telegram(deals, ctx):
         time.sleep(wait)
 
 
+FB_PAGE_MIN_GAP_MINUTES = 110      # one page post at most every 110 minutes
+FB_PAGE_WINDOW = (9, 21)            # Cairo hours: first allowed 09:00, last allowed before 21:00
+
+
+def fb_page_slot_open(posted_fb, now_l):
+    """Page cadence gate (owner's rule, Dec 8 2026): the Facebook page gets a post
+    only if the previous page post is at least 110 minutes old, and only between
+    09:00 and 21:00 Cairo. Telegram is unaffected: in split mode a deal skipped
+    here stays pending for a later run, like the quiet-hours / daily-cap skip."""
+    if not (FB_PAGE_WINDOW[0] <= now_l.hour < FB_PAGE_WINDOW[1]):
+        return False
+    if not posted_fb:
+        return True
+    try:
+        last = max(datetime.fromisoformat(v) for v in posted_fb.values())
+    except (TypeError, ValueError):
+        return True
+    if last.tzinfo is None:
+        last = last.replace(tzinfo=timezone.utc)
+    return (now_l - last.astimezone(now_l.tzinfo)) >= timedelta(minutes=FB_PAGE_MIN_GAP_MINUTES)
+
+
 def publish_facebook(deals, ctx):
     s, tz = ctx["s"], ctx["tz"]
     if not deals:
@@ -1088,13 +1110,18 @@ def publish_facebook(deals, ctx):
     disclosure = disclosure_text(s)
     for d in deals:
         now_l = datetime.now(tz)
+        posted_fb = dict(ctx["st0"].get("posted", {}).get("facebook", {}) or {})
+        posted_fb.update(ctx.get("posted_new", {}).get("facebook", {}) or {})
+        slot_open = fb_page_slot_open(posted_fb, now_l)
         if (
             weekly.in_quiet_hours(now_l, s.get("quiet_hours"))
             or ctx["base_fb"] + ctx["fb_added"] >= s["fb_max_per_day"]
+            or not slot_open
         ):
             if s.get("split_mode") == "mirror":
                 bump(ctx, "fb_skipped_cap")
-                print(f"[skip] {d['asin']} (facebook): daily cap / quiet hours (mirror mode)")
+                why = "cadence gate" if not slot_open else "daily cap / quiet hours"
+                print(f"[skip] {d['asin']} (facebook): {why} (mirror mode)")
                 continue
             d["cand"]["deferred"] = True
             bump(ctx, "deferred")
