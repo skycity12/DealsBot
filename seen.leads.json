@@ -8387,14 +8387,6 @@
  },
  "leads": {
   "posts": {
-   "AzDealsEG/10725": 1796489411.5037978,
-   "AzDealsEG/10726": 1796489411.5037978,
-   "yestahil/3054": 1796489411.5037978,
-   "Mego_Reviews/33874": 1796489411.5037978,
-   "Mego_Reviews/33875": 1796489411.5037978,
-   "AzDealsEG/10727": 1796489712.6021936,
-   "AzDealsEG/10728": 1796489712.6021936,
-   "AzDealsEG/10729": 1796489712.6021936,
    "AzDealsEG/10730": 1796490016.3469086,
    "AzDealsEG/10731": 1796490016.3469086,
    "AzDealsEG/10732": 1796490016.3469086,
@@ -9258,7 +9250,10 @@
    "AmazonEgyptOffers/23592": 1796748013.0008771,
    "AmazonEgyptOffers/23593": 1796748013.0008771,
    "AzDealsEG/10930": 1796748611.4985812,
-   "AzDealsEG/10931": 1796748611.4985812
+   "AzDealsEG/10931": 1796748611.4985812,
+   "AzDealsEG/10932": 1796748913.7023675,
+   "EgyDiscounts/13966": 1796748913.7023675,
+   "AmazonEgyptOffers/23594": 1796748913.7023675
   },
   "asins": {
    "B0D4WYZ8VG": {
@@ -9283,8 +9278,8 @@
     "tries": 3
    },
    "B0F7YSBZZ7": {
-    "t": 1796716813.6835504,
-    "done": true,
+    "t": 1796748913.7023675,
+    "done": false,
     "az_price": 9509.0,
     "az_amazon": true,
     "tries": 0
@@ -9377,13 +9372,6 @@
     "t": 1796721614.7535172,
     "done": true,
     "tries": 0
-   },
-   "B0GY5K6B8B": {
-    "t": 1796489411.5037978,
-    "done": true,
-    "tries": 0,
-    "az_price": 16095.0,
-    "az_amazon": true
    },
    "B0FKHFPW6H": {
     "t": 1796579710.6818078,
@@ -9703,13 +9691,6 @@
     "az_amazon": true,
     "tries": 0
    },
-   "B0DZ7B83TY": {
-    "t": 1796489411.5037978,
-    "done": true,
-    "az_price": 22994.0,
-    "az_amazon": true,
-    "tries": 0
-   },
    "B0F6YQNMLC": {
     "t": 1796544917.836423,
     "done": true,
@@ -9723,24 +9704,6 @@
     "az_price": 2109.0,
     "az_amazon": true,
     "tries": 0
-   },
-   "B0BNNGLKX6": {
-    "t": 1796489712.6021936,
-    "done": true,
-    "az_price": 3154.0,
-    "az_amazon": true
-   },
-   "B0C3WL9KH1": {
-    "t": 1796489712.6021936,
-    "done": true,
-    "az_price": 2496.0,
-    "az_amazon": true
-   },
-   "B0CKXZK87R": {
-    "t": 1796489712.6021936,
-    "done": true,
-    "az_price": 3039.0,
-    "az_amazon": true
    },
    "B091NRLB9V": {
     "t": 1796490016.3469086,
@@ -12028,6 +11991,10 @@
    "B0CYLMX27L": {
     "t": 1796748013.0008771,
     "done": true
+   },
+   "B0FN4BZ7C5": {
+    "t": 1796748913.7023675,
+    "done": false
    }
   }
  }
