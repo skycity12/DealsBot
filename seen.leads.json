@@ -8421,9 +8421,6 @@
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/33881": 1796494220.3702326,
-   "Deals3alMashy/18347": 1796494220.3702326,
-   "EgyDiscounts/13828": 1796494220.3702326,
    "AzDealsEG/10740": 1796494514.746806,
    "Deals3alMashy/18348": 1796494514.746806,
    "EgyDiscounts/13830": 1796494514.746806,
@@ -9325,7 +9322,11 @@
    "AzDealsEG/10952": 1796753117.4343767,
    "Mego_Reviews/34051": 1796753117.4343767,
    "Mego_Reviews/34052": 1796753117.4343767,
-   "AmazonEgyptOffers/23607": 1796753117.4343767
+   "AmazonEgyptOffers/23607": 1796753117.4343767,
+   "AzDealsEG/10953": 1796753424.1212132,
+   "AzDealsEG/10954": 1796753424.1212132,
+   "AmazonEgyptOffers/23608": 1796753424.1212132,
+   "AmazonEgyptOffers/23609": 1796753424.1212132
   },
   "asins": {
    "B0D4WYZ8VG": {
@@ -9758,18 +9759,10 @@
     "az_amazon": true,
     "tries": 0
    },
-   "B0HBRVFH5S": {
-    "t": 1796494220.3702326,
-    "done": true
-   },
    "B091F1YQCS": {
     "t": 1796497215.952807,
     "done": true,
     "tries": 0
-   },
-   "B0H58PDNFX": {
-    "t": 1796494220.3702326,
-    "done": true
    },
    "B089GN2FTS": {
     "t": 1796494514.746806,
@@ -10737,10 +10730,11 @@
     "done": true
    },
    "B086LZZWC3": {
-    "t": 1796580615.6151755,
-    "done": true,
-    "az_price": 21780.0,
-    "az_amazon": true
+    "t": 1796753424.1212132,
+    "done": false,
+    "az_price": 19602.0,
+    "az_amazon": true,
+    "tries": 0
    },
    "B0C48V9DWV": {
     "t": 1796580615.6151755,
@@ -12109,6 +12103,16 @@
    },
    "B0016LO48Q": {
     "t": 1796753117.4343767,
+    "done": false
+   },
+   "B098PL64G3": {
+    "t": 1796753424.1212132,
+    "done": false,
+    "az_price": 765.0,
+    "az_amazon": true
+   },
+   "B08WJJHJMD": {
+    "t": 1796753424.1212132,
     "done": false
    }
   }
