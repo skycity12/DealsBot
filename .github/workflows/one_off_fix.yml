@@ -1,0 +1,35 @@
+# One-off: delete posts 2014 and 2020, fix the offer line on post 2021.
+# Dispatched by hand on Dec 9 2026; the last step removes this workflow and its
+# script from the repository once the run is done.
+name: One-off post fix
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Delete the two posts and fix post 2021
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+        run: python -u one_off_fix.py
+      - name: Remove the one-off workflow and script
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "DealsBot"
+          git config user.email "actions@users.noreply.github.com"
+          git rm -q one_off_fix.py .github/workflows/one_off_fix.yml
+          git commit -m "chore: drop the one-off post fix (done)"
+          git push
