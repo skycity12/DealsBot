@@ -372,6 +372,7 @@ def product_card(html, asin):
 
 
 LEAD_FALLBACK = {}   # asin -> seller info, for leads priced from the AzDealsEG post itself
+BUNDLES = {}         # "A+B+C" (sorted) -> bundle card info, for posts naming several ASINs
 
 _AR_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩٫٬،", "0123456789.,,")
 
@@ -413,6 +414,103 @@ def page_image(html):
     return image or ""
 
 
+def _common_prefix_words(titles):
+    """Words every title starts with ("Ninetimes" for three Ninetimes variants)."""
+    split = [t.split() for t in titles if t]
+    if not split:
+        return []
+    out = []
+    for i in range(min(len(w) for w in split)):
+        if len({w[i].lower() for w in split}) == 1:
+            out.append(split[0][i])
+        else:
+            break
+    return out
+
+
+def bundle_short_name(title, common_words):
+    """'Wonder Roses' out of 'Ninetimes Wonder Roses Deodorant - Buy 1 Get 1 ...'."""
+    rest = " ".join(title.split()[len(common_words):]).strip() or title
+    for sep in (" – ", " - ", " | ", ":", ","):
+        if sep in rest:
+            rest = rest.split(sep)[0]
+    rest = rest.strip(" –|:,")
+    return (rest[:26].rstrip() if rest else title[:26])
+
+
+def tidy_short_names(items):
+    """Tile labels: drop a word every variant shares ("… Deodorant"), because the
+    caption already carries each full name and the 3-up tiles are narrow."""
+    for it in items:
+        it["cap_name"] = it["short"]
+    tails = {it["short"].split()[-1].lower() for it in items if it["short"].split()}
+    if len(tails) == 1 and len(items) > 1:
+        word = items[0]["short"].split()[-1]
+        trimmed = [" ".join(it["short"].split()[:-1]) for it in items]
+        if all(trimmed):
+            for it, t in zip(items, trimmed):
+                it["short"] = t
+                it["cap_name"] = f"{t} {word}"
+
+
+def build_bundle(key, s):
+    """Turn a source link that names several ASINs into one bundle card.
+
+    Every member is checked on its own product page with the rules a single lead
+    goes through: in stock, a readable price, shipped by Amazon. Members that fail
+    drop out. One survivor posts as the normal single-product card; none means the
+    bundle is retried on a later run."""
+    items, used = [], 0
+    for a in [x for x in key.split("+") if x]:
+        used += 1
+        try:
+            time.sleep(random.uniform(3, 6))
+            html = fetch_page(f"{DOMAIN}/dp/{a}")
+        except Exception as e:
+            print(f"[bundle] {a}: product page failed ({e})")
+            continue
+        if page_unavailable(html):
+            print(f"[bundle] {a}: unavailable -> dropped from the bundle")
+            continue
+        card = product_card(html, a)
+        if not card:
+            print(f"[bundle] {a}: no price on the page -> dropped from the bundle")
+            continue
+        try:
+            info = fulfillment_info(html)
+        except Exception as e:
+            print(f"[bundle] {a}: shipping unknown ({e}) -> dropped from the bundle")
+            continue
+        if s.get("require_shipped_by_amazon") and info.get("shipped_by_amazon") is not True:
+            print(f"[bundle] {a}: not shipped by Amazon -> dropped from the bundle")
+            continue
+        items.append({"asin": a, "title": card[1], "price": card[2],
+                      "list_price": card[3], "image": card[4], "seller": info})
+    if not items:
+        BUNDLES.pop(key, None)
+        return None, used
+    if len(items) == 1:
+        it = items[0]
+        BUNDLES.pop(key, None)
+        print(f"[bundle] only {it['asin']} usable -> posting it as a normal single product")
+        return (it["asin"], it["title"], it["price"], it["list_price"], it["image"]), used
+    items.sort(key=lambda it: it["price"])
+    head = items[0]
+    common = _common_prefix_words([it["title"] for it in items])
+    for it in items:
+        it["short"] = bundle_short_name(it["title"], common)
+    tidy_short_names(items)
+    save = max((it["list_price"] - it["price"] for it in items
+                if it["list_price"] and it["list_price"] > it["price"]), default=0)
+    bkey = "+".join(sorted(it["asin"] for it in items))
+    name = " ".join(common)
+    BUNDLES[bkey] = {"items": items, "seller": head["seller"], "save": save,
+                     "title": f"باندل {len(items)} أنواع" + (f" — {name}" if name else "")}
+    print(f"[bundle] {bkey}: {len(items)} variants, from {head['price']:g} EGP, "
+          f"save up to {save:g} | " + " / ".join(f"{it['short']} {it['price']:g}" for it in items))
+    return (bkey, BUNDLES[bkey]["title"], head["price"], head["list_price"], head["image"]), used
+
+
 def build_lead_cards(s, seen, ctx, prod_cache):
     """Resolve new posts of the lead channels to ASINs, fetch each product page once
     (reused by the seller check) and return cards for the normal pipeline."""
@@ -448,10 +546,15 @@ def build_lead_cards(s, seen, ctx, prod_cache):
             found = []
             for u in urls[:4]:
                 trace = []
-                a = leads.resolve_asin(u, trace=trace)
-                print(f"[leads] {pid}: {u} -> {a or 'not an amazon.eg product'} | {' ; '.join(trace)}")
-                if a and a not in found:
-                    found.append(a)
+                asins = leads.resolve_asin_set(u, trace=trace)
+                shown = "+".join(asins) if asins else "not an amazon.eg product"
+                print(f"[leads] {pid}: {u} -> {shown} | {' ; '.join(trace)}")
+                for a in asins:
+                    if a not in found:
+                        found.append(a)
+            if len(found) > 1:
+                # one source link naming several products: post them as one bundle
+                found = ["+".join(sorted(found))]
             book["posts"][pid] = now
             for a in found:
                 rec = book["asins"].get(a)
@@ -489,6 +592,20 @@ def build_lead_cards(s, seen, ctx, prod_cache):
             continue      # a page that said unavailable is re-checked later, not every run
         if fetched >= s["lead_max_checks"]:
             break
+        if "+" in asin:      # bundle: several ASINs named by one source link
+            rec["done"] = True
+            built, used = build_bundle(asin, s)
+            fetched += max(used, 1)
+            if built is None:
+                rec["done"] = False
+                rec["tries"] = rec.get("tries", 0) + 1
+                if rec["tries"] >= 3:
+                    rec["done"] = True
+                    rec["gave_up"] = True
+                    print(f"[bundle] {asin}: no usable variant after {rec['tries']} checks -> given up")
+                continue
+            cards.append(built)
+            continue
         fetched += 1
         try:
             time.sleep(random.uniform(3, 6))
@@ -665,9 +782,22 @@ def disclosure_text(s):
 
 
 def build_caption(title, price, list_price, discount, s, tags, seller=None, category=None,
-                  buy_link=None, promo=None, channel_link=None, cheap=False):
+                  buy_link=None, promo=None, channel_link=None, cheap=False, bundle=None):
     t = html_escape(title if len(title) <= 130 else title[:127].rstrip() + "...", quote=False)
-    if cheap:                     # lead-channel item under the cheap threshold: no discount needed
+    variant_lines = []
+    if bundle:                    # several products behind one link: one line each
+        head = "🎁 <b>عرض باقة</b>"
+        price_lines = [f"✅ يبدأ من: <b>{price:,.0f} جنيه</b>"]
+        if bundle.get("save"):
+            price_lines.append(f"📉 وفّر لحد <b>{bundle['save']:,.0f} جنيه</b>")
+        variant_lines = [""]
+        for it in bundle["items"]:
+            line = (f"• {html_escape(it.get('cap_name') or it['short'], quote=False)}: "
+                    f"<b>{it['price']:,.0f} جنيه</b>")
+            if it.get("list_price") and it["list_price"] > it["price"]:
+                line += f" (كان {it['list_price']:,.0f})"
+            variant_lines.append(line)
+    elif cheap:                     # lead-channel item under the cheap threshold: no discount needed
         head = "🏷️ <b>سعر لقطة</b>"
         price_lines = [f"✅ السعر: <b>{price:,.0f} جنيه</b>"]
     elif list_price is None or discount <= 0:   # no discount to show (promo or mirrored lead)
@@ -690,9 +820,10 @@ def build_caption(title, price, list_price, discount, s, tags, seller=None, cate
         f"🛍 <b>{t}</b>",
         "",
         *price_lines,
+        *variant_lines,
         *promo_lines,
         *seller_lines(seller, list_price is not None),
-        *(["", f"🛒 اشتري الآن: {buy_link}"] if buy_link else []),   # Facebook has no button
+        *(["", f"🛒 اشتري الآن: {buy_link}"] if buy_link and not bundle else []),   # Facebook has no button
         "",
         tags,
         "",
@@ -839,8 +970,12 @@ def make_card(product_img, discount, price, list_price, handle, s, cheap=False):
     return out.getvalue()
 
 
-def make_card_bytes(image_url, discount, price, list_price, s, cheap=False):
+def make_card_bytes(image_url, discount, price, list_price, s, cheap=False, bundle=None):
     try:
+        if bundle:      # one tile per variant, headline = the cheapest one
+            data = make_bundle_card(bundle, price, s.get("channel_handle", ""), s)
+            print(f"[card] ok bundle ({len(data) // 1024} KB)")
+            return data
         img = download_image(image_url)
         if img is None:
             print(f"[card] FAILED: could not download product image ({image_url})")
@@ -852,6 +987,87 @@ def make_card_bytes(image_url, discount, price, list_price, s, cheap=False):
         last = traceback.format_exc().strip().splitlines()[-3:]
         print(f"[card] FAILED: {type(e).__name__}: {e} | {' / '.join(x.strip() for x in last)}")
         return None
+
+
+def _fit_label(d, text, max_w, size=23, floor=14):
+    """Tile label: the biggest font size that fits the tile, then ellipsis if needed."""
+    while size > floor:
+        f = _font(size)
+        if d.textlength(text, font=f) <= max_w:
+            return text, f
+        size -= 1
+    f = _font(floor)
+    while text and d.textlength(text + "...", font=f) > max_w:
+        text = text[:-1]
+    return (text.rstrip() + "...") if text else "", f
+
+
+def make_bundle_card(bundle, headline_price, handle, s):
+    """1080x1080 bundle card: one tile per variant with its own price, the cheapest
+    as the headline. Same template, palette, font and footer as make_card()."""
+    items = bundle["items"]
+    n = len(items)
+    W = H = 1080
+    bg = Image.new("RGB", (W, H), SEA)
+    d = ImageDraw.Draw(bg)
+    top, bot = _hex(SEA), _hex(SEA_DEEP)
+    for y in range(H):  # sea-blue vertical gradient
+        t = y / H
+        d.line([(0, y), (W, y)], fill=tuple(int(top[i] + (bot[i] - top[i]) * t) for i in range(3)))
+
+    label = f"BUNDLE  ·  {n} ITEMS"
+    pf = _font(34)
+    pb = d.textbbox((0, 0), label, font=pf, anchor="la")
+    pw = pb[2] - pb[0]
+    d.rounded_rectangle([60, 56, 60 + pw + 80, 146], radius=45, fill=SUN)
+    d.text((60 + (pw + 80) // 2, 101), label, font=pf, fill=NAVY, anchor="mm")
+
+    d.rounded_rectangle([50, 174, 1030, 636], radius=40, fill="white")
+    gap = 31 if n >= 3 else 32
+    tw = 286 if n >= 3 else 444
+    side = 244 if n >= 3 else 300
+    total = tw * n + gap * (n - 1)
+    x0 = 50 + (980 - total) // 2
+    for i, it in enumerate(items):
+        x = x0 + i * (tw + gap)
+        d.rounded_rectangle([x, 194, x + tw, 616], radius=26, fill="#F7FAFD",
+                            outline="#DCE9F3", width=3)
+        img = download_image(it.get("image"))
+        if img is not None:
+            w, h = img.size
+            sm = min(w, h)
+            img = img.crop(((w - sm) // 2, (h - sm) // 2,
+                            (w + sm) // 2, (h + sm) // 2)).resize((side, side), Image.LANCZOS)
+            bg.paste(img, (x + (tw - side) // 2, 216))
+        label, lf = _fit_label(d, it["short"].upper(), tw - 24, 23 if n >= 3 else 26)
+        d.text((x + tw // 2, 194 + (306 if n >= 3 else 346)),
+               label, font=lf, fill="#5A7184", anchor="mm")
+        d.text((x + tw // 2, 194 + (356 if n >= 3 else 392)),
+               f"{it['price']:,.0f} EGP", font=_font(44 if n >= 3 else 46),
+               fill=SEA_DEEP, anchor="mm")
+
+    d.text((60, 664), "FROM", font=_font(34), fill=SOFT, anchor="la")
+    if bundle.get("save"):
+        save_txt = f"SAVE UP TO {bundle['save']:,.0f} EGP"
+        f = _font(38)
+        sb = d.textbbox((0, 0), save_txt, font=f, anchor="la")
+        w, h = sb[2] - sb[0], sb[3] - sb[1]
+        x1 = 1020 - w - 56
+        d.rounded_rectangle([x1, 654, 1020, 654 + h + 34], radius=28, fill=GREEN)
+        d.text(((x1 + 1020) // 2, 654 + (h + 34) // 2), save_txt, font=f, fill=NAVY, anchor="mm")
+    d.text((60, 700), f"{headline_price:,.0f} EGP", font=_font(100), fill=SUN, anchor="la")
+    d.text((60, 836), f"{n} VARIANTS  ·  AMAZON.EG", font=_font(32), fill=SOFT, anchor="la")
+
+    lg = _logo_circle(88)
+    if lg:
+        bg.paste(lg, (60, 972), lg)
+    if handle:
+        d.text((170 if lg else 60, 1016), "@" + handle.lstrip("@"),
+               font=_font(40), fill=SOFT, anchor="lm")
+
+    out = BytesIO()
+    bg.save(out, "JPEG", quality=90)
+    return out.getvalue()
 
 
 def _post(method, payload, files=None):
@@ -1064,7 +1280,7 @@ def publish_telegram(deals, ctx):
         # DEAL badge instead of a percentage), so every post looks the same.
         card = None if DRY_RUN else make_card_bytes(
             d["image"], d.get("discount") or 0, d["price"], d.get("list_price"),
-            d["s_deal"], cheap=bool(d.get("cheap_only"))
+            d["s_deal"], cheap=bool(d.get("cheap_only")), bundle=BUNDLES.get(d["asin"])
         )
         mode = send_deal(caption, d["image"], card, d["link"], s.get("channel_handle", ""))
         print(f"[post][telegram] {d['asin']} mode={mode} | {d['title'][:60]}")
@@ -1080,6 +1296,12 @@ def publish_telegram(deals, ctx):
         d["cand"]["deferred"] = False   # posted: no longer waiting on anything
         now = time.time()
         seen["asins"][d["asin"]] = {"price": d["price"], "t": now}
+        for it in (BUNDLES.get(d["asin"]) or {}).get("items", []):
+            # the bundle carried this variant: a single post of the same ASIN
+            # inside the 24 h window must not go out again
+            prev_it = seen["asins"].get(it["asin"])
+            if not prev_it or prev_it["t"] < now:
+                seen["asins"][it["asin"]] = {"price": it["price"], "t": now}
         seen["fps"][d["fp"]] = now
         save_seen(seen)     # remember immediately, even if the run dies later
         ctx["tg_added"] += 1
@@ -1443,6 +1665,10 @@ def main():
                     continue
                 info = None
                 s_deal = s
+                if asin in BUNDLES:
+                    # every member was checked on its own product page while the
+                    # bundle card was built, so nothing is left to fetch here
+                    seller_cache[asin] = BUNDLES[asin]["seller"]
                 if s["only_sold_by_amazon"] or s["require_shipped_by_amazon"]:
                     if asin in LEAD_FALLBACK:
                         seller_cache[asin] = LEAD_FALLBACK[asin]
