@@ -66,7 +66,8 @@ class FakeClient:
 def seeded_state(path, now, n=8, shipped=True):
     st = botstate.load(path)
     for i in range(n):
-        c = weekly.new_candidate(f"B0TEST{i:04d}", f"Product number {i} حذاء", "جزم", now)
+        c = weekly.new_candidate(f"B0TEST{i:04d}", f"Product number {i} حذاء", "جزم", now,
+                                 origin="lead")   # only lead deals may reach the digest
         c.update(verified=True, amazon_sold=(i % 2 == 0), shipped_by_amazon=shipped)
         c["days"] = [(now.date() - timedelta(days=d)).isoformat() for d in range(i % 5)] or [now.date().isoformat()]
         st["candidates"][c["asin"]] = c
