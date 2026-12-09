@@ -1397,13 +1397,42 @@ def already_posted(asin, price, seen, posted, s):
     return False
 
 
+BUNDLE_OVERLAP_HOLD_HOURS = 6   # a bundle waits this long after one of its items went
+                               # out on its own, so the channel never shows the same
+                               # product twice in a row (posts 2032/2033, Dec 9 2026).
+                               # The bundle is the fuller post, so it is never trimmed:
+                               # it goes out whole once the window passes. A single can
+                               # only post once per 24 h (repost_after_days), so the
+                               # wait is always bounded.
+
+
+def bundle_items_posted_recently(bundle, seen, hours=BUNDLE_OVERLAP_HOLD_HOURS):
+    """Which of this bundle's items went out on their own inside the hold window."""
+    cutoff = time.time() - hours * 3600
+    return [it["asin"] for it in (bundle or {}).get("items", [])
+            if (seen["asins"].get(it["asin"]) or {}).get("t", 0) > cutoff]
+
+
+def bundle_members_in(deals):
+    """ASINs that appear inside a bundle queued in the same run."""
+    members = set()
+    for d in deals:
+        members.update(it["asin"] for it in (BUNDLES.get(d["asin"]) or {}).get("items", []))
+    return members
+
+
 def publish_telegram(deals, ctx):
     s, tz, seen = ctx["s"], ctx["tz"], ctx["seen"]
     failures = 0
     posted_bundle_items = set()   # ASINs inside a bundle that already went out in this run
+    bundle_members = bundle_members_in(deals)   # ...or that a queued bundle carries
     for d in deals:
         if d["asin"] in posted_bundle_items:
             print(f"[skip] {d['asin']}: already inside the bundle posted a moment ago")
+            continue
+        if d["asin"] in bundle_members:
+            # the bundle is the fuller post: the single steps aside, in this run only
+            print(f"[skip] {d['asin']}: the same product goes out inside a bundle in this run")
             continue
         if failures >= 3:
             print("[telegram] stopping after 3 failures")
@@ -1821,6 +1850,18 @@ def main():
                 # Nothing else in the dedupe may drop a post.
                 if already_posted(asin, price, seen, st0["posted"], s):
                     continue
+                if asin in BUNDLES:
+                    overlap = bundle_items_posted_recently(BUNDLES[asin], seen)
+                    if overlap:
+                        # one of this bundle's items went out on its own minutes ago:
+                        # hold the bundle whole instead of dropping that item, and let
+                        # the next run post it once the hold window has passed
+                        cand["deferred"] = True
+                        bump(ctx, "defer_bundle_overlap")
+                        print(f"[defer] {asin}: bundle holds {', '.join(overlap)}, posted on "
+                              f"its own in the last {BUNDLE_OVERLAP_HOLD_HOURS} h -> the "
+                              f"bundle waits and goes out whole")
+                        continue
                 if len(pending) >= per_run_total or any(p["asin"] == asin for p in pending):
                     continue
                 info = None
