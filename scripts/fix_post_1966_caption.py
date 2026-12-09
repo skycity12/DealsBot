@@ -89,7 +89,9 @@ def main():
         timeout=60,
     )
     say(f"editMessageCaption: {r.status_code} {r.text[:300]}")
-    if not r.ok:
+    # running it a second time: the caption is already the same -> Telegram says
+    # "message is not modified". That is success for our purposes.
+    if not r.ok and "message is not modified" not in r.text:
         sys.exit(1)
 
     # editMessageCaption drops the inline keyboard, so put the buttons back in the
