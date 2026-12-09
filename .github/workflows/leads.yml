@@ -1,9 +1,9 @@
-# Leads workflow: every 5 minutes, the AzDealsEG channel only, mirror-all on.
+# Leads workflow: lead channels only (see LEAD_CHANNELS below), mirror-all on.
 # No Amazon search pages, so a run takes about 1-3 minutes.
 # Shares the concurrency group "deal-scanner" with track.yml: the two never write
 # bot_state.json / seen.json at the same time. A leads cycle that lands while the
 # 14-minute Amazon scan is running is skipped (the next 5-minute tick picks it up).
-name: Leads Only (AzDealsEG)
+name: Leads Only (lead channels)
 
 on:
   schedule:
@@ -41,7 +41,7 @@ jobs:
           # Telegram ONLY: no Facebook secrets reach this run and the dry-run flag
           # is hard-coded on, so nothing can post to the Facebook page.
           FB_DRY_RUN: "true"
-          LEAD_CHANNELS: "AzDealsEG,yestahil,Mego_Reviews,Deals3alMashy,EgyDiscounts,AmazonEgyptOffers,Discontly"
+          LEAD_CHANNELS: "yestahil,Mego_Reviews,Deals3alMashy,EgyDiscounts,AmazonEgyptOffers,Discontly"
           LEAD_MIRROR_ALL: "true"
           # Separate state files so this run and the Amazon scan never overwrite
           # each other's memory; each also reads the other's seen.json, so a deal
