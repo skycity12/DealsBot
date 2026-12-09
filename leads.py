@@ -7,7 +7,7 @@ our own words, card and affiliate link. Short links are followed one hop at a ti
 and ONLY across a fixed list of redirect hosts; Amazon pages are never fetched here.
 """
 import re
-from urllib.parse import unquote, urljoin, urlparse
+from urllib.parse import parse_qs, unquote, urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -22,6 +22,52 @@ UA = {"User-Agent": "Mozilla/5.0 (compatible; DealsBot-leads/1.0)"}
 def asin_from(url):
     m = ASIN_RE.search(urlparse(url).path)
     return m.group(1) if m else None
+
+
+def _asins_in_query(url):
+    """ASINs named by an amazon.eg search link (k=A|B|C), in order, no duplicates."""
+    raw = (parse_qs(urlparse(url).query).get("k") or [""])[0]
+    out = []
+    for tok in re.split(r"[|,\s]+", raw):
+        if re.fullmatch(r"[A-Z0-9]{10}", tok) and tok not in out:
+            out.append(tok)
+    return out
+
+
+def _final_url(url, get=None, max_hops=5):
+    """Follow the redirect chain to the page it lands on (no ASIN logic)."""
+    get = get or (lambda u: requests.get(u, headers=UA, timeout=15, allow_redirects=False))
+    for _ in range(max_hops):
+        host = urlparse(url).netloc.lower()
+        if host in AMAZON_HOSTS:
+            return url
+        if host not in REDIRECT_HOSTS:
+            return None
+        try:
+            r = get(url)
+        except requests.RequestException:
+            return None
+        loc = r.headers.get("location") or ""
+        if not loc:
+            return None
+        url = urljoin(url, loc)
+    return None
+
+
+def resolve_asin_set(url, get=None, trace=None):
+    """Every ASIN a source link names: [asin] for a product link, the k=A|B|C list
+    for an Amazon search link (a bundle post), [] when the link names no product."""
+    one = resolve_asin(url, get=get, trace=trace)
+    if one:
+        return [one]
+    final = _final_url(url, get=get)
+    direct = asin_from(final) if final else None
+    if direct:
+        return [direct]
+    found = _asins_in_query(final) if final else []
+    if found and trace is not None:
+        trace.append(f"search page names {len(found)} ASINs")
+    return found
 
 
 def parse_channel(html, limit=30):
