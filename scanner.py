@@ -1019,9 +1019,10 @@ def _recent_iso(ts, days):
 
 
 def already_posted(asin, price, seen, posted, s):
-    """Per-platform dedupe. Telegram: seen.json (unchanged system, price-drop rule
-    kept) + the dry-run simulation log. Facebook: its own log. A deal posted on
-    either platform within repost_after_days is not offered to the other one."""
+    """The only duplicate rule (owner, Dec 9 2026): one skip reason, the same ASIN
+    within repost_after_days (24 h) whatever channel it came from, unless the price
+    is at least repost_min_drop (10%) below what we last posted. Reads the shared
+    seen.json memory plus each platform's own log."""
     prev = seen["asins"].get(asin)
     if (
         prev
@@ -1260,7 +1261,7 @@ def main():
         "timezone": "Africa/Cairo",
         "max_alerts_per_day": 10,   # daily cap on individual Telegram posts
         "quiet_hours": None,        # {"start": "00:00", "end": "09:00"} = no posting
-        "repost_after_days": 14,   # never repost the same product before this...
+        "repost_after_days": 1,    # one rule: same ASIN within 24 h = one skip...
         "repost_min_drop": 0.10,   # ...unless its price fell by at least this much
         **config.get("settings", {}),
     }
@@ -1432,20 +1433,12 @@ def main():
                         bump(ctx, "skip_deferred_waiting")
                         continue
                     cand["deferred"] = False
-                _prev_day = seen["asins"].get(asin)
-                if _prev_day and datetime.fromtimestamp(_prev_day["t"], tz).date() == datetime.now(tz).date():
-                    bump(ctx, "skip_posted_today")
-                    continue   # owner rule: never the same product twice in one Cairo calendar day
-                if is_lead:
-                    # Leads mirror every new AzDeals post, but a product we already
-                    # posted goes out again only when its price is LOWER than the last
-                    # price we posted (same or higher price: skipped). Never posted
-                    # before: always goes out.
-                    prev = seen["asins"].get(asin)
-                    if prev and price >= prev["price"] - 0.01:
-                        continue
-                elif already_posted(asin, price, seen, st0["posted"], s):
-                    continue  # posted on a platform recently (no real new price drop)
+                # One duplicate rule only (owner, Dec 9 2026): the same ASIN seen in
+                # the last 24 hours is skipped, whichever channel it came from, unless
+                # its price fell at least repost_min_drop (10%) below the last post.
+                # Nothing else in the dedupe may drop a post.
+                if already_posted(asin, price, seen, st0["posted"], s):
+                    continue
                 if len(pending) >= per_run_total or any(p["asin"] == asin for p in pending):
                     continue
                 info = None
