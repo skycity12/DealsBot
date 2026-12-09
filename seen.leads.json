@@ -12447,8 +12447,10 @@
     "az_amazon": true
    },
    "B0GH15RN3S": {
-    "t": 1796754309.3802912,
-    "done": true
+    "t": 1796806862.0832314,
+    "done": false,
+    "requeue": 1,
+    "tries": 0
    },
    "B0FMT1BY56": {
     "t": 1796754616.5414398,
@@ -12459,8 +12461,10 @@
     "done": true
    },
    "B0G6FH8YZ9": {
-    "t": 1796754911.9643028,
-    "done": true
+    "t": 1796806862.0832314,
+    "done": false,
+    "requeue": 1,
+    "tries": 0
    },
    "B0B24HGBCT": {
     "t": 1796755214.3873196,
@@ -12485,8 +12489,10 @@
     "az_amazon": true
    },
    "B0DH4X9HJY": {
-    "t": 1796755511.7353199,
-    "done": true
+    "t": 1796806862.0832314,
+    "done": false,
+    "requeue": 1,
+    "tries": 0
    },
    "B0GH18RWRF": {
     "t": 1796755814.8385234,
@@ -12580,8 +12586,10 @@
     "done": true
    },
    "B06XJ53ZNP": {
-    "t": 1796761523.117426,
-    "done": true
+    "t": 1796806862.0832314,
+    "done": false,
+    "requeue": 1,
+    "tries": 0
    },
    "B0CK5P513R": {
     "t": 1796762411.6697555,
@@ -12674,10 +12682,12 @@
     "az_amazon": true
    },
    "B0CJTZ7L14": {
-    "t": 1796796015.0053227,
-    "done": true,
+    "t": 1796806862.0832314,
+    "done": false,
     "az_price": 1931.0,
-    "az_amazon": true
+    "az_amazon": true,
+    "requeue": 1,
+    "tries": 0
    },
    "B0GXMKH4VK": {
     "t": 1796796015.0053227,
