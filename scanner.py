@@ -395,7 +395,7 @@ def product_card(html, asin):
 
 LEAD_FALLBACK = {}   # asin -> seller info, for leads priced from the AzDealsEG post itself
 BUNDLES = {}         # "A+B+C" (sorted) -> bundle card info, for posts naming several ASINs
-BUNDLE_MAX_ITEMS = 5     # owner, Dec 9 2026: a multi-product post carries at most five
+BUNDLE_MAX_ITEMS = 4     # owner, Dec 9 2026: a multi-product post carries at most four
 BUNDLE_FAMILY_WORDS = 3  # every title sharing a prefix this long = one product, not a bundle
 BUNDLE_FAMILY_SHARE = 0.4  # one product line covering this much of the list = variants
 # a short label must never end on one of these: it reads as a cut sentence
@@ -974,7 +974,9 @@ def build_caption(title, price, list_price, discount, s, tags, seller=None, cate
         head = "🏷️ <b>سعر لقطة</b>"
         price_lines = [f"✅ السعر: <b>{price:,.0f} جنيه</b>"]
     elif list_price is None or discount <= 0:   # no discount to show (promo or mirrored lead)
-        head = "🎁 <b>عرض باقة</b>" if promo else "💰 <b>عرض النهاردة</b>"
+        # one product is never a bundle, even when a promo is what makes it a deal
+        # (owner, Dec 9 2026: no "باقة" wording on a single-product post)
+        head = "💰 <b>عرض النهاردة</b>"
         price_lines = [f"✅ السعر: <b>{price:,.0f} جنيه</b>"]
     else:
         head = headline(discount, s)
