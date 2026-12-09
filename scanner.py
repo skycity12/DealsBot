@@ -349,6 +349,26 @@ def page_title(html):
     return el.get_text(" ", strip=True) if el else None
 
 
+def page_asin(html):
+    """The ASIN the fetched product page is showing (None when the page does not say).
+
+    A listing with several sizes/packs keeps one variant selected in the buybox, and
+    that selection is not always the ASIN we asked for: on 9 Dec the Imtenan 750 g
+    page served the price of a bigger pack (91.80) instead of its own 75.25. The
+    price on the page is only usable when the page is the product we asked about."""
+    soup = BeautifulSoup(html or "", "html.parser")
+    for sel, attr in (("input#ASIN", "value"), ("input[name=ASIN]", "value")):
+        el = soup.select_one(sel)
+        if el and el.get(attr):
+            return el.get(attr).strip().upper()
+    el = soup.select_one('link[rel=canonical]')
+    if el and el.get("href"):
+        m = re.search(r"/(?:dp|gp/product)/([A-Z0-9]{10})", el["href"], re.I)
+        if m:
+            return m.group(1)
+    return None
+
+
 def product_card(html, asin):
     """(asin, title, price, list_price, image) read from a product page, or None."""
     soup = BeautifulSoup(html, "html.parser")
@@ -435,14 +455,20 @@ def bundle_short_name(title, common_words):
         if sep in rest:
             rest = rest.split(sep)[0]
     rest = rest.strip(" –|:,")
-    return (rest[:26].rstrip() if rest else title[:26])
+    if len(rest) > 26:                      # cut at a word boundary, never mid-token
+        cut = rest[:26].rsplit(" ", 1)[0].strip()
+        rest = cut or rest[:26].rstrip()
+    return rest or title[:26]
 
 
 def tidy_short_names(items):
     """Tile labels: drop a word every variant shares ("… Deodorant"), because the
     caption already carries each full name and the 3-up tiles are narrow."""
     for it in items:
-        it["cap_name"] = it["short"]
+        # the bullet carries the real product name when it is short enough to read,
+        # and the trimmed tile name otherwise (the tile has only 286 px)
+        full = " ".join(it["title"].split())
+        it["cap_name"] = full if len(full) <= 60 else it["short"]
     tails = {it["short"].split()[-1].lower() for it in items if it["short"].split()}
     if len(tails) == 1 and len(items) > 1:
         word = items[0]["short"].split()[-1]
@@ -465,9 +491,15 @@ def build_bundle(key, s):
         used += 1
         try:
             time.sleep(random.uniform(3, 6))
-            html = fetch_page(f"{DOMAIN}/dp/{a}")
+            # th=1&psc=1 asks Amazon for this exact variant, not the listing's default
+            html = fetch_page(f"{DOMAIN}/dp/{a}?th=1&psc=1")
         except Exception as e:
             print(f"[bundle] {a}: product page failed ({e})")
+            continue
+        shown = page_asin(html)
+        if shown and shown != a:
+            print(f"[bundle] {a}: page opened on variant {shown} -> dropped from the bundle "
+                  f"(its price would be another size's)")
             continue
         if page_unavailable(html):
             print(f"[bundle] {a}: unavailable -> dropped from the bundle")
@@ -1096,7 +1128,22 @@ def _post(method, payload, files=None):
     return resp.ok
 
 
-def send_deal(caption, image_url, card, link, handle):
+def bundle_buttons(key, s):
+    """One inline button per product of a bundle: its own name, its own price, its
+    own amazon.eg page carrying our tag. None for a normal single-product post."""
+    b = BUNDLES.get(key)
+    if not b:
+        return None
+    out = []
+    for it in b["items"]:
+        name = (it.get("cap_name") or it["short"]).strip()
+        if len(name) > 40:
+            name = name[:40].rstrip() + "…"
+        out.append((f"🛒 {name} · {it['price']:,.0f} جنيه", product_link(it["asin"], s)))
+    return out
+
+
+def send_deal(caption, image_url, card, link, handle, buttons=None):
     """Post to the channel (and optionally a private chat).
     Returns how the FIRST target was posted: 'card', 'url-photo', 'text',
     'failed' or 'none' (nothing configured)."""
@@ -1111,7 +1158,9 @@ def send_deal(caption, image_url, card, link, handle):
         print("[!] No Telegram target set. Would post:\n" + caption)
         return "none"
 
-    rows = [[{"text": "🛒 اشتري الآن", "url": link}]]
+    # a bundle post gets one button per product, so a reader can tap the one they want
+    rows = ([[{"text": label, "url": url}] for label, url in buttons] if buttons
+            else [[{"text": "🛒 اشتري الآن", "url": link}]])
     if handle:
         h = handle.lstrip("@")
         share = (
@@ -1288,7 +1337,7 @@ def publish_telegram(deals, ctx):
         caption = build_caption(
             d["title"], d["price"], d["list_price"], d["discount"], d["s_deal"],
             tags_for(d["source"], s), d["info"], d["cat"], promo=d.get("promo"),
-            cheap=d.get("cheap_only", False),
+            cheap=d.get("cheap_only", False), bundle=BUNDLES.get(d["asin"]),
         )
         # dry-run: no image download/upload at all. Everything else gets the same
         # branded card, including lead items with no discount (the card shows a
@@ -1297,7 +1346,8 @@ def publish_telegram(deals, ctx):
             d["image"], d.get("discount") or 0, d["price"], d.get("list_price"),
             d["s_deal"], cheap=bool(d.get("cheap_only")), bundle=BUNDLES.get(d["asin"])
         )
-        mode = send_deal(caption, d["image"], card, d["link"], s.get("channel_handle", ""))
+        mode = send_deal(caption, d["image"], card, d["link"], s.get("channel_handle", ""),
+                         buttons=bundle_buttons(d["asin"], s))
         print(f"[post][telegram] {d['asin']} mode={mode} | {d['title'][:60]}")
         if DRY_RUN:   # simulated: remember only in the dry-run log, never in seen.json
             d["cand"]["deferred"] = False
@@ -1421,7 +1471,7 @@ def publish_facebook(deals, ctx):
                 d["title"], d["price"], d["list_price"], d["discount"], d["s_deal"],
                 tags_for(d["source"], s), d["info"], d["cat"], buy_link=d["link"],
                 promo=d.get("promo"), channel_link=channel_link,
-                cheap=d.get("cheap_only", False),
+                cheap=d.get("cheap_only", False), bundle=BUNDLES.get(d["asin"]),
             )
             text = fbf.mirror_telegram_post(caption, affiliate_on(s), disclosure)
             if not fb_dry and not d.get("promo_only"):   # dry-run: no image download at all
