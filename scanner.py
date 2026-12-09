@@ -628,8 +628,7 @@ def build_caption(title, price, list_price, discount, s, tags, seller=None, cate
     t = html_escape(title if len(title) <= 130 else title[:127].rstrip() + "...", quote=False)
     if cheap:                     # lead-channel item under the cheap threshold: no discount needed
         head = "🏷️ <b>سعر لقطة</b>"
-        price_lines = [f"✅ السعر: <b>{price:,.0f} جنيه</b>",
-                       f"🎯 أقل من {s.get('lead_cheap_max_price', 300):,.0f} جنيه"]
+        price_lines = [f"✅ السعر: <b>{price:,.0f} جنيه</b>"]
     elif list_price is None or discount <= 0:   # no discount to show (promo or mirrored lead)
         head = "🎁 <b>عرض باقة</b>" if promo else "💰 <b>عرض النهاردة</b>"
         price_lines = [f"✅ السعر: <b>{price:,.0f} جنيه</b>"]
