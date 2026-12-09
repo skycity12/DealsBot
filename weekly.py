@@ -82,12 +82,19 @@ def _iso(dt):
     return dt.astimezone(timezone.utc).isoformat(timespec="seconds")
 
 
-def new_candidate(asin, name, category, now_local):
+# owner's rule, Dec 9 2026: the Telegram channel carries lead-channel deals only.
+# The bot's own Amazon.eg scan goes to the Facebook page, so a scan candidate must
+# never reach the Telegram digest, even if weekly_live is switched on later.
+TELEGRAM_ORIGINS = ("lead",)
+
+
+def new_candidate(asin, name, category, now_local, origin="scan"):
     day = now_local.date().isoformat()
     return {
         "asin": asin,
         "name": name,
         "category": category,
+        "origin": origin,           # "scan" = the Amazon scan, "lead" = a lead channel
         "first_seen": _iso(now_local),
         "last_seen": _iso(now_local),
         "days": [day],
@@ -99,10 +106,12 @@ def new_candidate(asin, name, category, now_local):
     }
 
 
-def touch(cands, asin, name, category, now_local):
+def touch(cands, asin, name, category, now_local, origin="scan"):
     c = cands.get(asin)
     if c is None:
-        c = cands[asin] = new_candidate(asin, name, category, now_local)
+        c = cands[asin] = new_candidate(asin, name, category, now_local, origin)
+    elif origin == "lead":
+        c["origin"] = "lead"
     c["last_seen"] = _iso(now_local)
     day = now_local.date().isoformat()
     if day not in c["days"]:
@@ -186,14 +195,17 @@ def score(c, now_utc, wcfg):
     return w["amazon_seller"] * amazon + w["days_caught"] * days + w["recency"] * recency
 
 
-def select_items(cands, now_local, wcfg):
+def select_items(cands, now_local, wcfg, origins=None):
     """Top products of the last window_days: only verified 'shipped by Amazon'
     items, ranked by the score defined in scanner_config.json -> weekly.ranking.
-    Ties break on ASIN so the result is deterministic."""
+    Ties break on ASIN so the result is deterministic. origins, when given, keeps
+    only candidates that came from those places (the digest passes ("lead",))."""
     now_utc = now_local.astimezone(timezone.utc)
     window = timedelta(days=wcfg.get("window_days", 7))
     pool = []
     for c in cands.values():
+        if origins is not None and c.get("origin", "scan") not in origins:
+            continue                    # scan deals never go to Telegram
         if c.get("shipped_by_amazon") is not True or not c.get("name"):
             continue
         if now_utc - datetime.fromisoformat(c["last_seen"]) > window:
@@ -425,13 +437,14 @@ def _run_locked(config, settings, state_file, live, client, link_fn,
 
     # choose and FREEZE the digest content once, so retries post the same text
     if "digest_text" not in wk:
-        items = select_items(state["candidates"], now, wcfg)
+        items = select_items(state["candidates"], now, wcfg, origins=TELEGRAM_ORIGINS)
         if len(items) < wcfg.get("min_items", 5):
             wk["status"] = "skipped_insufficient_items"
             wk["note"] = f"only {len(items)} eligible products"
             save()
             log(f"{tag} {key}: only {len(items)} eligible products "
-                f"(need {wcfg.get('min_items', 5)}); nothing posted")
+                f"(need {wcfg.get('min_items', 5)}); nothing posted "
+                f"[Telegram carries lead-channel deals only, scan deals go to Facebook]")
             return "skipped_insufficient_items"
         wk["items"] = [{"asin": i["asin"], "name": i["name"], "category": i["category"]}
                        for i in items]
