@@ -11621,12 +11621,13 @@
    },
    "B0F1XQ6YGD": {
     "t": 1796806704.0073195,
-    "done": false,
+    "done": true,
     "az_price": 2551.0,
     "az_amazon": true,
     "requeue": 1,
-    "tries": 2,
-    "next_check": 1796849953.6521595
+    "tries": 3,
+    "next_check": 1796871805.4112601,
+    "gave_up": true
    },
    "B0CKXT23J2": {
     "t": 1796722810.7809083,
