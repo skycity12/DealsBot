@@ -8,6 +8,7 @@ import re
 import sys
 import time
 import traceback
+from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -394,6 +395,12 @@ def product_card(html, asin):
 
 LEAD_FALLBACK = {}   # asin -> seller info, for leads priced from the AzDealsEG post itself
 BUNDLES = {}         # "A+B+C" (sorted) -> bundle card info, for posts naming several ASINs
+BUNDLE_MAX_ITEMS = 5     # owner, Dec 9 2026: a multi-product post carries at most five
+BUNDLE_FAMILY_WORDS = 3  # every title sharing a prefix this long = one product, not a bundle
+BUNDLE_FAMILY_SHARE = 0.4  # one product line covering this much of the list = variants
+# a short label must never end on one of these: it reads as a cut sentence
+DANGLING_WORDS = {"من", "مع", "في", "على", "برائحة", "بنكهة", "بلون", "بال", "ال",
+                  "و", "أو", "حجم", "لون", "عدد", "سعة", "قدرة", "نوع"}
 LEAD_SOURCE_TEXT = {}  # asin -> the source post's own words, to know what offer it claims
 LEAD_OFFER_LINES = {}  # asin -> caption line for an offer the Amazon page itself confirmed
 
@@ -458,10 +465,18 @@ def bundle_short_name(title, common_words):
         if sep in rest:
             rest = rest.split(sep)[0]
     rest = rest.strip(" –|:,")
-    if len(rest) > 26:                      # cut at a word boundary, never mid-token
-        cut = rest[:26].rsplit(" ", 1)[0].strip()
-        rest = cut or rest[:26].rstrip()
-    return rest or title[:26]
+    if len(rest) > 40:                      # cut at a word boundary, never mid-token
+        cut = rest[:40].rsplit(" ", 1)[0].strip()
+        rest = cut or rest[:40].rstrip()
+    words = rest.split()
+    # "سائل تنظيف الأطباق برائحة" reads as a cut sentence: drop the trailing
+    # connector so the label ends on the thing itself (owner, Dec 9 2026)
+    while len(words) > 2 and words[-1].strip(":،").lower() in DANGLING_WORDS:
+        words.pop()
+    rest = " ".join(words)
+    if not rest:                            # nothing usable: the first words of the title
+        rest = " ".join(title.split()[:4])
+    return rest
 
 
 def tidy_short_names(items):
@@ -480,6 +495,25 @@ def tidy_short_names(items):
             for it, t in zip(items, trimmed):
                 it["short"] = t
                 it["cap_name"] = f"{t} {word}"
+
+
+def _same_product_family(items):
+    """True when the list is one product in other sizes, scents or variants.
+
+    A real bundle mixes different products. Either signal is enough: every title
+    shares a prefix of BUNDLE_FAMILY_WORDS words, or one product line (the first
+    three words of the title) covers BUNDLE_FAMILY_SHARE of the list. Such a list
+    is never posted as a bundle (owner, Dec 9 2026)."""
+    if len(items) < 3:
+        return False
+    titles = [it["title"] for it in items if it.get("title")]
+    if len(titles) < 3:
+        return False
+    if len(_common_prefix_words(titles)) >= BUNDLE_FAMILY_WORDS:
+        return True
+    roots = Counter(" ".join(t.split()[:3]).lower() for t in titles)
+    root, n = roots.most_common(1)[0]
+    return n >= 3 and n >= BUNDLE_FAMILY_SHARE * len(titles)
 
 
 def build_bundle(key, s):
@@ -530,20 +564,34 @@ def build_bundle(key, s):
         print(f"[bundle] only {it['asin']} usable -> posting it as a normal single product")
         return (it["asin"], it["title"], it["price"], it["list_price"], it["image"]), used
     items.sort(key=lambda it: it["price"])
+    if _same_product_family(items):
+        # one product in fifteen sizes and scents is a variant list, not a bundle:
+        # post the cheapest one on its own, with its own page price
+        it = items[0]
+        BUNDLES.pop(key, None)
+        print(f"[bundle] {key}: {len(items)} variants of one product -> posting "
+              f"{it['asin']} as a normal single product")
+        return (it["asin"], it["title"], it["price"], it["list_price"], it["image"]), used
+    if len(items) > BUNDLE_MAX_ITEMS:
+        dropped = len(items) - BUNDLE_MAX_ITEMS
+        items = items[:BUNDLE_MAX_ITEMS]     # already sorted: keeps the cheapest
+        print(f"[bundle] {key}: {dropped} more products than the cap, dropped "
+              f"(at most {BUNDLE_MAX_ITEMS} per bundle)")
     head = items[0]
     common = _common_prefix_words([it["title"] for it in items])
     for it in items:
         it["short"] = bundle_short_name(it["title"], common)
     tidy_short_names(items)
-    save = max((it["list_price"] - it["price"] for it in items
-                if it["list_price"] and it["list_price"] > it["price"]), default=0)
+    # the saving belongs to the set that is being sold, not to the best single item
+    save = sum((it["list_price"] - it["price"] for it in items
+                if it["list_price"] and it["list_price"] > it["price"]))
     bkey = "+".join(sorted(it["asin"] for it in items))
     name = " ".join(common)
     BUNDLES[bkey] = {"items": items, "seller": head["seller"], "save": save,
                      "source_key": key,     # the ASIN set the source post named
                      "title": f"باندل {len(items)} أنواع" + (f" — {name}" if name else "")}
     print(f"[bundle] {bkey}: {len(items)} variants, from {head['price']:g} EGP, "
-          f"save up to {save:g} | " + " / ".join(f"{it['short']} {it['price']:g}" for it in items))
+          f"save {save:g} | " + " / ".join(f"{it['short']} {it['price']:g}" for it in items))
     return (bkey, BUNDLES[bkey]["title"], head["price"], head["list_price"], head["image"]), used
 
 
@@ -914,7 +962,7 @@ def build_caption(title, price, list_price, discount, s, tags, seller=None, cate
         head = "🎁 <b>عرض باقة</b>"
         price_lines = [f"✅ يبدأ من: <b>{price:,.0f} جنيه</b>"]
         if bundle.get("save"):
-            price_lines.append(f"📉 وفّر لحد <b>{bundle['save']:,.0f} جنيه</b>")
+            price_lines.append(f"📉 توفير الباقة: <b>{bundle['save']:,.0f} جنيه</b>")
         variant_lines = [""]
         for it in bundle["items"]:
             line = (f"• {html_escape(it.get('cap_name') or it['short'], quote=False)}: "
@@ -1175,7 +1223,7 @@ def make_bundle_card(bundle, headline_price, handle, s):
 
     d.text((60, 664), "FROM", font=_font(34), fill=SOFT, anchor="la")
     if bundle.get("save"):
-        save_txt = f"SAVE UP TO {bundle['save']:,.0f} EGP"
+        save_txt = f"SAVE {bundle['save']:,.0f} EGP"
         f = _font(38)
         sb = d.textbbox((0, 0), save_txt, font=f, anchor="la")
         w, h = sb[2] - sb[0], sb[3] - sb[1]
