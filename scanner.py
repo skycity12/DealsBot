@@ -1525,14 +1525,25 @@ def main():
         tg_list = tg_list[: s["telegram_per_run"]]
         print(f"[split] mirror mode: {len(tg_list)} deals -> Telegram, and up to "
               f"{s['fb_per_run']} of the same ones (best discount first) -> Facebook")
-        try:
-            publish_telegram(tg_list, ctx)
-        except Exception:
-            print("[telegram] ERROR (facebook unaffected):\n" + traceback.format_exc())
-        try:    # Facebook gets up to fb_per_run of what Telegram really published in this run
-            publish_facebook(list(ctx["tg_published"])[: s["fb_per_run"]], ctx)
-        except Exception:
-            print("[facebook] ERROR (telegram unaffected):\n" + traceback.format_exc())
+        if leads_only:
+            # lead-channel run: Telegram only (Facebook is dry-run in the leads workflow)
+            try:
+                publish_telegram(tg_list, ctx)
+            except Exception:
+                print("[telegram] ERROR (facebook unaffected):\n" + traceback.format_exc())
+            try:    # Facebook gets up to fb_per_run of what Telegram really published in this run
+                publish_facebook(list(ctx["tg_published"])[: s["fb_per_run"]], ctx)
+            except Exception:
+                print("[facebook] ERROR (telegram unaffected):\n" + traceback.format_exc())
+        else:
+            # owner's rule, Dec 9 2026: the bot's own Amazon.eg scan goes to the Facebook
+            # page only. The Telegram channel carries lead-channel posts only.
+            print("[split] Amazon scan run: Telegram skipped (channel = lead channels only), "
+                  "candidates go to Facebook")
+            try:    # the cadence gate and the daily cap inside publish_facebook pick what is posted
+                publish_facebook(tg_list, ctx)
+            except Exception:
+                print("[facebook] ERROR:\n" + traceback.format_exc())
     else:
         tg_list, fb_list = splitter.split_deals(
             pending, s["telegram_per_run"], s["fb_per_run"]
