@@ -45,12 +45,26 @@ CAPTION = """🎁 <b>عرض باقة</b>
 📢 اشترك في «صيّاد العروض» عشان توصلك أقوى العروض أول بأول"""
 
 
+SUMMARY = os.environ.get("GITHUB_STEP_SUMMARY")
+
+
+def say(line):
+    """Print and also put the line in the run summary, which needs no log viewer."""
+    print(line)
+    if SUMMARY:
+        try:
+            with open(SUMMARY, "a", encoding="utf-8") as f:
+                f.write(line + "\n")
+        except OSError:
+            pass
+
+
 def main():
     html = scanner.fetch_page(f"{scanner.DOMAIN}/dp/{ASIN}?th=1&psc=1")
     price = scanner.page_price(html)
-    print(f"[fix] {ASIN} live price: {price}")
+    say(f"live price for {ASIN}: {price} (caption wants {EXPECT_PRICE})")
     if not price or round(price) != EXPECT_PRICE:
-        print(f"[fix] ABORT: price is {price}, caption says {EXPECT_PRICE}. Nothing changed.")
+        say(f"ABORT: price is {price}, caption says {EXPECT_PRICE}. Nothing changed.")
         sys.exit(1)
 
     r = requests.post(
@@ -58,10 +72,17 @@ def main():
         json={"chat_id": CHAT, "message_id": MSG, "caption": CAPTION, "parse_mode": "HTML"},
         timeout=60,
     )
-    print("editMessageCaption:", r.status_code, r.text[:400])
+    say(f"editMessageCaption: {r.status_code} {r.text[:300]}")
     if not r.ok:
         sys.exit(1)
 
 
 if __name__ == "__main__":
-    main()
+    import traceback
+    try:
+        main()
+    except SystemExit:
+        raise
+    except Exception:
+        say("EXCEPTION:\n" + traceback.format_exc())
+        raise
