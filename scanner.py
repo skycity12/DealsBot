@@ -706,6 +706,11 @@ def affiliate_on(s):
 
 
 def product_link(asin, s):
+    if "+" in asin:      # bundle: the amazon.eg page that lists exactly these ASINs
+        key = "|".join(sorted(asin.split("+")))
+        link = f"{DOMAIN}/s?k={key}"
+        tag = s.get("affiliate_tag")
+        return f"{link}&tag={tag}" if affiliate_on(s) else link
     link = f"{DOMAIN}/dp/{asin}"
     tag = s.get("affiliate_tag")   # the tag itself is never changed or removed from config
     return f"{link}?tag={tag}" if affiliate_on(s) else link
@@ -1760,7 +1765,9 @@ def main():
                 cat = cats.classify(title, categories)
                 if info is not None and asin not in LEAD_FALLBACK:   # passed the seller/shipping checks
                     weekly.mark_verified(cand, info, title_cache.get(asin), cat["name"])
-                fp = fingerprint(title, price)
+                # a bundle is identified by its ASIN set: two different bundles of
+                # the same brand at the same headline price are two posts, not one
+                fp = asin if asin in BUNDLES else fingerprint(title, price)
                 if fp in seen["fps"] and is_recent(seen["fps"][fp], s["repost_after_days"]):
                     print(f"[dup] {asin}: same product/variant already posted -> skipped")
                     continue
