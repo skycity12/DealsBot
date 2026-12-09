@@ -540,6 +540,7 @@ def build_bundle(key, s):
     bkey = "+".join(sorted(it["asin"] for it in items))
     name = " ".join(common)
     BUNDLES[bkey] = {"items": items, "seller": head["seller"], "save": save,
+                     "source_key": key,     # the ASIN set the source post named
                      "title": f"باندل {len(items)} أنواع" + (f" — {name}" if name else "")}
     print(f"[bundle] {bkey}: {len(items)} variants, from {head['price']:g} EGP, "
           f"save up to {save:g} | " + " / ".join(f"{it['short']} {it['price']:g}" for it in items))
@@ -1399,7 +1400,11 @@ def already_posted(asin, price, seen, posted, s):
 def publish_telegram(deals, ctx):
     s, tz, seen = ctx["s"], ctx["tz"], ctx["seen"]
     failures = 0
+    posted_bundle_items = set()   # ASINs inside a bundle that already went out in this run
     for d in deals:
+        if d["asin"] in posted_bundle_items:
+            print(f"[skip] {d['asin']}: already inside the bundle posted a moment ago")
+            continue
         if failures >= 3:
             print("[telegram] stopping after 3 failures")
             break
@@ -1441,9 +1446,18 @@ def publish_telegram(deals, ctx):
         d["cand"]["deferred"] = False   # posted: no longer waiting on anything
         now = time.time()
         seen["asins"][d["asin"]] = {"price": d["price"], "t": now}
-        for it in (BUNDLES.get(d["asin"]) or {}).get("items", []):
+        bundle = BUNDLES.get(d["asin"]) or {}
+        # The queue record is keyed by the ASIN set the source post named, which is
+        # wider than the set that survived the per-item checks. Without this the
+        # record still looks unposted, the re-queue rule rebuilds it next run, and a
+        # fuller bundle goes out a second time (posts 2014/2015 and 2020/2023).
+        src_key = bundle.get("source_key")
+        if src_key and src_key != d["asin"]:
+            seen["asins"][src_key] = {"price": d["price"], "t": now}
+        for it in bundle.get("items", []):
             # the bundle carried this variant: a single post of the same ASIN
-            # inside the 24 h window must not go out again
+            # inside the 24 h window must not go out again, in this run or later
+            posted_bundle_items.add(it["asin"])
             prev_it = seen["asins"].get(it["asin"])
             if not prev_it or prev_it["t"] < now:
                 seen["asins"][it["asin"]] = {"price": it["price"], "t": now}
