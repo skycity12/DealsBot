@@ -10136,7 +10136,8 @@
    "Mego_Reviews/34102": 1796831174.6869566,
    "AmazonEgyptOffers/23660": 1796831174.6869566,
    "Mego_Reviews/34103": 1796831235.3393867,
-   "AmazonEgyptOffers/23661": 1796831298.9988732
+   "AmazonEgyptOffers/23661": 1796831298.9988732,
+   "AmazonEgyptOffers/23662": 1796831419.193897
   },
   "asins": {
    "B0D4WYZ8VG": {
@@ -13016,13 +13017,18 @@
     "tries": 0
    },
    "B0BN8Y78N8+B0D4ZG4G8F+B0FNQ5MM3B+B0FVXQX7LZ": {
-    "t": 1796831235.3393867,
-    "done": true,
-    "tries": 1
+    "t": 1796831419.193897,
+    "done": false,
+    "tries": 1,
+    "requeue": 1
    },
    "B0FVXQX7LZ": {
     "t": 1796831298.9988732,
     "done": true
+   },
+   "B0BN8Y78N8": {
+    "t": 1796831419.193897,
+    "done": false
    }
   }
  }
