@@ -431,8 +431,8 @@ class TestBundleShape(unittest.TestCase):
                   "خلاط بليند فورس من مولينكس"]
         self.assertFalse(self.scanner._same_product_family([{"title": t} for t in titles]))
 
-    def test_bundle_cap_is_five(self):
-        self.assertEqual(self.scanner.BUNDLE_MAX_ITEMS, 5)
+    def test_bundle_cap_is_four(self):
+        self.assertEqual(self.scanner.BUNDLE_MAX_ITEMS, 4)
 
     def test_label_never_ends_on_a_connector(self):
         name = self.scanner.bundle_short_name(
