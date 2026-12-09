@@ -2742,7 +2742,8 @@
    "origin": "scan",
    "seller": null,
    "shipped_by_amazon": true,
-   "verified": true
+   "verified": true,
+   "verified_at": null
   },
   "B08JS9PJD7": {
    "amazon_sold": false,
@@ -13595,6 +13596,23 @@
    "verified": true,
    "verified_at": "2026-12-06T14:01:16+00:00"
   },
+  "B0F54FCJC8": {
+   "amazon_sold": true,
+   "asin": "B0F54FCJC8",
+   "category": "متنوع",
+   "days": [
+    "2026-12-09"
+   ],
+   "deferred": false,
+   "first_seen": "2026-12-09T14:21:30+00:00",
+   "last_seen": "2026-12-09T14:21:30+00:00",
+   "name": "مسحوق تنظيف 2000 لافندر من باهي",
+   "origin": "scan",
+   "seller": null,
+   "shipped_by_amazon": true,
+   "verified": true,
+   "verified_at": "2026-12-09T14:21:35+00:00"
+  },
   "B0F552QQTW": {
    "amazon_sold": true,
    "asin": "B0F552QQTW",
@@ -18339,7 +18357,7 @@
   }
  },
  "daily": {
-  "count": 92,
+  "count": 93,
   "date": "2026-12-09",
   "fb_count": 0
  },
