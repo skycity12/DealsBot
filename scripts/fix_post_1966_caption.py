@@ -26,6 +26,15 @@ MSG = 1966
 ASIN = "B08WJL5379"
 EXPECT_PRICE = 92          # rounded, as the caption prints it
 
+# one URL button per product with our tag, plus the channel share button: the same
+# set the pipeline builds for a bundle post
+TAG = "offershunte0f-21"
+PRODUCTS = [
+    ("🛒 أرز بسمتي فاخر من نهرين - 500 جم · 67 جنيه", "B08WJJK24H"),
+    ("🛒 امتنان أرز بنى 750 جم كيس · 92 جنيه", "B08WJL5379"),
+    ("🛒 أرز بسمتى ذهبى 1 ك · 93 جنيه", "B0B5RVQM6G"),
+]
+
 CAPTION = """🎁 <b>عرض باقة</b>
 
 🛍 <b>باندل 3 أنواع</b>
@@ -81,6 +90,24 @@ def main():
     )
     say(f"editMessageCaption: {r.status_code} {r.text[:300]}")
     if not r.ok:
+        sys.exit(1)
+
+    # editMessageCaption drops the inline keyboard, so put the buttons back in the
+    # same run: three products with our tag, then the share button.
+    import urllib.parse
+
+    share = ("https://t.me/share/url?url=https://t.me/Offerhunter2026&text="
+             + urllib.parse.quote("أقوى عروض أمازون مصر 🔥"))
+    rows = [[{"text": label, "url": f"https://www.amazon.eg/dp/{asin}?tag={TAG}"}]
+            for label, asin in PRODUCTS]
+    rows.append([{"text": "📤 شارك القناة مع صحابك", "url": share}])
+    r2 = requests.post(
+        f"https://api.telegram.org/bot{TOKEN}/editMessageReplyMarkup",
+        json={"chat_id": CHAT, "message_id": MSG, "reply_markup": {"inline_keyboard": rows}},
+        timeout=60,
+    )
+    say(f"editMessageReplyMarkup: {r2.status_code} {r2.text[:300]}")
+    if not r2.ok:
         sys.exit(1)
 
 
