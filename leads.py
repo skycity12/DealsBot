@@ -71,7 +71,7 @@ def resolve_asin_set(url, get=None, trace=None):
 
 
 def parse_channel(html, limit=30):
-    """-> [(post_id, [urls])] for the newest `limit` posts of a t.me/s/<channel> page."""
+    """-> [(post_id, [urls], post_text)] for the newest `limit` posts of a t.me/s/<channel> page."""
     soup = BeautifulSoup(html, "html.parser")
     posts = []
     for msg in soup.select(".tgme_widget_message"):
@@ -94,7 +94,7 @@ def parse_channel(html, limit=30):
         for u in URL_RE.findall(body.get_text(" ")):
             add(u.rstrip(".,)"))
         if urls:
-            posts.append((pid, urls))
+            posts.append((pid, urls, body.get_text(" ", strip=True)))
     return posts[-limit:]
 
 
