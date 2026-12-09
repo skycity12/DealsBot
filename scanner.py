@@ -280,12 +280,29 @@ def cached_fulfillment(cand, s):
     }
 
 
-UNAVAILABLE_MARKERS = ("Currently unavailable", "غير متوفر حالياً", 'id="outOfStock"')
+UNAVAILABLE_TEXT = ("Currently unavailable", "غير متوفر حالياً")
+UNAVAILABLE_BLOCKS = ("#availability", "#availability_feature_div",
+                      "#availabilityInsideBuyBox_feature_div", "#buybox", "#desktop_buybox")
 
 
 def page_unavailable(html):
-    """True only when the product page says the item cannot be bought right now."""
-    return any(m in (html or "") for m in UNAVAILABLE_MARKERS)
+    """True only when the buybox says the item cannot be bought right now.
+
+    Scoped to the availability / buybox blocks on purpose. The old check matched
+    the phrases anywhere in the page, so a customer review saying
+    "غير متوفر حالياً" marked a buyable product unavailable and dropped it for
+    good. A page without an availability block now answers False: unknown is not
+    a reason to drop, the price/card check decides that.
+    """
+    soup = BeautifulSoup(html or "", "html.parser")
+    if soup.select_one("#outOfStock"):
+        return True
+    for sel in UNAVAILABLE_BLOCKS:
+        for block in soup.select(sel):
+            text = block.get_text(" ", strip=True)
+            if any(m in text for m in UNAVAILABLE_TEXT):
+                return True
+    return False
 
 
 def page_price(html):
@@ -456,8 +473,20 @@ def build_lead_cards(s, seen, ctx, prod_cache):
     book["asins"] = {k: v for k, v in book["asins"].items() if v["t"] > cut}
     cards, fetched = [], 0
     for asin, rec in list(book["asins"].items()):
+        # done only means "a card was built once". The main loop can still drop it
+        # (per-run cap, duplicate, daily cap), so an item that never reached the
+        # channel is re-queued a couple of times instead of being lost for good.
+        if (rec.get("done") and not rec.get("gave_up") and asin not in seen["asins"]
+                and rec.get("requeue", 0) < 2 and now - rec.get("t", 0) < 24 * 3600):
+            rec["done"] = False
+            rec["requeue"] = rec.get("requeue", 0) + 1
+            rec["tries"] = 0
+            rec["t"] = now
         if rec.get("done"):
             continue
+        nc = rec.get("next_check")
+        if nc and now < nc:
+            continue      # a page that said unavailable is re-checked later, not every run
         if fetched >= s["lead_max_checks"]:
             break
         fetched += 1
@@ -475,7 +504,19 @@ def build_lead_cards(s, seen, ctx, prod_cache):
             continue
         rec["done"] = True
         if page_unavailable(html):
-            print(f"[leads] {asin}: product page says unavailable -> skipped")
+            # Not a write-off: the offer can come back (or the page can be wrong).
+            # Re-check after a cooldown, give up only after a few spaced checks.
+            rec["done"] = False
+            rec["tries"] = rec.get("tries", 0) + 1
+            cooldown = s.get("lead_unavailable_cooldown_hours", 6)
+            rec["next_check"] = now + cooldown * 3600
+            if rec["tries"] >= s.get("lead_unavailable_tries", 3):
+                rec["done"] = True
+                rec["gave_up"] = True
+                print(f"[leads] {asin}: unavailable on {rec['tries']} checks -> given up")
+            else:
+                print(f"[leads] {asin}: product page says unavailable -> "
+                      f"re-check in {cooldown}h (check {rec['tries']})")
             continue
         card = product_card(html, asin)
         if not card and s.get("lead_price_fallback", True):
