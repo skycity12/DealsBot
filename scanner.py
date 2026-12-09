@@ -30,6 +30,7 @@ from PIL import Image, ImageDraw, ImageFont
 import amazon_verify
 import botstate
 import categories as cats
+import offers
 import facebook_formatter as fbf
 import facebook_publisher as fbp
 try:
@@ -393,6 +394,8 @@ def product_card(html, asin):
 
 LEAD_FALLBACK = {}   # asin -> seller info, for leads priced from the AzDealsEG post itself
 BUNDLES = {}         # "A+B+C" (sorted) -> bundle card info, for posts naming several ASINs
+LEAD_SOURCE_TEXT = {}  # asin -> the source post's own words, to know what offer it claims
+LEAD_OFFER_LINES = {}  # asin -> caption line for an offer the Amazon page itself confirmed
 
 _AR_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩٫٬،", "0123456789.,,")
 
@@ -543,6 +546,30 @@ def build_bundle(key, s):
     return (bkey, BUNDLES[bkey]["title"], head["price"], head["list_price"], head["image"]), used
 
 
+def _note_offer(asin, html, price, s):
+    """Look for the offer the source post claimed in the page's own promotion block.
+
+    A caption line is written only when the page confirms it; the source's price
+    is never printed, because the source is evidence of what the offer is, not of
+    what it costs. Nothing found on the page means the post keeps the plain price.
+
+    With settings.offer_reading off this only logs what it saw: the reading is
+    built and checked, but no caption changes until the switch is turned on.
+    """
+    src = LEAD_SOURCE_TEXT.get(asin)
+    page = offers.page_offer(html)
+    if page:
+        print(f"[offer] {asin}: page shows {page['kind']} {page['percent']:g}%"
+              f"{' x' + str(page['pieces']) if page.get('pieces') else ''} | {page['quote'][:70]}")
+    elif src:
+        print(f"[offer] {asin}: source claims {src['kind']}"
+              f"{' ' + str(src['claim']) if src.get('claim') else ''}, page shows nothing -> not stated")
+    line = offers.caption_line(page, price, src)
+    if line:
+        LEAD_OFFER_LINES[asin] = line
+        print(f"[offer] {asin}: caption line ready ({'on' if s.get('offer_reading') else 'off, log only'})")
+
+
 def build_lead_cards(s, seen, ctx, prod_cache):
     """Resolve new posts of the lead channels to ASINs, fetch each product page once
     (reused by the seller check) and return cards for the normal pipeline."""
@@ -572,9 +599,14 @@ def build_lead_cards(s, seen, ctx, prod_cache):
         except requests.RequestException as e:
             print(f"[leads] {ch}: {e}")
             continue
-        new = [(pid, urls) for pid, urls in posts if pid not in book["posts"]]
+        new = []
+        for item in posts:          # (pid, urls, text); tolerant of the older 2-tuple form
+            pid, urls = item[0], item[1]
+            text = item[2] if len(item) > 2 else ""
+            if pid not in book["posts"]:
+                new.append((pid, urls, text))
         print(f"[leads] {ch}: {len(posts)} posts read, {len(new)} new")
-        for pid, urls in new:
+        for pid, urls, text in new:
             found = []
             for u in urls[:4]:
                 trace = []
@@ -589,6 +621,8 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                 found = ["+".join(sorted(found))]
             book["posts"][pid] = now
             for a in found:
+                if text:
+                    LEAD_SOURCE_TEXT[a] = text
                 rec = book["asins"].get(a)
                 if rec is not None and pid in post_info:
                     rec["az_price"], rec["az_amazon"] = post_info[pid]
@@ -702,6 +736,7 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                     "evidence": "AzDealsEG post: seller Amazon.eg, price from the post (page shows none)",
                 }
                 cards.append(card)
+                _note_offer(asin, html, card[2], s)
                 print(f"[leads] {asin}: Amazon page has no price after {rec['tries']} tries -> "
                       f"using the AzDealsEG post price {card[2]:g} | {title_only[:60]}")
                 continue
@@ -718,6 +753,7 @@ def build_lead_cards(s, seen, ctx, prod_cache):
             continue
         prod_cache[asin] = html
         cards.append(card)
+        _note_offer(asin, html, card[2], s)
         print(f"[leads] {asin}: {card[2]:g} (list {card[3]}) | {card[1][:60]}")
     return cards
 
@@ -869,7 +905,8 @@ def fit_title(title, limit=TITLE_MAX):
 
 
 def build_caption(title, price, list_price, discount, s, tags, seller=None, category=None,
-                  buy_link=None, promo=None, channel_link=None, cheap=False, bundle=None):
+                  buy_link=None, promo=None, channel_link=None, cheap=False, bundle=None,
+                  offer_line=None):
     t = html_escape(fit_title(title), quote=False)
     variant_lines = []
     if bundle:                    # several products behind one link: one line each
@@ -907,6 +944,7 @@ def build_caption(title, price, list_price, discount, s, tags, seller=None, cate
         f"🛍 <b>{t}</b>",
         "",
         *price_lines,
+        *([offer_line] if offer_line else []),
         *variant_lines,
         *promo_lines,
         *(bundle_seller_lines(seller) if bundle
@@ -1379,6 +1417,7 @@ def publish_telegram(deals, ctx):
             d["title"], d["price"], d["list_price"], d["discount"], d["s_deal"],
             tags_for(d["source"], s), d["info"], d["cat"], promo=d.get("promo"),
             cheap=d.get("cheap_only", False), bundle=BUNDLES.get(d["asin"]),
+            offer_line=LEAD_OFFER_LINES.get(d["asin"]) if s.get("offer_reading") else None,
         )
         # dry-run: no image download/upload at all. Everything else gets the same
         # branded card, including lead items with no discount (the card shows a
@@ -1579,6 +1618,7 @@ def main():
         "lead_posts_per_run": 20,          # newest posts read per channel per run
         "lead_min_discount": 1,            # minimum discount for deals that come from lead channels (the 30% min_discount applies to Amazon scanning only)
         "lead_max_checks": 8,              # product pages opened for leads per run
+        "offer_reading": False,            # read the offer a post states and confirm it on the page
         "split_mode": "split",             # split = deals divided between platforms; mirror = Facebook repeats Telegram's posts (up to fb_per_run per run)
         "promo_deals": "log",              # off | log (detect + log only) | on (publish them)
         "promo_min_effective_discount": 25,  # buy1get1=50, buy2get1=33, buy1+50%off 2nd=25
