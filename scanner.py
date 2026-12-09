@@ -606,8 +606,13 @@ def build_lead_cards(s, seen, ctx, prod_cache):
     cut = now - 3 * 86400
     book["posts"] = {k: v for k, v in book["posts"].items() if v > cut}
     book["asins"] = {k: v for k, v in book["asins"].items() if v["t"] > cut}
+    # Newest first (owner, Dec 9 2026): a post that arrives now must never sit
+    # behind older queued items. Walk the queue by the time each ASIN was queued,
+    # newest first (equal times keep insertion order). The per-run check cap is
+    # unchanged; the newest posts are simply the ones that get it.
     cards, fetched = [], 0
-    for asin, rec in list(book["asins"].items()):
+    queue = sorted(book["asins"].items(), key=lambda kv: kv[1].get("t", 0), reverse=True)
+    for asin, rec in queue:
         # done only means "a card was built once". The main loop can still drop it
         # (per-run cap, duplicate, daily cap), so an item that never reached the
         # channel is re-queued a couple of times instead of being lost for good.
