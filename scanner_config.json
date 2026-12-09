@@ -1,6 +1,7 @@
 {
   "settings": {
     "min_discount": 30,
+    "repost_after_days": 1,
     "suspicious_discount": 70,
     "min_list_price": 0,
     "pages_per_source": 2,
@@ -24,7 +25,7 @@
     "dry_run": false,
     "weekly_live": false,
     "timezone": "Africa/Cairo",
-    "max_alerts_per_day": 200,
+    "max_alerts_per_day": 400,
     "quiet_hours": {
       "start": "02:00",
       "end": "07:00"
