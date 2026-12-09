@@ -786,6 +786,15 @@ def disclosure_text(s):
     return DEFAULT_DISCLOSURE
 
 
+def bundle_seller_lines(seller):
+    """Who sells and who ships, for a bundle post: the same two lines a normal post
+    shows, without the "(مش أمازون)" note and without the third-party price warning."""
+    if not seller or seller.get("amazon_sold") is True:
+        return ["🏪 البائع: أمازون ✅ · 📦 الشحن من أمازون"]
+    name = html_escape(seller.get("seller") or "بائع تاني", quote=False)
+    return [f"🏪 البائع: <b>{name}</b>", "📦 الشحن من أمازون"]
+
+
 def build_caption(title, price, list_price, discount, s, tags, seller=None, category=None,
                   buy_link=None, promo=None, channel_link=None, cheap=False, bundle=None):
     t = html_escape(title if len(title) <= 130 else title[:127].rstrip() + "...", quote=False)
@@ -827,7 +836,8 @@ def build_caption(title, price, list_price, discount, s, tags, seller=None, cate
         *price_lines,
         *variant_lines,
         *promo_lines,
-        *seller_lines(seller, list_price is not None),
+        *(bundle_seller_lines(seller) if bundle
+          else seller_lines(seller, list_price is not None)),
         *(["", f"🛒 اشتري الآن: {buy_link}"] if buy_link and not bundle else []),   # Facebook has no button
         "",
         tags,
