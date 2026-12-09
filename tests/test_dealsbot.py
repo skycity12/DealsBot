@@ -3,6 +3,7 @@ import copy
 import json
 import sys
 import tempfile
+import time
 import unittest
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -371,6 +372,45 @@ class TestCaption(unittest.TestCase):
         cat = cats.classify("Nike shoes", CATS)
         cap = scanner.build_caption("Nike shoes", 500, 1000, 50, CONFIG["settings"], "#x", None, cat)
         self.assertEqual(cap.strip().splitlines()[-1], "#جزم")
+
+
+class TestBundleOverlap(unittest.TestCase):
+    """A single and a bundle carrying the same ASIN never both go out close together."""
+
+    def setUp(self):
+        import scanner
+        self.scanner = scanner
+        self.saved = dict(scanner.BUNDLES)
+        scanner.BUNDLES.clear()
+        scanner.BUNDLES["B0AAAAAAAA+B0BBBBBBBB"] = {
+            "items": [{"asin": "B0AAAAAAAA", "price": 100},
+                      {"asin": "B0BBBBBBBB", "price": 200}],
+            "source_key": "B0AAAAAAAA+B0BBBBBBBB",
+        }
+
+    def tearDown(self):
+        self.scanner.BUNDLES.clear()
+        self.scanner.BUNDLES.update(self.saved)
+
+    def test_single_inside_a_queued_bundle_steps_aside(self):
+        deals = [{"asin": "B0AAAAAAAA"}, {"asin": "B0AAAAAAAA+B0BBBBBBBB"}]
+        self.assertEqual(self.scanner.bundle_members_in(deals),
+                         {"B0AAAAAAAA", "B0BBBBBBBB"})
+
+    def test_bundle_holds_while_an_item_is_fresh(self):
+        now = time.time()
+        bundle = self.scanner.BUNDLES["B0AAAAAAAA+B0BBBBBBBB"]
+        fresh = {"asins": {"B0BBBBBBBB": {"price": 200, "t": now - 60}}}
+        self.assertEqual(self.scanner.bundle_items_posted_recently(bundle, fresh),
+                         ["B0BBBBBBBB"])
+        old = {"asins": {"B0BBBBBBBB": {
+            "price": 200,
+            "t": now - (self.scanner.BUNDLE_OVERLAP_HOLD_HOURS + 1) * 3600}}}
+        self.assertEqual(self.scanner.bundle_items_posted_recently(bundle, old), [])
+
+    def test_bundle_with_no_recent_items_is_not_held(self):
+        bundle = self.scanner.BUNDLES["B0AAAAAAAA+B0BBBBBBBB"]
+        self.assertEqual(self.scanner.bundle_items_posted_recently(bundle, {"asins": {}}), [])
 
 
 if __name__ == "__main__":
