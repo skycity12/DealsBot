@@ -1199,8 +1199,10 @@ def make_bundle_card(bundle, headline_price, handle, s):
 
     d.rounded_rectangle([50, 174, 1030, 636], radius=40, fill="white")
     gap = 31 if n >= 3 else 32
-    tw = 286 if n >= 3 else 444
-    side = 244 if n >= 3 else 300
+    # the tiles share the 980 px card, so their width follows n: a five-item bundle
+    # must still fit inside the frame (owner's cap is five, Dec 9 2026)
+    tw = (980 - gap * (n - 1)) // n if n >= 3 else 444
+    side = min(tw - 24, 244) if n >= 3 else 300
     total = tw * n + gap * (n - 1)
     x0 = 50 + (980 - total) // 2
     for i, it in enumerate(items):
@@ -1214,12 +1216,18 @@ def make_bundle_card(bundle, headline_price, handle, s):
             img = img.crop(((w - sm) // 2, (h - sm) // 2,
                             (w + sm) // 2, (h + sm) // 2)).resize((side, side), Image.LANCZOS)
             bg.paste(img, (x + (tw - side) // 2, 216))
-        label, lf = _fit_label(d, it["short"].upper(), tw - 24, 23 if n >= 3 else 26)
+        small = n >= 4 and tw < 250
+        label, lf = _fit_label(d, it["short"].upper(), tw - 16,
+                               18 if small else (23 if n >= 3 else 26))
         d.text((x + tw // 2, 194 + (306 if n >= 3 else 346)),
                label, font=lf, fill="#5A7184", anchor="mm")
+        # the price must never run into the next tile: fit it to this tile's width
+        price_txt = f"{it['price']:,.0f} EGP"
+        psize = 34 if small else (44 if n >= 3 else 46)
+        while psize > 16 and d.textlength(price_txt, font=_font(psize)) > tw - 16:
+            psize -= 2
         d.text((x + tw // 2, 194 + (356 if n >= 3 else 392)),
-               f"{it['price']:,.0f} EGP", font=_font(44 if n >= 3 else 46),
-               fill=SEA_DEEP, anchor="mm")
+               price_txt, font=_font(psize), fill=SEA_DEEP, anchor="mm")
 
     d.text((60, 664), "FROM", font=_font(34), fill=SOFT, anchor="la")
     if bundle.get("save"):
