@@ -413,5 +413,32 @@ class TestBundleOverlap(unittest.TestCase):
         self.assertEqual(self.scanner.bundle_items_posted_recently(bundle, {"asins": {}}), [])
 
 
+class TestBundleShape(unittest.TestCase):
+    """A variant list is not a bundle, a bundle is capped, and labels never dangle."""
+
+    def setUp(self):
+        import scanner
+        self.scanner = scanner
+
+    def test_one_product_in_many_variants_is_not_a_bundle(self):
+        titles = ["سائل تنظيف لجميع الاغراض من فيبا برائحة الليمون، 500 جرام",
+                  "سائل تنظيف لجميع الاغراض من فيبا، 2 كجم ليمون",
+                  "سائل تنظيف لجميع الاغراض من فيبا، 4 كجم، تفاح اخضر"]
+        self.assertTrue(self.scanner._same_product_family([{"title": t} for t in titles]))
+
+    def test_mixed_products_are_a_bundle(self):
+        titles = ["مفرمة متعددة الاستخدامات", "خلاط بلينديو 450 وات",
+                  "خلاط بليند فورس من مولينكس"]
+        self.assertFalse(self.scanner._same_product_family([{"title": t} for t in titles]))
+
+    def test_bundle_cap_is_five(self):
+        self.assertEqual(self.scanner.BUNDLE_MAX_ITEMS, 5)
+
+    def test_label_never_ends_on_a_connector(self):
+        name = self.scanner.bundle_short_name(
+            "سائل تنظيف الأطباق برائحة: الليمون الأخضر 4 كجم", [])
+        self.assertNotIn(name.split()[-1], self.scanner.DANGLING_WORDS)
+
+
 if __name__ == "__main__":
     unittest.main()
