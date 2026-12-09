@@ -606,13 +606,8 @@ def build_lead_cards(s, seen, ctx, prod_cache):
     cut = now - 3 * 86400
     book["posts"] = {k: v for k, v in book["posts"].items() if v > cut}
     book["asins"] = {k: v for k, v in book["asins"].items() if v["t"] > cut}
-    # Newest first (owner, Dec 9 2026): a post that arrives now must never sit
-    # behind older queued items. Walk the queue by the time each ASIN was queued,
-    # newest first (equal times keep insertion order). The per-run check cap is
-    # unchanged; the newest posts are simply the ones that get it.
     cards, fetched = [], 0
-    queue = sorted(book["asins"].items(), key=lambda kv: kv[1].get("t", 0), reverse=True)
-    for asin, rec in queue:
+    for asin, rec in list(book["asins"].items()):
         # done only means "a card was built once". The main loop can still drop it
         # (per-run cap, duplicate, daily cap), so an item that never reached the
         # channel is re-queued a couple of times instead of being lost for good.
@@ -832,9 +827,50 @@ def bundle_seller_lines(seller):
     return [f"🏪 البائع: <b>{name}</b>", "📦 الشحن من أمازون"]
 
 
+TITLE_MAX = 130
+
+
+def _word_cut(text, room):
+    """The longest prefix of text that fits in room characters, ending on a word."""
+    if room <= 0:
+        return ""
+    cut = text[:room]
+    if " " in cut:
+        cut = cut[:cut.rfind(" ")]
+    return cut.rstrip(" /\u060c,-")
+
+
+def fit_title(title, limit=TITLE_MAX):
+    """The product name, shortened so it still reads like a sentence (owner, Dec 9 2026).
+
+    A name that does not fit is cut on a word boundary, never mid-word, and the
+    tail after the last " + " is kept whole: that tail is the second item of the
+    deal (a bag thrown in, the extra product of a bundle), so the head and the
+    spec run give way instead. The model sits at the front of an Amazon name and
+    survives because the cut comes off the end.
+    """
+    title = (title or "").strip()
+    if len(title) <= limit:
+        return title
+    tail = ""
+    i = title.rfind(" + ")
+    if i > 0:
+        tail = title[i:]
+        head = title[:i]
+    else:
+        head = title
+    room = limit - len(tail) - 4          # 4 = " ..."
+    if tail and room > 20:
+        cut = _word_cut(head, room)
+        if cut:
+            return f"{cut} ...{tail}"
+    cut = _word_cut(title, limit - 3)
+    return f"{cut}..." if cut else title[:limit]
+
+
 def build_caption(title, price, list_price, discount, s, tags, seller=None, category=None,
                   buy_link=None, promo=None, channel_link=None, cheap=False, bundle=None):
-    t = html_escape(title if len(title) <= 130 else title[:127].rstrip() + "...", quote=False)
+    t = html_escape(fit_title(title), quote=False)
     variant_lines = []
     if bundle:                    # several products behind one link: one line each
         head = "🎁 <b>عرض باقة</b>"
