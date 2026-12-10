@@ -32,6 +32,7 @@ import amazon_verify
 import botstate
 import categories as cats
 import offers
+import precheck
 import facebook_formatter as fbf
 import facebook_publisher as fbp
 try:
@@ -1302,7 +1303,11 @@ def _post(method, payload, files=None):
         resp = requests.post(url, json=payload, timeout=30)
     if not resp.ok:
         print(f"[!] Telegram {method} error:", resp.text[:300])
-    return resp.ok
+        return None
+    try:
+        return resp.json()
+    except ValueError:
+        return {}
 
 
 def bundle_buttons(key, s):
@@ -1318,6 +1323,9 @@ def bundle_buttons(key, s):
             name = name[:40].rstrip() + "…"
         out.append((f"🛒 {name} · {it['price']:,.0f} جنيه", product_link(it["asin"], s)))
     return out
+
+
+LAST_SENT = {}      # {"message_id": ...} of the last successful post, for the review log
 
 
 def send_deal(caption, image_url, card, link, handle, buttons=None):
@@ -1351,21 +1359,25 @@ def send_deal(caption, image_url, card, link, handle, buttons=None):
     for chat in targets:
         mode = "failed"
         base = {"chat_id": chat, "caption": caption, "parse_mode": "HTML"}
-        if card and _post(
-            "sendPhoto",
-            {**base, "reply_markup": json.dumps(markup)},
-            files={"photo": ("deal.jpg", card, "image/jpeg")},
-        ):
-            mode = "card"
-        elif image_url and _post(
-            "sendPhoto", {**base, "photo": image_url, "reply_markup": markup}
-        ):
-            mode = "url-photo"
-        elif _post(
-            "sendMessage",
-            {"chat_id": chat, "text": caption, "parse_mode": "HTML", "reply_markup": markup},
-        ):
-            mode = "text"
+        reply = None
+        if card:
+            reply = _post(
+                "sendPhoto",
+                {**base, "reply_markup": json.dumps(markup)},
+                files={"photo": ("deal.jpg", card, "image/jpeg")},
+            )
+            mode = "card" if reply else "failed"
+        if not reply and image_url:
+            reply = _post("sendPhoto", {**base, "photo": image_url, "reply_markup": markup})
+            mode = "url-photo" if reply else "failed"
+        if not reply:
+            reply = _post(
+                "sendMessage",
+                {"chat_id": chat, "text": caption, "parse_mode": "HTML", "reply_markup": markup},
+            )
+            mode = "text" if reply else "failed"
+        if reply and chat == CHANNEL_ID:
+            LAST_SENT["message_id"] = (reply.get("result") or {}).get("message_id")
         first_mode = first_mode or mode
         time.sleep(1.5)  # stay under Telegram's rate limits
     return first_mode
@@ -1461,6 +1473,31 @@ def alert_owner(text, live):
         print(f"[alert] (dry-run / no private chat) would tell the owner: {text}")
 
 
+REVIEW_LOG = BASE / "review_log.jsonl"
+
+
+def review_record(d, caption, s, facts):
+    """One line per published post: what went out, what the page said in the same
+    run, and any difference. main reads this to build the post's review package
+    (owner, Dec 10 2026)."""
+    src = LEAD_SOURCE_TEXT.get(d["asin"])
+    if isinstance(src, dict):
+        src = src.get("quote") or json.dumps(src, ensure_ascii=False)
+    rec = {
+        "t": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "id": LAST_SENT.get("message_id"),
+        "asin": d["asin"],
+        "title": d["title"],
+        "caption": caption,
+        "source": src,
+        "page": facts,
+        "diffs": ["مطابق"],
+    }
+    with REVIEW_LOG.open("a", encoding="utf-8") as f:
+        f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+    print(f"[review] {d['asin']}: record written (post {rec['id']})")
+
+
 def bump(ctx, key, n=1):
     """One counter per skip/outcome, printed as the end-of-run summary so a
     silent run explains itself in one line."""
@@ -1550,6 +1587,27 @@ def publish_telegram(deals, ctx):
             cheap=d.get("cheap_only", False), bundle=BUNDLES.get(d["asin"]),
             offer_line=LEAD_OFFER_LINES.get(d["asin"]) if s.get("offer_reading") else None,
         )
+        # Pre-publish check (owner, Dec 10 2026): every number and name the caption
+        # prints must be read from the product page in this same run. A value that
+        # cannot be read, or that differs from the page, stops the post here and is
+        # reported: nothing goes out on a guess.
+        if s.get("precheck", True):
+            try:
+                res = precheck.check(d, caption, s,
+                                     html=(ctx.get("prod_cache") or {}).get(d["asin"]))
+            except Exception as e:
+                res = {"ok": False, "problems": [f"التشيك نفسه وقع ({str(e)[:120]})"],
+                       "facts": None, "diffs": []}
+            if res["ok"]:
+                ctx.setdefault("precheck_facts", {})[d["asin"]] = res["facts"]
+            if not res["ok"]:
+                print(f"[block] {d['asin']}: " + " | ".join(res["problems"]))
+                bump(ctx, "blocked_precheck")
+                ctx.setdefault("blocked", []).append(
+                    {"asin": d["asin"], "title": d["title"], "problems": res["problems"]})
+                alert_owner("⛔️ بوست وقف قبل النشر (" + d["asin"] + ")\n"
+                            + "\n".join("• " + x for x in res["problems"][:6]), not DRY_RUN)
+                continue
         # dry-run: no image download/upload at all. Everything else gets the same
         # branded card, including lead items with no discount (the card shows a
         # DEAL badge instead of a percentage), so every post looks the same.
@@ -1589,6 +1647,11 @@ def publish_telegram(deals, ctx):
                 seen["asins"][it["asin"]] = {"price": it["price"], "t": now}
         seen["fps"][d["fp"]] = now
         save_seen(seen)     # remember immediately, even if the run dies later
+        if s.get("review_log", True):
+            try:
+                review_record(d, caption, s, ctx.get("precheck_facts", {}).get(d["asin"]))
+            except Exception as e:
+                print(f"[review] {d['asin']}: could not write the review record ({e})")
         ctx["tg_added"] += 1
         ctx["tg_published"].append(d)
         lo, hi = s["delay_between_posts"]
@@ -1759,6 +1822,8 @@ def main():
         "lead_min_discount": 1,            # minimum discount for deals that come from lead channels (the 30% min_discount applies to Amazon scanning only)
         "lead_max_checks": 8,              # product pages opened for leads per run
         "offer_reading": False,            # read the offer a post states and confirm it on the page
+        "precheck": True,                  # compare every printed fact with the page before posting
+        "review_log": True,                # keep a review record per published post
         "split_mode": "split",             # split = deals divided between platforms; mirror = Facebook repeats Telegram's posts (up to fb_per_run per run)
         "promo_deals": "log",              # off | log (detect + log only) | on (publish them)
         "promo_min_effective_discount": 25,  # buy1get1=50, buy2get1=33, buy1+50%off 2nd=25
@@ -1838,6 +1903,7 @@ def main():
         why = "quiet hours" if quiet_now else "daily caps reached"
         print(f"[idle] {why} on both platforms -> no Amazon requests this run")
     prod_cache = {}
+    ctx["prod_cache"] = prod_cache
     lead_cards = []
     if s.get("lead_channels") and not stop_all:
         try:
