@@ -12622,7 +12622,7 @@
    },
    "B0D1D8FBJR": {
     "t": 1796878815.5471294,
-    "done": false,
+    "done": true,
     "tries": 0,
     "az_price": 215.95,
     "az_amazon": true
@@ -12759,9 +12759,10 @@
    },
    "B0H3FYL1J6": {
     "t": 1796834774.706578,
-    "done": false,
-    "tries": 2,
-    "next_check": 1796878152.997585
+    "done": true,
+    "tries": 3,
+    "next_check": 1796900545.523537,
+    "gave_up": true
    },
    "B0GY4RNVYF": {
     "t": 1796835323.616221,
@@ -12937,8 +12938,10 @@
     "done": true
    },
    "B008XJBNO2+B0BQHD1CYG": {
-    "t": 1796878815.5471294,
-    "done": true
+    "t": 1796878945.523537,
+    "done": false,
+    "requeue": 1,
+    "tries": 1
    }
   }
  }
