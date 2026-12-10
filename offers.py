@@ -323,27 +323,26 @@ def page_offers(html):
 
 
 def _attach_codes(here):
-    """Give each code in one block to the offer whose own words sit nearest to it.
+    """Give every code in one block to the offer whose own words sit nearest to it.
 
     "وفر 40% على 2 سلعة ... رمز العرض 923F4BE9" is the 40% offer's code, not the
-    card coupon's that happens to share the same block. A code already given to an
-    offer is never printed twice (the same code often appears in two blocks).
+    card coupon's that happens to share the same block. Every code is kept: a page
+    can state several (owner, Dec 10 2026), and an offer can carry more than one.
     """
     if not here:
         return
     offers_here = [o for _, o in here]
-    taken = {o.get("code") for o in offers_here if o.get("code")}
     quote = offers_here[0].get("quote") or ""
-    codes = [(m.start(), m.group(1)) for m in _CODE_RE.finditer(quote)]
-    for pos, code in codes:
-        if code in taken:
-            continue
-        pos_in_low = _norm(quote).find(code.lower())
-        target = min(here, key=lambda h: abs(h[0] - (pos_in_low if pos_in_low >= 0 else pos)))[1]
-        if target.get("code"):
-            continue
-        target["code"] = code
-        taken.add(code)
+    low = _norm(quote)
+    for m in _CODE_RE.finditer(quote):
+        code = m.group(1)
+        pos = low.find(code.lower())
+        if pos < 0:
+            pos = m.start()
+        target = min(here, key=lambda h: abs(h[0] - pos))[1]
+        codes = target.setdefault("codes", [])
+        if code not in codes:
+            codes.append(code)
     return offers_here
 
 
@@ -414,13 +413,13 @@ def caption_line(page, price, source=None):
     # keep the page's own order
     ordered = ([o for o in found if o.get("pieces")]
                + [o for o in found if not o.get("pieces")])
-    lines, codes = [], set()
+    lines, seen_codes = [], set()
     for o in ordered:    # one line per distinct offer: the page often states the same
         ln = _line_for(o, price)   # coupon twice (a badge and the promo block), and a
         if ln and ln not in lines:  # caption that repeats a line reads like a glitch
             lines.append(ln)
-            code = o.get("code")
-            if code and code not in codes:      # the buyer needs it at checkout
-                codes.add(code)
-                lines.append(f"🎟️ كود العرض: {code}")
+            for code in o.get("codes") or []:   # every code, under its own offer
+                if code not in seen_codes:      # the buyer needs it at checkout
+                    seen_codes.add(code)
+                    lines.append(f"🎟️ كود العرض: {code}")
     return "\n".join(lines) if lines else None
