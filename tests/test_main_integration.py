@@ -88,32 +88,39 @@ class MainBase(unittest.TestCase):
 
 
 class TestMainDryRun(MainBase):
-    def test_split_20_no_overlap_and_nothing_real_changes(self):
+    def test_scan_run_posts_to_facebook_only_and_leaves_prod_state_alone(self):
+        # Owner, Dec 10 2026: Telegram carries the lead channels only, so an Amazon
+        # scan goes to Facebook, one post per run.
         st = self.run_main()
-        tg, fb = set(st["posted"]["telegram"]), set(st["posted"]["facebook"])
-        self.assertEqual((len(tg), len(fb)), (10, 10))
-        self.assertFalse(tg & fb)
+        self.assertEqual(len(st["posted"]["telegram"]), 0)
+        self.assertEqual(len(st["posted"]["facebook"]), 1)
+        self.assertEqual(self.out.count("[post][facebook]"), 1)
         self.assertEqual((self.dir / "seen.json").read_bytes(), self.seen_before)   # seen.json untouched
         self.assertFalse((self.dir / "bot_state.json").exists())                    # no production state
-        self.assertIn("links=plain (no tag)", self.out)
-        self.assertNotIn("tag=offershunte0f-21", self.out)
+        self.assertIn("links=affiliate-tagged", self.out)
+        self.assertIn("tag=offershunte0f-21", self.out)
 
     def test_second_run_does_not_repeat_posted_asins(self):
         self.run_main()
+        first = [l.split()[2] for l in self.out.splitlines() if l.startswith("[post][facebook]")]
         st = self.run_main()
-        self.assertIn("collected 4", self.out)                     # only the 4 never-posted ones
-        self.assertEqual(self.out.count("[defer]"), 4)             # daily caps (10+10) already used
-        self.assertEqual(len(st["posted"]["telegram"]) + len(st["posted"]["facebook"]), 20)  # no repeats
+        second = [l.split()[2] for l in self.out.splitlines() if l.startswith("[post][facebook]")]
+        self.assertTrue(first)
+        self.assertFalse(set(first) & set(second))     # nothing posted twice
+        self.assertEqual(len(st["posted"]["telegram"]) + len(st["posted"]["facebook"]), 1)
 
     def test_telegram_failure_does_not_stop_facebook(self):
-        self.run_main(tg_fail=True)
-        self.assertIn("[telegram] ERROR (other platform unaffected)", self.out)
-        self.assertEqual(self.out.count("[post][facebook]"), 10)
+        # Telegram is not even called for an Amazon scan any more (lead channels
+        # only), so a Telegram failure cannot reach the Facebook path at all.
+        st = self.run_main(tg_fail=True)
+        self.assertEqual(self.out.count("[post][facebook]"), 1)
+        self.assertEqual(len(st["posted"]["facebook"]), 1)
 
-    def test_facebook_failure_does_not_stop_telegram(self):
-        self.run_main(fb_fail=True)
-        self.assertIn("[facebook] ERROR (other platform unaffected)", self.out)
-        self.assertEqual(self.out.count("[post][telegram]"), 10)
+    def test_facebook_failure_does_not_take_the_run_down(self):
+        st = self.run_main(fb_fail=True)
+        self.assertIn("[facebook] ERROR", self.out)
+        self.assertIn("Scanned 24 items", self.out)     # the run finishes and reports
+        self.assertEqual(st["posted"]["facebook"], {})  # nothing remembered as posted
 
     def test_facebook_secrets_never_printed(self):
         self.run_main()
@@ -122,25 +129,31 @@ class TestMainDryRun(MainBase):
         self.assertNotIn("FB_APP_SECRET", self.out)
         self.assertNotIn("Bearer", self.out)
 
-    def test_quiet_hours_defer_everything(self):
+    def test_quiet_hours_post_nothing(self):
         st = self.run_main({"quiet_hours": {"start": "00:00", "end": "23:59"}})
-        self.assertEqual(self.out.count("[defer]"), 20)
+        self.assertEqual(self.out.count("[post][facebook]"), 0)
+        self.assertEqual(self.out.count("[post][telegram]"), 0)
         self.assertEqual(st["posted"]["telegram"], {})
         self.assertEqual(st["posted"]["facebook"], {})
-        self.assertTrue(all(st["candidates"][a]["deferred"] for a in list(st["candidates"])[:20]))
 
     def test_daily_caps_per_platform(self):
+        # one Facebook post per run is the per-run cap, whatever the daily number is
         st = self.run_main({"max_alerts_per_day": 3, "fb_max_per_day": 2})
-        self.assertEqual((len(st["posted"]["telegram"]), len(st["posted"]["facebook"])), (3, 2))
-        self.assertEqual(self.out.count("[defer]"), 15)
+        self.assertEqual((len(st["posted"]["telegram"]), len(st["posted"]["facebook"])), (0, 1))
+        self.assertIn("fb_skipped_cap=", self.out)
 
 
 class TestAffiliateOptIn(MainBase):
-    def test_growth_mode_off_uses_tag_and_adds_disclosure(self):
+    def test_growth_mode_off_uses_tag(self):
         self.run_main({"growth_mode": False})
         self.assertIn("tag=offershunte0f-21", self.out)
-        self.assertIn("بعض الروابط روابط تسويق بالعمولة", self.out)
         self.assertEqual((self.dir / "seen.json").read_bytes(), self.seen_before)
+
+    def test_the_disclosure_follows_the_configured_text(self):
+        # The live config sets "affiliate_disclosure": "" (owner's choice), so the
+        # line is absent; a configured text is printed exactly as written.
+        self.run_main({"affiliate_disclosure": "بعض الروابط روابط تسويق بالعمولة."})
+        self.assertIn("بعض الروابط روابط تسويق بالعمولة", self.out)
 
 
 class TestMixedModeKeepsProdStateClean(MainBase):
