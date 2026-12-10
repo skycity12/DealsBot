@@ -1,0 +1,41 @@
+# One-off: retry deleting post 2141 (the delete hit a connection reset).
+name: One-off delete duplicate 2141
+
+on:
+  push:
+    paths:
+      - .github/workflows/oneoff_del_2141.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  delete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Delete the duplicate message
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+        run: |
+          python - <<'PY'
+          import os, time, urllib.parse, urllib.request
+
+          tok = os.environ["TELEGRAM_BOT_TOKEN"]
+          chat = os.environ["TELEGRAM_CHANNEL_ID"]
+          for attempt in range(1, 5):
+              data = urllib.parse.urlencode({"chat_id": chat, "message_id": 2141}).encode()
+              url = "https://api.telegram.org/bot%s/deleteMessage" % tok
+              try:
+                  r = urllib.request.urlopen(urllib.request.Request(url, data=data), timeout=20)
+                  print("deleted 2141", r.status, "attempt", attempt)
+                  raise SystemExit(0)
+              except SystemExit:
+                  raise
+              except Exception as e:
+                  print("attempt", attempt, "failed:", e)
+                  time.sleep(3 * attempt)
+          raise SystemExit(1)
+          PY
