@@ -1042,8 +1042,6 @@ def build_caption(title, price, list_price, discount, s, tags, seller=None, cate
           else seller_lines(seller, list_price is not None)),
         *(["", f"🛒 اشتري الآن: {buy_link}"] if buy_link and not bundle else []),   # Facebook has no button
         "",
-        tags,
-        "",
         "⏱️ السعر وقت النشر وممكن يتغير في أي لحظة",
     ]
     disc = disclosure_text(s)
@@ -1055,8 +1053,9 @@ def build_caption(title, price, list_price, discount, s, tags, seller=None, cate
             lines += [f"👉 {channel_link}"]
     elif channel_link:
         lines += ["", f"📢 قناتنا على تليجرام: {channel_link}"]
-    if category:
-        lines += ["", category["hashtag"]]   # category hashtag = last, visible line
+    # no hashtags in the channel captions any more (owner, Dec 10 2026): neither the
+    # source tag nor the category tag. `tags` and `category` stay in the signature
+    # because the Facebook formatter and the weekly digest still read them.
     return "\n".join(lines)
 
 
