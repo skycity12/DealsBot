@@ -344,5 +344,9 @@ def caption_line(page, price, source=None):
     if not page or not price:
         return None
     found = page if isinstance(page, list) else [page]
-    lines = [ln for ln in (_line_for(o, price) for o in found) if ln]
+    lines = []
+    for o in found:      # one line per distinct offer: the page often states the same
+        ln = _line_for(o, price)   # coupon twice (a badge and the promo block), and a
+        if ln and ln not in lines:  # caption that repeats a line reads like a glitch
+            lines.append(ln)
     return "\n".join(lines) if lines else None
