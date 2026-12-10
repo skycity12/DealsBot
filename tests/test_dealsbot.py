@@ -206,7 +206,7 @@ class TestWeeklyDryRun(Base):
         self.assertFalse(gate(False, False, "t", "c"))   # weekly_live=false
         self.assertFalse(gate(False, True, None, "c"))
         self.assertTrue(gate(False, True, "t", "c"))
-        self.assertIs(CONFIG["settings"]["dry_run"], True)
+        self.assertIs(CONFIG["settings"]["dry_run"], False)   # live posting (Dec 10 2026)
         self.assertIs(CONFIG["settings"]["weekly_live"], False)
 
 
