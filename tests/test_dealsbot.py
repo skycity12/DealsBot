@@ -782,6 +782,59 @@ class TestCouponLimits(unittest.TestCase):
         self.assertEqual(f["cap"], 400)
 
 
+class TestQuantityFromTheSourcePost(unittest.TestCase):
+    """The quantity deal can come from the post itself (owner, Dec 10 2026).
+
+    "٢ بسعر ١" in the source post, with a product page that states no promotion:
+    the caption still says what two cost and what one piece then costs.
+    """
+
+    def test_source_offer_reads_the_numbers(self):
+        import offers
+        o = offers.source_offer("خصم 40% — اشتري ٢ بسعر ١")
+        self.assertEqual((o["kind"], o["pieces"], o["pay"]), ("qty", 2, 1))
+
+    def test_caption_line_from_the_source_post(self):
+        import offers
+        line = offers.caption_line(None, 85, offers.source_offer("اشتري ٢ بسعر ١"))
+        self.assertIn("قطعتين بسعر قطعة", line)
+        self.assertIn("85 جنيه", line)      # what the two cost
+        self.assertIn("42.5 جنيه", line)    # what one piece then costs
+        self.assertNotIn("42.50", line)
+
+    def test_the_page_wins_when_it_states_a_deal(self):
+        import offers
+        pages = [{"kind": "multi", "pieces": 2, "percent": 40}]
+        line = offers.caption_line(pages, 608, offers.source_offer("٢ بسعر ١"))
+        self.assertIn("364.8 جنيه", line)
+        self.assertNotIn("قطعتين بسعر قطعة", line)
+
+    def test_three_for_two_is_shown_when_it_is_the_only_deal(self):
+        # owner, Dec 10 2026: "٣ بسعر ٢" gets the same line when nothing better exists
+        import offers
+        line = offers.caption_line(None, 85, offers.source_offer("3 for 2"))
+        self.assertIn("٣ بسعر ٢", line)
+        self.assertIn("170 جنيه", line)         # what the three cost
+        self.assertIn("56.67 جنيه", line)       # what one piece then costs
+
+    def test_two_for_one_wins_over_three_for_two(self):
+        import offers
+        page = [{"kind": "qty", "pieces": 3, "pay": 2}]
+        line = offers.caption_line(page, 85, offers.source_offer("٢ بسعر ١"))
+        self.assertIn("قطعتين بسعر قطعة", line)
+        self.assertNotIn("٣ بسعر ٢", line)
+
+    def test_two_different_ladders_get_no_line(self):
+        import offers
+        page = [{"kind": "qty", "pieces": 3, "pay": 2},
+                {"kind": "qty", "pieces": 4, "pay": 3}]
+        self.assertIsNone(offers.caption_line(page, 85))
+
+    def test_a_post_with_no_quantity_deal_changes_nothing(self):
+        import offers
+        self.assertIsNone(offers.caption_line(None, 85, offers.source_offer("خصم 30% بس")))
+
+
 class TestOneQuantityLine(unittest.TestCase):
     """One quantity line, the simplest deal only (owner, Dec 10 2026)."""
 
