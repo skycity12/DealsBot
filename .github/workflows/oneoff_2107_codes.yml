@@ -1,0 +1,96 @@
+# One-off: put every code on the Nox page into post 2107, buttons back too.
+# Owner, Dec 10 2026: every code on the page gets its own line, each under its
+# own offer. Runs once on push, then the file is deleted.
+name: One-off edit post 2107 all codes
+
+on:
+  push:
+    paths:
+      - .github/workflows/oneoff_2107_codes.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Add every code line to 2107, then restore its buttons
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+        run: |
+          python - <<'PY'
+          import base64, json, os, sys
+          from urllib.parse import quote
+          import requests
+          import scanner as S
+
+          ASIN = "B08YVL7MD1"
+          MSG = 2107
+          CAP_B64 = """          8J+SsCA8Yj7Yudix2LYg2K3ZhNmIPC9iPgoK8J+bjSA8Yj7Zhdiy2YrZhCDYudix2YIg2YbZiNmD
+          2LPYjCA1MCDZhdmE2Iwg2LnYr9mK2YUg2KfZhNix2KfYptit2KnYjCDZhNmE2YbYs9in2KHYjCA1
+          MC4wINmF2YTZhNmK2YTYqtixPC9iPgoK4p2MINmD2KfZhjogPHM+NjU5INis2YbZitmHPC9zPgri
+          nIUg2KjZgtmJOiA8Yj42MDgg2KzZhtmK2Yc8L2I+CvCfk4kg2K7YtdmFIDxiPjglPC9iPiAgwrcg
+          IPCfkrgg2YjZgdmR2LHYqiA8Yj41MSDYrNmG2YrZhzwvYj4K8J+UgSDYudmG2K8g2LTYsdin2KEg
+          2YLYt9i52KrZitmGOiDYp9mE2YLYt9i52Kkg2KrYt9mE2LkgPGI+MzY0Ljgg2KzZhtmK2Yc8L2I+
+          ICjYrti12YUgNDAlINi52YTZiSDYp9mE2YPZhdmK2Kkgwrcg2KfZhNin2KrZhtmK2YYgPGI+NzI5
+          LjYg2KzZhtmK2Yc8L2I+KQrwn46f77iPINmD2YjYryDYp9mE2LnYsdi2OiA5MjNGNEJFOQrwn5Kz
+          INiu2LXZhSAyMCUg2KjZg9in2LHYqiBOQkUgVmlzYSBTaWduYXR1cmUg4oCUINmE2KfYstmFINiq
+          2LPYrNmEINiv2K7ZiNmECvCfjp/vuI8g2YPZiNivINin2YTYudix2LY6IE5CRURFQzUwMArwn5Kz
+          INiu2LXZhSAyNSUg2KjZg9in2LHYqiBBQUlCIOKAlCDZhNin2LLZhSDYqtiz2KzZhCDYr9iu2YjZ
+          hArwn46f77iPINmD2YjYryDYp9mE2LnYsdi2OiBBQUlCMjUK8J+PqiDYp9mE2KjYp9im2Lk6INij
+          2YXYp9iy2YjZhiDinIUgwrcg8J+TpiDYp9mE2LTYrdmGINmF2YYg2KPZhdin2LLZiNmGCgoj2LnY
+          sdmI2LZf2KPZhdin2LLZiNmGCgrij7HvuI8g2KfZhNiz2LnYsSDZiNmC2Kog2KfZhNmG2LTYsSDZ
+          iNmF2YXZg9mGINmK2KrYutmK2LEg2YHZiiDYo9mKINmE2K3YuNipCgrwn5OiINin2LTYqtix2YMg
+          2YHZiiDCq9i12YrZkdin2K8g2KfZhNi52LHZiNi2wrsg2LnYtNin2YYg2KrZiNi12YTZgyDYo9mC
+          2YjZiSDYp9mE2LnYsdmI2LYg2KPZiNmEINio2KPZiNmECgoj2YXYqtmG2YjYuQ=="""
+
+          s = json.load(open("scanner_config.json", encoding="utf-8"))["settings"]
+          cap = base64.b64decode(CAP_B64).decode("utf-8")
+          print("--- caption ---")
+          print(cap)
+          print("--- end ---")
+          if len(cap) > 1024:
+              print("caption over 1024 chars -> not editing")
+              sys.exit(1)
+          for need in ("364.8", "729.6", "AAIB", "923F4BE9", "NBEDEC500", "AAIB25"):
+              if need not in cap:
+                  print("caption lost " + need + " -> not editing")
+                  sys.exit(1)
+          if cap.count("🎟️ كود العرض:") != 3:
+              print("expected three code lines -> not editing")
+              sys.exit(1)
+
+          tok = os.environ["TELEGRAM_BOT_TOKEN"]
+          chat = os.environ["TELEGRAM_CHANNEL_ID"]
+          api = "https://api.telegram.org/bot" + tok + "/"
+
+          r = requests.post(api + "editMessageCaption",
+                            data={"chat_id": chat, "message_id": MSG,
+                                  "caption": cap, "parse_mode": "HTML"}, timeout=30)
+          print("editMessageCaption", r.status_code, r.text[:300])
+
+          rows = [[{"text": "🛒 اشتري الآن", "url": S.product_link(ASIN, s)}]]
+          h = (s.get("channel_handle") or "").lstrip("@")
+          share = ("https://t.me/share/url?url=https://t.me/" + h
+                   + "&text=" + quote("أقوى عروض أمازون مصر 🔥"))
+          rows.append([{"text": "📤 شارك القناة مع صحابك", "url": share}])
+          r2 = requests.post(api + "editMessageReplyMarkup",
+                             data={"chat_id": chat, "message_id": MSG,
+                                   "reply_markup": json.dumps({"inline_keyboard": rows})},
+                             timeout=30)
+          print("editMessageReplyMarkup", r2.status_code, r2.text[:300])
+          if not (r.ok and r2.ok):
+              print("EDIT FAILED")
+              sys.exit(1)
+          print("done")
+          PY
