@@ -367,11 +367,12 @@ class TestCandidateMemory(Base):
 
 
 class TestCaption(unittest.TestCase):
-    def test_category_hashtag_is_last_line(self):
+    def test_caption_carries_no_hashtags(self):
         import scanner
         cat = cats.classify("Nike shoes", CATS)
         cap = scanner.build_caption("Nike shoes", 500, 1000, 50, CONFIG["settings"], "#x", None, cat)
-        self.assertEqual(cap.strip().splitlines()[-1], "#جزم")
+        self.assertNotIn("#", cap)
+        self.assertIn("اشترك في", cap.splitlines()[-1])      # the footer stays
 
 
 class TestBundleOverlap(unittest.TestCase):
