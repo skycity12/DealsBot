@@ -135,33 +135,37 @@ def check(d, caption, s, html=None):
                 "diffs": []}
     facts = page_facts(d, s, html)
     src_text = _m().LEAD_SOURCE_RAW.get(d["asin"]) or ""
-    price_source = "page"
+    warnings = []
     if facts["price"] is None:
-        # no price on the page: the source post's own words are the only other
-        # place a price may come from (owner, Dec 10 2026)
+        # no price on the page: the source post's own words are the reference
         if printed["price"] is not None and _in_text(printed["price"], src_text):
-            price_source = "post"
             facts["price_source"] = "نص البوست المصدر (الصفحة مفيهاش سعر)"
         else:
-            problems.append("مش قادر أقرا سعر المنتج من الصفحة، والسعر المطبوع "
-                            "مش موجود في نص البوست المصدر")
+            problems.append("مفيش سعر مقروء على الصفحة، والسعر المطبوع مش موجود "
+                            "في نص البوست المصدر")
+    elif printed["price"] is not None and not _same(printed["price"], facts["price"]):
+        # The source post is the reference for the price (owner, Dec 10 2026): a
+        # difference from the page is logged, never a reason to hold the post.
+        warnings.append(f"السعر في الكابشن {printed['price']:g} والصفحة "
+                        f"{facts['price']:g} (تحذير فقط، مش وقف)")
+        facts["price_mismatch"] = True
 
     # --- price / list price / discount -------------------------------------
     if facts["price"] is not None:
-        if not _same(printed["price"], facts["price"]):
-            problems.append(f"السعر في الكابشن {printed['price']} والصفحة {facts['price']:g}")
         if not _same(printed["list_price"], facts["list_price"]):
             problems.append(f"سعر القائمة في الكابشن {printed['list_price']} "
                             f"والصفحة {facts['list_price']}")
         if facts["list_price"] and facts["list_price"] > facts["price"]:
+            # the discount follows the price, and the price follows the source post:
+            # a difference here is logged with the price, never a reason to hold
             pct = (1 - facts["price"] / facts["list_price"]) * 100
             saved = facts["list_price"] - facts["price"]
             if printed["discount_pct"] is not None and abs(printed["discount_pct"] - pct) > 1:
-                problems.append(f"الخصم في الكابشن {printed['discount_pct']:g}% "
-                                f"والصفحة {pct:.0f}%")
+                warnings.append(f"الخصم في الكابشن {printed['discount_pct']:g}% "
+                                f"والصفحة {pct:.0f}% (تحذير فقط)")
             if printed["saved"] is not None and not _same(printed["saved"], saved, 1):
-                problems.append(f"المبلغ الموفَّر في الكابشن {printed['saved']:g} "
-                                f"والصفحة {saved:g}")
+                warnings.append(f"المبلغ الموفَّر في الكابشن {printed['saved']:g} "
+                                f"والصفحة {saved:g} (تحذير فقط)")
 
     # --- offers and codes ---------------------------------------------------
     if s.get("offer_reading"):
@@ -223,4 +227,5 @@ def check(d, caption, s, html=None):
 
     if facts["price"] is not None and not problems:
         diffs = ["مطابق"]
-    return {"ok": not problems, "problems": problems, "facts": facts, "diffs": diffs}
+    return {"ok": not problems, "problems": problems, "warnings": warnings,
+            "facts": facts, "diffs": diffs}
