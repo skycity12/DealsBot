@@ -1,0 +1,89 @@
+# One-off: add the AAIB 25% line to post 2094 (toffee) and put its buttons back.
+# Caption = what build_caption makes from the page read today; owner asked for the
+# AAIB line on this post too (Dec 10 2026). Runs once on push, then is deleted.
+name: One-off edit post 2094 AAIB
+
+on:
+  push:
+    paths:
+      - .github/workflows/oneoff_2094_aaib.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Add the AAIB line to 2094, then restore its buttons
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+        run: |
+          python - <<'PY'
+          import base64, json, os, sys
+          from urllib.parse import quote
+          import requests
+          import scanner as S
+
+          ASIN = "B0B8H3J3WD"
+          MSG = 2094
+          CAP_B64 = """          8J+Pt++4jyA8Yj7Ys9i52LEg2YTZgti32Kk8L2I+Cgrwn5uNIDxiPtmD2YrYsyDYqtmI2YHZiiDZ
+          hdmGINin2YrZg9mE2YrYsdiy2IwgMjAwINis2LHYp9mFPC9iPgoK4pyFINin2YTYs9i52LE6IDxi
+          Pjg1INis2YbZitmHPC9iPgrwn5SBINmC2LfYudiq2YrZhiDYqNiz2LnYsSDZgti32LnYqTog2KfY
+          r9mB2LkgPGI+ODUg2KzZhtmK2Yc8L2I+INmI2KrYp9iu2K8g2KfYqtmG2YrZhiAo2KfZhNmC2LfY
+          udipIDxiPjQyLjUg2KzZhtmK2Yc8L2I+KQrwn5KzINiu2LXZhSAyMCUg2KjZg9in2LHYqiBOQkUg
+          VmlzYSBTaWduYXR1cmUg4oCUINmE2KfYstmFINiq2LPYrNmEINiv2K7ZiNmECvCfkrMg2K7YtdmF
+          IDI1JSDYqNmD2KfYsdiqIEFBSUIg4oCUINmE2KfYstmFINiq2LPYrNmEINiv2K7ZiNmECvCfj6og
+          2KfZhNio2KfYpti5OiDYo9mF2KfYstmI2YYg4pyFIMK3IPCfk6Yg2KfZhNi02K3ZhiDZhdmGINij
+          2YXYp9iy2YjZhgoKI9i52LHZiNi2X9ij2YXYp9iy2YjZhgoK4o+x77iPINin2YTYs9i52LEg2YjZ
+          gtiqINin2YTZhti02LEg2YjZhdmF2YPZhiDZitiq2LrZitixINmB2Yog2KPZiiDZhNit2LjYqQoK
+          8J+ToiDYp9i02KrYsdmDINmB2YogwqvYtdmK2ZHYp9ivINin2YTYudix2YjYtsK7INi52LTYp9mG
+          INiq2YjYtdmE2YMg2KPZgtmI2Ykg2KfZhNi52LHZiNi2INij2YjZhCDYqNij2YjZhAoKI9mF2KrZ
+          htmI2Lk="""
+
+          s = json.load(open("scanner_config.json", encoding="utf-8"))["settings"]
+          cap = base64.b64decode(CAP_B64).decode("utf-8")
+          print("--- caption ---")
+          print(cap)
+          print("--- end ---")
+          if len(cap) > 1024:
+              print("caption over 1024 chars -> not editing")
+              sys.exit(1)
+          for need in ("42.5", "AAIB", "البائع: أمازون"):
+              if need not in cap:
+                  print("caption lost " + need + " -> not editing")
+                  sys.exit(1)
+
+          tok = os.environ["TELEGRAM_BOT_TOKEN"]
+          chat = os.environ["TELEGRAM_CHANNEL_ID"]
+          api = "https://api.telegram.org/bot" + tok + "/"
+
+          r = requests.post(api + "editMessageCaption",
+                            data={"chat_id": chat, "message_id": MSG,
+                                  "caption": cap, "parse_mode": "HTML"}, timeout=30)
+          print("editMessageCaption", r.status_code, r.text[:300])
+
+          rows = [[{"text": "🛒 اشتري الآن", "url": S.product_link(ASIN, s)}]]
+          h = (s.get("channel_handle") or "").lstrip("@")
+          share = ("https://t.me/share/url?url=https://t.me/" + h
+                   + "&text=" + quote("أقوى عروض أمازون مصر 🔥"))
+          rows.append([{"text": "📤 شارك القناة مع صحابك", "url": share}])
+          r2 = requests.post(api + "editMessageReplyMarkup",
+                             data={"chat_id": chat, "message_id": MSG,
+                                   "reply_markup": json.dumps({"inline_keyboard": rows})},
+                             timeout=30)
+          print("editMessageReplyMarkup", r2.status_code, r2.text[:300])
+          if not (r.ok and r2.ok):
+              print("EDIT FAILED")
+              sys.exit(1)
+          print("done")
+          PY
