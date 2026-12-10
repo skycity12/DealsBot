@@ -576,8 +576,13 @@ def build_bundle(key, s):
         if s.get("require_shipped_by_amazon") and info.get("shipped_by_amazon") is not True:
             print(f"[bundle] {a}: not shipped by Amazon -> dropped from the bundle")
             continue
+        try:
+            item_offers = offers.caption_line(offers.page_offers(html), card[2]) or ""
+        except Exception:
+            item_offers = ""
         items.append({"asin": a, "title": card[1], "price": card[2],
-                      "list_price": card[3], "image": card[4], "seller": info})
+                      "list_price": card[3], "image": card[4], "seller": info,
+                      "offer_lines": [l for l in item_offers.split("\n") if l.strip()]})
     if not items:
         BUNDLES.pop(key, None)
         return [], used
@@ -1002,6 +1007,13 @@ def bundle_seller_lines(seller):
 TITLE_MAX = 130
 
 
+def _money(value):
+    """The price as the buyer pays it: 48.75 stays 48.75, never rounded up."""
+    if value is None:
+        return ""
+    return f"{value:,.2f}".rstrip("0").rstrip(".")
+
+
 def _word_cut(text, room):
     """The longest prefix of text that fits in room characters, ending on a word."""
     if room <= 0:
@@ -1047,16 +1059,26 @@ def build_caption(title, price, list_price, discount, s, tags, seller=None, cate
     variant_lines = []
     if bundle:                    # several products behind one link: one line each
         head = "🎁 <b>عرض باقة</b>"
-        price_lines = [f"✅ يبدأ من: <b>{price:,.0f} جنيه</b>"]
+        price_lines = [f"✅ يبدأ من: <b>{_money(price)} جنيه</b>"]
         if bundle.get("save"):
-            price_lines.append(f"📉 توفير الباقة: <b>{bundle['save']:,.0f} جنيه</b>")
+            price_lines.append(f"📉 توفير الباقة: <b>{_money(bundle['save'])} جنيه</b>")
         variant_lines = [""]
+        coupons = []
         for it in bundle["items"]:
             line = (f"• {html_escape(it.get('cap_name') or it['short'], quote=False)}: "
-                    f"<b>{it['price']:,.0f} جنيه</b>")
+                    f"<b>{_money(it['price'])} جنيه</b>")
             if it.get("list_price") and it["list_price"] > it["price"]:
-                line += f" (كان {it['list_price']:,.0f})"
+                line += f" (كان {_money(it['list_price'])})"
             variant_lines.append(line)
+            for extra in it.get("offer_lines") or []:
+                # the quantity deal belongs under the product it is for; a coupon is
+                # the page's, not the product's, so it is collected and printed once
+                if extra.startswith(("💳", "🎟️", "🔒", "👥")):
+                    if extra not in coupons:
+                        coupons.append(extra)
+                else:
+                    variant_lines.append("   " + extra)
+        variant_lines.extend(coupons)
     elif cheap:                     # lead-channel item under the cheap threshold: no discount needed
         head = "🏷️ <b>سعر لقطة</b>"
         price_lines = [f"✅ السعر: <b>{price:,.0f} جنيه</b>"]
