@@ -745,3 +745,35 @@ class TestCaptionFacts(unittest.TestCase):
         self.assertEqual(f["discount_pct"], 8)
         self.assertEqual(f["saved"], 51)
         self.assertIn("أمازون", f["seller"])
+
+
+class TestCouponLimits(unittest.TestCase):
+    """The ceiling and the floor a coupon states, printed and checked (owner, Dec 10 2026)."""
+
+    def test_cap_and_min_are_read_from_the_page(self):
+        import offers
+        self.assertEqual(offers._cap_min("10%max EGP 400| ABCXVisa Cards")[0], 400)
+        self.assertEqual(offers._cap_min("خصم 25% بكارت AAIB بحد أقصى 500 جنيه بحد أدنى 750 جنيه"),
+                         (500, 750))
+
+    def test_coupon_line_carries_the_cap(self):
+        import offers
+        line = offers._line_for({"kind": "coupon", "percent": 10,
+                                 "condition": {"kind": "card", "name": "ABCX Visa", "signin": True},
+                                 "cap": 400}, 8399)
+        self.assertIn("بحد أقصى 400 جنيه", line)
+        self.assertIn("لازم تسجل دخول", line)
+
+    def test_no_cap_means_no_parenthesis(self):
+        import offers
+        line = offers._line_for({"kind": "coupon", "percent": 25,
+                                 "condition": {"kind": "card", "name": "AAIB", "signin": True}}, 8399)
+        self.assertNotIn("بحد أقصى", line)
+
+    def test_a_cap_the_page_does_not_carry_blocks_the_post(self):
+        import precheck
+        cap = ("💰 <b>عرض</b>\n\n🛍 <b>منتج</b>\n\n✅ السعر: <b>8399 جنيه</b>\n"
+               "💳 خصم 10% بكارت ABCX Visa (بحد أقصى 400 جنيه) — لازم تسجل دخول\n"
+               "🏪 البائع: أمازون ✅ · 📦 الشحن من أمازون")
+        f = precheck.caption_facts(cap)
+        self.assertEqual(f["cap"], 400)
