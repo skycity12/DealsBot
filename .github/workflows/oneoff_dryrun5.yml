@@ -1,0 +1,58 @@
+# One-off: build the caption the bot would publish now for real posts of the last
+# 24 hours, and print it. Nothing is sent anywhere: no Telegram call, no state write.
+name: One-off dry-run captions
+
+on:
+  push:
+    paths:
+      - .github/workflows/oneoff_dryrun5.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  dryrun:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Build the captions
+        run: |
+          python - <<'PY'
+          import sys, time
+          sys.path.insert(0, ".")
+          import scanner, offers
+
+          ASINS = ["B0DBVCLM1H", "B0CF9BX15B", "B0FYG99RS7"]   # posts 2108, 2106, 2105
+          s = {"suspicious_discount": 90, "min_discount": 0, "require_shipped_by_amazon": True,
+               "channel_footer": "📢 اشترك في «صيّاد العروض» عشان توصلك أقوى العروض أول بأول",
+               "channel_handle": "@OffersHunter2026", "growth_mode": True, "offer_reading": True}
+          for a in ASINS:
+              print("===== ASIN", a)
+              try:
+                  time.sleep(4)
+                  page = scanner.fetch_page(f"{scanner.DOMAIN}/dp/{a}")
+              except Exception as e:
+                  print("PAGE FAILED:", str(e)[:80])
+                  continue
+              card = scanner.product_card(page, a)
+              if not card:
+                  print("NO PRICE ON PAGE")
+                  continue
+              info = scanner.fulfillment_info(page)
+              price, listp = card[2], card[3]
+              disc = round((1 - price / listp) * 100, 0) if listp and listp > price else 0
+              line = offers.caption_line(offers.page_offers(page), price)
+              cap = scanner.build_caption(card[1], price, listp, disc, s, [],
+                                          seller=info, offer_line=line)
+              print("--- CAPTION START")
+              print(cap)
+              print("--- CAPTION END")
+              print("PRICE", price, "LIST", listp, "DISC", disc)
+          PY
