@@ -1,0 +1,96 @@
+# One-off: rewrite the caption of post 2094 in place and put its buttons back.
+# Runs once on push, then the file is deleted from the repository.
+name: One-off edit post 2094
+
+on:
+  push:
+    paths:
+      - .github/workflows/oneoff_2094.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Edit caption of 2094 in place, then restore its buttons
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+        run: |
+          python - <<'PY'
+          import json, os, sys
+          from urllib.parse import quote
+          import requests
+          import scanner as S
+          import offers
+
+          ASIN = "B0B8H3J3WD"
+          MSG = 2094
+          TITLE = "كيس توفي من ايكليرز، 200 جرام"
+
+          s = json.load(open("scanner_config.json", encoding="utf-8"))["settings"]
+          html = S.fetch_page(f"https://www.amazon.eg/dp/{ASIN}")
+          price = S.page_price(html)
+          print("price:", price)
+          try:
+              info = S.fulfillment_info(html)
+          except S.PageBlocked:
+              print("page blocked -> not editing")
+              sys.exit(1)
+          print("fulfillment:", info)
+          if not price or not info or info.get("shipped_by_amazon") is None:
+              print("price/seller unreadable -> not editing")
+              sys.exit(1)
+
+          pages = offers.page_offers(html)
+          line = offers.caption_line(pages, price)
+          print("offers:", pages)
+          print("offer line:", line)
+
+          cap = S.build_caption(TITLE, price, None, 0, s, "#عروض_أمازون", seller=info,
+                                category={"hashtag": "#متنوع"}, cheap=True,
+                                offer_line=line)
+          print("--- caption ---")
+          print(cap)
+          print("--- end ---")
+          if len(cap) > 1024:
+              print("caption over 1024 chars -> not editing")
+              sys.exit(1)
+          if "بسعر قطعة" not in cap:
+              print("quantity line missing -> not editing")
+              sys.exit(1)
+
+          tok = os.environ["TELEGRAM_BOT_TOKEN"]
+          chat = os.environ["TELEGRAM_CHANNEL_ID"]
+          api = "https://api.telegram.org/bot" + tok + "/"
+
+          r = requests.post(api + "editMessageCaption",
+                            data={"chat_id": chat, "message_id": MSG,
+                                  "caption": cap, "parse_mode": "HTML"}, timeout=30)
+          print("editMessageCaption", r.status_code, r.text[:300])
+
+          rows = [[{"text": "🛒 اشتري الآن", "url": S.product_link(ASIN, s)}]]
+          h = (s.get("channel_handle") or "").lstrip("@")
+          share = ("https://t.me/share/url?url=https://t.me/" + h
+                   + "&text=" + quote("أقوى عروض أمازون مصر 🔥"))
+          rows.append([{"text": "📤 شارك القناة مع صحابك", "url": share}])
+          r2 = requests.post(api + "editMessageReplyMarkup",
+                             data={"chat_id": chat, "message_id": MSG,
+                                   "reply_markup": json.dumps({"inline_keyboard": rows})},
+                             timeout=30)
+          print("editMessageReplyMarkup", r2.status_code, r2.text[:300])
+          if not (r.ok and r2.ok):
+              print("EDIT FAILED")
+              sys.exit(1)
+          print("done")
+          PY
