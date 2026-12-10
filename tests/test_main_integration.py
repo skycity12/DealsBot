@@ -41,6 +41,9 @@ class MainBase(unittest.TestCase):
         cfg = json.loads((ROOT / "scanner_config.json").read_text(encoding="utf-8"))
         cfg["sources"] = ["https://www.amazon.eg/s?k=laptop"]
         cfg["settings"]["quiet_hours"] = None
+        # the weekly digest is switched off in the live config; these tests are
+        # about what the weekly run does, so they turn it back on for themselves
+        cfg["weekly"]["enabled"] = True
         self.cfg = cfg
         shutil.copy(ROOT / "seen.json", self.dir / "seen.json")
         self.seen_before = (self.dir / "seen.json").read_bytes()
@@ -56,6 +59,9 @@ class MainBase(unittest.TestCase):
             mock.patch.object(scanner, "CONFIG_FILE", self.dir / "scanner_config.json"),
             mock.patch.object(scanner, "SEEN_FILE", self.dir / "seen.json"),
             mock.patch.object(scanner, "fetch_page", fake_fetch),
+            # the lead channels are read over the network; these tests are about the
+            # Amazon scan, so no lead post is fetched at all
+            mock.patch.object(scanner, "build_lead_cards", lambda *a, **k: []),
             mock.patch.object(scanner.time, "sleep", lambda *_: None),
             mock.patch.object(scanner, "TOKEN", "FAKE"),
             mock.patch.object(scanner, "CHANNEL_ID", "@chan"),
