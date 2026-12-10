@@ -650,3 +650,98 @@ class TestFreshSeller(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestPrecheck(unittest.TestCase):
+    """The pre-publish check: a caption goes out only when the page it was built
+    from says the same thing (owner, Dec 10 2026)."""
+
+    def setUp(self):
+        import precheck
+        import scanner
+        self.scanner, self.precheck = scanner, precheck
+        self.html = "page ... رمز العرض 923F4BE9"
+        self.s = {"offer_reading": True, "require_shipped_by_amazon": True,
+                  "suspicious_discount": 90, "min_discount": 0}
+        self.d = {"asin": "B0TEST123", "title": "منتج", "price": 608.0,
+                  "list_price": 659.0, "discount": 8.0, "info": {},
+                  "image": "", "link": "", "cat": None, "s_deal": {},
+                  "source": "x", "fp": "f", "bundle": False}
+        self.card = ("B0TEST123", "منتج", 608.0, 659.0, "img")
+        self.info = {"amazon_sold": True, "seller": None, "shipped_by_amazon": True}
+        self._real = (scanner.product_card, scanner.fulfillment_info,
+                      scanner.page_unavailable, precheck.offers.page_offers,
+                      precheck.offers.caption_line)
+        scanner.product_card = lambda h, a: self.card
+        scanner.fulfillment_info = lambda h: self.info
+        scanner.page_unavailable = lambda h: False
+        self.offers = []
+        precheck.offers.page_offers = lambda h: self.offers
+        precheck.offers.caption_line = lambda pages, price: (
+            "🔁 عند شراء قطعتين: القطعة تطلع <b>364.8 جنيه</b> "
+            "(خصم 40% على الكمية · الاتنين <b>729.6 جنيه</b>)\n🎟️ كود العرض: 923F4BE9"
+            if pages else None)
+
+    def tearDown(self):
+        import precheck
+        (self.scanner.product_card, self.scanner.fulfillment_info,
+         self.scanner.page_unavailable, precheck.offers.page_offers,
+         precheck.offers.caption_line) = self._real
+
+    def _caption(self, price=608.0, list_price=659.0, discount=8.0, offer_line=None):
+        return self.scanner.build_caption(
+            "منتج", price, list_price, discount, self.s, [], seller=self.info,
+            offer_line=offer_line)
+
+    OFFER_LINE = ("🔁 عند شراء قطعتين: القطعة تطلع <b>364.8 جنيه</b> "
+                  "(خصم 40% على الكمية · الاتنين <b>729.6 جنيه</b>)\n"
+                  "🎟️ كود العرض: 923F4BE9")
+
+    def test_matching_post_passes(self):
+        cap = self._caption(offer_line=self.OFFER_LINE)
+        self.offers = [{"kind": "multi", "percent": 40, "pieces": 2, "codes": ["923F4BE9"]}]
+        res = self.precheck.check(self.d, cap, self.s, html=self.html)
+        self.assertTrue(res["ok"], res["problems"])
+
+    def test_price_change_blocks_the_post(self):
+        cap = self._caption()
+        self.card = ("B0TEST123", "منتج", 499.0, 659.0, "img")
+        res = self.precheck.check(self.d, cap, self.s, html=self.html)
+        self.assertFalse(res["ok"])
+        self.assertTrue(any("السعر" in x for x in res["problems"]))
+
+    def test_unreadable_price_blocks_the_post(self):
+        cap = self._caption()
+        self.card = None
+        res = self.precheck.check(self.d, cap, self.s, html=self.html)
+        self.assertFalse(res["ok"])
+        self.assertTrue(any("سعر" in x for x in res["problems"]))
+
+    def test_not_shipped_by_amazon_blocks_the_post(self):
+        cap = self._caption()
+        self.info = {"amazon_sold": None, "seller": None, "shipped_by_amazon": None}
+        res = self.precheck.check(self.d, cap, self.s, html=self.html)
+        self.assertFalse(res["ok"])
+        self.assertTrue(any("الشحن" in x for x in res["problems"]))
+
+    def test_missing_code_on_page_blocks_the_post(self):
+        cap = self._caption(offer_line="🎟️ كود العرض: 999CODE")
+        self.offers = [{"kind": "multi", "percent": 40, "pieces": 2, "codes": ["999CODE"]}]
+        res = self.precheck.check(self.d, cap, self.s, html="page with no code at all")
+        self.assertFalse(res["ok"])
+        self.assertTrue(any("999CODE" in x for x in res["problems"]))
+
+
+class TestCaptionFacts(unittest.TestCase):
+    def test_reads_every_printed_number(self):
+        import precheck
+        cap = ("💰 <b>عرض حلو</b>\n\n🛍 <b>منتج</b>\n\n"
+               "❌ كان: <s>659 جنيه</s>\n✅ بقى: <b>608 جنيه</b>\n"
+               "📉 خصم <b>8%</b>  ·  💸 وفّرت <b>51 جنيه</b>\n"
+               "🏪 البائع: أمازون ✅ · 📦 الشحن من أمازون")
+        f = precheck.caption_facts(cap)
+        self.assertEqual(f["price"], 608)
+        self.assertEqual(f["list_price"], 659)
+        self.assertEqual(f["discount_pct"], 8)
+        self.assertEqual(f["saved"], 51)
+        self.assertIn("أمازون", f["seller"])
