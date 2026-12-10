@@ -31,6 +31,7 @@ from PIL import Image, ImageDraw, ImageFont
 import amazon_verify
 import botstate
 import categories as cats
+import collection
 import offers
 import precheck
 import facebook_formatter as fbf
@@ -402,6 +403,8 @@ BUNDLE_FAMILY_SHARE = 0.4  # one product line covering this much of the list = v
 # a short label must never end on one of these: it reads as a cut sentence
 DANGLING_WORDS = {"من", "مع", "في", "على", "برائحة", "بنكهة", "بلون", "بال", "ال",
                   "و", "أو", "حجم", "لون", "عدد", "سعة", "قدرة", "نوع"}
+COLLECTIONS = {}      # source link -> {"url", "items"} for a collection page
+COLLECTION_ASINS = {} # asin -> the collection page it came from
 LEAD_SOURCE_RAW = {}   # the source post's own words, for the price fallback (owner, Dec 10 2026)
 LEAD_SOURCE_TEXT = {}  # asin -> the source post's own words, to know what offer it claims
 LEAD_SOURCE_RAW = {}   # asin -> the whole post text: the only other place a price may come from
@@ -578,9 +581,18 @@ def build_bundle(key, s):
     if not items:
         BUNDLES.pop(key, None)
         return [], used
+    from_collection = next((COLLECTION_ASINS[i["asin"]] for i in items
+                            if i["asin"] in COLLECTION_ASINS), None)
+    if from_collection and len(items) < 2:
+        # a collection that lost all but one product is not a bundle post (owner,
+        # Dec 10 2026): nothing goes out for it
+        print(f"[collection] {key}: only one product survived -> nothing to post")
+        BUNDLES.pop(key, None)
+        return [], used
 
     def single(it):
         return (it["asin"], it["title"], it["price"], it["list_price"], it["image"])
+
 
     if len(items) == 1:
         it = items[0]
@@ -621,6 +633,7 @@ def build_bundle(key, s):
         bkey = "+".join(sorted(it["asin"] for it in chunk))
         name = " ".join(common)
         BUNDLES[bkey] = {"items": chunk, "seller": head["seller"], "save": save,
+                         "collection_url": from_collection,
                          "source_key": key,    # the ASIN set the source post named
                          "title": f"باندل {len(chunk)} أنواع" + (f" — {name}" if name else "")}
         print(f"[bundle] {bkey}: {len(chunk)} variants, from {head['price']:g} EGP, "
@@ -701,14 +714,44 @@ def build_lead_cards(s, seen, ctx, prod_cache):
             for u in urls[:4]:
                 trace = []
                 asins = leads.resolve_asin_set(u, trace=trace)
+                if not asins:
+                    # a link that lands on a search/catalogue page names no product:
+                    # take the first few products of that page instead (owner, Dec 10 2026)
+                    final = leads._final_url(u)
+                    if final and collection.is_collection_url(final):
+                        try:
+                            time.sleep(random.uniform(2, 4))
+                            page = fetch_page(final)
+                            items = collection.items_from_html(
+                                page, s.get("collection_items", 5))
+                        except Exception as e:
+                            items = []
+                            print(f"[collection] {pid}: page failed ({str(e)[:60]})")
+                        if items:
+                            COLLECTIONS[u] = {"url": final, "items": items}
+                            for it in items:
+                                COLLECTION_ASINS[it["asin"]] = final
+                            asins = [it["asin"] for it in items]
+                            print(f"[collection] {pid}: {final} -> {len(items)} products")
+                            for it in items:
+                                print(f"[collection]   {it['asin']} {it['price']:g} | {it['title'][:60]}")
                 shown = "+".join(asins) if asins else "not an amazon.eg product"
                 print(f"[leads] {pid}: {u} -> {shown} | {' ; '.join(trace)}")
                 for a in asins:
                     if a not in found:
                         found.append(a)
             if len(found) > 1:
-                # one source link naming several products: post them as one bundle
-                found = ["+".join(sorted(found))]
+                # one source link naming several products. A collection page is held
+                # until the owner picks the shape (owner, Dec 10 2026): nothing is
+                # queued, and the post is re-read next run so it is not lost.
+                shape = s.get("collection_shape", "hold")
+                if shape == "hold":
+                    book["posts"].pop(pid, None)
+                    print(f"[collection] {pid}: {len(found)} products extracted, shape not "
+                          f"decided yet -> held, nothing queued")
+                    continue
+                if shape != "separate":
+                    found = ["+".join(sorted(found))]   # one bundle post
             book["posts"][pid] = now
             for a in found:
                 if text:
@@ -1477,6 +1520,7 @@ def alert_owner(text, live):
 
 
 REVIEW_LOG = BASE / "review_log.jsonl"
+COLLECTION_DRAFT = BASE / "collection_draft.json"
 
 
 def review_record(d, caption, s, facts):
@@ -1590,6 +1634,22 @@ def publish_telegram(deals, ctx):
             cheap=d.get("cheap_only", False), bundle=BUNDLES.get(d["asin"]),
             offer_line=LEAD_OFFER_LINES.get(d["asin"]) if s.get("offer_reading") else None,
         )
+        # A collection bundle goes to the owner as a draft before it is published
+        # (owner, Dec 10 2026): the first one is reviewed, then the switch is turned
+        # off. The post is not marked as seen, so it comes back on the next run.
+        coll = (BUNDLES.get(d["asin"]) or {}).get("collection_url")
+        if coll and s.get("collection_draft_pending", True):
+            try:
+                COLLECTION_DRAFT.write_text(json.dumps({
+                    "collection_url": coll, "key": d["asin"], "caption": caption,
+                    "buttons": bundle_buttons(d["asin"], s) or [],
+                    "items": [{"asin": i["asin"], "price": i["price"],
+                               "title": i["title"]} for i in BUNDLES[d["asin"]]["items"]],
+                }, ensure_ascii=False, indent=1), encoding="utf-8")
+                print(f"[collection] draft written for {d['asin']} -> collection_draft.json")
+            except Exception as e:
+                print(f"[collection] could not write the draft ({e})")
+            continue
         # Pre-publish check (owner, Dec 10 2026): every number and name the caption
         # prints must be read from the product page in this same run. A value that
         # cannot be read, or that differs from the page, stops the post here and is
@@ -1825,6 +1885,8 @@ def main():
         "lead_min_discount": 1,            # minimum discount for deals that come from lead channels (the 30% min_discount applies to Amazon scanning only)
         "lead_max_checks": 8,              # product pages opened for leads per run
         "offer_reading": False,            # read the offer a post states and confirm it on the page
+        "collection_items": 5,             # products taken from a search/catalogue link
+        "collection_shape": "hold",        # hold | bundle | separate (owner decides)
         "precheck": True,                  # compare every printed fact with the page before posting
         "review_log": True,                # keep a review record per published post
         "split_mode": "split",             # split = deals divided between platforms; mirror = Facebook repeats Telegram's posts (up to fb_per_run per run)
