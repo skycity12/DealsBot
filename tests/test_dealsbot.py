@@ -81,6 +81,7 @@ class Base(unittest.TestCase):
         self.dir = Path(self.tmp.name)
         self.sf = self.dir / "bot_state.json"
         self.cfg = copy.deepcopy(CONFIG)
+        self.cfg["weekly"]["enabled"] = True   # the live config has it off
         self.settings = {"timezone": "Africa/Cairo", "channel_id": "@chan"}
         # Thursday 2026-11-26 21:05 Cairo is inside the weekly window
         self.now = cai(2026, 11, 26, 21, 5)
@@ -343,8 +344,9 @@ class TestClientGuards(unittest.TestCase):
             weekly.validate_poll("q" * 301, ["a", "b"])
 
     def test_poll_options_follow_categories(self):
+        # one option per category, in config order (the list changed on Dec 10 2026)
         self.assertEqual(weekly.poll_options(CONFIG),
-                         ["اكسسوارات موبايل", "موبايلات", "أجهزة منزلية", "جزم", "لبس", "متنوع"])
+                         [c["name"] for c in CATS])
 
 
 class TestCandidateMemory(Base):
@@ -880,3 +882,25 @@ class TestBlockedPage(unittest.TestCase):
         self.assertTrue(scanner.blocked_error(RuntimeError("HTTP 429")))
         self.assertFalse(scanner.blocked_error(RuntimeError("HTTP 404")))
         self.assertFalse(scanner.blocked_error(RuntimeError("network error: timeout")))
+
+
+class TestPriceFromSource(unittest.TestCase):
+    """The source post is the reference for the price (owner, Dec 10 2026)."""
+
+    def test_the_post_price_wins_over_the_page_price(self):
+        import scanner
+        card = ("B0AAAAAAAA", "Chocolate", 60.0, 75.0, "img")
+        got = scanner.price_from_source(card, {"az_price": 48.75})
+        self.assertEqual(got[2], 48.75)
+        self.assertEqual(got[3], 75.0)      # the was-price still comes from the page
+
+    def test_a_matching_price_changes_nothing(self):
+        import scanner
+        card = ("B0AAAAAAAA", "Chocolate", 48.75, 75.0, "img")
+        self.assertIs(scanner.price_from_source(card, {"az_price": 48.75}), card)
+
+    def test_no_post_price_keeps_the_page_price(self):
+        import scanner
+        card = ("B0AAAAAAAA", "Chocolate", 48.75, 75.0, "img")
+        self.assertIs(scanner.price_from_source(card, {}), card)
+        self.assertIs(scanner.price_from_source(card, {"az_price": None}), card)
