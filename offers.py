@@ -215,14 +215,19 @@ def _condition(text):
 def source_offer(text):
     """What the post itself says the offer is: {kind, pieces, claim, quote} or None.
 
-    kind is multi / coupon / card / window; claim is the price the post mentions,
-    kept only so the log can compare it with the page. It is never printed.
+    kind is qty / multi / coupon / card / window; for a quantity deal pieces and
+    pay are the numbers the post itself states ("٢ بسعر ١" -> pieces 2, pay 1).
+    claim is the price the post mentions, kept only so the log can compare it with
+    the page. It is never printed.
     """
     t = _norm(text)
     if not t:
         return None
-    kind, pieces = None, None
-    if any(h in t for h in _MULTI):
+    kind, pieces, pay = None, None, None
+    q = _qty_offer(text)      # "٢ بسعر ١", "2 for 1", "قطعتين بسعر قطعة"
+    if q:
+        kind, (pieces, pay) = "qty", q
+    elif any(h in t for h in _MULTI):
         kind, pieces = "multi", 2
     elif any(h in t for h in _COUPON):
         kind = "coupon"
@@ -233,7 +238,7 @@ def source_offer(text):
     if not kind:
         return None
     m = _PRICE_RE.search(t) or _PRICE_AFTER_WORD.search(t)
-    return {"kind": kind, "pieces": pieces,
+    return {"kind": kind, "pieces": pieces, "pay": pay,
             "claim": _num(m.group(1)) if m else None,
             "quote": re.sub(r"\s+", " ", (text or "").strip())[:120]}
 
@@ -383,10 +388,15 @@ def _line_for(offer, price):
         total = price * pay
         per = total / pieces
         per_txt = f"{per:,.2f}".rstrip("0").rstrip(".")
-        head = {2: "قطعتين", 3: "٣ قطع", 4: "٤ قطع"}.get(pieces, f"{pieces} قطع")
-        paid = {1: "بسعر قطعة", 2: "بسعر اتنين"}.get(pay, f"بسعر {pay}")
+        ar = {2: "٢", 3: "٣", 4: "٤"}
+        if pieces == 2:
+            deal = "قطعتين بسعر قطعة" if pay == 1 else f"قطعتين بسعر {ar.get(pay, pay)}"
+        elif pay == pieces - 1:          # "٣ بسعر ٢", "٤ بسعر ٣"
+            deal = f"{ar.get(pieces, pieces)} بسعر {ar.get(pay, pay)}"
+        else:
+            deal = f"{pieces} قطع بسعر {pay}"
         take = {2: "اتنين", 3: "تلاتة", 4: "أربعة"}.get(pieces, f"{pieces}")
-        return (f"🔁 {head} {paid}: ادفع <b>{total:,.0f} جنيه</b> وتاخد {take} "
+        return (f"🔁 {deal}: ادفع <b>{total:,.0f} جنيه</b> وتاخد {take} "
                 f"(القطعة <b>{per_txt} جنيه</b>)")
     percent = offer.get("percent")
     if not percent:
@@ -437,13 +447,27 @@ def caption_line(page, price, source=None):
     so the caption never shows a price higher than what the buyer pays
     (owner, Dec 10 2026).
     """
-    if not page or not price:
+    if not price:
         return None
-    found = page if isinstance(page, list) else [page]
+    found = page if isinstance(page, list) else ([page] if page else [])
     # One quantity line only, and only the simplest deal: two for less (owner,
     # Dec 10 2026). A page that also states "5 قطع" or a tiered deal gets no line
     # for it: the post shows the deal a buyer actually takes, not a ladder.
+    # One quantity line only. A two-for-less deal always wins, from the page or
+    # from the post; with none of those, a single 3-for-2 / 4-for-3 is shown the
+    # same way (owner, Dec 10 2026). Two different ladders means no line at all.
     two = [o for o in found if o.get("pieces") == 2]
+    src = source if isinstance(source, dict) and source.get("kind") == "qty" \
+        and source.get("pay") else None
+    if not two and src and src.get("pieces") == 2:
+        two = [{"kind": "qty", "pieces": 2, "pay": src["pay"]}]
+    if not two:
+        small = [o for o in found
+                 if o.get("kind") == "qty" and o.get("pieces") in (3, 4)]
+        if len(small) == 1:
+            two = small
+        elif not small and src and src.get("pieces") in (3, 4):
+            two = [{"kind": "qty", "pieces": src["pieces"], "pay": src["pay"]}]
     ordered = ([two[0]] if two else []) + [o for o in found if not o.get("pieces")]
     lines, seen_codes = [], set()
     for o in ordered:    # one line per distinct offer: the page often states the same
