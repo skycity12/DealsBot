@@ -637,14 +637,21 @@ def _note_offer(asin, html, price, s):
     built and checked, but no caption changes until the switch is turned on.
     """
     src = LEAD_SOURCE_TEXT.get(asin)
-    page = offers.page_offer(html)
-    if page:
-        print(f"[offer] {asin}: page shows {page['kind']} {page['percent']:g}%"
-              f"{' x' + str(page['pieces']) if page.get('pieces') else ''} | {page['quote'][:70]}")
+    if isinstance(src, str):
+        src = offers.source_offer(src)
+    pages = offers.page_offers(html)
+    if pages:
+        shown = " + ".join(
+            f"{p['kind']}"
+            + (f" {p['percent']:g}%" if p.get("percent") else "")
+            + (f" x{p['pieces']}" if p.get("pieces") else "")
+            + (f" (pay {p['pay']})" if p.get("pay") else "")
+            for p in pages)
+        print(f"[offer] {asin}: page shows {shown} | {pages[0]['quote'][:70]}")
     elif src:
-        print(f"[offer] {asin}: source claims {src['kind']}"
-              f"{' ' + str(src['claim']) if src.get('claim') else ''}, page shows nothing -> not stated")
-    line = offers.caption_line(page, price, src)
+        print(f"[offer] {asin}: source claims {src.get('kind')}"
+              f"{' ' + str(src.get('claim')) if src.get('claim') else ''}, page shows nothing -> not stated")
+    line = offers.caption_line(pages, price, src)
     if line:
         LEAD_OFFER_LINES[asin] = line
         print(f"[offer] {asin}: caption line ready ({'on' if s.get('offer_reading') else 'off, log only'})")
@@ -702,7 +709,9 @@ def build_lead_cards(s, seen, ctx, prod_cache):
             book["posts"][pid] = now
             for a in found:
                 if text:
-                    LEAD_SOURCE_TEXT[a] = text
+                    # the post's own words, parsed: an offer written in the channel
+                    # text is evidence of what the deal is (owner, Dec 10 2026)
+                    LEAD_SOURCE_TEXT[a] = offers.source_offer(text) or text
                 rec = book["asins"].get(a)
                 if rec is not None and pid in post_info:
                     rec["az_price"], rec["az_amazon"] = post_info[pid]
@@ -1962,6 +1971,26 @@ def main():
                 if s["only_sold_by_amazon"] or s["require_shipped_by_amazon"]:
                     if asin in LEAD_FALLBACK:
                         seller_cache[asin] = LEAD_FALLBACK[asin]
+                    if asin not in seller_cache and asin in prod_cache:
+                        # the leads path already fetched this page in THIS run: the
+                        # seller and shipper lines on it are the truth, not a verdict
+                        # cached days ago (owner, Dec 10 2026 - the toffee post 2094
+                        # printed a 6-day-old seller while the page said otherwise).
+                        # A page that cannot be read falls back to the stored verdict.
+                        try:
+                            fresh = fulfillment_info(prod_cache[asin])
+                            seller_cache[asin] = fresh
+                            if fresh.get("shipped_by_amazon") is not None and asin in cands:
+                                weekly.mark_verified(
+                                    cands[asin], fresh,
+                                    page_title(prod_cache[asin]) or title,
+                                    cats.classify(page_title(prod_cache[asin]) or title,
+                                                  categories)["name"],
+                                )
+                                cands[asin]["verified_at"] = datetime.now(
+                                    timezone.utc).isoformat(timespec="seconds")
+                        except Exception as e:
+                            print(f"[seller] {asin}: fresh page unreadable ({e}) -> stored verdict")
                     if asin not in seller_cache:
                         # reuse the verdict stored in bot_state: only NEW items cost
                         # a product-page fetch (was: every item, every run -> block)
