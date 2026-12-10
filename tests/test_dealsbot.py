@@ -703,14 +703,15 @@ class TestPrecheck(unittest.TestCase):
         res = self.precheck.check(self.d, cap, self.s, html=self.html)
         self.assertTrue(res["ok"], res["problems"])
 
-    def test_price_change_blocks_the_post(self):
+    def test_price_difference_is_a_warning_not_a_block(self):
+        # the source post is the reference for the price (owner, Dec 10 2026)
         cap = self._caption()
         self.card = ("B0TEST123", "منتج", 499.0, 659.0, "img")
         res = self.precheck.check(self.d, cap, self.s, html=self.html)
-        self.assertFalse(res["ok"])
-        self.assertTrue(any("السعر" in x for x in res["problems"]))
+        self.assertTrue(res["ok"], res["problems"])
+        self.assertTrue(any("السعر" in x for x in res["warnings"]))
 
-    def test_unreadable_price_blocks_the_post(self):
+    def test_unreadable_price_blocks_when_the_post_has_no_price_either(self):
         cap = self._caption()
         self.card = None
         res = self.precheck.check(self.d, cap, self.s, html=self.html)
