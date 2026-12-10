@@ -1,0 +1,83 @@
+# One-off: read the Mego collection link (post 34115) and show what the bot would
+# publish for it in both shapes. Nothing is sent: no Telegram call, no state write.
+name: One-off collection preview
+
+on:
+  push:
+    paths:
+      - .github/workflows/oneoff_collection.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs: 
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Read the collection and print both shapes
+        run: |
+          python - <<'PY' 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+          import sys, time, json
+          sys.path.insert(0, ".")
+          import scanner, offers, collection, leads
+
+          SRC = "https://link.amazon/B0eCn3q9M"          # Mego post 34115
+          s = {"suspicious_discount": 90, "min_discount": 0, "require_shipped_by_amazon": True,
+               "channel_footer": "📢 اشترك في «صيّاد العروض» عشان توصلك أقوى العروض أول بأول",
+               "channel_handle": "@OffersHunter2026", "growth_mode": True, "offer_reading": True}
+
+          final = leads._final_url(SRC)
+          print("FINAL URL:", final)
+          page = scanner.fetch_page(final)
+          items = collection.items_from_html(page, 5)
+          print("PRODUCTS FOUND:", len(items))
+
+          full = []
+          for it in items:
+              time.sleep(3)
+              try:
+                  ph = scanner.fetch_page(f"{scanner.DOMAIN}/dp/{it['asin']}?th=1&psc=1")
+              except Exception as e:
+                  print(f"  {it['asin']}: product page failed ({str(e)[:50]})")
+                  continue
+              card = scanner.product_card(ph, it["asin"])
+              if not card:
+                  print(f"  {it['asin']}: no price on its page -> dropped")
+                  continue
+              info = scanner.fulfillment_info(ph)
+              if s["require_shipped_by_amazon"] and info.get("shipped_by_amazon") is not True:
+                  print(f"  {it['asin']}: not shipped by Amazon -> dropped")
+                  continue
+              line = offers.caption_line(offers.page_offers(ph), card[2])
+              full.append({"asin": it["asin"], "title": card[1], "price": card[2],
+                           "list_price": card[3], "image": card[4], "seller": info,
+                           "offer_line": line})
+              print(f"  OK {it['asin']} | {card[2]:g} | {info.get('seller') or 'Amazon'} | {card[1][:60]}")
+
+          print("\n=== SHAPE A: one bundle post")
+          if full:
+              b = {"items": [{"asin": i["asin"], "title": i["title"], "price": i["price"],
+                              "list_price": i["list_price"], "short": i["title"][:28],
+                              "cap_name": i["title"][:28]} for i in full],
+                   "save": sum((i["list_price"] or i["price"]) - i["price"] for i in full),
+                   "source_key": SRC}
+              print(scanner.build_caption("تشكيلة", min(i["price"] for i in full), None, 0, s, [],
+                                          seller=full[0]["seller"], bundle=b))
+          else:
+              print("nothing survived the checks")
+
+          print("\n=== SHAPE B: one post per product")
+          for i in full:
+              disc = round((1 - i["price"] / i["list_price"]) * 100, 0) if i["list_price"] and i["list_price"] > i["price"] else 0
+              print("-" * 40)
+              print(scanner.build_caption(i["title"], i["price"], i["list_price"], disc, s, [],
+                                          seller=i["seller"], offer_line=i["offer_line"]))
+          PY
