@@ -1,0 +1,46 @@
+# One-off: delete the second batch of duplicate posts (owner, Dec 10 2026).
+# Only the newer copies; the original (oldest) post of each product stays.
+name: One-off delete duplicate posts 2
+
+on:
+  push:
+    paths:
+      - .github/workflows/oneoff_del_dupes2.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  delete:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Delete the duplicate messages
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+        run: |
+          python - <<'PY'
+          import os, time, urllib.parse, urllib.request
+
+          tok = os.environ["TELEGRAM_BOT_TOKEN"]
+          chat = os.environ["TELEGRAM_CHANNEL_ID"]
+          ids = [2134, 2135, 2136, 2137, 2138, 2139, 2141, 2142, 2143]
+          ok, bad = [], []
+          for mid in ids:
+              data = urllib.parse.urlencode({"chat_id": chat, "message_id": mid}).encode()
+              url = "https://api.telegram.org/bot%s/deleteMessage" % tok
+              try:
+                  r = urllib.request.urlopen(urllib.request.Request(url, data=data), timeout=20)
+                  print("deleted", mid, r.status)
+                  ok.append(mid)
+              except Exception as e:
+                  print("FAILED", mid, e)
+                  bad.append(mid)
+              time.sleep(1.2)
+          print("DELETED:", ok)
+          print("FAILED:", bad)
+          if bad:
+              raise SystemExit(1)
+          PY
