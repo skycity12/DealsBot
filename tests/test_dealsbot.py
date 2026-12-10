@@ -554,6 +554,49 @@ class TestSavingBadge(unittest.TestCase):
         self.assertEqual(self.offers._qty_offer("4 بـــــــــــسعر 3 لبعض المنتجات"), (4, 3))
 
 
+class TestPromoCode(unittest.TestCase):
+    """A code the page states goes in the caption on its own line, next to its offer."""
+
+    def setUp(self):
+        import offers
+        self.offers = offers
+
+    PAGE = ('<html><div>'
+            '<span><label id="greenBadgepctch1">وفر 40%</label>'
+            '<span id="promoMessageCXCWpctch1"> على 2 سلعة (سلع) رمز العرض الترويجي: 923F4BE9</span></span>'
+            '<span><label id="greenBadgepctch2">توفير</label>'
+            '<span id="promoMessageCXCWpctch2"> تسجيل الدخول للاستفادة من الكوبون. '
+            '20% off NBE Visa Signature Credit Cards. '
+            'أدخل الرمز NBEDEC500 عند إتمام الشراء.</span></span>'
+            '</div></html>')
+
+    def test_code_lands_on_its_own_offer(self):
+        found = self.offers.page_offers(self.PAGE)
+        by_kind = {(o["kind"], o.get("percent")): o.get("code") for o in found}
+        self.assertEqual(by_kind[("multi", 40)], "923F4BE9")
+        self.assertEqual(by_kind[("coupon", 20)], "NBEDEC500")
+
+    def test_code_has_its_own_line_after_the_offer(self):
+        lines = self.offers.caption_line(self.offers.page_offers(self.PAGE), 608).splitlines()
+        self.assertEqual(lines[0].count("عند شراء قطعتين"), 1)      # the quantity deal leads
+        self.assertEqual(lines[1], "🎟️ كود العرض: 923F4BE9")
+        self.assertIn("NBE Visa Signature", lines[2])
+        self.assertEqual(lines[3], "🎟️ كود العرض: NBEDEC500")
+
+    def test_code_is_printed_once(self):
+        page = [{"kind": "coupon", "percent": 20, "code": "NBEDEC500",
+                 "condition": {"kind": "card", "name": "NBE Visa Signature"}},
+                {"kind": "coupon", "percent": 25, "code": "NBEDEC500",
+                 "condition": {"kind": "card", "name": "AAIB"}}]
+        line = self.offers.caption_line(page, 608)
+        self.assertEqual(line.count("NBEDEC500"), 1)
+
+    def test_an_offer_without_a_code_gets_no_line(self):
+        line = self.offers.caption_line({"kind": "coupon", "percent": 20,
+                                         "condition": {"kind": "signin"}}, 608)
+        self.assertNotIn("🎟️", line)
+
+
 class TestFreshSeller(unittest.TestCase):
     """The seller comes from the page in hand, so "مش أمازون" cannot be a stale read."""
 
