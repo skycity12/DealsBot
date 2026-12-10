@@ -178,37 +178,47 @@ def channel_recent_asins(handle, days, pages=2):
     out = {}
     cutoff = time.time() - max(float(days or 0), 0) * 86400
     name = str(handle or "Offerhunter2026").lstrip("@")
-    url = CHANNEL_POST_URL.format(name)
-    for _ in range(max(1, pages)):
-        try:
-            r = requests.get(url, headers={"User-Agent": TG_UA}, timeout=20)
-        except requests.RequestException as e:
-            print(f"[channel] {name}: {e}")
+    # t.me/s/<name> is case-sensitive: the wrong case answers with the "Contact"
+    # page (HTTP 200, no posts at all), which would silently disable this guard.
+    names = [name]
+    if name.lower() != name:
+        names.append(name.lower())
+    for name in names:
+        url = CHANNEL_POST_URL.format(name)
+        for _ in range(max(1, pages)):
+            try:
+                r = requests.get(url, headers={"User-Agent": TG_UA}, timeout=20)
+            except requests.RequestException as e:
+                print(f"[channel] {name}: {e}")
+                return out
+            if r.status_code != 200:
+                print(f"[channel] {name}: HTTP {r.status_code}")
+                return out
+            ids = []
+            for block in re.split(r'(?=data-post=")', r.text)[1:]:
+                m = re.match(r'data-post="[^/"]+/(\d+)"', block)
+                if not m:
+                    continue
+                ids.append(int(m.group(1)))
+                dt = re.search(r'datetime="([^"]+)"', block)
+                t = 0.0
+                if dt:
+                    try:
+                        t = datetime.fromisoformat(
+                            dt.group(1).replace("Z", "+00:00")).timestamp()
+                    except ValueError:
+                        t = 0.0
+                if t and t < cutoff:
+                    continue
+                for a in re.findall(r'/dp/([A-Z0-9]{10})', block):
+                    out[a] = max(out.get(a, 0.0), t)
+            if not ids:
+                print(f"[channel] {name}: no posts on the page (wrong handle?)")
+                break
+            if _ + 1 < max(1, pages):
+                url = CHANNEL_POST_URL.format(name) + f"?before={min(ids)}"
+        if out:
             return out
-        if r.status_code != 200:
-            print(f"[channel] {name}: HTTP {r.status_code}")
-            return out
-        ids = []
-        for block in re.split(r'(?=data-post=")', r.text)[1:]:
-            m = re.match(r'data-post="[^/"]+/(\d+)"', block)
-            if not m:
-                continue
-            ids.append(int(m.group(1)))
-            dt = re.search(r'datetime="([^"]+)"', block)
-            t = 0.0
-            if dt:
-                try:
-                    t = datetime.fromisoformat(
-                        dt.group(1).replace("Z", "+00:00")).timestamp()
-                except ValueError:
-                    t = 0.0
-            if t and t < cutoff:
-                continue
-            for a in re.findall(r'/dp/([A-Z0-9]{10})', block):
-                out[a] = max(out.get(a, 0.0), t)
-        if not ids:
-            break
-        url = CHANNEL_POST_URL.format(name) + f"?before={min(ids)}"
     return out
 
 
@@ -1709,8 +1719,11 @@ def bundle_members_in(deals):
 def publish_telegram(deals, ctx):
     s, tz, seen = ctx["s"], ctx["tz"], ctx["seen"]
     if "channel_asins" not in ctx:
+        # t.me/s/<name> is case-sensitive and the preview handle is not always
+        # the same casing as the @handle used in captions, so the config names it.
         ctx["channel_asins"] = channel_recent_asins(
-            s.get("channel_handle") or "Offerhunter2026", s.get("repost_after_days", 1))
+            s.get("channel_preview") or s.get("channel_handle") or "Offerhunter2026",
+            s.get("repost_after_days", 1))
         if ctx["channel_asins"]:
             print(f"[channel] {len(ctx['channel_asins'])} ASINs already on the channel "
                   f"inside the repost window")
