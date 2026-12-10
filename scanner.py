@@ -497,6 +497,18 @@ def tidy_short_names(items):
                 it["cap_name"] = f"{t} {word}"
 
 
+def split_bundle_items(items, cap=None):
+    """Cut a long list into bundles of at most `cap`, the last one taking the rest.
+
+    Six products post as 4 + 2 and ten as 4 + 4 + 2 (owner, Dec 10 2026): nothing is
+    dropped for being over the cap any more, it is posted in a second bundle. A
+    remainder of one is kept as its own chunk; the caller posts that one as a normal
+    single product, because a bundle of one is not a bundle.
+    """
+    cap = cap or BUNDLE_MAX_ITEMS
+    return [items[i:i + cap] for i in range(0, len(items), cap)]
+
+
 def _same_product_family(items):
     """True when the list is one product in other sizes, scents or variants.
 
@@ -517,12 +529,17 @@ def _same_product_family(items):
 
 
 def build_bundle(key, s):
-    """Turn a source link that names several ASINs into one bundle card.
+    """Turn a source link that names several ASINs into bundle cards.
 
     Every member is checked on its own product page with the rules a single lead
     goes through: in stock, a readable price, shipped by Amazon. Members that fail
-    drop out. One survivor posts as the normal single-product card; none means the
-    bundle is retried on a later run."""
+    drop out. What survives posts as bundles of at most BUNDLE_MAX_ITEMS, one card
+    each, the remainder in the last one (owner, Dec 10 2026); a lone survivor, a
+    variant list, or a remainder of one posts as a normal single product. Nothing
+    usable means the bundle is retried on a later run.
+
+    Returns (list of cards, pages used); each card is (key, title, price, list_price,
+    image) with key naming the bundle in BUNDLES or an ASIN for a single."""
     items, used = [], 0
     for a in [x for x in key.split("+") if x]:
         used += 1
@@ -557,12 +574,16 @@ def build_bundle(key, s):
                       "list_price": card[3], "image": card[4], "seller": info})
     if not items:
         BUNDLES.pop(key, None)
-        return None, used
+        return [], used
+
+    def single(it):
+        return (it["asin"], it["title"], it["price"], it["list_price"], it["image"])
+
     if len(items) == 1:
         it = items[0]
         BUNDLES.pop(key, None)
         print(f"[bundle] only {it['asin']} usable -> posting it as a normal single product")
-        return (it["asin"], it["title"], it["price"], it["list_price"], it["image"]), used
+        return [single(it)], used
     items.sort(key=lambda it: it["price"])
     if _same_product_family(items):
         # one product in fifteen sizes and scents is a variant list, not a bundle:
@@ -571,28 +592,38 @@ def build_bundle(key, s):
         BUNDLES.pop(key, None)
         print(f"[bundle] {key}: {len(items)} variants of one product -> posting "
               f"{it['asin']} as a normal single product")
-        return (it["asin"], it["title"], it["price"], it["list_price"], it["image"]), used
-    if len(items) > BUNDLE_MAX_ITEMS:
-        dropped = len(items) - BUNDLE_MAX_ITEMS
-        items = items[:BUNDLE_MAX_ITEMS]     # already sorted: keeps the cheapest
-        print(f"[bundle] {key}: {dropped} more products than the cap, dropped "
-              f"(at most {BUNDLE_MAX_ITEMS} per bundle)")
-    head = items[0]
-    common = _common_prefix_words([it["title"] for it in items])
-    for it in items:
-        it["short"] = bundle_short_name(it["title"], common)
-    tidy_short_names(items)
-    # the saving belongs to the set that is being sold, not to the best single item
-    save = sum((it["list_price"] - it["price"] for it in items
-                if it["list_price"] and it["list_price"] > it["price"]))
-    bkey = "+".join(sorted(it["asin"] for it in items))
-    name = " ".join(common)
-    BUNDLES[bkey] = {"items": items, "seller": head["seller"], "save": save,
-                     "source_key": key,     # the ASIN set the source post named
-                     "title": f"باندل {len(items)} أنواع" + (f" — {name}" if name else "")}
-    print(f"[bundle] {bkey}: {len(items)} variants, from {head['price']:g} EGP, "
-          f"save {save:g} | " + " / ".join(f"{it['short']} {it['price']:g}" for it in items))
-    return (bkey, BUNDLES[bkey]["title"], head["price"], head["list_price"], head["image"]), used
+        return [single(it)], used
+    chunks = split_bundle_items(items)      # 4 + 4 + ... + the rest, nothing dropped
+    if len(chunks) > 1:
+        print(f"[bundle] {key}: {len(items)} products -> "
+              + " + ".join(str(len(c)) for c in chunks) + " across separate bundles")
+    out = []
+    for chunk in chunks:
+        if len(chunk) == 1:
+            # a bundle of one is not a bundle: the remainder posts as a normal single
+            it = chunk[0]
+            print(f"[bundle] {key}: last product {it['asin']} has no partner -> "
+                  f"posting it as a normal single product")
+            out.append(single(it))
+            continue
+        head = chunk[0]
+        # each bundle's name comes from its own contents, not from the whole source
+        common = _common_prefix_words([it["title"] for it in chunk])
+        for it in chunk:
+            it["short"] = bundle_short_name(it["title"], common)
+        tidy_short_names(chunk)
+        # the saving belongs to the set that is being sold, not to the best single item
+        save = sum((it["list_price"] - it["price"] for it in chunk
+                    if it["list_price"] and it["list_price"] > it["price"]))
+        bkey = "+".join(sorted(it["asin"] for it in chunk))
+        name = " ".join(common)
+        BUNDLES[bkey] = {"items": chunk, "seller": head["seller"], "save": save,
+                         "source_key": key,    # the ASIN set the source post named
+                         "title": f"باندل {len(chunk)} أنواع" + (f" — {name}" if name else "")}
+        print(f"[bundle] {bkey}: {len(chunk)} variants, from {head['price']:g} EGP, "
+              f"save {save:g} | " + " / ".join(f"{it['short']} {it['price']:g}" for it in chunk))
+        out.append((bkey, BUNDLES[bkey]["title"], head["price"], head["list_price"], head["image"]))
+    return out, used
 
 
 def _note_offer(asin, html, price, s):
@@ -711,7 +742,7 @@ def build_lead_cards(s, seen, ctx, prod_cache):
             rec["done"] = True
             built, used = build_bundle(asin, s)
             fetched += max(used, 1)
-            if built is None:
+            if not built:
                 rec["done"] = False
                 rec["tries"] = rec.get("tries", 0) + 1
                 if rec["tries"] >= 3:
@@ -719,7 +750,7 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                     rec["gave_up"] = True
                     print(f"[bundle] {asin}: no usable variant after {rec['tries']} checks -> given up")
                 continue
-            cards.append(built)
+            cards.extend(built)      # one card per bundle; a big source splits into several
             continue
         fetched += 1
         try:
