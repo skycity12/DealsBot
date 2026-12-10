@@ -434,6 +434,31 @@ class TestBundleShape(unittest.TestCase):
     def test_bundle_cap_is_four(self):
         self.assertEqual(self.scanner.BUNDLE_MAX_ITEMS, 4)
 
+    def test_six_products_post_as_four_and_two(self):
+        items = [{"asin": f"B{i}"} for i in range(6)]
+        chunks = self.scanner.split_bundle_items(items)
+        self.assertEqual([len(c) for c in chunks], [4, 2])
+
+    def test_ten_products_post_as_four_four_two(self):
+        items = [{"asin": f"B{i}"} for i in range(10)]
+        chunks = self.scanner.split_bundle_items(items)
+        self.assertEqual([len(c) for c in chunks], [4, 4, 2])
+
+    def test_a_remainder_of_one_is_kept_as_its_own_chunk(self):
+        items = [{"asin": f"B{i}"} for i in range(9)]
+        chunks = self.scanner.split_bundle_items(items)
+        self.assertEqual([len(c) for c in chunks], [4, 4, 1])
+
+    def test_splitting_drops_nothing_and_keeps_the_order(self):
+        items = [{"asin": f"B{i}", "price": i} for i in range(7)]
+        chunks = self.scanner.split_bundle_items(items)
+        self.assertEqual([it["asin"] for c in chunks for it in c],
+                         [it["asin"] for it in items])
+
+    def test_a_short_list_stays_one_bundle(self):
+        self.assertEqual([len(c) for c in
+                          self.scanner.split_bundle_items([{"asin": "A"}] * 4)], [4])
+
     def test_label_never_ends_on_a_connector(self):
         name = self.scanner.bundle_short_name(
             "سائل تنظيف الأطباق برائحة: الليمون الأخضر 4 كجم", [])
