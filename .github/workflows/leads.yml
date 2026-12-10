@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  actions: read       # the busy check reads this workflow's own runs
 
 concurrency:
   group: deal-leads        # its own queue: a 5-minute tick no longer waits behind
@@ -27,18 +28,61 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      # An outside scheduler dispatches this workflow every couple of minutes and a
+      # run takes 4-5 minutes, so two runs would overlap and fight over the memory.
+      # Rather than cancel a run in flight (owner, Dec 10 2026: that killed every
+      # run and nothing posted), a dispatch that lands while another leads run is
+      # working exits at once, successfully, without doing any work. The next
+      # dispatch starts the moment the working run is done.
+      - name: Skip when another leads run is already working
+        id: busy
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          busy=$(python - <<'PY'
+          import json, os, sys, urllib.request
+
+          repo = os.environ["GITHUB_REPOSITORY"]
+          me = os.environ["GITHUB_RUN_ID"]
+          url = ("https://api.github.com/repos/%s/actions/workflows/leads.yml/runs"
+                 "?per_page=20" % repo)
+          req = urllib.request.Request(url, headers={
+              "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+              "Accept": "application/vnd.github+json"})
+          try:
+              data = json.load(urllib.request.urlopen(req, timeout=20))
+          except Exception as e:            # never skip because the check failed
+              print("busy check failed (%s); running anyway" % e, file=sys.stderr)
+              print("false")
+              raise SystemExit(0)
+          working = [r["id"] for r in data.get("workflow_runs", [])
+                     if str(r["id"]) != me and r.get("status") == "in_progress"]
+          if working:
+              print("another leads run is working: %s" % working[:5], file=sys.stderr)
+              print("true")
+          else:
+              print("false")
+          PY
+          )
+          echo "busy=$busy" >> "$GITHUB_OUTPUT"
+          echo "busy=$busy"
+
       - uses: actions/checkout@v5
+        if: steps.busy.outputs.busy != 'true' 
         with:
           # always the newest main: a run queued behind another one used to start
           # from the commit that was current when it was queued, without the
           # other run's memory, and reposted the same deals
           ref: main
       - uses: actions/setup-python@v6
+        if: steps.busy.outputs.busy != 'true'
         with:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+        if: steps.busy.outputs.busy != 'true' 
       - name: Lead channel only (mirror all posts)
+        if: steps.busy.outputs.busy != 'true'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -56,7 +100,7 @@ jobs:
           STATE_FILE: "bot_state.leads.json"
         run: python -u scanner.py --leads-only
       - name: Save memory of posted deals (seen.json + bot state)
-        if: always()
+        if: always() && steps.busy.outputs.busy != 'true' 
         run: |
           git config user.name "price-bot"
           git config user.email "bot@users.noreply.github.com"
