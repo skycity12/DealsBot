@@ -625,15 +625,17 @@ def _same_product_family(items):
     return n >= 3 and n >= BUNDLE_FAMILY_SHARE * len(titles)
 
 
-def build_bundle(key, s):
+def build_bundle(key, s, seen=None, posted=None):
     """Turn a source link that names several ASINs into bundle cards.
 
     Every member is checked on its own product page with the rules a single lead
     goes through: in stock, a readable price, shipped by Amazon. Members that fail
-    drop out. What survives posts as bundles of at most BUNDLE_MAX_ITEMS, one card
-    each, the remainder in the last one (owner, Dec 10 2026); a lone survivor, a
-    variant list, or a remainder of one posts as a normal single product. Nothing
-    usable means the bundle is retried on a later run.
+    drop out. A member already posted inside the repost window, in any post, single
+    or bundle, is dropped too (owner, Dec 10 2026): the bundle goes out with what is
+    left instead of waiting for the window. What survives posts as bundles of at
+    most BUNDLE_MAX_ITEMS, one card each, the remainder in the last one (owner,
+    Dec 10 2026); a lone survivor, a variant list, or a remainder of one posts as a
+    normal single product. Nothing usable means the bundle is retried on a later run.
 
     Returns (list of cards, pages used); each card is (key, title, price, list_price,
     image) with key naming the bundle in BUNDLES or an ASIN for a single."""
@@ -658,6 +660,12 @@ def build_bundle(key, s):
         card = product_card(html, a)
         if not card:
             print(f"[bundle] {a}: no price on the page -> dropped from the bundle")
+            continue
+        if seen is not None and already_posted(a, card[2], seen, posted or {}, s):
+            # already on the channel, alone or inside another bundle: it leaves the
+            # bundle and the rest still goes out (owner, Dec 10 2026)
+            print(f"[bundle] {a}: posted inside the last {s['repost_after_days']} "
+                  f"day(s) -> dropped from the bundle")
             continue
         try:
             info = fulfillment_info(html)
@@ -915,7 +923,8 @@ def build_lead_cards(s, seen, ctx, prod_cache):
             break
         if "+" in asin:      # bundle: several ASINs named by one source link
             rec["done"] = True
-            built, used = build_bundle(asin, s)
+            built, used = build_bundle(
+                asin, s, seen=seen, posted=(ctx.get("st0") or {}).get("posted") or {})
             fetched += max(used, 1)
             if not built:
                 rec["done"] = False
