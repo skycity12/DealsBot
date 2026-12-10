@@ -10834,7 +10834,8 @@
    "EgyDiscounts/14029": 1796941213.78187,
    "Discontly/39462": 1796942115.0700538,
    "EgyDiscounts/14033": 1796943012.360369,
-   "Mego_Reviews/34188": 1796943325.1991427
+   "Mego_Reviews/34188": 1796943325.1991427,
+   "Discontly/39464": 1796943676.455294
   },
   "asins": {
    "B0D4WYZ8VG": {
@@ -12494,8 +12495,13 @@
     "done": true
    },
    "B0CQVST8JP": {
-    "t": 1796820013.2823982,
-    "done": true
+    "t": 1796943676.455294,
+    "done": false,
+    "az_price": 3799.0,
+    "az_amazon": true,
+    "tries": 0,
+    "next_check": 1796944876.455294,
+    "blocked": 1
    },
    "B0DPDDNB6F": {
     "t": 1796820013.2823982,
