@@ -778,3 +778,23 @@ class TestCouponLimits(unittest.TestCase):
                "🏪 البائع: أمازون ✅ · 📦 الشحن من أمازون")
         f = precheck.caption_facts(cap)
         self.assertEqual(f["cap"], 400)
+
+
+class TestOneQuantityLine(unittest.TestCase):
+    """One quantity line, the simplest deal only (owner, Dec 10 2026)."""
+
+    def test_two_for_less_wins_and_five_is_dropped(self):
+        import offers
+        pages = [{"kind": "multi", "percent": 25, "pieces": 2, "codes": ["37B24A60"]},
+                 {"kind": "multi", "percent": 5, "pieces": 5},
+                 {"kind": "coupon", "percent": 20, "codes": ["NBEDEC500"],
+                  "condition": {"kind": "card", "name": "NBE Visa Signature", "signin": True}}]
+        line = offers.caption_line(pages, 179)
+        self.assertEqual(line.count("🔁"), 1)
+        self.assertIn("قطعتين", line)
+        self.assertNotIn("5 قطع", line)
+        self.assertIn("NBEDEC500", line)
+
+    def test_a_five_piece_deal_gets_no_line(self):
+        import offers
+        self.assertIsNone(offers.caption_line([{"kind": "multi", "percent": 5, "pieces": 5}], 179))
