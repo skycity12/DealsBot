@@ -44,6 +44,8 @@ class MainBase(unittest.TestCase):
         # the weekly digest is switched off in the live config; these tests are
         # about what the weekly run does, so they turn it back on for themselves
         cfg["weekly"]["enabled"] = True
+        # these tests are about a dry run: the live config posts for real
+        cfg["settings"]["dry_run"] = True
         self.cfg = cfg
         shutil.copy(ROOT / "seen.json", self.dir / "seen.json")
         self.seen_before = (self.dir / "seen.json").read_bytes()
