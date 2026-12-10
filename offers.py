@@ -73,6 +73,10 @@ def _card_name(text):
     m = _BANK_NAME_RE.search(t)
     if m:
         return re.sub(r"\s+", " ", m.group(1)).strip()
+    # "25% discount on AAIB card": the bank's own letters sit in front of "card"
+    m = re.search(r"([A-Z][A-Za-z&.\-]{1,12})\s+(?:credit\s+|debit\s+|prepaid\s+)?cards?\b", t)
+    if m:
+        return m.group(1).strip()
     return ""
 
 
@@ -229,6 +233,14 @@ def _offer_texts(html):
             txt = node.get_text(" ", strip=True)
             if txt and _qty_offer(txt):
                 texts.append(txt)
+    # Saving badges ("وفر 40%" + "على 2 سلعة ..."): the label and the sentence it
+    # belongs to are siblings inside one wrapper, so the wrapper's text is the
+    # offer as the page writes it (owner, Dec 10 2026, post 2107).
+    for node in soup.select("label[id^='greenBadge']"):
+        parent = node.parent
+        txt = parent.get_text(" ", strip=True) if parent is not None else ""
+        if txt:
+            texts.append(txt)
     if not texts:      # no known block: look for the sentences that name an offer
         for node in soup.find_all(
                 string=re.compile(r"buy\s*\d|شراء\s*\d|قطعتين|قطعتان|for the price of", re.I))[:5]:
@@ -260,14 +272,28 @@ def page_offers(html):
         percent = _num(pct.group(1))
         if percent is None or percent <= 0 or percent >= 100:
             continue
+        # The count has to sit in the same clause as the percentage: a "2" picked up
+        # from elsewhere on the page ("700+ سلعة") is not this offer's quantity.
+        near = low[max(0, pct.start() - 80):pct.end() + 80]
         pieces = None
-        if "قطعتين" in low or "قطعتان" in low or "اتنين" in low:
+        if "قطعتين" in near or "قطعتان" in near or "اتنين" in near:
             pieces = 2
         else:
-            m = re.search(r"(?:buy|شراء|تشتر[يى])\D{0,10}(\d{1,2})", low)
+            m = re.search(r"(?:buy|شراء|تشتر[يى])\D{0,10}(\d{1,2})", near)
             if m:
                 pieces = int(m.group(1))
-        kind = "coupon" if any(h in low for h in ("كوبون", "coupon", "voucher")) else "multi"
+        if pieces is None:
+            # "وفر 40% على 2 سلعة", "save 40% on 2 items": the page names the count
+            # after the saving, not after a "buy" verb (post 2107, Dec 10 2026)
+            m = re.search(r"(?:علي|on)\s*(\d{1,2})\s*(?:سلعه|سلع|قطعه|قطع|منتج|منتجات|items?|pieces?)", near)
+            if m:
+                pieces = int(m.group(1))
+        if pieces is not None and not 2 <= pieces <= 6:
+            pieces = None      # not a quantity deal anyone writes: a stray number
+        # a percentage that comes with a piece count is a quantity deal: the line
+        # has to say what one piece costs, not only that a coupon exists
+        kind = "multi" if pieces else (
+            "coupon" if any(h in low for h in ("كوبون", "coupon", "voucher")) else "multi")
         key = (kind, percent, pieces)
         if key in seen:
             continue
@@ -306,12 +332,14 @@ def _line_for(offer, price):
         n = offer["pieces"]
         unit = price * (1 - percent / 100.0)
         total = unit * n
-        words = "قطعتين" if n == 2 else f"{n} قطع"
+        unit_txt = f"{unit:,.2f}".rstrip("0").rstrip(".")
+        total_txt = f"{total:,.2f}".rstrip("0").rstrip(".")
+        words = {2: "قطعتين", 3: "٣ قطع", 4: "٤ قطع"}.get(n, f"{n} قطع")
         tail = ""
         if cond and cond.get("kind") == "card" and cond.get("name"):
             tail = f" · بكارت {cond['name']}"
-        return (f"🔁 عند شراء {words}: القطعة تطلع <b>{unit:,.0f} جنيه</b> "
-                f"(خصم {percent:.0f}% على الكمية · الاتنين <b>{total:,.0f} جنيه</b>){tail}")
+        return (f"🔁 عند شراء {words}: القطعة تطلع <b>{unit_txt} جنيه</b> "
+                f"(خصم {percent:.0f}% على الكمية · الاتنين <b>{total_txt} جنيه</b>){tail}")
     if cond and cond.get("kind") == "card":
         name = cond.get("name") or ""
         line = (f"💳 خصم {percent:.0f}% بكارت {name}" if name
