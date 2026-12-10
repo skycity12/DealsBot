@@ -493,6 +493,15 @@ class TestQuantityOffer(unittest.TestCase):
         self.assertIn("42.5 جنيه", line)        # what one bag then costs
         self.assertNotIn("42.50", line)
 
+    def test_the_same_offer_twice_prints_once(self):
+        page = [{"kind": "coupon", "percent": 20,
+                 "condition": {"kind": "card", "name": "NBE Visa Signature", "signin": True}},
+                {"kind": "coupon", "percent": 20, "pieces": 70,
+                 "condition": {"kind": "card", "name": "NBE Visa Signature", "signin": True}}]
+        line = self.offers.caption_line(page, 85)
+        self.assertEqual(len(line.splitlines()), 1)
+        self.assertEqual(line.count("NBE Visa Signature"), 1)
+
     def test_a_page_with_two_offers_gets_two_lines(self):
         page = [{"kind": "qty", "pieces": 2, "pay": 1},
                 {"kind": "coupon", "percent": 20,
