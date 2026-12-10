@@ -782,8 +782,10 @@ def _note_offer(asin, html, price, s):
             for p in pages)
         print(f"[offer] {asin}: page shows {shown} | {pages[0]['quote'][:70]}")
     elif src:
+        from_source = src.get("kind") == "qty" and src.get("pieces") == 2 and src.get("pay")
         print(f"[offer] {asin}: source claims {src.get('kind')}"
-              f"{' ' + str(src.get('claim')) if src.get('claim') else ''}, page shows nothing -> not stated")
+              f"{' ' + str(src.get('claim')) if src.get('claim') else ''}, page shows nothing -> "
+              + ("quantity line from the source post" if from_source else "not stated"))
     line = offers.caption_line(pages, price, src)
     if line:
         LEAD_OFFER_LINES[asin] = line
