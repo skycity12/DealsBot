@@ -572,7 +572,7 @@ class TestPromoCode(unittest.TestCase):
 
     def test_code_lands_on_its_own_offer(self):
         found = self.offers.page_offers(self.PAGE)
-        by_kind = {(o["kind"], o.get("percent")): o.get("code") for o in found}
+        by_kind = {(o["kind"], o.get("percent")): (o.get("codes") or [None])[0] for o in found}
         self.assertEqual(by_kind[("multi", 40)], "923F4BE9")
         self.assertEqual(by_kind[("coupon", 20)], "NBEDEC500")
 
@@ -584,12 +584,30 @@ class TestPromoCode(unittest.TestCase):
         self.assertEqual(lines[3], "🎟️ كود العرض: NBEDEC500")
 
     def test_code_is_printed_once(self):
-        page = [{"kind": "coupon", "percent": 20, "code": "NBEDEC500",
+        page = [{"kind": "coupon", "percent": 20, "codes": ["NBEDEC500"],
                  "condition": {"kind": "card", "name": "NBE Visa Signature"}},
-                {"kind": "coupon", "percent": 25, "code": "NBEDEC500",
+                {"kind": "coupon", "percent": 25, "codes": ["NBEDEC500"],
                  "condition": {"kind": "card", "name": "AAIB"}}]
         line = self.offers.caption_line(page, 608)
         self.assertEqual(line.count("NBEDEC500"), 1)
+
+    def test_every_code_on_the_page_is_printed(self):
+        page = [{"kind": "multi", "pieces": 2, "percent": 40, "codes": ["923F4BE9"]},
+                {"kind": "coupon", "percent": 20, "codes": ["NBEDEC500"],
+                 "condition": {"kind": "card", "name": "NBE Visa Signature"}},
+                {"kind": "coupon", "percent": 25, "codes": ["AAIB25"],
+                 "condition": {"kind": "card", "name": "AAIB"}}]
+        line = self.offers.caption_line(page, 608)
+        for code in ("923F4BE9", "NBEDEC500", "AAIB25"):
+            self.assertIn("🎟️ كود العرض: " + code, line.splitlines())
+        self.assertEqual(sum(1 for l in line.splitlines() if l.startswith("🎟️")), 3)
+
+    def test_two_codes_on_one_offer_both_print(self):
+        page = [{"kind": "coupon", "percent": 20, "codes": ["NBEDEC500", "EXTRA50"],
+                 "condition": {"kind": "card", "name": "NBE Visa Signature"}}]
+        line = self.offers.caption_line(page, 608)
+        self.assertIn("NBEDEC500", line)
+        self.assertIn("EXTRA50", line)
 
     def test_an_offer_without_a_code_gets_no_line(self):
         line = self.offers.caption_line({"kind": "coupon", "percent": 20,
