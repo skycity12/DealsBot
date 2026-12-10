@@ -43,8 +43,8 @@ def _num(text):
 def caption_facts(caption):
     """What the caption actually prints, line by line."""
     out = {"price": None, "list_price": None, "discount_pct": None,
-           "saved": None, "seller": None, "shipping": None,
-           "offers": [], "codes": [], "from_price": None}
+           "saved": None, "seller": None, "shipping": None, "cap": None,
+           "min": None, "offers": [], "codes": [], "from_price": None}
     for raw in (caption or "").splitlines():
         line = _plain(raw)
         if not line:
@@ -63,6 +63,14 @@ def caption_facts(caption):
             out["seller"] = line
         elif line.startswith("📦 الشحن"):
             out["shipping"] = line
+        elif "بحد أقصى" in line or "بحد أدنى" in line:
+            m = re.search(r"بحد أقصى ([\d,\.]+)", line)
+            if m:
+                out["cap"] = _num(m.group(1))
+            m = re.search(r"بحد أدنى ([\d,\.]+)", line)
+            if m:
+                out["min"] = _num(m.group(1))
+            out["offers"].append(line)
         elif line.startswith("🎟️ كود العرض"):
             out["codes"].append(line.split(":")[-1].strip())
             out["offers"].append(line)
@@ -99,6 +107,16 @@ def page_facts(d, s, html):
     }
 
 
+def _in_text(value, text):
+    """Is this number in the page/post text at all, with or without separators?"""
+    if value is None or not text:
+        return False
+    for form in (f"{value:g}", f"{value:,.0f}", f"{value:.0f}", str(int(value))):
+        if form in text:
+            return True
+    return False
+
+
 def _same(a, b, tol=0.5):
     if a is None or b is None:
         return a is None and b is None
@@ -116,8 +134,17 @@ def check(d, caption, s, html=None):
         return {"ok": False, "problems": ["الصفحة بتقول غير متوفر دلوقتي"], "facts": None,
                 "diffs": []}
     facts = page_facts(d, s, html)
+    src_text = _m().LEAD_SOURCE_RAW.get(d["asin"]) or ""
+    price_source = "page"
     if facts["price"] is None:
-        problems.append("مش قادر أقرا سعر المنتج من الصفحة")
+        # no price on the page: the source post's own words are the only other
+        # place a price may come from (owner, Dec 10 2026)
+        if printed["price"] is not None and _in_text(printed["price"], src_text):
+            price_source = "post"
+            facts["price_source"] = "نص البوست المصدر (الصفحة مفيهاش سعر)"
+        else:
+            problems.append("مش قادر أقرا سعر المنتج من الصفحة، والسعر المطبوع "
+                            "مش موجود في نص البوست المصدر")
 
     # --- price / list price / discount -------------------------------------
     if facts["price"] is not None:
@@ -145,6 +172,12 @@ def check(d, caption, s, html=None):
             problems.append("سطور العروض في الكابشن مختلفة عن اللي على الصفحة دلوقتي: "
                             f"كابشن={have} صفحة={want_lines}")
         page_text = html
+        for key, label in (("cap", "السقف"), ("min", "الحد الأدنى")):
+            val = printed.get(key)
+            if val is None:
+                continue
+            if not _in_text(val, page_text):
+                problems.append(f"{label} المطبوع {val:g} مش موجود في نص الصفحة")
         for code in printed["codes"]:
             if code and code not in page_text:
                 problems.append(f"الكود {code} مش موجود في الصفحة")
