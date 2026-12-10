@@ -188,14 +188,19 @@ def channel_recent_asins(handle, days, pages=2):
         for _ in range(max(1, pages)):
             try:
                 r = requests.get(url, headers={"User-Agent": TG_UA}, timeout=20)
-            except requests.RequestException as e:
+            except Exception as e:      # never let this guard take a run down
                 print(f"[channel] {name}: {e}")
                 return out
             if r.status_code != 200:
                 print(f"[channel] {name}: HTTP {r.status_code}")
                 return out
             ids = []
-            for block in re.split(r'(?=data-post=")', r.text)[1:]:
+            try:
+                blocks = re.split(r'(?=data-post=")', r.text)[1:]
+            except Exception as e:
+                print(f"[channel] {name}: unreadable page ({e})")
+                return out
+            for block in blocks:
                 m = re.match(r'data-post="[^/"]+/(\d+)"', block)
                 if not m:
                     continue
