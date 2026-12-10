@@ -733,6 +733,27 @@ def build_bundle(key, s):
     return out, used
 
 
+def price_from_source(card, rec):
+    """The price the source post itself states, when it states one.
+
+    Owner, Dec 10 2026: the source post is the reference for the price the buyer
+    pays; the product page keeps supplying the was-price and the discount. A page
+    that cannot be read leaves the post with the price alone (no was-price, no
+    percentage)."""
+    post_price = (rec or {}).get("az_price")
+    if not post_price or not card or not card[2]:
+        return card
+    try:
+        post_price = float(post_price)
+    except (TypeError, ValueError):
+        return card
+    if abs(post_price - float(card[2])) <= 0.5:
+        return card
+    print(f"[leads] {card[0]}: price from the source post {post_price:g} "
+          f"(page says {card[2]:g})")
+    return (card[0], card[1], post_price, card[3], card[4])
+
+
 def _note_offer(asin, html, price, s):
     """Look for the offer the source post claimed in the page's own promotion block.
 
@@ -985,6 +1006,7 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                   f"blocked={amazon_verify.looks_blocked(html)} | {page_hint(html)}")
             continue
         prod_cache[asin] = html
+        card = price_from_source(card, rec)
         cards.append(card)
         _note_offer(asin, html, card[2], s)
         print(f"[leads] {asin}: {card[2]:g} (list {card[3]}) | {card[1][:60]}")
