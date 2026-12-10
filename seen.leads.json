@@ -10504,7 +10504,8 @@
    "AmazonEgyptOffers/23690": 1796910198.4859085,
    "AmazonEgyptOffers/23691": 1796910198.4859085,
    "EgyDiscounts/14008": 1796911229.1361268,
-   "Deals3alMashy/18687": 1796911631.4381325
+   "Deals3alMashy/18687": 1796911631.4381325,
+   "Mego_Reviews/34154": 1796911704.7844121
   },
   "asins": {
    "B0D4WYZ8VG": {
@@ -13117,6 +13118,12 @@
     "done": true,
     "requeue": 1,
     "tries": 0
+   },
+   "B08WJNJLTW": {
+    "t": 1796911704.7844121,
+    "done": false,
+    "next_check": 1796912904.7844121,
+    "blocked": 1
    }
   }
  }
