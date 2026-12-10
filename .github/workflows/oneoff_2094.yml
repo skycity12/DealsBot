@@ -1,4 +1,6 @@
 # One-off: rewrite the caption of post 2094 in place and put its buttons back.
+# The caption below is what the bot's own build_caption makes from the page read on
+# Dec 10 2026 (price 85, page shows 2-for-1 + NBE card coupon, seller Amazon).
 # Runs once on push, then the file is deleted from the repository.
 name: One-off edit post 2094
 
@@ -28,46 +30,35 @@ jobs:
           TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
         run: |
           python - <<'PY'
-          import json, os, sys
+          import base64, json, os, sys
           from urllib.parse import quote
           import requests
           import scanner as S
-          import offers
 
           ASIN = "B0B8H3J3WD"
           MSG = 2094
-          TITLE = "كيس توفي من ايكليرز، 200 جرام"
+          CAP_B64 = """          8J+Pt++4jyA8Yj7Ys9i52LEg2YTZgti32Kk8L2I+Cgrwn5uNIDxiPtmD2YrYsyDYqtmI2YHZiiDZ
+          hdmGINin2YrZg9mE2YrYsdiy2IwgMjAwINis2LHYp9mFPC9iPgoK4pyFINin2YTYs9i52LE6IDxi
+          Pjg1INis2YbZitmHPC9iPgrwn5SBINmC2LfYudiq2YrZhiDYqNiz2LnYsSDZgti32LnYqTog2KfY
+          r9mB2LkgPGI+ODUg2KzZhtmK2Yc8L2I+INmI2KrYp9iu2K8g2KfYqtmG2YrZhiAo2KfZhNmC2LfY
+          udipIDxiPjQyLjUg2KzZhtmK2Yc8L2I+KQrwn5KzINiu2LXZhSAyMCUg2KjZg9in2LHYqiBOQkUg
+          VmlzYSBTaWduYXR1cmUg4oCUINmE2KfYstmFINiq2LPYrNmEINiv2K7ZiNmECvCfj6og2KfZhNio
+          2KfYpti5OiDYo9mF2KfYstmI2YYg4pyFIMK3IPCfk6Yg2KfZhNi02K3ZhiDZhdmGINij2YXYp9iy
+          2YjZhgoKI9i52LHZiNi2X9ij2YXYp9iy2YjZhgoK4o+x77iPINin2YTYs9i52LEg2YjZgtiqINin
+          2YTZhti02LEg2YjZhdmF2YPZhiDZitiq2LrZitixINmB2Yog2KPZiiDZhNit2LjYqQoK8J+ToiDY
+          p9i02KrYsdmDINmB2YogwqvYtdmK2ZHYp9ivINin2YTYudix2YjYtsK7INi52LTYp9mGINiq2YjY
+          tdmE2YMg2KPZgtmI2Ykg2KfZhNi52LHZiNi2INij2YjZhCDYqNij2YjZhAoKI9mF2KrZhtmI2Lk="""
 
           s = json.load(open("scanner_config.json", encoding="utf-8"))["settings"]
-          html = S.fetch_page(f"https://www.amazon.eg/dp/{ASIN}")
-          price = S.page_price(html)
-          print("price:", price)
-          try:
-              info = S.fulfillment_info(html)
-          except S.PageBlocked:
-              print("page blocked -> not editing")
-              sys.exit(1)
-          print("fulfillment:", info)
-          if not price or not info or info.get("shipped_by_amazon") is None:
-              print("price/seller unreadable -> not editing")
-              sys.exit(1)
-
-          pages = offers.page_offers(html)
-          line = offers.caption_line(pages, price)
-          print("offers:", pages)
-          print("offer line:", line)
-
-          cap = S.build_caption(TITLE, price, None, 0, s, "#عروض_أمازون", seller=info,
-                                category={"hashtag": "#متنوع"}, cheap=True,
-                                offer_line=line)
+          cap = base64.b64decode(CAP_B64).decode("utf-8")
           print("--- caption ---")
           print(cap)
           print("--- end ---")
           if len(cap) > 1024:
               print("caption over 1024 chars -> not editing")
               sys.exit(1)
-          if "بسعر قطعة" not in cap:
-              print("quantity line missing -> not editing")
+          if "بسعر قطعة" not in cap or "البائع: أمازون" not in cap:
+              print("caption lost a line -> not editing")
               sys.exit(1)
 
           tok = os.environ["TELEGRAM_BOT_TOKEN"]
