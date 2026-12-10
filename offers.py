@@ -394,6 +394,8 @@ def _line_for(offer, price):
     cond = offer.get("condition") or _condition(offer.get("quote") or "")
     if offer.get("kind") == "multi" and offer.get("pieces"):
         n = offer["pieces"]
+        if n != 2:
+            return None      # never "اشتري ٥": one simple deal, two for less
         unit = price * (1 - percent / 100.0)
         total = unit * n
         unit_txt = f"{unit:,.2f}".rstrip("0").rstrip(".")
@@ -438,10 +440,11 @@ def caption_line(page, price, source=None):
     if not page or not price:
         return None
     found = page if isinstance(page, list) else [page]
-    # the quantity deal is the offer a buyer acts on first, so it leads; the rest
-    # keep the page's own order
-    ordered = ([o for o in found if o.get("pieces")]
-               + [o for o in found if not o.get("pieces")])
+    # One quantity line only, and only the simplest deal: two for less (owner,
+    # Dec 10 2026). A page that also states "5 قطع" or a tiered deal gets no line
+    # for it: the post shows the deal a buyer actually takes, not a ladder.
+    two = [o for o in found if o.get("pieces") == 2]
+    ordered = ([two[0]] if two else []) + [o for o in found if not o.get("pieces")]
     lines, seen_codes = [], set()
     for o in ordered:    # one line per distinct offer: the page often states the same
         ln = _line_for(o, price)   # coupon twice (a badge and the promo block), and a
