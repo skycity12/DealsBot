@@ -15,7 +15,9 @@ permissions:
 
 concurrency:
   group: deal-leads        # its own queue: a 5-minute tick no longer waits behind
-  cancel-in-progress: false # the 14-minute Amazon scan
+  # Owner, Dec 10 2026: only the newest tick runs. A queued tick that is already
+  # out of date is cancelled instead of piling up (23 cancelled runs in 24 h).
+  cancel-in-progress: true
 
 jobs:
   leads:
