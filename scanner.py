@@ -402,7 +402,9 @@ BUNDLE_FAMILY_SHARE = 0.4  # one product line covering this much of the list = v
 # a short label must never end on one of these: it reads as a cut sentence
 DANGLING_WORDS = {"من", "مع", "في", "على", "برائحة", "بنكهة", "بلون", "بال", "ال",
                   "و", "أو", "حجم", "لون", "عدد", "سعة", "قدرة", "نوع"}
+LEAD_SOURCE_RAW = {}   # the source post's own words, for the price fallback (owner, Dec 10 2026)
 LEAD_SOURCE_TEXT = {}  # asin -> the source post's own words, to know what offer it claims
+LEAD_SOURCE_RAW = {}   # asin -> the whole post text: the only other place a price may come from
 LEAD_OFFER_LINES = {}  # asin -> caption line for an offer the Amazon page itself confirmed
 
 _AR_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩٫٬،", "0123456789.,,")
@@ -713,6 +715,7 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                     # the post's own words, parsed: an offer written in the channel
                     # text is evidence of what the deal is (owner, Dec 10 2026)
                     LEAD_SOURCE_TEXT[a] = offers.source_offer(text) or text
+                    LEAD_SOURCE_RAW[a] = text
                 rec = book["asins"].get(a)
                 if rec is not None and pid in post_info:
                     rec["az_price"], rec["az_amazon"] = post_info[pid]
