@@ -91,6 +91,56 @@ def _group_name(text):
     return ""
 
 
+# Quantity deals that name no percentage at all: "Get 2 for the price of 1",
+# "3 for 2", "قطعتين بسعر قطعة", "واحدة مجانًا" (owner, Dec 10 2026). The page's
+# own words carry the numbers; the caption turns them into what one piece costs.
+_QTY_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
+_QTY_WORDS = {"قطعه": 1, "قطعة": 1, "واحده": 1, "واحدة": 1, "قطعتين": 2, "قطعتان": 2,
+              "اتنين": 2, "اثنين": 2, "تلاته": 3, "ثلاثه": 3, "تلاتة": 3, "ثلاثة": 3,
+              "اربعه": 4, "أربعة": 4, "اربع": 4}
+
+
+def _qty_num(token):
+    """A quantity written as a digit, an Arabic-Indic digit or an Arabic word."""
+    t = (token or "").strip().translate(_QTY_DIGITS)
+    if t.isdigit():
+        return int(t)
+    return _QTY_WORDS.get(t.translate(str.maketrans({"ة": "ه"}))) or _QTY_WORDS.get(t)
+
+
+def _qty_offer(text):
+    """(pieces, pay) for a quantity deal, or None. pay = how many of them you pay for.
+
+    "Get 2 for the price of 1" -> (2, 1); "3 for 2" -> (3, 2); "buy 1 get 1 free"
+    -> (2, 1); "قطعتين بسعر قطعة" -> (2, 1). Nothing is inferred from a phrase that
+    does not state both numbers.
+    """
+    t = _norm(text).translate(_QTY_DIGITS)
+    if not t:
+        return None
+    m = re.search(r"(\d{1,2})\s*for\s*(?:the\s*price\s*of\s*)?(\d{1,2})\b", t)
+    if m:
+        pieces, pay = int(m.group(1)), int(m.group(2))
+        if 1 < pieces <= 6 and 1 <= pay < pieces:
+            return pieces, pay
+    m = re.search(r"buy\s*(\d{1,2})[^.\n]{0,25}?get\s*(\d{1,2})\s*(?:more\s*)?free", t)
+    if m:
+        buy, free = int(m.group(1)), int(m.group(2))
+        if 1 <= buy <= 5 and 1 <= free <= 5:
+            return buy + free, buy
+    m = re.search(r"(\d{1,2}|قطعتين|قطعتان|اتنين|اثنين|تلاته|ثلاثه|تلاتة|ثلاثة|قطعه|قطعة)"
+                  r"\s*(?:بسعر|ب\s*سعر)\s*"
+                  r"(\d{1,2}|قطعه|قطعة|واحده|واحدة|اتنين|تلاته|ثلاثه)", t)
+    if m:
+        pieces, pay = _qty_num(m.group(1)), _qty_num(m.group(2))
+        if pieces and pay and 1 < pieces <= 6 and 1 <= pay < pieces:
+            return pieces, pay
+    m = re.search(r"(?:واحده|واحدة|قطعه|قطعة)\s*(?:اضافيه|اضافية)?\s*(?:مجان(?:ا|ه)?|ببلاش)", t)
+    if m:
+        return 2, 1                      # one free with one bought
+    return None
+
+
 # Amazon's own promotion blocks. Anything found in them is the page speaking.
 _PROMO_SELECTORS = (
     "#promoPriceBlockMessage_feature_div",
@@ -163,10 +213,9 @@ def source_offer(text):
             "quote": re.sub(r"\s+", " ", (text or "").strip())[:120]}
 
 
-def page_offer(html):
-    """The offer the Amazon page itself shows: {kind, pieces, percent, quote} or None."""
-    if not html:
-        return None
+def _offer_texts(html):
+    """The page's own offer sentences: promotion blocks, the savings badge, and any
+    sentence naming a quantity deal, wherever the page keeps it."""
     soup = BeautifulSoup(html, "html.parser")
     texts = []
     for sel in _PROMO_SELECTORS:
@@ -174,10 +223,36 @@ def page_offer(html):
             txt = node.get_text(" ", strip=True)
             if txt:
                 texts.append(txt)
-    if not texts:      # no known block: look for a sentence that names a quantity and a %
-        for node in soup.find_all(string=re.compile(r"buy\s*\d|شراء\s*\d|قطعتين|قطعتان", re.I))[:5]:
+    for sel in ("#corePriceDisplay_desktop_feature_div", "#corePrice_feature_div",
+                "#buybox", "#rightCol", "#centerCol", "#ppd"):
+        for node in soup.select(sel):
+            txt = node.get_text(" ", strip=True)
+            if txt and _qty_offer(txt):
+                texts.append(txt)
+    if not texts:      # no known block: look for the sentences that name an offer
+        for node in soup.find_all(
+                string=re.compile(r"buy\s*\d|شراء\s*\d|قطعتين|قطعتان|for the price of", re.I))[:5]:
             texts.append(str(node).strip())
-    for txt in texts:
+    return texts
+
+
+def page_offers(html):
+    """Every offer the Amazon page itself shows, in the page's own words.
+
+    A percentage promotion and a quantity deal are separate offers and both can be
+    on the page at once (the toffee page carried a 2-for-1 and an NBE card coupon),
+    so this returns a list: [{kind, pieces, pay, percent, quote, condition}, ...].
+    """
+    if not html:
+        return []
+    out, seen = [], set()
+    for txt in _offer_texts(html):
+        qty = _qty_offer(txt)
+        if qty and ("qty", qty) not in seen:
+            seen.add(("qty", qty))
+            out.append({"kind": "qty", "pieces": qty[0], "pay": qty[1], "percent": None,
+                        "quote": txt[:160], "condition": _condition(txt)})
+            continue
         low = _norm(txt)
         pct = _PCT_RE.search(low)
         if not pct:
@@ -193,27 +268,42 @@ def page_offer(html):
             if m:
                 pieces = int(m.group(1))
         kind = "coupon" if any(h in low for h in ("كوبون", "coupon", "voucher")) else "multi"
-        return {"kind": kind, "pieces": pieces, "percent": percent, "quote": txt[:160],
-                "condition": _condition(txt)}
-    return None
+        key = (kind, percent, pieces)
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append({"kind": kind, "pieces": pieces, "percent": percent, "quote": txt[:160],
+                    "condition": _condition(txt)})
+    return out
 
 
-def caption_line(page, price, source=None):
-    """The caption line for a page-confirmed offer, or None when nothing qualifies.
+def page_offer(html):
+    """The first offer the page shows, or None. Kept for callers that want one."""
+    offers_found = page_offers(html)
+    return offers_found[0] if offers_found else None
 
-    The condition the page states and the price it produces sit in the same line,
-    and every number comes from the page: the single price it showed, times the
-    discount its own promotion block states. A page that names no condition, and
-    shows no plain coupon, gets no line.
-    """
-    if not page or not price:
+
+def _line_for(offer, price):
+    """The caption line for one page-confirmed offer, or None when it earns none."""
+    if not offer or not price:
         return None
-    percent = page.get("percent")
+    if offer.get("kind") == "qty" and offer.get("pieces") and offer.get("pay"):
+        # what the buyer actually pays for the set, and what one piece then costs
+        pieces, pay = offer["pieces"], offer["pay"]
+        total = price * pay
+        per = total / pieces
+        per_txt = f"{per:,.2f}".rstrip("0").rstrip(".")
+        head = {2: "قطعتين", 3: "٣ قطع", 4: "٤ قطع"}.get(pieces, f"{pieces} قطع")
+        paid = {1: "بسعر قطعة", 2: "بسعر اتنين"}.get(pay, f"بسعر {pay}")
+        take = {2: "اتنين", 3: "تلاتة", 4: "أربعة"}.get(pieces, f"{pieces}")
+        return (f"🔁 {head} {paid}: ادفع <b>{total:,.0f} جنيه</b> وتاخد {take} "
+                f"(القطعة <b>{per_txt} جنيه</b>)")
+    percent = offer.get("percent")
     if not percent:
         return None
-    cond = page.get("condition") or _condition(page.get("quote") or "")
-    if page.get("kind") == "multi" and page.get("pieces"):
-        n = page["pieces"]
+    cond = offer.get("condition") or _condition(offer.get("quote") or "")
+    if offer.get("kind") == "multi" and offer.get("pieces"):
+        n = offer["pieces"]
         unit = price * (1 - percent / 100.0)
         total = unit * n
         words = "قطعتين" if n == 2 else f"{n} قطع"
@@ -235,7 +325,24 @@ def caption_line(page, price, source=None):
         name = cond.get("name") or ""
         return (f"👥 خصم {percent:.0f}% {name}".strip() if name
                 else f"👥 خصم {percent:.0f}% لمجموعة معينة")
-    if page.get("kind") == "coupon":
+    if offer.get("kind") == "coupon":
         # a coupon with no card, bank, group or sign-in named: anyone can apply it
         return f"🎟️ كوبون خصم {percent:.0f}% — فعّله قبل الدفع"
     return None
+
+
+def caption_line(page, price, source=None):
+    """Every caption line for the page-confirmed offers, joined by a newline.
+
+    `page` is one offer dict or a list of them; None when nothing qualifies. Every
+    number comes from the page: the single price it showed, times the offer its own
+    block states. A page whose text names no condition gets no line for it, and a
+    quantity deal always prints what the set costs and what one piece then costs,
+    so the caption never shows a price higher than what the buyer pays
+    (owner, Dec 10 2026).
+    """
+    if not page or not price:
+        return None
+    found = page if isinstance(page, list) else [page]
+    lines = [ln for ln in (_line_for(o, price) for o in found) if ln]
+    return "\n".join(lines) if lines else None
