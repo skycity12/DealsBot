@@ -462,6 +462,60 @@ class TestBundleShape(unittest.TestCase):
         self.assertEqual([len(c) for c in
                           self.scanner.split_bundle_items([{"asin": "A"}] * 4)], [4])
 
+class TestBundleDropsPostedItems(unittest.TestCase):
+    """A bundle skips the members already posted in the window (owner, Dec 10 2026).
+
+    The rest of the bundle still goes out; when one product is left it posts as a
+    normal single product, never as a bundle of one.
+    """
+
+    PAGE = ('<div id="productTitle">منتج رقم {a} للاختبار</div>'
+            '<div id="corePrice_feature_div"><span class="priceToPay">'
+            '<span class="a-offscreen">EGP100</span></span></div>'
+            '<span class="a-price a-text-price"><span class="a-offscreen">EGP150</span></span>'
+            '<a id="sellerProfileTriggerId">Shop</a>'
+            '<div id="fulfillerInfoFeature_feature_div">Ships from Amazon</div>')
+
+    def setUp(self):
+        import scanner
+        self.scanner = scanner
+        self.saved = dict(scanner.BUNDLES)
+        scanner.BUNDLES.clear()
+        self.s = json.loads((ROOT / "scanner_config.json").read_text(encoding="utf-8"))["settings"]
+        self.s["repost_after_days"] = 1
+        self.s["repost_min_drop"] = 0.1
+
+    def tearDown(self):
+        self.scanner.BUNDLES.clear()
+        self.scanner.BUNDLES.update(self.saved)
+
+    def _build(self, recent):
+        page = lambda a: self.PAGE.format(a=a)  # noqa: E731
+        seen = {"asins": {a: {"price": 100, "t": time.time() - 60} for a in recent}, "fps": {}}
+        with mock.patch.object(self.scanner, "fetch_page", lambda url, retries=4: page(url.split("/dp/")[1][:10])), \
+                mock.patch.object(self.scanner.time, "sleep", lambda *_: None):
+            return self.scanner.build_bundle("B0AAAAAAAA+B0BBBBBBBB+B0CCCCCCCC",
+                                             self.s, seen=seen, posted={})
+
+    def test_a_posted_member_leaves_the_bundle(self):
+        cards, _ = self._build(["B0BBBBBBBB"])
+        self.assertEqual(len(cards), 1)
+        self.assertEqual(cards[0][0], "B0AAAAAAAA+B0CCCCCCCC")
+        self.assertEqual([it["asin"] for it in self.scanner.BUNDLES[cards[0][0]]["items"]],
+                         ["B0AAAAAAAA", "B0CCCCCCCC"])
+
+    def test_two_posted_members_leave_one_product_which_posts_alone(self):
+        cards, _ = self._build(["B0AAAAAAAA", "B0BBBBBBBB"])
+        self.assertEqual(len(cards), 1)
+        self.assertEqual(cards[0][0], "B0CCCCCCCC")          # an ASIN key: a single post
+        self.assertNotIn("B0CCCCCCCC", self.scanner.BUNDLES)
+
+    def test_nothing_posted_keeps_the_whole_bundle(self):
+        cards, _ = self._build([])
+        self.assertEqual(len(cards), 1)
+        self.assertEqual(len(self.scanner.BUNDLES[cards[0][0]]["items"]), 3)
+
+
 class TestQuantityOffer(unittest.TestCase):
     """A "2 for the price of 1" deal is read and priced, not dropped for having no %."""
 
