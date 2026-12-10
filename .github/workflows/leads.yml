@@ -15,9 +15,12 @@ permissions:
 
 concurrency:
   group: deal-leads        # its own queue: a 5-minute tick no longer waits behind
-  # Owner, Dec 10 2026: only the newest tick runs. A queued tick that is already
-  # out of date is cancelled instead of piling up (23 cancelled runs in 24 h).
-  cancel-in-progress: true
+  # Owner, Dec 10 2026 asked for cancel-in-progress: true. Reverted the same hour:
+  # something dispatches this workflow every minute (event=workflow_dispatch) while
+  # a run takes 4-5 minutes, so with cancel-in-progress every new dispatch killed
+  # the run in flight and nothing ever finished (13:53-13:58, six cancellations in a
+  # row, no posts). Left false until the dispatch cadence is settled.
+  cancel-in-progress: false
 
 jobs:
   leads:
