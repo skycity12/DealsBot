@@ -10515,7 +10515,8 @@
    "AmazonEgyptOffers/23694": 1796912965.286765,
    "AmazonEgyptOffers/23695": 1796913135.5469265,
    "Deals3alMashy/18694": 1796913614.6404035,
-   "Discontly/39428": 1796913614.6404035
+   "Discontly/39428": 1796913614.6404035,
+   "AmazonEgyptOffers/23696": 1796914213.1007097
   },
   "asins": {
    "B0D4WYZ8VG": {
@@ -13116,6 +13117,12 @@
     "done": true,
     "requeue": 2,
     "tries": 0
+   },
+   "B08WJKZB3S": {
+    "t": 1796914213.1007097,
+    "done": false,
+    "next_check": 1796915413.1007097,
+    "blocked": 1
    }
   }
  }
