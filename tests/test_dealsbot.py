@@ -798,3 +798,85 @@ class TestOneQuantityLine(unittest.TestCase):
     def test_a_five_piece_deal_gets_no_line(self):
         import offers
         self.assertIsNone(offers.caption_line([{"kind": "multi", "percent": 5, "pieces": 5}], 179))
+
+
+class TestChannelGuard(unittest.TestCase):
+    """The channel itself is the last line of defence against a duplicate post.
+
+    seen.json only helps when the run can push it: on Dec 10 2026 four lead runs
+    could not ("cannot pull with rebase: You have unstaged changes") and the same
+    five products went out three times each (posts 2119-2133).
+    """
+
+    def setUp(self):
+        import scanner
+        self.scanner = scanner
+        self.saved = dict(scanner.BUNDLES)
+        scanner.BUNDLES.clear()
+        self.s = {"repost_after_days": 1, "repost_min_drop": 0.10}
+
+    def tearDown(self):
+        self.scanner.BUNDLES.clear()
+        self.scanner.BUNDLES.update(self.saved)
+
+    def test_asin_already_on_the_channel_is_skipped(self):
+        d = {"asin": "B0AAAAAAAA", "price": 100}
+        self.assertTrue(self.scanner.on_channel_recently(
+            d, {"B0AAAAAAAA": time.time()}, {"asins": {}}, self.s))
+
+    def test_a_real_price_drop_still_posts(self):
+        now = time.time()
+        d = {"asin": "B0AAAAAAAA", "price": 80}
+        seen = {"asins": {"B0AAAAAAAA": {"price": 100, "t": now}}}
+        self.assertFalse(self.scanner.on_channel_recently(
+            d, {"B0AAAAAAAA": now}, seen, self.s))
+
+    def test_a_bundle_holding_an_asin_from_the_channel_is_held(self):
+        self.scanner.BUNDLES["B0AAAAAAAA+B0BBBBBBBB"] = {
+            "items": [{"asin": "B0AAAAAAAA", "price": 100},
+                      {"asin": "B0BBBBBBBB", "price": 200}],
+            "source_key": "B0AAAAAAAA+B0BBBBBBBB",
+        }
+        d = {"asin": "B0AAAAAAAA+B0BBBBBBBB", "price": 300}
+        self.assertTrue(self.scanner.on_channel_recently(
+            d, {"B0BBBBBBBB": time.time()}, {"asins": {}}, self.s))
+
+    def test_an_unseen_asin_is_not_held(self):
+        d = {"asin": "B0CCCCCCCC", "price": 100}
+        self.assertFalse(self.scanner.on_channel_recently(
+            d, {"B0AAAAAAAA": time.time()}, {"asins": {}}, self.s))
+
+    def test_channel_page_parsing_reads_new_posts_only(self):
+        now = time.time()
+        stamp = lambda ts: datetime.fromtimestamp(ts, timezone.utc).strftime(  # noqa: E731
+            "%Y-%m-%dT%H:%M:%S+00:00")
+        page = (
+            '<div data-post="Offerhunter2026/101" data-view="x">'
+            '<span class="tgme_widget_message_date"><time datetime="%s"></time></span>'
+            '<a href="https://www.amazon.eg/dp/B0NEWNEW01?tag=offershunte0f-21">buy</a></div>'
+            '<div data-post="Offerhunter2026/99" data-view="x">'
+            '<span class="tgme_widget_message_date"><time datetime="%s"></time></span>'
+            '<a href="https://www.amazon.eg/dp/B0OLDOLD01?tag=offershunte0f-21">buy</a></div>'
+        ) % (stamp(now - 3600), stamp(now - 5 * 86400))
+        resp = mock.Mock(status_code=200, text=page)
+        with mock.patch.object(self.scanner.requests, "get", return_value=resp):
+            got = self.scanner.channel_recent_asins("Offerhunter2026", 1, pages=1)
+        self.assertIn("B0NEWNEW01", got)
+        self.assertNotIn("B0OLDOLD01", got)
+
+    def test_a_channel_that_does_not_answer_blocks_nothing(self):
+        resp = mock.Mock(status_code=502, text="")
+        with mock.patch.object(self.scanner.requests, "get", return_value=resp):
+            self.assertEqual(self.scanner.channel_recent_asins("Offerhunter2026", 1), {})
+
+
+class TestBlockedPage(unittest.TestCase):
+    """A blocked or overloaded page is deferred to a later run, never dropped."""
+
+    def test_block_and_overload_are_recognised(self):
+        import scanner
+        self.assertTrue(scanner.blocked_error(RuntimeError("CAPTCHA (blocked)")))
+        self.assertTrue(scanner.blocked_error(RuntimeError("HTTP 503")))
+        self.assertTrue(scanner.blocked_error(RuntimeError("HTTP 429")))
+        self.assertFalse(scanner.blocked_error(RuntimeError("HTTP 404")))
+        self.assertFalse(scanner.blocked_error(RuntimeError("network error: timeout")))
