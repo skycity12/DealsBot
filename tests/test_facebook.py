@@ -61,13 +61,14 @@ class TestSplit(unittest.TestCase):
 
 
 class TestFormatter(unittest.TestCase):
-    def test_no_prices_by_default_and_first_two_lines_are_the_hook(self):
+    def test_prices_are_shown_and_the_first_two_lines_are_the_hook(self):
+        # facebook_show_prices is on in the live config (owner, Dec 10 2026)
         txt = fbf.format_facebook_post(deal(1), S, affiliate_on=False, disclosure="D")
         lines = txt.splitlines()
         self.assertTrue(lines[0].startswith(("🔥", "👀", "🛍")))
         self.assertEqual(lines[1], "Product 1")
-        for bad in ("جنيه", "خصم", "السعر", "%", "وفّرت", "100", "200"):
-            self.assertNotIn(bad, txt)
+        self.assertIn("جنيه", txt)
+        self.assertIn("خصم", txt)
         self.assertIn("#جزم #عروض_امازون #خصومات", txt)
         self.assertNotIn("D", txt.splitlines()[-1])          # no disclosure without the tag
 
@@ -158,21 +159,25 @@ class TestPublisher(unittest.TestCase):
 
 class TestConfigDefaults(unittest.TestCase):
     def test_locks_and_numbers(self):
-        self.assertIs(S["dry_run"], True)
-        self.assertIs(S["growth_mode"], True)
-        self.assertEqual((S["telegram_per_run"], S["fb_per_run"]), (10, 10))
+        # The live numbers as the owner set them on Dec 10 2026: real posting, the
+        # affiliate tag on the links, one Facebook post per run, prices shown.
+        self.assertIs(S["dry_run"], False)
+        self.assertIs(S["growth_mode"], False)
+        self.assertEqual((S["telegram_per_run"], S["fb_per_run"]), (10, 1))
         self.assertEqual(S["fb_graph_version"], "v27.0")
         self.assertEqual(S["affiliate_tag"], "offershunte0f-21")     # tag itself untouched
-        self.assertIs(S["facebook_show_prices"], False)
+        self.assertIs(S["facebook_show_prices"], True)
 
 
 class TestGrowthModeLinks(unittest.TestCase):
-    def test_plain_links_until_growth_mode_off(self):
+    def test_links_carry_the_tag_unless_growth_mode_is_on(self):
+        # growth_mode is off in the live config (owner, Dec 10 2026), so the tag is
+        # on the links; turning growth mode on is what strips it.
         import scanner
-        self.assertNotIn("tag=", scanner.product_link("B0X", S))
-        self.assertIn("tag=offershunte0f-21", scanner.product_link("B0X", {**S, "growth_mode": False}))
-        self.assertFalse(scanner.affiliate_on(S))
-        self.assertTrue(scanner.affiliate_on({**S, "growth_mode": False}))
+        self.assertIn("tag=offershunte0f-21", scanner.product_link("B0X", S))
+        self.assertNotIn("tag=", scanner.product_link("B0X", {**S, "growth_mode": True}))
+        self.assertTrue(scanner.affiliate_on(S))
+        self.assertFalse(scanner.affiliate_on({**S, "growth_mode": True}))
 
     def test_weekly_digest_disclosure_follows_the_tag(self):
         import weekly
