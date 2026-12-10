@@ -37,6 +37,10 @@ _GROUP_WORDS = ("اول عمليه شراء", "اول عمليه", "اول طل�
 _PRICE_RE = re.compile(r"(\d[\d.,]{1,7})\s*(?:جنيه|ج\.م|ج\b|egp|le\b)")
 _PRICE_AFTER_WORD = re.compile(r"(?:بسعر|سعر|بـ|ب)\s*(\d[\d.,]{1,7})")
 _PCT_RE = re.compile(r"(\d{1,2}(?:[.,]\d)?)\s*%")
+# the ceiling and the floor a coupon states, in either language: "max EGP 400",
+# "بحد أقصى 400 جنيه", "بحد أدنى 750" (owner, Dec 10 2026)
+_CAP_RE = re.compile(r"(?:max(?:imum)?|بحد\s*اقصي|بحد\s*اقصى|حتي|بحد\s*أقصى)\D{0,12}(\d[\d,]{1,6})")
+_MIN_RE = re.compile(r"(?:min(?:imum)?(?:\s*spend)?|بحد\s*ادني|بحد\s*أدنى|اقل\s*قيمه|أقل\s*قيمة)\D{0,12}(\d[\d,]{1,6})")
 
 # A promotion code as the page writes it: "رمز العرض الترويجي: 923F4BE9",
 # "أدخل الرمز NBEDEC500", "الرمز الترويجي AAIB25", "promo code ABC123".
@@ -180,6 +184,15 @@ def _num(s):
         return None
 
 
+def _cap_min(text):
+    """The ceiling and the floor the page states for a coupon, or None each."""
+    low = _norm(text)
+    cap = _CAP_RE.search(low)
+    low2 = _MIN_RE.search(low)
+    return (_num(cap.group(1)) if cap else None,
+            _num(low2.group(1)) if low2 else None)
+
+
 def _condition(text):
     """Who qualifies, as the page states it: {kind, name} or None.
 
@@ -314,8 +327,12 @@ def page_offers(html):
                 _attach_codes(here)
                 continue
             seen.add(key)
+            # the ceiling belongs to the offer whose percentage sits next to it: a
+            # page that lists three coupons in one block would otherwise give every
+            # coupon the first one's cap
+            cap, floor = _cap_min(near)
             o = {"kind": kind, "pieces": pieces, "percent": percent, "quote": txt[:160],
-                 "condition": _condition(txt)}
+                 "condition": _condition(txt), "cap": cap, "min": floor}
             out.append(o)
             here.append((pct.start(), o))
         _attach_codes(here)
@@ -344,6 +361,16 @@ def _attach_codes(here):
         if code not in codes:
             codes.append(code)
     return offers_here
+
+
+def _limits(offer):
+    """«(بحد أقصى ٤٠٠ جنيه · بحد أدنى ٧٥٠ جنيه)», only for the numbers the page gave."""
+    bits = []
+    if offer.get("cap"):
+        bits.append(f"بحد أقصى {offer['cap']:,.0f} جنيه")
+    if offer.get("min"):
+        bits.append(f"بحد أدنى {offer['min']:,.0f} جنيه")
+    return (" (" + " · ".join(bits) + ")") if bits else ""
 
 
 def _line_for(offer, price):
@@ -377,22 +404,24 @@ def _line_for(offer, price):
             tail = f" · بكارت {cond['name']}"
         return (f"🔁 عند شراء {words}: القطعة تطلع <b>{unit_txt} جنيه</b> "
                 f"(خصم {percent:.0f}% على الكمية · الاتنين <b>{total_txt} جنيه</b>){tail}")
+    limits = _limits(offer)      # the cap and the floor the page itself states
     if cond and cond.get("kind") == "card":
         name = cond.get("name") or ""
         line = (f"💳 خصم {percent:.0f}% بكارت {name}" if name
                 else f"💳 خصم {percent:.0f}% بكارت بنكي")
+        line += limits
         if cond.get("signin"):
             line += " — لازم تسجل دخول"
         return line
     if cond and cond.get("kind") == "signin":
-        return f"🔒 خصم {percent:.0f}% — لازم تسجل دخول"
+        return f"🔒 خصم {percent:.0f}%{limits} — لازم تسجل دخول"
     if cond and cond.get("kind") == "group":
         name = cond.get("name") or ""
         return (f"👥 خصم {percent:.0f}% {name}".strip() if name
                 else f"👥 خصم {percent:.0f}% لمجموعة معينة")
     if offer.get("kind") == "coupon":
         # a coupon with no card, bank, group or sign-in named: anyone can apply it
-        return f"🎟️ كوبون خصم {percent:.0f}% — فعّله قبل الدفع"
+        return f"🎟️ كوبون خصم {percent:.0f}%{limits} — فعّله قبل الدفع"
     return None
 
 
