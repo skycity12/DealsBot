@@ -459,6 +459,76 @@ class TestBundleShape(unittest.TestCase):
         self.assertEqual([len(c) for c in
                           self.scanner.split_bundle_items([{"asin": "A"}] * 4)], [4])
 
+class TestQuantityOffer(unittest.TestCase):
+    """A "2 for the price of 1" deal is read and priced, not dropped for having no %."""
+
+    def setUp(self):
+        import offers
+        self.offers = offers
+
+    def test_two_for_one_is_read(self):
+        self.assertEqual(self.offers._qty_offer("Savings: Get 2 for the price of 1"), (2, 1))
+
+    def test_three_for_two_is_read(self):
+        self.assertEqual(self.offers._qty_offer("3 for 2"), (3, 2))
+
+    def test_arabic_quantity_offer_is_read(self):
+        self.assertEqual(self.offers._qty_offer("قطعتين بسعر قطعة، ضيف قطعتين أثناء الشراء"), (2, 1))
+
+    def test_buy_one_get_one_free_is_read(self):
+        self.assertEqual(self.offers._qty_offer("Buy 1 get 1 free"), (2, 1))
+
+    def test_plain_text_is_not_an_offer(self):
+        self.assertIsNone(self.offers._qty_offer("كيس توفي 200 جرام"))
+
+    def test_page_offer_finds_the_savings_badge(self):
+        html = ('<html><div id="promoPriceBlockMessage_feature_div">'
+                'Savings: Get 2 for the price of 1</div></html>')
+        found = self.offers.page_offers(html)
+        self.assertEqual([(o["kind"], o["pieces"], o["pay"]) for o in found], [("qty", 2, 1)])
+
+    def test_caption_prints_the_price_of_the_pair_and_of_one_piece(self):
+        line = self.offers.caption_line({"kind": "qty", "pieces": 2, "pay": 1}, 85)
+        self.assertIn("85 جنيه", line)          # what the buyer pays for the two
+        self.assertIn("42.5 جنيه", line)        # what one bag then costs
+        self.assertNotIn("42.50", line)
+
+    def test_a_page_with_two_offers_gets_two_lines(self):
+        page = [{"kind": "qty", "pieces": 2, "pay": 1},
+                {"kind": "coupon", "percent": 20,
+                 "condition": {"kind": "card", "name": "NBE Visa Signature", "signin": True}}]
+        line = self.offers.caption_line(page, 85)
+        self.assertEqual(len(line.splitlines()), 2)
+        self.assertIn("42.5 جنيه", line)
+        self.assertIn("NBE Visa Signature", line)
+
+
+class TestFreshSeller(unittest.TestCase):
+    """The seller comes from the page in hand, so "مش أمازون" cannot be a stale read."""
+
+    def setUp(self):
+        import scanner
+        self.scanner = scanner
+
+    def _page(self, sold_by):
+        return ('<html><div id="tabular-buybox">'
+                '<div class="tabular-buybox-container">'
+                '<span class="tabular-buybox-label">Sold by</span>'
+                f'<span class="tabular-buybox-text">{sold_by}</span></div>'
+                '<div class="tabular-buybox-container">'
+                '<span class="tabular-buybox-label">Ships from</span>'
+                '<span class="tabular-buybox-text">Amazon.eg</span></div></div></html>')
+
+    def test_amazon_seller_page_reads_as_amazon(self):
+        info = self.scanner.fulfillment_info(self._page("Amazon.eg"))
+        self.assertTrue(info["amazon_sold"])
+        self.assertIsNone(info["seller"])
+
+    def test_third_party_seller_page_names_that_seller(self):
+        info = self.scanner.fulfillment_info(self._page("QNBB"))
+        self.assertFalse(info["amazon_sold"])
+        self.assertEqual(info["seller"], "QNBB")
+
     def test_label_never_ends_on_a_connector(self):
         name = self.scanner.bundle_short_name(
             "سائل تنظيف الأطباق برائحة: الليمون الأخضر 4 كجم", [])
