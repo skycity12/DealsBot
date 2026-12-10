@@ -14,14 +14,10 @@ permissions:
   contents: write
   actions: read       # the busy check reads this workflow's own runs
 
-concurrency:
-  group: deal-leads        # its own queue: a 5-minute tick no longer waits behind
-  # Owner, Dec 10 2026 asked for cancel-in-progress: true. Reverted the same hour:
-  # something dispatches this workflow every minute (event=workflow_dispatch) while
-  # a run takes 4-5 minutes, so with cancel-in-progress every new dispatch killed
-  # the run in flight and nothing ever finished (13:53-13:58, six cancellations in a
-  # row, no posts). Left false until the dispatch cadence is settled.
-  cancel-in-progress: false
+# No concurrency group (owner, Dec 10 2026). A group keeps only one run pending,
+# so every new dispatch cancelled the run waiting in the queue. The busy check in
+# the job does that job instead: an overlapping dispatch exits at once, and nothing
+# is ever cancelled.
 
 jobs:
   leads:
@@ -55,8 +51,10 @@ jobs:
               print("busy check failed (%s); running anyway" % e, file=sys.stderr)
               print("false")
               raise SystemExit(0)
+          # only an OLDER run makes this one step aside: two dispatches that land
+          # together would otherwise each see the other and both skip
           working = [r["id"] for r in data.get("workflow_runs", [])
-                     if str(r["id"]) != me and r.get("status") == "in_progress"]
+                     if r["id"] < int(me) and r.get("status") == "in_progress"]
           if working:
               print("another leads run is working: %s" % working[:5], file=sys.stderr)
               print("true")
