@@ -24,7 +24,7 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Build the captions
         run: |
-          python - <<'PY'
+          python - <<'PY' 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
           import sys, time
           sys.path.insert(0, ".")
           import scanner, offers
