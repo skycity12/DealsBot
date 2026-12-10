@@ -153,6 +153,82 @@ def fetch_page(url, retries=4):
     raise RuntimeError(last)
 
 
+CHANNEL_POST_URL = "https://t.me/s/{}"
+TG_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+         "(KHTML, like Gecko) Chrome/120.0 Safari/537.36")
+
+
+def blocked_error(e):
+    """A page that answered with a block or an overload: not a lost deal.
+
+    Owner, Dec 10 2026: wait and try again on a later run instead of dropping
+    the post."""
+    msg = str(e)
+    return "CAPTCHA" in msg or "HTTP 503" in msg or "HTTP 429" in msg
+
+
+def channel_recent_asins(handle, days, pages=2):
+    """ASINs the public channel already shows inside the repost window.
+
+    seen.json is the first line of defence, but a run that cannot push its memory
+    leaves no trace there and two workflows can race, so the channel itself is
+    the one place a published post is certain (duplicates on Dec 10 2026 came
+    from a memory push that failed four times). Read-only: the same public page
+    anyone can open."""
+    out = {}
+    cutoff = time.time() - max(float(days or 0), 0) * 86400
+    name = str(handle or "Offerhunter2026").lstrip("@")
+    url = CHANNEL_POST_URL.format(name)
+    for _ in range(max(1, pages)):
+        try:
+            r = requests.get(url, headers={"User-Agent": TG_UA}, timeout=20)
+        except requests.RequestException as e:
+            print(f"[channel] {name}: {e}")
+            return out
+        if r.status_code != 200:
+            print(f"[channel] {name}: HTTP {r.status_code}")
+            return out
+        ids = []
+        for block in re.split(r'(?=data-post=")', r.text)[1:]:
+            m = re.match(r'data-post="[^/"]+/(\d+)"', block)
+            if not m:
+                continue
+            ids.append(int(m.group(1)))
+            dt = re.search(r'datetime="([^"]+)"', block)
+            t = 0.0
+            if dt:
+                try:
+                    t = datetime.fromisoformat(
+                        dt.group(1).replace("Z", "+00:00")).timestamp()
+                except ValueError:
+                    t = 0.0
+            if t and t < cutoff:
+                continue
+            for a in re.findall(r'/dp/([A-Z0-9]{10})', block):
+                out[a] = max(out.get(a, 0.0), t)
+        if not ids:
+            break
+        url = CHANNEL_POST_URL.format(name) + f"?before={min(ids)}"
+    return out
+
+
+def on_channel_recently(d, ch_asins, seen, s):
+    """True when this post's ASIN (or any ASIN of its bundle) is already on the
+    channel inside the repost window and the price has not dropped enough to
+    justify a repost. Independent of the repo memory, so a lost memory push or a
+    second workflow cannot put the same product out twice."""
+    items = [it["asin"] for it in (BUNDLES.get(d["asin"]) or {}).get("items", [])]
+    hits = [a for a in items if a in ch_asins]
+    if not hits and d["asin"] in ch_asins:
+        hits = [d["asin"]]
+    if not hits:
+        return False
+    prev = (seen.get("asins") or {}).get(d["asin"]) or {}
+    if prev and d["price"] <= prev["price"] * (1 - s["repost_min_drop"]):
+        return False   # a real drop is the one thing allowed to repost
+    return True
+
+
 AMAZON_NAME = r"(amazon|أمازون|امازون)"
 SOLD_BY = r"(sold by|يباع بواسطة|تباع بواسطة|البائع)"
 
@@ -819,10 +895,16 @@ def build_lead_cards(s, seen, ctx, prod_cache):
             html = fetch_page(f"{DOMAIN}/dp/{asin}")
         except Exception as e:
             print(f"[leads] {asin}: product page failed ({e})")
-            if "CAPTCHA" in str(e):
-                # One blocked product page used to abort every remaining check in
-                # this run, so a single block killed the whole cycle. Move on to
-                # the next ASIN instead (never retry the blocked page itself).
+            if blocked_error(e):
+                # A blocked or overloaded page is not a lost deal (owner, Dec 10
+                # 2026): leave it queued and try again on a later run, with a
+                # cooldown so one run does not hammer Amazon.
+                cooldown = s.get("lead_blocked_cooldown_minutes", 20)
+                rec["done"] = False
+                rec["next_check"] = now + cooldown * 60
+                rec["blocked"] = rec.get("blocked", 0) + 1
+                print(f"[leads] {asin}: blocked/overloaded page -> deferred to a later "
+                      f"run (cooldown {cooldown}m, block #{rec['blocked']})")
                 time.sleep(random.uniform(4, 8))
                 continue
             continue
@@ -1626,6 +1708,12 @@ def bundle_members_in(deals):
 
 def publish_telegram(deals, ctx):
     s, tz, seen = ctx["s"], ctx["tz"], ctx["seen"]
+    if "channel_asins" not in ctx:
+        ctx["channel_asins"] = channel_recent_asins(
+            s.get("channel_handle") or "Offerhunter2026", s.get("repost_after_days", 1))
+        if ctx["channel_asins"]:
+            print(f"[channel] {len(ctx['channel_asins'])} ASINs already on the channel "
+                  f"inside the repost window")
     failures = 0
     posted_bundle_items = set()   # ASINs inside a bundle that already went out in this run
     bundle_members = bundle_members_in(deals)   # ...or that a queued bundle carries
@@ -1636,6 +1724,11 @@ def publish_telegram(deals, ctx):
         if d["asin"] in bundle_members:
             # the bundle is the fuller post: the single steps aside, in this run only
             print(f"[skip] {d['asin']}: the same product goes out inside a bundle in this run")
+            continue
+        if on_channel_recently(d, ctx.get("channel_asins") or {}, seen, s):
+            print(f"[skip] {d['asin']}: already on the channel inside the repost "
+                  f"window -> not posting it again")
+            bump(ctx, "skip_on_channel")
             continue
         if failures >= 3:
             print("[telegram] stopping after 3 failures")
