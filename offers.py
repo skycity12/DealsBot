@@ -38,6 +38,14 @@ _PRICE_RE = re.compile(r"(\d[\d.,]{1,7})\s*(?:جنيه|ج\.م|ج\b|egp|le\b)")
 _PRICE_AFTER_WORD = re.compile(r"(?:بسعر|سعر|بـ|ب)\s*(\d[\d.,]{1,7})")
 _PCT_RE = re.compile(r"(\d{1,2}(?:[.,]\d)?)\s*%")
 
+# A promotion code as the page writes it: "رمز العرض الترويجي: 923F4BE9",
+# "أدخل الرمز NBEDEC500", "الرمز الترويجي AAIB25", "promo code ABC123".
+# The buyer cannot use the offer without it, so it goes in the caption (owner,
+# Dec 10 2026).
+_CODE_RE = re.compile(
+    r"(?:رمز\s+العرض(?:\s+الترويجي)?|الرمز\s+الترويجي|الرمز|أدخل\s+الرمز|"
+    r"promo\s*code|code)\s*[:：]?\s*([A-Z0-9][A-Z0-9\-]{3,19})")
+
 # A card name as the page writes it: the brand, plus the bank letters in front
 # of it ("NBE Visa Signature", "CIB Visa", "Mastercard").
 _BRANDS = (("visa signature", "Visa Signature"), ("american express", "American Express"),
@@ -253,60 +261,90 @@ def page_offers(html):
 
     A percentage promotion and a quantity deal are separate offers and both can be
     on the page at once (the toffee page carried a 2-for-1 and an NBE card coupon),
-    so this returns a list: [{kind, pieces, pay, percent, quote, condition}, ...].
+    so this returns a list: [{kind, pieces, pay, percent, quote, condition, code}].
     """
     if not html:
         return []
     out, seen = [], set()
     for txt in _offer_texts(html):
+        low = _norm(txt)
+        here = []                       # (position in low, offer) for code matching
         qty = _qty_offer(txt)
         if qty and ("qty", qty) not in seen:
             seen.add(("qty", qty))
-            out.append({"kind": "qty", "pieces": qty[0], "pay": qty[1], "percent": None,
-                        "quote": txt[:160], "condition": _condition(txt)})
-            continue
-        low = _norm(txt)
-        pct = _PCT_RE.search(low)
-        if not pct:
-            continue
-        percent = _num(pct.group(1))
-        if percent is None or percent <= 0 or percent >= 100:
-            continue
-        # The count has to sit in the same clause as the percentage: a "2" picked up
-        # from elsewhere on the page ("700+ سلعة") is not this offer's quantity.
-        near = low[max(0, pct.start() - 80):pct.end() + 80]
-        pieces = None
-        if "قطعتين" in near or "قطعتان" in near or "اتنين" in near:
-            pieces = 2
-        else:
-            m = re.search(r"(?:buy|شراء|تشتر[يى])\D{0,10}(\d{1,2})", near)
-            if m:
-                pieces = int(m.group(1))
-        if pieces is None:
-            # "وفر 40% على 2 سلعة", "save 40% on 2 items": the page names the count
-            # after the saving, not after a "buy" verb (post 2107, Dec 10 2026)
-            m = re.search(r"(?:علي|on)\s*(\d{1,2})\s*(?:سلعه|سلع|قطعه|قطع|منتج|منتجات|items?|pieces?)", near)
-            if m:
-                pieces = int(m.group(1))
-        if pieces is not None and not 2 <= pieces <= 6:
-            pieces = None      # not a quantity deal anyone writes: a stray number
-        # a percentage that comes with a piece count is a quantity deal: the line
-        # has to say what one piece costs, not only that a coupon exists
-        kind = "multi" if pieces else (
-            "coupon" if any(h in low for h in ("كوبون", "coupon", "voucher")) else "multi")
-        key = (kind, percent, pieces)
-        if key in seen:
-            continue
-        seen.add(key)
-        out.append({"kind": kind, "pieces": pieces, "percent": percent, "quote": txt[:160],
-                    "condition": _condition(txt)})
+            o = {"kind": "qty", "pieces": qty[0], "pay": qty[1], "percent": None,
+                 "quote": txt[:160], "condition": _condition(txt)}
+            out.append(o)
+            m = re.search(r"(\d{1,2})\s*(?:for|بسعر|ب\s*سعر)|احصل على|get\s*\d", low)
+            here.append((m.start() if m else 0, o))
+            qty = None
+        if qty is None:
+            pct = _PCT_RE.search(low)
+            if not pct:
+                _attach_codes(here)
+                continue
+            percent = _num(pct.group(1))
+            if percent is None or percent <= 0 or percent >= 100:
+                _attach_codes(here)
+                continue
+            # The count has to sit in the same clause as the percentage: a "2" picked
+            # up from elsewhere on the page ("700+ سلعة") is not this offer's quantity.
+            near = low[max(0, pct.start() - 80):pct.end() + 80]
+            pieces = None
+            if "قطعتين" in near or "قطعتان" in near or "اتنين" in near:
+                pieces = 2
+            else:
+                m = re.search(r"(?:buy|شراء|تشتر[يى])\D{0,10}(\d{1,2})", near)
+                if m:
+                    pieces = int(m.group(1))
+            if pieces is None:
+                # "وفر 40% على 2 سلعة", "save 40% on 2 items": the page names the count
+                # after the saving, not after a "buy" verb (post 2107, Dec 10 2026)
+                m = re.search(r"(?:علي|on)\s*(\d{1,2})\s*(?:سلعه|سلع|قطعه|قطع|منتج|منتجات|items?|pieces?)", near)
+                if m:
+                    pieces = int(m.group(1))
+            if pieces is not None and not 2 <= pieces <= 6:
+                pieces = None      # not a quantity deal anyone writes: a stray number
+            # a percentage that comes with a piece count is a quantity deal: the line
+            # has to say what one piece costs, not only that a coupon exists
+            kind = "multi" if pieces else (
+                "coupon" if any(h in low for h in ("كوبون", "coupon", "voucher")) else "multi")
+            key = (kind, percent, pieces)
+            if key in seen:
+                _attach_codes(here)
+                continue
+            seen.add(key)
+            o = {"kind": kind, "pieces": pieces, "percent": percent, "quote": txt[:160],
+                 "condition": _condition(txt)}
+            out.append(o)
+            here.append((pct.start(), o))
+        _attach_codes(here)
     return out
 
 
-def page_offer(html):
-    """The first offer the page shows, or None. Kept for callers that want one."""
-    offers_found = page_offers(html)
-    return offers_found[0] if offers_found else None
+def _attach_codes(here):
+    """Give each code in one block to the offer whose own words sit nearest to it.
+
+    "وفر 40% على 2 سلعة ... رمز العرض 923F4BE9" is the 40% offer's code, not the
+    card coupon's that happens to share the same block. A code already given to an
+    offer is never printed twice (the same code often appears in two blocks).
+    """
+    if not here:
+        return
+    offers_here = [o for _, o in here]
+    taken = {o.get("code") for o in offers_here if o.get("code")}
+    quote = offers_here[0].get("quote") or ""
+    codes = [(m.start(), m.group(1)) for m in _CODE_RE.finditer(quote)]
+    for pos, code in codes:
+        if code in taken:
+            continue
+        pos_in_low = _norm(quote).find(code.lower())
+        target = min(here, key=lambda h: abs(h[0] - (pos_in_low if pos_in_low >= 0 else pos)))[1]
+        if target.get("code"):
+            continue
+        target["code"] = code
+        taken.add(code)
+    return offers_here
 
 
 def _line_for(offer, price):
@@ -372,9 +410,17 @@ def caption_line(page, price, source=None):
     if not page or not price:
         return None
     found = page if isinstance(page, list) else [page]
-    lines = []
-    for o in found:      # one line per distinct offer: the page often states the same
+    # the quantity deal is the offer a buyer acts on first, so it leads; the rest
+    # keep the page's own order
+    ordered = ([o for o in found if o.get("pieces")]
+               + [o for o in found if not o.get("pieces")])
+    lines, codes = [], set()
+    for o in ordered:    # one line per distinct offer: the page often states the same
         ln = _line_for(o, price)   # coupon twice (a badge and the promo block), and a
         if ln and ln not in lines:  # caption that repeats a line reads like a glitch
             lines.append(ln)
+            code = o.get("code")
+            if code and code not in codes:      # the buyer needs it at checkout
+                codes.add(code)
+                lines.append(f"🎟️ كود العرض: {code}")
     return "\n".join(lines) if lines else None
