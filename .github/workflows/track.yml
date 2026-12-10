@@ -51,7 +51,7 @@ jobs:
           git config user.name "price-bot"
           git config user.email "bot@users.noreply.github.com"
           # Without this, candidates / message ids / poll state are lost between runs.
-          git add seen.json review_log.jsonl 2>/dev/null || true
+          git add seen.json review_log.jsonl collection_draft.json 2>/dev/null || true
           for f in bot_state.json bot_state.leads.json bot_state.dryrun.json; do [ -f "$f" ] && git add "$f"; done
           if git diff --staged --quiet; then echo "memory unchanged"; exit 0; fi
           git commit -m "update memory of posted deals"
