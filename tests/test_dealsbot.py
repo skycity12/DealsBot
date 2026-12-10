@@ -512,6 +512,48 @@ class TestQuantityOffer(unittest.TestCase):
         self.assertIn("NBE Visa Signature", line)
 
 
+class TestSavingBadge(unittest.TestCase):
+    """A "وفر X% على N سلعة" badge is a quantity deal: one piece gets cheaper."""
+
+    def setUp(self):
+        import offers
+        self.offers = offers
+
+    HTML = ('<html><div><span><span>تسجيل الدخول للاستفادة من الكوبون.</span>'
+            '<label id="greenBadgepctch1">وفر 40%</label>'
+            '<span id="promoMessageCXCWpctch1"> على 2 سلعة (سلع) رمز العرض الترويجي: 923F4BE9</span>'
+            '</span></div></html>')
+
+    def test_badge_is_read_as_a_quantity_offer(self):
+        found = self.offers.page_offers(self.HTML)
+        self.assertIn(("multi", 2, 40), [(o["kind"], o["pieces"], o["percent"]) for o in found])
+
+    def test_any_percentage_is_read_not_only_forty(self):
+        html = self.HTML.replace("وفر 40%", "وفر 30%")
+        found = self.offers.page_offers(html)
+        self.assertIn(("multi", 2, 30), [(o["kind"], o["pieces"], o["percent"]) for o in found])
+
+    def test_line_prints_what_one_piece_and_the_pair_cost(self):
+        line = self.offers.caption_line({"kind": "multi", "pieces": 2, "percent": 40}, 608)
+        self.assertIn("364.8 جنيه", line)
+        self.assertIn("729.6 جنيه", line)
+        self.assertNotIn("365 جنيه", line)      # never the rounded price
+
+    def test_a_stray_big_number_is_not_a_quantity(self):
+        html = ('<html><div id="promoPriceBlockMessage_feature_div">'
+                'خصم 20% . تم شراء 700+ سلعة في الشهر الماضي</div></html>')
+        found = self.offers.page_offers(html)
+        self.assertEqual([o["pieces"] for o in found], [None])
+
+    def test_bank_letters_in_front_of_card_name_the_bank(self):
+        self.assertEqual(
+            self.offers._card_name("25% discount on AAIB card. أدخل الرمز AAIB25"),
+            "AAIB")
+
+    def test_four_for_three_with_tatweel_is_read(self):
+        self.assertEqual(self.offers._qty_offer("4 بـــــــــــسعر 3 لبعض المنتجات"), (4, 3))
+
+
 class TestFreshSeller(unittest.TestCase):
     """The seller comes from the page in hand, so "مش أمازون" cannot be a stale read."""
 
