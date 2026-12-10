@@ -9640,15 +9640,6 @@
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/18463": 1796651713.5243447,
-   "EgyDiscounts/13916": 1796651713.5243447,
-   "AmazonEgyptOffers/23528": 1796651713.5243447,
-   "AmazonEgyptOffers/23529": 1796651713.5243447,
-   "AmazonEgyptOffers/23530": 1796651713.5243447,
-   "AmazonEgyptOffers/23531": 1796651713.5243447,
-   "Mego_Reviews/33978": 1796652015.011655,
-   "EgyDiscounts/13918": 1796652015.011655,
-   "AmazonEgyptOffers/23532": 1796652015.011655,
    "AmazonEgyptOffers/23533": 1796652319.9930854,
    "AmazonEgyptOffers/23534": 1796652319.9930854,
    "Deals3alMashy/18464": 1796652614.7739632,
@@ -10508,7 +10499,8 @@
    "Discontly/39424": 1796909745.1635559,
    "EgyDiscounts/14007": 1796909906.318784,
    "AmazonEgyptOffers/23690": 1796910198.4859085,
-   "AmazonEgyptOffers/23691": 1796910198.4859085
+   "AmazonEgyptOffers/23691": 1796910198.4859085,
+   "EgyDiscounts/14008": 1796911229.1361268
   },
   "asins": {
    "B0D4WYZ8VG": {
@@ -10983,7 +10975,7 @@
    },
    "B0H42D1XRR": {
     "t": 1796909745.1635559,
-    "done": false,
+    "done": true,
     "az_price": 1052.0,
     "az_amazon": true,
     "tries": 0,
@@ -11075,18 +11067,10 @@
     "done": true,
     "tries": 0
    },
-   "B0FTXFRNTR": {
-    "t": 1796651713.5243447,
-    "done": true
-   },
    "B085Q64735": {
     "t": 1796682012.4357069,
     "done": true,
     "tries": 0
-   },
-   "B0F1TZ6F9N": {
-    "t": 1796652015.011655,
-    "done": true
    },
    "B00GVKGBLU": {
     "t": 1796652614.7739632,
@@ -12330,7 +12314,7 @@
    },
    "B00MTCORQU": {
     "t": 1796909745.1635559,
-    "done": false,
+    "done": true,
     "tries": 0,
     "next_check": 1796910945.1635559,
     "blocked": 1
@@ -12878,7 +12862,7 @@
    },
    "B0GLTHP68J": {
     "t": 1796909745.1635559,
-    "done": false,
+    "done": true,
     "tries": 0,
     "next_check": 1796910945.1635559,
     "blocked": 1
@@ -13045,7 +13029,7 @@
    },
    "B0BDXYVH6G": {
     "t": 1796909745.1635559,
-    "done": false,
+    "done": true,
     "requeue": 2,
     "tries": 0,
     "next_check": 1796910945.1635559,
@@ -13122,6 +13106,10 @@
    },
    "B0DTV7XTJN": {
     "t": 1796910198.4859085,
+    "done": true
+   },
+   "B0DC5DYDHL": {
+    "t": 1796911229.1361268,
     "done": true
    }
   }
