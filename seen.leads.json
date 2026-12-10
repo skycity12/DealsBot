@@ -10675,7 +10675,8 @@
    "EgyDiscounts/14018": 1796927472.7750564,
    "AmazonEgyptOffers/23715": 1796927472.7750564,
    "AmazonEgyptOffers/23716": 1796927472.7750564,
-   "AmazonEgyptOffers/23717": 1796927472.7750564
+   "AmazonEgyptOffers/23717": 1796927472.7750564,
+   "Deals3alMashy/18717": 1796927782.3201902
   },
   "asins": {
    "B0D4WYZ8VG": {
@@ -12884,7 +12885,7 @@
     "done": true
    },
    "B09GKSSH91": {
-    "t": 1796927472.7750564,
+    "t": 1796927782.3201902,
     "done": true,
     "tries": 0
    },
@@ -13371,8 +13372,10 @@
     "done": true
    },
    "B0DGV2SVVJ": {
-    "t": 1796927472.7750564,
-    "done": true
+    "t": 1796927782.3201902,
+    "done": true,
+    "requeue": 1,
+    "tries": 0
    },
    "B0BPC57YW3": {
     "t": 1796927472.7750564,
