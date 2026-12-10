@@ -6441,21 +6441,22 @@
    "verified_at": "2026-12-03T17:12:01+00:00"
   },
   "B09T3SF9XT": {
-   "amazon_sold": true,
+   "amazon_sold": false,
    "asin": "B09T3SF9XT",
    "category": "أجهزة منزلية",
    "days": [
     "2026-12-05",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
    ],
    "deferred": false,
    "first_seen": "2026-12-05T14:50:23+00:00",
-   "last_seen": "2026-12-09T06:35:50+00:00",
+   "last_seen": "2026-12-10T20:54:29+00:00",
    "name": "ايديال ستاندرد خلاط حائط سيراميك معلق من الكروم A 1721",
-   "seller": null,
+   "seller": "SOLITEER",
    "shipped_by_amazon": true,
    "verified": true,
-   "verified_at": "2026-12-05T14:50:28+00:00"
+   "verified_at": "2026-12-10T20:54:30+00:00"
   },
   "B09T74CQXF": {
    "amazon_sold": true,
@@ -12011,6 +12012,23 @@
    "shipped_by_amazon": true,
    "verified": true,
    "verified_at": "2026-12-07T15:21:06+00:00"
+  },
+  "B0CWDC7SR7": {
+   "amazon_sold": true,
+   "asin": "B0CWDC7SR7",
+   "category": "لبس",
+   "days": [
+    "2026-12-10"
+   ],
+   "deferred": false,
+   "first_seen": "2026-12-10T20:54:30+00:00",
+   "last_seen": "2026-12-10T20:54:30+00:00",
+   "name": "قميص بنمط غربي بأكمام طويلة مصنوع من قطن اوكسفورد رجالي من اندورا (عبوة من 1 قطعة)",
+   "origin": "scan",
+   "seller": null,
+   "shipped_by_amazon": true,
+   "verified": true,
+   "verified_at": "2026-12-10T20:54:31+00:00"
   },
   "B0CWP7M17B": {
    "amazon_sold": true,
@@ -21433,7 +21451,7 @@
   }
  },
  "daily": {
-  "count": 121,
+  "count": 123,
   "date": "2026-12-10",
   "fb_count": 0
  },
