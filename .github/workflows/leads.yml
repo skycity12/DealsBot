@@ -55,15 +55,24 @@ jobs:
         run: |
           git config user.name "price-bot"
           git config user.email "bot@users.noreply.github.com"
+          # Every tracked file the run touched must be staged before the rebase:
+          # one left unstaged makes `git pull --rebase` refuse to run ("cannot
+          # pull with rebase: You have unstaged changes"), the memory never
+          # reaches the repo, and the next run reposts the same deals
+          # (duplicate posts 2122-2133, Dec 10 2026).
+          git add -u
           git add seen.leads.json review_log.jsonl collection_draft.json 2>/dev/null || true
           for f in bot_state.leads.json bot_state.dryrun.json; do [ -f "$f" ] && git add "$f"; done
           if git diff --staged --quiet; then echo "memory unchanged"; exit 0; fi
           git commit -m "update memory of posted deals"
-          for i in 1 2 3; do
-            if git pull --rebase -X theirs origin main && git push origin HEAD:main; then
+          for i in 1 2 3 4 5; do
+            git fetch origin main
+            if git -c rebase.autoStash=true rebase -X theirs origin/main \
+               && git push origin HEAD:main; then
               echo "memory saved to repository"; exit 0
             fi
-            echo "push failed, retry $i"; sleep 5
+            git rebase --abort 2>/dev/null || true
+            echo "push failed, retry $i"; sleep $((i * 10))
           done
           echo "FAILED to save memory - duplicates may be posted next run"
           exit 1
