@@ -1,0 +1,130 @@
+# One-off: make the Amazon reads cheaper on blocks (free fixes only).
+# Applies three edits, runs the tests, commits only if they pass, then deletes itself.
+name: One-off tune Amazon reads
+
+on:
+  push:
+    paths:
+      - .github/workflows/oneoff_tune_reads.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          pip install pytest
+
+      - name: Apply the patch
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+
+          p = Path("scanner.py")
+          src = p.read_text(encoding="utf-8")
+
+          old1 = '                if amazon_verify.looks_blocked(r.text):\n                    raise RuntimeError("CAPTCHA (blocked)")   # never retry a block'
+          new1 = (
+              '                if amazon_verify.looks_blocked(r.text):\n'
+              '                    # A block usually sticks to the cookies it was issued to, not\n'
+              '                    # to the IP: one retry on a fresh cookie jar after a pause\n'
+              '                    # recovers a good share of them and costs nothing (owner,\n'
+              '                    # Dec 11 2026: no paid proxies).\n'
+              '                    if attempt == 0 and url not in _BLOCK_RETRIED:\n'
+              '                        _BLOCK_RETRIED.add(url)\n'
+              '                        _reset_session()\n'
+              '                        wait = random.uniform(30, 50)\n'
+              '                        print(f"   block: fresh session, one retry in {wait:.0f}s")\n'
+              '                        time.sleep(wait)\n'
+              '                        continue\n'
+              '                    raise RuntimeError("CAPTCHA (blocked)")   # never retry twice'
+          )
+          assert old1 in src, "fetch_page block text not found"
+          src = src.replace(old1, new1, 1)
+
+          old2 = "def fetch_page(url, retries=4):"
+          new2 = (
+              "_BLOCK_RETRIED = set()\n\n\n"
+              "def _reset_session():\n"
+              '    """New cookie jar, same headers: a block sticks to the session it hit."""\n'
+              "    global SESSION\n"
+              "    SESSION = requests.Session()\n"
+              "    SESSION.headers.update(\n"
+              "        {\n"
+              "            **HEADERS,\n"
+              '            "Accept-Encoding": "gzip, deflate",\n'
+              '            "Upgrade-Insecure-Requests": "1",\n'
+              '            "Sec-Fetch-Dest": "document",\n'
+              '            "Sec-Fetch-Mode": "navigate",\n'
+              '            "Sec-Fetch-Site": "none",\n'
+              '            "Sec-Fetch-User": "?1",\n'
+              '            "Cache-Control": "max-age=0",\n'
+              "        }\n"
+              "    )\n\n\n"
+              "def fetch_page(url, retries=4):"
+          )
+          assert old2 in src, "fetch_page def not found"
+          src = src.replace(old2, new2, 1)
+
+          old3 = (
+              '                print(f"[leads] {asin}: blocked/overloaded page -> deferred to a later "\n'
+              '                      f"run (cooldown {cooldown}m, block #{rec[\'blocked\']})")\n'
+              "                time.sleep(random.uniform(4, 8))\n"
+              "                continue"
+          )
+          new3 = (
+              '                print(f"[leads] {asin}: blocked/overloaded page -> deferred to a later "\n'
+              '                      f"run (cooldown {cooldown}m, block #{rec[\'blocked\']})")\n'
+              '                blocks_run = ctx.get("lead_blocks_run", 0) + 1\n'
+              '                ctx["lead_blocks_run"] = blocks_run\n'
+              "                if blocks_run >= 2:\n"
+              "                    # Two blocked pages in one run means Amazon is refusing\n"
+              "                    # this IP right now: every further request makes the next\n"
+              "                    # run worse, so stop reading pages here (free, no proxies).\n"
+              '                    print("[leads] two blocked pages in this run -> stop reading pages this run")\n'
+              "                    break\n"
+              "                time.sleep(random.uniform(4, 8))\n"
+              "                continue"
+          )
+          assert old3 in src, "lead block handler text not found"
+          src = src.replace(old3, new3, 1)
+
+          p.write_text(src, encoding="utf-8")
+
+          cfg = Path("scanner_config.json")
+          ctext = cfg.read_text(encoding="utf-8")
+          new_text, n = re.subn(r'("lead_max_checks"\s*:\s*)\d+', r"\g<1>4", ctext, count=1)
+          assert n == 1, "lead_max_checks not found in the config"
+          cfg.write_text(new_text, encoding="utf-8")
+          print("patched scanner.py and scanner_config.json")
+          PY
+
+      - name: Tests
+        run: python -m pytest -q
+
+      - name: Commit
+        run: |
+          git config user.name dealsbot
+          git config user.email dealsbot@users.noreply.github.com
+          git add scanner.py scanner_config.json
+          git commit -m "leads: retry a blocked page once on a fresh session, stop a run after two blocks, fewer page reads per run"
+          git push
+
+      - name: Remove this one-off
+        run: |
+          git rm -q .github/workflows/oneoff_tune_reads.yml
+          git -c user.name=dealsbot -c user.email=dealsbot@users.noreply.github.com commit -qm "one-off: remove the tune-reads workflow"
+          git push
