@@ -1,0 +1,77 @@
+# One-off: post a single ASIN to the Telegram channel in the bot's own format.
+# Deletes itself after it runs.
+name: One-off post ASIN
+
+on:
+  push:
+    paths:
+      - .github/workflows/oneoff_post_asin.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHANNEL_ID: ${{ secrets.TELEGRAM_CHANNEL_ID }}
+      ASIN: B08143YQ5K
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Post it
+        run: |
+          python - <<'PY'
+          import json, os, sys
+          import scanner as sc
+
+          asin = os.environ["ASIN"]
+          cfg = json.loads(open("scanner_config.json", encoding="utf-8").read())
+          s = {"suspicious_discount": 70, "min_list_price": 1000, "growth_mode": False,
+               "require_shipped_by_amazon": True, "channel_handle": "@OffersHunter2026"}
+          s.update(cfg.get("settings") or {})
+
+          sc.TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
+          sc.CHANNEL_ID = os.environ.get("TELEGRAM_CHANNEL_ID")
+          sc.DRY_RUN = False
+
+          html = sc.fetch_page("https://www.amazon.eg/dp/%s" % asin)
+          card = sc.product_card(html, asin)
+          print("card:", card)
+          if not card:
+              sys.exit("product page unreadable -> nothing posted")
+          _, title, price, list_price, image = card
+          info = sc.fulfillment_info(html)
+          print("fulfillment:", info)
+          if not info or info.get("shipped_by_amazon") is not True:
+              sys.exit("not shipped by Amazon -> nothing posted")
+          discount = 0.0
+          if list_price and list_price > price:
+              discount = (list_price - price) / list_price * 100
+          caption = sc.build_caption(title, price, list_price, discount, s,
+                                     sc.tags_for("amazon", s), info, None)
+          link = sc.product_link(asin, s)
+          print("link:", link)
+          print("caption:\n" + caption)
+          cardimg = sc.make_card_bytes(image, discount, price, list_price, s)
+          mode = sc.send_deal(caption, image, cardimg, link, s.get("channel_handle", ""))
+          print("mode:", mode, "last_sent:", sc.LAST_SENT)
+          if mode not in ("card", "url-photo", "text"):
+              sys.exit("post failed: %s" % mode)
+          PY
+
+      - name: Remove this one-off
+        run: |
+          git rm -q .github/workflows/oneoff_post_asin.yml
+          git -c user.name="dealsbot" -c user.email="dealsbot@users.noreply.github.com" commit -qm "one-off: remove the manual post workflow"
+          git push
