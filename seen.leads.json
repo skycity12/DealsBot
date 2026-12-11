@@ -10233,8 +10233,6 @@
  },
  "leads": {
   "posts": {
-   "AzDealsEG/10930": 1796748611.4985812,
-   "AzDealsEG/10931": 1796748611.4985812,
    "AzDealsEG/10932": 1796748913.7023675,
    "EgyDiscounts/13966": 1796748913.7023675,
    "AmazonEgyptOffers/23594": 1796748913.7023675,
@@ -11282,13 +11280,6 @@
     "done": true,
     "tries": 0
    },
-   "B0BXTBC71X": {
-    "t": 1796748611.4985812,
-    "done": true,
-    "az_price": 6260.0,
-    "az_amazon": true,
-    "tries": 0
-   },
    "B0H9Z17SBP": {
     "t": 1796965215.7427268,
     "done": true,
@@ -11495,13 +11486,6 @@
     "tries": 0,
     "next_check": 1796945594.8263726,
     "blocked": 1
-   },
-   "B0C4V17FJJ": {
-    "t": 1796748611.4985812,
-    "done": true,
-    "az_price": 5493.0,
-    "az_amazon": true,
-    "tries": 0
    },
    "B0F1XQ6YGD": {
     "t": 1796806704.0073195,
@@ -13737,11 +13721,15 @@
    },
    "B0DR8984NK": {
     "t": 1797006616.3962374,
-    "done": false
+    "done": false,
+    "next_check": 1797009072.2502959,
+    "blocked": 1
    },
    "B0B29J9R9S": {
     "t": 1797007214.6858604,
-    "done": false
+    "done": false,
+    "next_check": 1797009072.2502959,
+    "blocked": 1
    }
   }
  }
