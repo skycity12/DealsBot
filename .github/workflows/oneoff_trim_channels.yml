@@ -1,5 +1,5 @@
-# One-off: drop yestahil and Discontly from the lead sources (owner, Dec 11 2026).
-# Applies the edit in both places, runs the tests, commits only if they pass, deletes itself.
+# One-off: drop yestahil from the lead-channel list in the config.
+# (leads.yml is edited by hand: the Actions token may not touch workflow files.)
 name: One-off trim lead channels
 
 on:
@@ -43,14 +43,7 @@ jobs:
           assert m, "lead_channels not found in the config"
           newlist = "[\n" + ",\n".join('    "%s"' % k for k in keep) + "\n  ]"
           cfg.write_text(t[:m.start()] + '"lead_channels": ' + newlist + t[m.end():], encoding="utf-8")
-
-          wf = Path(".github/workflows/leads.yml")
-          w = wf.read_text(encoding="utf-8")
-          w2, n = re.subn(r'LEAD_CHANNELS:.*', 'LEAD_CHANNELS: "%s"' % ",".join(keep), w, count=1)
-          assert n == 1, "LEAD_CHANNELS line not found in leads.yml"
-          wf.write_text(w2, encoding="utf-8")
-
-          print("lead channels now:", keep)
+          print("config lead channels now:", keep)
           PY
 
       - name: Tests
@@ -60,22 +53,11 @@ jobs:
         run: |
           git config user.name dealsbot
           git config user.email dealsbot@users.noreply.github.com
-          git add scanner_config.json .github/workflows/leads.yml
-          git commit -m "leads: drop yestahil and Discontly from the lead sources (owner, Dec 11 2026)"
+          git add scanner_config.json
+          git commit -m "leads: drop yestahil from the config lead-channel list (owner, Dec 11 2026)"
           for i in 1 2 3 4 5 6; do
             git pull --rebase -q origin main || true
             if git push -q origin HEAD:main; then echo "pushed"; exit 0; fi
             sleep 6
           done
           echo "push kept failing"; exit 1
-
-      - name: Remove this one-off
-        run: |
-          git rm -q .github/workflows/oneoff_trim_channels.yml
-          git -c user.name=dealsbot -c user.email=dealsbot@users.noreply.github.com commit -qm "one-off: remove the trim-channels workflow"
-          for i in 1 2 3 4 5 6; do
-            git pull --rebase -q origin main || true
-            if git push -q origin HEAD:main; then echo "removed"; exit 0; fi
-            sleep 6
-          done
-          echo "removal push kept failing"; exit 1
