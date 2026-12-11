@@ -10120,7 +10120,6 @@
  },
  "leads": {
   "posts": {
-   "AzDealsEG/10914": 1796731511.1089463,
    "Mego_Reviews/34026": 1796731811.1724179,
    "EgyDiscounts/13949": 1796731811.1724179,
    "AmazonEgyptOffers/23572": 1796731811.1724179,
@@ -11571,12 +11570,6 @@
     "done": true,
     "requeue": 1,
     "tries": 0
-   },
-   "B0C4351RLL": {
-    "t": 1796731511.1089463,
-    "done": true,
-    "az_price": 2100.0,
-    "az_amazon": true
    },
    "B0BYD7DYB1": {
     "t": 1796881572.8306067,
@@ -13759,8 +13752,10 @@
     "done": true
    },
    "B08WJJMDRR": {
-    "t": 1796990530.7999725,
-    "done": true
+    "t": 1796990772.4264004,
+    "done": true,
+    "requeue": 1,
+    "tries": 0
    },
    "B0FBS2MM94": {
     "t": 1796990530.7999725,
