@@ -10927,7 +10927,9 @@
    "Mego_Reviews/34201": 1796969113.286505,
    "Mego_Reviews/34202": 1796969113.286505,
    "Mego_Reviews/34203": 1796972663.0874126,
-   "AmazonEgyptOffers/23730": 1796975171.273005
+   "AmazonEgyptOffers/23730": 1796975171.273005,
+   "AmazonEgyptOffers/23731": 1796975232.5194936,
+   "Discontly/39491": 1796975232.5194936
   },
   "asins": {
    "B0D4WYZ8VG": {
@@ -12074,7 +12076,7 @@
     "az_amazon": true
    },
    "B0FPJRVW58": {
-    "t": 1796965215.7427268,
+    "t": 1796975232.5194936,
     "done": true,
     "az_price": 56780.0,
     "az_amazon": true,
@@ -12935,8 +12937,9 @@
     "done": true
    },
    "B0B4344YG7": {
-    "t": 1796883191.2820733,
-    "done": true
+    "t": 1796975232.5194936,
+    "done": true,
+    "tries": 0
    },
    "B0GY95CWCK": {
     "t": 1796888352.7640896,
@@ -13688,8 +13691,10 @@
     "done": true
    },
    "B07M6HLBG8": {
-    "t": 1796975171.273005,
-    "done": true
+    "t": 1796975232.5194936,
+    "done": true,
+    "requeue": 1,
+    "tries": 0
    }
   }
  }
