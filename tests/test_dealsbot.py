@@ -922,7 +922,7 @@ class TestChannelGuard(unittest.TestCase):
         self.scanner = scanner
         self.saved = dict(scanner.BUNDLES)
         scanner.BUNDLES.clear()
-        self.s = {"repost_after_days": 1, "repost_min_drop": 0.10}
+        self.s = {"repost_after_days": 1, "repost_hard_days": 2, "repost_min_drop": 0.10}
 
     def tearDown(self):
         self.scanner.BUNDLES.clear()
@@ -933,12 +933,43 @@ class TestChannelGuard(unittest.TestCase):
         self.assertTrue(self.scanner.on_channel_recently(
             d, {"B0AAAAAAAA": time.time()}, {"asins": {}}, self.s))
 
-    def test_a_real_price_drop_still_posts(self):
+    def test_a_real_price_drop_earns_a_repost_after_24_hours(self):
+        # owner, Dec 11 2026: 24 h is the floor, 48 h the ceiling; in between only a
+        # price at least 10% below the last post brings it back
         now = time.time()
         d = {"asin": "B0AAAAAAAA", "price": 80}
-        seen = {"asins": {"B0AAAAAAAA": {"price": 100, "t": now}}}
+        seen = {"asins": {"B0AAAAAAAA": {"price": 100, "t": now - 30 * 3600}}}
         self.assertFalse(self.scanner.on_channel_recently(
-            d, {"B0AAAAAAAA": now}, seen, self.s))
+            d, {"B0AAAAAAAA": now - 30 * 3600}, seen, self.s))
+
+    def test_nothing_comes_back_inside_24_hours_however_far_the_price_fell(self):
+        now = time.time()
+        d = {"asin": "B0AAAAAAAA", "price": 50}
+        seen = {"asins": {"B0AAAAAAAA": {"price": 100, "t": now - 20 * 3600}}}
+        self.assertTrue(self.scanner.on_channel_recently(
+            d, {"B0AAAAAAAA": now - 20 * 3600}, seen, self.s))
+
+    def test_a_small_drop_does_not_earn_a_repost_between_24_and_48_hours(self):
+        now = time.time()
+        d = {"asin": "B0AAAAAAAA", "price": 95}
+        seen = {"asins": {"B0AAAAAAAA": {"price": 100, "t": now - 30 * 3600}}}
+        self.assertTrue(self.scanner.on_channel_recently(
+            d, {"B0AAAAAAAA": now - 30 * 3600}, seen, self.s))
+
+    def test_after_48_hours_any_price_comes_back(self):
+        now = time.time()
+        d = {"asin": "B0AAAAAAAA", "price": 100}
+        seen = {"asins": {"B0AAAAAAAA": {"price": 100, "t": now - 50 * 3600}}}
+        self.assertFalse(self.scanner.on_channel_recently(
+            d, {"B0AAAAAAAA": now - 50 * 3600}, seen, self.s))
+
+    def test_already_posted_follows_the_same_window(self):
+        now = time.time()
+        seen = {"asins": {"B0AAAAAAAA": {"price": 100, "t": now - 30 * 3600}}}
+        self.assertTrue(self.scanner.already_posted("B0AAAAAAAA", 95, seen, {}, self.s))
+        self.assertFalse(self.scanner.already_posted("B0AAAAAAAA", 80, seen, {}, self.s))
+        fresh = {"asins": {"B0AAAAAAAA": {"price": 100, "t": now - 20 * 3600}}}
+        self.assertTrue(self.scanner.already_posted("B0AAAAAAAA", 50, fresh, {}, self.s))
 
     def test_a_bundle_holding_an_asin_from_the_channel_is_held(self):
         self.scanner.BUNDLES["B0AAAAAAAA+B0BBBBBBBB"] = {
