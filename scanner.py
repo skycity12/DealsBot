@@ -125,6 +125,27 @@ SESSION.headers.update(
 )
 
 
+_BLOCK_RETRIED = set()
+
+
+def _reset_session():
+    """New cookie jar, same headers: a block sticks to the session it hit."""
+    global SESSION
+    SESSION = requests.Session()
+    SESSION.headers.update(
+        {
+            **HEADERS,
+            "Accept-Encoding": "gzip, deflate",
+            "Upgrade-Insecure-Requests": "1",
+            "Sec-Fetch-Dest": "document",
+            "Sec-Fetch-Mode": "navigate",
+            "Sec-Fetch-Site": "none",
+            "Sec-Fetch-User": "?1",
+            "Cache-Control": "max-age=0",
+        }
+    )
+
+
 def fetch_page(url, retries=4):
     """GET with retries: Amazon often answers 503/429 to bursts of requests."""
     last = None
@@ -139,7 +160,18 @@ def fetch_page(url, retries=4):
                 # variants, all served with HTTP 200 (the old two-string test
                 # let most of them through and the parser then saw garbage)
                 if amazon_verify.looks_blocked(r.text):
-                    raise RuntimeError("CAPTCHA (blocked)")   # never retry a block
+                    # A block usually sticks to the cookies it was issued to, not
+                    # to the IP: one retry on a fresh cookie jar after a pause
+                    # recovers a good share of them and costs nothing (owner,
+                    # Dec 11 2026: no paid proxies).
+                    if attempt == 0 and url not in _BLOCK_RETRIED:
+                        _BLOCK_RETRIED.add(url)
+                        _reset_session()
+                        wait = random.uniform(30, 50)
+                        print(f"   block: fresh session, one retry in {wait:.0f}s")
+                        time.sleep(wait)
+                        continue
+                    raise RuntimeError("CAPTCHA (blocked)")   # never retry twice
                 else:
                     return r.text
             else:
@@ -952,6 +984,14 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                 rec["blocked"] = rec.get("blocked", 0) + 1
                 print(f"[leads] {asin}: blocked/overloaded page -> deferred to a later "
                       f"run (cooldown {cooldown}m, block #{rec['blocked']})")
+                blocks_run = ctx.get("lead_blocks_run", 0) + 1
+                ctx["lead_blocks_run"] = blocks_run
+                if blocks_run >= 2:
+                    # Two blocked pages in one run means Amazon is refusing
+                    # this IP right now: every further request makes the next
+                    # run worse, so stop reading pages here (free, no proxies).
+                    print("[leads] two blocked pages in this run -> stop reading pages this run")
+                    break
                 time.sleep(random.uniform(4, 8))
                 continue
             continue
