@@ -239,8 +239,8 @@ def on_channel_recently(d, ch_asins, seen, s):
     if not hits:
         return False
     prev = (seen.get("asins") or {}).get(d["asin"]) or {}
-    if prev and d["price"] <= prev["price"] * (1 - s["repost_min_drop"]):
-        return False   # a real drop is the one thing allowed to repost
+    if prev and not repost_blocked(prev.get("price"), prev.get("t"), d["price"], s):
+        return False   # the window is over, or a real drop earns the repost
     return True
 
 
@@ -664,7 +664,7 @@ def build_bundle(key, s, seen=None, posted=None):
         if seen is not None and already_posted(a, card[2], seen, posted or {}, s):
             # already on the channel, alone or inside another bundle: it leaves the
             # bundle and the rest still goes out (owner, Dec 10 2026)
-            print(f"[bundle] {a}: posted inside the last {s['repost_after_days']} "
+            print(f"[bundle] {a}: posted inside the last {s.get('repost_hard_days', 2)} "
                   f"day(s) -> dropped from the bundle")
             continue
         try:
@@ -1711,21 +1711,42 @@ def _recent_iso(ts, days):
         return False
 
 
+def _iso_epoch(ts):
+    try:
+        return datetime.fromisoformat(ts).timestamp()
+    except (TypeError, ValueError):
+        return None
+
+
+def repost_blocked(prev_price, prev_epoch, price, s):
+    """True when the same product must not go out again yet (owner, Dec 11 2026).
+
+    Nothing comes back before repost_after_days (24 h). Between 24 h and
+    repost_hard_days (48 h) only a price at least repost_min_drop (10%) below the
+    last posted price brings it back. After 48 h any price does."""
+    if not prev_epoch or not prev_price:
+        return False
+    age = time.time() - prev_epoch
+    if age < s["repost_after_days"] * 86400:
+        return True
+    if age < s.get("repost_hard_days", 2) * 86400:
+        return price > prev_price * (1 - s["repost_min_drop"])
+    return False
+
+
 def already_posted(asin, price, seen, posted, s):
-    """The only duplicate rule (owner, Dec 9 2026): one skip reason, the same ASIN
-    within repost_after_days (24 h) whatever channel it came from, unless the price
-    is at least repost_min_drop (10%) below what we last posted. Reads the shared
+    """The only duplicate rule (owner, Dec 11 2026): one skip reason, the same ASIN
+    whatever channel it came from. 24 h is the floor, 48 h the ceiling; in between
+    a real price drop is what earns a repost (see repost_blocked). Reads the shared
     seen.json memory plus each platform's own log."""
     prev = seen["asins"].get(asin)
-    if (
-        prev
-        and is_recent(prev["t"], s["repost_after_days"])
-        and price > prev["price"] * (1 - s["repost_min_drop"])
-    ):
+    if prev and repost_blocked(prev.get("price"), prev.get("t"), price, s):
         return True
+    prev_price = (prev or {}).get("price")
     platforms = ("telegram",) if s.get("split_mode") == "mirror" else ("telegram", "facebook")
     for platform in platforms:
-        if _recent_iso(posted.get(platform, {}).get(asin), s["repost_after_days"]):
+        ep = _iso_epoch(posted.get(platform, {}).get(asin))
+        if ep and repost_blocked(prev_price, ep, price, s):
             return True
     return False
 
@@ -1735,7 +1756,7 @@ BUNDLE_OVERLAP_HOLD_HOURS = 6   # a bundle waits this long after one of its item
                                # product twice in a row (posts 2032/2033, Dec 9 2026).
                                # The bundle is the fuller post, so it is never trimmed:
                                # it goes out whole once the window passes. A single can
-                               # only post once per 24 h (repost_after_days), so the
+                               # only post once per repost window, so the
                                # wait is always bounded.
 
 
@@ -1761,7 +1782,7 @@ def publish_telegram(deals, ctx):
         # the same casing as the @handle used in captions, so the config names it.
         ctx["channel_asins"] = channel_recent_asins(
             s.get("channel_preview") or s.get("channel_handle") or "Offerhunter2026",
-            s.get("repost_after_days", 1))
+            s.get("repost_hard_days", 2))
         if ctx["channel_asins"]:
             print(f"[channel] {len(ctx['channel_asins'])} ASINs already on the channel "
                   f"inside the repost window")
@@ -1968,8 +1989,10 @@ def publish_facebook(deals, ctx):
             print(f"[defer] {d['asin']} (facebook): quiet hours / daily cap -> "
                   f"posts in the first run after 09:00 / under the cap")
             continue
-        if s.get("split_mode") == "mirror" and _recent_iso(
-                ctx["st0"]["posted"].get("facebook", {}).get(d["asin"]), s["repost_after_days"]):
+        if s.get("split_mode") == "mirror" and repost_blocked(
+                ((ctx["seen"].get("asins") or {}).get(d["asin"]) or {}).get("price"),
+                _iso_epoch(ctx["st0"]["posted"].get("facebook", {}).get(d["asin"])),
+                d["price"], s):
             bump(ctx, "fb_already_posted")
             print(f"[skip] {d['asin']} (facebook): already posted there recently")
             continue
@@ -2065,8 +2088,9 @@ def main():
         "timezone": "Africa/Cairo",
         "max_alerts_per_day": 10,   # daily cap on individual Telegram posts
         "quiet_hours": None,        # {"start": "00:00", "end": "09:00"} = no posting
-        "repost_after_days": 1,    # one rule: same ASIN within 24 h = one skip...
-        "repost_min_drop": 0.10,   # ...unless its price fell by at least this much
+        "repost_after_days": 1,    # floor: same ASIN inside 24 h never comes back
+        "repost_hard_days": 2,     # ceiling: after 48 h it comes back at any price
+        "repost_min_drop": 0.10,   # 24-48 h: only a drop this big earns the repost
         **config.get("settings", {}),
     }
     global DRY_RUN
