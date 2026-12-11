@@ -10296,7 +10296,6 @@
  },
  "leads": {
   "posts": {
-   "AzDealsEG/10966": 1796760911.014816,
    "AzDealsEG/10967": 1796761215.8736553,
    "AmazonEgyptOffers/23613": 1796761215.8736553,
    "AzDealsEG/10968": 1796761523.117426,
@@ -13465,11 +13464,11 @@
     "blocked": 2
    },
    "B08RNJNP7W": {
-    "t": 1797018792.7380867,
-    "done": true,
-    "next_check": 1797019992.7380867,
-    "blocked": 6,
-    "requeue": 1,
+    "t": 1797020115.0171149,
+    "done": false,
+    "next_check": 1797021315.0171149,
+    "blocked": 7,
+    "requeue": 2,
     "tries": 0
    },
    "B08WJKWVYX": {
@@ -13515,8 +13514,8 @@
     "done": false,
     "requeue": 2,
     "tries": 0,
-    "next_check": 1797020112.0815983,
-    "blocked": 1
+    "next_check": 1797021315.0171149,
+    "blocked": 2
    }
   }
  }
