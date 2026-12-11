@@ -11088,7 +11088,8 @@
    "Mego_Reviews/34244": 1797018733.2709334,
    "Deals3alMashy/18802": 1797018733.2709334,
    "Mego_Reviews/34245": 1797019032.6487753,
-   "EgyDiscounts/14078": 1797019032.6487753
+   "EgyDiscounts/14078": 1797019032.6487753,
+   "EgyDiscounts/14079": 1797019634.299855
   },
   "asins": {
    "B07MB9DHT8": {
@@ -11177,11 +11178,13 @@
     "tries": 0
    },
    "B08WJJ1YZF": {
-    "t": 1796837951.6165981,
-    "done": true,
+    "t": 1797019634.299855,
+    "done": false,
     "tries": 0,
     "az_price": 4489.0,
-    "az_amazon": true
+    "az_amazon": true,
+    "next_check": 1797020834.299855,
+    "blocked": 1
    },
    "B08WJJJ8H4": {
     "t": 1796888116.8650174,
