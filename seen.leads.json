@@ -10195,7 +10195,6 @@
  },
  "leads": {
   "posts": {
-   "AzDealsEG/10925": 1796745314.0368063,
    "Mego_Reviews/34037": 1796745615.2061775,
    "EgyDiscounts/13964": 1796745615.2061775,
    "AzDealsEG/10926": 1796746212.215853,
@@ -11060,7 +11059,13 @@
    "Deals3alMashy/18778": 1797003853.4411802,
    "Deals3alMashy/18779": 1797003853.4411802,
    "EgyDiscounts/14063": 1797003853.4411802,
-   "Deals3alMashy/18780": 1797004215.1142013
+   "Deals3alMashy/18780": 1797004215.1142013,
+   "Mego_Reviews/34235": 1797004632.3546927,
+   "Deals3alMashy/18781": 1797004632.3546927,
+   "Deals3alMashy/18782": 1797004632.3546927,
+   "Deals3alMashy/18783": 1797004632.3546927,
+   "Deals3alMashy/18784": 1797004632.3546927,
+   "EgyDiscounts/14064": 1797004632.3546927
   },
   "asins": {
    "B07MB9DHT8": {
@@ -11473,13 +11478,6 @@
    "B0DKXLDJ24": {
     "t": 1796932454.6286948,
     "done": true,
-    "tries": 0
-   },
-   "B09KCHV3QC": {
-    "t": 1796745314.0368063,
-    "done": true,
-    "az_price": 450.0,
-    "az_amazon": true,
     "tries": 0
    },
    "B0101SVEGY": {
@@ -12109,10 +12107,13 @@
     "tries": 0
    },
    "B0HCHFT322": {
-    "t": 1796804410.9673693,
-    "done": true,
+    "t": 1797004632.3546927,
+    "done": false,
     "az_price": 681.0,
-    "az_amazon": true
+    "az_amazon": true,
+    "tries": 0,
+    "next_check": 1797005832.3546927,
+    "blocked": 1
    },
    "B0BBDF2GCH": {
     "t": 1796804410.9673693,
@@ -13473,8 +13474,8 @@
     "t": 1797003376.864523,
     "done": false,
     "tries": 0,
-    "next_check": 1797004576.864523,
-    "blocked": 1
+    "next_check": 1797005832.3546927,
+    "blocked": 2
    },
    "B0CLBCB66V": {
     "t": 1796979975.114778,
@@ -13665,8 +13666,8 @@
    "B0DG5Y82K5": {
     "t": 1797003376.864523,
     "done": false,
-    "next_check": 1797004576.864523,
-    "blocked": 1
+    "next_check": 1797005832.3546927,
+    "blocked": 2
    },
    "B0BV57F6WK": {
     "t": 1797004091.5963078,
@@ -13679,8 +13680,42 @@
     "done": true
    },
    "B0CD5XKRLK": {
-    "t": 1797004215.1142013,
-    "done": true
+    "t": 1797004632.3546927,
+    "done": false,
+    "requeue": 1,
+    "tries": 0,
+    "next_check": 1797005832.3546927,
+    "blocked": 1
+   },
+   "B08HW11ZG8": {
+    "t": 1797004632.3546927,
+    "done": false,
+    "next_check": 1797005832.3546927,
+    "blocked": 1
+   },
+   "B0FY4B9XLL": {
+    "t": 1797004632.3546927,
+    "done": false,
+    "next_check": 1797005832.3546927,
+    "blocked": 1
+   },
+   "B0DL4F5X52": {
+    "t": 1797004632.3546927,
+    "done": false,
+    "next_check": 1797005832.3546927,
+    "blocked": 1
+   },
+   "B0BCZ3D1N9": {
+    "t": 1797004632.3546927,
+    "done": false,
+    "next_check": 1797005832.3546927,
+    "blocked": 1
+   },
+   "B0DR8BCV4L": {
+    "t": 1797004632.3546927,
+    "done": false,
+    "next_check": 1797005832.3546927,
+    "blocked": 1
    }
   }
  }
