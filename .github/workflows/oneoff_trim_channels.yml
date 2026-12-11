@@ -17,6 +17,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -60,10 +62,20 @@ jobs:
           git config user.email dealsbot@users.noreply.github.com
           git add scanner_config.json .github/workflows/leads.yml
           git commit -m "leads: drop yestahil and Discontly from the lead sources (owner, Dec 11 2026)"
-          git push
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase -q origin main || true
+            if git push -q origin HEAD:main; then echo "pushed"; exit 0; fi
+            sleep 6
+          done
+          echo "push kept failing"; exit 1
 
       - name: Remove this one-off
         run: |
           git rm -q .github/workflows/oneoff_trim_channels.yml
           git -c user.name=dealsbot -c user.email=dealsbot@users.noreply.github.com commit -qm "one-off: remove the trim-channels workflow"
-          git push
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase -q origin main || true
+            if git push -q origin HEAD:main; then echo "removed"; exit 0; fi
+            sleep 6
+          done
+          echo "removal push kept failing"; exit 1
