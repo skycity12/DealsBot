@@ -1,0 +1,69 @@
+# One-off: drop yestahil and Discontly from the lead sources (owner, Dec 11 2026).
+# Applies the edit in both places, runs the tests, commits only if they pass, deletes itself.
+name: One-off trim lead channels
+
+on:
+  push:
+    paths:
+      - .github/workflows/oneoff_trim_channels.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          pip install pytest
+
+      - name: Apply the patch
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+
+          keep = ["Mego_Reviews", "Deals3alMashy", "EgyDiscounts", "AmazonEgyptOffers"]
+
+          cfg = Path("scanner_config.json")
+          t = cfg.read_text(encoding="utf-8")
+          m = re.search(r'"lead_channels"\s*:\s*\[([^\]]*)\]', t)
+          assert m, "lead_channels not found in the config"
+          newlist = "[\n" + ",\n".join('    "%s"' % k for k in keep) + "\n  ]"
+          cfg.write_text(t[:m.start()] + '"lead_channels": ' + newlist + t[m.end():], encoding="utf-8")
+
+          wf = Path(".github/workflows/leads.yml")
+          w = wf.read_text(encoding="utf-8")
+          w2, n = re.subn(r'LEAD_CHANNELS:.*', 'LEAD_CHANNELS: "%s"' % ",".join(keep), w, count=1)
+          assert n == 1, "LEAD_CHANNELS line not found in leads.yml"
+          wf.write_text(w2, encoding="utf-8")
+
+          print("lead channels now:", keep)
+          PY
+
+      - name: Tests
+        run: python -m pytest -q
+
+      - name: Commit
+        run: |
+          git config user.name dealsbot
+          git config user.email dealsbot@users.noreply.github.com
+          git add scanner_config.json .github/workflows/leads.yml
+          git commit -m "leads: drop yestahil and Discontly from the lead sources (owner, Dec 11 2026)"
+          git push
+
+      - name: Remove this one-off
+        run: |
+          git rm -q .github/workflows/oneoff_trim_channels.yml
+          git -c user.name=dealsbot -c user.email=dealsbot@users.noreply.github.com commit -qm "one-off: remove the trim-channels workflow"
+          git push
