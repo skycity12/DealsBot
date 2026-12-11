@@ -1,0 +1,51 @@
+# One-off: clear today's pending candidates so the queue starts fresh (owner, Dec 11 2026).
+# Touches only bot_state.leads.json "candidates" entries whose "days" include today.
+name: One-off clear pending queue
+
+on:
+  push:
+    paths:
+      - .github/workflows/oneoff_clear_queue.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  clear:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Clear today's candidates
+        run: |
+          python - <<'PY'
+          import json, datetime
+          from pathlib import Path
+
+          today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+          p = Path("bot_state.leads.json")
+          s = json.loads(p.read_text(encoding="utf-8"))
+          cands = s.get("candidates") or {}
+          before = len(cands)
+          keep = {a: v for a, v in cands.items() if today not in (v.get("days") or [])}
+          s["candidates"] = keep
+          p.write_text(json.dumps(s, ensure_ascii=False, indent=1), encoding="utf-8")
+          print(f"candidates {before} -> {len(keep)} (removed {before - len(keep)} with {today})")
+          PY
+
+      - name: Commit
+        run: |
+          git config user.name dealsbot
+          git config user.email dealsbot@users.noreply.github.com
+          git add bot_state.leads.json
+          git commit -m "state: clear today's pending candidates so the queue starts fresh"
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase -q origin main || true
+            if git push -q origin HEAD:main; then echo pushed; exit 0; fi
+            sleep 6
+          done
+          echo "push kept failing"; exit 1
