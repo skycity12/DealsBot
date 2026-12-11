@@ -10105,7 +10105,6 @@
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/23570": 1796730322.0765316,
    "AzDealsEG/10912": 1796730612.3964179,
    "AzDealsEG/10913": 1796730924.699711,
    "Deals3alMashy/18516": 1796731215.739751,
@@ -11007,7 +11006,8 @@
    "AmazonEgyptOffers/23747": 1796989391.9009037,
    "Deals3alMashy/18760": 1796989514.1170437,
    "AmazonEgyptOffers/23748": 1796989514.1170437,
-   "AmazonEgyptOffers/23749": 1796989514.1170437
+   "AmazonEgyptOffers/23749": 1796989514.1170437,
+   "Mego_Reviews/34215": 1796989752.1434343
   },
   "asins": {
    "B0D4WYZ8VG": {
@@ -11561,10 +11561,6 @@
     "done": true,
     "requeue": 1,
     "tries": 0
-   },
-   "B091J4FH3W": {
-    "t": 1796730322.0765316,
-    "done": true
    },
    "B0DLGZM8Z2": {
     "t": 1796730924.699711,
@@ -13743,12 +13739,15 @@
     "az_amazon": true
    },
    "B09R7V5FGD": {
-    "t": 1796989514.1170437,
-    "done": true
+    "t": 1796989752.1434343,
+    "done": true,
+    "requeue": 1,
+    "tries": 0
    },
    "B0H2HSJRWH": {
-    "t": 1796989514.1170437,
-    "done": true
+    "t": 1796989752.1434343,
+    "done": true,
+    "tries": 0
    }
   }
  }
