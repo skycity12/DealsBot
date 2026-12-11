@@ -11086,7 +11086,8 @@
    "AmazonEgyptOffers/23761": 1797017714.190441,
    "AmazonEgyptOffers/23762": 1797017833.554021,
    "AmazonEgyptOffers/23763": 1797017979.661433,
-   "AmazonEgyptOffers/23764": 1797018320.035744
+   "AmazonEgyptOffers/23764": 1797018320.035744,
+   "AmazonEgyptOffers/23765": 1797018435.8232784
   },
   "asins": {
    "B07MB9DHT8": {
@@ -13506,10 +13507,12 @@
     "blocked": 1
    },
    "B0FJ8WFRZJ": {
-    "t": 1797017052.378023,
-    "done": true,
-    "next_check": 1797018252.378023,
-    "blocked": 1
+    "t": 1797018435.8232784,
+    "done": false,
+    "next_check": 1797019635.8232784,
+    "blocked": 2,
+    "requeue": 1,
+    "tries": 0
    },
    "B08143YQ5K": {
     "t": 1797017292.812937,
