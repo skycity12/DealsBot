@@ -47,6 +47,11 @@ class MainBase(unittest.TestCase):
         # these tests are about a dry run: the live config posts for real
         cfg["settings"]["dry_run"] = True
         self.cfg = cfg
+        # the Facebook page only takes posts between 09:00 and 21:00 Cairo; these
+        # tests are about the pipeline, not the clock, so the window is opened up
+        self._win = mock.patch.object(scanner, "FB_PAGE_WINDOW", (0, 24))
+        self._win.start()
+        self.addCleanup(self._win.stop)
         shutil.copy(ROOT / "seen.json", self.dir / "seen.json")
         self.seen_before = (self.dir / "seen.json").read_bytes()
 
