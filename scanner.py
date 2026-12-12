@@ -979,12 +979,22 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                 # until the owner picks the shape (owner, Dec 10 2026): nothing is
                 # queued, and the post is re-read next run so it is not lost.
                 shape = s.get("collection_shape", "hold")
-                if shape == "hold":
+                act = shape_action(shape, len(found))
+                if act == "hold":
                     book["posts"].pop(pid, None)
                     print(f"[collection] {pid}: {len(found)} products extracted, shape not "
                           f"decided yet -> held, nothing queued")
                     continue
-                if shape != "separate":
+                if act == "skip_multi":
+                    # single products only (owner, Dec 12 2026): a post that names
+                    # more than one product is dropped whole, nothing is split and
+                    # no bundle is built. It is marked read so it is not re-read.
+                    book["posts"][pid] = now
+                    bump(ctx, "skip_multi")
+                    print(f"[collection] {pid}: {len(found)} products -> post dropped "
+                          f"(single_only)")
+                    continue
+                if act == "bundle":
                     found = ["+".join(sorted(found))]   # one bundle post
                 else:
                     print(f"[collection] {pid}: {len(found)} products -> one post each")
@@ -1827,12 +1837,28 @@ def review_record(d, caption, s, facts):
     print(f"[review] {d['asin']}: record written (post {rec['id']})")
 
 
+def shape_action(shape, n_found):
+    """What a post that named n_found products should do (owner, Dec 12 2026):
+    single_only drops the whole post, separate gives each product its own post,
+    bundle keeps them in one post, hold waits for a decision."""
+    if n_found <= 1:
+        return "queue"
+    if shape == "single_only":
+        return "skip_multi"
+    if shape == "hold":
+        return "hold"
+    if shape == "separate":
+        return "each"
+    return "bundle"
+
+
 def page_pace(ctx, s=None):
     """A random, human-looking gap before opening an Amazon page (owner, Dec 12 2026):
     3-8 s before the first page of the run, 6-12 s between pages, and a 20-35 s pause
     every 3-4 pages. The gap is logged so the block rate can be compared with it."""
     n = ctx.get("lead_pages", 0) + 1
     ctx["lead_pages"] = n
+    bump(ctx, "pages_fetched")
     if n == 1:
         wait, kind = random.uniform(3, 8), "first page"
     else:
@@ -2244,7 +2270,7 @@ def main():
         "lead_max_checks": 8,              # product pages opened for leads per run
         "offer_reading": False,            # read the offer a post states and confirm it on the page
         "collection_items": 5,             # products taken from a search/catalogue link
-        "collection_shape": "hold",        # hold | bundle | separate (owner decides)
+        "collection_shape": "hold",        # hold | bundle | separate | single_only (owner decides)
         "standby_channels": [],            # read only when an active channel stalls (owner, Dec 12 2026)
         "standby_enabled": False,          # one flag turns the standby rotation off
         "standby_max": 2,                  # standbys that may stand in at once

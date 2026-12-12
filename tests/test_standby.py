@@ -235,3 +235,14 @@ def test_gaps_double_after_a_block_in_the_same_run():
         scanner.time.sleep = real_sleep
     for w in waits[1:]:
         assert 12 <= w <= 20
+
+
+def test_single_only_drops_a_post_with_more_than_one_product():
+    assert scanner.shape_action("single_only", 3) == "skip_multi"
+    assert scanner.shape_action("single_only", 1) == "queue"
+
+
+def test_the_other_shapes_keep_their_meaning():
+    assert scanner.shape_action("separate", 3) == "each"
+    assert scanner.shape_action("bundle", 3) == "bundle"
+    assert scanner.shape_action("hold", 3) == "hold"
