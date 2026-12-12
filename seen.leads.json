@@ -3558,7 +3558,7 @@
   },
   "B0DVR96DXV": {
    "price": 289.99,
-   "t": 1796319141.1556616
+   "t": 1797102141.3836143
   },
   "B0H8YBW762": {
    "price": 99.0,
@@ -9446,7 +9446,7 @@
   "ماوس لاسلكي بلوتوث متعدد الأجهزة بقدرة اتصال حتى|300": 1796318977.523227,
   "مكنسة كهربائية من سوكاني، مكنسة يدوية 2000 وات،|2400": 1796319006.442667,
   "بير هوم طقم ملاءات مقاس كوين ملاءات سرير|650": 1796319114.6531491,
-  "قهوة من نسكافيه بحبيبات في برطمان قهوة فورية|290": 1796319141.1556616,
+  "قهوة من نسكافيه بحبيبات في برطمان قهوة فورية|290": 1797102141.3836143,
   "مزيل عرق رول أون باور فريز من فاكيشن|100": 1796319163.707023,
   "lc waikiki بوكسر كلاسيكي للرجال بقصة مريحة ومن|300": 1796319260.8502495,
   "سبت غسيل بلاستيكي قابل للطي، سبت غسيل قابل|200": 1796319352.8414235,
@@ -13526,8 +13526,8 @@
    "B0DBJ7DLM5": {
     "t": 1797069971.9230037,
     "done": false,
-    "next_check": 1797101954.4011378,
-    "blocked": 2,
+    "next_check": 1797104714.7462904,
+    "blocked": 3,
     "released_from_6h": true,
     "tries": 1
    },
@@ -13962,7 +13962,7 @@
    },
    "B0DVR96DXV": {
     "t": 1797099254.4011378,
-    "done": false,
+    "done": true,
     "next_check": 1797101954.4011378,
     "blocked": 1
    },
@@ -14013,24 +14013,25 @@
   "stats": {
    "2026-12-12": {
     "blocked_precheck": 6,
-    "blocked_pages": 109,
+    "blocked_pages": 110,
     "skip_category": 62,
     "skip_ambiguous": 46,
-    "pages_fetched": 23,
-    "lead_read.Mego_Reviews": 320,
+    "pages_fetched": 25,
+    "lead_read.Mego_Reviews": 340,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 320,
+    "lead_read.Deals3alMashy": 340,
     "lead_new.Deals3alMashy": 2,
     "lead_queued": 3,
-    "lead_read.EgyDiscounts": 304,
+    "lead_read.EgyDiscounts": 323,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 320,
+    "lead_read.AmazonEgyptOffers": 340,
     "lead_new.AmazonEgyptOffers": 0,
-    "lead_published.Deals3alMashy": 2
+    "lead_published.Deals3alMashy": 2,
+    "fb_skipped_cap": 1
    }
   },
   "last_run": {
-   "at": "2026-12-12T20:58:17+02:00",
+   "at": "2026-12-12T21:02:36+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -14039,7 +14040,10 @@
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 0,
+    "pages_fetched": 2,
+    "blocked_pages": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -14512,6 +14516,11 @@
     "asin": "B0H8YJ7S27",
     "at": "2026-12-12T18:55:05+00:00",
     "gap": 3.0
+   },
+   {
+    "asin": "B0DBJ7DLM5",
+    "at": "2026-12-12T19:01:08+00:00",
+    "gap": 4.1
    }
   ]
  }
