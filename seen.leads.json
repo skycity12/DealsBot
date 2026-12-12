@@ -11181,7 +11181,8 @@
    "EgyDiscounts/14089": 1797073103.048346,
    "Mego_Reviews/34266": 1797073334.9722419,
    "Mego_Reviews/34267": 1797073932.4298985,
-   "Mego_Reviews/34268": 1797074054.5135381
+   "Mego_Reviews/34268": 1797074054.5135381,
+   "EgyDiscounts/14090": 1797074891.8413308
   },
   "asins": {
    "B07MB9DHT8": {
@@ -13384,8 +13385,11 @@
     "done": true
    },
    "B07VLTFV8K": {
-    "t": 1797068412.2635295,
-    "done": true
+    "t": 1797074891.8413308,
+    "done": false,
+    "tries": 0,
+    "next_check": 1797096491.8413308,
+    "blocked": 1
    },
    "B0HJW2HXWM": {
     "t": 1797068412.2635295,
@@ -13502,13 +13506,17 @@
   "stats": {
    "2026-12-12": {
     "blocked_precheck": 6,
-    "blocked_pages": 10,
-    "skip_category": 11
+    "blocked_pages": 11,
+    "skip_category": 11,
+    "skip_ambiguous": 1
    }
   },
   "last_run": {
-   "at": "2026-12-12T13:26:14+02:00",
-   "stats": {}
+   "at": "2026-12-12T13:28:54+02:00",
+   "stats": {
+    "skip_ambiguous": 1,
+    "blocked_pages": 1
+   }
   }
  }
 }
