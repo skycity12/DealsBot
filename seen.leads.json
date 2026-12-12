@@ -11167,7 +11167,8 @@
    "Mego_Reviews/34261": 1797069252.5625772,
    "Deals3alMashy/18823": 1797069252.5625772,
    "Deals3alMashy/18824": 1797069373.18843,
-   "Deals3alMashy/18825": 1797069497.059901
+   "Deals3alMashy/18825": 1797069497.059901,
+   "Deals3alMashy/18826": 1797069621.798698
   },
   "asins": {
    "B07MB9DHT8": {
@@ -13474,6 +13475,12 @@
    "B0D3XYKRGF": {
     "t": 1797069497.059901,
     "done": true
+   },
+   "B0BSXL8LTK": {
+    "t": 1797069621.798698,
+    "done": false,
+    "next_check": 1797091221.798698,
+    "blocked": 1
    }
   },
   "channels": {
@@ -13485,7 +13492,7 @@
    },
    "Deals3alMashy": {
     "first_seen": 1797066614.0144231,
-    "last_new": 1797069497.059901,
+    "last_new": 1797069621.798698,
     "bootstrapped": true,
     "last_added": 1
    },
@@ -13504,12 +13511,14 @@
   "stats": {
    "2026-12-12": {
     "blocked_precheck": 6,
-    "blocked_pages": 3
+    "blocked_pages": 4
    }
   },
   "last_run": {
-   "at": "2026-12-12T12:00:03+02:00",
-   "stats": {}
+   "at": "2026-12-12T12:01:04+02:00",
+   "stats": {
+    "blocked_pages": 1
+   }
   }
  }
 }
