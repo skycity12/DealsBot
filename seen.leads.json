@@ -11550,7 +11550,8 @@
    "Deals3alMashy/18874": 1797104531.8517153,
    "Deals3alMashy/18875": 1797105010.6392698,
    "Deals3alMashy/18876": 1797105010.6392698,
-   "Deals3alMashy/18877": 1797105493.2015305
+   "Deals3alMashy/18877": 1797105493.2015305,
+   "Deals3alMashy/18878": 1797105616.1418724
   },
   "asins": {
    "B07MB9DHT8": {
@@ -13993,6 +13994,13 @@
     "t": 1797105493.2015305,
     "done": true,
     "source_post": "Deals3alMashy/18877"
+   },
+   "B01L93HNEM": {
+    "t": 1797105616.1418724,
+    "done": false,
+    "source_post": "Deals3alMashy/18878",
+    "next_check": 1797108316.1418724,
+    "blocked": 1
    }
   },
   "channels": {
@@ -14004,7 +14012,7 @@
    },
    "Deals3alMashy": {
     "first_seen": 1797066614.0144231,
-    "last_new": 1797105493.2015305,
+    "last_new": 1797105616.1418724,
     "bootstrapped": true,
     "last_added": 1
    },
@@ -14024,18 +14032,18 @@
   "stats": {
    "2026-12-12": {
     "blocked_precheck": 6,
-    "blocked_pages": 123,
+    "blocked_pages": 124,
     "skip_category": 66,
     "skip_ambiguous": 48,
-    "pages_fetched": 41,
-    "lead_read.Mego_Reviews": 880,
+    "pages_fetched": 42,
+    "lead_read.Mego_Reviews": 900,
     "lead_new.Mego_Reviews": 3,
-    "lead_read.Deals3alMashy": 880,
-    "lead_new.Deals3alMashy": 7,
-    "lead_queued": 8,
-    "lead_read.EgyDiscounts": 836,
+    "lead_read.Deals3alMashy": 900,
+    "lead_new.Deals3alMashy": 8,
+    "lead_queued": 9,
+    "lead_read.EgyDiscounts": 855,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 880,
+    "lead_read.AmazonEgyptOffers": 900,
     "lead_new.AmazonEgyptOffers": 1,
     "lead_published.Deals3alMashy": 4,
     "fb_skipped_cap": 3,
@@ -14046,7 +14054,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-12T21:59:19+02:00",
+   "at": "2026-12-12T22:01:03+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -14058,8 +14066,7 @@
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0,
     "pages_fetched": 1,
-    "lead_published.Deals3alMashy": 1,
-    "fb_skipped_cap": 1
+    "blocked_pages": 1
    }
   },
   "block_log": [
@@ -14602,6 +14609,11 @@
     "asin": "B094J97L7H",
     "at": "2026-12-12T19:52:08+00:00",
     "gap": 16.2
+   },
+   {
+    "asin": "B01L93HNEM",
+    "at": "2026-12-12T20:00:54+00:00",
+    "gap": 4.0
    }
   ]
  }
