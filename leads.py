@@ -70,6 +70,64 @@ def resolve_asin_set(url, get=None, trace=None):
     return found
 
 
+CATEGORY_WORDS = ("الأكثر مبيعا", "الأكثر مبيعاً", "الاكثر مبيعا", "الاكثر مبيع",
+                  "الأكثر مبيع", "خصومات", "عروض", "تسوق",
+                  "اشتري الآن", "اشترى الآن", "تصفح", "كل العروض", "باقى", "باقي",
+                  "التصنيفات", "قسم")
+PRICE_RE = re.compile(r"(?:\d[\d,\.]*\s*(?:جنيه|ج\.م|ج))|(?:بسعر\s*\d)|"
+                      r"(?:بدلا من\s*\d)|(?:بدلاً من\s*\d)|(?:بـ?\s*\d)")
+AMAZONISH = ("amazon.", "link.amazon", "amzn.to", "amzn.eu", "amzlinks.in", "a.co",
+             "tinyurl.com", "amzn.com")
+
+
+def _link_context(lines, url):
+    """The words just before a link: the same line up to the link, else the line above."""
+    for i, line in enumerate(lines):
+        if url in line:
+            before = line.split(url)[0].strip()
+            if before:
+                return before
+            prev = lines[i - 1].strip() if i else ""
+            # a previous line that carries its own link says nothing about this one
+            return "" if "http" in prev else prev
+    return ""
+
+
+def pick_product_links(lines, urls, limit=2):
+    """Which links of a post are products (owner, Dec 12 2026).
+
+    A link is a product when the words before it name a product and a price, or when
+    it is the first Amazon link of the post. A link whose words are a category or a
+    round-up ("الأكثر مبيعا", "خصومات", "عروض", "تسوق", "اشتري الآن", "تصفح",
+    "كل العروض"), or a link that is not Amazon, is skipped as a category link. A link
+    with no clear words is skipped as ambiguous: the page is never opened to find out.
+
+    -> (product_urls, skipped_category, skipped_ambiguous)
+    """
+    lines = lines if isinstance(lines, (list, tuple)) else str(lines or "").split("\n")
+    picked, skipped_cat, skipped_amb = [], 0, 0
+    seen_amazon = False
+    for url in urls or []:
+        host = urlparse(url).netloc.lower()
+        if not any(h in host for h in AMAZONISH):
+            skipped_cat += 1          # not an Amazon link: never opened
+            continue
+        first_amazon = not seen_amazon
+        seen_amazon = True
+        ctx = _link_context(lines, url)
+        low = ctx.replace("\u200f", "").replace("\u200e", "")
+        if any(w in low for w in CATEGORY_WORDS):
+            skipped_cat += 1
+        elif PRICE_RE.search(low) or first_amazon:
+            if len(picked) < limit:
+                picked.append(url)
+            else:
+                skipped_cat += 1
+        else:
+            skipped_amb += 1
+    return picked, skipped_cat, skipped_amb
+
+
 def parse_channel(html, limit=30):
     """-> [(post_id, [urls], post_text)] for the newest `limit` posts of a t.me/s/<channel> page."""
     soup = BeautifulSoup(html, "html.parser")
@@ -94,7 +152,8 @@ def parse_channel(html, limit=30):
         for u in URL_RE.findall(body.get_text(" ")):
             add(u.rstrip(".,)"))
         if urls:
-            posts.append((pid, urls, body.get_text(" ", strip=True)))
+            posts.append((pid, urls, body.get_text(" ", strip=True),
+                          body.get_text("\n", strip=True)))
     return posts[-limit:]
 
 
