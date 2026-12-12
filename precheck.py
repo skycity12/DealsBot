@@ -152,7 +152,13 @@ def check(d, caption, s, html=None):
 
     # --- price / list price / discount -------------------------------------
     if facts["price"] is not None:
-        if not _same(printed["list_price"], facts["list_price"]):
+        if printed["list_price"] is None:
+            # The caption prints no "was" price, so there is no wrong fact to stop:
+            # log the page's list price and let the post go (owner, Dec 12 2026).
+            if facts["list_price"]:
+                warnings.append(f"الكابشن من غير سعر قائمة والصفحة "
+                                f"{facts['list_price']:g} (تحذير فقط، مش وقف)")
+        elif not _same(printed["list_price"], facts["list_price"]):
             problems.append(f"سعر القائمة في الكابشن {printed['list_price']} "
                             f"والصفحة {facts['list_price']}")
         if facts["list_price"] and facts["list_price"] > facts["price"]:
