@@ -111,3 +111,32 @@ def test_handles_are_normalised():
     chans, swaps = scanner.pick_lead_channels(s, seen, now)
     assert chans == ["Mego_Reviews", "Deals3alMashy", "Discontly"]
     assert swaps[0]["in"] == "Discontly"
+
+
+# --- run counters kept in the state (owner, Dec 12 2026) ---
+
+def test_run_stats_are_added_to_the_day():
+    seen = {}
+    scanner.record_run_stats(seen, {"blocked_pages": 1, "skip_not_sold_by_amazon": 2}, "2026-12-12")
+    per = scanner.record_run_stats(seen, {"blocked_pages": 2}, "2026-12-12")
+    assert per["blocked_pages"] == 3
+    assert per["skip_not_sold_by_amazon"] == 2
+    assert seen["leads"]["stats"]["2026-12-12"]["blocked_pages"] == 3
+
+
+def test_run_stats_keep_the_last_run_and_seven_days():
+    seen = {}
+    for day in range(1, 12):
+        scanner.record_run_stats(seen, {"deferred": 1}, f"2026-12-{day:02d}")
+    days = sorted(seen["leads"]["stats"])
+    assert len(days) == 7
+    assert days[-1] == "2026-12-11"
+    assert seen["leads"]["last_run"]["stats"] == {"deferred": 1}
+
+
+def test_run_stats_accept_a_date_object():
+    import datetime as dt
+    seen = {}
+    per = scanner.record_run_stats(seen, {"blocked_pages": 1}, dt.date(2026, 12, 12))
+    assert per == {"blocked_pages": 1}
+    assert "2026-12-12" in seen["leads"]["stats"]
