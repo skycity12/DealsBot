@@ -10788,7 +10788,6 @@
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/18643": 1796836272.6679823,
    "Deals3alMashy/18644": 1796836931.9470036,
    "Deals3alMashy/18645": 1796836997.4189756,
    "Deals3alMashy/18646": 1796837711.6945968,
@@ -13583,8 +13582,8 @@
    "B0DXVMMMC9": {
     "t": 1797075134.34012,
     "done": false,
-    "next_check": 1797095353.6615446,
-    "blocked": 7,
+    "next_check": 1797098234.5607822,
+    "blocked": 8,
     "released_from_6h": true,
     "tries": 5
    },
@@ -13970,14 +13969,16 @@
   "stats": {
    "2026-12-12": {
     "blocked_precheck": 6,
-    "blocked_pages": 83,
+    "blocked_pages": 84,
     "skip_category": 55,
     "skip_ambiguous": 29
    }
   },
   "last_run": {
-   "at": "2026-12-12T19:11:49+02:00",
-   "stats": {}
+   "at": "2026-12-12T19:13:14+02:00",
+   "stats": {
+    "blocked_pages": 1
+   }
   },
   "block_log": [
    {
@@ -14319,6 +14320,11 @@
     "asin": "B0C7YK13YG",
     "at": "2026-12-12T17:00:09+00:00",
     "gap": 12.1
+   },
+   {
+    "asin": "B0DXVMMMC9",
+    "at": "2026-12-12T17:13:05+00:00",
+    "gap": 5.3
    }
   ]
  }
