@@ -10866,7 +10866,6 @@
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34120": 1796851698.2372832,
    "Mego_Reviews/34121": 1796853615.6991715,
    "Discontly/39382": 1796854631.9298162,
    "Discontly/39383": 1796855953.47637,
@@ -11561,7 +11560,8 @@
    "Deals3alMashy/18881": 1797107535.2763946,
    "Deals3alMashy/18882": 1797107772.5993488,
    "Mego_Reviews/34307": 1797109812.6989994,
-   "EgyDiscounts/14107": 1797110773.9930208
+   "EgyDiscounts/14107": 1797110773.9930208,
+   "Mego_Reviews/34308": 1797111013.8623476
   },
   "asins": {
    "B07MB9DHT8": {
@@ -11880,13 +11880,6 @@
     "tries": 0,
     "next_check": 1797031281.8057787,
     "blocked": 5
-   },
-   "B0BH54DRZP+B0F5474TYZ": {
-    "t": 1796851772.0114725,
-    "done": true,
-    "requeue": 1,
-    "tries": 3,
-    "gave_up": true
    },
    "B008XJBNO2+B0BQHD1CYG+B0BTMJ6S8J+B0CKF6BZLK+B0D4ZBMH43+B0DTQ4T523+B0DTQ5SV49": {
     "t": 1796854631.9298162,
@@ -14021,22 +14014,22 @@
    "2026-12-12": {
     "blocked_precheck": 6,
     "blocked_pages": 141,
-    "skip_category": 72,
+    "skip_category": 73,
     "skip_ambiguous": 58,
     "pages_fetched": 71,
-    "lead_read.Mego_Reviews": 1700,
-    "lead_new.Mego_Reviews": 4,
-    "lead_read.Deals3alMashy": 1700,
+    "lead_read.Mego_Reviews": 1720,
+    "lead_new.Mego_Reviews": 5,
+    "lead_read.Deals3alMashy": 1720,
     "lead_new.Deals3alMashy": 12,
     "lead_queued": 16,
-    "lead_read.EgyDiscounts": 1615,
+    "lead_read.EgyDiscounts": 1634,
     "lead_new.EgyDiscounts": 2,
-    "lead_read.AmazonEgyptOffers": 1700,
+    "lead_read.AmazonEgyptOffers": 1720,
     "lead_new.AmazonEgyptOffers": 1,
     "lead_published.Deals3alMashy": 8,
     "fb_skipped_cap": 8,
-    "skip_category.Mego_Reviews": 1,
-    "skip_category_posts.Mego_Reviews": 1,
+    "skip_category.Mego_Reviews": 2,
+    "skip_category_posts.Mego_Reviews": 2,
     "skip_category.Deals3alMashy": 3,
     "skip_category_posts.Deals3alMashy": 2,
     "skip_category.EgyDiscounts": 6,
@@ -14044,10 +14037,13 @@
    }
   },
   "last_run": {
-   "at": "2026-12-12T23:28:18+02:00",
+   "at": "2026-12-12T23:30:17+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "skip_category": 1,
+    "skip_category.Mego_Reviews": 1,
+    "skip_category_posts.Mego_Reviews": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
