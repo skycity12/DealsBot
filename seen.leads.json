@@ -10678,7 +10678,6 @@
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/18624": 1796827335.4670334,
    "Mego_Reviews/34096": 1796827513.1415734,
    "Deals3alMashy/18625": 1796827513.1415734,
    "Deals3alMashy/18626": 1796827992.3468833,
@@ -11404,7 +11403,8 @@
    "Deals3alMashy/18848": 1797085092.3277626,
    "Deals3alMashy/18849": 1797085214.5279822,
    "Mego_Reviews/34288": 1797086052.1489282,
-   "Deals3alMashy/18850": 1797086534.087551
+   "Deals3alMashy/18850": 1797086534.087551,
+   "Deals3alMashy/18851": 1797086653.6131341
   },
   "asins": {
    "B07MB9DHT8": {
@@ -11712,10 +11712,6 @@
     "done": false,
     "tries": 1,
     "next_check": 1797087253.570343
-   },
-   "B07NDR6Z54": {
-    "t": 1796827335.4670334,
-    "done": true
    },
    "B0CB1GWY5B": {
     "t": 1796827513.1415734,
@@ -12667,10 +12663,10 @@
     "blocked": 1
    },
    "B07G88JZ8L": {
-    "t": 1797086052.1489282,
-    "done": true,
-    "next_check": 1796947765.1013749,
-    "blocked": 3,
+    "t": 1797086653.6131341,
+    "done": false,
+    "next_check": 1797089353.6131341,
+    "blocked": 4,
     "tries": 0,
     "requeue": 2
    },
@@ -13890,14 +13886,16 @@
   "stats": {
    "2026-12-12": {
     "blocked_precheck": 6,
-    "blocked_pages": 47,
+    "blocked_pages": 48,
     "skip_category": 46,
     "skip_ambiguous": 24
    }
   },
   "last_run": {
-   "at": "2026-12-12T16:43:30+02:00",
-   "stats": {}
+   "at": "2026-12-12T16:45:15+02:00",
+   "stats": {
+    "blocked_pages": 1
+   }
   },
   "block_log": [
    {
@@ -14059,6 +14057,11 @@
     "asin": "B08WJSC7BB",
     "at": "2026-12-12T14:40:56+00:00",
     "gap": 4.8
+   },
+   {
+    "asin": "B07G88JZ8L",
+    "at": "2026-12-12T14:45:08+00:00",
+    "gap": 3.7
    }
   ]
  }
