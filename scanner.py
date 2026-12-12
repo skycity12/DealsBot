@@ -946,7 +946,7 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                     final = leads._final_url(u)
                     if final and collection.is_collection_url(final):
                         try:
-                            time.sleep(random.uniform(2, 4))
+                            page_pace(ctx)
                             page = fetch_page(final)
                             items = collection.items_from_html(
                                 page, s.get("collection_items", 5))
@@ -1044,7 +1044,7 @@ def build_lead_cards(s, seen, ctx, prod_cache):
             continue
         fetched += 1
         try:
-            time.sleep(random.uniform(3, 6))
+            page_pace(ctx)
             html = fetch_page(f"{DOMAIN}/dp/{asin}")
         except Exception as e:
             print(f"[leads] {asin}: product page failed ({e})")
@@ -1809,6 +1809,25 @@ def review_record(d, caption, s, facts):
     with REVIEW_LOG.open("a", encoding="utf-8") as f:
         f.write(json.dumps(rec, ensure_ascii=False) + "\n")
     print(f"[review] {d['asin']}: record written (post {rec['id']})")
+
+
+def page_pace(ctx, s=None):
+    """A random, human-looking gap before opening an Amazon page (owner, Dec 12 2026):
+    3-8 s before the first page of the run, 6-12 s between pages, and a 20-35 s pause
+    every 3-4 pages. The gap is logged so the block rate can be compared with it."""
+    n = ctx.get("lead_pages", 0) + 1
+    ctx["lead_pages"] = n
+    if n == 1:
+        wait, kind = random.uniform(3, 8), "first page"
+    else:
+        every = ctx.setdefault("lead_pace_every", random.choice([3, 4]))
+        if (n - 1) % every == 0:
+            wait, kind = random.uniform(20, 35), f"pause after {every} pages"
+        else:
+            wait, kind = random.uniform(6, 12), "between pages"
+    print(f"[pace] page {n}: {kind} -> wait {wait:.1f}s")
+    time.sleep(wait)
+    return wait
 
 
 def record_run_stats(seen, stats, day=None, tz=None):
