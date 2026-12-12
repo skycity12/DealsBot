@@ -11082,7 +11082,11 @@
    "Deals3alMashy/18816": 1797025103.0217583,
    "Deals3alMashy/18817": 1797025103.0217583,
    "Mego_Reviews/34248": 1797025643.193425,
-   "Mego_Reviews/34249": 1797028572.780567
+   "Mego_Reviews/34249": 1797028572.780567,
+   "Mego_Reviews/34250": 1797051617.0042815,
+   "Mego_Reviews/34251": 1797051617.0042815,
+   "Mego_Reviews/34252": 1797051617.0042815,
+   "Mego_Reviews/34253": 1797051617.0042815
   },
   "asins": {
    "B07MB9DHT8": {
@@ -11200,7 +11204,7 @@
     "tries": 0
    },
    "B0H9Z17SBP": {
-    "t": 1796965215.7427268,
+    "t": 1797051617.0042815,
     "done": true,
     "az_price": 14166.91,
     "az_amazon": true,
@@ -11903,10 +11907,11 @@
    },
    "B0B1BY4671": {
     "t": 1796998212.2996233,
-    "done": false,
-    "tries": 2,
-    "next_check": 1797042744.0602343,
-    "blocked": 1
+    "done": true,
+    "tries": 3,
+    "next_check": 1797073217.0042815,
+    "blocked": 1,
+    "gave_up": true
    },
    "B08Z7CYDCY+B0FTXQ87XK+B0FTXRL9VD+B0FTXRYST7": {
     "t": 1796829333.3516207,
@@ -13022,7 +13027,7 @@
     "done": true
    },
    "B0BZS33WJC": {
-    "t": 1796988674.7040198,
+    "t": 1797051617.0042815,
     "done": true,
     "requeue": 2,
     "tries": 0
@@ -13220,10 +13225,11 @@
    },
    "B0DL4F5X52": {
     "t": 1797004632.3546927,
-    "done": false,
-    "next_check": 1797049940.823645,
+    "done": true,
+    "next_check": 1797073217.0042815,
     "blocked": 1,
-    "tries": 2
+    "tries": 3,
+    "gave_up": true
    },
    "B0BCZ3D1N9": {
     "t": 1797007401.725296,
@@ -13455,6 +13461,14 @@
     "done": true,
     "next_check": 1797029772.780567,
     "blocked": 1
+   },
+   "B08PMRK6PD": {
+    "t": 1797051617.0042815,
+    "done": false
+   },
+   "B08GLBKF31": {
+    "t": 1797051617.0042815,
+    "done": false
    }
   }
  }
