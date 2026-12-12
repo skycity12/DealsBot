@@ -3290,7 +3290,7 @@
   },
   "B0B5P6GNNJ": {
    "price": 30.0,
-   "t": 1796850442.8427703
+   "t": 1797105767.8866067
   },
   "B0BQGMKT2X": {
    "price": 310.0,
@@ -9384,7 +9384,7 @@
   "بخاخ سيكا من سورالون|210": 1796300320.106428,
   "لانجتو كيبورد العاب mc68 rgb مع مفاتيح مغناطيسية|1000": 1796300346.4693482,
   "بنطلون داخلي من القطن للنساء من 1 قطعة|200": 1796300370.2441175,
-  "مسحوق مزيل البقع من فيلفيتا، 130 جرام|30": 1796814331.9918592,
+  "مسحوق مزيل البقع من فيلفيتا، 130 جرام|30": 1797105767.8866067,
   "apt طقم مفكات 18 قطعة ah148078 18|310": 1796300420.5872507,
   "قميص بأكمام طويلة وقصة قصيرة للنساء من ديفاكتو،|370": 1796300517.7626534,
   "سيمتيك ماوس لاسلكي نحيف 2 4ghz مع مستقبل|180": 1796300549.026104,
@@ -11551,7 +11551,8 @@
    "Deals3alMashy/18875": 1797105010.6392698,
    "Deals3alMashy/18876": 1797105010.6392698,
    "Deals3alMashy/18877": 1797105493.2015305,
-   "Deals3alMashy/18878": 1797105616.1418724
+   "Deals3alMashy/18878": 1797105616.1418724,
+   "EgyDiscounts/14106": 1797105744.4974477
   },
   "asins": {
    "B07MB9DHT8": {
@@ -11564,9 +11565,10 @@
     "blocked": 1
    },
    "B0B5P6GNNJ": {
-    "t": 1796989871.4163322,
+    "t": 1797105744.4974477,
     "done": true,
-    "tries": 0
+    "tries": 0,
+    "source_post": "EgyDiscounts/14106"
    },
    "B08D8941WZ": {
     "t": 1796987952.880735,
@@ -14033,40 +14035,46 @@
    "2026-12-12": {
     "blocked_precheck": 6,
     "blocked_pages": 124,
-    "skip_category": 66,
-    "skip_ambiguous": 48,
-    "pages_fetched": 42,
-    "lead_read.Mego_Reviews": 900,
+    "skip_category": 72,
+    "skip_ambiguous": 52,
+    "pages_fetched": 43,
+    "lead_read.Mego_Reviews": 920,
     "lead_new.Mego_Reviews": 3,
-    "lead_read.Deals3alMashy": 900,
+    "lead_read.Deals3alMashy": 920,
     "lead_new.Deals3alMashy": 8,
-    "lead_queued": 9,
-    "lead_read.EgyDiscounts": 855,
-    "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 900,
+    "lead_queued": 10,
+    "lead_read.EgyDiscounts": 874,
+    "lead_new.EgyDiscounts": 1,
+    "lead_read.AmazonEgyptOffers": 920,
     "lead_new.AmazonEgyptOffers": 1,
     "lead_published.Deals3alMashy": 4,
-    "fb_skipped_cap": 3,
+    "fb_skipped_cap": 4,
     "skip_category.Mego_Reviews": 1,
     "skip_category_posts.Mego_Reviews": 1,
     "skip_category.Deals3alMashy": 3,
-    "skip_category_posts.Deals3alMashy": 2
+    "skip_category_posts.Deals3alMashy": 2,
+    "skip_category.EgyDiscounts": 6,
+    "lead_published.EgyDiscounts": 1
    }
   },
   "last_run": {
-   "at": "2026-12-12T22:01:03+02:00",
+   "at": "2026-12-12T22:03:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "lead_queued": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "skip_category": 6,
+    "skip_category.EgyDiscounts": 6,
+    "skip_ambiguous": 4,
+    "lead_queued": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0,
     "pages_fetched": 1,
-    "blocked_pages": 1
+    "lead_published.EgyDiscounts": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
