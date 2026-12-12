@@ -11059,7 +11059,15 @@
    "Discontly/39577": 1797065112.3344622,
    "Discontly/39578": 1797065112.3344622,
    "Discontly/39579": 1797065112.3344622,
-   "Discontly/39580": 1797065112.3344622
+   "Discontly/39580": 1797065112.3344622,
+   "OffersCommunityEG/20490": 1797065653.570343,
+   "OffersCommunityEG/20491": 1797065653.570343,
+   "OffersCommunityEG/20493": 1797065653.570343,
+   "OffersCommunityEG/20495": 1797065653.570343,
+   "OffersCommunityEG/20496": 1797065653.570343,
+   "OffersCommunityEG/20497": 1797065653.570343,
+   "OffersCommunityEG/20501": 1797065653.570343,
+   "OffersCommunityEG/20502": 1797065653.570343
   },
   "asins": {
    "B07MB9DHT8": {
@@ -11316,7 +11324,7 @@
     "gave_up": true
    },
    "B0FPJRVW58": {
-    "t": 1796989514.1170437,
+    "t": 1797065653.570343,
     "done": true,
     "az_price": 56780.0,
     "az_amazon": true,
@@ -11633,9 +11641,10 @@
     "done": true
    },
    "B0BH54DRZP": {
-    "t": 1796982432.8119583,
-    "done": true,
-    "tries": 0
+    "t": 1797065653.570343,
+    "done": false,
+    "tries": 1,
+    "next_check": 1797087253.570343
    },
    "B0FR53YFS4": {
     "t": 1796826973.6380937,
@@ -12877,7 +12886,7 @@
     "done": true
    },
    "B07L7RDCHT": {
-    "t": 1797017714.190441,
+    "t": 1797065653.570343,
     "done": true,
     "tries": 0,
     "next_check": 1797021494.343412,
@@ -13160,8 +13169,9 @@
     "blocked": 2
    },
    "B001CJ2N94": {
-    "t": 1797017979.661433,
-    "done": true
+    "t": 1797065653.570343,
+    "done": true,
+    "tries": 0
    },
    "B00C72MCUU": {
     "t": 1797018320.035744,
@@ -13297,6 +13307,10 @@
     "done": false,
     "az_price": 690.0,
     "az_amazon": false
+   },
+   "B0976Z2D1G": {
+    "t": 1797065653.570343,
+    "done": false
    }
   }
  }
