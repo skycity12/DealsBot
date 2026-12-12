@@ -11238,7 +11238,8 @@
    "Mego_Reviews/34276": 1797078499.5233955,
    "Mego_Reviews/34277": 1797078617.1048808,
    "Deals3alMashy/18830": 1797078741.775985,
-   "Deals3alMashy/18831": 1797078741.775985
+   "Deals3alMashy/18831": 1797078741.775985,
+   "AmazonEgyptOffers/23781": 1797079094.9929144
   },
   "asins": {
    "B07MB9DHT8": {
@@ -13584,6 +13585,74 @@
     "tries": 0,
     "next_check": 1797081555.4989853,
     "blocked": 1
+   },
+   "B08LZK9FQK": {
+    "t": 1797079094.9929144,
+    "done": false,
+    "next_check": 1797081794.9929144,
+    "blocked": 1
+   },
+   "B0CDWRBJBT": {
+    "t": 1797079094.9929144,
+    "done": false,
+    "next_check": 1797081794.9929144,
+    "blocked": 1
+   },
+   "B0CGLLGDLX": {
+    "t": 1797079094.9929144,
+    "done": false
+   },
+   "B0FZK1CY99": {
+    "t": 1797079094.9929144,
+    "done": false
+   },
+   "B0BK2QYS5M": {
+    "t": 1797079094.9929144,
+    "done": false
+   },
+   "B0GC58ZSL8": {
+    "t": 1797079094.9929144,
+    "done": false
+   },
+   "B0CN4VCBB6": {
+    "t": 1797079094.9929144,
+    "done": false
+   },
+   "B0BMQPJYYH": {
+    "t": 1797079094.9929144,
+    "done": false
+   },
+   "B0FZVK58NK": {
+    "t": 1797079094.9929144,
+    "done": false
+   },
+   "B0GBGNC9B6": {
+    "t": 1797079094.9929144,
+    "done": false
+   },
+   "B0BHSZCGK4": {
+    "t": 1797079094.9929144,
+    "done": false
+   },
+   "B0CC69LDGH": {
+    "t": 1797079094.9929144,
+    "done": false
+   },
+   "B0D66NJ5J1": {
+    "t": 1797079094.9929144,
+    "done": false
+   },
+   "B0965NSQM7": {
+    "t": 1797079094.9929144,
+    "done": false
+   },
+   "B0BK2TG9CY": {
+    "t": 1797079094.9929144,
+    "done": false
+   },
+   "B09MM8SLRZ": {
+    "t": 1797079094.9929144,
+    "done": false
    }
   },
   "channels": {
@@ -13607,22 +13676,24 @@
    },
    "AmazonEgyptOffers": {
     "first_seen": 1797066614.0144231,
-    "last_new": 1797070696.946989,
+    "last_new": 1797079094.9929144,
     "bootstrapped": true,
-    "last_added": 1
+    "last_added": 16
    }
   },
   "stats": {
    "2026-12-12": {
     "blocked_precheck": 6,
-    "blocked_pages": 19,
+    "blocked_pages": 21,
     "skip_category": 17,
     "skip_ambiguous": 10
    }
   },
   "last_run": {
-   "at": "2026-12-12T14:36:17+02:00",
-   "stats": {}
+   "at": "2026-12-12T14:40:18+02:00",
+   "stats": {
+    "blocked_pages": 2
+   }
   },
   "block_log": [
    {
@@ -13644,6 +13715,16 @@
     "asin": "B0DWTDBVLV",
     "at": "2026-12-12T12:34:56+00:00",
     "gap": 5.2
+   },
+   {
+    "asin": "B08LZK9FQK",
+    "at": "2026-12-12T12:39:05+00:00",
+    "gap": 4.9
+   },
+   {
+    "asin": "B0CDWRBJBT",
+    "at": "2026-12-12T12:40:18+00:00",
+    "gap": 17.4
    }
   ]
  }
