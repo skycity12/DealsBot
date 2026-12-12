@@ -1,0 +1,136 @@
+# One-off: single products only - collection_shape=single_only (owner, Dec 12 2026).
+name: One-off single only
+
+on:
+  push:
+    paths:
+      - .github/workflows/oneoff_single_only.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          pip install pytest
+
+      - name: Apply the patch
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+
+          # 1. config: single products only (owner, Dec 12 2026)
+          cfg = Path("scanner_config.json")
+          t = cfg.read_text(encoding="utf-8")
+          t, n = re.subn(r'"collection_shape"\s*:\s*"[a-z_]+"', '"collection_shape": "single_only"', t)
+          assert n == 1, "collection_shape not found exactly once (%d)" % n
+          cfg.write_text(t, encoding="utf-8")
+
+          # 2. scanner.py: one decision helper, the single_only branch, a pages counter
+          sc = Path("scanner.py")
+          src = sc.read_text(encoding="utf-8")
+
+          helper = '''def shape_action(shape, n_found):
+              """What a post that named n_found products should do (owner, Dec 12 2026):
+              single_only drops the whole post, separate gives each product its own post,
+              bundle keeps them in one post, hold waits for a decision."""
+              if n_found <= 1:
+                  return "queue"
+              if shape == "single_only":
+                  return "skip_multi"
+              if shape == "hold":
+                  return "hold"
+              if shape == "separate":
+                  return "each"
+              return "bundle"
+
+
+          def page_pace(ctx, s=None):'''
+          src, n = re.subn(r"def page_pace\(ctx, s=None\):", helper, src, count=1)
+          assert n == 1, "page_pace not found"
+
+          old_head = '''                shape = s.get("collection_shape", "hold")
+                          if shape == "hold":'''
+          new_head = '''                shape = s.get("collection_shape", "hold")
+                          act = shape_action(shape, len(found))
+                          if act == "hold":'''
+          assert src.count(old_head) == 1, "shape head not found once"
+          src = src.replace(old_head, new_head)
+
+          old_tail = '''                if shape != "separate":
+                              found = ["+".join(sorted(found))]   # one bundle post'''
+          new_tail = '''                if act == "skip_multi":
+                              # single products only (owner, Dec 12 2026): a post that names
+                              # more than one product is dropped whole, nothing is split and
+                              # no bundle is built. It is marked read so it is not re-read.
+                              book["posts"][pid] = now
+                              bump(ctx, "skip_multi")
+                              print(f"[collection] {pid}: {len(found)} products -> post dropped "
+                                    f"(single_only)")
+                              continue
+                          if act == "bundle":
+                              found = ["+".join(sorted(found))]   # one bundle post'''
+          assert src.count(old_tail) == 1, "shape tail not found once"
+          src = src.replace(old_tail, new_tail)
+
+          old_pace = '''    n = ctx.get("lead_pages", 0) + 1
+              ctx["lead_pages"] = n'''
+          new_pace = '''    n = ctx.get("lead_pages", 0) + 1
+              ctx["lead_pages"] = n
+              bump(ctx, "pages_fetched")'''
+          assert src.count(old_pace) == 1, "page_pace counter spot not found"
+          src = src.replace(old_pace, new_pace)
+
+          src = src.replace('"collection_shape": "hold",        # hold | bundle | separate (owner decides)',
+                            '"collection_shape": "hold",        # hold | bundle | separate | single_only (owner decides)')
+          sc.write_text(src, encoding="utf-8")
+
+          # 3. tests for the decision helper
+          tf = Path("tests/test_standby.py")
+          tt = tf.read_text(encoding="utf-8")
+          tt += '''
+
+          def test_single_only_drops_a_post_with_more_than_one_product():
+              assert scanner.shape_action("single_only", 3) == "skip_multi"
+              assert scanner.shape_action("single_only", 1) == "queue"
+
+
+          def test_the_other_shapes_keep_their_meaning():
+              assert scanner.shape_action("separate", 3) == "each"
+              assert scanner.shape_action("bundle", 3) == "bundle"
+              assert scanner.shape_action("hold", 3) == "hold"
+          '''
+          tf.write_text(tt, encoding="utf-8")
+          print("patched: config single_only, shape_action helper, skip_multi, pages_fetched, tests")
+          PY
+
+      - name: Tests
+        run: python -m pytest -q
+
+      - name: Commit
+        run: |
+          git config user.name dealsbot
+          git config user.email dealsbot@users.noreply.github.com
+          git add scanner.py scanner_config.json tests/test_standby.py
+          git commit -m "leads: single products only, multi-product posts dropped (owner, Dec 12 2026)"
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase -q origin main || true
+            if git push -q origin HEAD:main; then echo pushed; exit 0; fi
+            sleep 6
+          done
+          echo "push kept failing"; exit 1
