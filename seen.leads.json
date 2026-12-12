@@ -13642,8 +13642,8 @@
    "B0CQYT7GKL": {
     "t": 1797078617.1048808,
     "done": false,
-    "next_check": 1797084070.983496,
-    "blocked": 2
+    "next_check": 1797086832.0982864,
+    "blocked": 3
    },
    "B0DC6BBRKW": {
     "t": 1797078741.775985,
@@ -13820,13 +13820,13 @@
   "stats": {
    "2026-12-12": {
     "blocked_precheck": 6,
-    "blocked_pages": 37,
+    "blocked_pages": 38,
     "skip_category": 44,
     "skip_ambiguous": 22
    }
   },
   "last_run": {
-   "at": "2026-12-12T16:01:14+02:00",
+   "at": "2026-12-12T16:02:59+02:00",
    "stats": {
     "blocked_pages": 1
    }
@@ -13941,6 +13941,11 @@
     "asin": "B0DXVMMMC9",
     "at": "2026-12-12T14:01:08+00:00",
     "gap": 3.4
+   },
+   {
+    "asin": "B0CQYT7GKL",
+    "at": "2026-12-12T14:02:52+00:00",
+    "gap": 6.2
    }
   ]
  }
