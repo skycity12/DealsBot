@@ -10467,7 +10467,6 @@
  },
  "leads": {
   "posts": {
-   "Discontly/39355": 1796815936.1665285,
    "Mego_Reviews/34086": 1796816411.7180493,
    "Discontly/39356": 1796816893.7522435,
    "AmazonEgyptOffers/23648": 1796818992.49918,
@@ -13482,7 +13481,9 @@
    },
    "B0HMQ1VQ32": {
     "t": 1797075134.34012,
-    "done": false
+    "done": false,
+    "next_check": 1797096851.6619403,
+    "blocked": 1
    }
   },
   "channels": {
@@ -13514,16 +13515,14 @@
   "stats": {
    "2026-12-12": {
     "blocked_precheck": 6,
-    "blocked_pages": 12,
+    "blocked_pages": 13,
     "skip_category": 12,
     "skip_ambiguous": 8
    }
   },
   "last_run": {
-   "at": "2026-12-12T13:33:12+02:00",
+   "at": "2026-12-12T13:35:03+02:00",
    "stats": {
-    "skip_category": 1,
-    "skip_ambiguous": 7,
     "blocked_pages": 1
    }
   }
