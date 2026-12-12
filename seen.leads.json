@@ -2754,7 +2754,7 @@
   },
   "B0101RYQOW": {
    "price": 4650.0,
-   "t": 1796759465.8644958
+   "t": 1797116707.564232
   },
   "B0H4MCN8H2": {
    "price": 495.0,
@@ -10399,7 +10399,7 @@
   "صاعق ناموس كهربائي 3500 فولت للمنزل، أبيض أخضر|300": 1796758934.4043138,
   "جل الصبار الطبيعي ناتشورالز|150": 1796759176.3418844,
   "ميكروفون من لوف بير موديل أدفانس باللون الذهبي|220": 1796759208.6111052,
-  "ماكينة تحضير القهوة التركية اوتوماتيك من تورنيدو، سعة|4650": 1796759465.8644958,
+  "ماكينة تحضير القهوة التركية اوتوماتيك من تورنيدو، سعة|4650": 1797116707.564232,
   "كوب قهوة زجاج أنيق|270": 1796759489.1965728,
   "صينية فرن من مارينكس بسعة 1 6 لتر|170": 1796760050.5133085,
   "جل استحمام كلير سكاي من فريدا، 1 2|140": 1796760364.422673,
@@ -11921,12 +11921,6 @@
     "tries": 0,
     "next_check": 1797013756.802785,
     "blocked": 3
-   },
-   "B0BBDF2GCH+B0D6TJ3RXL": {
-    "t": 1796857395.8946197,
-    "done": true,
-    "tries": 0,
-    "requeue": 2
    },
    "B0GLTHP68J": {
     "t": 1797071773.0105975,
@@ -14042,7 +14036,7 @@
    },
    "B0101RYQOW": {
     "t": 1797113891.3345017,
-    "done": false,
+    "done": true,
     "source_post": "EgyDiscounts/14112",
     "next_check": 1797116591.3345017,
     "blocked": 1
@@ -14103,27 +14097,27 @@
     "skip_category_posts.AmazonEgyptOffers": 1
    },
    "2026-12-13": {
-    "lead_read.Mego_Reviews": 620,
+    "lead_read.Mego_Reviews": 640,
     "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 620,
+    "lead_read.Deals3alMashy": 640,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 589,
+    "lead_read.EgyDiscounts": 608,
     "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 620,
+    "lead_read.AmazonEgyptOffers": 640,
     "lead_new.AmazonEgyptOffers": 0,
-    "pages_fetched": 13,
+    "pages_fetched": 14,
     "lead_published.Deals3alMashy": 1,
-    "fb_skipped_cap": 3,
+    "fb_skipped_cap": 4,
     "lead_queued": 4,
     "blocked_pages": 9,
     "skip_category": 3,
     "skip_category.EgyDiscounts": 3,
-    "lead_published.EgyDiscounts": 2,
+    "lead_published.EgyDiscounts": 3,
     "skip_ambiguous": 1
    }
   },
   "last_run": {
-   "at": "2026-12-13T01:02:20+02:00",
+   "at": "2026-12-13T01:05:22+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -14132,7 +14126,10 @@
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 0,
+    "pages_fetched": 1,
+    "lead_published.EgyDiscounts": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
