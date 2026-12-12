@@ -88,7 +88,7 @@ jobs:
           # Telegram ONLY: no Facebook secrets reach this run and the dry-run flag
           # is hard-coded on, so nothing can post to the Facebook page.
           FB_DRY_RUN: "true"
-          LEAD_CHANNELS: "Mego_Reviews,Deals3alMashy,EgyDiscounts,AmazonEgyptOffers,OffersCommunityEG"
+          LEAD_CHANNELS: "Mego_Reviews,Deals3alMashy,EgyDiscounts,AmazonEgyptOffers"
           LEAD_MIRROR_ALL: "true"
           # Separate state files so this run and the Amazon scan never overwrite
           # each other's memory; each also reads the other's seen.json, so a deal
