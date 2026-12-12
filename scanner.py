@@ -856,7 +856,7 @@ def pick_lead_channels(s, seen, now=None):
     for ch in active:
         rec = ch_state.get(ch)
         if rec is None:                       # first sighting is never "stalled"
-            ch_state[ch] = {"first_seen": now, "last_new": now}
+            ch_state[ch] = {"first_seen": now, "last_new": now, "bootstrapped": False}
             continue
         if now - float(rec.get("last_new") or now) >= stall:
             stalled.append(ch)
@@ -902,6 +902,8 @@ def build_lead_cards(s, seen, ctx, prod_cache):
         if not ch:
             continue
         before_asins = set(book["asins"])
+        rec_ch = ch_state.setdefault(ch, {"first_seen": now, "last_new": now,
+                                          "bootstrapped": False})
         try:
             r = requests.get(f"https://t.me/s/{ch}", headers=leads.UA, timeout=20)
             posts = leads.parse_channel(r.text, s["lead_posts_per_run"]) if r.status_code == 200 else []
@@ -911,6 +913,21 @@ def build_lead_cards(s, seen, ctx, prod_cache):
         except requests.RequestException as e:
             print(f"[leads] {ch}: {e}")
             continue
+        if not rec_ch.get("bootstrapped"):
+            # First run on a channel: its own newest post says how long it has been
+            # quiet, so a channel that went silent before this feature existed is
+            # caught on the first run instead of 24 h later (owner, Dec 12 2026).
+            stamps = []
+            for iso in re.findall(r'datetime="([^"]+)"', r.text)[:60]:
+                try:
+                    stamps.append(datetime.fromisoformat(iso.replace("Z", "+00:00")).timestamp())
+                except ValueError:
+                    pass
+            if stamps:
+                rec_ch["last_new"] = min(max(stamps), now)
+            rec_ch["bootstrapped"] = True
+            print(f"[standby] {ch}: newest post "
+                  f"{round((now - rec_ch['last_new']) / 3600, 1)}h ago")
         new = []
         for item in posts:          # (pid, urls, text); tolerant of the older 2-tuple form
             pid, urls = item[0], item[1]
