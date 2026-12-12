@@ -929,15 +929,23 @@ def build_lead_cards(s, seen, ctx, prod_cache):
             print(f"[standby] {ch}: newest post "
                   f"{round((now - rec_ch['last_new']) / 3600, 1)}h ago")
         new = []
-        for item in posts:          # (pid, urls, text); tolerant of the older 2-tuple form
+        for item in posts:          # (pid, urls, text[, lines]); tolerant of older forms
             pid, urls = item[0], item[1]
             text = item[2] if len(item) > 2 else ""
+            lines = item[3] if len(item) > 3 else text
             if pid not in book["posts"]:
-                new.append((pid, urls, text))
+                new.append((pid, urls, text, lines))
         print(f"[leads] {ch}: {len(posts)} posts read, {len(new)} new")
-        for pid, urls, text in new:
+        for pid, urls, text, lines in new:
             found = []
-            for u in urls[:4]:
+            # Only the links the post itself calls products are opened; a category or
+            # round-up link is skipped without a request (owner, Dec 12 2026).
+            picked, skipped_cat, skipped_amb = leads.pick_product_links(lines, urls)
+            if skipped_cat:
+                bump(ctx, "skip_category", skipped_cat)
+            if skipped_amb:
+                bump(ctx, "skip_ambiguous", skipped_amb)
+            for u in picked:
                 trace = []
                 asins = leads.resolve_asin_set(u, trace=trace)
                 if not asins:
