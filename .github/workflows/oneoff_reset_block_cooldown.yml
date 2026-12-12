@@ -1,0 +1,66 @@
+# One-off: release the products parked by the old 6-hour block cooldown (owner, Dec 12 2026).
+name: One-off release block cooldowns
+
+on:
+  push:
+    paths:
+      - .github/workflows/oneoff_reset_block_cooldown.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Apply the patch
+        run: |
+          python - <<'PY'
+          import json, time
+          from pathlib import Path
+
+          p = Path("seen.leads.json")
+          data = json.loads(p.read_text(encoding="utf-8"))
+          book = data.setdefault("leads", {})
+          asins = book.setdefault("asins", {})
+          now = time.time()
+          released = 0
+          for asin, rec in asins.items():
+              if rec.get("done"):
+                  continue
+              if not rec.get("blocked"):
+                  continue          # only the blocked ones: "unavailable" keeps its own timer
+              nc = rec.get("next_check")
+              if nc and nc > now + 45 * 60:
+                  rec["next_check"] = now - 1
+                  rec["released_from_6h"] = True
+                  released += 1
+          p.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+          print(f"released {released} blocked products from the old 6-hour cooldown")
+          PY
+
+      - name: Commit
+        run: |
+          git config user.name dealsbot
+          git config user.email dealsbot@users.noreply.github.com
+          git add seen.leads.json
+          git commit -m "state: release products parked by the old 6h block cooldown (owner, Dec 12 2026)"
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase -q origin main || true
+            if git push -q origin HEAD:main; then echo pushed; exit 0; fi
+            sleep 6
+          done
+          echo "push kept failing"; exit 1
