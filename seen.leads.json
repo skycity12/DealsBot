@@ -13563,8 +13563,8 @@
    "B0BPC4XHNR": {
     "t": 1797072013.9534328,
     "done": false,
-    "next_check": 1797099493.4744325,
-    "blocked": 1,
+    "next_check": 1797102193.6974792,
+    "blocked": 2,
     "released_from_6h": true,
     "tries": 1
    },
@@ -13605,8 +13605,8 @@
    "B094J97L7H": {
     "t": 1797076331.8330467,
     "done": false,
-    "next_check": 1797099493.4744325,
-    "blocked": 1,
+    "next_check": 1797102193.6974792,
+    "blocked": 2,
     "released_from_6h": true,
     "tries": 1
    },
@@ -14008,15 +14008,18 @@
   "stats": {
    "2026-12-12": {
     "blocked_precheck": 6,
-    "blocked_pages": 101,
+    "blocked_pages": 103,
     "skip_category": 62,
     "skip_ambiguous": 42,
-    "pages_fetched": 2
+    "pages_fetched": 4
    }
   },
   "last_run": {
-   "at": "2026-12-12T20:16:15+02:00",
-   "stats": {}
+   "at": "2026-12-12T20:20:13+02:00",
+   "stats": {
+    "pages_fetched": 2,
+    "blocked_pages": 2
+   }
   },
   "block_log": [
    {
@@ -14448,6 +14451,16 @@
     "asin": "B0DVR96DXV",
     "at": "2026-12-12T18:15:58+00:00",
     "gap": 15.4
+   },
+   {
+    "asin": "B0BPC4XHNR",
+    "at": "2026-12-12T18:19:12+00:00",
+    "gap": 4.7
+   },
+   {
+    "asin": "B094J97L7H",
+    "at": "2026-12-12T18:20:11+00:00",
+    "gap": 18.0
    }
   ]
  }
