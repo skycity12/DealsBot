@@ -76,7 +76,8 @@
     ],
     "standby_enabled": true,
     "standby_max": 2,
-    "standby_stall_hours": 24
+    "standby_stall_hours": 24,
+    "lead_blocked_cooldown_minutes": 45
   },
   "sources": [
     "https://www.amazon.eg/s?k=laptop",
