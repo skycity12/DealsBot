@@ -8543,6 +8543,10 @@
   "B07G9PHM4Z": {
    "price": 51.5,
    "t": 1797100068.9425292
+  },
+  "B0H2SFKTY4": {
+   "price": 108.0,
+   "t": 1797105272.5735257
   }
  },
  "fps": {
@@ -10832,7 +10836,8 @@
   "معطر متعدد الأغراض برائحة الخوخ من زيك، 1|80": 1797099853.5280075,
   "عربة أطفال كيه 3 بإطار ألومنيوم خفيف الوزن|2690": 1797100030.879849,
   "سماعات أذن لاسلكية حقيقية soundcore by anker r50i|1280": 1797100049.9396844,
-  "سنبله الفرات سميد البسبوسه 1 كجم|50": 1797100068.9425292
+  "سنبله الفرات سميد البسبوسه 1 كجم|50": 1797100068.9425292,
+  "منظف كليرسال من سباير، 200 مل|110": 1797105272.5735257
  },
  "leads": {
   "posts": {
@@ -13975,7 +13980,7 @@
    },
    "B0H2SFKTY4": {
     "t": 1797105010.6392698,
-    "done": false,
+    "done": true,
     "source_post": "Deals3alMashy/18875"
    }
   },
@@ -14011,18 +14016,18 @@
     "blocked_pages": 123,
     "skip_category": 66,
     "skip_ambiguous": 48,
-    "pages_fetched": 39,
-    "lead_read.Mego_Reviews": 820,
+    "pages_fetched": 40,
+    "lead_read.Mego_Reviews": 840,
     "lead_new.Mego_Reviews": 3,
-    "lead_read.Deals3alMashy": 820,
+    "lead_read.Deals3alMashy": 840,
     "lead_new.Deals3alMashy": 6,
     "lead_queued": 7,
-    "lead_read.EgyDiscounts": 779,
+    "lead_read.EgyDiscounts": 798,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 820,
+    "lead_read.AmazonEgyptOffers": 840,
     "lead_new.AmazonEgyptOffers": 1,
-    "lead_published.Deals3alMashy": 2,
-    "fb_skipped_cap": 1,
+    "lead_published.Deals3alMashy": 3,
+    "fb_skipped_cap": 2,
     "skip_category.Mego_Reviews": 1,
     "skip_category_posts.Mego_Reviews": 1,
     "skip_category.Deals3alMashy": 3,
@@ -14030,23 +14035,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-12T21:52:09+02:00",
+   "at": "2026-12-12T21:54:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "skip_ambiguous": 2,
-    "lead_queued": 1,
-    "skip_category": 2,
-    "skip_category.Deals3alMashy": 2,
-    "skip_category_posts.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0,
-    "pages_fetched": 2,
-    "blocked_pages": 2
+    "pages_fetched": 1,
+    "lead_published.Deals3alMashy": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
