@@ -774,6 +774,14 @@ class TestPrecheck(unittest.TestCase):
         self.assertFalse(res["ok"])
         self.assertTrue(any("سعر" in x for x in res["problems"]))
 
+    def test_caption_without_a_list_price_does_not_block_the_post(self):
+        # nothing false is printed when the caption has no "was" price, so the
+        # page's own list price is only a warning (owner, Dec 12 2026)
+        cap = self._caption(price=608.0, list_price=None, discount=0.0)
+        res = self.precheck.check(self.d, cap, self.s, html=self.html)
+        self.assertTrue(res["ok"], res["problems"])
+        self.assertTrue(any("سعر قائمة" in x for x in res["warnings"]))
+
     def test_not_shipped_by_amazon_blocks_the_post(self):
         cap = self._caption()
         self.info = {"amazon_sold": None, "seller": None, "shipped_by_amazon": None}
