@@ -832,26 +832,76 @@ def _note_offer(asin, html, price, s):
         print(f"[offer] {asin}: caption line ready ({'on' if s.get('offer_reading') else 'off, log only'})")
 
 
+def _norm_chan(ch):
+    """A channel handle without @, URL or query noise."""
+    ch = str(ch or "").strip()
+    for prefix in ("https://t.me/", "http://t.me/", "t.me/", "@"):
+        if ch.startswith(prefix):
+            ch = ch[len(prefix):]
+    return ch.strip("/").split("?")[0].strip()
+
+
+def pick_lead_channels(s, seen, now=None):
+    """The lead channels a run reads: the active list, plus standbys that stand in
+    for an active channel with no new product for standby_stall_hours (owner, Dec 12
+    2026). Returns (channels, swaps); a swap is {'out', 'in', 'stalled_hours'}.
+    The standby drops out by itself on the first run the stalled channel produces
+    again, because last_new moves forward."""
+    now = time.time() if now is None else now
+    active = [c for c in (_norm_chan(x) for x in (s.get("lead_channels") or [])) if c]
+    book = seen.setdefault("leads", {"posts": {}, "asins": {}})
+    ch_state = book.setdefault("channels", {})
+    stall = float(s.get("standby_stall_hours", 24) or 24) * 3600
+    stalled = []
+    for ch in active:
+        rec = ch_state.get(ch)
+        if rec is None:                       # first sighting is never "stalled"
+            ch_state[ch] = {"first_seen": now, "last_new": now}
+            continue
+        if now - float(rec.get("last_new") or now) >= stall:
+            stalled.append(ch)
+    swaps = []
+    if not stalled or not s.get("standby_enabled"):
+        return active, swaps
+    standby = [c for c in (_norm_chan(x) for x in (s.get("standby_channels") or []))
+               if c and c not in active]
+    if not standby:
+        return active, swaps
+    # the standby that was active most recently goes first
+    standby.sort(key=lambda c: float((ch_state.get(c) or {}).get("last_new") or 0), reverse=True)
+    n = min(len(stalled), int(s.get("standby_max", 2) or 2), len(standby))
+    for i in range(n):
+        ch = stalled[i]
+        swaps.append({"out": ch, "in": standby[i],
+                      "stalled_hours": round((now - float(ch_state[ch]["last_new"])) / 3600, 1)})
+    return active + standby[:n], swaps
+
+
 def build_lead_cards(s, seen, ctx, prod_cache):
     """Resolve new posts of the lead channels to ASINs, fetch each product page once
     (reused by the seller check) and return cards for the normal pipeline."""
-    chans = s.get("lead_channels") or []
+    chans, swaps = pick_lead_channels(s, seen)
     if not chans:
         return []
     if leads is None:
         print("[leads] leads.py is missing from the repository -> lead channels skipped")
         return []
     book = seen.setdefault("leads", {"posts": {}, "asins": {}})
+    ch_state = book.setdefault("channels", {})
     now = time.time()
+    if swaps:
+        slog = book.setdefault("standby_log", [])
+        for sw in swaps:
+            print(f"[standby] {sw['out']}: no new product for {sw['stalled_hours']}h "
+                  f"-> in: {sw['in']}")
+            slog.append(dict(sw, t=now))
+        del slog[:-50]
     for ch in chans:
         # accept "AzDealsEG", "@AzDealsEG" or "https://t.me/AzDealsEG"
-        ch = str(ch).strip()
-        for prefix in ("https://t.me/", "http://t.me/", "t.me/", "@"):
-            if ch.startswith(prefix):
-                ch = ch[len(prefix):]
-        ch = ch.strip("/").split("?")[0].strip()
+        ch = _norm_chan(ch)
         if not ch:
             continue
+        before_asins = set(book["asins"])
         try:
             r = requests.get(f"https://t.me/s/{ch}", headers=leads.UA, timeout=20)
             posts = leads.parse_channel(r.text, s["lead_posts_per_run"]) if r.status_code == 200 else []
@@ -932,6 +982,11 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                     rec["done"] = False
                     rec["tries"] = 0
                     rec["t"] = now
+        added = [a for a in book["asins"] if a not in before_asins]
+        if added:
+            rec = ch_state.setdefault(ch, {})
+            rec["last_new"] = now
+            rec["last_added"] = len(added)
     cut = now - 3 * 86400
     book["posts"] = {k: v for k, v in book["posts"].items() if v > cut}
     book["asins"] = {k: v for k, v in book["asins"].items() if v["t"] > cut}
@@ -2116,6 +2171,10 @@ def main():
         "offer_reading": False,            # read the offer a post states and confirm it on the page
         "collection_items": 5,             # products taken from a search/catalogue link
         "collection_shape": "hold",        # hold | bundle | separate (owner decides)
+        "standby_channels": [],            # read only when an active channel stalls (owner, Dec 12 2026)
+        "standby_enabled": False,          # one flag turns the standby rotation off
+        "standby_max": 2,                  # standbys that may stand in at once
+        "standby_stall_hours": 24,         # an active channel with no new product this long is stalled
         "precheck": True,                  # compare every printed fact with the page before posting
         "review_log": True,                # keep a review record per published post
         "split_mode": "split",             # split = deals divided between platforms; mirror = Facebook repeats Telegram's posts (up to fb_per_run per run)
