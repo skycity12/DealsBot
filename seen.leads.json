@@ -10452,7 +10452,6 @@
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/23642": 1796810840.254958,
    "AmazonEgyptOffers/23643": 1796811013.9430697,
    "Mego_Reviews/34081": 1796811075.846265,
    "Deals3alMashy/18592": 1796811491.7046735,
@@ -13493,7 +13492,9 @@
    },
    "B0CDQDYPSM": {
     "t": 1797069971.9230037,
-    "done": false
+    "done": false,
+    "next_check": 1797091691.9031014,
+    "blocked": 1
    }
   },
   "channels": {
@@ -13524,11 +13525,11 @@
   "stats": {
    "2026-12-12": {
     "blocked_precheck": 6,
-    "blocked_pages": 5
+    "blocked_pages": 6
    }
   },
   "last_run": {
-   "at": "2026-12-12T12:07:03+02:00",
+   "at": "2026-12-12T12:09:07+02:00",
    "stats": {
     "blocked_pages": 1
    }
