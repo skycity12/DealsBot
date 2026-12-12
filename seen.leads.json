@@ -486,7 +486,7 @@
   },
   "B0F9XYP69W": {
    "price": 4709.07,
-   "t": 1796907335.5343664
+   "t": 1797113431.82257
   },
   "B0CHMMVHQL": {
    "price": 6400.0,
@@ -10600,7 +10600,7 @@
   "زيت محرك السيارة الرسمي 5w30 il d1 4l|2300": 1796904835.3713708,
   "خادم ناس فلاش ستور من اسوستور 6 fs6706t|19520": 1796906296.4568663,
   "يوني كافيه 3 في 1 قهوة سريعة التحضير|180": 1796907189.4920466,
-  "سماعات ساوند كور ايروفيت 2 بتقنية الذكاء الاصطناعي|4710": 1796907335.5343664,
+  "سماعات ساوند كور ايروفيت 2 بتقنية الذكاء الاصطناعي|4710": 1797113431.82257,
   "انتكس مجموعة بركة سباحة ايزي w 220 240v|4180": 1796909860.6810172,
   "هيرو بيبي تركيبة حليب دايجست 0 12 شهرًا،|330": 1796910124.952408,
   "مكواة تجعيد الشعر بيبي ليس أسطوانة تجعيد 32|1910": 1796910155.7574599,
@@ -11592,7 +11592,8 @@
    "Deals3alMashy/18887": 1797111982.8673897,
    "AmazonEgyptOffers/23803": 1797112093.9221752,
    "EgyDiscounts/14108": 1797112338.5965881,
-   "EgyDiscounts/14109": 1797112932.9183998
+   "EgyDiscounts/14109": 1797112932.9183998,
+   "EgyDiscounts/14110": 1797113411.843289
   },
   "asins": {
    "B07MB9DHT8": {
@@ -12146,8 +12147,10 @@
     "done": true
    },
    "B0F9XYP69W": {
-    "t": 1796907251.8516266,
-    "done": true
+    "t": 1797113411.843289,
+    "done": true,
+    "tries": 0,
+    "source_post": "EgyDiscounts/14110"
    },
    "B08DM72D3B": {
     "t": 1796913135.5469265,
@@ -14090,32 +14093,41 @@
     "skip_category_posts.AmazonEgyptOffers": 1
    },
    "2026-12-13": {
-    "lead_read.Mego_Reviews": 100,
+    "lead_read.Mego_Reviews": 120,
     "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 100,
+    "lead_read.Deals3alMashy": 120,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 95,
-    "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 100,
+    "lead_read.EgyDiscounts": 114,
+    "lead_new.EgyDiscounts": 2,
+    "lead_read.AmazonEgyptOffers": 120,
     "lead_new.AmazonEgyptOffers": 0,
-    "pages_fetched": 4,
+    "pages_fetched": 5,
     "lead_published.Deals3alMashy": 1,
-    "fb_skipped_cap": 1,
-    "lead_queued": 1,
-    "blocked_pages": 2
+    "fb_skipped_cap": 2,
+    "lead_queued": 2,
+    "blocked_pages": 2,
+    "skip_category": 1,
+    "skip_category.EgyDiscounts": 1,
+    "lead_published.EgyDiscounts": 1
    }
   },
   "last_run": {
-   "at": "2026-12-13T00:08:18+02:00",
+   "at": "2026-12-13T00:10:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "skip_category": 1,
+    "skip_category.EgyDiscounts": 1,
+    "lead_queued": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 0,
+    "pages_fetched": 1,
+    "lead_published.EgyDiscounts": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
