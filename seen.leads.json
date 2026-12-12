@@ -10773,7 +10773,6 @@
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/18638": 1796834774.706578,
    "Deals3alMashy/18639": 1796835323.616221,
    "Deals3alMashy/18640": 1796835505.9479256,
    "yestahil/3073": 1796835921.9557352,
@@ -11487,7 +11486,9 @@
    "Mego_Reviews/34293": 1797092653.6615446,
    "Mego_Reviews/34294": 1797092892.1015022,
    "EgyDiscounts/14103": 1797093252.7713914,
-   "Deals3alMashy/18861": 1797093612.3177383
+   "Deals3alMashy/18861": 1797093612.3177383,
+   "Mego_Reviews/34295": 1797094103.8631644,
+   "Deals3alMashy/18862": 1797094103.8631644
   },
   "asins": {
    "B07MB9DHT8": {
@@ -11796,13 +11797,6 @@
     "t": 1796919444.997122,
     "done": true,
     "tries": 0
-   },
-   "B0H3FYL1J6": {
-    "t": 1796834774.706578,
-    "done": true,
-    "tries": 3,
-    "next_check": 1796900545.523537,
-    "gave_up": true
    },
    "B0GY4RNVYF": {
     "t": 1796835323.616221,
@@ -13918,18 +13912,30 @@
     "done": false,
     "next_check": 1797096312.3177383,
     "blocked": 1
+   },
+   "B0FPBDX9XK": {
+    "t": 1797094103.8631644,
+    "done": false,
+    "next_check": 1797096803.8631644,
+    "blocked": 1
+   },
+   "B09M41NCPP": {
+    "t": 1797094103.8631644,
+    "done": false,
+    "next_check": 1797096803.8631644,
+    "blocked": 1
    }
   },
   "channels": {
    "Mego_Reviews": {
     "first_seen": 1797066614.0144231,
-    "last_new": 1797092892.1015022,
+    "last_new": 1797094103.8631644,
     "bootstrapped": true,
     "last_added": 1
    },
    "Deals3alMashy": {
     "first_seen": 1797066614.0144231,
-    "last_new": 1797093612.3177383,
+    "last_new": 1797094103.8631644,
     "bootstrapped": true,
     "last_added": 1
    },
@@ -13949,14 +13955,16 @@
   "stats": {
    "2026-12-12": {
     "blocked_precheck": 6,
-    "blocked_pages": 78,
+    "blocked_pages": 80,
     "skip_category": 55,
     "skip_ambiguous": 29
    }
   },
   "last_run": {
-   "at": "2026-12-12T18:46:14+02:00",
-   "stats": {}
+   "at": "2026-12-12T18:50:32+02:00",
+   "stats": {
+    "blocked_pages": 2
+   }
   },
   "block_log": [
    {
@@ -14273,6 +14281,16 @@
     "asin": "B0002DE70O",
     "at": "2026-12-12T16:41:04+00:00",
     "gap": 5.0
+   },
+   {
+    "asin": "B0FPBDX9XK",
+    "at": "2026-12-12T16:49:19+00:00",
+    "gap": 4.6
+   },
+   {
+    "asin": "B09M41NCPP",
+    "at": "2026-12-12T16:50:31+00:00",
+    "gap": 18.9
    }
   ]
  }
