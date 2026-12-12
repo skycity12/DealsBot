@@ -8571,6 +8571,10 @@
   "B0GCY1GY5N": {
    "price": 45.92,
    "t": 1797111531.848924
+  },
+  "B07JJT2PCT": {
+   "price": 1049.0,
+   "t": 1797112606.2446775
   }
  },
  "fps": {
@@ -10868,7 +10872,8 @@
   "بلاك اند ديكير ممسحة بخار 1600 واط 500|10200": 1797107676.7563112,
   "5 قطع من ادوات تقديم الطعام من الستانلس|440": 1797107866.1658688,
   "قصافة اظافر دقيقة ومريحة وجذابة|50": 1797111531.848924,
-  "أشوكلاتة بالحليب من كورونا 50 جرام|50": 1797112212.991476
+  "أشوكلاتة بالحليب من كورونا 50 جرام|50": 1797112212.991476,
+  "بطاقة ذاكرة ميكرو sdhc مايكرو sdxc 92 ميجابايت|1050": 1797112606.2446775
  },
  "leads": {
   "posts": {
@@ -11855,7 +11860,7 @@
    },
    "B0B1BY4671": {
     "t": 1797109812.6989994,
-    "done": false,
+    "done": true,
     "tries": 0,
     "next_check": 1797112512.6989994,
     "blocked": 4,
@@ -13951,7 +13956,7 @@
    },
    "B07JJT2PCT": {
     "t": 1797104293.1209939,
-    "done": false,
+    "done": true,
     "source_post": "AmazonEgyptOffers/23799",
     "next_check": 1797112512.6989994,
     "blocked": 3
@@ -14050,46 +14055,43 @@
     "blocked_pages": 145,
     "skip_category": 79,
     "skip_ambiguous": 60,
-    "pages_fetched": 81,
-    "lead_read.Mego_Reviews": 1920,
+    "pages_fetched": 83,
+    "lead_read.Mego_Reviews": 1940,
     "lead_new.Mego_Reviews": 5,
-    "lead_read.Deals3alMashy": 1920,
+    "lead_read.Deals3alMashy": 1940,
     "lead_new.Deals3alMashy": 17,
     "lead_queued": 21,
-    "lead_read.EgyDiscounts": 1824,
+    "lead_read.EgyDiscounts": 1843,
     "lead_new.EgyDiscounts": 3,
-    "lead_read.AmazonEgyptOffers": 1920,
+    "lead_read.AmazonEgyptOffers": 1940,
     "lead_new.AmazonEgyptOffers": 5,
     "lead_published.Deals3alMashy": 9,
-    "fb_skipped_cap": 11,
+    "fb_skipped_cap": 12,
     "skip_category.Mego_Reviews": 2,
     "skip_category_posts.Mego_Reviews": 2,
     "skip_category.Deals3alMashy": 6,
     "skip_category_posts.Deals3alMashy": 5,
     "skip_category.EgyDiscounts": 8,
     "lead_published.EgyDiscounts": 1,
-    "lead_published.AmazonEgyptOffers": 2,
+    "lead_published.AmazonEgyptOffers": 3,
     "skip_category.AmazonEgyptOffers": 1,
     "skip_category_posts.AmazonEgyptOffers": 1
    }
   },
   "last_run": {
-   "at": "2026-12-12T23:54:33+02:00",
+   "at": "2026-12-12T23:57:01+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 1,
-    "skip_category": 2,
-    "skip_category.EgyDiscounts": 2,
-    "skip_ambiguous": 1,
-    "lead_queued": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0,
     "pages_fetched": 2,
-    "blocked_pages": 2
+    "lead_published.AmazonEgyptOffers": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
