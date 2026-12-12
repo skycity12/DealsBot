@@ -10628,8 +10628,6 @@
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34092": 1796825174.07964,
-   "Deals3alMashy/18620": 1796825174.07964,
    "Deals3alMashy/18621": 1796825351.6166794,
    "Discontly/39363": 1796825433.678087,
    "Mego_Reviews/34093": 1796825651.1287255,
@@ -11360,7 +11358,9 @@
    "AmazonEgyptOffers/23789": 1797083414.5691197,
    "AmazonEgyptOffers/23790": 1797083414.5691197,
    "AmazonEgyptOffers/23791": 1797083651.8228319,
-   "Deals3alMashy/18845": 1797084370.71947
+   "Deals3alMashy/18845": 1797084370.71947,
+   "Mego_Reviews/34287": 1797084493.1050434,
+   "Deals3alMashy/18846": 1797084493.1050434
   },
   "asins": {
    "B07MB9DHT8": {
@@ -11650,14 +11650,6 @@
     "tries": 0,
     "az_price": 1356.0,
     "az_amazon": true
-   },
-   "B091CJHP6Z": {
-    "t": 1796825174.07964,
-    "done": true
-   },
-   "B0HR6C3F9K": {
-    "t": 1796825174.07964,
-    "done": true
    },
    "B0HR64NVHH": {
     "t": 1796825351.6166794,
@@ -13793,18 +13785,30 @@
     "done": false,
     "next_check": 1797087070.71947,
     "blocked": 1
+   },
+   "B0CJV25P1G": {
+    "t": 1797084493.1050434,
+    "done": false,
+    "next_check": 1797087193.1050434,
+    "blocked": 1
+   },
+   "B003WQPPO0": {
+    "t": 1797084493.1050434,
+    "done": false,
+    "next_check": 1797087193.1050434,
+    "blocked": 1
    }
   },
   "channels": {
    "Mego_Reviews": {
     "first_seen": 1797066614.0144231,
-    "last_new": 1797083414.5691197,
+    "last_new": 1797084493.1050434,
     "bootstrapped": true,
     "last_added": 1
    },
    "Deals3alMashy": {
     "first_seen": 1797066614.0144231,
-    "last_new": 1797084370.71947,
+    "last_new": 1797084493.1050434,
     "bootstrapped": true,
     "last_added": 1
    },
@@ -13824,15 +13828,17 @@
   "stats": {
    "2026-12-12": {
     "blocked_precheck": 6,
-    "blocked_pages": 40,
-    "skip_category": 44,
-    "skip_ambiguous": 22
+    "blocked_pages": 42,
+    "skip_category": 45,
+    "skip_ambiguous": 23
    }
   },
   "last_run": {
-   "at": "2026-12-12T16:07:09+02:00",
+   "at": "2026-12-12T16:09:59+02:00",
    "stats": {
-    "blocked_pages": 1
+    "skip_category": 1,
+    "skip_ambiguous": 1,
+    "blocked_pages": 2
    }
   },
   "block_log": [
@@ -13960,6 +13966,16 @@
     "asin": "B08BSM47WM",
     "at": "2026-12-12T14:07:02+00:00",
     "gap": 7.9
+   },
+   {
+    "asin": "B0CJV25P1G",
+    "at": "2026-12-12T14:09:06+00:00",
+    "gap": 7.8
+   },
+   {
+    "asin": "B003WQPPO0",
+    "at": "2026-12-12T14:09:58+00:00",
+    "gap": 12.7
    }
   ]
  }
