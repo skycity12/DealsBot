@@ -11501,7 +11501,9 @@
    "Deals3alMashy/18864": 1797094692.9428337,
    "Deals3alMashy/18865": 1797094692.9428337,
    "Deals3alMashy/18866": 1797094692.9428337,
-   "Deals3alMashy/18867": 1797094930.6321206
+   "Deals3alMashy/18867": 1797094930.6321206,
+   "Mego_Reviews/34296": 1797095895.6251338,
+   "Mego_Reviews/34297": 1797095895.6251338
   },
   "asins": {
    "B07MB9DHT8": {
@@ -11777,8 +11779,8 @@
     "t": 1797065653.570343,
     "done": false,
     "tries": 2,
-    "next_check": 1797095717.574176,
-    "blocked": 3
+    "next_check": 1797098595.6251338,
+    "blocked": 4
    },
    "B0G42LSRS8": {
     "t": 1796903896.5207362,
@@ -12900,10 +12902,12 @@
     "done": true
    },
    "B08WJJMDRR": {
-    "t": 1796990890.7804482,
-    "done": true,
+    "t": 1797095895.6251338,
+    "done": false,
     "requeue": 2,
-    "tries": 0
+    "tries": 0,
+    "next_check": 1797098595.6251338,
+    "blocked": 1
    },
    "B0FBS2MM94": {
     "t": 1796990530.7999725,
@@ -13938,12 +13942,16 @@
    "B0854HDBYB": {
     "t": 1797094692.9428337,
     "done": true
+   },
+   "B0FVFMQ2GF": {
+    "t": 1797095895.6251338,
+    "done": false
    }
   },
   "channels": {
    "Mego_Reviews": {
     "first_seen": 1797066614.0144231,
-    "last_new": 1797094103.8631644,
+    "last_new": 1797095895.6251338,
     "bootstrapped": true,
     "last_added": 1
    },
@@ -13969,14 +13977,18 @@
   "stats": {
    "2026-12-12": {
     "blocked_precheck": 6,
-    "blocked_pages": 85,
-    "skip_category": 55,
-    "skip_ambiguous": 29
+    "blocked_pages": 87,
+    "skip_category": 58,
+    "skip_ambiguous": 31
    }
   },
   "last_run": {
-   "at": "2026-12-12T19:16:37+02:00",
-   "stats": {}
+   "at": "2026-12-12T19:20:08+02:00",
+   "stats": {
+    "skip_category": 3,
+    "skip_ambiguous": 2,
+    "blocked_pages": 2
+   }
   },
   "block_log": [
    {
@@ -14328,6 +14340,16 @@
     "asin": "B08BSM47WM",
     "at": "2026-12-12T17:15:01+00:00",
     "gap": 4.7
+   },
+   {
+    "asin": "B0BH54DRZP",
+    "at": "2026-12-12T17:19:02+00:00",
+    "gap": 4.1
+   },
+   {
+    "asin": "B08WJJMDRR",
+    "at": "2026-12-12T17:20:07+00:00",
+    "gap": 12.5
    }
   ]
  }
