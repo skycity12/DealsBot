@@ -11172,7 +11172,10 @@
    "Deals3alMashy/18828": 1797069971.9230037,
    "AmazonEgyptOffers/23769": 1797070696.946989,
    "Mego_Reviews/34263": 1797071424.8335652,
-   "Mego_Reviews/34264": 1797071773.0105975
+   "Mego_Reviews/34264": 1797071773.0105975,
+   "AmazonEgyptOffers/23770": 1797071904.2144573,
+   "AmazonEgyptOffers/23772": 1797071904.2144573,
+   "AmazonEgyptOffers/23773": 1797071904.2144573
   },
   "asins": {
    "B07MB9DHT8": {
@@ -13497,12 +13500,15 @@
   "stats": {
    "2026-12-12": {
     "blocked_precheck": 6,
-    "blocked_pages": 6
+    "blocked_pages": 6,
+    "skip_category": 3
    }
   },
   "last_run": {
-   "at": "2026-12-12T12:37:28+02:00",
-   "stats": {}
+   "at": "2026-12-12T12:38:28+02:00",
+   "stats": {
+    "skip_category": 3
+   }
   }
  }
 }
