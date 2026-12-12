@@ -11591,7 +11591,8 @@
    "Deals3alMashy/18886": 1797111850.821005,
    "Deals3alMashy/18887": 1797111982.8673897,
    "AmazonEgyptOffers/23803": 1797112093.9221752,
-   "EgyDiscounts/14108": 1797112338.5965881
+   "EgyDiscounts/14108": 1797112338.5965881,
+   "EgyDiscounts/14109": 1797112932.9183998
   },
   "asins": {
    "B07MB9DHT8": {
@@ -14025,6 +14026,13 @@
     "source_post": "EgyDiscounts/14108",
     "next_check": 1797115038.5965881,
     "blocked": 1
+   },
+   "B098TYWKXP": {
+    "t": 1797112932.9183998,
+    "done": false,
+    "source_post": "EgyDiscounts/14109",
+    "next_check": 1797115632.9183998,
+    "blocked": 1
    }
   },
   "channels": {
@@ -14042,7 +14050,7 @@
    },
    "EgyDiscounts": {
     "first_seen": 1797066614.0144231,
-    "last_new": 1797112338.5965881,
+    "last_new": 1797112932.9183998,
     "bootstrapped": true,
     "last_added": 1
    },
@@ -14082,33 +14090,35 @@
     "skip_category_posts.AmazonEgyptOffers": 1
    },
    "2026-12-13": {
-    "lead_read.Mego_Reviews": 20,
+    "lead_read.Mego_Reviews": 40,
     "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
+    "lead_read.Deals3alMashy": 40,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 20,
+    "lead_read.EgyDiscounts": 38,
+    "lead_new.EgyDiscounts": 1,
+    "lead_read.AmazonEgyptOffers": 40,
     "lead_new.AmazonEgyptOffers": 0,
-    "pages_fetched": 2,
+    "pages_fetched": 3,
     "lead_published.Deals3alMashy": 1,
-    "fb_skipped_cap": 1
+    "fb_skipped_cap": 1,
+    "lead_queued": 1,
+    "blocked_pages": 1
    }
   },
   "last_run": {
-   "at": "2026-12-13T00:01:36+02:00",
+   "at": "2026-12-13T00:03:03+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "lead_queued": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0,
-    "pages_fetched": 2,
-    "lead_published.Deals3alMashy": 1,
-    "fb_skipped_cap": 1
+    "pages_fetched": 1,
+    "blocked_pages": 1
    }
   },
   "block_log": [
@@ -14761,6 +14771,11 @@
     "asin": "B0GH192MY3",
     "at": "2026-12-12T21:54:32+00:00",
     "gap": 16.1
+   },
+   {
+    "asin": "B098TYWKXP",
+    "at": "2026-12-12T22:02:56+00:00",
+    "gap": 6.8
    }
   ]
  }
