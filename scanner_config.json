@@ -14,8 +14,8 @@
       30
     ],
     "affiliate_tag": "offershunte0f-21",
-"collection_shape": "separate",
-          "lead_channels": [
+    "collection_shape": "separate",
+    "lead_channels": [
       "Mego_Reviews",
       "Deals3alMashy",
       "EgyDiscounts",
@@ -69,8 +69,14 @@
     "lead_max_checks": 4,
     "lead_cheap_max_price": 300,
     "lead_mirror_all": true,
-  "offer_reading": true,
-  "promo_deals": "on"
+    "offer_reading": true,
+    "promo_deals": "on",
+    "standby_channels": [
+      "Discontly"
+    ],
+    "standby_enabled": true,
+    "standby_max": 2,
+    "standby_stall_hours": 24
   },
   "sources": [
     "https://www.amazon.eg/s?k=laptop",
@@ -164,7 +170,64 @@
     {
       "name": "لابتوبات",
       "hashtag": "#لابتوبات",
-      "keywords": ["لابتوب", "لاب توب", "نوتبوك", "نوت بوك", "كمبيوتر", "كومبيوتر", "حاسوب", "ماك بوك", "ماكبوك", "ستريكس", "لاجن", "ايديا باد", "ثينك باد", "بافليون", "فيكتوس", "اومن", "اسباير", "بريداتور", "كاتانا", "فيفو بوك", "زين بوك", "laptop", "notebook", "macbook", "imac", "chromebook", "ultrabook", "computer", "desktop", "workstation", "pc", "strix", "rog", "tuf gaming", "legion", "ideapad", "thinkpad", "pavilion", "victus", "omen", "aspire", "predator", "katana", "vivobook", "zenbook", "nitro", "latitude", "ryzen", "intel core", "geforce", "rtx", "gtx", "ssd", "nvme", "ddr4", "ddr5"]
+      "keywords": [
+        "لابتوب",
+        "لاب توب",
+        "نوتبوك",
+        "نوت بوك",
+        "كمبيوتر",
+        "كومبيوتر",
+        "حاسوب",
+        "ماك بوك",
+        "ماكبوك",
+        "ستريكس",
+        "لاجن",
+        "ايديا باد",
+        "ثينك باد",
+        "بافليون",
+        "فيكتوس",
+        "اومن",
+        "اسباير",
+        "بريداتور",
+        "كاتانا",
+        "فيفو بوك",
+        "زين بوك",
+        "laptop",
+        "notebook",
+        "macbook",
+        "imac",
+        "chromebook",
+        "ultrabook",
+        "computer",
+        "desktop",
+        "workstation",
+        "pc",
+        "strix",
+        "rog",
+        "tuf gaming",
+        "legion",
+        "ideapad",
+        "thinkpad",
+        "pavilion",
+        "victus",
+        "omen",
+        "aspire",
+        "predator",
+        "katana",
+        "vivobook",
+        "zenbook",
+        "nitro",
+        "latitude",
+        "ryzen",
+        "intel core",
+        "geforce",
+        "rtx",
+        "gtx",
+        "ssd",
+        "nvme",
+        "ddr4",
+        "ddr5"
+      ]
     },
     {
       "name": "أجهزة منزلية",
@@ -275,7 +338,20 @@
     {
       "name": "مستلزمات أطفال",
       "hashtag": "#مستلزمات_اطفال",
-      "keywords": ["حفاضات", "حفاض", "بامبرز", "مناديل مبللة", "رضاعة", "ببرونة", "عربية اطفال", "pampers", "diapers", "diaper", "wipes", "baby wipes"]
+      "keywords": [
+        "حفاضات",
+        "حفاض",
+        "بامبرز",
+        "مناديل مبللة",
+        "رضاعة",
+        "ببرونة",
+        "عربية اطفال",
+        "pampers",
+        "diapers",
+        "diaper",
+        "wipes",
+        "baby wipes"
+      ]
     },
     {
       "name": "متنوع",
