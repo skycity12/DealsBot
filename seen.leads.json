@@ -13763,8 +13763,8 @@
    "B08BSM47WM": {
     "t": 1797084370.71947,
     "done": false,
-    "next_check": 1797095592.1015022,
-    "blocked": 4
+    "next_check": 1797098354.4341433,
+    "blocked": 5
    },
    "B0CJV25P1G": {
     "t": 1797084493.1050434,
@@ -13969,13 +13969,13 @@
   "stats": {
    "2026-12-12": {
     "blocked_precheck": 6,
-    "blocked_pages": 84,
+    "blocked_pages": 85,
     "skip_category": 55,
     "skip_ambiguous": 29
    }
   },
   "last_run": {
-   "at": "2026-12-12T19:13:14+02:00",
+   "at": "2026-12-12T19:15:08+02:00",
    "stats": {
     "blocked_pages": 1
    }
@@ -14325,6 +14325,11 @@
     "asin": "B0DXVMMMC9",
     "at": "2026-12-12T17:13:05+00:00",
     "gap": 5.3
+   },
+   {
+    "asin": "B08BSM47WM",
+    "at": "2026-12-12T17:15:01+00:00",
+    "gap": 4.7
    }
   ]
  }
