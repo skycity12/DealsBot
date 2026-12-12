@@ -13910,14 +13910,14 @@
    "B0FPBDX9XK": {
     "t": 1797094103.8631644,
     "done": false,
-    "next_check": 1797096803.8631644,
-    "blocked": 1
+    "next_check": 1797099554.9303296,
+    "blocked": 2
    },
    "B09M41NCPP": {
     "t": 1797094103.8631644,
     "done": false,
-    "next_check": 1797096803.8631644,
-    "blocked": 1
+    "next_check": 1797099554.9303296,
+    "blocked": 2
    },
    "B0DZXLBB7W": {
     "t": 1797094453.093478,
@@ -13979,15 +13979,15 @@
   "stats": {
    "2026-12-12": {
     "blocked_precheck": 6,
-    "blocked_pages": 89,
+    "blocked_pages": 91,
     "skip_category": 58,
     "skip_ambiguous": 35
    }
   },
   "last_run": {
-   "at": "2026-12-12T19:33:19+02:00",
+   "at": "2026-12-12T19:36:12+02:00",
    "stats": {
-    "blocked_pages": 1
+    "blocked_pages": 2
    }
   },
   "block_log": [
@@ -14360,6 +14360,16 @@
     "asin": "B08LZK9FQK",
     "at": "2026-12-12T17:33:11+00:00",
     "gap": 7.4
+   },
+   {
+    "asin": "B0FPBDX9XK",
+    "at": "2026-12-12T17:35:04+00:00",
+    "gap": 7.2
+   },
+   {
+    "asin": "B09M41NCPP",
+    "at": "2026-12-12T17:36:10+00:00",
+    "gap": 14.6
    }
   ]
  }
