@@ -11317,7 +11317,8 @@
    "AmazonEgyptOffers/23783": 1797079695.2093003,
    "AmazonEgyptOffers/23784": 1797079695.2093003,
    "AmazonEgyptOffers/23785": 1797079695.2093003,
-   "Deals3alMashy/18835": 1797080051.1184125
+   "Deals3alMashy/18835": 1797080051.1184125,
+   "EgyDiscounts/14094": 1797080413.0705187
   },
   "asins": {
    "B07MB9DHT8": {
@@ -13726,6 +13727,12 @@
    "B0DN7YPSNM": {
     "t": 1797080051.1184125,
     "done": true
+   },
+   "B08WJJHJMD": {
+    "t": 1797080413.0705187,
+    "done": false,
+    "next_check": 1797083113.0705187,
+    "blocked": 1
    }
   },
   "channels": {
@@ -13743,7 +13750,7 @@
    },
    "EgyDiscounts": {
     "first_seen": 1797066614.0144231,
-    "last_new": 1797076818.92128,
+    "last_new": 1797080413.0705187,
     "bootstrapped": true,
     "last_added": 1
    },
@@ -13757,14 +13764,16 @@
   "stats": {
    "2026-12-12": {
     "blocked_precheck": 6,
-    "blocked_pages": 22,
-    "skip_category": 23,
-    "skip_ambiguous": 15
+    "blocked_pages": 23,
+    "skip_category": 28,
+    "skip_ambiguous": 19
    }
   },
   "last_run": {
-   "at": "2026-12-12T14:59:15+02:00",
+   "at": "2026-12-12T15:01:01+02:00",
    "stats": {
+    "skip_category": 5,
+    "skip_ambiguous": 4,
     "blocked_pages": 1
    }
   },
@@ -13803,6 +13812,11 @@
     "asin": "B08WJSC7BB",
     "at": "2026-12-12T12:59:08+00:00",
     "gap": 7.3
+   },
+   {
+    "asin": "B08WJJHJMD",
+    "at": "2026-12-12T13:00:52+00:00",
+    "gap": 6.0
    }
   ]
  }
