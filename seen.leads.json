@@ -13262,8 +13262,8 @@
     "t": 1797081494.5704358,
     "done": false,
     "tries": 0,
-    "next_check": 1797089714.6138754,
-    "blocked": 3
+    "next_check": 1797092472.631475,
+    "blocked": 4
    },
    "B0BN8FC6V1": {
     "t": 1797021144.0602343,
@@ -13614,8 +13614,8 @@
    "B0DXVMMMC9": {
     "t": 1797075134.34012,
     "done": false,
-    "next_check": 1797089471.4130747,
-    "blocked": 5,
+    "next_check": 1797092472.631475,
+    "blocked": 6,
     "released_from_6h": true,
     "tries": 3
    },
@@ -13931,15 +13931,15 @@
   "stats": {
    "2026-12-12": {
     "blocked_precheck": 6,
-    "blocked_pages": 63,
+    "blocked_pages": 65,
     "skip_category": 47,
     "skip_ambiguous": 29
    }
   },
   "last_run": {
-   "at": "2026-12-12T17:34:05+02:00",
+   "at": "2026-12-12T17:37:52+02:00",
    "stats": {
-    "blocked_pages": 1
+    "blocked_pages": 2
    }
   },
   "block_log": [
@@ -14182,6 +14182,16 @@
     "asin": "B07G88JZ8L",
     "at": "2026-12-12T15:32:59+00:00",
     "gap": 3.4
+   },
+   {
+    "asin": "B0DK389QT5",
+    "at": "2026-12-12T15:36:51+00:00",
+    "gap": 3.5
+   },
+   {
+    "asin": "B0DXVMMMC9",
+    "at": "2026-12-12T15:37:51+00:00",
+    "gap": 18.6
    }
   ]
  }
