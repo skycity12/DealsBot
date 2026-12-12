@@ -76,8 +76,55 @@ CATEGORY_WORDS = ("الأكثر مبيعا", "الأكثر مبيعاً", "ال�
                   "التصنيفات", "قسم")
 PRICE_RE = re.compile(r"(?:\d[\d,\.]*\s*(?:جنيه|ج\.م|ج))|(?:بسعر\s*\d)|"
                       r"(?:بدلا من\s*\d)|(?:بدلاً من\s*\d)|(?:بـ?\s*\d)")
-AMAZONISH = ("amazon.", "link.amazon", "amzn.to", "amzn.eu", "amzlinks.in", "a.co",
-             "tinyurl.com", "amzn.com")
+def url_kind(url):
+    """Classify by exact hostname, never by a substring of a link's domain."""
+    try:
+        loc = urlparse(url)
+        if loc.scheme not in {"http", "https"} or loc.username or loc.password:
+            return None
+        if loc.port not in (None, 80, 443):
+            return None
+        if loc.hostname in AMAZON_HOSTS:
+            return "amazon"
+        if loc.hostname in REDIRECT_HOSTS:
+            return "short"
+    except ValueError:
+        return None
+    return None
+
+
+def resolve_product(url, get=None, max_hops=5):
+    """Resolve only HTTP redirects on approved hosts; never request the Amazon page.
+
+    A search query containing an ASIN is not a product page. The caller counts
+    rejected destinations and unresolved redirects separately.
+    """
+    get = get or (lambda u: requests.get(u, headers=UA, timeout=15, allow_redirects=False))
+    short = url_kind(url) == "short"
+    for _ in range(max_hops + 1):
+        kind = url_kind(url)
+        if kind == "amazon":
+            # Match product routes (optionally localized), not a /dp/ fragment
+            # embedded deeper in a search, storefront or category URL.
+            path = urlparse(url).path
+            path = re.sub(r"^/-/[a-z]{2}(?:-[a-z]{2})?/", "/", path)
+            nonproduct = re.match(r"^/(?:s|b|stores|gp/search|promotion|deals)(?:/|$)", path)
+            if not nonproduct and re.match(r"^/(?:[^/]+/)?(?:dp|gp/product|gp/aw/d)/", path):
+                asin = asin_from(url)
+                if asin:
+                    return asin, None
+            return None, "skip_category"
+        if kind != "short" or _ == max_hops:
+            break
+        try:
+            r = get(url)
+        except requests.RequestException:
+            break
+        location = r.headers.get("Location")
+        if r.status_code not in (301, 302, 303, 307, 308) or not location:
+            break
+        url = urljoin(url, location)
+    return None, "skip_short_domain" if short else "skip_category"
 
 
 def _link_context(lines, url):
@@ -108,8 +155,7 @@ def pick_product_links(lines, urls, limit=2):
     picked, skipped_cat, skipped_amb = [], 0, 0
     seen_amazon = False
     for url in urls or []:
-        host = urlparse(url).netloc.lower()
-        if not any(h in host for h in AMAZONISH):
+        if url_kind(url) is None:
             skipped_cat += 1          # not an Amazon link: never opened
             continue
         first_amazon = not seen_amazon

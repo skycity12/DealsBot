@@ -936,16 +936,32 @@ def build_lead_cards(s, seen, ctx, prod_cache):
             if pid not in book["posts"]:
                 new.append((pid, urls, text, lines))
         print(f"[leads] {ch}: {len(posts)} posts read, {len(new)} new")
+        bump(ctx, f"lead_read.{ch}", len(posts))
+        bump(ctx, f"lead_new.{ch}", len(new))
         for pid, urls, text, lines in new:
             found = []
+            rejected = set()
             # Only the links the post itself calls products are opened; a category or
             # round-up link is skipped without a request (owner, Dec 12 2026).
             picked, skipped_cat, skipped_amb = leads.pick_product_links(lines, urls)
             if skipped_cat:
+                rejected.add("skip_category")
                 bump(ctx, "skip_category", skipped_cat)
+                bump(ctx, f"skip_category.{ch}", skipped_cat)
             if skipped_amb:
                 bump(ctx, "skip_ambiguous", skipped_amb)
             for u in picked:
+                if leads.url_kind(u) == "short" or s.get("collection_shape") == "single_only":
+                    asin, reason = leads.resolve_product(u)
+                    if reason:
+                        rejected.add(reason)
+                        bump(ctx, reason)
+                        bump(ctx, f"{reason}.{ch}")
+                    else:
+                        if asin not in found:
+                            found.append(asin)
+                    print(f"[leads] {pid}: {u} -> {asin or reason}")
+                    continue
                 trace = []
                 asins = leads.resolve_asin_set(u, trace=trace)
                 if not asins:
@@ -974,6 +990,9 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                 for a in asins:
                     if a not in found:
                         found.append(a)
+            if not found:
+                for reason in rejected:
+                    bump(ctx, f"{reason}_posts.{ch}")
             if len(found) > 1:
                 # one source link naming several products. A collection page is held
                 # until the owner picks the shape (owner, Dec 10 2026): nothing is
@@ -1009,7 +1028,8 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                 if rec is not None and pid in post_info:
                     rec["az_price"], rec["az_amazon"] = post_info[pid]
                 if rec is None:
-                    book["asins"][a] = {"t": now, "done": False}
+                    book["asins"][a] = {"t": now, "done": False, "source_post": pid}
+                    bump(ctx, "lead_queued")
                     if pid in post_info:
                         book["asins"][a]["az_price"], book["asins"][a]["az_amazon"] = post_info[pid]
                 elif rec.get("done"):
@@ -1019,6 +1039,8 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                     rec["done"] = False
                     rec["tries"] = 0
                     rec["t"] = now
+                    rec["source_post"] = pid
+                    bump(ctx, "lead_queued")
         added = [a for a in book["asins"] if a not in before_asins]
         if added:
             rec = ch_state.setdefault(ch, {})
@@ -1829,6 +1851,7 @@ def review_record(d, caption, s, facts):
         "title": d["title"],
         "caption": caption,
         "source": src,
+        "source_post": s.get("_review_source_post"),
         "page": facts,
         "diffs": ["مطابق"],
     }
@@ -2092,9 +2115,14 @@ def publish_telegram(deals, ctx):
                 seen["asins"][it["asin"]] = {"price": it["price"], "t": now}
         seen["fps"][d["fp"]] = now
         save_seen(seen)     # remember immediately, even if the run dies later
+        source_post = (seen.get("leads", {}).get("asins", {}).get(d["asin"], {}).get("source_post")
+                       if ctx.get("leads_only") else None)
+        if source_post:
+            bump(ctx, f"lead_published.{source_post.split('/')[0]}")
+            print(f"[leads] {source_post}: published #{LAST_SENT.get('message_id')}")
         if s.get("review_log", True):
             try:
-                review_record(d, caption, s, ctx.get("precheck_facts", {}).get(d["asin"]))
+                review_record(d, caption, {**s, "_review_source_post": source_post}, ctx.get("precheck_facts", {}).get(d["asin"]))
             except Exception as e:
                 print(f"[review] {d['asin']}: could not write the review record ({e})")
         ctx["tg_added"] += 1
@@ -2336,7 +2364,7 @@ def main():
         "base_tg": weekly.daily_count(st0, today),
         "base_fb": weekly.daily_count(st0, today, "facebook"),
         "record_sim": not any_live,
-        "tg_added": 0, "fb_added": 0, "tg_published": [],
+        "tg_added": 0, "fb_added": 0, "tg_published": [], "leads_only": leads_only,
         "posted_new": {"telegram": {}, "facebook": {}}, "fb_meta": {},
     }
     print(f"loaded memory: {len(seen['asins'])} products already posted")
