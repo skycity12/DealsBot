@@ -10836,8 +10836,6 @@
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/18654": 1796844194.4713624,
-   "Deals3alMashy/18655": 1796844194.4713624,
    "Deals3alMashy/18656": 1796844314.42784,
    "Deals3alMashy/18657": 1796844552.063687,
    "AmazonEgyptOffers/23671": 1796844616.4494927,
@@ -11868,10 +11866,6 @@
     "t": 1796849951.7014642,
     "done": true,
     "tries": 0
-   },
-   "B0G51YQJRL": {
-    "t": 1796844194.4713624,
-    "done": true
    },
    "B0F9BBF96T": {
     "t": 1796844314.42784,
@@ -13942,8 +13936,8 @@
    "B01JF3YAWQ": {
     "t": 1797097690.636608,
     "done": false,
-    "next_check": 1797103392.0881362,
-    "blocked": 2,
+    "next_check": 1797106151.5199392,
+    "blocked": 3,
     "tries": 2
    },
    "B09ZTJ3Z7F": {
@@ -14010,18 +14004,18 @@
   "stats": {
    "2026-12-12": {
     "blocked_precheck": 6,
-    "blocked_pages": 113,
+    "blocked_pages": 114,
     "skip_category": 64,
     "skip_ambiguous": 46,
-    "pages_fetched": 29,
-    "lead_read.Mego_Reviews": 540,
+    "pages_fetched": 30,
+    "lead_read.Mego_Reviews": 560,
     "lead_new.Mego_Reviews": 3,
-    "lead_read.Deals3alMashy": 540,
+    "lead_read.Deals3alMashy": 560,
     "lead_new.Deals3alMashy": 3,
     "lead_queued": 4,
-    "lead_read.EgyDiscounts": 513,
+    "lead_read.EgyDiscounts": 532,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 540,
+    "lead_read.AmazonEgyptOffers": 560,
     "lead_new.AmazonEgyptOffers": 0,
     "lead_published.Deals3alMashy": 2,
     "fb_skipped_cap": 1,
@@ -14032,11 +14026,10 @@
    }
   },
   "last_run": {
-   "at": "2026-12-12T21:23:37+02:00",
+   "at": "2026-12-12T21:25:06+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "lead_queued": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -14537,6 +14530,11 @@
     "asin": "B084FGDGHP",
     "at": "2026-12-12T19:23:30+00:00",
     "gap": 4.1
+   },
+   {
+    "asin": "B01JF3YAWQ",
+    "at": "2026-12-12T19:24:59+00:00",
+    "gap": 4.0
    }
   ]
  }
