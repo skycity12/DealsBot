@@ -10462,7 +10462,6 @@
  },
  "leads": {
   "posts": {
-   "Discontly/39353": 1796813292.687344,
    "Discontly/39354": 1796814131.8834662,
    "AmazonEgyptOffers/23646": 1796814313.243168,
    "Mego_Reviews/34085": 1796814491.7390702,
@@ -11179,7 +11178,9 @@
    "AmazonEgyptOffers/23775": 1797072013.9534328,
    "AmazonEgyptOffers/23776": 1797072142.7929423,
    "AmazonEgyptOffers/23777": 1797072252.2939208,
-   "EgyDiscounts/14088": 1797072492.106206
+   "EgyDiscounts/14088": 1797072492.106206,
+   "AmazonEgyptOffers/23778": 1797072622.6960664,
+   "AmazonEgyptOffers/23779": 1797072622.6960664
   },
   "asins": {
    "B07MB9DHT8": {
@@ -11445,10 +11446,6 @@
     "tries": 0,
     "next_check": 1797007033.5656486,
     "blocked": 2
-   },
-   "B09GMQ837D+B0DY64TB8D+B0DY65NJR9": {
-    "t": 1796813292.687344,
-    "done": true
    },
    "B0HR654Q9L": {
     "t": 1796815042.6553988,
@@ -13507,12 +13504,14 @@
    "2026-12-12": {
     "blocked_precheck": 6,
     "blocked_pages": 7,
-    "skip_category": 7
+    "skip_category": 9
    }
   },
   "last_run": {
-   "at": "2026-12-12T12:48:15+02:00",
-   "stats": {}
+   "at": "2026-12-12T12:50:26+02:00",
+   "stats": {
+    "skip_category": 2
+   }
   }
  }
 }
