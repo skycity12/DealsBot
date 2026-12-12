@@ -4001,8 +4001,8 @@
    "t": 1796637382.1455271
   },
   "B0GLRG5Y29": {
-   "price": 2993.54,
-   "t": 1796899795.267671
+   "price": 2694.19,
+   "t": 1797100030.879849
   },
   "B0BJL1V5XW": {
    "price": 2455.5,
@@ -8535,6 +8535,14 @@
   "B0FPBDX9XK": {
    "price": 76.3,
    "t": 1797099853.5280075
+  },
+  "B0D6BPY3SC": {
+   "price": 1277.0,
+   "t": 1797100049.9396844
+  },
+  "B07G9PHM4Z": {
+   "price": 51.5,
+   "t": 1797100068.9425292
   }
  },
  "fps": {
@@ -10821,11 +10829,13 @@
   "منظف غسالة الأطباق باور بول الكل في واحد|270": 1797098816.4290907,
   "ماكينة تشذيب الشعر الاحترافية اللاسلكية القابلة لاعادة الشحن|490": 1797098925.0232282,
   "طبق عجين غويط متعدد الأغراض من الفولاذ المقاوم|120": 1797099834.7864285,
-  "معطر متعدد الأغراض برائحة الخوخ من زيك، 1|80": 1797099853.5280075
+  "معطر متعدد الأغراض برائحة الخوخ من زيك، 1|80": 1797099853.5280075,
+  "عربة أطفال كيه 3 بإطار ألومنيوم خفيف الوزن|2690": 1797100030.879849,
+  "سماعات أذن لاسلكية حقيقية soundcore by anker r50i|1280": 1797100049.9396844,
+  "سنبله الفرات سميد البسبوسه 1 كجم|50": 1797100068.9425292
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34109": 1796840771.511156,
    "Deals3alMashy/18651": 1796841257.603992,
    "Deals3alMashy/18652": 1796841373.5883093,
    "Deals3alMashy/18653": 1796841911.8388762,
@@ -11536,7 +11546,9 @@
    "AmazonEgyptOffers/23797": 1797099013.636929,
    "AmazonEgyptOffers/23798": 1797099013.636929,
    "Deals3alMashy/18869": 1797099254.4011378,
-   "Deals3alMashy/18870": 1797099739.7044046
+   "Deals3alMashy/18870": 1797099739.7044046,
+   "Deals3alMashy/18871": 1797099979.7926812,
+   "Deals3alMashy/18872": 1797099979.7926812
   },
   "asins": {
    "B07MB9DHT8": {
@@ -12085,7 +12097,7 @@
    },
    "B0GLRG5Y29": {
     "t": 1797097091.2825408,
-    "done": false,
+    "done": true,
     "tries": 0,
     "next_check": 1797099791.2825408,
     "blocked": 1
@@ -13972,6 +13984,16 @@
     "done": false,
     "next_check": 1797101954.4011378,
     "blocked": 1
+   },
+   "B07G9PHM4Z": {
+    "t": 1797099979.7926812,
+    "done": true,
+    "source_post": "Deals3alMashy/18871"
+   },
+   "B0D6BPY3SC": {
+    "t": 1797099979.7926812,
+    "done": true,
+    "source_post": "Deals3alMashy/18872"
    }
   },
   "channels": {
@@ -13983,9 +14005,9 @@
    },
    "Deals3alMashy": {
     "first_seen": 1797066614.0144231,
-    "last_new": 1797099254.4011378,
+    "last_new": 1797099979.7926812,
     "bootstrapped": true,
-    "last_added": 1
+    "last_added": 2
    },
    "EgyDiscounts": {
     "first_seen": 1797066614.0144231,
@@ -14006,13 +14028,33 @@
     "blocked_pages": 103,
     "skip_category": 62,
     "skip_ambiguous": 42,
-    "pages_fetched": 8
+    "pages_fetched": 11,
+    "lead_read.Mego_Reviews": 20,
+    "lead_new.Mego_Reviews": 0,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 2,
+    "lead_queued": 2,
+    "lead_read.EgyDiscounts": 19,
+    "lead_new.EgyDiscounts": 0,
+    "lead_read.AmazonEgyptOffers": 20,
+    "lead_new.AmazonEgyptOffers": 0,
+    "lead_published.Deals3alMashy": 2
    }
   },
   "last_run": {
-   "at": "2026-12-12T20:24:28+02:00",
+   "at": "2026-12-12T20:28:03+02:00",
    "stats": {
-    "pages_fetched": 4
+    "lead_read.Mego_Reviews": 20,
+    "lead_new.Mego_Reviews": 0,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 2,
+    "lead_queued": 2,
+    "lead_read.EgyDiscounts": 19,
+    "lead_new.EgyDiscounts": 0,
+    "lead_read.AmazonEgyptOffers": 20,
+    "lead_new.AmazonEgyptOffers": 0,
+    "pages_fetched": 3,
+    "lead_published.Deals3alMashy": 2
    }
   },
   "block_log": [
