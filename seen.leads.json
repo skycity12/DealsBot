@@ -10432,10 +10432,6 @@
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34079": 1796809212.8802748,
-   "Discontly/39352": 1796809212.8802748,
-   "AzDealsEG/11063": 1796809456.0000014,
-   "AmazonEgyptOffers/23641": 1796809456.0000014,
    "Mego_Reviews/34080": 1796810051.1458192,
    "AmazonEgyptOffers/23642": 1796810840.254958,
    "AmazonEgyptOffers/23643": 1796811013.9430697,
@@ -11144,7 +11140,9 @@
    "AmazonEgyptOffers/23768": 1797067333.3011994,
    "Deals3alMashy/18818": 1797068234.1376674,
    "Mego_Reviews/34259": 1797068412.2635295,
-   "Deals3alMashy/18819": 1797068412.2635295
+   "Deals3alMashy/18819": 1797068412.2635295,
+   "Deals3alMashy/18820": 1797068660.994462,
+   "Deals3alMashy/18821": 1797068660.994462
   },
   "asins": {
    "B07MB9DHT8": {
@@ -11155,13 +11153,6 @@
     "tries": 0,
     "next_check": 1796913917.146669,
     "blocked": 1
-   },
-   "B0F7YSBZZ7": {
-    "t": 1796809456.0000014,
-    "done": true,
-    "az_price": 9509.0,
-    "az_amazon": true,
-    "tries": 0
    },
    "B0B5P6GNNJ": {
     "t": 1796989871.4163322,
@@ -11422,10 +11413,6 @@
     "tries": 0,
     "next_check": 1797007033.5656486,
     "blocked": 2
-   },
-   "B0CSDRCT8W": {
-    "t": 1796809212.8802748,
-    "done": true
    },
    "B08WJNMHDG": {
     "t": 1796811861.6031218,
@@ -13379,7 +13366,9 @@
    "B0CNNF2MK1": {
     "t": 1797066432.0955694,
     "done": false,
-    "tries": 5
+    "tries": 5,
+    "next_check": 1797090260.994462,
+    "blocked": 1
    },
    "B0GGZY9DJG": {
     "t": 1797066432.0955694,
@@ -13426,6 +13415,14 @@
    "B0HJW2HXWM": {
     "t": 1797068412.2635295,
     "done": true
+   },
+   "B0C2KMPP58": {
+    "t": 1797068660.994462,
+    "done": false
+   },
+   "B0HFPRMGMT": {
+    "t": 1797068660.994462,
+    "done": false
    }
   },
   "channels": {
@@ -13437,9 +13434,9 @@
    },
    "Deals3alMashy": {
     "first_seen": 1797066614.0144231,
-    "last_new": 1797068412.2635295,
+    "last_new": 1797068660.994462,
     "bootstrapped": true,
-    "last_added": 1
+    "last_added": 2
    },
    "EgyDiscounts": {
     "first_seen": 1797066614.0144231,
@@ -13459,7 +13456,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-12T11:44:02+02:00",
+   "at": "2026-12-12T11:45:06+02:00",
    "stats": {}
   }
  }
