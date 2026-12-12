@@ -978,6 +978,8 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                     continue
                 if shape != "separate":
                     found = ["+".join(sorted(found))]   # one bundle post
+                else:
+                    print(f"[collection] {pid}: {len(found)} products -> one post each")
             book["posts"][pid] = now
             for a in found:
                 if text:
@@ -1050,7 +1052,7 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                 # A blocked or overloaded page is not a lost deal (owner, Dec 10
                 # 2026): leave it queued and try again on a later run, with a
                 # cooldown so one run does not hammer Amazon.
-                cooldown = s.get("lead_blocked_cooldown_minutes", 20)
+                cooldown = s.get("lead_blocked_cooldown_minutes", 360)
                 rec["done"] = False
                 rec["next_check"] = now + cooldown * 60
                 rec["blocked"] = rec.get("blocked", 0) + 1
@@ -1058,11 +1060,11 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                       f"run (cooldown {cooldown}m, block #{rec['blocked']})")
                 blocks_run = ctx.get("lead_blocks_run", 0) + 1
                 ctx["lead_blocks_run"] = blocks_run
-                if blocks_run >= 2:
-                    # Two blocked pages in one run means Amazon is refusing
-                    # this IP right now: every further request makes the next
-                    # run worse, so stop reading pages here (free, no proxies).
-                    print("[leads] two blocked pages in this run -> stop reading pages this run")
+                if blocks_run >= 1:
+                    # One blocked page is enough (owner, Dec 12 2026): Amazon is
+                    # refusing this IP right now, so every further request makes the
+                    # next run worse. The queue keeps the rest for the next run.
+                    print("[leads] blocked page in this run -> stop opening pages this run")
                     break
                 time.sleep(random.uniform(4, 8))
                 continue
