@@ -1064,6 +1064,7 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                 rec["done"] = False
                 rec["next_check"] = now + cooldown * 60
                 rec["blocked"] = rec.get("blocked", 0) + 1
+                bump(ctx, "blocked_pages")
                 print(f"[leads] {asin}: blocked/overloaded page -> deferred to a later "
                       f"run (cooldown {cooldown}m, block #{rec['blocked']})")
                 blocks_run = ctx.get("lead_blocks_run", 0) + 1
