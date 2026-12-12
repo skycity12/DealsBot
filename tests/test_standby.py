@@ -217,3 +217,21 @@ def test_a_link_with_no_clear_words_is_ambiguous():
                                                         "https://link.amazon/B0AAAA0002"])
     assert picked == ["https://link.amazon/B0AAAA0001"]
     assert amb == 1
+
+
+# --- gaps double after a block (owner, Dec 12 2026) ---
+
+def test_gaps_double_after_a_block_in_the_same_run():
+    import random as _r
+    real_sleep = scanner.time.sleep
+    waits = []
+    scanner.time.sleep = lambda s: waits.append(s)
+    try:
+        _r.seed(3)
+        ctx = {"lead_blocks_run": 1, "lead_pace_every": 99}   # no burst pause in this window
+        for _ in range(4):
+            scanner.page_pace(ctx, {})
+    finally:
+        scanner.time.sleep = real_sleep
+    for w in waits[1:]:
+        assert 12 <= w <= 20
