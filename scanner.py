@@ -1060,20 +1060,27 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                 # A blocked or overloaded page is not a lost deal (owner, Dec 10
                 # 2026): leave it queued and try again on a later run, with a
                 # cooldown so one run does not hammer Amazon.
-                cooldown = s.get("lead_blocked_cooldown_minutes", 360)
+                # a blocked page is retried soon (owner, Dec 12 2026); the long
+                # cooldown stays for "page unavailable", which is a product fact
+                cooldown = s.get("lead_blocked_cooldown_minutes", 45)
                 rec["done"] = False
                 rec["next_check"] = now + cooldown * 60
                 rec["blocked"] = rec.get("blocked", 0) + 1
                 bump(ctx, "blocked_pages")
+                blog = book.setdefault("block_log", [])
+                blog.append({"asin": asin,
+                             "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                             "gap": round(ctx.get("last_pace_wait") or 0, 1)})
+                del blog[:-200]
                 print(f"[leads] {asin}: blocked/overloaded page -> deferred to a later "
                       f"run (cooldown {cooldown}m, block #{rec['blocked']})")
                 blocks_run = ctx.get("lead_blocks_run", 0) + 1
                 ctx["lead_blocks_run"] = blocks_run
-                if blocks_run >= 1:
+                if blocks_run >= 2:
                     # One blocked page is enough (owner, Dec 12 2026): Amazon is
                     # refusing this IP right now, so every further request makes the
                     # next run worse. The queue keeps the rest for the next run.
-                    print("[leads] blocked page in this run -> stop opening pages this run")
+                    print("[leads] two blocked pages in this run -> stop opening pages this run")
                     break
                 time.sleep(random.uniform(4, 8))
                 continue
@@ -1832,9 +1839,13 @@ def page_pace(ctx, s=None):
         every = ctx.setdefault("lead_pace_every", random.choice([3, 4]))
         if (n - 1) % every == 0:
             wait, kind = random.uniform(20, 35), f"pause after {every} pages"
+        elif ctx.get("lead_blocks_run"):
+            # a page was already blocked in this run: slow down instead of stopping
+            wait, kind = random.uniform(12, 20), "after a block"
         else:
             wait, kind = random.uniform(6, 12), "between pages"
     print(f"[pace] page {n}: {kind} -> wait {wait:.1f}s")
+    ctx["last_pace_wait"] = wait
     time.sleep(wait)
     return wait
 
