@@ -11560,7 +11560,8 @@
    "Deals3alMashy/18880": 1797106211.8163967,
    "Deals3alMashy/18881": 1797107535.2763946,
    "Deals3alMashy/18882": 1797107772.5993488,
-   "Mego_Reviews/34307": 1797109812.6989994
+   "Mego_Reviews/34307": 1797109812.6989994,
+   "EgyDiscounts/14107": 1797110773.9930208
   },
   "asins": {
    "B07MB9DHT8": {
@@ -11703,11 +11704,12 @@
     "blocked": 1
    },
    "B0FXH3K7CX": {
-    "t": 1797012556.802785,
+    "t": 1797110773.9930208,
     "done": true,
     "tries": 0,
     "next_check": 1797013756.802785,
-    "blocked": 2
+    "blocked": 2,
+    "source_post": "EgyDiscounts/14107"
    },
    "B099P6NGVF": {
     "t": 1797066432.0955694,
@@ -14020,16 +14022,16 @@
     "blocked_precheck": 6,
     "blocked_pages": 141,
     "skip_category": 72,
-    "skip_ambiguous": 56,
-    "pages_fetched": 70,
-    "lead_read.Mego_Reviews": 1660,
+    "skip_ambiguous": 58,
+    "pages_fetched": 71,
+    "lead_read.Mego_Reviews": 1680,
     "lead_new.Mego_Reviews": 4,
-    "lead_read.Deals3alMashy": 1660,
+    "lead_read.Deals3alMashy": 1680,
     "lead_new.Deals3alMashy": 12,
-    "lead_queued": 15,
-    "lead_read.EgyDiscounts": 1577,
-    "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 1660,
+    "lead_queued": 16,
+    "lead_read.EgyDiscounts": 1596,
+    "lead_new.EgyDiscounts": 2,
+    "lead_read.AmazonEgyptOffers": 1680,
     "lead_new.AmazonEgyptOffers": 1,
     "lead_published.Deals3alMashy": 8,
     "fb_skipped_cap": 8,
@@ -14042,16 +14044,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-12T23:24:15+02:00",
+   "at": "2026-12-12T23:27:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "skip_ambiguous": 2,
+    "lead_queued": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 0,
+    "pages_fetched": 1
    }
   },
   "block_log": [
