@@ -140,3 +140,80 @@ def test_run_stats_accept_a_date_object():
     per = scanner.record_run_stats(seen, {"blocked_pages": 1}, dt.date(2026, 12, 12))
     assert per == {"blocked_pages": 1}
     assert "2026-12-12" in seen["leads"]["stats"]
+
+
+# --- page pacing (owner, Dec 12 2026) ---
+
+def test_page_pace_first_page_between_pages_and_a_long_pause():
+    import random as _r
+    real_sleep = scanner.time.sleep
+    waits = []
+    scanner.time.sleep = lambda s: waits.append(s)
+    try:
+        _r.seed(7)
+        ctx = {}
+        for _ in range(8):
+            scanner.page_pace(ctx, {})
+    finally:
+        scanner.time.sleep = real_sleep
+    assert 3 <= waits[0] <= 8
+    assert any(w >= 20 for w in waits[1:])
+    for w in waits[1:]:
+        assert 6 <= w <= 12 or 20 <= w <= 35
+    assert ctx["lead_pages"] == 8
+
+
+# --- which links of a post are products (owner, Dec 12 2026) ---
+
+def test_product_link_is_the_one_with_a_price_before_it():
+    import leads
+    lines = ["زيت عباد الشمس 1.5 لتر من هلا بـ146",
+             "https://link.amazon/B02tV6NuA",
+             "المنتجات الاكثر مبيعا",
+             "https://amzn.to/4kZLgz9"]
+    picked, cat, amb = leads.pick_product_links(lines, ["https://link.amazon/B02tV6NuA",
+                                                        "https://amzn.to/4kZLgz9"])
+    assert picked == ["https://link.amazon/B02tV6NuA"]
+    assert cat == 1 and amb == 0
+
+
+def test_category_words_skip_the_link_without_opening_it():
+    import leads
+    lines = ["عروض قوية النهاردة https://link.amazon/B0CATE0001",
+             "خصومات على الحفاضات https://link.amazon/B0CATE0002"]
+    picked, cat, amb = leads.pick_product_links(lines, ["https://link.amazon/B0CATE0001",
+                                                        "https://link.amazon/B0CATE0002"])
+    assert picked == []
+    assert cat == 2
+
+
+def test_at_most_two_product_links_per_post():
+    import leads
+    lines = ["منتج بسعر 100 https://link.amazon/B0AAAA0001",
+             "منتج بسعر 200 https://link.amazon/B0AAAA0002",
+             "منتج بسعر 300 https://link.amazon/B0AAAA0003"]
+    picked, cat, amb = leads.pick_product_links(lines, ["https://link.amazon/B0AAAA0001",
+                                                        "https://link.amazon/B0AAAA0002",
+                                                        "https://link.amazon/B0AAAA0003"])
+    assert len(picked) == 2
+    assert cat == 1
+
+
+def test_a_non_amazon_link_is_never_opened():
+    import leads
+    lines = ["منتج بسعر 100 https://noon.com/x", "منتج بسعر 100 https://link.amazon/B0AAAA0009"]
+    picked, cat, amb = leads.pick_product_links(lines, ["https://noon.com/x",
+                                                        "https://link.amazon/B0AAAA0009"])
+    assert "https://noon.com/x" not in picked
+    assert picked == ["https://link.amazon/B0AAAA0009"]
+    assert cat == 1
+
+
+def test_a_link_with_no_clear_words_is_ambiguous():
+    import leads
+    lines = ["منتج بسعر 100 https://link.amazon/B0AAAA0001",
+             "https://link.amazon/B0AAAA0002"]
+    picked, cat, amb = leads.pick_product_links(lines, ["https://link.amazon/B0AAAA0001",
+                                                        "https://link.amazon/B0AAAA0002"])
+    assert picked == ["https://link.amazon/B0AAAA0001"]
+    assert amb == 1
