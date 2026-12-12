@@ -1,0 +1,66 @@
+# One-off: back to 4 lead channels and set collection_shape=separate (owner, Dec 12 2026).
+name: One-off separate shape and four channels
+
+on:
+  push:
+    paths:
+      - .github/workflows/oneoff_separate_4ch.yml
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          pip install pytest
+
+      - name: Apply the patch
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+
+          want = ["Mego_Reviews", "Deals3alMashy", "EgyDiscounts", "AmazonEgyptOffers"]
+
+          cfg = Path("scanner_config.json")
+          t = cfg.read_text(encoding="utf-8")
+          m = re.search(r'"lead_channels"\s*:\s*\[([^\]]*)\]', t)
+          assert m, "lead_channels not found in the config"
+          newlist = "[\n" + ",\n".join('    "%s"' % k for k in want) + "\n  ]"
+          t = t[:m.start()] + '"lead_channels": ' + newlist + t[m.end():]
+          t2, n = re.subn(r'"collection_shape"\s*:\s*"[a-z]+"', '"collection_shape": "separate"', t)
+          assert n == 1, "collection_shape not found exactly once (%d)" % n
+          cfg.write_text(t2, encoding="utf-8")
+          print("config lead channels now:", want)
+          print("collection_shape now: separate (each product its own post)")
+          PY
+
+      - name: Tests
+        run: python -m pytest -q
+
+      - name: Commit
+        run: |
+          git config user.name dealsbot
+          git config user.email dealsbot@users.noreply.github.com
+          git add scanner_config.json
+          git commit -m "leads: four channels and collection_shape=separate (owner, Dec 12 2026)"
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase -q origin main || true
+            if git push -q origin HEAD:main; then echo pushed; exit 0; fi
+            sleep 6
+          done
+          echo "push kept failing"; exit 1
