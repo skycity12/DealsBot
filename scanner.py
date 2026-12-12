@@ -1811,6 +1811,22 @@ def review_record(d, caption, s, facts):
     print(f"[review] {d['asin']}: record written (post {rec['id']})")
 
 
+def record_run_stats(seen, stats, day=None, tz=None):
+    """Keep this run's counters in the state, per day, so the daily report can say
+    why a run produced nothing without reading the run log (owner, Dec 12 2026)."""
+    book = seen.setdefault("leads", {})
+    zone = tz or timezone.utc
+    day = day or datetime.now(zone).date()
+    day = day.isoformat() if hasattr(day, "isoformat") else str(day)
+    per = book.setdefault("stats", {}).setdefault(day, {})
+    for key, val in (stats or {}).items():
+        per[key] = per.get(key, 0) + val
+    book["last_run"] = {"at": datetime.now(zone).isoformat(timespec="seconds"),
+                        "stats": dict(stats or {})}
+    book["stats"] = {d: book["stats"][d] for d in sorted(book["stats"])[-7:]}
+    return per
+
+
 def bump(ctx, key, n=1):
     """One counter per skip/outcome, printed as the end-of-run summary so a
     silent run explains itself in one line."""
@@ -2574,6 +2590,8 @@ def main():
             except Exception:
                 print(f"[{name}] ERROR (other platform unaffected):\n" + traceback.format_exc())
 
+    if not DRY_RUN:
+        record_run_stats(seen, ctx.get("stats"), today, tz)
     if not DRY_RUN:     # dry-run never rewrites seen.json
         save_seen(seen)
     try:   # collected candidates + counters (separate file; seen.json untouched)
