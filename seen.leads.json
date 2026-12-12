@@ -11153,7 +11153,8 @@
    "Deals3alMashy/18819": 1797068412.2635295,
    "Deals3alMashy/18820": 1797068660.994462,
    "Deals3alMashy/18821": 1797068660.994462,
-   "Mego_Reviews/34260": 1797068784.5742035
+   "Mego_Reviews/34260": 1797068784.5742035,
+   "Deals3alMashy/18822": 1797069133.1062822
   },
   "asins": {
    "B07MB9DHT8": {
@@ -13434,6 +13435,12 @@
    "B0HFPRMGMT": {
     "t": 1797068660.994462,
     "done": true
+   },
+   "B0CKF6LFH2": {
+    "t": 1797069133.1062822,
+    "done": false,
+    "next_check": 1797090733.1062822,
+    "blocked": 1
    }
   },
   "channels": {
@@ -13445,9 +13452,9 @@
    },
    "Deals3alMashy": {
     "first_seen": 1797066614.0144231,
-    "last_new": 1797068660.994462,
+    "last_new": 1797069133.1062822,
     "bootstrapped": true,
-    "last_added": 2
+    "last_added": 1
    },
    "EgyDiscounts": {
     "first_seen": 1797066614.0144231,
@@ -13463,12 +13470,15 @@
   },
   "stats": {
    "2026-12-12": {
-    "blocked_precheck": 6
+    "blocked_precheck": 6,
+    "blocked_pages": 1
    }
   },
   "last_run": {
-   "at": "2026-12-12T11:50:14+02:00",
-   "stats": {}
+   "at": "2026-12-12T11:53:00+02:00",
+   "stats": {
+    "blocked_pages": 1
+   }
   }
  }
 }
