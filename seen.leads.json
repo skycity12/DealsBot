@@ -6613,8 +6613,8 @@
    "t": 1796889870.7411869
   },
   "B0C4662B2M": {
-   "price": 18.59,
-   "t": 1796747534.0485349
+   "price": 15.06,
+   "t": 1797144155.1542442
   },
   "B0BDS76W8F": {
    "price": 6367.0,
@@ -10355,7 +10355,7 @@
   "مكفيتيز بسكويت دايجستيف لايت 240 جم|40": 1796746875.1413047,
   "خلاط بلينديو بلس من مولينكس، 450 واط، 1|1720": 1796747478.3001752,
   "مسحوق غسيل برسيل يونيفرسال جل 35 غسلة ،|280": 1796889870.7411869,
-  "دقيق وجبة كاملة|20": 1796747534.0485349,
+  "دقيق وجبة كاملة|20": 1797144155.1542442,
   "ماكينة تحضير اسبريسو 850 وات بضغط 20 بار|7080": 1796892132.193425,
   "الة حاسبة معدنية لسطح المكتب من ديلي بشاشة|710": 1796748100.3663802,
   "طقم كسرولة من تروفال من الألومنيوم بسعة 2|280": 1796748346.2648716,
@@ -11619,7 +11619,8 @@
    "AmazonEgyptOffers/23805": 1797139577.2831404,
    "AmazonEgyptOffers/23804": 1797139815.5147133,
    "AmazonEgyptOffers/23808": 1797143062.8924572,
-   "AmazonEgyptOffers/23809": 1797143172.0716968
+   "AmazonEgyptOffers/23809": 1797143172.0716968,
+   "Mego_Reviews/34312": 1797144133.9494987
   },
   "asins": {
    "B07MB9DHT8": {
@@ -14064,12 +14065,17 @@
     "source_post": "AmazonEgyptOffers/23809",
     "next_check": 1797145872.0716968,
     "blocked": 1
+   },
+   "B0C4662B2M": {
+    "t": 1797144133.9494987,
+    "done": true,
+    "source_post": "Mego_Reviews/34312"
    }
   },
   "channels": {
    "Mego_Reviews": {
     "first_seen": 1797066614.0144231,
-    "last_new": 1797138014.5954993,
+    "last_new": 1797144133.9494987,
     "bootstrapped": true,
     "last_added": 1
    },
@@ -14121,54 +14127,52 @@
     "skip_category_posts.AmazonEgyptOffers": 1
    },
    "2026-12-13": {
-    "lead_read.Mego_Reviews": 2000,
-    "lead_new.Mego_Reviews": 3,
+    "lead_read.Mego_Reviews": 2020,
+    "lead_new.Mego_Reviews": 4,
     "lead_read.Deals3alMashy": 2040,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 1896,
     "lead_new.EgyDiscounts": 9,
-    "lead_read.AmazonEgyptOffers": 2040,
+    "lead_read.AmazonEgyptOffers": 2060,
     "lead_new.AmazonEgyptOffers": 7,
-    "pages_fetched": 71,
+    "pages_fetched": 72,
     "lead_published.Deals3alMashy": 1,
-    "fb_skipped_cap": 6,
-    "lead_queued": 17,
+    "fb_skipped_cap": 7,
+    "lead_queued": 18,
     "blocked_pages": 43,
     "skip_category": 6,
     "skip_category.EgyDiscounts": 4,
     "lead_published.EgyDiscounts": 6,
     "skip_ambiguous": 4,
     "skip_category.Mego_Reviews": 2,
-    "skip_category_posts.Mego_Reviews": 1
+    "skip_category_posts.Mego_Reviews": 1,
+    "lead_published.Mego_Reviews": 1
    }
   },
   "last_run": {
-   "at": "2026-12-13T08:40:36+02:00",
+   "at": "2026-12-13T08:42:50+02:00",
    "stats": {
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0,
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 0,
-    "pages_fetched": 2
+    "lead_new.Mego_Reviews": 1,
+    "lead_queued": 1,
+    "pages_fetched": 1,
+    "lead_published.Mego_Reviews": 1,
+    "fb_skipped_cap": 1
    },
    "rotation": {
-    "at": "2026-12-13T08:40:36+02:00",
-    "channel": "legacy",
+    "at": "2026-12-13T08:42:50+02:00",
+    "channel": "Mego_Reviews",
     "inspected": [
      "AmazonEgyptOffers",
-     "Mego_Reviews",
-     "Deals3alMashy",
-     "EgyDiscounts"
+     "Mego_Reviews"
     ],
-    "source_posts": 0,
-    "product_attempts": 2,
-    "processed": 2,
-    "legacy_attempts": 2,
-    "published": 0,
+    "source_posts": 1,
+    "product_attempts": 1,
+    "processed": 1,
+    "legacy_attempts": 0,
+    "published": 1,
     "blocks": 0
    }
   },
@@ -15039,7 +15043,7 @@
     "gap": 3.5
    }
   ],
-  "rotation_index": 3,
+  "rotation_index": 1,
   "rotation_history": [
    {
     "at": "2026-12-13T07:18:50+02:00",
@@ -15629,6 +15633,20 @@
     "processed": 2,
     "legacy_attempts": 2,
     "published": 0,
+    "blocks": 0
+   },
+   {
+    "at": "2026-12-13T08:42:50+02:00",
+    "channel": "Mego_Reviews",
+    "inspected": [
+     "AmazonEgyptOffers",
+     "Mego_Reviews"
+    ],
+    "source_posts": 1,
+    "product_attempts": 1,
+    "processed": 1,
+    "legacy_attempts": 0,
+    "published": 1,
     "blocks": 0
    }
   ]
