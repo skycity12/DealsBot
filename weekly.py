@@ -159,6 +159,9 @@ def flush_scan_state(path, mem_cands, daily_date, daily_added, now_local, extra=
     with botstate.locked(path):
         st = botstate.load(path)
         merge_candidates(st["candidates"], mem_cands)
+        st["blocked"].update(extra.get("blocked", {}))
+        for asin in set(st["blocked"]) | set(extra.get("all_blocked", {})):
+            st["candidates"].pop(asin, None)
         prune_candidates(st["candidates"], now_local)
         if st["daily"].get("date") != daily_date:
             st["daily"] = {"date": daily_date, "count": 0, "fb_count": 0}

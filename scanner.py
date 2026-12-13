@@ -167,10 +167,7 @@ TG_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
 
 
 def blocked_error(e):
-    """A page that answered with a block or an overload: not a lost deal.
-
-    Owner, Dec 10 2026: wait and try again on a later run instead of dropping
-    the post."""
+    """A page that answered with a block or overload."""
     msg = str(e)
     return isinstance(e, PageBlocked) or any(x in msg for x in ("CAPTCHA", "HTTP 403", "HTTP 429", "HTTP 503"))
 
@@ -633,7 +630,7 @@ def _same_product_family(items):
     return n >= 3 and n >= BUNDLE_FAMILY_SHARE * len(titles)
 
 
-def build_bundle(key, s, seen=None, posted=None):
+def build_bundle(key, s, seen=None, posted=None, ctx=None):
     """Turn a source link that names several ASINs into bundle cards.
 
     Every member is checked on its own product page with the rules a single lead
@@ -649,6 +646,9 @@ def build_bundle(key, s, seen=None, posted=None):
     image) with key naming the bundle in BUNDLES or an ASIN for a single."""
     items, used = [], 0
     for a in [x for x in key.split("+") if x]:
+        if ctx is not None and permanently_blocked(a, ctx):
+            bump(ctx, "skip_permanent_block")
+            continue
         used += 1
         try:
             time.sleep(random.uniform(3, 6))
@@ -656,6 +656,10 @@ def build_bundle(key, s, seen=None, posted=None):
             html = fetch_page(f"{DOMAIN}/dp/{a}?th=1&psc=1")
         except Exception as e:
             print(f"[bundle] {a}: product page failed ({e})")
+            if ctx is not None and blocked_error(e):
+                book = (seen or {}).get("leads", {"asins": {}})
+                if record_blocked_lead(a, e, ctx, book):
+                    break
             continue
         shown = page_asin(html)
         if shown and shown != a:
@@ -853,20 +857,44 @@ def pick_lead_channels(s, seen, now=None):
     return active + standby[:n], swaps
 
 
-def defer_blocked_lead(asin, rec, s, ctx, book, now):
-    """Keep a blocked product queued without treating its response as evidence."""
-    cooldown = s.get("lead_blocked_cooldown_minutes", 45)
-    rec["done"] = False
-    rec["next_check"] = now + cooldown * 60
-    rec["blocked"] = rec.get("blocked", 0) + 1
+def permanently_blocked(asin, ctx):
+    blocked = ctx.get("blocked_products", {})
+    return any(a in blocked for a in asin.split("+"))
+
+
+def remember_product_block(asin, error, ctx):
+    """Retire one product permanently; never treat a block as product evidence."""
+    if not re.fullmatch(r"[A-Z0-9]{10}", asin):
+        return
+    registry = ctx.setdefault("blocked_products", {})
+    now = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    entry = registry.setdefault(asin, {"at": now, "reason": str(error)[:120]})
+    ctx.setdefault("new_blocked_products", {}).setdefault(asin, entry)
+    ctx.get("candidate_records", {}).pop(asin, None)
+    ctx.get("prod_cache", {}).pop(asin, None)
+    queue = ctx.get("seen", {}).get("leads", {}).get("asins", {})
+    for key in list(queue):
+        if asin in key.split("+"):
+            queue.pop(key)
+    path = ctx.get("blocked_state_file")
+    if path is not None and not DRY_RUN:
+        with botstate.locked(path):
+            st = botstate.load(path)
+            st["blocked"].setdefault(asin, entry)
+            st["candidates"].pop(asin, None)
+            botstate.save(path, st)
+
+
+def record_blocked_lead(asin, error, ctx, book):
+    remember_product_block(asin, error, ctx)
+    book["asins"].pop(asin, None)
     bump(ctx, "blocked_pages")
     blog = book.setdefault("block_log", [])
     blog.append({"asin": asin,
                  "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                  "gap": round(ctx.get("last_pace_wait") or 0, 1)})
     del blog[:-200]
-    print(f"[leads] {asin}: blocked/overloaded page -> deferred to a later "
-          f"run (cooldown {cooldown}m, block #{rec['blocked']})")
+    print(f"[leads] {asin}: permanently excluded after a blocked response")
     blocks_run = ctx.get("lead_blocks_run", 0) + 1
     ctx["lead_blocks_run"] = blocks_run
     if blocks_run >= 2:
@@ -897,6 +925,10 @@ def build_lead_cards(s, seen, ctx, prod_cache):
         return []
     book = seen.setdefault("leads", {"posts": {}, "asins": {}})
     ch_state = book.setdefault("channels", {})
+    for key in list(book["asins"]):
+        if permanently_blocked(key, ctx):
+            book["asins"].pop(key)
+            bump(ctx, "skip_permanent_block")
     now = time.time()
     chosen, retries, fresh, fetched_fresh, inspected = None, None, set(), 0, []
     if rotating:
@@ -1049,6 +1081,9 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                     print(f"[collection] {pid}: {len(found)} products -> one post each")
             book["posts"][pid] = now
             for a in found:
+                if permanently_blocked(a, ctx):
+                    bump(ctx, "skip_permanent_block")
+                    continue
                 if rotating:
                     fresh.add(a)
                 if text:
@@ -1122,9 +1157,11 @@ def build_lead_cards(s, seen, ctx, prod_cache):
         if "+" in asin:      # bundle: several ASINs named by one source link
             rec["done"] = True
             built, used = build_bundle(
-                asin, s, seen=seen, posted=(ctx.get("st0") or {}).get("posted") or {})
+                asin, s, seen=seen, posted=(ctx.get("st0") or {}).get("posted") or {}, ctx=ctx)
             fetched += max(used, 1)
             if not built:
+                if ctx.get("lead_blocks_run", 0) >= 2:
+                    break
                 rec["done"] = False
                 rec["tries"] = rec.get("tries", 0) + 1
                 if rec["tries"] >= 3:
@@ -1133,6 +1170,8 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                     print(f"[bundle] {asin}: no usable variant after {rec['tries']} checks -> given up")
                 continue
             cards.extend(built)      # one card per bundle; a big source splits into several
+            if ctx.get("lead_blocks_run", 0) >= 2:
+                break
             continue
         fetched += 1
         if rotating:
@@ -1147,12 +1186,7 @@ def build_lead_cards(s, seen, ctx, prod_cache):
         except Exception as e:
             print(f"[leads] {asin}: product page failed ({e})")
             if blocked_error(e):
-                # A blocked or overloaded page is not a lost deal (owner, Dec 10
-                # 2026): leave it queued and try again on a later run, with a
-                # cooldown so one run does not hammer Amazon.
-                # a blocked page is retried soon (owner, Dec 12 2026); the long
-                # cooldown stays for "page unavailable", which is a product fact
-                if defer_blocked_lead(asin, rec, s, ctx, book, now):
+                if record_blocked_lead(asin, e, ctx, book):
                     break
                 time.sleep(random.uniform(4, 8))
                 continue
@@ -1190,7 +1224,7 @@ def build_lead_cards(s, seen, ctx, prod_cache):
             except Exception as e:
                 print(f"[leads] {asin}: search fallback failed ({e})")
                 if blocked_error(e):
-                    if defer_blocked_lead(asin, rec, s, ctx, book, now):
+                    if record_blocked_lead(asin, e, ctx, book):
                         break
                     continue
         if not card:
@@ -2054,6 +2088,9 @@ def publish_telegram(deals, ctx):
     posted_bundle_items = set()   # ASINs inside a bundle that already went out in this run
     bundle_members = bundle_members_in(deals)   # ...or that a queued bundle carries
     for d in deals:
+        if permanently_blocked(d["asin"], ctx):
+            bump(ctx, "skip_permanent_block")
+            continue
         if d["asin"] in posted_bundle_items:
             print(f"[skip] {d['asin']}: already inside the bundle posted a moment ago")
             continue
@@ -2109,6 +2146,11 @@ def publish_telegram(deals, ctx):
             try:
                 res = precheck.check(d, caption, s,
                                      html=(ctx.get("prod_cache") or {}).get(d["asin"]))
+            except PageBlocked as e:
+                remember_product_block(d["asin"], e, ctx)
+                bump(ctx, "blocked_pages")
+                res = {"ok": False, "problems": [f"التشيك نفسه وقع ({str(e)[:120]})"],
+                       "facts": None, "diffs": []}
             except Exception as e:
                 res = {"ok": False, "problems": [f"التشيك نفسه وقع ({str(e)[:120]})"],
                        "facts": None, "diffs": []}
@@ -2239,6 +2281,9 @@ def publish_facebook(deals, ctx):
 
     disclosure = disclosure_text(s)
     for d in deals:
+        if permanently_blocked(d["asin"], ctx):
+            bump(ctx, "skip_permanent_block")
+            continue
         now_l = datetime.now(tz)
         posted_fb = dict(ctx["st0"].get("posted", {}).get("facebook", {}) or {})
         posted_fb.update(ctx.get("posted_new", {}).get("facebook", {}) or {})
@@ -2402,10 +2447,19 @@ def main():
     checks = 0
     seen = load_seen()
     st0 = botstate.load(state_file)
-    cands = {a: dict(c) for a, c in st0["candidates"].items()}   # no prices inside
+    # Each workflow owns its state file. Read the other file's exclusions but
+    # never write the other workflow's state (avoids competing Git writes).
+    blocked_products = dict(st0["blocked"])
+    for peer in (BASE / botstate.PROD_FILE, BASE / "bot_state.leads.json"):
+        if peer.resolve() != state_file.resolve() and peer.exists():
+            for asin, entry in botstate.load(peer)["blocked"].items():
+                blocked_products.setdefault(asin, entry)
+    cands = {a: dict(c) for a, c in st0["candidates"].items() if a not in blocked_products}
     today = datetime.now(tz).date().isoformat()
     ctx = {
         "s": s, "tz": tz, "seen": seen, "st0": st0, "today": today,
+        "blocked_products": blocked_products, "blocked_state_file": state_file,
+        "candidate_records": cands,
         "fb_creds": fb_creds, "fb_dry": fb_dry,
         "base_tg": weekly.daily_count(st0, today),
         "base_fb": weekly.daily_count(st0, today, "facebook"),
@@ -2494,6 +2548,9 @@ def main():
                     print(f"[promo] {pa}: {pr['kind']} effective={pr['effective']:g}% "
                           f"| text={pr['text']!r} | mode={s['promo_deals']}")
             for asin, title, price, list_price, image in cards:
+                if permanently_blocked(asin, ctx):
+                    bump(ctx, "skip_permanent_block")
+                    continue
                 scanned += 1
                 promo = promo_map.get(asin) if s["promo_deals"] == "on" else None
                 if promo and promo["effective"] < s["promo_min_effective_discount"]:
@@ -2623,6 +2680,7 @@ def main():
                                 )
                                 cands[asin]["verified_at"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
                         except PageBlocked as e:
+                            remember_product_block(asin, e, ctx)
                             stop_checks = True
                             bump(ctx, "blocked_pages")
                             print(f"[stop] {asin}: product page blocked ({e}) - "
@@ -2688,6 +2746,14 @@ def main():
                 })
             time.sleep(random.uniform(4, 9))
 
+    eligible = []
+    for d in pending:
+        if permanently_blocked(d["asin"], ctx):
+            bump(ctx, "skip_permanent_block")
+        else:
+            eligible.append(d)
+    pending = eligible
+
     # ---- split (no overlap), then one publisher per platform: a failure in one
     # never stops the other, and a failed deal is never moved to the other platform
     if mirror:
@@ -2746,7 +2812,8 @@ def main():
         weekly.flush_scan_state(
             state_file, cands, today, ctx["tg_added"], datetime.now(tz),
             extra={"posted": ctx["posted_new"], "fb_added": ctx["fb_added"],
-                   "facebook_meta": ctx["fb_meta"]},
+                   "facebook_meta": ctx["fb_meta"], "blocked": ctx.get("new_blocked_products", {}),
+                   "all_blocked": ctx["blocked_products"]},
         )
         client = weekly.make_client(weekly_live, TOKEN, print)
         status = "skipped (leads-only run)" if leads_only else weekly.run_weekly(

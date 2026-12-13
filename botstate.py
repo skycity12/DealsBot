@@ -27,6 +27,7 @@ def state_path(base_dir, live):
 def empty_state():
     st = {
         "version": 1,
+        "blocked": {},        # permanent ASIN -> first recorded time and reason
         "candidates": {},   # asin -> name/category/days/... (never prices)
         "daily": {"date": None, "count": 0, "fb_count": 0},
         "posted": {"telegram": {}, "facebook": {}},   # asin -> ISO time (dry-run too)

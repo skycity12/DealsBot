@@ -87,3 +87,21 @@ def test_one_block_does_not_stop_and_three_attempts_is_the_limit(monkeypatch):
     assert [int(card[0][1:]) for card in cards] == [3,2]
     assert fetch.call_count == 3
     assert ctx['stats']['blocked_pages'] == 1
+
+
+def test_blocked_product_persists_and_never_reenters_queue(monkeypatch, tmp_path):
+    opened, fetch, cfg, state, ctx = setup(monkeypatch, {'A': [1]}, blocked=True)
+    p = tmp_path / 'bot_state.leads.json'
+    monkeypatch.setattr(scanner, 'DRY_RUN', False)
+    ctx.update(blocked_state_file=p, seen=state, candidate_records={'B000000001': {}})
+    assert not scanner.build_lead_cards(cfg, state, ctx, {})
+    assert fetch.call_count == 1
+    assert 'B000000001' not in state['leads']['asins']
+    assert 'B000000001' not in ctx['candidate_records']
+    saved = scanner.botstate.load(p)['blocked']
+    assert saved['B000000001']['reason'] == 'CAPTCHA'
+    state['leads']['posts'].clear()  # even a fresh source post cannot requeue it
+    ctx_next = {'leads_only': True, 'blocked_products': saved}
+    assert not scanner.build_lead_cards(cfg, state, ctx_next, {})
+    assert fetch.call_count == 1
+    assert ctx_next['stats']['skip_permanent_block'] == 1
