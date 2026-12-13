@@ -125,58 +125,34 @@ SESSION.headers.update(
 )
 
 
-_BLOCK_RETRIED = set()
-
-
-def _reset_session():
-    """New cookie jar, same headers: a block sticks to the session it hit."""
-    global SESSION
-    SESSION = requests.Session()
-    SESSION.headers.update(
-        {
-            **HEADERS,
-            "Accept-Encoding": "gzip, deflate",
-            "Upgrade-Insecure-Requests": "1",
-            "Sec-Fetch-Dest": "document",
-            "Sec-Fetch-Mode": "navigate",
-            "Sec-Fetch-Site": "none",
-            "Sec-Fetch-User": "?1",
-            "Cache-Control": "max-age=0",
-        }
-    )
-
-
 def fetch_page(url, retries=4):
     """GET with retries: Amazon often answers 503/429 to bursts of requests."""
     last = None
+    retry_after_503 = False
     for attempt in range(retries):
         try:
             r = SESSION.get(url, timeout=30)
         except requests.RequestException as e:
             last = f"network error: {e}"
+            if retry_after_503:
+                break
         else:
             if r.status_code == 200:
-                # broad robot-check detection: amazon.eg has several block-page
-                # variants, all served with HTTP 200 (the old two-string test
-                # let most of them through and the parser then saw garbage)
                 if amazon_verify.looks_blocked(r.text):
-                    # A block usually sticks to the cookies it was issued to, not
-                    # to the IP: one retry on a fresh cookie jar after a pause
-                    # recovers a good share of them and costs nothing (owner,
-                    # Dec 11 2026: no paid proxies).
-                    if attempt == 0 and url not in _BLOCK_RETRIED:
-                        _BLOCK_RETRIED.add(url)
-                        _reset_session()
-                        wait = random.uniform(30, 50)
-                        print(f"   block: fresh session, one retry in {wait:.0f}s")
-                        time.sleep(wait)
-                        continue
-                    raise RuntimeError("CAPTCHA (blocked)")   # never retry twice
-                else:
-                    return r.text
+                    raise PageBlocked("CAPTCHA (blocked)")
+                return r.text
             else:
                 last = f"HTTP {r.status_code}"
-                if r.status_code not in (429, 500, 502, 503, 504):
+                if r.status_code in (403, 429):
+                    raise PageBlocked(last)
+                if r.status_code == 503:
+                    if (r.headers.get("Retry-After") or amazon_verify.looks_blocked(r.text)
+                            or retry_after_503):
+                        raise PageBlocked(last)
+                    retry_after_503 = True  # one retry for an unmarked 503, never a third
+                    if attempt == retries - 1:
+                        raise PageBlocked(last)
+                elif retry_after_503 or r.status_code not in (500, 502, 504):
                     break  # not worth retrying (404 etc.)
         if attempt < retries - 1:
             wait = (2 ** attempt) * 8 + random.uniform(2, 8)  # ~10s, ~22s, ~40s
@@ -196,7 +172,7 @@ def blocked_error(e):
     Owner, Dec 10 2026: wait and try again on a later run instead of dropping
     the post."""
     msg = str(e)
-    return "CAPTCHA" in msg or "HTTP 503" in msg or "HTTP 429" in msg
+    return isinstance(e, PageBlocked) or any(x in msg for x in ("CAPTCHA", "HTTP 403", "HTTP 429", "HTTP 503"))
 
 
 def channel_recent_asins(handle, days, pages=2):
@@ -877,6 +853,34 @@ def pick_lead_channels(s, seen, now=None):
     return active + standby[:n], swaps
 
 
+def defer_blocked_lead(asin, rec, s, ctx, book, now):
+    """Keep a blocked product queued without treating its response as evidence."""
+    cooldown = s.get("lead_blocked_cooldown_minutes", 45)
+    rec["done"] = False
+    rec["next_check"] = now + cooldown * 60
+    rec["blocked"] = rec.get("blocked", 0) + 1
+    bump(ctx, "blocked_pages")
+    blog = book.setdefault("block_log", [])
+    blog.append({"asin": asin,
+                 "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                 "gap": round(ctx.get("last_pace_wait") or 0, 1)})
+    del blog[:-200]
+    print(f"[leads] {asin}: blocked/overloaded page -> deferred to a later "
+          f"run (cooldown {cooldown}m, block #{rec['blocked']})")
+    blocks_run = ctx.get("lead_blocks_run", 0) + 1
+    ctx["lead_blocks_run"] = blocks_run
+    if blocks_run >= 2:
+        print("[leads] two blocked pages in this run -> stop opening pages this run")
+    return blocks_run >= 2
+
+
+def product_page_for_run(asin, prod_cache):
+    """Reuse current-run product HTML, including for the final caption check."""
+    if asin not in prod_cache:
+        prod_cache[asin] = fetch_page(f"{DOMAIN}/dp/{asin}")
+    return prod_cache[asin]
+
+
 def build_lead_cards(s, seen, ctx, prod_cache):
     """Resolve new posts of the lead channels to ASINs, fetch each product page once
     (reused by the seller check) and return cards for the normal pipeline."""
@@ -1139,7 +1143,7 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                 print(f"[leads] legacy {asin}: checking unassigned queue item")
         try:
             page_pace(ctx)
-            html = fetch_page(f"{DOMAIN}/dp/{asin}")
+            html = product_page_for_run(asin, prod_cache)
         except Exception as e:
             print(f"[leads] {asin}: product page failed ({e})")
             if blocked_error(e):
@@ -1148,25 +1152,7 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                 # cooldown so one run does not hammer Amazon.
                 # a blocked page is retried soon (owner, Dec 12 2026); the long
                 # cooldown stays for "page unavailable", which is a product fact
-                cooldown = s.get("lead_blocked_cooldown_minutes", 45)
-                rec["done"] = False
-                rec["next_check"] = now + cooldown * 60
-                rec["blocked"] = rec.get("blocked", 0) + 1
-                bump(ctx, "blocked_pages")
-                blog = book.setdefault("block_log", [])
-                blog.append({"asin": asin,
-                             "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-                             "gap": round(ctx.get("last_pace_wait") or 0, 1)})
-                del blog[:-200]
-                print(f"[leads] {asin}: blocked/overloaded page -> deferred to a later "
-                      f"run (cooldown {cooldown}m, block #{rec['blocked']})")
-                blocks_run = ctx.get("lead_blocks_run", 0) + 1
-                ctx["lead_blocks_run"] = blocks_run
-                if blocks_run >= 2:
-                    # One blocked page is enough (owner, Dec 12 2026): Amazon is
-                    # refusing this IP right now, so every further request makes the
-                    # next run worse. The queue keeps the rest for the next run.
-                    print("[leads] two blocked pages in this run -> stop opening pages this run")
+                if defer_blocked_lead(asin, rec, s, ctx, book, now):
                     break
                 time.sleep(random.uniform(4, 8))
                 continue
@@ -1203,6 +1189,10 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                         break
             except Exception as e:
                 print(f"[leads] {asin}: search fallback failed ({e})")
+                if blocked_error(e):
+                    if defer_blocked_lead(asin, rec, s, ctx, book, now):
+                        break
+                    continue
         if not card:
             # An unreadable price is often temporary (Amazon served a variant of the
             # page without the buybox): keep the ASIN queued and try again on the
@@ -2462,7 +2452,7 @@ def main():
             except Exception as e:
                 print(f"[x] {url}: {e}")
                 failures += 1
-                if "CAPTCHA" in str(e):    # a block page counts like an empty page
+                if blocked_error(e):    # a block page counts like an empty page
                     empty_run += 1
                     if empty_run >= s["max_consecutive_empty_pages"]:
                         print(f"[stop] {empty_run} blocked pages in a row -> stopping this run")
@@ -2617,7 +2607,7 @@ def main():
                         checks += 1
                         try:
                             time.sleep(random.uniform(3, 6))
-                            prod_html = prod_cache.pop(asin, None) or fetch_page(f"{DOMAIN}/dp/{asin}")
+                            prod_html = product_page_for_run(asin, prod_cache)
                             seller_cache[asin] = fulfillment_info(prod_html)
                             live_cache[asin] = page_price(prod_html)
                             full = page_title(prod_html)
