@@ -11912,12 +11912,6 @@
     "next_check": 1796910945.1635559,
     "blocked": 1
    },
-   "B008XJBNO2+B0BQHD1CYG": {
-    "t": 1796879058.149544,
-    "done": true,
-    "requeue": 2,
-    "tries": 0
-   },
    "B07DFB3NTN": {
     "t": 1796882234.3672576,
     "done": true,
@@ -13499,8 +13493,8 @@
    "B0BPC4XHNR": {
     "t": 1797072013.9534328,
     "done": false,
-    "next_check": 1797129372.5993488,
-    "blocked": 4,
+    "next_check": 1797141193.9406648,
+    "blocked": 5,
     "released_from_6h": true,
     "tries": 2
    },
@@ -13526,8 +13520,8 @@
    "B0DXVMMMC9": {
     "t": 1797075134.34012,
     "done": false,
-    "next_check": 1797120317.0459595,
-    "blocked": 16,
+    "next_check": 1797141193.9406648,
+    "blocked": 17,
     "released_from_6h": true,
     "tries": 5
    },
@@ -14102,19 +14096,19 @@
     "skip_category_posts.AmazonEgyptOffers": 1
    },
    "2026-12-13": {
-    "lead_read.Mego_Reviews": 1240,
+    "lead_read.Mego_Reviews": 1260,
     "lead_new.Mego_Reviews": 3,
-    "lead_read.Deals3alMashy": 1240,
+    "lead_read.Deals3alMashy": 1260,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 1176,
+    "lead_read.EgyDiscounts": 1194,
     "lead_new.EgyDiscounts": 9,
-    "lead_read.AmazonEgyptOffers": 1240,
+    "lead_read.AmazonEgyptOffers": 1260,
     "lead_new.AmazonEgyptOffers": 0,
-    "pages_fetched": 27,
+    "pages_fetched": 29,
     "lead_published.Deals3alMashy": 1,
     "fb_skipped_cap": 4,
     "lead_queued": 11,
-    "blocked_pages": 21,
+    "blocked_pages": 23,
     "skip_category": 6,
     "skip_category.EgyDiscounts": 4,
     "lead_published.EgyDiscounts": 3,
@@ -14124,7 +14118,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-13T07:06:13+02:00",
+   "at": "2026-12-13T07:09:50+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -14893,6 +14887,16 @@
     "asin": "B0DBJ7DLM5",
     "at": "2026-12-13T05:06:12+00:00",
     "gap": 14.9
+   },
+   {
+    "asin": "B0BPC4XHNR",
+    "at": "2026-12-13T05:08:57+00:00",
+    "gap": 6.6
+   },
+   {
+    "asin": "B0DXVMMMC9",
+    "at": "2026-12-13T05:09:49+00:00",
+    "gap": 13.8
    }
   ]
  }
