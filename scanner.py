@@ -880,7 +880,12 @@ def pick_lead_channels(s, seen, now=None):
 def build_lead_cards(s, seen, ctx, prod_cache):
     """Resolve new posts of the lead channels to ASINs, fetch each product page once
     (reused by the seller check) and return cards for the normal pipeline."""
-    chans, swaps = pick_lead_channels(s, seen)
+    rotating = ctx.get("leads_only") and s.get("lead_rotation", False)
+    if rotating:
+        chans = list(dict.fromkeys(c for c in map(_norm_chan, s.get("lead_channels", [])) if c))
+        swaps = []
+    else:
+        chans, swaps = pick_lead_channels(s, seen)
     if not chans:
         return []
     if leads is None:
@@ -889,6 +894,12 @@ def build_lead_cards(s, seen, ctx, prod_cache):
     book = seen.setdefault("leads", {"posts": {}, "asins": {}})
     ch_state = book.setdefault("channels", {})
     now = time.time()
+    chosen, retries, fresh, fetched_fresh, inspected = None, None, set(), 0, []
+    if rotating:
+        start = book.get("rotation_index", 0) % len(chans)
+        chans = chans[start:] + chans[:start]
+        ctx["lead_rotation"] = {"channel": None, "inspected": inspected, "source_posts": 0,
+                                "product_attempts": 0, "processed": 0}
     if swaps:
         slog = book.setdefault("standby_log", [])
         for sw in swaps:
@@ -896,11 +907,20 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                   f"-> in: {sw['in']}")
             slog.append(dict(sw, t=now))
         del slog[:-50]
-    for ch in chans:
+    for offset, ch in enumerate(chans):
         # accept "AzDealsEG", "@AzDealsEG" or "https://t.me/AzDealsEG"
         ch = _norm_chan(ch)
         if not ch:
             continue
+        if rotating:
+            inspected.append(ch)
+            book["rotation_index"] = (start + offset + 1) % len(chans)
+            if retries is None and any(
+                (r.get("source_post") or "").startswith(ch + "/") and not r.get("done")
+                and (r.get("next_check") or 0) <= now and r["t"] > now - 3 * 86400
+                for r in book["asins"].values()
+            ):
+                retries = (ch, book["rotation_index"])
         before_asins = set(book["asins"])
         rec_ch = ch_state.setdefault(ch, {"first_seen": now, "last_new": now,
                                           "bootstrapped": False})
@@ -938,6 +958,12 @@ def build_lead_cards(s, seen, ctx, prod_cache):
         print(f"[leads] {ch}: {len(posts)} posts read, {len(new)} new")
         bump(ctx, f"lead_read.{ch}", len(posts))
         bump(ctx, f"lead_new.{ch}", len(new))
+        if rotating:
+            if not new:
+                continue
+            chosen = ch
+            new = list(reversed(new[-3:]))
+            ctx["lead_rotation"]["source_posts"] = len(new)
         for pid, urls, text, lines in new:
             found = []
             rejected = set()
@@ -1019,12 +1045,16 @@ def build_lead_cards(s, seen, ctx, prod_cache):
                     print(f"[collection] {pid}: {len(found)} products -> one post each")
             book["posts"][pid] = now
             for a in found:
+                if rotating:
+                    fresh.add(a)
                 if text:
                     # the post's own words, parsed: an offer written in the channel
                     # text is evidence of what the deal is (owner, Dec 10 2026)
                     LEAD_SOURCE_TEXT[a] = offers.source_offer(text) or text
                     LEAD_SOURCE_RAW[a] = text
                 rec = book["asins"].get(a)
+                if rotating and rec is not None:
+                    rec["source_post"] = pid
                 if rec is not None and pid in post_info:
                     rec["az_price"], rec["az_amazon"] = post_info[pid]
                 if rec is None:
@@ -1046,11 +1076,29 @@ def build_lead_cards(s, seen, ctx, prod_cache):
             rec = ch_state.setdefault(ch, {})
             rec["last_new"] = now
             rec["last_added"] = len(added)
+        if rotating:
+            break
+    if rotating and chosen is None and retries is not None:
+        chosen, book["rotation_index"] = retries
+    if rotating and chosen is None and any(not r.get("source_post") and not r.get("done")
+            and (r.get("next_check") or 0) <= now and r["t"] > now - 3 * 86400
+            for r in book["asins"].values()):
+        chosen = "legacy"
+    if rotating:
+        ctx["lead_rotation"]["channel"] = chosen
+        ctx["lead_rotation"]["legacy_attempts"] = 0
     cut = now - 3 * 86400
     book["posts"] = {k: v for k, v in book["posts"].items() if v > cut}
     book["asins"] = {k: v for k, v in book["asins"].items() if v["t"] > cut}
     cards, fetched = [], 0
-    for asin, rec in list(book["asins"].items()):
+    queue = list(book["asins"].items())
+    if rotating:
+        queue = [(a, r) for a, r in queue if chosen and "+" not in a
+                 and (not r.get("source_post") or r["source_post"].startswith(chosen + "/"))]
+        queue.sort(key=lambda item: (item[0] not in fresh, not item[1].get("source_post")))
+    for asin, rec in queue:
+        if rotating and asin not in fresh and ctx["lead_rotation"]["source_posts"] + fetched - fetched_fresh >= 3:
+            break
         # done only means "a card was built once". The main loop can still drop it
         # (per-run cap, duplicate, daily cap), so an item that never reached the
         # channel is re-queued a couple of times instead of being lost for good.
@@ -1083,6 +1131,12 @@ def build_lead_cards(s, seen, ctx, prod_cache):
             cards.extend(built)      # one card per bundle; a big source splits into several
             continue
         fetched += 1
+        if rotating:
+            fetched_fresh += int(asin in fresh)
+            ctx["lead_rotation"]["product_attempts"] = fetched
+            if not rec.get("source_post"):
+                ctx["lead_rotation"]["legacy_attempts"] += 1
+                print(f"[leads] legacy {asin}: checking unassigned queue item")
         try:
             page_pace(ctx)
             html = fetch_page(f"{DOMAIN}/dp/{asin}")
@@ -1188,6 +1242,8 @@ def build_lead_cards(s, seen, ctx, prod_cache):
         cards.append(card)
         _note_offer(asin, html, card[2], s)
         print(f"[leads] {asin}: {card[2]:g} (list {card[3]}) | {card[1][:60]}")
+    if rotating:
+        ctx["lead_rotation"]["processed"] = ctx["lead_rotation"]["source_posts"] + fetched - fetched_fresh
     return cards
 
 
@@ -2685,6 +2741,15 @@ def main():
 
     if not DRY_RUN:
         record_run_stats(seen, ctx.get("stats"), today, tz)
+        if "lead_rotation" in ctx:
+            book = seen["leads"]
+            entry = {"at": book["last_run"]["at"], **ctx["lead_rotation"],
+                     "published": ctx["tg_added"], "blocks": ctx.get("stats", {}).get("blocked_pages", 0)}
+            book["last_run"]["rotation"] = entry
+            history = book.setdefault("rotation_history", [])
+            history.append(entry)
+            del history[:-120]
+            print("[rotation] " + json.dumps(entry, ensure_ascii=False))
     if not DRY_RUN:     # dry-run never rewrites seen.json
         save_seen(seen)
     try:   # collected candidates + counters (separate file; seen.json untouched)
