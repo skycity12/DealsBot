@@ -15,7 +15,7 @@ jobs:
           ref: main
       - name: Apply patch and remove this deployment workflow
         run: |
-          base64 -d | gzip -d > /tmp/blocked.patch <<'PATCH'
+          base64 -d <<'PATCH' | gzip -d > /tmp/blocked.patch
           H4sIAFCdHmsC/80723LbSHbv/IoeuhICK5DiTbREh7urWXt2XDNjT9me2tqwWKgW0KQQgQCCBiXRWj3sJpWk8iOpymvykj+x/ybn
           nO4GGiB1sXYmFXlGwqUvp8/9hjBaLlm3u4oKxg/P0kIWvBC9bMvO7LtWlITimoWj48E4HPR6g0Asw6MxG/T7k/G41e1267NbBwcH
           jRV++1vWHT73JuwAfj9ncBuKJaPXfsaLc+eMS+GHUe6xOLoU7rRFA8Q6K7Y+DXPwGf7Igs3YjbrGn/alyGWUJu0pG3itg/LxWZwG
