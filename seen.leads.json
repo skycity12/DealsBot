@@ -13866,16 +13866,16 @@
     "skip_permanent_block": 7
    },
    "2026-12-14": {
-    "lead_read.EgyDiscounts": 918,
+    "lead_read.EgyDiscounts": 935,
     "lead_new.EgyDiscounts": 2,
     "skip_ambiguous": 12,
     "lead_queued": 10,
     "pages_fetched": 10,
-    "lead_read.AmazonEgyptOffers": 1080,
+    "lead_read.AmazonEgyptOffers": 1100,
     "lead_new.AmazonEgyptOffers": 0,
-    "lead_read.Mego_Reviews": 1080,
+    "lead_read.Mego_Reviews": 1100,
     "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 1080,
+    "lead_read.Deals3alMashy": 1100,
     "lead_new.Deals3alMashy": 9,
     "lead_published.Deals3alMashy": 8,
     "fb_skipped_cap": 9,
@@ -13886,7 +13886,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-14T01:50:29+02:00",
+   "at": "2026-12-14T01:52:27+02:00",
    "stats": {
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
@@ -13898,7 +13898,7 @@
     "lead_new.Deals3alMashy": 0
    },
    "rotation": {
-    "at": "2026-12-14T01:50:29+02:00",
+    "at": "2026-12-14T01:52:27+02:00",
     "channel": null,
     "inspected": [
      "EgyDiscounts",
@@ -14918,22 +14918,6 @@
   ],
   "rotation_index": 2,
   "rotation_history": [
-   {
-    "at": "2026-12-13T20:08:18+02:00",
-    "channel": null,
-    "inspected": [
-     "Deals3alMashy",
-     "EgyDiscounts",
-     "AmazonEgyptOffers",
-     "Mego_Reviews"
-    ],
-    "source_posts": 0,
-    "product_attempts": 0,
-    "processed": 0,
-    "legacy_attempts": 0,
-    "published": 0,
-    "blocks": 0
-   },
    {
     "at": "2026-12-13T20:10:21+02:00",
     "channel": null,
@@ -16765,6 +16749,22 @@
    },
    {
     "at": "2026-12-14T01:50:29+02:00",
+    "channel": null,
+    "inspected": [
+     "EgyDiscounts",
+     "AmazonEgyptOffers",
+     "Mego_Reviews",
+     "Deals3alMashy"
+    ],
+    "source_posts": 0,
+    "product_attempts": 0,
+    "processed": 0,
+    "legacy_attempts": 0,
+    "published": 0,
+    "blocks": 0
+   },
+   {
+    "at": "2026-12-14T01:52:27+02:00",
     "channel": null,
     "inspected": [
      "EgyDiscounts",
