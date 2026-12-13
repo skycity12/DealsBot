@@ -8779,6 +8779,10 @@
   "B0B34QF2S2": {
    "price": 34.99,
    "t": 1797200091.298645
+  },
+  "B0GQ5KBHY9": {
+   "price": 315.0,
+   "t": 1797200210.969893
   }
  },
  "fps": {
@@ -11135,7 +11139,8 @@
   "جوي مقعد سيارة اف اكس من ايفري ستيج|15880": 1797195404.7137768,
   "مفك براغي كهربائي لاسلكي 4 فولت من انجكو،|500": 1797195665.2705247,
   "avon clearskin blemish lekesi g r n m|100": 1797198644.9535186,
-  "ارز ابيض مصري من الساعة 1 كجم|30": 1797200091.298645
+  "ارز ابيض مصري من الساعة 1 كجم|30": 1797200091.298645,
+  "صواني تقديم خشبية، طقم مكون من 3 قطع،|320": 1797200210.969893
  },
  "leads": {
   "posts": {
@@ -11764,7 +11769,8 @@
    "Deals3alMashy/18951": 1797199462.707867,
    "Deals3alMashy/18952": 1797199583.8231468,
    "Deals3alMashy/18953": 1797199824.762603,
-   "Deals3alMashy/18954": 1797200064.075986
+   "Deals3alMashy/18954": 1797200064.075986,
+   "Deals3alMashy/18955": 1797200182.9415286
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -13828,6 +13834,11 @@
     "t": 1797200064.075986,
     "done": true,
     "source_post": "Deals3alMashy/18954"
+   },
+   "B0GQ5KBHY9": {
+    "t": 1797200182.9415286,
+    "done": true,
+    "source_post": "Deals3alMashy/18955"
    }
   },
   "channels": {
@@ -13839,7 +13850,7 @@
    },
    "Deals3alMashy": {
     "first_seen": 1797066614.0144231,
-    "last_new": 1797200064.075986,
+    "last_new": 1797200182.9415286,
     "bootstrapped": true,
     "last_added": 1
    },
@@ -13916,24 +13927,24 @@
     "skip_permanent_block": 7
    },
    "2026-12-14": {
-    "lead_read.EgyDiscounts": 119,
+    "lead_read.EgyDiscounts": 136,
     "lead_new.EgyDiscounts": 1,
     "skip_ambiguous": 5,
-    "lead_queued": 4,
-    "pages_fetched": 4,
-    "lead_read.AmazonEgyptOffers": 140,
+    "lead_queued": 5,
+    "pages_fetched": 5,
+    "lead_read.AmazonEgyptOffers": 160,
     "lead_new.AmazonEgyptOffers": 0,
-    "lead_read.Mego_Reviews": 140,
+    "lead_read.Mego_Reviews": 160,
     "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 140,
-    "lead_new.Deals3alMashy": 4,
-    "lead_published.Deals3alMashy": 3,
-    "fb_skipped_cap": 3,
+    "lead_read.Deals3alMashy": 160,
+    "lead_new.Deals3alMashy": 5,
+    "lead_published.Deals3alMashy": 4,
+    "fb_skipped_cap": 4,
     "skip_permanent_block": 1
    }
   },
   "last_run": {
-   "at": "2026-12-14T00:15:06+02:00",
+   "at": "2026-12-14T00:17:05+02:00",
    "stats": {
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
@@ -13943,14 +13954,13 @@
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "skip_ambiguous": 2,
     "lead_queued": 1,
     "pages_fetched": 1,
     "lead_published.Deals3alMashy": 1,
     "fb_skipped_cap": 1
    },
    "rotation": {
-    "at": "2026-12-14T00:15:06+02:00",
+    "at": "2026-12-14T00:17:05+02:00",
     "channel": "Deals3alMashy",
     "inspected": [
      "EgyDiscounts",
@@ -14970,22 +14980,6 @@
   ],
   "rotation_index": 2,
   "rotation_history": [
-   {
-    "at": "2026-12-13T18:32:25+02:00",
-    "channel": "Mego_Reviews",
-    "inspected": [
-     "Deals3alMashy",
-     "EgyDiscounts",
-     "AmazonEgyptOffers",
-     "Mego_Reviews"
-    ],
-    "source_posts": 1,
-    "product_attempts": 1,
-    "processed": 1,
-    "legacy_attempts": 0,
-    "published": 0,
-    "blocks": 1
-   },
    {
     "at": "2026-12-13T18:34:18+02:00",
     "channel": null,
@@ -16793,6 +16787,22 @@
    },
    {
     "at": "2026-12-14T00:15:06+02:00",
+    "channel": "Deals3alMashy",
+    "inspected": [
+     "EgyDiscounts",
+     "AmazonEgyptOffers",
+     "Mego_Reviews",
+     "Deals3alMashy"
+    ],
+    "source_posts": 1,
+    "product_attempts": 1,
+    "processed": 1,
+    "legacy_attempts": 0,
+    "published": 1,
+    "blocks": 0
+   },
+   {
+    "at": "2026-12-14T00:17:05+02:00",
     "channel": "Deals3alMashy",
     "inspected": [
      "EgyDiscounts",
