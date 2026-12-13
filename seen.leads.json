@@ -11163,7 +11163,6 @@
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34188": 1796943325.1991427,
    "Discontly/39464": 1796943676.455294,
    "Discontly/39465": 1796943855.4399624,
    "Discontly/39466": 1796944154.0165045,
@@ -13967,16 +13966,16 @@
     "skip_permanent_block": 7
    },
    "2026-12-14": {
-    "lead_read.EgyDiscounts": 442,
+    "lead_read.EgyDiscounts": 459,
     "lead_new.EgyDiscounts": 2,
     "skip_ambiguous": 12,
     "lead_queued": 10,
     "pages_fetched": 10,
-    "lead_read.AmazonEgyptOffers": 520,
+    "lead_read.AmazonEgyptOffers": 540,
     "lead_new.AmazonEgyptOffers": 0,
-    "lead_read.Mego_Reviews": 520,
+    "lead_read.Mego_Reviews": 540,
     "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 520,
+    "lead_read.Deals3alMashy": 540,
     "lead_new.Deals3alMashy": 9,
     "lead_published.Deals3alMashy": 8,
     "fb_skipped_cap": 9,
@@ -13987,7 +13986,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-14T00:54:27+02:00",
+   "at": "2026-12-14T00:56:25+02:00",
    "stats": {
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
@@ -13999,7 +13998,7 @@
     "lead_new.Deals3alMashy": 0
    },
    "rotation": {
-    "at": "2026-12-14T00:54:27+02:00",
+    "at": "2026-12-14T00:56:25+02:00",
     "channel": null,
     "inspected": [
      "EgyDiscounts",
@@ -15019,22 +15018,6 @@
   ],
   "rotation_index": 2,
   "rotation_history": [
-   {
-    "at": "2026-12-13T19:12:19+02:00",
-    "channel": null,
-    "inspected": [
-     "EgyDiscounts",
-     "AmazonEgyptOffers",
-     "Mego_Reviews",
-     "Deals3alMashy"
-    ],
-    "source_posts": 0,
-    "product_attempts": 0,
-    "processed": 0,
-    "legacy_attempts": 0,
-    "published": 0,
-    "blocks": 0
-   },
    {
     "at": "2026-12-13T19:14:31+02:00",
     "channel": "Deals3alMashy",
@@ -16853,6 +16836,22 @@
    },
    {
     "at": "2026-12-14T00:54:27+02:00",
+    "channel": null,
+    "inspected": [
+     "EgyDiscounts",
+     "AmazonEgyptOffers",
+     "Mego_Reviews",
+     "Deals3alMashy"
+    ],
+    "source_posts": 0,
+    "product_attempts": 0,
+    "processed": 0,
+    "legacy_attempts": 0,
+    "published": 0,
+    "blocks": 0
+   },
+   {
+    "at": "2026-12-14T00:56:25+02:00",
     "channel": null,
     "inspected": [
      "EgyDiscounts",
