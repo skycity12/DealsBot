@@ -10918,8 +10918,6 @@
  },
  "leads": {
   "posts": {
-   "yestahil/3077": 1796893273.2340183,
-   "Mego_Reviews/34128": 1796893273.2340183,
    "yestahil/3079": 1796893392.4499166,
    "Mego_Reviews/34129": 1796893873.1813579,
    "AmazonEgyptOffers/23680": 1796893873.1813579,
@@ -11925,10 +11923,6 @@
     "t": 1796998091.5139987,
     "done": true,
     "tries": 0
-   },
-   "B0FRNLG1XR": {
-    "t": 1796893273.2340183,
-    "done": true
    },
    "B0FRN8J85X": {
     "t": 1796897657.1852088,
@@ -14114,13 +14108,13 @@
     "skip_category_posts.AmazonEgyptOffers": 1
    },
    "2026-12-13": {
-    "lead_read.Mego_Reviews": 3400,
+    "lead_read.Mego_Reviews": 3420,
     "lead_new.Mego_Reviews": 6,
-    "lead_read.Deals3alMashy": 3400,
+    "lead_read.Deals3alMashy": 3420,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 3120,
+    "lead_read.EgyDiscounts": 3138,
     "lead_new.EgyDiscounts": 11,
-    "lead_read.AmazonEgyptOffers": 3420,
+    "lead_read.AmazonEgyptOffers": 3440,
     "lead_new.AmazonEgyptOffers": 7,
     "pages_fetched": 106,
     "lead_published.Deals3alMashy": 1,
@@ -14138,7 +14132,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-13T11:00:19+02:00",
+   "at": "2026-12-13T11:02:17+02:00",
    "stats": {
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0,
@@ -14150,7 +14144,7 @@
     "lead_new.EgyDiscounts": 0
    },
    "rotation": {
-    "at": "2026-12-13T11:00:19+02:00",
+    "at": "2026-12-13T11:02:17+02:00",
     "channel": null,
     "inspected": [
      "AmazonEgyptOffers",
@@ -16851,6 +16845,22 @@
    },
    {
     "at": "2026-12-13T11:00:19+02:00",
+    "channel": null,
+    "inspected": [
+     "AmazonEgyptOffers",
+     "Mego_Reviews",
+     "Deals3alMashy",
+     "EgyDiscounts"
+    ],
+    "source_posts": 0,
+    "product_attempts": 0,
+    "processed": 0,
+    "legacy_attempts": 0,
+    "published": 0,
+    "blocks": 0
+   },
+   {
+    "at": "2026-12-13T11:02:17+02:00",
     "channel": null,
     "inspected": [
      "AmazonEgyptOffers",
