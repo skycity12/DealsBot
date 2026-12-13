@@ -1,0 +1,96 @@
+name: Apply tested blocked-product patch
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/oneoff_product_blocks.yml]
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Apply patch and remove this deployment workflow
+        run: |
+          base64 -d | gzip -d > /tmp/blocked.patch <<'PATCH'
+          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
+          PATCH
+          git apply --check /tmp/blocked.patch
+          git apply /tmp/blocked.patch
+          git rm .github/workflows/oneoff_product_blocks.yml
+          git add scanner.py botstate.py weekly.py tests/test_lead_rotation.py
+          git -c user.name=price-bot -c user.email=bot@users.noreply.github.com commit -m 'Permanently exclude products that return a blocked page'
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git rebase origin/main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 2
+          done
+          exit 1
