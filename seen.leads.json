@@ -14104,13 +14104,13 @@
     "skip_category_posts.AmazonEgyptOffers": 1
    },
    "2026-12-13": {
-    "lead_read.Mego_Reviews": 1820,
+    "lead_read.Mego_Reviews": 1840,
     "lead_new.Mego_Reviews": 3,
-    "lead_read.Deals3alMashy": 1840,
+    "lead_read.Deals3alMashy": 1860,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 1716,
+    "lead_read.EgyDiscounts": 1734,
     "lead_new.EgyDiscounts": 9,
-    "lead_read.AmazonEgyptOffers": 1840,
+    "lead_read.AmazonEgyptOffers": 1860,
     "lead_new.AmazonEgyptOffers": 5,
     "pages_fetched": 65,
     "lead_published.Deals3alMashy": 1,
@@ -14126,34 +14126,32 @@
    }
   },
   "last_run": {
-   "at": "2026-12-13T08:21:14+02:00",
+   "at": "2026-12-13T08:22:18+02:00",
    "stats": {
-    "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0,
-    "pages_fetched": 1,
-    "blocked_pages": 1
+    "lead_read.Mego_Reviews": 20,
+    "lead_new.Mego_Reviews": 0
    },
    "rotation": {
-    "at": "2026-12-13T08:21:14+02:00",
-    "channel": "Mego_Reviews",
+    "at": "2026-12-13T08:22:18+02:00",
+    "channel": null,
     "inspected": [
-     "Mego_Reviews",
      "Deals3alMashy",
      "EgyDiscounts",
-     "AmazonEgyptOffers"
+     "AmazonEgyptOffers",
+     "Mego_Reviews"
     ],
     "source_posts": 0,
-    "product_attempts": 1,
-    "processed": 1,
+    "product_attempts": 0,
+    "processed": 0,
     "legacy_attempts": 0,
     "published": 0,
-    "blocks": 1
+    "blocks": 0
    }
   },
   "block_log": [
@@ -15435,6 +15433,22 @@
     "legacy_attempts": 0,
     "published": 0,
     "blocks": 1
+   },
+   {
+    "at": "2026-12-13T08:22:18+02:00",
+    "channel": null,
+    "inspected": [
+     "Deals3alMashy",
+     "EgyDiscounts",
+     "AmazonEgyptOffers",
+     "Mego_Reviews"
+    ],
+    "source_posts": 0,
+    "product_attempts": 0,
+    "processed": 0,
+    "legacy_attempts": 0,
+    "published": 0,
+    "blocks": 0
    }
   ]
  }
