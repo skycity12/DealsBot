@@ -14114,13 +14114,13 @@
     "skip_category_posts.AmazonEgyptOffers": 1
    },
    "2026-12-13": {
-    "lead_read.Mego_Reviews": 3360,
+    "lead_read.Mego_Reviews": 3380,
     "lead_new.Mego_Reviews": 6,
-    "lead_read.Deals3alMashy": 3360,
+    "lead_read.Deals3alMashy": 3380,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 3084,
+    "lead_read.EgyDiscounts": 3102,
     "lead_new.EgyDiscounts": 11,
-    "lead_read.AmazonEgyptOffers": 3380,
+    "lead_read.AmazonEgyptOffers": 3400,
     "lead_new.AmazonEgyptOffers": 7,
     "pages_fetched": 106,
     "lead_published.Deals3alMashy": 1,
@@ -14138,34 +14138,32 @@
    }
   },
   "last_run": {
-   "at": "2026-12-13T10:56:32+02:00",
+   "at": "2026-12-13T10:58:22+02:00",
    "stats": {
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0,
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
-    "pages_fetched": 1,
-    "blocked_pages": 1
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 0,
+    "lead_read.EgyDiscounts": 18,
+    "lead_new.EgyDiscounts": 0
    },
    "rotation": {
-    "at": "2026-12-13T10:56:32+02:00",
-    "channel": "EgyDiscounts",
+    "at": "2026-12-13T10:58:22+02:00",
+    "channel": null,
     "inspected": [
-     "Deals3alMashy",
-     "EgyDiscounts",
      "AmazonEgyptOffers",
-     "Mego_Reviews"
+     "Mego_Reviews",
+     "Deals3alMashy",
+     "EgyDiscounts"
     ],
     "source_posts": 0,
-    "product_attempts": 1,
-    "processed": 1,
+    "product_attempts": 0,
+    "processed": 0,
     "legacy_attempts": 0,
     "published": 0,
-    "blocks": 1
+    "blocks": 0
    }
   },
   "block_log": [
@@ -16834,6 +16832,22 @@
     "legacy_attempts": 0,
     "published": 0,
     "blocks": 1
+   },
+   {
+    "at": "2026-12-13T10:58:22+02:00",
+    "channel": null,
+    "inspected": [
+     "AmazonEgyptOffers",
+     "Mego_Reviews",
+     "Deals3alMashy",
+     "EgyDiscounts"
+    ],
+    "source_posts": 0,
+    "product_attempts": 0,
+    "processed": 0,
+    "legacy_attempts": 0,
+    "published": 0,
+    "blocks": 0
    }
   ]
  }
