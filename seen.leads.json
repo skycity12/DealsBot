@@ -14120,13 +14120,13 @@
     "skip_category_posts.AmazonEgyptOffers": 1
    },
    "2026-12-13": {
-    "lead_read.Mego_Reviews": 1860,
+    "lead_read.Mego_Reviews": 1880,
     "lead_new.Mego_Reviews": 3,
-    "lead_read.Deals3alMashy": 1900,
+    "lead_read.Deals3alMashy": 1920,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 1770,
+    "lead_read.EgyDiscounts": 1788,
     "lead_new.EgyDiscounts": 9,
-    "lead_read.AmazonEgyptOffers": 1900,
+    "lead_read.AmazonEgyptOffers": 1920,
     "lead_new.AmazonEgyptOffers": 7,
     "pages_fetched": 67,
     "lead_published.Deals3alMashy": 1,
@@ -14142,7 +14142,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-13T08:27:02+02:00",
+   "at": "2026-12-13T08:28:14+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -14151,26 +14151,23 @@
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "lead_queued": 1,
-    "pages_fetched": 1,
-    "blocked_pages": 1
+    "lead_new.AmazonEgyptOffers": 0
    },
    "rotation": {
-    "at": "2026-12-13T08:27:02+02:00",
-    "channel": "AmazonEgyptOffers",
+    "at": "2026-12-13T08:28:14+02:00",
+    "channel": null,
     "inspected": [
      "Mego_Reviews",
      "Deals3alMashy",
      "EgyDiscounts",
      "AmazonEgyptOffers"
     ],
-    "source_posts": 1,
-    "product_attempts": 1,
-    "processed": 1,
+    "source_posts": 0,
+    "product_attempts": 0,
+    "processed": 0,
     "legacy_attempts": 0,
     "published": 0,
-    "blocks": 1
+    "blocks": 0
    }
   },
   "block_log": [
@@ -15509,6 +15506,22 @@
     "legacy_attempts": 0,
     "published": 0,
     "blocks": 1
+   },
+   {
+    "at": "2026-12-13T08:28:14+02:00",
+    "channel": null,
+    "inspected": [
+     "Mego_Reviews",
+     "Deals3alMashy",
+     "EgyDiscounts",
+     "AmazonEgyptOffers"
+    ],
+    "source_posts": 0,
+    "product_attempts": 0,
+    "processed": 0,
+    "legacy_attempts": 0,
+    "published": 0,
+    "blocks": 0
    }
   ]
  }
