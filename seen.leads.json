@@ -6665,8 +6665,8 @@
    "t": 1796796084.3048863
   },
   "B086LZZWC3": {
-   "price": 19602.0,
-   "t": 1796756477.7942355
+   "price": 15877.62,
+   "t": 1797195404.7137768
   },
   "B0FXCP1RSS": {
    "price": 65.0,
@@ -11119,7 +11119,8 @@
   "شوكولاتة بنكهة الكريمة المكسرات من كادبوري ديري ميلك،|80": 1797194972.0168998,
   "معكرونة بشكل الحروف الأبجدية والأرقام من ريجينا 400|20": 1797195006.3265429,
   "مزيل عرق رول اون للون متساو للنساء ادفانسد|90": 1797195172.8322058,
-  "أكياس قمامة صغيرة من كوين، لون أبيض 30|50": 1797195308.4029493
+  "أكياس قمامة صغيرة من كوين، لون أبيض 30|50": 1797195308.4029493,
+  "جوي مقعد سيارة اف اكس من ايفري ستيج|15880": 1797195404.7137768
  },
  "leads": {
   "posts": {
@@ -11743,7 +11744,8 @@
    "Mego_Reviews/34346": 1797195146.5498784,
    "Deals3alMashy/18935": 1797195279.563443,
    "Deals3alMashy/18934": 1797195279.563443,
-   "Deals3alMashy/18933": 1797195279.563443
+   "Deals3alMashy/18933": 1797195279.563443,
+   "EgyDiscounts/14147": 1797195384.3156729
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -13794,6 +13796,11 @@
     "t": 1797195279.563443,
     "done": true,
     "source_post": "Deals3alMashy/18935"
+   },
+   "B086LZZWC3": {
+    "t": 1797195384.3156729,
+    "done": true,
+    "source_post": "EgyDiscounts/14147"
    }
   },
   "channels": {
@@ -13811,7 +13818,7 @@
    },
    "EgyDiscounts": {
     "first_seen": 1797066614.0144231,
-    "last_new": 1797183132.2607815,
+    "last_new": 1797195384.3156729,
     "bootstrapped": true,
     "last_added": 1
    },
@@ -13855,19 +13862,19 @@
     "lead_new.Mego_Reviews": 39,
     "lead_read.Deals3alMashy": 8580,
     "lead_new.Deals3alMashy": 80,
-    "lead_read.EgyDiscounts": 7741,
-    "lead_new.EgyDiscounts": 32,
+    "lead_read.EgyDiscounts": 7759,
+    "lead_new.EgyDiscounts": 33,
     "lead_read.AmazonEgyptOffers": 8720,
     "lead_new.AmazonEgyptOffers": 69,
-    "pages_fetched": 331,
+    "pages_fetched": 332,
     "lead_published.Deals3alMashy": 29,
-    "fb_skipped_cap": 19,
-    "lead_queued": 130,
+    "fb_skipped_cap": 20,
+    "lead_queued": 131,
     "blocked_pages": 220,
-    "skip_category": 48,
-    "skip_category.EgyDiscounts": 26,
-    "lead_published.EgyDiscounts": 10,
-    "skip_ambiguous": 56,
+    "skip_category": 52,
+    "skip_category.EgyDiscounts": 30,
+    "lead_published.EgyDiscounts": 11,
+    "skip_ambiguous": 59,
     "skip_category.Mego_Reviews": 10,
     "skip_category_posts.Mego_Reviews": 5,
     "lead_published.Mego_Reviews": 8,
@@ -13883,28 +13890,27 @@
    }
   },
   "last_run": {
-   "at": "2026-12-13T22:55:23+02:00",
+   "at": "2026-12-13T22:56:59+02:00",
    "stats": {
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 4,
+    "lead_read.EgyDiscounts": 18,
+    "lead_new.EgyDiscounts": 1,
+    "skip_category": 4,
+    "skip_category.EgyDiscounts": 4,
+    "skip_ambiguous": 3,
     "lead_queued": 1,
-    "skip_ambiguous": 1,
-    "skip_category": 2,
-    "skip_category.Deals3alMashy": 2,
-    "skip_category_posts.Deals3alMashy": 2,
     "pages_fetched": 1,
-    "lead_published.Deals3alMashy": 1,
+    "lead_published.EgyDiscounts": 1,
     "fb_skipped_cap": 1
    },
    "rotation": {
-    "at": "2026-12-13T22:55:23+02:00",
-    "channel": "Deals3alMashy",
+    "at": "2026-12-13T22:56:59+02:00",
+    "channel": "EgyDiscounts",
     "inspected": [
-     "Deals3alMashy"
+     "EgyDiscounts"
     ],
-    "source_posts": 3,
+    "source_posts": 1,
     "product_attempts": 1,
-    "processed": 3,
+    "processed": 1,
     "legacy_attempts": 0,
     "published": 1,
     "blocks": 0
@@ -14912,23 +14918,8 @@
     "gap": 7.4
    }
   ],
-  "rotation_index": 2,
+  "rotation_index": 3,
   "rotation_history": [
-   {
-    "at": "2026-12-13T17:16:26+02:00",
-    "channel": "EgyDiscounts",
-    "inspected": [
-     "Mego_Reviews",
-     "Deals3alMashy",
-     "EgyDiscounts"
-    ],
-    "source_posts": 1,
-    "product_attempts": 1,
-    "processed": 1,
-    "legacy_attempts": 0,
-    "published": 0,
-    "blocks": 1
-   },
    {
     "at": "2026-12-13T17:18:15+02:00",
     "channel": null,
@@ -16756,6 +16747,19 @@
     "source_posts": 3,
     "product_attempts": 1,
     "processed": 3,
+    "legacy_attempts": 0,
+    "published": 1,
+    "blocks": 0
+   },
+   {
+    "at": "2026-12-13T22:56:59+02:00",
+    "channel": "EgyDiscounts",
+    "inspected": [
+     "EgyDiscounts"
+    ],
+    "source_posts": 1,
+    "product_attempts": 1,
+    "processed": 1,
     "legacy_attempts": 0,
     "published": 1,
     "blocks": 0
