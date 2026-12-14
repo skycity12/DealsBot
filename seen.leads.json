@@ -13777,16 +13777,16 @@
     "skip_permanent_block": 7
    },
    "2026-12-14": {
-    "lead_read.EgyDiscounts": 1760,
+    "lead_read.EgyDiscounts": 1778,
     "lead_new.EgyDiscounts": 5,
     "skip_ambiguous": 23,
     "lead_queued": 28,
     "pages_fetched": 30,
-    "lead_read.AmazonEgyptOffers": 2020,
+    "lead_read.AmazonEgyptOffers": 2040,
     "lead_new.AmazonEgyptOffers": 7,
-    "lead_read.Mego_Reviews": 2040,
+    "lead_read.Mego_Reviews": 2060,
     "lead_new.Mego_Reviews": 17,
-    "lead_read.Deals3alMashy": 2000,
+    "lead_read.Deals3alMashy": 2020,
     "lead_new.Deals3alMashy": 9,
     "lead_published.Deals3alMashy": 8,
     "fb_skipped_cap": 11,
@@ -13802,7 +13802,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-14T09:36:56+02:00",
+   "at": "2026-12-14T09:41:32+02:00",
    "stats": {
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
@@ -13814,7 +13814,7 @@
     "lead_new.Mego_Reviews": 0
    },
    "rotation": {
-    "at": "2026-12-14T09:36:56+02:00",
+    "at": "2026-12-14T09:41:32+02:00",
     "channel": null,
     "inspected": [
      "Deals3alMashy",
@@ -14834,22 +14834,6 @@
   ],
   "rotation_index": 1,
   "rotation_history": [
-   {
-    "at": "2026-12-13T23:30:32+02:00",
-    "channel": null,
-    "inspected": [
-     "EgyDiscounts",
-     "AmazonEgyptOffers",
-     "Mego_Reviews",
-     "Deals3alMashy"
-    ],
-    "source_posts": 0,
-    "product_attempts": 0,
-    "processed": 0,
-    "legacy_attempts": 0,
-    "published": 0,
-    "blocks": 0
-   },
    {
     "at": "2026-12-13T23:32:28+02:00",
     "channel": null,
@@ -16720,6 +16704,22 @@
    },
    {
     "at": "2026-12-14T09:36:56+02:00",
+    "channel": null,
+    "inspected": [
+     "Deals3alMashy",
+     "EgyDiscounts",
+     "AmazonEgyptOffers",
+     "Mego_Reviews"
+    ],
+    "source_posts": 0,
+    "product_attempts": 0,
+    "processed": 0,
+    "legacy_attempts": 0,
+    "published": 0,
+    "blocks": 0
+   },
+   {
+    "at": "2026-12-14T09:41:32+02:00",
     "channel": null,
     "inspected": [
      "Deals3alMashy",
