@@ -13778,16 +13778,16 @@
     "skip_permanent_block": 7
    },
    "2026-12-14": {
-    "lead_read.EgyDiscounts": 1202,
+    "lead_read.EgyDiscounts": 1220,
     "lead_new.EgyDiscounts": 5,
     "skip_ambiguous": 21,
     "lead_queued": 20,
     "pages_fetched": 22,
-    "lead_read.AmazonEgyptOffers": 1400,
+    "lead_read.AmazonEgyptOffers": 1420,
     "lead_new.AmazonEgyptOffers": 0,
-    "lead_read.Mego_Reviews": 1400,
+    "lead_read.Mego_Reviews": 1420,
     "lead_new.Mego_Reviews": 13,
-    "lead_read.Deals3alMashy": 1380,
+    "lead_read.Deals3alMashy": 1400,
     "lead_new.Deals3alMashy": 9,
     "lead_published.Deals3alMashy": 8,
     "fb_skipped_cap": 10,
@@ -13802,7 +13802,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-14T07:40:32+02:00",
+   "at": "2026-12-14T07:43:03+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -13814,7 +13814,7 @@
     "lead_new.AmazonEgyptOffers": 0
    },
    "rotation": {
-    "at": "2026-12-14T07:40:32+02:00",
+    "at": "2026-12-14T07:43:03+02:00",
     "channel": null,
     "inspected": [
      "Mego_Reviews",
@@ -14834,22 +14834,6 @@
   ],
   "rotation_index": 0,
   "rotation_history": [
-   {
-    "at": "2026-12-13T20:52:37+02:00",
-    "channel": null,
-    "inspected": [
-     "EgyDiscounts",
-     "AmazonEgyptOffers",
-     "Mego_Reviews",
-     "Deals3alMashy"
-    ],
-    "source_posts": 0,
-    "product_attempts": 0,
-    "processed": 0,
-    "legacy_attempts": 0,
-    "published": 0,
-    "blocks": 0
-   },
    {
     "at": "2026-12-13T20:54:34+02:00",
     "channel": "Deals3alMashy",
@@ -16683,6 +16667,22 @@
    },
    {
     "at": "2026-12-14T07:40:32+02:00",
+    "channel": null,
+    "inspected": [
+     "Mego_Reviews",
+     "Deals3alMashy",
+     "EgyDiscounts",
+     "AmazonEgyptOffers"
+    ],
+    "source_posts": 0,
+    "product_attempts": 0,
+    "processed": 0,
+    "legacy_attempts": 0,
+    "published": 0,
+    "blocks": 0
+   },
+   {
+    "at": "2026-12-14T07:43:03+02:00",
     "channel": null,
     "inspected": [
      "Mego_Reviews",
