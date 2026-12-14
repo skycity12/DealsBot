@@ -1573,10 +1573,15 @@ def make_card(product_img, discount, price, list_price, handle, s, cheap=False):
         t = y / H
         d.line([(0, y), (W, y)], fill=tuple(int(top[i] + (bot[i] - top[i]) * t) for i in range(3)))
 
-    panel = (50, 50, 1030, 680)
+    # owner, Dec 15 2026: the photo was too small in the card. The white panel is taller and
+    # wider, and the photo is scaled to fill it (thumbnail() only ever shrank a photo, so a
+    # small one stayed small). Upscaling is capped so a tiny picture does not turn to mush.
+    panel = (30, 30, 1050, 702)
     d.rounded_rectangle(panel, radius=40, fill="white")
     img = product_img.copy()
-    img.thumbnail((panel[2] - panel[0] - 70, panel[3] - panel[1] - 70))
+    box_w, box_h = panel[2] - panel[0] - 40, panel[3] - panel[1] - 40
+    scale = min(box_w / img.width, box_h / img.height, 3.0)
+    img = img.resize((max(1, round(img.width * scale)), max(1, round(img.height * scale))), Image.LANCZOS)
     bg.paste(img, ((panel[0] + panel[2] - img.width) // 2, (panel[1] + panel[3] - img.height) // 2))
 
     # badge: discount percentage, or DEAL when there is no discount to show
@@ -1592,14 +1597,14 @@ def make_card(product_img, discount, price, list_price, handle, s, cheap=False):
     else:
         color = GREEN if cheap else ORANGE
         txt = "DEAL"
-    cx, cy, r = 175, 175, 125
+    cx, cy, r = 150, 150, 110       # smaller and tucked into the corner: it covered the photo
     d.ellipse([cx - r - 10, cy - r - 10, cx + r + 10, cy + r + 10], fill="white")
     d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=color)
-    d.text((cx, cy), txt, font=_font(70 if len(txt) <= 4 else 56), fill="white", anchor="mm")
+    d.text((cx, cy), txt, font=_font(62 if len(txt) <= 4 else 50), fill="white", anchor="mm")
 
     # prices
-    d.text((60, 715), "NOW", font=_font(34), fill=SOFT, anchor="la")
-    d.text((60, 755), f"{price:,.0f} EGP", font=_font(112), fill=SUN, anchor="la")
+    d.text((60, 718), "NOW", font=_font(34), fill=SOFT, anchor="la")
+    d.text((60, 758), f"{price:,.0f} EGP", font=_font(112), fill=SUN, anchor="la")
     if has_discount:
         old = f"{list_price:,.0f} EGP"
         f_old = _font(50)
