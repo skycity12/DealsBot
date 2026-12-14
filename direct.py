@@ -31,10 +31,11 @@ import weekly
 
 _AR_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩٫٬،", "0123456789.,,")
 NUM = r"([0-9][0-9,]*(?:\.[0-9]+)?)"
-CUR = r"(?:جنيه|جنية|ج\.م|ج\.?\s*م|EGP|LE|L\.E)"
+CUR = r"(?:جنيه|جنية|ج\.م|ج\.?\s*م|EGP|LE|L\.E|ج(?![\u0600-\u06FF]))"
 PRICE_RES = (
     re.compile(r"(?:السعر|سعره|بسعر|سعر)\s*(?:الحالي|الان|الآن|اليوم)?\s*[:：]?\s*" + NUM, re.I),
     re.compile(r"(?:بقى|بقي|بقا|الآن|دلوقتي|دلوقت)\s*[:：]?\s*" + NUM + r"\s*" + CUR, re.I),
+    re.compile(r"(?:بـ|ب)\s*" + NUM + r"\s*" + CUR, re.I),      # "بـ 3,653ج"
     re.compile(NUM + r"\s*" + CUR, re.I),
 )
 LIST_RES = (
@@ -48,6 +49,10 @@ SKIP_LINE_RE = re.compile(
     r"^(?:السعر|بسعر|سعر|بدلا|بدلاً|كان|خصم|وفر|وفّر|اشتري|اشترى|لينك|رابط|للشراء|الرابط|"
     r"شحن|البائع|الكود|كوبون|اشترك|تابع|انضم|قناة)", re.I)
 BAD_TITLE_RE = re.compile(r"^[\d\s.,%:\-–|/+]+$")
+# where a name stops and the price phrase starts: "... موديل 2498 بـ 3,653ج (بدلا من ..."
+TITLE_CUT_RE = re.compile(
+    r"\s*(?:[\(\[]\s*(?:بدلا|بدلاً|بدل|كان|السعر|سعر|بسعر)|"
+    r"(?:بسعر|السعر|سعره|سعر|بدلا من|بدلاً من|بدل|كان|الآن|دلوقتي)\b|(?:بـ|ب)\s*[0-9])")
 
 
 def _norm(text):
@@ -93,6 +98,9 @@ def read_title(lines):
         line = EMOJI_RE.sub(" ", line)
         line = re.sub(r"#\S+", " ", line)
         line = re.sub(r"\s+", " ", line).strip(" -–|:*•·‏‎")
+        cut = TITLE_CUT_RE.search(_norm(line))     # the name stops where the price phrase starts
+        if cut and cut.start() >= 6:
+            line = line[:cut.start()].strip(" -–|:*•·\u200f\u200e")
         if len(line) < 6 or BAD_TITLE_RE.match(line) or SKIP_LINE_RE.match(line):
             continue
         # a line made only of a price phrase is not a name
@@ -147,6 +155,18 @@ def post_asins(urls, resolver=None):
         else:
             reasons.add(reason or "skip_category")
     return asins, reasons
+
+
+def photo_bytes(sc, url):
+    """The post's own photo as JPEG bytes. Telegram cannot always fetch a t.me CDN
+    link itself (sendPhoto by URL failed on post 2563), so the bot uploads the file."""
+    from io import BytesIO
+    img = sc.download_image(url) if url else None
+    if img is None:
+        return None
+    out = BytesIO()
+    img.convert("RGB").save(out, "JPEG", quality=90)
+    return out.getvalue()
 
 
 def caption_for(sc, s, title, price, list_price):
@@ -259,6 +279,8 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
             if price is not None and not sc.DRY_RUN:
                 disc = ((1 - price / list_price) * 100) if list_price else 0
                 card = sc.make_card_bytes(p["photo"], disc, price, list_price, s)
+            if card is None and p["photo"] and not sc.DRY_RUN:
+                card = photo_bytes(sc, p["photo"])      # no price / no card: the plain photo
             mode = sc.send_deal(caption, p["photo"] or None, card, link,
                                 s.get("channel_handle", ""))
             print(f"[post][telegram] {asin} mode={mode} | {title[:60]} | {pid}")
@@ -280,7 +302,6 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
             sc.bump(ctx, f"lead_published.{pid.split('/')[0]}")
             ctx["posted_new"]["telegram"][asin] = weekly._iso(now_l)
             ctx["tg_added"] += 1
-            ctx["tg_published"].append({"asin": asin, "title": title, "price": price})
             published += 1
             print(f"[direct] {pid}: published #{sc.LAST_SENT.get('message_id')}")
             lo, hi = s.get("delay_between_posts", [15, 15])

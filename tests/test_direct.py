@@ -39,6 +39,26 @@ def test_read_prices_and_title():
     assert direct.read_title(["السعر: 100", "https://t.me/x"]) == ""
 
 
+def test_post_2563_price_without_the_word_gneh_and_title_cut_at_the_price():
+    text = "🔥 عجان Hosaki Flower Plus ستانلس ستيل 1300 واط 5 لتر موديل 2498 بـ 3,653ج (بدلا من 5/6 الالف"
+    assert direct.read_prices(text) == (3653.0, None)
+    assert direct.read_title([text]) == "عجان Hosaki Flower Plus ستانلس ستيل 1300 واط 5 لتر موديل 2498"
+    assert direct.read_title(["ماكينة (جديدة) 5 لتر سعر 100"]) == "ماكينة (جديدة) 5 لتر"
+    assert direct.read_prices("جهاز 1,250ج") == (1250.0, None)
+    assert direct.read_prices("جهاز جديد جدا") == (None, None)
+
+
+def test_post_without_card_still_uploads_the_photo_itself():
+    from PIL import Image
+    sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
+    sc = make_sc(sent, make_card_bytes=lambda *a, **k: None,
+                 download_image=lambda url: Image.new("RGB", (10, 10), "red"))
+    n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
+                   resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
+    assert n == 1 and sent[0]["card"][:2] == b"\xff\xd8"        # JPEG bytes, not a URL
+    assert c["tg_published"] == []                              # Facebook mirror reads full deals only
+
+
 def test_parse_posts_reads_photo_time_and_links():
     posts = {p["pid"]: p for p in direct.parse_posts(page())}
     assert posts["Chan/10"]["photo"] == "https://cdn.example/p10.jpg"
