@@ -11179,8 +11179,6 @@
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34208": 1796979975.114778,
-   "Mego_Reviews/34209": 1796979975.114778,
    "AmazonEgyptOffers/23732": 1796980331.6942866,
    "AmazonEgyptOffers/23733": 1796980572.5439265,
    "Discontly/39497": 1796980932.7268662,
@@ -12044,10 +12042,6 @@
     "done": true,
     "requeue": 2,
     "tries": 0
-   },
-   "B0CLBCB66V": {
-    "t": 1796979975.114778,
-    "done": true
    },
    "B0B9LMCFS9": {
     "t": 1796981773.3567796,
@@ -13761,16 +13755,16 @@
     "skip_permanent_block": 7
    },
    "2026-12-14": {
-    "lead_read.EgyDiscounts": 2066,
+    "lead_read.EgyDiscounts": 2084,
     "lead_new.EgyDiscounts": 5,
     "skip_ambiguous": 26,
     "lead_queued": 32,
     "pages_fetched": 35,
-    "lead_read.AmazonEgyptOffers": 2360,
+    "lead_read.AmazonEgyptOffers": 2380,
     "lead_new.AmazonEgyptOffers": 7,
-    "lead_read.Mego_Reviews": 2380,
+    "lead_read.Mego_Reviews": 2400,
     "lead_new.Mego_Reviews": 21,
-    "lead_read.Deals3alMashy": 2340,
+    "lead_read.Deals3alMashy": 2360,
     "lead_new.Deals3alMashy": 9,
     "lead_published.Deals3alMashy": 8,
     "fb_skipped_cap": 11,
@@ -13787,7 +13781,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-14T11:06:09+02:00",
+   "at": "2026-12-14T11:10:41+02:00",
    "stats": {
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
@@ -13799,7 +13793,7 @@
     "lead_new.Mego_Reviews": 0
    },
    "rotation": {
-    "at": "2026-12-14T11:06:09+02:00",
+    "at": "2026-12-14T11:10:41+02:00",
     "channel": null,
     "inspected": [
      "Deals3alMashy",
@@ -14819,21 +14813,6 @@
   ],
   "rotation_index": 1,
   "rotation_history": [
-   {
-    "at": "2026-12-14T00:05:01+02:00",
-    "channel": "Deals3alMashy",
-    "inspected": [
-     "AmazonEgyptOffers",
-     "Mego_Reviews",
-     "Deals3alMashy"
-    ],
-    "source_posts": 1,
-    "product_attempts": 1,
-    "processed": 1,
-    "legacy_attempts": 0,
-    "published": 1,
-    "blocks": 0
-   },
    {
     "at": "2026-12-14T00:06:59+02:00",
     "channel": "Deals3alMashy",
@@ -16712,6 +16691,22 @@
    },
    {
     "at": "2026-12-14T11:06:09+02:00",
+    "channel": null,
+    "inspected": [
+     "Deals3alMashy",
+     "EgyDiscounts",
+     "AmazonEgyptOffers",
+     "Mego_Reviews"
+    ],
+    "source_posts": 0,
+    "product_attempts": 0,
+    "processed": 0,
+    "legacy_attempts": 0,
+    "published": 0,
+    "blocks": 0
+   },
+   {
+    "at": "2026-12-14T11:10:41+02:00",
     "channel": null,
     "inspected": [
      "Deals3alMashy",
