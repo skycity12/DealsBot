@@ -28,3 +28,12 @@
 
 ## ملفات
 `scanner.py` (المحرك) · `splitter.py` · `facebook_formatter.py` · `facebook_publisher.py` · `weekly.py` (التجميعة/الاستطلاع) · `categories.py` · `botstate.py` · `docs/WEEKLY.md` · `docs/draft/` (مسودة workflow غير مفعّلة) · `tests/` (`python -m unittest discover -s tests`).
+
+## الوضع المباشر للقنوات (`lead_direct`)
+لما `lead_direct=true` في `scanner_config.json` (أو `LEAD_DIRECT=true` في الـworkflow): أي بوست جديد في القنوات الأربعة بيتنشر في قناتنا **من غير ما يفتح أي صفحة أمازون**. رقم المنتج (ASIN) بيطلع من لينك البوست، واللينك بيتبني من جديد بتاجنا، والعنوان والسعر من نص البوست، والصورة من البوست، والقالب قالبنا. مفيش ادعاء عن البائع أو الشحن لأنه مش متأكد منه.
+- بوست فيه أكتر من منتج، أو من غير لينك منتج، أو من غير اسم مقروء: بيتخطى.
+- بوست أقدم من `direct_max_age_minutes` (90): بيتخطى.
+- نفس المنتج خلال ٢٤ ساعة (و٢٤-٤٨ لو السعر منزلش ١٠٪): بيتخطى.
+- أقصى عدد في التشغيلة: `direct_max_per_run`، وبيحترم ساعات الهدوء والسقف اليومي.
+- لإيقافه: `lead_direct=false`، فيرجع المسار القديم (فتح الصفحة والتأكد).
+- الكود: `direct.py`، واختباراته `tests/test_direct.py`.

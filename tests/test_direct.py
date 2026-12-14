@@ -1,0 +1,124 @@
+import time
+from datetime import datetime, timezone
+from types import SimpleNamespace
+
+import direct
+import scanner
+
+HTML = """
+<div class="tgme_widget_message" data-post="Chan/10">
+ <a class="tgme_widget_message_photo_wrap" style="width:100px;background-image:url('https://cdn.example/p10.jpg')"></a>
+ <div class="tgme_widget_message_text">🔥 شاشة سامسونج 55 بوصة 4K<br>السعر: ١٬٢٥٠ جنيه<br>بدلا من 2000 جنيه<br>
+   <a href="https://www.amazon.eg/dp/B012345678?tag=otherchannel-21">اشتري</a></div>
+ <a class="tgme_widget_message_date"><time datetime="{now}"></time></a>
+</div>
+<div class="tgme_widget_message" data-post="Chan/11">
+ <div class="tgme_widget_message_text">عرضين حلوين<br>
+   <a href="https://www.amazon.eg/dp/B0AAAAAAAA">اول</a> <a href="https://www.amazon.eg/dp/B0BBBBBBBB">تاني</a></div>
+ <a class="tgme_widget_message_date"><time datetime="{now}"></time></a>
+</div>
+<div class="tgme_widget_message" data-post="Chan/12">
+ <div class="tgme_widget_message_text">سماعة قديمة بسعر 100 جنيه
+   <a href="https://www.amazon.eg/dp/B0OLDOLD00">اشتري</a></div>
+ <a class="tgme_widget_message_date"><time datetime="2020-01-01T00:00:00+00:00"></time></a>
+</div>
+"""
+
+
+def page():
+    return HTML.format(now=datetime.now(timezone.utc).isoformat())
+
+
+def test_read_prices_and_title():
+    assert direct.read_prices("السعر: ١٬٢٥٠ جنيه بدلا من 2000 جنيه") == (1250.0, 2000.0)
+    assert direct.read_prices("بسعر 499 جنيه") == (499.0, None)
+    assert direct.read_prices("خصم 50% على الشاشة") == (None, None)
+    assert direct.read_prices("كان 100 السعر: 150") == (150.0, None)      # "was" below price: dropped
+    lines = ["🔥🔥", "السعر: 1250 جنيه", "شاشة سامسونج 55 بوصة 4K", "https://amzn.to/x"]
+    assert direct.read_title(lines) == "شاشة سامسونج 55 بوصة 4K"
+    assert direct.read_title(["السعر: 100", "https://t.me/x"]) == ""
+
+
+def test_parse_posts_reads_photo_time_and_links():
+    posts = {p["pid"]: p for p in direct.parse_posts(page())}
+    assert posts["Chan/10"]["photo"] == "https://cdn.example/p10.jpg"
+    assert posts["Chan/10"]["urls"] == ["https://www.amazon.eg/dp/B012345678?tag=otherchannel-21"]
+    assert posts["Chan/10"]["time"] > time.time() - 60
+    assert posts["Chan/12"]["time"] < time.time() - 86400
+
+
+def make_sc(sent, **over):
+    sc = SimpleNamespace(
+        DRY_RUN=False, LAST_SENT={"message_id": 7},
+        _norm_chan=scanner._norm_chan, bump=scanner.bump, fit_title=scanner.fit_title,
+        headline=scanner.headline, _money=scanner._money, disclosure_text=scanner.disclosure_text,
+        affiliate_on=scanner.affiliate_on, product_link=scanner.product_link,
+        repost_blocked=scanner.repost_blocked, channel_recent_asins=lambda *a, **k: {},
+        make_card_bytes=lambda *a, **k: b"card", save_seen=lambda seen: None,
+        send_deal=lambda caption, image, card, link, handle, buttons=None:
+            (sent.append({"caption": caption, "image": image, "card": card, "link": link}) or "card"),
+    )
+    for k, v in over.items():
+        setattr(sc, k, v)
+    return sc
+
+
+SETTINGS = {"affiliate_tag": "mytag-21", "growth_mode": False, "quiet_hours": None,
+            "max_alerts_per_day": 400, "telegram_per_run": 10, "repost_after_days": 1,
+            "repost_hard_days": 2, "repost_min_drop": 0.10, "suspicious_discount": 70, "delay_between_posts": [0, 0],
+            "lead_channels": ["Chan"], "channel_footer": "FOOT", "direct_max_age_minutes": 90}
+
+
+def ctx():
+    return {"tz": scanner.weekly.tz_of("Africa/Cairo"), "base_tg": 0, "tg_added": 0,
+            "tg_published": [], "posted_new": {"telegram": {}, "facebook": {}}}
+
+
+def test_run_posts_one_product_with_our_tag_and_never_opens_amazon():
+    sent, seen, c = [], {"asins": {}, "fps": {}}, ctx()
+    sc = make_sc(sent)
+
+    def forbid(url):
+        raise AssertionError("an Amazon page was requested")
+    n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
+                   resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
+    assert n == 1                                    # 11 has two products, 12 is too old
+    post = sent[0]
+    assert post["link"] == "https://www.amazon.eg/dp/B012345678?tag=mytag-21"
+    assert "otherchannel" not in post["caption"] + post["link"]
+    assert "1,250" in post["caption"] and "2,000" in post["caption"] and "38%" in post["caption"]
+    assert "البائع" not in post["caption"] and "الشحن" not in post["caption"]   # nothing claimed unchecked
+    assert post["image"] == "https://cdn.example/p10.jpg" and post["card"] == b"card"
+    assert seen["asins"]["B012345678"]["price"] == 1250.0
+    assert c["tg_added"] == 1 and c["stats"]["skip_multi"] == 1 and c["stats"]["direct_skip_old"] == 1
+    # the same page read again posts nothing: every post id is remembered
+    n2 = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
+                    resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
+    assert n2 == 0 and len(sent) == 1
+
+
+def test_same_product_inside_window_is_not_posted_again():
+    sent, c = [], ctx()
+    seen = {"asins": {"B012345678": {"price": 1250.0, "t": time.time() - 3600}}, "fps": {}}
+    n = direct.run(make_sc(sent), SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
+                   resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
+    assert n == 0 and c["stats"]["skip_on_channel"] == 1
+
+
+def test_failed_send_is_retried_next_run_and_not_remembered():
+    sent, c = [], ctx()
+    seen = {"asins": {}, "fps": {}}
+    sc = make_sc(sent, send_deal=lambda *a, **k: "failed")
+    n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
+                   resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
+    assert n == 0 and "B012345678" not in seen["asins"]
+    assert "Chan/10" not in seen["leads"]["posts"]
+
+
+def test_quiet_hours_post_nothing_and_keep_posts_unread():
+    sent, c = [], ctx()
+    seen = {"asins": {}, "fps": {}}
+    s = {**SETTINGS, "quiet_hours": {"start": "00:00", "end": "23:59"}}
+    n = direct.run(make_sc(sent), s, seen, c, fetch=lambda ch: direct.parse_posts(page()),
+                   resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
+    assert n == 0 and not sent and "Chan/10" not in seen["leads"]["posts"]

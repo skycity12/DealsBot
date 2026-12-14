@@ -40,6 +40,7 @@ try:
     import leads          # optional: only needed when settings.lead_channels is used
 except ImportError:
     leads = None
+import direct
 import promos
 import splitter
 import weekly
@@ -2361,6 +2362,9 @@ def main():
     if "LEAD_CHANNELS" in os.environ:
         cfg_settings["lead_channels"] = [c.strip() for c in os.environ["LEAD_CHANNELS"].split(",") if c.strip()]
         print(f"[leads] channels from env: {cfg_settings['lead_channels'] or 'none'}")
+    if "LEAD_DIRECT" in os.environ:
+        cfg_settings["lead_direct"] = os.environ["LEAD_DIRECT"].strip().lower() in ("1", "true", "yes", "on")
+        print(f"[leads] direct mode from env: {cfg_settings['lead_direct']}")
     if "LEAD_MIRROR_ALL" in os.environ:
         cfg_settings["lead_mirror_all"] = os.environ["LEAD_MIRROR_ALL"].strip().lower() in ("1", "true", "yes", "on")
         print(f"[leads] mirror_all from env: {cfg_settings['lead_mirror_all']}")
@@ -2489,7 +2493,12 @@ def main():
     lead_cards = []
     if s.get("lead_channels") and not stop_all:
         try:
-            lead_cards = build_lead_cards(s, seen, ctx, prod_cache)
+            if s.get("lead_direct"):
+                # owner, Dec 14 2026: every new post of the lead channels goes out with
+                # our tag and our template, and no Amazon page is opened (no blocks)
+                direct.run(sys.modules[__name__], s, seen, ctx)
+            else:
+                lead_cards = build_lead_cards(s, seen, ctx, prod_cache)
         except Exception:
             print("[leads] ERROR (normal scanning continues):\n" + traceback.format_exc())
     for source in (["leads:"] if lead_cards else []) + list(config["sources"]):

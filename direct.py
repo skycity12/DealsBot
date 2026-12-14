@@ -1,0 +1,289 @@
+"""Direct mode for the lead channels (owner, Dec 14 2026).
+
+Every new post of the lead channels that names ONE amazon.eg product goes out on our
+channel, without opening a single Amazon page:
+
+  * the ASIN comes from the post's own link (short links are followed only across the
+    approved redirect hosts, see leads.resolve_product);
+  * the link on our post is built from that ASIN with our own affiliate tag, so the
+    source channel's tag never reaches our readers;
+  * title, price and "was" price are read from the post's text, the photo is the
+    post's photo, and the post is laid out with our template;
+  * nothing about the seller or the shipping is claimed, because nothing was checked.
+
+No Amazon request means no robot-check page. The cost is that the price is the source
+channel's word, not the page's: the caption says so ("السعر زي ما نزل في القناة").
+
+`run(sc, s, seen, ctx)` is called from scanner.main with the scanner module as `sc`,
+so this file needs no import of scanner (which would load it a second time).
+"""
+import random
+import re
+import time
+from datetime import datetime, timezone
+from html import escape as html_escape
+
+import requests
+from bs4 import BeautifulSoup
+
+import leads
+import weekly
+
+_AR_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩٫٬،", "0123456789.,,")
+NUM = r"([0-9][0-9,]*(?:\.[0-9]+)?)"
+CUR = r"(?:جنيه|جنية|ج\.م|ج\.?\s*م|EGP|LE|L\.E)"
+PRICE_RES = (
+    re.compile(r"(?:السعر|سعره|بسعر|سعر)\s*(?:الحالي|الان|الآن|اليوم)?\s*[:：]?\s*" + NUM, re.I),
+    re.compile(r"(?:بقى|بقي|بقا|الآن|دلوقتي|دلوقت)\s*[:：]?\s*" + NUM + r"\s*" + CUR, re.I),
+    re.compile(NUM + r"\s*" + CUR, re.I),
+)
+LIST_RES = (
+    re.compile(r"(?:بدلا من|بدلاً من|بدل|كان|السعر قبل|السعر الاصلي|السعر الأصلي)\s*[:：]?\s*" + NUM, re.I),
+)
+EMOJI_RE = re.compile(
+    "[\U0001F000-\U0001FAFF☀-➿⬀-⯿️‍‎‏←-⇿"
+    "■-◿•✅❌]+")
+URL_RE = re.compile(r"https?://\S+|t\.me/\S+|@\w+", re.I)
+SKIP_LINE_RE = re.compile(
+    r"^(?:السعر|بسعر|سعر|بدلا|بدلاً|كان|خصم|وفر|وفّر|اشتري|اشترى|لينك|رابط|للشراء|الرابط|"
+    r"شحن|البائع|الكود|كوبون|اشترك|تابع|انضم|قناة)", re.I)
+BAD_TITLE_RE = re.compile(r"^[\d\s.,%:\-–|/+]+$")
+
+
+def _norm(text):
+    return (text or "").translate(_AR_DIGITS)
+
+
+def _num(raw):
+    try:
+        return float(raw.replace(",", ""))
+    except (ValueError, AttributeError):
+        return None
+
+
+def read_prices(text):
+    """(price, list_price) from the post's own words. A price the text does not state
+    is None, never a guess; a "was" price below the price is dropped."""
+    t = _norm(text)
+    price = None
+    for rx in PRICE_RES:
+        m = rx.search(t)
+        if m:
+            price = _num(m.group(1))
+            if price and price > 0:
+                break
+            price = None
+    if price is None:
+        return None, None
+    list_price = None
+    for rx in LIST_RES:
+        m = rx.search(t)
+        if m:
+            list_price = _num(m.group(1))
+            break
+    if list_price is not None and list_price <= price:
+        list_price = None
+    return price, list_price
+
+
+def read_title(lines):
+    """The first line of the post that reads like a product name."""
+    for raw in lines or []:
+        line = URL_RE.sub(" ", raw or "")
+        line = EMOJI_RE.sub(" ", line)
+        line = re.sub(r"#\S+", " ", line)
+        line = re.sub(r"\s+", " ", line).strip(" -–|:*•·‏‎")
+        if len(line) < 6 or BAD_TITLE_RE.match(line) or SKIP_LINE_RE.match(line):
+            continue
+        # a line made only of a price phrase is not a name
+        if re.fullmatch(r"[\d\s.,]*(?:جنيه|ج\.م|EGP)?", _norm(line)):
+            continue
+        return line[:200]
+    return ""
+
+
+def parse_posts(html):
+    """[{pid, time, text, lines, urls, photo}] for every post on a t.me/s/<channel> page."""
+    by_pid = {pid: (urls, text, lines) for pid, urls, text, lines in
+              [(i[0], i[1], i[2], i[3] if len(i) > 3 else i[2]) for i in leads.parse_channel(html, 100)]}
+    out = []
+    soup = BeautifulSoup(html or "", "html.parser")
+    for msg in soup.select(".tgme_widget_message"):
+        pid = msg.get("data-post")
+        if not pid or pid not in by_pid:
+            continue
+        urls, text, lines = by_pid[pid]
+        if isinstance(lines, str):
+            lines = [x for x in lines.split("\n") if x.strip()]
+        photo = ""
+        wrap = msg.select_one(".tgme_widget_message_photo_wrap")
+        if wrap:
+            m = re.search(r"url\(['\"]?([^'\")]+)", wrap.get("style") or "")
+            photo = m.group(1) if m else ""
+        t = 0.0
+        tag = msg.select_one(".tgme_widget_message_date time")
+        if tag is not None and tag.get("datetime"):
+            try:
+                t = datetime.fromisoformat(tag["datetime"].replace("Z", "+00:00")).timestamp()
+            except ValueError:
+                t = 0.0
+        out.append({"pid": pid, "time": t, "text": text, "lines": lines, "urls": urls,
+                    "photo": photo})
+    return out
+
+
+def post_asins(urls, resolver=None):
+    """-> (asins, reasons). Only Amazon and approved short links are looked at."""
+    resolver = resolver or leads.resolve_product
+    asins, reasons = [], set()
+    for u in urls:
+        if leads.url_kind(u) is None:
+            reasons.add("not_amazon")
+            continue
+        asin, reason = resolver(u)
+        if asin:
+            if asin not in asins:
+                asins.append(asin)
+        else:
+            reasons.add(reason or "skip_category")
+    return asins, reasons
+
+
+def caption_for(sc, s, title, price, list_price):
+    t = html_escape(sc.fit_title(title), quote=False)
+    if price is None:
+        head, price_lines = "💰 <b>عرض النهاردة</b>", []
+    elif list_price:
+        discount = (1 - price / list_price) * 100
+        head = sc.headline(discount, s) if discount >= 10 else "💰 <b>عرض حلو</b>"
+        price_lines = [
+            f"❌ كان: <s>{sc._money(list_price)} جنيه</s>",
+            f"✅ بقى: <b>{sc._money(price)} جنيه</b>",
+            f"📉 خصم <b>{discount:.0f}%</b>",
+        ]
+    else:
+        head, price_lines = "💰 <b>عرض النهاردة</b>", [f"✅ السعر: <b>{sc._money(price)} جنيه</b>"]
+    lines = [head, "", f"🛍 <b>{t}</b>", "", *price_lines, "",
+             "⏱️ السعر زي ما نزل في القناة وممكن يتغير في أي لحظة"]
+    disc = sc.disclosure_text(s)
+    if sc.affiliate_on(s) and disc:
+        lines += ["", html_escape(disc, quote=False)]
+    if s.get("channel_footer"):
+        lines += ["", html_escape(s["channel_footer"], quote=False)]
+    return "\n".join(lines)
+
+
+def _fetch(ch):
+    r = requests.get(f"https://t.me/s/{ch}", headers=leads.UA, timeout=20)
+    if r.status_code != 200:
+        print(f"[direct] {ch}: HTTP {r.status_code}")
+        return []
+    return parse_posts(r.text)
+
+
+def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
+    """Read the lead channels once and publish what is new. Never raises a post's
+    failure into the run: one bad post is logged and skipped."""
+    fetch = fetch or _fetch
+    tz = ctx["tz"]
+    book = seen.setdefault("leads", {"posts": {}, "asins": {}})
+    book.setdefault("posts", {})
+    chans = list(dict.fromkeys(c for c in map(sc._norm_chan, s.get("lead_channels", [])) if c))
+    max_age = float(s.get("direct_max_age_minutes", 90)) * 60
+    per_run = int(s.get("direct_max_per_run", s.get("telegram_per_run", 10)))
+    now = time.time()
+    if "channel_asins" not in ctx:
+        ctx["channel_asins"] = sc.channel_recent_asins(
+            s.get("channel_preview") or s.get("channel_handle") or "Offerhunter2026",
+            s.get("repost_hard_days", 2))
+    posted_run, failures, published = set(), 0, 0
+    print(f"[direct] channels={chans} max_age={max_age / 60:.0f}min per_run={per_run}")
+    for ch in chans:
+        try:
+            posts = fetch(ch)
+        except Exception as e:
+            print(f"[direct] {ch}: {e}")
+            continue
+        new = [p for p in posts if p["pid"] not in book["posts"]]
+        print(f"[direct] {ch}: {len(posts)} posts read, {len(new)} new")
+        sc.bump(ctx, f"lead_read.{ch}", len(posts))
+        sc.bump(ctx, f"lead_new.{ch}", len(new))
+        for p in sorted(new, key=lambda x: x["time"]):
+            pid = p["pid"]
+            book["posts"][pid] = now          # read once, whatever happens next
+            if p["time"] and now - p["time"] > max_age:
+                sc.bump(ctx, "direct_skip_old")
+                continue
+            asins, reasons = post_asins(p["urls"], resolver)
+            if not asins:
+                sc.bump(ctx, "direct_skip_no_product")
+                print(f"[direct] {pid}: no product link ({', '.join(sorted(reasons)) or 'none'})")
+                continue
+            if len(asins) > 1:
+                sc.bump(ctx, "skip_multi")
+                print(f"[direct] {pid}: {len(asins)} products -> dropped (single product only)")
+                continue
+            asin = asins[0]
+            title = read_title(p["lines"])
+            if not title:
+                sc.bump(ctx, "direct_skip_no_title")
+                print(f"[direct] {pid}: {asin} has no readable name -> skipped")
+                continue
+            price, list_price = read_prices(p["text"])
+            if failures >= 3:
+                book["posts"].pop(pid, None)   # not tried: it is read again next run
+                continue
+            if published >= per_run:
+                book["posts"].pop(pid, None)
+                sc.bump(ctx, "direct_deferred_run_cap")
+                continue
+            now_l = datetime.now(tz)
+            if (weekly.in_quiet_hours(now_l, s.get("quiet_hours"))
+                    or ctx["base_tg"] + ctx["tg_added"] >= s["max_alerts_per_day"]):
+                book["posts"].pop(pid, None)
+                sc.bump(ctx, "direct_deferred_quiet_or_cap")
+                continue
+            prev = (seen.get("asins") or {}).get(asin)
+            ref_price = price if price is not None else (prev or {}).get("price")
+            held = bool(prev) and sc.repost_blocked(prev.get("price"), prev.get("t"),
+                                                    ref_price or 0, s)
+            # same rule as publish_telegram: the channel itself is the second memory
+            on_channel = asin in (ctx.get("channel_asins") or {}) and (not prev or held)
+            if asin in posted_run or held or on_channel:
+                sc.bump(ctx, "skip_on_channel")
+                print(f"[direct] {asin}: already on the channel inside the repost window")
+                continue
+            link = sc.product_link(asin, s)
+            caption = caption_for(sc, s, title, price, list_price)
+            card = None
+            if price is not None and not sc.DRY_RUN:
+                disc = ((1 - price / list_price) * 100) if list_price else 0
+                card = sc.make_card_bytes(p["photo"], disc, price, list_price, s)
+            mode = sc.send_deal(caption, p["photo"] or None, card, link,
+                                s.get("channel_handle", ""))
+            print(f"[post][telegram] {asin} mode={mode} | {title[:60]} | {pid}")
+            if sc.DRY_RUN:
+                ctx["posted_new"]["telegram"][asin] = weekly._iso(now_l)
+                ctx["tg_added"] += 1
+                posted_run.add(asin)
+                published += 1
+                continue
+            if mode in ("failed", "none"):
+                failures += 1
+                book["posts"].pop(pid, None)   # nothing went out: try again next run
+                continue
+            posted_run.add(asin)
+            # a post without a price still needs a number here: repost_blocked ignores a 0
+            seen["asins"][asin] = {"price": price if price is not None else 1.0,
+                                   "t": time.time()}
+            sc.save_seen(seen)                 # remember at once, even if the run dies later
+            sc.bump(ctx, f"lead_published.{pid.split('/')[0]}")
+            ctx["posted_new"]["telegram"][asin] = weekly._iso(now_l)
+            ctx["tg_added"] += 1
+            ctx["tg_published"].append({"asin": asin, "title": title, "price": price})
+            published += 1
+            print(f"[direct] {pid}: published #{sc.LAST_SENT.get('message_id')}")
+            lo, hi = s.get("delay_between_posts", [15, 15])
+            sleep(random.uniform(lo, hi))
+    print(f"[direct] published {published} posts this run")
+    return published
