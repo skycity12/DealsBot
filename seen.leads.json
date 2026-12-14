@@ -11761,7 +11761,10 @@
    "Mego_Reviews/34361": 1797237630.749842,
    "Mego_Reviews/34362": 1797238839.0568187,
    "Mego_Reviews/34364": 1797241535.992644,
-   "Mego_Reviews/34363": 1797241535.992644
+   "Mego_Reviews/34363": 1797241535.992644,
+   "AmazonEgyptOffers/23861": 1797242166.014762,
+   "AmazonEgyptOffers/23860": 1797242166.014762,
+   "AmazonEgyptOffers/23859": 1797242166.014762
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -13637,6 +13640,11 @@
     "t": 1797235242.2687843,
     "done": true,
     "source_post": "Mego_Reviews/34360"
+   },
+   "B07QD7RNVV": {
+    "t": 1797242166.014762,
+    "done": false,
+    "source_post": "AmazonEgyptOffers/23859"
    }
   },
   "channels": {
@@ -13660,9 +13668,9 @@
    },
    "AmazonEgyptOffers": {
     "first_seen": 1797066614.0144231,
-    "last_new": 1797230728.7602546,
+    "last_new": 1797242166.014762,
     "bootstrapped": true,
-    "last_added": 1
+    "last_added": 3
    }
   },
   "stats": {
@@ -13725,16 +13733,16 @@
     "skip_permanent_block": 7
    },
    "2026-12-14": {
-    "lead_read.EgyDiscounts": 2228,
+    "lead_read.EgyDiscounts": 2246,
     "lead_new.EgyDiscounts": 5,
     "skip_ambiguous": 28,
-    "lead_queued": 33,
-    "pages_fetched": 36,
-    "lead_read.AmazonEgyptOffers": 2540,
-    "lead_new.AmazonEgyptOffers": 7,
+    "lead_queued": 36,
+    "pages_fetched": 38,
+    "lead_read.AmazonEgyptOffers": 2560,
+    "lead_new.AmazonEgyptOffers": 12,
     "lead_read.Mego_Reviews": 2560,
     "lead_new.Mego_Reviews": 23,
-    "lead_read.Deals3alMashy": 2520,
+    "lead_read.Deals3alMashy": 2540,
     "lead_new.Deals3alMashy": 9,
     "lead_published.Deals3alMashy": 8,
     "fb_skipped_cap": 11,
@@ -13743,7 +13751,7 @@
     "skip_category.EgyDiscounts": 5,
     "lead_published.EgyDiscounts": 1,
     "skip_category_posts.EgyDiscounts": 1,
-    "blocked_pages": 18,
+    "blocked_pages": 20,
     "lead_published.Mego_Reviews": 3,
     "skip_category.Mego_Reviews": 6,
     "lead_published.AmazonEgyptOffers": 1,
@@ -13752,45 +13760,35 @@
    }
   },
   "last_run": {
-   "at": "2026-12-14T11:51:21+02:00",
+   "at": "2026-12-14T11:56:55+02:00",
    "stats": {
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0,
-    "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0
+    "lead_new.AmazonEgyptOffers": 5,
+    "lead_queued": 3,
+    "pages_fetched": 2,
+    "blocked_pages": 2
    },
    "rotation": {
-    "at": "2026-12-14T11:51:21+02:00",
-    "channel": null,
+    "at": "2026-12-14T11:56:55+02:00",
+    "channel": "AmazonEgyptOffers",
     "inspected": [
      "Deals3alMashy",
      "EgyDiscounts",
-     "AmazonEgyptOffers",
-     "Mego_Reviews"
+     "AmazonEgyptOffers"
     ],
-    "source_posts": 0,
-    "product_attempts": 0,
-    "processed": 0,
+    "source_posts": 3,
+    "product_attempts": 2,
+    "processed": 3,
     "legacy_attempts": 0,
     "published": 0,
-    "blocks": 0
+    "blocks": 2
    }
   },
   "block_log": [
-   {
-    "asin": "B087TTC9SN",
-    "at": "2026-12-13T06:21:06+00:00",
-    "gap": 7.1
-   },
-   {
-    "asin": "B0HDT34RRK",
-    "at": "2026-12-13T06:25:42+00:00",
-    "gap": 4.5
-   },
    {
     "asin": "B0HDSXL6BM",
     "at": "2026-12-13T06:26:55+00:00",
@@ -14780,26 +14778,20 @@
     "asin": "B01MCUKH5K",
     "at": "2026-12-14T09:45:47+00:00",
     "gap": 4.6
+   },
+   {
+    "asin": "B0CVNP1C4R",
+    "at": "2026-12-14T09:56:19+00:00",
+    "gap": 4.7
+   },
+   {
+    "asin": "B0DFCHYC21",
+    "at": "2026-12-14T09:56:52+00:00",
+    "gap": 17.3
    }
   ],
-  "rotation_index": 1,
+  "rotation_index": 0,
   "rotation_history": [
-   {
-    "at": "2026-12-14T00:23:01+02:00",
-    "channel": "Deals3alMashy",
-    "inspected": [
-     "EgyDiscounts",
-     "AmazonEgyptOffers",
-     "Mego_Reviews",
-     "Deals3alMashy"
-    ],
-    "source_posts": 1,
-    "product_attempts": 1,
-    "processed": 1,
-    "legacy_attempts": 0,
-    "published": 1,
-    "blocks": 0
-   },
    {
     "at": "2026-12-14T00:25:01+02:00",
     "channel": "Deals3alMashy",
@@ -16691,6 +16683,21 @@
     "legacy_attempts": 0,
     "published": 0,
     "blocks": 0
+   },
+   {
+    "at": "2026-12-14T11:56:55+02:00",
+    "channel": "AmazonEgyptOffers",
+    "inspected": [
+     "Deals3alMashy",
+     "EgyDiscounts",
+     "AmazonEgyptOffers"
+    ],
+    "source_posts": 3,
+    "product_attempts": 2,
+    "processed": 3,
+    "legacy_attempts": 0,
+    "published": 0,
+    "blocks": 2
    }
   ]
  }
