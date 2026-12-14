@@ -12024,12 +12024,6 @@
     "done": true,
     "tries": 0
    },
-   "B0D1M1Y67T": {
-    "t": 1796969472.0767255,
-    "done": true,
-    "requeue": 2,
-    "tries": 0
-   },
    "B07FXRXKN1": {
     "t": 1797193224.770994,
     "done": true,
@@ -13768,16 +13762,16 @@
     "skip_permanent_block": 7
    },
    "2026-12-14": {
-    "lead_read.EgyDiscounts": 1418,
+    "lead_read.EgyDiscounts": 1436,
     "lead_new.EgyDiscounts": 5,
     "skip_ambiguous": 21,
     "lead_queued": 20,
     "pages_fetched": 22,
-    "lead_read.AmazonEgyptOffers": 1640,
+    "lead_read.AmazonEgyptOffers": 1660,
     "lead_new.AmazonEgyptOffers": 0,
-    "lead_read.Mego_Reviews": 1640,
+    "lead_read.Mego_Reviews": 1660,
     "lead_new.Mego_Reviews": 13,
-    "lead_read.Deals3alMashy": 1620,
+    "lead_read.Deals3alMashy": 1640,
     "lead_new.Deals3alMashy": 9,
     "lead_published.Deals3alMashy": 8,
     "fb_skipped_cap": 10,
@@ -13792,7 +13786,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-14T08:10:35+02:00",
+   "at": "2026-12-14T08:12:26+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -13804,7 +13798,7 @@
     "lead_new.AmazonEgyptOffers": 0
    },
    "rotation": {
-    "at": "2026-12-14T08:10:35+02:00",
+    "at": "2026-12-14T08:12:26+02:00",
     "channel": null,
     "inspected": [
      "Mego_Reviews",
@@ -14824,20 +14818,6 @@
   ],
   "rotation_index": 0,
   "rotation_history": [
-   {
-    "at": "2026-12-13T22:40:51+02:00",
-    "channel": "AmazonEgyptOffers",
-    "inspected": [
-     "EgyDiscounts",
-     "AmazonEgyptOffers"
-    ],
-    "source_posts": 3,
-    "product_attempts": 2,
-    "processed": 3,
-    "legacy_attempts": 0,
-    "published": 1,
-    "blocks": 0
-   },
    {
     "at": "2026-12-13T22:44:12+02:00",
     "channel": "Deals3alMashy",
@@ -16693,6 +16673,22 @@
    },
    {
     "at": "2026-12-14T08:10:35+02:00",
+    "channel": null,
+    "inspected": [
+     "Mego_Reviews",
+     "Deals3alMashy",
+     "EgyDiscounts",
+     "AmazonEgyptOffers"
+    ],
+    "source_posts": 0,
+    "product_attempts": 0,
+    "processed": 0,
+    "legacy_attempts": 0,
+    "published": 0,
+    "blocks": 0
+   },
+   {
+    "at": "2026-12-14T08:12:26+02:00",
     "channel": null,
     "inspected": [
      "Mego_Reviews",
