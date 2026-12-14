@@ -13778,16 +13778,16 @@
     "skip_permanent_block": 7
    },
    "2026-12-14": {
-    "lead_read.EgyDiscounts": 1112,
+    "lead_read.EgyDiscounts": 1130,
     "lead_new.EgyDiscounts": 5,
     "skip_ambiguous": 21,
     "lead_queued": 20,
     "pages_fetched": 22,
-    "lead_read.AmazonEgyptOffers": 1300,
+    "lead_read.AmazonEgyptOffers": 1320,
     "lead_new.AmazonEgyptOffers": 0,
-    "lead_read.Mego_Reviews": 1300,
+    "lead_read.Mego_Reviews": 1320,
     "lead_new.Mego_Reviews": 13,
-    "lead_read.Deals3alMashy": 1280,
+    "lead_read.Deals3alMashy": 1300,
     "lead_new.Deals3alMashy": 9,
     "lead_published.Deals3alMashy": 8,
     "fb_skipped_cap": 10,
@@ -13802,7 +13802,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-14T07:31:56+02:00",
+   "at": "2026-12-14T07:32:34+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -13814,7 +13814,7 @@
     "lead_new.AmazonEgyptOffers": 0
    },
    "rotation": {
-    "at": "2026-12-14T07:31:56+02:00",
+    "at": "2026-12-14T07:32:34+02:00",
     "channel": null,
     "inspected": [
      "Mego_Reviews",
@@ -14834,22 +14834,6 @@
   ],
   "rotation_index": 0,
   "rotation_history": [
-   {
-    "at": "2026-12-13T20:32:23+02:00",
-    "channel": null,
-    "inspected": [
-     "Mego_Reviews",
-     "Deals3alMashy",
-     "EgyDiscounts",
-     "AmazonEgyptOffers"
-    ],
-    "source_posts": 0,
-    "product_attempts": 0,
-    "processed": 0,
-    "legacy_attempts": 0,
-    "published": 0,
-    "blocks": 0
-   },
    {
     "at": "2026-12-13T20:34:23+02:00",
     "channel": null,
@@ -16677,6 +16661,22 @@
    },
    {
     "at": "2026-12-14T07:31:56+02:00",
+    "channel": null,
+    "inspected": [
+     "Mego_Reviews",
+     "Deals3alMashy",
+     "EgyDiscounts",
+     "AmazonEgyptOffers"
+    ],
+    "source_posts": 0,
+    "product_attempts": 0,
+    "processed": 0,
+    "legacy_attempts": 0,
+    "published": 0,
+    "blocks": 0
+   },
+   {
+    "at": "2026-12-14T07:32:34+02:00",
     "channel": null,
     "inspected": [
      "Mego_Reviews",
