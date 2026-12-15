@@ -9179,6 +9179,10 @@
   "B0F9BY4DQ5": {
    "price": 2152.0,
    "t": 1797326170.916498
+  },
+  "B0HM3JS4ZR": {
+   "price": 700.0,
+   "t": 1797327026.9630818
   }
  },
  "fps": {
@@ -12384,7 +12388,9 @@
    "Mego_Reviews/34427": 1797326129.1250916,
    "Discontly/40036": 1797326129.1250916,
    "Discontly/40037": 1797326129.1250916,
-   "Discontly/40038": 1797326129.1250916
+   "Discontly/40038": 1797326129.1250916,
+   "Discontly/40041": 1797327019.957349,
+   "Discontly/40042": 1797327019.957349
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -14315,29 +14321,29 @@
     "direct_skip_no_product": 6
    },
    "2026-12-15": {
-    "lead_read.Mego_Reviews": 1560,
+    "lead_read.Mego_Reviews": 1580,
     "lead_new.Mego_Reviews": 21,
-    "lead_read.Deals3alMashy": 1560,
+    "lead_read.Deals3alMashy": 1580,
     "lead_new.Deals3alMashy": 13,
     "lead_published.Deals3alMashy": 7,
-    "lead_read.EgyDiscounts": 1225,
+    "lead_read.EgyDiscounts": 1241,
     "lead_new.EgyDiscounts": 6,
     "skip_on_channel": 22,
     "skip_multi": 11,
-    "lead_read.AmazonEgyptOffers": 1560,
+    "lead_read.AmazonEgyptOffers": 1580,
     "lead_new.AmazonEgyptOffers": 10,
-    "direct_skip_no_product": 10,
+    "direct_skip_no_product": 11,
     "lead_published.EgyDiscounts": 2,
     "direct_skip_old": 19,
-    "lead_read.Discontly": 1062,
-    "lead_new.Discontly": 70,
+    "lead_read.Discontly": 1079,
+    "lead_new.Discontly": 72,
     "lead_published.Mego_Reviews": 9,
     "lead_published.AmazonEgyptOffers": 4,
-    "lead_published.Discontly": 36
+    "lead_published.Discontly": 37
    }
   },
   "last_run": {
-   "at": "2026-12-15T11:25:27+02:00",
+   "at": "2026-12-15T11:30:36+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -14347,8 +14353,10 @@
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0,
-    "lead_read.Discontly": 18,
-    "lead_new.Discontly": 0
+    "lead_read.Discontly": 17,
+    "lead_new.Discontly": 2,
+    "lead_published.Discontly": 1,
+    "direct_skip_no_product": 1
    }
   },
   "block_log": [
