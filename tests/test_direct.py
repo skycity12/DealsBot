@@ -48,15 +48,35 @@ def test_post_2563_price_without_the_word_gneh_and_title_cut_at_the_price():
     assert direct.read_prices("جهاز جديد جدا") == (None, None)
 
 
-def test_post_without_card_still_uploads_the_photo_itself():
+def _run(sc):
+    sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
+    return sent, c, seen
+
+
+def test_picture_comes_from_amazon_by_asin_never_from_the_source():
     from PIL import Image
     sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
-    sc = make_sc(sent, make_card_bytes=lambda *a, **k: None,
-                 download_image=lambda url: Image.new("RGB", (10, 10), "red"))
+    urls, cards = [], []
+    sc = make_sc(sent,
+                 download_image=lambda url: (urls.append(url), Image.new("RGB", (600, 600), "red"))[1],
+                 make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
     n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
                    resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-    assert n == 1 and sent[0]["card"][:2] == b"\xff\xd8"        # JPEG bytes, not a URL
-    assert c["tg_published"] == []                              # Facebook mirror reads full deals only
+    assert n == 1 and "ASIN=B012345678" in urls[0] and "tag=mytag-21" in urls[0]
+    assert cards[0] is not None and sent[0]["card"] == b"card"
+    assert sent[0]["image"] is None                      # the source's photo is never passed on
+    assert not any("cdn.example" in u for u in urls)
+
+
+def test_no_amazon_picture_means_a_card_with_our_logo_not_the_source_photo():
+    from PIL import Image
+    sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
+    cards = []
+    sc = make_sc(sent, download_image=lambda url: Image.new("RGB", (1, 1)),     # placeholder
+                 make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
+    n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
+                   resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
+    assert n == 1 and cards == [None] and sent[0]["image"] is None
 
 
 def test_parse_posts_reads_photo_time_and_links():
@@ -74,7 +94,7 @@ def make_sc(sent, **over):
         headline=scanner.headline, _money=scanner._money, disclosure_text=scanner.disclosure_text,
         affiliate_on=scanner.affiliate_on, product_link=scanner.product_link,
         repost_blocked=scanner.repost_blocked, channel_recent_asins=lambda *a, **k: {},
-        make_card_bytes=lambda *a, **k: b"card", save_seen=lambda seen: None,
+        make_card=lambda *a, **k: b"card", download_image=lambda url: None, save_seen=lambda seen: None,
         send_deal=lambda caption, image, card, link, handle, buttons=None:
             (sent.append({"caption": caption, "image": image, "card": card, "link": link}) or "card"),
     )
@@ -108,7 +128,7 @@ def test_run_posts_one_product_with_our_tag_and_never_opens_amazon():
     assert "otherchannel" not in post["caption"] + post["link"]
     assert "1,250" in post["caption"] and "2,000" in post["caption"] and "38%" in post["caption"]
     assert "البائع" not in post["caption"] and "الشحن" not in post["caption"]   # nothing claimed unchecked
-    assert post["image"] == "https://cdn.example/p10.jpg" and post["card"] == b"card"
+    assert post["image"] is None and post["card"] == b"card"
     assert seen["asins"]["B012345678"]["price"] == 1250.0
     assert c["tg_added"] == 1 and c["stats"]["skip_multi"] == 1 and c["stats"]["direct_skip_old"] == 1
     # the same page read again posts nothing: every post id is remembered

@@ -1578,11 +1578,17 @@ def make_card(product_img, discount, price, list_price, handle, s, cheap=False):
     # small one stayed small). Upscaling is capped so a tiny picture does not turn to mush.
     panel = (30, 30, 1050, 702)
     d.rounded_rectangle(panel, radius=40, fill="white")
-    img = product_img.copy()
-    box_w, box_h = panel[2] - panel[0] - 40, panel[3] - panel[1] - 40
-    scale = min(box_w / img.width, box_h / img.height, 3.0)
-    img = img.resize((max(1, round(img.width * scale)), max(1, round(img.height * scale))), Image.LANCZOS)
-    bg.paste(img, ((panel[0] + panel[2] - img.width) // 2, (panel[1] + panel[3] - img.height) // 2))
+    if product_img is None:
+        # no product photo (direct mode never reuses another channel's picture): our logo
+        lg_big = _logo_circle(440)
+        if lg_big:
+            bg.paste(lg_big, ((panel[0] + panel[2] - 440) // 2, (panel[1] + panel[3] - 440) // 2), lg_big)
+    else:
+        img = product_img.copy()
+        box_w, box_h = panel[2] - panel[0] - 40, panel[3] - panel[1] - 40
+        scale = min(box_w / img.width, box_h / img.height, 3.0)
+        img = img.resize((max(1, round(img.width * scale)), max(1, round(img.height * scale))), Image.LANCZOS)
+        bg.paste(img, ((panel[0] + panel[2] - img.width) // 2, (panel[1] + panel[3] - img.height) // 2))
 
     # badge: discount percentage, or DEAL when there is no discount to show
     has_discount = bool(list_price) and list_price > price and discount > 0
@@ -1633,14 +1639,15 @@ def make_card(product_img, discount, price, list_price, handle, s, cheap=False):
     return out.getvalue()
 
 
-def make_card_bytes(image_url, discount, price, list_price, s, cheap=False, bundle=None):
+def make_card_bytes(image_url, discount, price, list_price, s, cheap=False, bundle=None,
+                    allow_no_photo=False):
     try:
         if bundle:      # one tile per variant, headline = the cheapest one
             data = make_bundle_card(bundle, price, s.get("channel_handle", ""), s)
             print(f"[card] ok bundle ({len(data) // 1024} KB)")
             return data
         img = download_image(image_url)
-        if img is None:
+        if img is None and not allow_no_photo:
             print(f"[card] FAILED: could not download product image ({image_url})")
             return None
         data = make_card(img, discount, price, list_price, s.get("channel_handle", ""), s, cheap=cheap)

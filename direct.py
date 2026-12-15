@@ -7,8 +7,8 @@ channel, without opening a single Amazon page:
     approved redirect hosts, see leads.resolve_product);
   * the link on our post is built from that ASIN with our own affiliate tag, so the
     source channel's tag never reaches our readers;
-  * title, price and "was" price are read from the post's text, the photo is the
-    post's photo, and the post is laid out with our template;
+  * title, price and "was" price are read from the post's text, the picture is
+    Amazon's own image by ASIN (our logo if there is none; never the source's photo), and the post is laid out with our template;
   * nothing about the seller or the shipping is claimed, because nothing was checked.
 
 No Amazon request means no robot-check page. The cost is that the price is the source
@@ -157,16 +157,34 @@ def post_asins(urls, resolver=None):
     return asins, reasons
 
 
-def photo_bytes(sc, url):
-    """The post's own photo as JPEG bytes. Telegram cannot always fetch a t.me CDN
-    link itself (sendPhoto by URL failed on post 2563), so the bot uploads the file."""
-    from io import BytesIO
-    img = sc.download_image(url) if url else None
-    if img is None:
+IMAGE_HOSTS = ("ws-eu.amazon-adsystem.com", "ws-na.amazon-adsystem.com")
+
+
+def amazon_image(sc, asin, s):
+    """The product picture from Amazon's affiliate image service, by ASIN. It is not the
+    product page, so it has no robot check. Another channel's picture (with its own logo
+    on it) is never used. A placeholder (smaller than 150 px) counts as no picture."""
+    tag = s.get("affiliate_tag") or ""
+    for host in IMAGE_HOSTS:
+        url = (f"https://{host}/widgets/q?_encoding=UTF8&ASIN={asin}&Format=_SL600_"
+               f"&ID=AsinImage&MarketPlace=EG&ServiceVersion=20070822&WS=1&tag={tag}")
+        try:
+            img = sc.download_image(url)
+        except Exception as e:                      # a failing image must never stop a post
+            print(f"[direct] image {host}: {e}")
+            img = None
+        if img is not None and min(img.size) >= 150:
+            return img
+    return None
+
+
+def _card(sc, img, disc, price, list_price, s):
+    """Card with Amazon's picture, or with our logo when there is none."""
+    try:
+        return sc.make_card(img, disc, price, list_price, s.get("channel_handle", ""), s)
+    except Exception as e:
+        print(f"[direct] card failed: {e}")
         return None
-    out = BytesIO()
-    img.convert("RGB").save(out, "JPEG", quality=90)
-    return out.getvalue()
 
 
 def caption_for(sc, s, title, price, list_price):
@@ -278,11 +296,11 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
             card = None
             if price is not None and not sc.DRY_RUN:
                 disc = ((1 - price / list_price) * 100) if list_price else 0
-                card = sc.make_card_bytes(p["photo"], disc, price, list_price, s)
-            if card is None and p["photo"] and not sc.DRY_RUN:
-                card = photo_bytes(sc, p["photo"])      # no price / no card: the plain photo
-            mode = sc.send_deal(caption, p["photo"] or None, card, link,
-                                s.get("channel_handle", ""))
+                img = amazon_image(sc, asin, s)
+                sc.bump(ctx, "direct_image_ok" if img is not None else "direct_image_none")
+                # no Amazon picture: the card carries our logo, never the source's photo
+                card = _card(sc, img, disc, price, list_price, s)
+            mode = sc.send_deal(caption, None, card, link, s.get("channel_handle", ""))
             print(f"[post][telegram] {asin} mode={mode} | {title[:60]} | {pid}")
             if sc.DRY_RUN:
                 ctx["posted_new"]["telegram"][asin] = weekly._iso(now_l)
