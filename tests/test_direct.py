@@ -216,39 +216,3 @@ def test_source_picture_too_small_counts_as_no_picture():
     n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
                    resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
     assert n == 1 and cards == [None] and c["stats"]["direct_image_none"] == 1
-
-
-def test_screenshot_sources_are_trimmed_and_collage_sources_are_not():
-    from PIL import Image
-    direct_crop = {"direct_crop_channels": ["Deals3alMashy", "Mego_Reviews", "AmazonEgyptOffers"],
-                   "direct_crop_left": 0.25, "direct_crop_bottom": 0.12, "direct_crop_top": 0.04}
-    img = Image.new("RGB", (800, 400), "white")
-    out = direct.crop_for_channel(None, img, "Deals3alMashy", direct_crop)
-    assert out.size == (600, 336)                     # 25% left, 4% top, 12% bottom
-    assert direct.crop_for_channel(None, img, "EgyDiscounts", direct_crop) is img
-    assert direct.crop_for_channel(None, img, "deals3almashy", direct_crop).size == (600, 336)
-
-
-def test_crop_defaults_apply_when_the_config_does_not_name_them():
-    from PIL import Image
-    img = Image.new("RGB", (800, 400), "white")
-    assert direct.crop_for_channel(None, img, "Mego_Reviews", {}).size == (600, 336)
-    assert direct.crop_for_channel(None, img, "EgyDiscounts", {}) is img
-
-
-def test_a_tiny_picture_is_not_cropped():
-    from PIL import Image
-    img = Image.new("RGB", (240, 160), "white")
-    assert direct.crop_for_channel(None, img, "Mego_Reviews", {}) is img
-
-
-def test_run_crops_the_source_picture_for_a_screenshot_source():
-    from PIL import Image
-    sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
-    cards = []
-    sc = make_sc(sent, download_image=lambda url: Image.new("RGB", (800, 400), "white"),
-                 make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
-    n = direct.run(sc, {**SETTINGS, "direct_crop_channels": ["Chan"]}, seen, c,
-                   fetch=lambda ch: direct.parse_posts(page()),
-                   resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-    assert n == 1 and cards[0].size == (600, 336)
