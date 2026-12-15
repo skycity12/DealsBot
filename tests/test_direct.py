@@ -216,3 +216,68 @@ def test_source_picture_too_small_counts_as_no_picture():
     n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
                    resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
     assert n == 1 and cards == [None] and c["stats"]["direct_image_none"] == 1
+
+
+def test_screenshot_sources_are_trimmed_and_collage_sources_are_not():
+    from PIL import Image
+    direct_crop = {"direct_crop_channels": ["Deals3alMashy", "Mego_Reviews", "AmazonEgyptOffers"],
+                   "direct_crop_left": 0.25, "direct_crop_bottom": 0.12, "direct_crop_top": 0.04}
+    img = Image.new("RGB", (800, 400), "white")
+    out = direct.crop_for_channel(None, img, "Deals3alMashy", direct_crop)
+    assert out.size == (600, 336)                     # 25% left, 4% top, 12% bottom
+    assert direct.crop_for_channel(None, img, "EgyDiscounts", direct_crop) is img
+    assert direct.crop_for_channel(None, img, "deals3almashy", direct_crop).size == (600, 336)
+
+
+def test_crop_defaults_apply_when_the_config_does_not_name_them():
+    from PIL import Image
+    img = Image.new("RGB", (800, 400), "white")
+    assert direct.crop_for_channel(None, img, "Mego_Reviews", {}).size == (600, 336)
+    assert direct.crop_for_channel(None, img, "EgyDiscounts", {}) is img
+
+
+def test_a_tiny_picture_is_not_cropped():
+    from PIL import Image
+    img = Image.new("RGB", (240, 160), "white")
+    assert direct.crop_for_channel(None, img, "Mego_Reviews", {}) is img
+
+
+def test_run_crops_the_source_picture_for_a_screenshot_source():
+    from PIL import Image
+    sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
+    cards = []
+    sc = make_sc(sent, download_image=lambda url: Image.new("RGB", (800, 400), "white"),
+                 make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
+    n = direct.run(sc, {**SETTINGS, "direct_crop_channels": ["Chan"]}, seen, c,
+                   fetch=lambda ch: direct.parse_posts(page()),
+                   resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
+    assert n == 1 and cards[0].size == (600, 336)
+
+def _screenshot(w=800, h=533):
+    """A stand-in for an Amazon page screenshot: white page, left text column, product."""
+    from PIL import Image, ImageDraw
+    im = Image.new("RGB", (w, h), "white")
+    d = ImageDraw.Draw(im)
+    for y in range(16, h - 16, 11):
+        d.line((8, y, int(w * 0.20), y), fill=(70, 70, 70))
+    d.rectangle((int(w * 0.32), 40, int(w * 0.82), h - 60), fill=(40, 60, 120))
+    return im
+
+
+def test_a_page_screenshot_is_still_trimmed():
+    out = direct.crop_for_channel(None, _screenshot(), "Mego_Reviews", {})
+    assert out.size == (600, 448)                     # 800x533 minus 25% left, 4% top, 12% bottom
+
+
+def test_a_real_photo_is_never_trimmed():
+    from PIL import Image
+    portrait = Image.new("RGB", (600, 800), (40, 40, 40))      # card 2750, Camellion pack
+    assert direct.crop_for_channel(None, portrait, "Mego_Reviews", {}) is portrait
+    wide = Image.new("RGB", (800, 533), (35, 45, 35))           # wide but still a photo
+    assert direct.crop_for_channel(None, wide, "Mego_Reviews", {}) is wide
+
+
+def test_a_photo_on_a_light_background_is_not_trimmed_either():
+    from PIL import Image
+    img = Image.new("RGB", (800, 533), (246, 246, 246))         # light, but no flat white
+    assert direct.crop_for_channel(None, img, "Mego_Reviews", {}) is img
