@@ -9011,6 +9011,14 @@
   "B0GQWJF8ZG": {
    "price": 61088.65,
    "t": 1797313827.7595584
+  },
+  "B0DPHN9YBC": {
+   "price": 359.0,
+   "t": 1797314434.505835
+  },
+  "B0CR6Y9MF3": {
+   "price": 4361.0,
+   "t": 1797314444.3504522
   }
  },
  "fps": {
@@ -12147,7 +12155,10 @@
    "AmazonEgyptOffers/23896": 1797313818.207588,
    "Discontly/39989": 1797313818.207588,
    "Discontly/39990": 1797313818.207588,
-   "Discontly/39991": 1797314117.797462
+   "Discontly/39991": 1797314117.797462,
+   "Discontly/39992": 1797314425.5299315,
+   "Discontly/39993": 1797314425.5299315,
+   "Discontly/39994": 1797314425.5299315
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -14078,29 +14089,29 @@
     "direct_skip_no_product": 6
    },
    "2026-12-15": {
-    "lead_read.Mego_Reviews": 720,
+    "lead_read.Mego_Reviews": 740,
     "lead_new.Mego_Reviews": 6,
-    "lead_read.Deals3alMashy": 720,
+    "lead_read.Deals3alMashy": 740,
     "lead_new.Deals3alMashy": 13,
     "lead_published.Deals3alMashy": 7,
-    "lead_read.EgyDiscounts": 553,
+    "lead_read.EgyDiscounts": 569,
     "lead_new.EgyDiscounts": 6,
     "skip_on_channel": 9,
-    "skip_multi": 7,
-    "lead_read.AmazonEgyptOffers": 720,
+    "skip_multi": 8,
+    "lead_read.AmazonEgyptOffers": 740,
     "lead_new.AmazonEgyptOffers": 2,
     "direct_skip_no_product": 3,
     "lead_published.EgyDiscounts": 2,
     "direct_skip_old": 19,
-    "lead_read.Discontly": 240,
-    "lead_new.Discontly": 24,
+    "lead_read.Discontly": 260,
+    "lead_new.Discontly": 27,
     "lead_published.Mego_Reviews": 2,
     "lead_published.AmazonEgyptOffers": 1,
-    "lead_published.Discontly": 1
+    "lead_published.Discontly": 3
    }
   },
   "last_run": {
-   "at": "2026-12-15T07:55:34+02:00",
+   "at": "2026-12-15T08:00:50+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -14111,8 +14122,9 @@
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0,
     "lead_read.Discontly": 20,
-    "lead_new.Discontly": 1,
-    "lead_published.Discontly": 1
+    "lead_new.Discontly": 3,
+    "lead_published.Discontly": 2,
+    "skip_multi": 1
    }
   },
   "block_log": [
