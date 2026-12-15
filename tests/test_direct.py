@@ -53,30 +53,26 @@ def _run(sc):
     return sent, c, seen
 
 
-def test_picture_comes_from_amazon_by_asin_never_from_the_source():
+def test_picture_is_the_source_photo_then_amazon_then_logo():
     from PIL import Image
-    sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
-    urls, cards = [], []
-    sc = make_sc(sent,
-                 download_image=lambda url: (urls.append(url), Image.new("RGB", (600, 600), "red"))[1],
-                 make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
-    n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
-                   resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-    assert n == 1 and "B012345678" in urls[0] and all("B012345678" in u for u in urls)
-    assert cards[0] is not None and sent[0]["card"] == b"card"
-    assert sent[0]["image"] is None                      # the source's photo is never passed on
-    assert not any("cdn.example" in u for u in urls)
+    big = lambda: Image.new("RGB", (600, 600), "red")
 
+    def go(dl):
+        sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
+        urls, cards = [], []
+        sc = make_sc(sent, download_image=lambda url: (urls.append(url), dl(url))[1],
+                     make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
+        n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
+                       resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
+        assert n == 1 and sent[0]["image"] is None and sent[0]["card"] == b"card"
+        return urls, cards
 
-def test_no_amazon_picture_means_a_card_with_our_logo_not_the_source_photo():
-    from PIL import Image
-    sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
-    cards = []
-    sc = make_sc(sent, download_image=lambda url: Image.new("RGB", (1, 1)),     # placeholder
-                 make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
-    n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
-                   resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-    assert n == 1 and cards == [None] and sent[0]["image"] is None
+    urls, cards = go(lambda u: big())                                  # source photo works
+    assert urls == ["https://cdn.example/p10.jpg"] and cards[0] is not None
+    urls, cards = go(lambda u: big() if "B012345678" in u else None)   # falls to Amazon
+    assert urls[0] == "https://cdn.example/p10.jpg" and "B012345678" in urls[1] and cards[0] is not None
+    urls, cards = go(lambda u: None)                                   # neither: our logo
+    assert cards == [None]
 
 
 def test_parse_posts_reads_photo_time_and_links():
