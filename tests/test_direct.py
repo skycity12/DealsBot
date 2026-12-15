@@ -162,3 +162,13 @@ def test_quiet_hours_post_nothing_and_keep_posts_unread():
     n = direct.run(make_sc(sent), s, seen, c, fetch=lambda ch: direct.parse_posts(page()),
                    resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
     assert n == 0 and not sent and "Chan/10" not in seen["leads"]["posts"]
+
+
+def test_text_only_channel_posts_without_any_picture():
+    sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
+    sc = make_sc(sent)
+    st = dict(SETTINGS, direct_text_only_channels=["chan"])
+    n = direct.run(sc, st, seen, c, fetch=lambda ch: direct.parse_posts(page()),
+                   resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
+    assert n == 1 and sent[0]["card"] is None and sent[0]["image"] is None
+    assert "mytag-21" in sent[0]["link"]

@@ -294,7 +294,9 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
             link = sc.product_link(asin, s)
             caption = caption_for(sc, s, title, price, list_price)
             card = None
-            if price is not None and not sc.DRY_RUN:
+            text_only = pid.split("/")[0].lower() in {
+                str(c).lstrip("@").lower() for c in (s.get("direct_text_only_channels") or [])}
+            if price is not None and not sc.DRY_RUN and not text_only:
                 disc = ((1 - price / list_price) * 100) if list_price else 0
                 img = amazon_image(sc, asin, s)
                 sc.bump(ctx, "direct_image_ok" if img is not None else "direct_image_none")
