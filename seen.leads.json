@@ -9023,6 +9023,14 @@
   "B0HLXXYXFM": {
    "price": 15999.0,
    "t": 1797314725.7790556
+  },
+  "B0GCNS5NMN": {
+   "price": 22999.0,
+   "t": 1797315029.0462065
+  },
+  "B0FFH2X7PG": {
+   "price": 5924.0,
+   "t": 1797315045.6154168
   }
  },
  "fps": {
@@ -12164,7 +12172,10 @@
    "Discontly/39993": 1797314425.5299315,
    "Discontly/39994": 1797314425.5299315,
    "Mego_Reviews/34413": 1797314719.716323,
-   "Mego_Reviews/34414": 1797314719.716323
+   "Mego_Reviews/34414": 1797314719.716323,
+   "Mego_Reviews/34415": 1797315022.7497282,
+   "Mego_Reviews/34416": 1797315022.7497282,
+   "Discontly/39995": 1797315022.7497282
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -14095,34 +14106,34 @@
     "direct_skip_no_product": 6
    },
    "2026-12-15": {
-    "lead_read.Mego_Reviews": 760,
-    "lead_new.Mego_Reviews": 8,
-    "lead_read.Deals3alMashy": 760,
+    "lead_read.Mego_Reviews": 780,
+    "lead_new.Mego_Reviews": 10,
+    "lead_read.Deals3alMashy": 780,
     "lead_new.Deals3alMashy": 13,
     "lead_published.Deals3alMashy": 7,
-    "lead_read.EgyDiscounts": 585,
+    "lead_read.EgyDiscounts": 601,
     "lead_new.EgyDiscounts": 6,
-    "skip_on_channel": 10,
+    "skip_on_channel": 11,
     "skip_multi": 8,
-    "lead_read.AmazonEgyptOffers": 760,
+    "lead_read.AmazonEgyptOffers": 780,
     "lead_new.AmazonEgyptOffers": 2,
     "direct_skip_no_product": 3,
     "lead_published.EgyDiscounts": 2,
     "direct_skip_old": 19,
-    "lead_read.Discontly": 280,
-    "lead_new.Discontly": 27,
-    "lead_published.Mego_Reviews": 3,
+    "lead_read.Discontly": 300,
+    "lead_new.Discontly": 28,
+    "lead_published.Mego_Reviews": 4,
     "lead_published.AmazonEgyptOffers": 1,
-    "lead_published.Discontly": 3
+    "lead_published.Discontly": 4
    }
   },
   "last_run": {
-   "at": "2026-12-15T08:05:34+02:00",
+   "at": "2026-12-15T08:10:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 2,
-    "skip_on_channel": 1,
     "lead_published.Mego_Reviews": 1,
+    "skip_on_channel": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
@@ -14130,7 +14141,8 @@
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0,
     "lead_read.Discontly": 20,
-    "lead_new.Discontly": 0
+    "lead_new.Discontly": 1,
+    "lead_published.Discontly": 1
    }
   },
   "block_log": [
