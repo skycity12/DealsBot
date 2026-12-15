@@ -62,7 +62,9 @@ def test_picture_comes_from_amazon_by_asin_never_from_the_source():
                  make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
     n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
                    resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-    assert n == 1 and "ASIN=B012345678" in urls[0] and "tag=mytag-21" in urls[0]
+    assert n == 1
+    assert urls[0] == ("https://images-eu.ssl-images-amazon.com/images/P/"
+                       "B012345678.01.LZZZZZZZ.jpg")
     assert cards[0] is not None and sent[0]["card"] == b"card"
     assert sent[0]["image"] is None                      # the source's photo is never passed on
     assert not any("cdn.example" in u for u in urls)
@@ -95,6 +97,8 @@ def make_sc(sent, **over):
         affiliate_on=scanner.affiliate_on, product_link=scanner.product_link,
         repost_blocked=scanner.repost_blocked, channel_recent_asins=lambda *a, **k: {},
         make_card=lambda *a, **k: b"card", download_image=lambda url: None, save_seen=lambda seen: None,
+        DOMAIN="https://www.amazon.eg", page_pace=lambda *a, **k: None,
+        fetch_page=lambda url, retries=1: "", page_image=lambda html: "",
         send_deal=lambda caption, image, card, link, handle, buttons=None:
             (sent.append({"caption": caption, "image": image, "card": card, "link": link}) or "card"),
     )
@@ -172,3 +176,66 @@ def test_text_only_channel_posts_without_any_picture():
                    resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
     assert n == 1 and sent[0]["card"] is None and sent[0]["image"] is None
     assert "mytag-21" in sent[0]["link"]
+
+
+def _img(size=600, color="red"):
+    from PIL import Image
+    return Image.new("RGB", (size, size), color)
+
+
+def test_free_image_url_is_used_and_the_product_page_is_never_read():
+    direct.PAGE_IMAGE_CACHE.clear()
+    reads = []
+    sc = make_sc([], download_image=lambda url: _img(),
+                 fetch_page=lambda url, retries=1: reads.append(url) or "")
+    img = direct.amazon_image(sc, "B012345678", SETTINGS, ctx())
+    assert img is not None and img.size == (600, 600)
+    assert reads == []                                   # no page request at all
+
+
+def test_placeholder_from_the_free_urls_reads_the_page_once_and_uses_og_image():
+    direct.PAGE_IMAGE_CACHE.clear()
+    reads = []
+    seen_urls = []
+
+    def download(url):
+        seen_urls.append(url)
+        if "/images/P/" in url:
+            return _img(1)                               # 1x1 placeholder
+        return _img(800, "blue")                         # the og:image itself
+
+    sc = make_sc([], download_image=download,
+                 fetch_page=lambda url, retries=1: reads.append(url) or "<html></html>",
+                 page_image=lambda html: "https://m.media-amazon.com/images/I/x.jpg")
+    img = direct.amazon_image(sc, "B012345678", SETTINGS, ctx())
+    assert img is not None and img.size == (800, 800)
+    assert reads == ["https://www.amazon.eg/dp/B012345678"]
+    # the same ASIN is never read twice: the answer is cached for the run
+    direct.amazon_image(sc, "B012345678", SETTINGS, ctx())
+    assert len(reads) == 1        # one page read for the ASIN, never a second
+
+
+def test_blocked_product_page_falls_back_to_the_logo_without_stopping_the_post():
+    direct.PAGE_IMAGE_CACHE.clear()
+    sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
+    cards = []
+
+    def blocked(url, retries=1):
+        raise scanner.PageBlocked("CAPTCHA (blocked)")
+
+    sc = make_sc(sent, download_image=lambda url: _img(1), fetch_page=blocked,
+                 make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
+    n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
+                   resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
+    assert n == 1 and cards == [None] and sent[0]["card"] == b"card"
+
+
+def test_free_url_picture_means_no_page_read_during_a_run():
+    direct.PAGE_IMAGE_CACHE.clear()
+    sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
+    reads = []
+    sc = make_sc(sent, download_image=lambda url: _img(500),
+                 fetch_page=lambda url, retries=1: reads.append(url) or "")
+    n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
+                   resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
+    assert n == 1 and reads == [] and sent[0]["card"] == b"card"
