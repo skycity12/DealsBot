@@ -157,33 +157,23 @@ def post_asins(urls, resolver=None):
     return asins, reasons
 
 
-def _image_urls(asin, tag):
-    q = (f"/widgets/q?_encoding=UTF8&ASIN={asin}&Format=_SL600_&ID=AsinImage"
-         f"&MarketPlace=EG&ServiceVersion=20070822&WS=1&tag={tag}")
-    return [f"https://m.media-amazon.com/images/P/{asin}.01._SL600_.jpg",
-            f"https://images-eu.ssl-images-amazon.com/images/P/{asin}.01.LZZZZZZZ.jpg",
-            f"https://ws-eu.amazon-adsystem.com{q}",
-            f"https://ws-na.amazon-adsystem.com{q}"]
+IMAGE_HOSTS = ("ws-eu.amazon-adsystem.com", "ws-na.amazon-adsystem.com")
 
 
 def amazon_image(sc, asin, s):
-    """The product picture from Amazon's image hosts, by ASIN. These are not the product
-    page, so there is no robot check. Another channel's picture (with its own logo on it)
-    is never used. A placeholder (smaller than 150 px) counts as no picture."""
+    """The product picture from Amazon's affiliate image service, by ASIN. It is not the
+    product page, so it has no robot check. Another channel's picture (with its own logo
+    on it) is never used. A placeholder (smaller than 150 px) counts as no picture."""
     tag = s.get("affiliate_tag") or ""
-    for url in _image_urls(asin, tag):
-        host = url.split("/")[2]
+    for host in IMAGE_HOSTS:
+        url = (f"https://{host}/widgets/q?_encoding=UTF8&ASIN={asin}&Format=_SL600_"
+               f"&ID=AsinImage&MarketPlace=EG&ServiceVersion=20070822&WS=1&tag={tag}")
         try:
             img = sc.download_image(url)
         except Exception as e:                      # a failing image must never stop a post
             print(f"[direct] image {host}: {e}")
-            continue
-        if img is None:
-            print(f"[direct] image {host}: no image")
-        elif min(img.size) < 150:
-            print(f"[direct] image {host}: too small {img.size[0]}x{img.size[1]} (placeholder)")
-        else:
-            print(f"[direct] image {host}: ok {img.size[0]}x{img.size[1]}")
+            img = None
+        if img is not None and min(img.size) >= 150:
             return img
     return None
 
@@ -195,6 +185,23 @@ def _card(sc, img, disc, price, list_price, s):
     except Exception as e:
         print(f"[direct] card failed: {e}")
         return None
+
+
+def source_image(sc, url, s):
+    """The picture the source post itself carries (owner, Dec 15 2026: it is the first
+    choice for the card; our logo stays the last resort). Downloaded once from the
+    public preview URL, so it costs one request to Telegram and nothing to Amazon.
+    Returns None when the post has no picture or it cannot be fetched."""
+    if not url:
+        return None
+    try:
+        img = sc.download_image(url)
+    except Exception as e:                      # a failing image must never stop a post
+        print(f"[direct] source image failed: {str(e)[:90]}")
+        img = None
+    if img is not None and min(img.size) >= 150:
+        return img
+    return None
 
 
 def caption_for(sc, s, title, price, list_price):
@@ -308,9 +315,14 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
                 str(c).lstrip("@").lower() for c in (s.get("direct_text_only_channels") or [])}
             if price is not None and not sc.DRY_RUN and not text_only:
                 disc = ((1 - price / list_price) * 100) if list_price else 0
-                img = amazon_image(sc, asin, s)
-                sc.bump(ctx, "direct_image_ok" if img is not None else "direct_image_none")
-                # no Amazon picture: the card carries our logo, never the source's photo
+                # the source post's own picture first (owner, Dec 15 2026), then Amazon's
+                # picture by ASIN, and our logo only when neither has one
+                img = source_image(sc, p.get("photo"), s)
+                if img is not None:
+                    sc.bump(ctx, "direct_image_source")
+                else:
+                    img = amazon_image(sc, asin, s)
+                    sc.bump(ctx, "direct_image_ok" if img is not None else "direct_image_none")
                 card = _card(sc, img, disc, price, list_price, s)
             mode = sc.send_deal(caption, None, card, link, s.get("channel_handle", ""))
             print(f"[post][telegram] {asin} mode={mode} | {title[:60]} | {pid}")
