@@ -9055,6 +9055,10 @@
   "B0CCVKY1CG": {
    "price": 2500.0,
    "t": 1797316849.9075568
+  },
+  "B0GNHWR9XW": {
+   "price": 1199.0,
+   "t": 1797317438.614596
   }
  },
  "fps": {
@@ -12211,7 +12215,10 @@
    "Discontly/39997": 1797316225.703434,
    "Discontly/39998": 1797316520.4638011,
    "Discontly/39999": 1797316827.3263693,
-   "Discontly/40001": 1797316827.3263693
+   "Discontly/40001": 1797316827.3263693,
+   "Discontly/40002": 1797317429.2249093,
+   "Discontly/40003": 1797317429.2249093,
+   "Discontly/40004": 1797317429.2249093
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -14142,29 +14149,29 @@
     "direct_skip_no_product": 6
    },
    "2026-12-15": {
-    "lead_read.Mego_Reviews": 920,
+    "lead_read.Mego_Reviews": 940,
     "lead_new.Mego_Reviews": 10,
-    "lead_read.Deals3alMashy": 920,
+    "lead_read.Deals3alMashy": 940,
     "lead_new.Deals3alMashy": 13,
     "lead_published.Deals3alMashy": 7,
-    "lead_read.EgyDiscounts": 713,
+    "lead_read.EgyDiscounts": 729,
     "lead_new.EgyDiscounts": 6,
-    "skip_on_channel": 15,
+    "skip_on_channel": 17,
     "skip_multi": 8,
-    "lead_read.AmazonEgyptOffers": 920,
+    "lead_read.AmazonEgyptOffers": 940,
     "lead_new.AmazonEgyptOffers": 9,
     "direct_skip_no_product": 3,
     "lead_published.EgyDiscounts": 2,
     "direct_skip_old": 19,
-    "lead_read.Discontly": 438,
-    "lead_new.Discontly": 33,
+    "lead_read.Discontly": 457,
+    "lead_new.Discontly": 36,
     "lead_published.Mego_Reviews": 4,
     "lead_published.AmazonEgyptOffers": 4,
-    "lead_published.Discontly": 9
+    "lead_published.Discontly": 10
    }
   },
   "last_run": {
-   "at": "2026-12-15T08:45:26+02:00",
+   "at": "2026-12-15T08:50:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -14175,7 +14182,9 @@
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0,
     "lead_read.Discontly": 19,
-    "lead_new.Discontly": 0
+    "lead_new.Discontly": 3,
+    "skip_on_channel": 2,
+    "lead_published.Discontly": 1
    }
   },
   "block_log": [
