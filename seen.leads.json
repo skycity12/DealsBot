@@ -9427,6 +9427,14 @@
   "B0D2LR2DMQ": {
    "price": 3195.0,
    "t": 1797361537.6461484
+  },
+  "B0CBS97398": {
+   "price": 1.0,
+   "t": 1797363628.841052
+  },
+  "B0FN4BTTP8": {
+   "price": 1115.0,
+   "t": 1797363639.1422873
   }
  },
  "fps": {
@@ -12760,7 +12768,9 @@
    "AmazonEgyptOffers/23924": 1797363022.4729793,
    "AmazonEgyptOffers/23925": 1797363022.4729793,
    "AmazonEgyptOffers/23926": 1797363022.4729793,
-   "AmazonEgyptOffers/23927": 1797363022.4729793
+   "AmazonEgyptOffers/23927": 1797363022.4729793,
+   "Mego_Reviews/34450": 1797363625.1008885,
+   "Mego_Reviews/34451": 1797363625.1008885
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -14691,35 +14701,37 @@
     "direct_skip_no_product": 6
    },
    "2026-12-15": {
-    "lead_read.Mego_Reviews": 3980,
-    "lead_new.Mego_Reviews": 43,
-    "lead_read.Deals3alMashy": 3980,
+    "lead_read.Mego_Reviews": 4000,
+    "lead_new.Mego_Reviews": 45,
+    "lead_read.Deals3alMashy": 4000,
     "lead_new.Deals3alMashy": 53,
     "lead_published.Deals3alMashy": 38,
-    "lead_read.EgyDiscounts": 3066,
+    "lead_read.EgyDiscounts": 3080,
     "lead_new.EgyDiscounts": 20,
     "skip_on_channel": 47,
     "skip_multi": 26,
-    "lead_read.AmazonEgyptOffers": 3980,
+    "lead_read.AmazonEgyptOffers": 4000,
     "lead_new.AmazonEgyptOffers": 33,
     "direct_skip_no_product": 17,
     "lead_published.EgyDiscounts": 2,
     "direct_skip_old": 22,
     "lead_read.Discontly": 1316,
     "lead_new.Discontly": 106,
-    "lead_published.Mego_Reviews": 23,
+    "lead_published.Mego_Reviews": 25,
     "lead_published.AmazonEgyptOffers": 14,
     "lead_published.Discontly": 58,
     "direct_image_none": 25,
     "pages_fetched": 1,
-    "direct_image_source": 27
+    "direct_image_source": 28
    }
   },
   "last_run": {
-   "at": "2026-12-15T21:35:29+02:00",
+   "at": "2026-12-15T21:40:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_image_source": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 14,
