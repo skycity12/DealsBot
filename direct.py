@@ -304,7 +304,7 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
             ctx["tg_added"] += 1
             published += 1
             print(f"[direct] {pid}: published #{sc.LAST_SENT.get('message_id')}")
-            lo, hi = s.get("delay_between_posts", [15, 15])
+            lo, hi = s.get("direct_delay_between_posts") or s.get("delay_between_posts", [15, 15])
             sleep(random.uniform(lo, hi))
     print(f"[direct] published {published} posts this run")
     return published
