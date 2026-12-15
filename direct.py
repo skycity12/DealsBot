@@ -157,23 +157,62 @@ def post_asins(urls, resolver=None):
     return asins, reasons
 
 
-IMAGE_HOSTS = ("ws-eu.amazon-adsystem.com", "ws-na.amazon-adsystem.com")
+IMAGE_HOSTS = (
+    # Owner, Dec 15 2026: the old affiliate image widget
+    # (ws-eu/ws-na.amazon-adsystem.com/widgets/q?...) is gone: both names are now
+    # CNAMEs to ws-eu.assoc-amazon.com, which has no A record at all, so every
+    # request failed at DNS and every card fell back to the channel logo. These
+    # two image URLs answer by ASIN alone: no Amazon page read, no robot check.
+    "https://images-eu.ssl-images-amazon.com/images/P/{asin}.01.LZZZZZZZ.jpg",
+    "https://m.media-amazon.com/images/P/{asin}.01.LZZZZZZZ.jpg",
+)
+IMAGE_MIN_SIDE = 150        # anything smaller is a placeholder, not a picture
+PAGE_IMAGE_CACHE = {}       # asin -> the product page's picture URL ("" when it has none)
 
 
-def amazon_image(sc, asin, s):
-    """The product picture from Amazon's affiliate image service, by ASIN. It is not the
-    product page, so it has no robot check. Another channel's picture (with its own logo
-    on it) is never used. A placeholder (smaller than 150 px) counts as no picture."""
-    tag = s.get("affiliate_tag") or ""
-    for host in IMAGE_HOSTS:
-        url = (f"https://{host}/widgets/q?_encoding=UTF8&ASIN={asin}&Format=_SL600_"
-               f"&ID=AsinImage&MarketPlace=EG&ServiceVersion=20070822&WS=1&tag={tag}")
+def _usable(img):
+    """A real picture, not a 1x1 tracking gif or an "image not available" placeholder."""
+    return img is not None and min(img.size) >= IMAGE_MIN_SIDE
+
+
+def amazon_image(sc, asin, s, ctx=None):
+    """The product picture for an ASIN.
+
+    Free image URLs first (no Amazon page). Only when neither has a real picture
+    does this read the product page once for its og:image, so a card still shows
+    the product instead of our logo. The page read is cached per ASIN and never
+    retried, and a failing image never stops a post. Another channel's picture
+    (with its own logo on it) is still never used.
+    """
+    for tpl in IMAGE_HOSTS:
+        url = tpl.format(asin=asin)
         try:
             img = sc.download_image(url)
         except Exception as e:                      # a failing image must never stop a post
-            print(f"[direct] image {host}: {e}")
+            print(f"[direct] image {url.split('/')[2]}: {e}")
             img = None
-        if img is not None and min(img.size) >= 150:
+        if _usable(img):
+            return img
+    cached = PAGE_IMAGE_CACHE.get(asin)
+    if cached is None:
+        cached = ""
+        try:
+            if ctx is not None:
+                sc.page_pace(ctx, s)
+            html = sc.fetch_page(f"{sc.DOMAIN}/dp/{asin}", retries=1)
+            cached = sc.page_image(html) or ""
+            print(f"[direct] image {asin}: no free picture -> product page og:image "
+                  f"{'found' if cached else 'missing'}")
+        except Exception as e:                      # blocked page, network, 404: keep going
+            print(f"[direct] image {asin}: product page failed ({str(e)[:90]})")
+        PAGE_IMAGE_CACHE[asin] = cached
+    if cached:
+        try:
+            img = sc.download_image(cached)
+        except Exception as e:
+            print(f"[direct] image {cached.split('/')[2]}: {e}")
+            img = None
+        if _usable(img):
             return img
     return None
 
@@ -298,7 +337,7 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
                 str(c).lstrip("@").lower() for c in (s.get("direct_text_only_channels") or [])}
             if price is not None and not sc.DRY_RUN and not text_only:
                 disc = ((1 - price / list_price) * 100) if list_price else 0
-                img = amazon_image(sc, asin, s)
+                img = amazon_image(sc, asin, s, ctx)
                 sc.bump(ctx, "direct_image_ok" if img is not None else "direct_image_none")
                 # no Amazon picture: the card carries our logo, never the source's photo
                 card = _card(sc, img, disc, price, list_price, s)
