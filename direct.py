@@ -157,6 +157,10 @@ def post_asins(urls, resolver=None):
     return asins, reasons
 
 
+# Owner-approved crop (Dec 15 2026) for the screenshot-style sources: their corner
+# badge sits inside the left 20% and the bottom 15%, and the product is centre/right.
+DIRECT_CROP_DEFAULTS = {"direct_crop_channels": ["Deals3alMashy", "Mego_Reviews", "AmazonEgyptOffers"],
+                        "direct_crop_left": 0.25, "direct_crop_bottom": 0.12, "direct_crop_top": 0.04}
 IMAGE_HOSTS = ("ws-eu.amazon-adsystem.com", "ws-na.amazon-adsystem.com")
 
 
@@ -202,6 +206,53 @@ def source_image(sc, url, s):
     if img is not None and min(img.size) >= 150:
         return img
     return None
+
+
+def looks_like_page_screenshot(img):
+    """True only for a wide, mostly-white Amazon page screenshot (owner, Dec 15 2026).
+
+    The crop is safe only on the screenshot-style sources. A real photo of a
+    product (card 2750, Dec 15 2026: the Camellion pack on Mego_Reviews) is square
+    or portrait, fills the frame, and has no flat white in it; trimming it cut the
+    brand off. So a picture is treated as a page screenshot only when it is wider
+    than it is tall, at least 45% of it is near-white, and at least 15% is flat
+    pure white (a photo, even on a light background, has almost none)."""
+    w, h = img.size
+    if w <= h:
+        return False
+    small = img.convert("RGB").resize((200, max(1, int(200 * h / w))))
+    data = small.tobytes()
+    n = len(data) // 3
+    white = sum(1 for i in range(0, len(data), 3) if min(data[i], data[i + 1], data[i + 2]) >= 235) / n
+    flat = sum(1 for i in range(0, len(data), 3) if data[i] == 255 and data[i + 1] == 255 and data[i + 2] == 255) / n
+    return white >= 0.45 and flat >= 0.15
+
+
+def crop_for_channel(sc, img, channel, s):
+    """Trim the source channel's corner badge (owner, Dec 15 2026).
+
+    The screenshot-style sources put their logo in the bottom-left corner of an
+    Amazon page screenshot, and the product sits centre/right. Cutting 25% off the
+    left, 12% off the bottom and 4% off the top removes the badge and keeps the
+    whole product. Only the channels named in direct_crop_channels are trimmed:
+    a collage source (EgyDiscounts) would lose its first product instead."""
+    raw = (s["direct_crop_channels"] if "direct_crop_channels" in s
+           else DIRECT_CROP_DEFAULTS["direct_crop_channels"])
+    chans = {str(c).lstrip("@").lower() for c in (raw or [])}
+    if not chans or str(channel or "").lower() not in chans:
+        return img
+    if not looks_like_page_screenshot(img):
+        print(f"[direct] crop skipped for {channel}: picture is not a page screenshot")
+        return img
+    left = float(s.get("direct_crop_left", DIRECT_CROP_DEFAULTS["direct_crop_left"]))
+    bottom = float(s.get("direct_crop_bottom", DIRECT_CROP_DEFAULTS["direct_crop_bottom"]))
+    top = float(s.get("direct_crop_top", DIRECT_CROP_DEFAULTS["direct_crop_top"]))
+    w, h = img.size
+    box = (int(w * left), int(h * top), w, int(h * (1 - bottom)))
+    if box[2] - box[0] < 200 or box[3] - box[1] < 120:
+        print(f"[direct] crop skipped for {channel}: {w}x{h} is too small")
+        return img
+    return img.crop(box)
 
 
 def caption_for(sc, s, title, price, list_price):
@@ -319,6 +370,7 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
                 # picture by ASIN, and our logo only when neither has one
                 img = source_image(sc, p.get("photo"), s)
                 if img is not None:
+                    img = crop_for_channel(sc, img, ch, s)
                     sc.bump(ctx, "direct_image_source")
                 else:
                     img = amazon_image(sc, asin, s)
