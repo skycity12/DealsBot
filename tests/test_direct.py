@@ -53,26 +53,31 @@ def _run(sc):
     return sent, c, seen
 
 
-def test_picture_is_the_source_photo_then_amazon_then_logo():
+def test_source_picture_goes_into_our_own_card():
     from PIL import Image
-    big = lambda: Image.new("RGB", (600, 600), "red")
+    sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
+    urls, cards = [], []
+    sc = make_sc(sent,
+                 download_image=lambda url: (urls.append(url), Image.new("RGB", (600, 600), "red"))[1],
+                 make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
+    n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
+                   resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
+    assert n == 1
+    # the post's own picture feeds our card; its URL is never sent to Telegram as-is
+    assert urls == ["https://cdn.example/p10.jpg"]
+    assert cards[0] is not None and sent[0]["card"] == b"card"
+    assert sent[0]["image"] is None
 
-    def go(dl):
-        sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
-        urls, cards = [], []
-        sc = make_sc(sent, download_image=lambda url: (urls.append(url), dl(url))[1],
-                     make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
-        n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
-                       resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-        assert n == 1 and sent[0]["image"] is None and sent[0]["card"] == b"card"
-        return urls, cards
 
-    urls, cards = go(lambda u: big())                                  # source photo works
-    assert urls == ["https://cdn.example/p10.jpg"] and cards[0] is not None
-    urls, cards = go(lambda u: big() if "B012345678" in u else None)   # falls to Amazon
-    assert urls[0] == "https://cdn.example/p10.jpg" and "B012345678" in urls[1] and cards[0] is not None
-    urls, cards = go(lambda u: None)                                   # neither: our logo
-    assert cards == [None]
+def test_no_amazon_picture_means_a_card_with_our_logo_not_the_source_photo():
+    from PIL import Image
+    sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
+    cards = []
+    sc = make_sc(sent, download_image=lambda url: Image.new("RGB", (1, 1)),     # placeholder
+                 make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
+    n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
+                   resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
+    assert n == 1 and cards == [None] and sent[0]["image"] is None
 
 
 def test_parse_posts_reads_photo_time_and_links():
@@ -168,3 +173,46 @@ def test_text_only_channel_posts_without_any_picture():
                    resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
     assert n == 1 and sent[0]["card"] is None and sent[0]["image"] is None
     assert "mytag-21" in sent[0]["link"]
+
+
+def test_source_post_picture_is_the_first_choice_and_amazon_is_not_asked():
+    from PIL import Image
+    sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
+    urls, cards = [], []
+    sc = make_sc(sent,
+                 download_image=lambda url: (urls.append(url),
+                                             Image.new("RGB", (800, 452), "green"))[1],
+                 make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
+    n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
+                   resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
+    assert n == 1
+    assert urls == ["https://cdn.example/p10.jpg"]      # the post's own picture, nothing else
+    assert cards[0] is not None and cards[0].size == (800, 452)
+    assert c["stats"]["direct_image_source"] == 1
+
+
+def test_a_post_without_a_picture_falls_back_to_amazon_then_the_logo():
+    from PIL import Image
+    sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
+    cards = []
+    sc = make_sc(sent,
+                 download_image=lambda url: (None if "cdn.example" in url
+                                             else Image.new("RGB", (600, 600), "red")),
+                 make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
+    n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
+                   resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
+    assert n == 1 and cards[0] is not None and cards[0].size == (600, 600)
+    assert c["stats"]["direct_image_ok"] == 1
+
+
+def test_source_picture_too_small_counts_as_no_picture():
+    from PIL import Image
+    sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
+    cards = []
+    sc = make_sc(sent,
+                 download_image=lambda url: (Image.new("RGB", (120, 120))
+                                             if "cdn.example" in url else None),
+                 make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
+    n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
+                   resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
+    assert n == 1 and cards == [None] and c["stats"]["direct_image_none"] == 1
