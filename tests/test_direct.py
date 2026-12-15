@@ -62,7 +62,7 @@ def test_picture_comes_from_amazon_by_asin_never_from_the_source():
                  make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
     n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
                    resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-    assert n == 1 and "ASIN=B012345678" in urls[0] and "tag=mytag-21" in urls[0]
+    assert n == 1 and "B012345678" in urls[0] and all("B012345678" in u for u in urls)
     assert cards[0] is not None and sent[0]["card"] == b"card"
     assert sent[0]["image"] is None                      # the source's photo is never passed on
     assert not any("cdn.example" in u for u in urls)

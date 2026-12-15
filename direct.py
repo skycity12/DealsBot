@@ -157,23 +157,33 @@ def post_asins(urls, resolver=None):
     return asins, reasons
 
 
-IMAGE_HOSTS = ("ws-eu.amazon-adsystem.com", "ws-na.amazon-adsystem.com")
+def _image_urls(asin, tag):
+    q = (f"/widgets/q?_encoding=UTF8&ASIN={asin}&Format=_SL600_&ID=AsinImage"
+         f"&MarketPlace=EG&ServiceVersion=20070822&WS=1&tag={tag}")
+    return [f"https://m.media-amazon.com/images/P/{asin}.01._SL600_.jpg",
+            f"https://images-eu.ssl-images-amazon.com/images/P/{asin}.01.LZZZZZZZ.jpg",
+            f"https://ws-eu.amazon-adsystem.com{q}",
+            f"https://ws-na.amazon-adsystem.com{q}"]
 
 
 def amazon_image(sc, asin, s):
-    """The product picture from Amazon's affiliate image service, by ASIN. It is not the
-    product page, so it has no robot check. Another channel's picture (with its own logo
-    on it) is never used. A placeholder (smaller than 150 px) counts as no picture."""
+    """The product picture from Amazon's image hosts, by ASIN. These are not the product
+    page, so there is no robot check. Another channel's picture (with its own logo on it)
+    is never used. A placeholder (smaller than 150 px) counts as no picture."""
     tag = s.get("affiliate_tag") or ""
-    for host in IMAGE_HOSTS:
-        url = (f"https://{host}/widgets/q?_encoding=UTF8&ASIN={asin}&Format=_SL600_"
-               f"&ID=AsinImage&MarketPlace=EG&ServiceVersion=20070822&WS=1&tag={tag}")
+    for url in _image_urls(asin, tag):
+        host = url.split("/")[2]
         try:
             img = sc.download_image(url)
         except Exception as e:                      # a failing image must never stop a post
             print(f"[direct] image {host}: {e}")
-            img = None
-        if img is not None and min(img.size) >= 150:
+            continue
+        if img is None:
+            print(f"[direct] image {host}: no image")
+        elif min(img.size) < 150:
+            print(f"[direct] image {host}: too small {img.size[0]}x{img.size[1]} (placeholder)")
+        else:
+            print(f"[direct] image {host}: ok {img.size[0]}x{img.size[1]}")
             return img
     return None
 
