@@ -281,3 +281,19 @@ def test_a_photo_on_a_light_background_is_not_trimmed_either():
     from PIL import Image
     img = Image.new("RGB", (800, 533), (246, 246, 246))         # light, but no flat white
     assert direct.crop_for_channel(None, img, "Mego_Reviews", {}) is img
+
+
+def test_clean_title_drops_channel_branding_but_keeps_the_product():
+    assert direct.clean_title("شاشة سامسونج 55 بوصة @SomeChannel اشترك في القناة") == "شاشة سامسونج 55 بوصة"
+    assert direct.clean_title("عرض النهاردة ماكينة قهوة 15 بار الحق") == "ماكينة قهوة 15 بار"
+    assert direct.clean_title("سماعة JBL") == "سماعة JBL"          # nothing to drop
+    assert direct.clean_title("@x") == "@x"                          # nothing left: keep the original
+
+
+def test_caption_wording_is_stable_per_product_and_claims_nothing_unchecked():
+    sc = make_sc([])
+    a = direct.caption_for(sc, SETTINGS, "غسالة فريش 7 كيلو", 5000.0, 6000.0)
+    assert a == direct.caption_for(sc, SETTINGS, "غسالة فريش 7 كيلو", 5000.0, 6000.0)
+    for ttl in ("a" * 6, "b" * 7, "c" * 8):
+        c = direct.caption_for(sc, SETTINGS, ttl, 100.0, None)
+        assert "البائع" not in c and "الشحن" not in c and "يتغير" in c

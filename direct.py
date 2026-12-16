@@ -91,6 +91,23 @@ def read_prices(text):
     return price, list_price
 
 
+BRAND_RE = re.compile(
+    r"@\w+|t\.me/\S+|(?:اشترك|اشتركوا|تابعنا|تابعونا|انضم|انضموا|شارك|شاركوا)\b[^|\n]*|"
+    r"(?:قناة|قناه|جروب|جروبنا|قناتنا)\s+\S+(?:\s+\S+)?\s*(?:للعروض|للخصومات)?|"
+    r"(?:عرض|عروض|تخفيض|خصم|كوبون)\s+(?:اليوم|النهاردة|حصري|حصرى|خرافي|مجنون)\b|"
+    r"(?:لفترة محدودة|لفترة محدوده|الحق(?:وا)?|سارع(?:وا)?|كمية محدودة|كميه محدوده)",
+    re.I)
+
+
+def clean_title(t):
+    """Drop the source channel's own branding and calls to action from a product name, so
+    the post reads in our voice. Falls back to the original when nothing is left."""
+    c = BRAND_RE.sub(" ", t or "")
+    c = re.sub(r"[!!؟?]{2,}", "", c)
+    c = re.sub(r"\s+", " ", c).strip(" -–|:*•·‏‎,،.")
+    return c if len(c) >= 6 else (t or "")
+
+
 def read_title(lines):
     """The first line of the post that reads like a product name."""
     for raw in lines or []:
@@ -106,7 +123,7 @@ def read_title(lines):
         # a line made only of a price phrase is not a name
         if re.fullmatch(r"[\d\s.,]*(?:جنيه|ج\.م|EGP)?", _norm(line)):
             continue
-        return line[:200]
+        return clean_title(line)[:200]
     return ""
 
 
@@ -255,22 +272,34 @@ def crop_for_channel(sc, img, channel, s):
     return img.crop(box)
 
 
+HEADS_PLAIN = ["💰 <b>عرض النهاردة</b>", "🛒 <b>عرض جديد</b>", "👀 <b>لقطة النهاردة</b>"]
+HEADS_SMALL = ["💰 <b>عرض حلو</b>", "🛒 <b>سعر كويس</b>", "👌 <b>عرض يستاهل نظرة</b>"]
+NOTES = ["⏱️ السعر زي ما نزل في القناة وممكن يتغير في أي لحظة",
+         "⏱️ السعر ممكن يتغير في أي لحظة، اتأكد منه عند الشراء",
+         "⏱️ السعر زي ما اتنشر، وممكن يتغير قبل ما تطلب"]
+
+
+def _pick(options, key):
+    """Stable choice per product, so a repost of the same product reads the same."""
+    n = sum(ord(ch) for ch in str(key)) if key else 0
+    return options[n % len(options)]
+
+
 def caption_for(sc, s, title, price, list_price):
-    t = html_escape(sc.fit_title(title), quote=False)
+    t = html_escape(sc.fit_title(clean_title(title)), quote=False)
     if price is None:
-        head, price_lines = "💰 <b>عرض النهاردة</b>", []
+        head, price_lines = _pick(HEADS_PLAIN, title), []
     elif list_price:
         discount = (1 - price / list_price) * 100
-        head = sc.headline(discount, s) if discount >= 10 else "💰 <b>عرض حلو</b>"
+        head = sc.headline(discount, s) if discount >= 10 else _pick(HEADS_SMALL, title)
         price_lines = [
             f"❌ كان: <s>{sc._money(list_price)} جنيه</s>",
             f"✅ بقى: <b>{sc._money(price)} جنيه</b>",
             f"📉 خصم <b>{discount:.0f}%</b>",
         ]
     else:
-        head, price_lines = "💰 <b>عرض النهاردة</b>", [f"✅ السعر: <b>{sc._money(price)} جنيه</b>"]
-    lines = [head, "", f"🛍 <b>{t}</b>", "", *price_lines, "",
-             "⏱️ السعر زي ما نزل في القناة وممكن يتغير في أي لحظة"]
+        head, price_lines = _pick(HEADS_PLAIN, title), [f"✅ السعر: <b>{sc._money(price)} جنيه</b>"]
+    lines = [head, "", f"🛍 <b>{t}</b>", "", *price_lines, "", _pick(NOTES, title)]
     disc = sc.disclosure_text(s)
     if sc.affiliate_on(s) and disc:
         lines += ["", html_escape(disc, quote=False)]
