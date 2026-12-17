@@ -361,8 +361,8 @@ def test_description_is_the_source_text_minus_links_branding_and_repeated_prices
                    "🔹 Club De Nuit Intense Man: عطر شرقي خشبي حار", "🔹 Club De Nuit Woman: ازهار وفاكهة"]
     sc = make_sc([])
     cap = direct.caption_for(sc, SETTINGS, title, 2494.0, 3100.0, got)
-    assert "الوصف" in cap and "Club De Nuit Woman" in cap and len(cap) < 1000
-    assert "الوصف" not in direct.caption_for(sc, SETTINGS, title, 2494.0, 3100.0)
+    assert "الوصف" not in cap and "Club De Nuit Woman" in cap and len(cap) < 1000
+    assert "Club De Nuit Woman" not in direct.caption_for(sc, SETTINGS, title, 2494.0, 3100.0)
     long = direct.read_specs(["وصف طويل رقم %d للمنتج هنا" % i for i in range(60)], "x")
     assert 0 < len(long) < 60 and sum(len(x) for x in long) <= direct.SPEC_MAX_CHARS
 

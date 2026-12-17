@@ -361,7 +361,7 @@ def caption_for(sc, s, title, price, list_price, specs=None):
         head, price_lines = _pick(HEADS_PLAIN, title), [f"✅ السعر: <b>{sc._money(price)} جنيه</b>"]
     lines = [head, "", f"🛍 <b>{t}</b>", "", *price_lines]
     if specs:
-        lines += ["", "📋 <b>الوصف:</b>"] + [f"{html_escape(x, quote=False)}" for x in specs]
+        lines += [""] + [f"{html_escape(x, quote=False)}" for x in specs]
     lines += ["", _pick(NOTES, title)]
     disc = sc.disclosure_text(s)
     if sc.affiliate_on(s) and disc:
