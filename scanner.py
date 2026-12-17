@@ -2238,7 +2238,7 @@ FB_PAGE_MIN_GAP_MINUTES = 110      # one page post at most every 110 minutes
 FB_PAGE_WINDOW = (9, 21)            # Cairo hours: first allowed 09:00, last allowed before 21:00
 
 
-def fb_page_slot_open(posted_fb, now_l):
+def fb_page_slot_open(posted_fb, now_l, gap_range=None):
     """Page cadence gate (owner's rule, Dec 8 2026): the Facebook page gets a post
     only if the previous page post is at least 110 minutes old, and only between
     09:00 and 21:00 Cairo. Telegram is unaffected: in split mode a deal skipped
@@ -2253,7 +2253,17 @@ def fb_page_slot_open(posted_fb, now_l):
         return True
     if last.tzinfo is None:
         last = last.replace(tzinfo=timezone.utc)
-    return (now_l - last.astimezone(now_l.tzinfo)) >= timedelta(minutes=FB_PAGE_MIN_GAP_MINUTES)
+    return (now_l - last.astimezone(now_l.tzinfo)) >= timedelta(minutes=fb_gap_minutes(last, gap_range))
+
+
+def fb_gap_minutes(last, gap_range=None):
+    """The wait after a page post is not a fixed number: it is drawn between the two limits
+    (owner, Dec 17 2026: no fixed rhythm, so the page never looks like a bot or spam).
+    The draw is derived from the last post's own time, so every run agrees on it and it
+    does not need to be stored."""
+    lo, hi = (gap_range or (FB_PAGE_MIN_GAP_MINUTES, FB_PAGE_MIN_GAP_MINUTES))
+    lo, hi = float(lo), max(float(lo), float(hi))
+    return random.Random(int(last.timestamp())).uniform(lo, hi)
 
 
 def publish_facebook(deals, ctx):
@@ -2302,7 +2312,7 @@ def publish_facebook(deals, ctx):
         now_l = datetime.now(tz)
         posted_fb = dict(ctx["st0"].get("posted", {}).get("facebook", {}) or {})
         posted_fb.update(ctx.get("posted_new", {}).get("facebook", {}) or {})
-        slot_open = fb_page_slot_open(posted_fb, now_l)
+        slot_open = fb_page_slot_open(posted_fb, now_l, s.get("fb_gap_minutes"))
         if (
             weekly.in_quiet_hours(now_l, s.get("quiet_hours"))
             or ctx["base_fb"] + ctx["fb_added"] >= s["fb_max_per_day"]

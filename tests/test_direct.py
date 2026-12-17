@@ -329,3 +329,22 @@ def test_facebook_mirror_ignores_the_old_amazon_block_list():
             m.patch.object(scanner.weekly, "in_quiet_hours", return_value=False):
         scanner.publish_facebook([deal], c)
     assert "B012345678" in c["posted_new"]["facebook"]
+
+
+def test_facebook_gap_is_random_but_the_same_for_every_run():
+    from datetime import datetime, timedelta, timezone
+    tz = scanner.weekly.tz_of("Africa/Cairo")
+    gaps = set()
+    for i in range(30):
+        last = datetime(2026, 12, 17, 9, 0, tzinfo=timezone.utc) + timedelta(minutes=7 * i)
+        g = scanner.fb_gap_minutes(last, [70, 160])
+        assert 70 <= g <= 160 and g == scanner.fb_gap_minutes(last, [70, 160])
+        gaps.add(round(g))
+    assert len(gaps) > 15                               # not a fixed rhythm
+    now = datetime(2026, 12, 17, 12, 0, tzinfo=tz)
+    last = now - timedelta(minutes=60)
+    assert scanner.fb_page_slot_open({"a": last.isoformat()}, now, [70, 160]) is False
+    assert scanner.fb_page_slot_open({"a": (now - timedelta(minutes=161)).isoformat()}, now, [70, 160]) is True
+    # without a range the old fixed 110 minutes still applies
+    assert scanner.fb_page_slot_open({"a": (now - timedelta(minutes=109)).isoformat()}, now) is False
+    assert scanner.fb_page_slot_open({"a": (now - timedelta(minutes=111)).isoformat()}, now) is True

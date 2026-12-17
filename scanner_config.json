@@ -27,6 +27,7 @@
     "dry_run": false,
     "lead_direct": true,
     "direct_facebook": true,
+    "fb_gap_minutes": [70, 160],
     "direct_max_age_minutes": 90,
     "direct_max_per_run": 30,
     "direct_delay_between_posts": [6, 10],
