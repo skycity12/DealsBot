@@ -348,3 +348,16 @@ def test_facebook_gap_is_random_but_the_same_for_every_run():
     # without a range the old fixed 110 minutes still applies
     assert scanner.fb_page_slot_open({"a": (now - timedelta(minutes=109)).isoformat()}, now) is False
     assert scanner.fb_page_slot_open({"a": (now - timedelta(minutes=111)).isoformat()}, now) is True
+
+
+def test_specs_keep_the_product_details_and_drop_claims_and_branding():
+    title = "ماكينة قهوة ديلونجي 15 بار"
+    lines = ["🔥 ماكينة قهوة ديلونجي 15 بار بسعر 5000 جنيه", "قدرة 1450 وات", "لون ستانلس ستيل",
+             "سعة الخزان 1.1 لتر", "شحن مجاني من البائع", "ضمان سنتين", "كوبون خصم 10%",
+             "اشترك في @SomeChannel", "https://amzn.to/x", "السعر قبل 6000 جنيه", "ماكينة قهوة ديلونجي 15 بار"]
+    assert direct.read_specs(lines, title) == ["قدرة 1450 وات", "لون ستانلس ستيل", "سعة الخزان 1.1 لتر"]
+    sc = make_sc([])
+    cap = direct.caption_for(sc, SETTINGS, title, 5000.0, 6000.0, ["قدرة 1450 وات"])
+    assert "المواصفات" in cap and "قدرة 1450 وات" in cap and len(cap) < 1000
+    assert "المواصفات" not in direct.caption_for(sc, SETTINGS, title, 5000.0, 6000.0)
+    assert len(direct.read_specs(["خط رقم %d من المنتج" % i for i in range(30)], "x")) <= direct.SPEC_MAX_LINES

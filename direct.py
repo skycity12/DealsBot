@@ -127,6 +127,38 @@ def read_title(lines):
     return ""
 
 
+SPEC_DROP_RE = re.compile(
+    r"https?://|t\.me|@\w|www\.|\.com|(?:جنيه|جنية|ج\.م|EGP|L\.?E)\b|\d\s*ج(?![\u0600-\u06FF])|"
+    r"شحن|توصيل|بائع|البائع|يباع|مبيعات|مخزون|الكمية|كمية|ضمان|كوبون|كود|خصم|وفر|وفّر|"
+    r"السعر|سعر|اشترك|تابع|انضم|قناة|قناتنا|جروب|لينك|رابط|للشراء|اطلب|احجز|الحق|سارع|"
+    r"عرض|تخفيض|فرصة|هوا?مش|بدلا|بدلاً", re.I)
+SPEC_MAX_LINES, SPEC_MAX_CHARS = 6, 420
+
+
+def read_specs(lines, title):
+    """The spec lines of the source post (size, colour, power...), cleaned. Anything that
+    talks about price, shipping, seller, warranty, coupons or the source channel is left
+    out, so the post never claims what we have not checked."""
+    out, total, name = [], 0, _norm(title or "")
+    for raw in lines or []:
+        line = EMOJI_RE.sub(" ", URL_RE.sub(" ", raw or ""))
+        line = re.sub(r"#\S+", " ", line)
+        line = re.sub(r"\s+", " ", line).strip(" -–|:*•·\u200f\u200e")
+        if not (6 <= len(line) <= 140) or BAD_TITLE_RE.match(line):
+            continue
+        n = _norm(line)
+        if name and (n in name or name in n or n[:25] == name[:25]):
+            continue                                     # the product name itself
+        if SPEC_DROP_RE.search(line) or SKIP_LINE_RE.match(line):
+            continue
+        if line in out or total + len(line) > SPEC_MAX_CHARS:
+            continue
+        out.append(line); total += len(line)
+        if len(out) >= SPEC_MAX_LINES:
+            break
+    return out
+
+
 def parse_posts(html):
     """[{pid, time, text, lines, urls, photo}] for every post on a t.me/s/<channel> page."""
     by_pid = {pid: (urls, text, lines) for pid, urls, text, lines in
@@ -285,7 +317,7 @@ def _pick(options, key):
     return options[n % len(options)]
 
 
-def caption_for(sc, s, title, price, list_price):
+def caption_for(sc, s, title, price, list_price, specs=None):
     t = html_escape(sc.fit_title(clean_title(title)), quote=False)
     if price is None:
         head, price_lines = _pick(HEADS_PLAIN, title), []
@@ -299,13 +331,19 @@ def caption_for(sc, s, title, price, list_price):
         ]
     else:
         head, price_lines = _pick(HEADS_PLAIN, title), [f"✅ السعر: <b>{sc._money(price)} جنيه</b>"]
-    lines = [head, "", f"🛍 <b>{t}</b>", "", *price_lines, "", _pick(NOTES, title)]
+    lines = [head, "", f"🛍 <b>{t}</b>", "", *price_lines]
+    if specs:
+        lines += ["", "📋 <b>المواصفات:</b>"] + [f"▫️ {html_escape(x, quote=False)}" for x in specs]
+    lines += ["", _pick(NOTES, title)]
     disc = sc.disclosure_text(s)
     if sc.affiliate_on(s) and disc:
         lines += ["", html_escape(disc, quote=False)]
     if s.get("channel_footer"):
         lines += ["", html_escape(s["channel_footer"], quote=False)]
-    return "\n".join(lines)
+    text = "\n".join(lines)
+    if specs and len(text) > 980:                     # Telegram caps a photo caption at 1024
+        return caption_for(sc, s, title, price, list_price, specs[:-1] if len(specs) > 1 else None)
+    return text
 
 
 def facebook_mirror(sc, s, ctx, asin, title, price, list_price, link, caption, card):
@@ -408,7 +446,8 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
                 print(f"[direct] {asin}: already on the channel inside the repost window")
                 continue
             link = sc.product_link(asin, s)
-            caption = caption_for(sc, s, title, price, list_price)
+            caption = caption_for(sc, s, title, price, list_price,
+                                  read_specs(p["lines"], title) if s.get("direct_specs", True) else None)
             card = None
             text_only = pid.split("/")[0].lower() in {
                 str(c).lstrip("@").lower() for c in (s.get("direct_text_only_channels") or [])}
