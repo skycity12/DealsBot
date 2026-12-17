@@ -361,3 +361,8 @@ def test_specs_keep_the_product_details_and_drop_claims_and_branding():
     assert "المواصفات" in cap and "قدرة 1450 وات" in cap and len(cap) < 1000
     assert "المواصفات" not in direct.caption_for(sc, SETTINGS, title, 5000.0, 6000.0)
     assert len(direct.read_specs(["خط رقم %d من المنتج" % i for i in range(30)], "x")) <= direct.SPEC_MAX_LINES
+
+
+def test_english_link_labels_never_reach_the_post():
+    assert direct.read_specs(["Offer link", "🔗 Offer Link 👇", "Buy now", "قدرة 1450 وات"], "x") == ["قدرة 1450 وات"]
+    assert "offer" not in direct.clean_title("شاشة سامسونج 55 بوصة offer link").lower()

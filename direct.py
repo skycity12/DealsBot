@@ -92,6 +92,7 @@ def read_prices(text):
 
 
 BRAND_RE = re.compile(
+    r"\b(?:offers?|deals?|buy|shop)\s*(?:now\s*)?links?\b|\blinks?\s*(?:here|below)\b|رابط العرض|لينك العرض|"
     r"@\w+|t\.me/\S+|(?:اشترك|اشتركوا|تابعنا|تابعونا|انضم|انضموا|شارك|شاركوا)\b[^|\n]*|"
     r"(?:قناة|قناه|جروب|جروبنا|قناتنا)\s+\S+(?:\s+\S+)?\s*(?:للعروض|للخصومات)?|"
     r"(?:عرض|عروض|تخفيض|خصم|كوبون)\s+(?:اليوم|النهاردة|حصري|حصرى|خرافي|مجنون)\b|"
@@ -131,7 +132,9 @@ SPEC_DROP_RE = re.compile(
     r"https?://|t\.me|@\w|www\.|\.com|(?:جنيه|جنية|ج\.م|EGP|L\.?E)\b|\d\s*ج(?![\u0600-\u06FF])|"
     r"شحن|توصيل|بائع|البائع|يباع|مبيعات|مخزون|الكمية|كمية|ضمان|كوبون|كود|خصم|وفر|وفّر|"
     r"السعر|سعر|اشترك|تابع|انضم|قناة|قناتنا|جروب|لينك|رابط|للشراء|اطلب|احجز|الحق|سارع|"
-    r"عرض|تخفيض|فرصة|هوا?مش|بدلا|بدلاً", re.I)
+    r"عرض|تخفيض|فرصة|هوا?مش|بدلا|بدلاً|"
+    r"\b(?:offers?|links?|buy|shop|order|click|deals?|sale|price|coupon|code|telegram|channel|"
+    r"join|subscribe|follow|amazon|amzn|discount|off)\b", re.I)
 SPEC_MAX_LINES, SPEC_MAX_CHARS = 6, 420
 
 
