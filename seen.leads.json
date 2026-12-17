@@ -10067,6 +10067,10 @@
   "B0C5VVNBLV": {
    "price": 299.0,
    "t": 1797540677.4172068
+  },
+  "B0HF5HN6CQ": {
+   "price": 84.0,
+   "t": 1797543925.7761276
   }
  },
  "fps": {
@@ -13827,7 +13831,8 @@
    "EgyDiscounts/14274": 1797542123.0169554,
    "Deals3alMashy/19182": 1797543020.8184927,
    "Deals3alMashy/19183": 1797543342.3429494,
-   "Deals3alMashy/19184": 1797543652.2287967
+   "Deals3alMashy/19184": 1797543652.2287967,
+   "Deals3alMashy/19185": 1797543919.2994843
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -15802,15 +15807,15 @@
     "direct_skip_no_title": 1
    },
    "2026-12-17": {
-    "lead_read.Mego_Reviews": 4540,
+    "lead_read.Mego_Reviews": 4560,
     "lead_new.Mego_Reviews": 78,
-    "lead_read.Deals3alMashy": 4540,
-    "lead_new.Deals3alMashy": 58,
-    "lead_read.EgyDiscounts": 4176,
+    "lead_read.Deals3alMashy": 4560,
+    "lead_new.Deals3alMashy": 59,
+    "lead_read.EgyDiscounts": 4194,
     "lead_new.EgyDiscounts": 29,
-    "lead_read.AmazonEgyptOffers": 4540,
+    "lead_read.AmazonEgyptOffers": 4560,
     "lead_new.AmazonEgyptOffers": 44,
-    "direct_image_source": 103,
+    "direct_image_source": 104,
     "lead_published.Mego_Reviews": 44,
     "direct_skip_old": 1,
     "direct_skip_no_product": 19,
@@ -15818,19 +15823,21 @@
     "skip_on_channel": 37,
     "skip_permanent_block": 1,
     "lead_published.AmazonEgyptOffers": 24,
-    "fb_skipped_cap": 95,
+    "fb_skipped_cap": 96,
     "lead_published.EgyDiscounts": 10,
-    "lead_published.Deals3alMashy": 33
+    "lead_published.Deals3alMashy": 34
    }
   },
   "last_run": {
-   "at": "2026-12-17T23:40:57+02:00",
+   "at": "2026-12-17T23:45:34+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "skip_multi": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
