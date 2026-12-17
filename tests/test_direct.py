@@ -297,3 +297,21 @@ def test_caption_wording_is_stable_per_product_and_claims_nothing_unchecked():
     for ttl in ("a" * 6, "b" * 7, "c" * 8):
         c = direct.caption_for(sc, SETTINGS, ttl, 100.0, None)
         assert "البائع" not in c and "الشحن" not in c and "يتغير" in c
+
+
+def test_facebook_mirror_hands_the_telegram_post_to_the_page_rules():
+    sent, seen, c = [], {"asins": {}, "fps": {}}, ctx()
+    c["fb_creds"] = {}
+    got = []
+    sc = make_sc(sent, publish_facebook=lambda deals, cx: got.extend(deals),
+                 fbf=scanner.fbf, affiliate_on=lambda s: True, disclosure_text=lambda s: "")
+    st = dict(SETTINGS, direct_facebook=True)
+    direct.run(sc, st, seen, c, fetch=lambda ch: direct.parse_posts(page()),
+               resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
+    assert len(got) == 1 and got[0]["fb_text"] and "mytag-21" in got[0]["fb_text"]
+    assert "B012345678" in got[0]["asin"]
+    # off by default: nothing reaches the page
+    got.clear(); c2 = ctx(); c2["fb_creds"] = {}
+    direct.run(sc, SETTINGS, {"asins": {}, "fps": {}}, c2, fetch=lambda ch: direct.parse_posts(page()),
+               resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
+    assert got == []

@@ -308,6 +308,25 @@ def caption_for(sc, s, title, price, list_price):
     return "\n".join(lines)
 
 
+def facebook_mirror(sc, s, ctx, asin, title, price, list_price, link, caption, card):
+    """Offer the post just published on Telegram to the Facebook page. The page's own rules
+    (one post per 110 minutes, 09:00-21:00 Cairo, daily cap, token check, dry-run flag) are
+    applied by scanner.publish_facebook, so most posts are simply not mirrored."""
+    if not s.get("direct_facebook") or "fb_creds" not in ctx:
+        return
+    try:
+        handle = (s.get("channel_handle") or "").lstrip("@")
+        text = sc.fbf.mirror_telegram_post(caption, sc.affiliate_on(s), sc.disclosure_text(s))
+        text += f"\n\n🔗 رابط الشراء: {link}"
+        if handle and s.get("facebook_promote_channel", True):
+            text += f"\n📢 عروض أكتر على التليجرام: https://t.me/{handle}"
+        deal = {"asin": asin, "title": title, "price": price or 0.0, "list_price": list_price,
+                "link": link, "image": None, "fb_text": text, "fb_card": card, "cand": {}}
+        sc.publish_facebook([deal], ctx)
+    except Exception as e:                    # the page must never stop Telegram posting
+        print(f"[direct] facebook mirror failed (Telegram unaffected): {str(e)[:120]}")
+
+
 def _fetch(ch):
     r = requests.get(f"https://t.me/s/{ch}", headers=leads.UA, timeout=20)
     if r.status_code != 200:
@@ -427,6 +446,7 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
             ctx["tg_added"] += 1
             published += 1
             print(f"[direct] {pid}: published #{sc.LAST_SENT.get('message_id')}")
+            facebook_mirror(sc, s, ctx, asin, title, price, list_price, link, caption, card)
             lo, hi = s.get("direct_delay_between_posts") or s.get("delay_between_posts", [15, 15])
             sleep(random.uniform(lo, hi))
     print(f"[direct] published {published} posts this run")

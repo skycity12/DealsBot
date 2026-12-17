@@ -2326,7 +2326,10 @@ def publish_facebook(deals, ctx):
         card = None
         handle = (s.get("channel_handle") or "").lstrip("@")
         channel_link = f"https://t.me/{handle}" if handle and s.get("facebook_promote_channel", True) else None
-        if s.get("facebook_mirror_telegram", True):
+        if d.get("fb_text") is not None:
+            # direct mode: the post is already written (same words and card as Telegram)
+            text, card = d["fb_text"], (None if fb_dry else d.get("fb_card"))
+        elif s.get("facebook_mirror_telegram", True):
             # identical to the Telegram post (same caption lines, prices included,
             # same branded card); only HTML is stripped and the buy link is a line
             caption = build_caption(
