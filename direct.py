@@ -128,37 +128,46 @@ def read_title(lines):
     return ""
 
 
+# Lines of the source post that are not part of the description: calls to follow the
+# source channel, link labels, and claims about seller, shipping or coupons that we have
+# not checked ourselves.
 SPEC_DROP_RE = re.compile(
-    r"https?://|t\.me|@\w|www\.|\.com|(?:جنيه|جنية|ج\.م|EGP|L\.?E)\b|\d\s*ج(?![\u0600-\u06FF])|"
-    r"شحن|توصيل|بائع|البائع|يباع|مبيعات|مخزون|الكمية|كمية|ضمان|كوبون|كود|خصم|وفر|وفّر|"
-    r"السعر|سعر|اشترك|تابع|انضم|قناة|قناتنا|جروب|لينك|رابط|للشراء|اطلب|احجز|الحق|سارع|"
-    r"عرض|تخفيض|فرصة|هوا?مش|بدلا|بدلاً|"
-    r"\b(?:offers?|links?|buy|shop|order|click|deals?|sale|price|coupon|code|telegram|channel|"
-    r"join|subscribe|follow|amazon|amzn|discount|off)\b", re.I)
-SPEC_MAX_LINES, SPEC_MAX_CHARS = 6, 420
+    r"اشترك|اشتركوا|تابع|انضم|شارك(?:وا)?\s+القناة|قناتنا|جروب|"
+    r"لينك|رابط|للشراء|اطلب|احجز|الحق|سارع|"
+    r"شحن|توصيل|بائع|البائع|يباع|مبيعات|مخزون|كوبون|كود\s*خصم|"
+    r"\b(?:offers?\s*link|links?|buy|shop|order|click|telegram|channel|join|subscribe|follow|"
+    r"amzn|coupon|promo\s*code)\b", re.I)
+SPEC_MAX_LINE, SPEC_MAX_CHARS = 170, 560
 
 
-def read_specs(lines, title):
-    """The spec lines of the source post (size, colour, power...), cleaned. Anything that
-    talks about price, shipping, seller, warranty, coupons or the source channel is left
-    out, so the post never claims what we have not checked."""
+def read_specs(lines, title, price=None, list_price=None):
+    """The description of the source post, in its own order and wording: the headline above
+    it (when it says more than the product name) and every description line after it.
+    Links, @channels, calls to follow the source channel and claims about seller, shipping
+    or coupons are left out, and so are lines that only repeat the price we already show."""
+    shown = {x for x in (price, list_price) if x}
     out, total, name = [], 0, _norm(title or "")
     for raw in lines or []:
-        line = EMOJI_RE.sub(" ", URL_RE.sub(" ", raw or ""))
+        line = URL_RE.sub(" ", raw or "")
         line = re.sub(r"#\S+", " ", line)
-        line = re.sub(r"\s+", " ", line).strip(" -–|:*•·\u200f\u200e")
-        if not (6 <= len(line) <= 140) or BAD_TITLE_RE.match(line):
+        line = re.sub(r"\s+", " ", line).strip(" -–|:*·\u200f\u200e")
+        if len(line) < 3 or BAD_TITLE_RE.match(EMOJI_RE.sub("", line)):
             continue
         n = _norm(line)
-        if name and (n in name or name in n or n[:25] == name[:25]):
-            continue                                     # the product name itself
-        if SPEC_DROP_RE.search(line) or SKIP_LINE_RE.match(line):
+        if name and (n == name or EMOJI_RE.sub("", n).strip() == name):
+            continue                                      # the product name itself
+        if SPEC_DROP_RE.search(line):
             continue
-        if line in out or total + len(line) > SPEC_MAX_CHARS:
+        if shown and re.search(CUR, n) and any(
+                v in {_num(m) for m in re.findall(NUM, n) if _num(m) is not None} for v in shown):
+            continue                                      # a price we print ourselves
+        if len(line) > SPEC_MAX_LINE:
+            line = line[:SPEC_MAX_LINE].rsplit(" ", 1)[0] + "…"
+        if line in out:
             continue
+        if total + len(line) > SPEC_MAX_CHARS:
+            break                                         # keep the start, never cut mid-list
         out.append(line); total += len(line)
-        if len(out) >= SPEC_MAX_LINES:
-            break
     return out
 
 
@@ -336,7 +345,7 @@ def caption_for(sc, s, title, price, list_price, specs=None):
         head, price_lines = _pick(HEADS_PLAIN, title), [f"✅ السعر: <b>{sc._money(price)} جنيه</b>"]
     lines = [head, "", f"🛍 <b>{t}</b>", "", *price_lines]
     if specs:
-        lines += ["", "📋 <b>المواصفات:</b>"] + [f"▫️ {html_escape(x, quote=False)}" for x in specs]
+        lines += ["", "📋 <b>الوصف:</b>"] + [f"{html_escape(x, quote=False)}" for x in specs]
     lines += ["", _pick(NOTES, title)]
     disc = sc.disclosure_text(s)
     if sc.affiliate_on(s) and disc:
@@ -450,7 +459,7 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
                 continue
             link = sc.product_link(asin, s)
             caption = caption_for(sc, s, title, price, list_price,
-                                  read_specs(p["lines"], title) if s.get("direct_specs", True) else None)
+                                  read_specs(p["lines"], title, price, list_price) if s.get("direct_specs", True) else None)
             card = None
             text_only = pid.split("/")[0].lower() in {
                 str(c).lstrip("@").lower() for c in (s.get("direct_text_only_channels") or [])}
