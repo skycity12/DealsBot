@@ -109,9 +109,22 @@ def clean_title(t):
     return c if len(c) >= 6 else (t or "")
 
 
+TAGLINE_RE = re.compile(
+    r"(?:سعر|بسعر|اسعار|أسعار)\s*(?:ممتاز|خرافي|مجنون|رائع|حلو|لقطة|تحفة)|نصف\s*السعر|"
+    r"(?:اقل|أقل)\s*سعر|(?:عرض|عروض|تخفيض|تخفيضات|خصم|خصومات|لقطة|لقطه|فرصة|هبوط|انخفاض|كسر)\b|"
+    r"(?:الحق|سارع|متفوتش|لا\s*يفوتك|لا\s*تفوت)|\b(?:deal|sale|offer|hot|wow)\b", re.I)
+
+
+def _plain(text):
+    """Remove the kashida (stretched letters) some channels use in headlines."""
+    return (text or "").replace("\u0640", "")
+
+
 def read_title(lines):
     """The first line of the post that reads like a product name."""
+    tagline_ok = None
     for raw in lines or []:
+        raw = _plain(raw)
         line = URL_RE.sub(" ", raw or "")
         line = EMOJI_RE.sub(" ", line)
         line = re.sub(r"#\S+", " ", line)
@@ -124,8 +137,11 @@ def read_title(lines):
         # a line made only of a price phrase is not a name
         if re.fullmatch(r"[\d\s.,]*(?:جنيه|ج\.م|EGP)?", _norm(line)):
             continue
+        if TAGLINE_RE.search(_norm(line)) and len(line) < 60 and tagline_ok is None:
+            tagline_ok = clean_title(line)[:200]          # a headline, not the product name
+            continue
         return clean_title(line)[:200]
-    return ""
+    return tagline_ok or ""
 
 
 # Lines of the source post that are not part of the description: calls to follow the
@@ -148,7 +164,7 @@ def read_specs(lines, title, price=None, list_price=None):
     shown = {x for x in (price, list_price) if x}
     out, total, name = [], 0, _norm(title or "")
     for raw in lines or []:
-        line = URL_RE.sub(" ", raw or "")
+        line = URL_RE.sub(" ", _plain(raw) or "")
         line = re.sub(r"#\S+", " ", line)
         line = re.sub(r"\s+", " ", line).strip(" -–|:*·\u200f\u200e")
         if len(line) < 3 or BAD_TITLE_RE.match(EMOJI_RE.sub("", line)):

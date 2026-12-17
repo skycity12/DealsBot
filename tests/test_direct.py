@@ -370,3 +370,13 @@ def test_description_is_the_source_text_minus_links_branding_and_repeated_prices
 def test_english_link_labels_never_reach_the_post():
     assert direct.read_specs(["Offer link", "🔗 Offer Link 👇", "Buy now", "قدرة 1450 وات"], "x") == ["قدرة 1450 وات"]
     assert "offer" not in direct.clean_title("شاشة سامسونج 55 بوصة offer link").lower()
+
+
+def test_headline_is_not_taken_as_the_product_name():
+    lines = ["بــســعــر مــمــتــاز بـ نـصـف الـسـعـر", "🎧 سماعة بلوتوث سوني WH-CH520", "السعة 50 ساعة تشغيل",
+             "السعر 1,299 جنيه بدلا من 2,598 جنيه"]
+    title = direct.read_title(lines)
+    assert title == "سماعة بلوتوث سوني WH-CH520"
+    specs = direct.read_specs(lines, title, 1299.0, 2598.0)
+    assert specs == ["بسعر ممتاز ب نصف السعر", "السعة 50 ساعة تشغيل"]   # the headline stays in the description
+    assert direct.read_title(["عرض اليوم"]) != ""                           # only a headline: still used
