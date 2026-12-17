@@ -2294,7 +2294,9 @@ def publish_facebook(deals, ctx):
 
     disclosure = disclosure_text(s)
     for d in deals:
-        if permanently_blocked(d["asin"], ctx):
+        # the blocklist holds products Amazon once refused to show the bot; a direct-mode
+        # post never opens Amazon, so that history says nothing about it
+        if d.get("fb_text") is None and permanently_blocked(d["asin"], ctx):
             bump(ctx, "skip_permanent_block")
             continue
         now_l = datetime.now(tz)

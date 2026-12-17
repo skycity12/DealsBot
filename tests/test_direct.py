@@ -315,3 +315,17 @@ def test_facebook_mirror_hands_the_telegram_post_to_the_page_rules():
     direct.run(sc, SETTINGS, {"asins": {}, "fps": {}}, c2, fetch=lambda ch: direct.parse_posts(page()),
                resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
     assert got == []
+
+
+def test_facebook_mirror_ignores_the_old_amazon_block_list():
+    c = ctx(); c.update({"blocked_products": {"B012345678": {"at": "x", "reason": "robot"}}})
+    s = dict(SETTINGS, fb_max_per_day=20, fb_delay_between_posts=[0, 0], quiet_hours=None)
+    c.update({"s": s, "fb_creds": {}, "fb_dry": True, "today": "2026-12-17", "st0": {"posted": {}},
+              "fb_meta": {}, "base_fb": 0, "fb_added": 0, "record_sim": True, "seen": {"asins": {}}})
+    deal = {"asin": "B012345678", "title": "t", "price": 10.0, "list_price": None, "link": "l",
+            "image": None, "fb_text": "hello", "fb_card": None, "cand": {}}
+    import unittest.mock as m
+    with m.patch.object(scanner, "fb_page_slot_open", return_value=True), \
+            m.patch.object(scanner.weekly, "in_quiet_hours", return_value=False):
+        scanner.publish_facebook([deal], c)
+    assert "B012345678" in c["posted_new"]["facebook"]
