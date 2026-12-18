@@ -10135,6 +10135,10 @@
   "B0GXGXNML3": {
    "price": 359.0,
    "t": 1797588643.5628834
+  },
+  "B0DG5SDC9C": {
+   "price": 231.0,
+   "t": 1797589552.4010363
   }
  },
  "fps": {
@@ -13945,7 +13949,8 @@
    "AmazonEgyptOffers/24053": 1797587732.4592705,
    "Deals3alMashy/19200": 1797588625.7504394,
    "Deals3alMashy/19201": 1797588625.7504394,
-   "Deals3alMashy/19202": 1797588625.7504394
+   "Deals3alMashy/19202": 1797588625.7504394,
+   "Deals3alMashy/19203": 1797589546.6513968
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -15941,21 +15946,21 @@
     "lead_published.Deals3alMashy": 34
    },
    "2026-12-18": {
-    "lead_read.Mego_Reviews": 1800,
+    "lead_read.Mego_Reviews": 1820,
     "lead_new.Mego_Reviews": 8,
-    "lead_read.Deals3alMashy": 1800,
-    "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 1612,
+    "lead_read.Deals3alMashy": 1820,
+    "lead_new.Deals3alMashy": 18,
+    "lead_read.EgyDiscounts": 1629,
     "lead_new.EgyDiscounts": 8,
-    "lead_read.AmazonEgyptOffers": 1800,
+    "lead_read.AmazonEgyptOffers": 1820,
     "lead_new.AmazonEgyptOffers": 14,
     "skip_multi": 8,
     "skip_on_channel": 4,
     "direct_skip_no_product": 10,
-    "direct_image_source": 21,
+    "direct_image_source": 22,
     "lead_published.AmazonEgyptOffers": 7,
-    "fb_skipped_cap": 20,
-    "lead_published.Deals3alMashy": 10,
+    "fb_skipped_cap": 21,
+    "lead_published.Deals3alMashy": 11,
     "lead_published.EgyDiscounts": 2,
     "direct_skip_old": 1,
     "lead_published.Mego_Reviews": 2,
@@ -15964,12 +15969,15 @@
    }
   },
   "last_run": {
-   "at": "2026-12-18T12:21:08+02:00",
+   "at": "2026-12-18T12:26:01+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
