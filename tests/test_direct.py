@@ -380,3 +380,10 @@ def test_headline_is_not_taken_as_the_product_name():
     specs = direct.read_specs(lines, title, 1299.0, 2598.0)
     assert specs == ["بسعر ممتاز ب نصف السعر", "السعة 50 ساعة تشغيل"]   # the headline stays in the description
     assert direct.read_title(["عرض اليوم"]) != ""                           # only a headline: still used
+
+
+def test_button_labels_and_slogans_are_not_product_names():
+    assert direct.read_title(["اطلب من هنا", "🧴 جل استحمام ديفا سعة 4 لتر", "بسعر 200 جنيه"]) == "جل استحمام ديفا سعة 4 لتر"
+    assert direct.read_title(["وللرجاله علشان متزعلش", "ساعة كاسيو MTP-1374 للرجال", "250 جنيه"]) == "ساعة كاسيو MTP-1374 للرجال"
+    assert direct.clean_title("عرض على مكواة بخار من بلاك اند ديكر") == "مكواة بخار من بلاك اند ديكر"
+    assert direct.read_title(["مناديل مبللة منعشة 7 علب"]) == "مناديل مبللة منعشة 7 علب"

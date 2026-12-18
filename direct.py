@@ -103,7 +103,8 @@ BRAND_RE = re.compile(
 def clean_title(t):
     """Drop the source channel's own branding and calls to action from a product name, so
     the post reads in our voice. Falls back to the original when nothing is left."""
-    c = BRAND_RE.sub(" ", t or "")
+    c = re.sub(r"^\s*(?:عرض|عروض|خصم)\s+(?:على|علي|ع)\s+", "", t or "")
+    c = BRAND_RE.sub(" ", c)
     c = re.sub(r"[!!؟?]{2,}", "", c)
     c = re.sub(r"\s+", " ", c).strip(" -–|:*•·‏‎,،.")
     return c if len(c) >= 6 else (t or "")
@@ -113,6 +114,9 @@ TAGLINE_RE = re.compile(
     r"(?:سعر|بسعر|اسعار|أسعار)\s*(?:ممتاز|خرافي|مجنون|رائع|حلو|لقطة|تحفة)|نصف\s*السعر|"
     r"(?:اقل|أقل)\s*سعر|(?:عرض|عروض|تخفيض|تخفيضات|خصم|خصومات|لقطة|لقطه|فرصة|هبوط|انخفاض|كسر)\b|"
     r"(?:الحق|سارع|متفوتش|لا\s*يفوتك|لا\s*تفوت)|\b(?:deal|sale|offer|hot|wow)\b", re.I)
+
+
+CTA_LINE_RE = re.compile(r"اطلب|من\s*هنا|للشراء|اضغط|اشتري\s*الان|اشتري\s*الآن|رابط|لينك|order|click|buy", re.I)
 
 
 def _plain(text):
@@ -137,8 +141,16 @@ def read_title(lines):
         # a line made only of a price phrase is not a name
         if re.fullmatch(r"[\d\s.,]*(?:جنيه|ج\.م|EGP)?", _norm(line)):
             continue
-        if TAGLINE_RE.search(_norm(line)) and len(line) < 60 and tagline_ok is None:
-            tagline_ok = clean_title(line)[:200]          # a headline, not the product name
+        n = _norm(line)
+        if CTA_LINE_RE.search(n) and len(line) < 40:
+            continue                                      # "اطلب من هنا" is a button label
+        # a short line with no number and no Latin brand/model is a slogan, not a product name
+        slogan = len(line.split()) <= 4 and not re.search(r"[0-9A-Za-z]", n) and any(
+            re.search(r"[0-9A-Za-z]", _norm(o)) and not re.search(CUR, _norm(o)) and not CTA_LINE_RE.search(_norm(o))
+            for o in (lines or [])[:6] if _plain(o) != raw)     # a better-looking name exists below
+        if (TAGLINE_RE.search(n) and len(line) < 60) or slogan:
+            if tagline_ok is None:
+                tagline_ok = clean_title(line)[:200]      # a headline, not the product name
             continue
         return clean_title(line)[:200]
     return tagline_ok or ""
