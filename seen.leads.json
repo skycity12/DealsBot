@@ -10303,6 +10303,10 @@
   "B097P9SYCQ": {
    "price": 444.0,
    "t": 1797632136.0390677
+  },
+  "B0GSVY71Z7": {
+   "price": 36423.0,
+   "t": 1797632443.9786491
   }
  },
  "fps": {
@@ -14247,7 +14251,8 @@
    "Deals3alMashy/19252": 1797631526.3097992,
    "EgyDiscounts/14312": 1797631526.3097992,
    "EgyDiscounts/14313": 1797631831.3795898,
-   "Mego_Reviews/34625": 1797632130.0986693
+   "Mego_Reviews/34625": 1797632130.0986693,
+   "EgyDiscounts/14314": 1797632438.9095602
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16238,34 +16243,35 @@
     "direct_skip_no_title": 14
    },
    "2026-12-19": {
-    "lead_read.Mego_Reviews": 100,
+    "lead_read.Mego_Reviews": 120,
     "lead_new.Mego_Reviews": 2,
-    "lead_read.Deals3alMashy": 100,
+    "lead_read.Deals3alMashy": 120,
     "lead_new.Deals3alMashy": 1,
-    "lead_read.EgyDiscounts": 90,
-    "lead_new.EgyDiscounts": 2,
-    "lead_read.AmazonEgyptOffers": 100,
+    "lead_read.EgyDiscounts": 108,
+    "lead_new.EgyDiscounts": 3,
+    "lead_read.AmazonEgyptOffers": 120,
     "lead_new.AmazonEgyptOffers": 0,
-    "direct_image_source": 3,
+    "direct_image_source": 4,
     "lead_published.Mego_Reviews": 2,
-    "fb_skipped_cap": 3,
+    "fb_skipped_cap": 4,
     "lead_published.Deals3alMashy": 1,
     "skip_on_channel": 1,
-    "direct_skip_no_product": 1
+    "direct_skip_no_product": 1,
+    "lead_published.EgyDiscounts": 1
    }
   },
   "last_run": {
-   "at": "2026-12-19T00:15:46+02:00",
+   "at": "2026-12-19T00:20:52+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
