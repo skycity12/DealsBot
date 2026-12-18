@@ -10111,6 +10111,10 @@
   "B0HQ1JLTKQ": {
    "price": 299.0,
    "t": 1797549634.8222458
+  },
+  "B09LJ4F39N": {
+   "price": 222.0,
+   "t": 1797585649.7309885
   }
  },
  "fps": {
@@ -13904,7 +13908,8 @@
    "AmazonEgyptOffers/24046": 1797584729.0392358,
    "AmazonEgyptOffers/24047": 1797584729.0392358,
    "AmazonEgyptOffers/24048": 1797584729.0392358,
-   "AmazonEgyptOffers/24049": 1797584729.0392358
+   "AmazonEgyptOffers/24049": 1797584729.0392358,
+   "Deals3alMashy/19195": 1797585643.146066
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -15900,21 +15905,21 @@
     "lead_published.Deals3alMashy": 34
    },
    "2026-12-18": {
-    "lead_read.Mego_Reviews": 1540,
+    "lead_read.Mego_Reviews": 1560,
     "lead_new.Mego_Reviews": 6,
-    "lead_read.Deals3alMashy": 1540,
-    "lead_new.Deals3alMashy": 9,
-    "lead_read.EgyDiscounts": 1386,
+    "lead_read.Deals3alMashy": 1560,
+    "lead_new.Deals3alMashy": 10,
+    "lead_read.EgyDiscounts": 1404,
     "lead_new.EgyDiscounts": 5,
-    "lead_read.AmazonEgyptOffers": 1540,
+    "lead_read.AmazonEgyptOffers": 1560,
     "lead_new.AmazonEgyptOffers": 10,
     "skip_multi": 5,
     "skip_on_channel": 4,
     "direct_skip_no_product": 8,
-    "direct_image_source": 11,
+    "direct_image_source": 12,
     "lead_published.AmazonEgyptOffers": 4,
-    "fb_skipped_cap": 10,
-    "lead_published.Deals3alMashy": 4,
+    "fb_skipped_cap": 11,
+    "lead_published.Deals3alMashy": 5,
     "lead_published.EgyDiscounts": 1,
     "direct_skip_old": 1,
     "lead_published.Mego_Reviews": 2,
@@ -15922,12 +15927,15 @@
    }
   },
   "last_run": {
-   "at": "2026-12-18T11:15:54+02:00",
+   "at": "2026-12-18T11:20:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
