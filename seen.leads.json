@@ -10263,6 +10263,10 @@
   "B0CK7DHM7D": {
    "price": 224.0,
    "t": 1797622243.2783582
+  },
+  "B0DH55X1BS": {
+   "price": 85.13,
+   "t": 1797623152.2014601
   }
  },
  "fps": {
@@ -14178,7 +14182,8 @@
    "Deals3alMashy/19245": 1797620436.2341716,
    "EgyDiscounts/14302": 1797621047.535782,
    "EgyDiscounts/14303": 1797621928.584736,
-   "Mego_Reviews/34616": 1797622230.904143
+   "Mego_Reviews/34616": 1797622230.904143,
+   "AmazonEgyptOffers/24074": 1797623131.5380392
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16174,20 +16179,20 @@
     "lead_published.Deals3alMashy": 34
    },
    "2026-12-18": {
-    "lead_read.Mego_Reviews": 4080,
+    "lead_read.Mego_Reviews": 4100,
     "lead_new.Mego_Reviews": 35,
-    "lead_read.Deals3alMashy": 4080,
+    "lead_read.Deals3alMashy": 4100,
     "lead_new.Deals3alMashy": 60,
-    "lead_read.EgyDiscounts": 3542,
+    "lead_read.EgyDiscounts": 3560,
     "lead_new.EgyDiscounts": 24,
-    "lead_read.AmazonEgyptOffers": 4080,
-    "lead_new.AmazonEgyptOffers": 33,
+    "lead_read.AmazonEgyptOffers": 4100,
+    "lead_new.AmazonEgyptOffers": 34,
     "skip_multi": 23,
     "skip_on_channel": 16,
     "direct_skip_no_product": 20,
-    "direct_image_source": 69,
-    "lead_published.AmazonEgyptOffers": 16,
-    "fb_skipped_cap": 66,
+    "direct_image_source": 70,
+    "lead_published.AmazonEgyptOffers": 17,
+    "fb_skipped_cap": 67,
     "lead_published.Deals3alMashy": 34,
     "lead_published.EgyDiscounts": 8,
     "direct_skip_old": 1,
@@ -16197,7 +16202,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-18T21:40:34+02:00",
+   "at": "2026-12-18T21:45:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -16206,7 +16211,10 @@
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
