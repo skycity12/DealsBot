@@ -249,7 +249,9 @@ def read_title(lines):
             line = line[:cut.start()].strip(" -\u2013|:*\u2022\u00b7\u200f\u200e")
         if len(line) < 6 or BAD_TITLE_RE.match(line) or SKIP_LINE_RE.match(line):
             continue
-        # a line made only of a price phrase is not a name
+        # a line made only of a price phrase ("ب 1554.44 جنيه فقط") is not a name
+        if len(re.sub(r"[\d\s.,]+|\b(?:ب|بـ|بس|فقط|جنيه|جنية|ج|ج\.م|EGP|LE)\b", "", _norm(line))) < 3:
+            continue
         if re.fullmatch(r"[\d\s.,]*(?:جنيه|ج\.م|EGP)?", _norm(line)):
             continue
         return clean_title(line)[:200]

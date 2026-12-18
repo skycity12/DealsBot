@@ -395,3 +395,8 @@ def test_conditional_price_is_not_posted_and_plain_price_is_read():
     assert price == 120.0 and cond
     assert direct.read_price("وفر 100 جنيه عند الشراء ب 500 جنيه")[0] != 100.0
     assert direct.read_reference("سعرها الرسمي 75 دولار على الموقع") == "75 دولار"
+
+
+def test_a_price_phrase_alone_is_not_a_product_name():
+    assert direct.read_title(["ب 1554.44 جنيه فقط", "🍳 طقم أواني نيوفلام 11 قطعة"]) == "طقم أواني نيوفلام 11 قطعة"
+    assert direct.read_title(["ب 1554.44 جنيه فقط"]) == ""
