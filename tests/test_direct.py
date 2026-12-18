@@ -379,11 +379,19 @@ def test_headline_is_not_taken_as_the_product_name():
     assert title == "سماعة بلوتوث سوني WH-CH520"
     specs = direct.read_specs(lines, title, 1299.0, 2598.0)
     assert specs == ["بسعر ممتاز ب نصف السعر", "السعة 50 ساعة تشغيل"]   # the headline stays in the description
-    assert direct.read_title(["عرض اليوم"]) != ""                           # only a headline: still used
+    assert direct.read_title(["عرض اليوم"]) == ""                           # only a headline: no product, no post
 
 
 def test_button_labels_and_slogans_are_not_product_names():
     assert direct.read_title(["اطلب من هنا", "🧴 جل استحمام ديفا سعة 4 لتر", "بسعر 200 جنيه"]) == "جل استحمام ديفا سعة 4 لتر"
     assert direct.read_title(["وللرجاله علشان متزعلش", "ساعة كاسيو MTP-1374 للرجال", "250 جنيه"]) == "ساعة كاسيو MTP-1374 للرجال"
-    assert direct.clean_title("عرض على مكواة بخار من بلاك اند ديكر") == "مكواة بخار من بلاك اند ديكر"
+    assert direct.read_title(["عرض على مكواة بخار من بلاك اند ديكر"]) == "مكواة بخار من بلاك اند ديكر"
     assert direct.read_title(["مناديل مبللة منعشة 7 علب"]) == "مناديل مبللة منعشة 7 علب"
+
+
+def test_conditional_price_is_not_posted_and_plain_price_is_read():
+    assert direct.read_price("ساعة كاسيو\nبسعر 250 جنيه بدلا من 400 جنيه") == (250.0, 400.0, None)
+    price, _, cond = direct.read_price("شاحن انكر\nالسعر 120 جنيه بعد خصم الكوبون")
+    assert price == 120.0 and cond
+    assert direct.read_price("وفر 100 جنيه عند الشراء ب 500 جنيه")[0] != 100.0
+    assert direct.read_reference("سعرها الرسمي 75 دولار على الموقع") == "75 دولار"

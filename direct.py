@@ -37,17 +37,49 @@ PRICE_RES = (
     re.compile(r"(?:بقى|بقي|بقا|الآن|دلوقتي|دلوقت)\s*[:：]?\s*" + NUM + r"\s*" + CUR, re.I),
     re.compile(r"(?:بـ|ب)\s*" + NUM + r"\s*" + CUR, re.I),      # "بـ 3,653ج"
     re.compile(NUM + r"\s*" + CUR, re.I),
+    re.compile(r"(?:بـ|ب)\s*" + NUM + r"\s*(?:بس|فقط)(?![\u0600-\u06FF])", re.I),   # "ب 240 بس"
+    re.compile(r"(?:بـ|ب)\s*" + NUM + r"[ \t]*$", re.I | re.M),                       # "بـ119" alone on a line
+    # last resort: "ب119" with no currency at all, unless the number counts something
+    re.compile(r"(?:بـ|ب)\s*" + NUM +
+               r"(?!\s*(?:لتر|كجم|كيلو|جم|جرام|قطعة|قطع|سم|ملم|مل|بوصة|شهر|سنة|سنه|رام|جيجا|واط|وات))",
+               re.I),
 )
 LIST_RES = (
-    re.compile(r"(?:بدلا من|بدلاً من|بدل|كان|السعر قبل|السعر الاصلي|السعر الأصلي)\s*[:：]?\s*" + NUM, re.I),
+    re.compile(r"(?:بدلا من|بدلاً من|بدلا|بدلاً|بدل|كان|السعر قبل|السعر الاصلي|السعر الأصلي)\s*[:：]?\s*" + NUM, re.I),
 )
+# a reference price the source states in another currency ("سعرها الرسمي 75 دولار"): printed
+# as the source's own words, never converted and never used to compute a discount
+REF_RES = (
+    re.compile(r"(?:السعر|سعرها|سعره|سعر)\s*(?:الرسمي|الأصلي|الاصلي)\s*[:：]?\s*" + NUM + r"\s*(?:دولار|USD)", re.I),
+    re.compile(NUM + r"\s*(?:دولار|USD|\$)", re.I),
+)
+_CUR_RE = re.compile(r"^\s*" + CUR)
+
+# A number in the post that is not what the buyer pays: a discount, a saving or a
+# spend threshold ("خصم 100ج عند الشراء بـ 500ج", "وفر 600 جنيه"). It is never the price.
+_NOT_A_PRICE_BEFORE = re.compile(
+    r"(?:و\s*)?(?:خصم|وفر|وفّر|وفرت|وفّرت|توفير|بحد[\sـ]*أقصى|بحد[\sـ]*اقصى|"
+    r"أقل[\sـ]*قيمة|اقل[\sـ]*قيمه|الشراء[\sـ]*ب|شراء[\sـ]*ب)[\sـ]*$")
+_NOT_A_PRICE_AFTER = re.compile(r"^\s*(?:و\s*)?(?:خصم|وفر|وفّر|توفير|بحد[\sـ]*أقصى)")
+
+# The source's own condition on the price: it is only what the buyer pays with a coupon,
+# a card or a quantity. Printed as the plain price it is a price nobody can get (owner,
+# Dec 17 2026: posts 2915 and 2916 went out at 22.7 and 2,320 that way).
+_CONDITION_AFTER = re.compile(
+    r"^\s*[-–—:،,|]?\s*(?:(?:فقط|بس|!|\.)\s*)*(?P<cond>"
+    r"(?:بعد|مع)\s+(?:خصم|تطبيق)\s+(?:الكوبون|كوبون|الكود|كود|الخصم|كوبونات)[^✅\n🔗]{0,20}"
+    r"|(?:عند\s*شراء|لما\s*تشتري|لما\s*تشترى|لو\s*اشتريت|ضيف|أضف|اضف)\s+[^✅\n🔗]{1,26}"
+    r"|بكوبون[^✅\n🔗]{0,16}|بكارت[^✅\n🔗]{0,20}|ببطاق\w*[^✅\n🔗]{0,20}|بخصم\s*\d+)")
+_CONDITION_BEFORE = re.compile(
+    r"(?:(?:بعد|مع)\s+(?:خصم|تطبيق)\s+(?:الكوبون|كوبون|الكود|كود)"
+    r"|(?:عند\s*شراء|لما\s*تشتري|لما\s*تشترى)\s*[^✅\n🔗]{0,14})\s*$")
 EMOJI_RE = re.compile(
     "[\U0001F000-\U0001FAFF☀-➿⬀-⯿️‍‎‏←-⇿"
     "■-◿•✅❌]+")
 URL_RE = re.compile(r"https?://\S+|t\.me/\S+|@\w+", re.I)
 SKIP_LINE_RE = re.compile(
     r"^(?:السعر|بسعر|سعر|بدلا|بدلاً|كان|خصم|وفر|وفّر|اشتري|اشترى|لينك|رابط|للشراء|الرابط|"
-    r"شحن|البائع|الكود|كوبون|اشترك|تابع|انضم|قناة)", re.I)
+    r"شحن|البائع|الكود|كوبون|اشترك|تابع|انضم|قناة|اطلب|اطلبوا|احجز|اشتر|من هنا)", re.I)
 BAD_TITLE_RE = re.compile(r"^[\d\s.,%:\-–|/+]+$")
 # where a name stops and the price phrase starts: "... موديل 2498 بـ 3,653ج (بدلا من ..."
 TITLE_CUT_RE = re.compile(
@@ -66,20 +98,47 @@ def _num(raw):
         return None
 
 
-def read_prices(text):
-    """(price, list_price) from the post's own words. A price the text does not state
-    is None, never a guess; a "was" price below the price is dropped."""
-    t = _norm(text)
-    price = None
+def _clean_condition(text):
+    """The condition as the post words it, cut at the link and the emoji that follow."""
+    c = re.sub(r"\s+", " ", (text or "").strip(" -–—:،,|·•"))
+    c = re.split(r"\s+(?:هنا|http|www|اقل سعر|أقل سعر|اقل من|أقل من)", c)[0]
+    c = re.sub(r"\s+[A-Za-z]$", "", c)          # a letter left over from the link
+    return c.strip(" -–—:،,|·•")
+
+
+def read_price(text):
+    """(price, list_price, condition) from the post's own words.
+
+    The price is the first number the post states as what the buyer pays: a number that
+    is a discount, a saving or a spend threshold is skipped, never printed as the price.
+    A condition the post attaches to the price (a coupon, a card, a quantity) comes back
+    with it in the post's own words, so the caller can print it or leave the post alone.
+    A price the text does not state is None, never a guess; a "was" price below the
+    price is dropped."""
+    # the channels stretch words ("بــــ 240"); the marks are dropped but the line breaks stay
+    t = re.sub("[" + _STRETCH + "]", "", _norm(text))
+    price = condition = None
     for rx in PRICE_RES:
-        m = rx.search(t)
-        if m:
-            price = _num(m.group(1))
-            if price and price > 0:
-                break
-            price = None
+        for m in rx.finditer(t):
+            value = _num(m.group(1))
+            if not value or value <= 0:
+                continue
+            before = t[max(0, m.start(1) - 24):m.start(1)]
+            tail = _CUR_RE.sub("", t[m.end():m.end() + 64], count=1)
+            if _NOT_A_PRICE_BEFORE.search(before) or _NOT_A_PRICE_AFTER.search(tail):
+                continue
+            price = value
+            hit = _CONDITION_AFTER.match(EMOJI_RE.sub(" ", tail))
+            if hit:
+                condition = _clean_condition(hit.group("cond")) or None
+            else:
+                hit = _CONDITION_BEFORE.search(before)
+                condition = (_clean_condition(hit.group(0)) or None) if hit else None
+            break
+        if price is not None:
+            break
     if price is None:
-        return None, None
+        return None, None, None
     list_price = None
     for rx in LIST_RES:
         m = rx.search(t)
@@ -88,7 +147,25 @@ def read_prices(text):
             break
     if list_price is not None and list_price <= price:
         list_price = None
+    return price, list_price, condition
+
+
+def read_prices(text):
+    """(price, list_price): the two-value form of read_price."""
+    price, list_price, _ = read_price(text)
     return price, list_price
+
+
+def read_reference(text):
+    """A reference price the source gives in dollars ("سعرها الرسمي 75 دولار"), kept as the
+    source's own words. Never converted to pounds and never used for a discount, so the post
+    cannot invent a saving that was not checked."""
+    t = _norm(text)
+    for rx in REF_RES:
+        m = rx.search(t)
+        if m:
+            return f"{m.group(1)} دولار"
+    return None
 
 
 BRAND_RE = re.compile(
@@ -100,103 +177,185 @@ BRAND_RE = re.compile(
     re.I)
 
 
+_STRETCH = "\u0640\u200b\u200c\u200d\u200e\u200f\u2060\ufeff"
+
+
+def _unstyle(text):
+    """The channels stretch their headlines ("بــســعــر مــمــتــاز"): the stretching marks
+    are removed so a marketing line is recognised for what it says instead of being read as
+    a product name (owner, Dec 17 2026: post 2919 went out with no product in it)."""
+    out = (text or "").translate({ord(c): None for c in _STRETCH})
+    return re.sub(r"\s+", " ", out).strip()
+
+
+# "عرض على <product>", "تخفيض حقيقي على سعر <product>": the marketing lead-in is dropped and
+# the product behind it kept, instead of losing the whole line (yestahil/3141, Dec 17 2026).
+TITLE_PREFIX_RE = re.compile(
+    r"^(?:تخفيض|خصم|عرض|عروض|توفير|وفر|لقطة|لقطه|فرصة)\s+"
+    r"(?:حقيقي|حصري|حصرى|رائع|ممتاز|كبير|جديد|خرافي|مميز|قوي)?\s*"
+    r"(?:على|علي)\s*(?:سعر|أسعار|اسعار)?\s*", re.I)
+
+TITLE_JUNK_RE = re.compile(
+    r"^(?:عرض|عروض|لقطة|لقطه|توفير|تخفيض|خصم|فرصة|فرصه|جديد|جديده|جديدة|حصري|حصرى|"
+    r"النهاردة|النهارده|أرخص|ارخص|بالصور|بسعر|بسعرها|بسعره|بأقل|باقل|بنصف|بسعر ممتاز|"
+    r"بيخلص|ينفد|كمية محدودة|لفترة محدودة|الحق|سارع|توفير من جديد|توفر|"
+    r"العرض ده خلص|ببلاش|ببلااش|خلص|نزلت|نزل له|اتووفر|اتوفر|رجع تاني|وصل تاني)\b", re.I)
+
+
 def clean_title(t):
     """Drop the source channel's own branding and calls to action from a product name, so
     the post reads in our voice. Falls back to the original when nothing is left."""
-    c = re.sub(r"^\s*(?:عرض|عروض|خصم)\s+(?:على|علي|ع)\s+", "", t or "")
-    c = BRAND_RE.sub(" ", c)
+    c = BRAND_RE.sub(" ", t or "")
     c = re.sub(r"[!!؟?]{2,}", "", c)
     c = re.sub(r"\s+", " ", c).strip(" -–|:*•·‏‎,،.")
     return c if len(c) >= 6 else (t or "")
 
 
-TAGLINE_RE = re.compile(
-    r"(?:سعر|بسعر|اسعار|أسعار)\s*(?:ممتاز|خرافي|مجنون|رائع|حلو|لقطة|تحفة)|نصف\s*السعر|"
-    r"(?:اقل|أقل)\s*سعر|(?:عرض|عروض|تخفيض|تخفيضات|خصم|خصومات|لقطة|لقطه|فرصة|هبوط|انخفاض|كسر)\b|"
-    r"(?:الحق|سارع|متفوتش|لا\s*يفوتك|لا\s*تفوت)|\b(?:deal|sale|offer|hot|wow)\b", re.I)
-
-
-CTA_LINE_RE = re.compile(r"اطلب|من\s*هنا|للشراء|اضغط|اشتري\s*الان|اشتري\s*الآن|رابط|لينك|order|click|buy", re.I)
-
-
-def _plain(text):
-    """Remove the kashida (stretched letters) some channels use in headlines."""
-    return (text or "").replace("\u0640", "")
+def _title_lines(lines):
+    """Every line of the post, stripped of the emoji, links and stretching the channels add."""
+    out = []
+    for raw in lines or []:
+        line = URL_RE.sub(" ", raw or "")
+        line = EMOJI_RE.sub(" ", line)
+        line = re.sub(r"#\S+", " ", line)
+        line = _unstyle(re.sub(r"\s+", " ", line).strip(" -\u2013|:*\u2022\u00b7\u200f\u200e"))
+        if line:
+            out.append(line)
+    return out
 
 
 def read_title(lines):
     """The first line of the post that reads like a product name."""
-    tagline_ok = None
-    for raw in lines or []:
-        raw = _plain(raw)
-        line = URL_RE.sub(" ", raw or "")
-        line = EMOJI_RE.sub(" ", line)
-        line = re.sub(r"#\S+", " ", line)
-        line = re.sub(r"\s+", " ", line).strip(" -–|:*•·‏‎")
+    clean = _title_lines(lines)
+    for i, line in enumerate(clean):
+        lead = TITLE_PREFIX_RE.sub("", line).strip(" -–|:*•·")
+        if lead and lead != line and len(lead) >= 6:
+            line = lead
+        if TITLE_JUNK_RE.match(line) or SKIP_LINE_RE.match(line):
+            continue                                     # "بسعر ممتاز", "لقطة النهاردة", "اطلب من هنا"
+        if len(line.split()) <= 4 and not re.search(r"[0-9A-Za-z]", _norm(line)) and any(
+                re.search(r"[0-9A-Za-z]", _norm(o)) and not re.search(CUR, _norm(o))
+                and not SKIP_LINE_RE.match(o) for o in clean[i + 1:i + 5]):
+            continue      # a short slogan with a better-looking name right below it
+        if re.search(r"(.)\1\1", line):
+            continue      # "امازون نااااو": a stretched word is a shout, not a product name
+        nxt = clean[i + 1] if i + 1 < len(clean) else ""
+        if nxt and TITLE_JUNK_RE.match(nxt) and not re.search(r"\d", nxt):
+            # a line that leads straight into a marketing headline (no number in it) is a
+            # preamble, not the product. A line followed by a plain price line is the product.
+            continue
         cut = TITLE_CUT_RE.search(_norm(line))     # the name stops where the price phrase starts
         if cut and cut.start() >= 6:
-            line = line[:cut.start()].strip(" -–|:*•·\u200f\u200e")
+            line = line[:cut.start()].strip(" -\u2013|:*\u2022\u00b7\u200f\u200e")
         if len(line) < 6 or BAD_TITLE_RE.match(line) or SKIP_LINE_RE.match(line):
             continue
         # a line made only of a price phrase is not a name
         if re.fullmatch(r"[\d\s.,]*(?:جنيه|ج\.م|EGP)?", _norm(line)):
             continue
-        n = _norm(line)
-        if CTA_LINE_RE.search(n) and len(line) < 40:
-            continue                                      # "اطلب من هنا" is a button label
-        # a short line with no number and no Latin brand/model is a slogan, not a product name
-        slogan = len(line.split()) <= 4 and not re.search(r"[0-9A-Za-z]", n) and any(
-            re.search(r"[0-9A-Za-z]", _norm(o)) and not re.search(CUR, _norm(o)) and not CTA_LINE_RE.search(_norm(o))
-            for o in (lines or [])[:6] if _plain(o) != raw)     # a better-looking name exists below
-        if (TAGLINE_RE.search(n) and len(line) < 60) or slogan:
-            if tagline_ok is None:
-                tagline_ok = clean_title(line)[:200]      # a headline, not the product name
-            continue
         return clean_title(line)[:200]
-    return tagline_ok or ""
+    return ""
 
 
-# Lines of the source post that are not part of the description: calls to follow the
-# source channel, link labels, and claims about seller, shipping or coupons that we have
-# not checked ourselves.
 SPEC_DROP_RE = re.compile(
     r"اشترك|اشتركوا|تابع|انضم|شارك(?:وا)?\s+القناة|قناتنا|جروب|"
     r"لينك|رابط|للشراء|اطلب|احجز|الحق|سارع|"
-    r"شحن|توصيل|بائع|البائع|يباع|مبيعات|مخزون|كوبون|كود\s*خصم|"
+    r"شحن|توصيل|بائع|البائع|يباع|مبيعات|مخزون|كوبون|كود\s*خصم|تقييم|مراجعة|ريفيو|"
     r"\b(?:offers?\s*link|links?|buy|shop|order|click|telegram|channel|join|subscribe|follow|"
     r"amzn|coupon|promo\s*code)\b", re.I)
-SPEC_MAX_LINE, SPEC_MAX_CHARS = 170, 560
+SPEC_HEADER_RE = re.compile(
+    r"^(?:محتويات|مكونات|المحتويات|المكونات|المواصفات|مواصفات|المميزات|مميزات|التفاصيل|تفاصيل|"
+    r"الوصف|وصف)(?:\s+(?:المجموعة|المنتج|الكاملة|الكامل|العلبة))?\s*[:：]?$", re.I)
+SPEC_MAX_LINES, SPEC_MAX_CHARS = 12, 900
+
+
+def _fit_specs(items, budget=SPEC_MAX_CHARS, max_items=SPEC_MAX_LINES):
+    """Make a spec list fit without ever cutting an item in half. Shorten the descriptions
+    first so every item still appears, then keep the names only, and only then drop items and
+    say how many are left."""
+    items = [x for x in items or [] if x]
+    if not items:
+        return []
+    if sum(len(x) for x in items) <= budget and len(items) <= max_items:
+        return items
+    trimmed = []
+    for x in items:
+        parts = re.split(r"\s*[:：]\s*", x, 1)
+        if len(parts) == 2 and 3 <= len(parts[0]) <= 60:
+            room = budget // max(1, min(len(items), max_items)) - len(parts[0]) - 2
+            if room >= 15:
+                trimmed.append(f"{parts[0]}: {parts[1][:room].rstrip(' ،.')}…")
+            else:
+                trimmed.append(parts[0])
+            continue
+        trimmed.append(x)
+    if sum(len(x) for x in trimmed) <= budget and len(trimmed) <= max_items:
+        return trimmed
+    short = []
+    for x in items:
+        head = re.split(r"\s*[:：]\s*", x, 1)[0].strip()
+        short.append(head if 3 <= len(head) <= 60 else x)
+    if sum(len(x) for x in short) <= budget and len(short) <= max_items:
+        return short
+    keep, total = [], 0
+    limit = max(1, max_items - 1)          # one line is kept for the "how many are left" note
+    for x in short:
+        if len(keep) >= limit or total + len(x) > budget - 40:
+            break
+        keep.append(x)
+        total += len(x)
+    left = len(short) - len(keep)
+    if left > 0:
+        keep.append(f"و{left} عناصر تانية في المجموعة")
+    return keep
+
+
+def _pair_specs(items):
+    """A product name alone on one line followed by its description on the next is one spec,
+    not two: the pair is joined so the list never separates a name from what it describes."""
+    out, i = [], 0
+    while i < len(items):
+        cur = items[i]
+        nxt = items[i + 1] if i + 1 < len(items) else ""
+        if nxt and len(cur) <= 45 and len(nxt) > len(cur) + 15 and not cur.endswith((".", "،")):
+            out.append(f"{cur}: {nxt}")
+            i += 2
+        else:
+            out.append(cur)
+            i += 1
+    return out
 
 
 def read_specs(lines, title, price=None, list_price=None):
-    """The description of the source post, in its own order and wording: the headline above
-    it (when it says more than the product name) and every description line after it.
-    Links, @channels, calls to follow the source channel and claims about seller, shipping
-    or coupons are left out, and so are lines that only repeat the price we already show."""
+    """The description of the source post, in its own order and wording. Links, @channels,
+    calls to follow the source channel and claims about seller, shipping or coupons are left
+    out, and so are lines that only repeat the price we already show."""
     shown = {x for x in (price, list_price) if x}
-    out, total, name = [], 0, _norm(title or "")
+    out, name = [], _norm(title or "")
     for raw in lines or []:
-        line = URL_RE.sub(" ", _plain(raw) or "")
+        line = URL_RE.sub(" ", raw or "")
         line = re.sub(r"#\S+", " ", line)
-        line = re.sub(r"\s+", " ", line).strip(" -–|:*·\u200f\u200e")
+        line = _unstyle(re.sub(r"\s+", " ", line).strip(" -–|:*·\u200f\u200e"))
         if len(line) < 3 or BAD_TITLE_RE.match(EMOJI_RE.sub("", line)):
             continue
         n = _norm(line)
         if name and (n == name or EMOJI_RE.sub("", n).strip() == name):
-            continue                                      # the product name itself
-        if SPEC_DROP_RE.search(line):
+            continue                                     # the product name itself
+        if SPEC_DROP_RE.search(line) or SPEC_HEADER_RE.match(EMOJI_RE.sub("", line).strip()):
             continue
         if shown and re.search(CUR, n) and any(
-                v in {_num(m) for m in re.findall(NUM, n) if _num(m) is not None} for v in shown):
-            continue                                      # a price we print ourselves
-        if len(line) > SPEC_MAX_LINE:
-            line = line[:SPEC_MAX_LINE].rsplit(" ", 1)[0] + "…"
+                v in {_num(m) for m in re.findall(NUM, n)} for v in shown):
+            continue                                     # a price we print ourselves
+        if len(line) > 170:
+            line = line[:170].rsplit(" ", 1)[0] + "…"
+        # a word left over from a link's own text ("موجودة", "موقعها") is not a spec
+        if len(line.split()) < 2 and not re.search(r"\d", line):
+            continue
+        if len(line) < 45 and re.search(r"\s(?:على|علي|في|من|إلى|الى|عن|مع)$", line):
+            continue                                     # "مواصفات الموبايل بالكامل على"
         if line in out:
             continue
-        if total + len(line) > SPEC_MAX_CHARS:
-            break                                         # keep the start, never cut mid-list
-        out.append(line); total += len(line)
-    return out
+        out.append(line)
+    return _fit_specs(_pair_specs(out))
 
 
 def parse_posts(html):
@@ -357,7 +516,7 @@ def _pick(options, key):
     return options[n % len(options)]
 
 
-def caption_for(sc, s, title, price, list_price, specs=None):
+def caption_for(sc, s, title, price, list_price, specs=None, ref_text=None, condition=None):
     t = html_escape(sc.fit_title(clean_title(title)), quote=False)
     if price is None:
         head, price_lines = _pick(HEADS_PLAIN, title), []
@@ -370,10 +529,16 @@ def caption_for(sc, s, title, price, list_price, specs=None):
             f"📉 خصم <b>{discount:.0f}%</b>",
         ]
     else:
-        head, price_lines = _pick(HEADS_PLAIN, title), [f"✅ السعر: <b>{sc._money(price)} جنيه</b>"]
+        line = f"✅ السعر: <b>{sc._money(price)} جنيه</b>"
+        if condition:
+            line += f" ({html_escape(condition, quote=False)})"
+        head, price_lines = _pick(HEADS_PLAIN, title), [line]
+    if ref_text and price is not None:
+        price_lines = [*price_lines,
+                       f"💵 السعر الرسمي على الموقع: <b>{html_escape(ref_text, quote=False)}</b>"]
     lines = [head, "", f"🛍 <b>{t}</b>", "", *price_lines]
     if specs:
-        lines += [""] + [f"{html_escape(x, quote=False)}" for x in specs]
+        lines += [""] + [html_escape(x, quote=False) for x in specs]
     lines += ["", _pick(NOTES, title)]
     disc = sc.disclosure_text(s)
     if sc.affiliate_on(s) and disc:
@@ -382,7 +547,19 @@ def caption_for(sc, s, title, price, list_price, specs=None):
         lines += ["", html_escape(s["channel_footer"], quote=False)]
     text = "\n".join(lines)
     if specs and len(text) > 980:                     # Telegram caps a photo caption at 1024
-        return caption_for(sc, s, title, price, list_price, specs[:-1] if len(specs) > 1 else None)
+        used = sum(len(x) + 2 for x in specs)
+        room = max(120, 980 - (len(text) - used))     # what is left for the list itself
+        best = text
+        for cand in (_fit_specs(specs, budget=room, max_items=12),
+                     _fit_specs(specs, budget=max(120, room // 2), max_items=12),
+                     _fit_specs(specs, budget=120, max_items=12),
+                     specs[:-1] if len(specs) > 1 else None):
+            if cand == specs:
+                continue
+            best = caption_for(sc, s, title, price, list_price, cand, ref_text, condition)
+            if len(best) <= 980 or not cand:
+                return best
+        return best
     return text
 
 
@@ -420,6 +597,9 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
     tz = ctx["tz"]
     book = seen.setdefault("leads", {"posts": {}, "asins": {}})
     book.setdefault("posts", {})
+    quiet_held = book.setdefault("quiet_seen", {})    # posts first seen during quiet hours
+    for stale in [k for k, t in quiet_held.items() if time.time() - t > 24 * 3600]:
+        quiet_held.pop(stale, None)                   # a day is long enough to wait
     chans = list(dict.fromkeys(c for c in map(sc._norm_chan, s.get("lead_channels", [])) if c))
     max_age = float(s.get("direct_max_age_minutes", 90)) * 60
     per_run = int(s.get("direct_max_per_run", s.get("telegram_per_run", 10)))
@@ -443,7 +623,11 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
         for p in sorted(new, key=lambda x: x["time"]):
             pid = p["pid"]
             book["posts"][pid] = now          # read once, whatever happens next
-            if p["time"] and now - p["time"] > max_age:
+            if p["time"] and now - p["time"] > max_age and pid not in quiet_held:
+                sc.bump(ctx, "direct_skip_old")
+                continue
+            if pid in quiet_held and now - quiet_held[pid] > 12 * 3600:
+                quiet_held.pop(pid, None)             # too old to be worth posting now
                 sc.bump(ctx, "direct_skip_old")
                 continue
             asins, reasons = post_asins(p["urls"], resolver)
@@ -461,7 +645,16 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
                 sc.bump(ctx, "direct_skip_no_title")
                 print(f"[direct] {pid}: {asin} has no readable name -> skipped")
                 continue
-            price, list_price = read_prices(p["text"])
+            price, list_price, condition = read_price(p["text"])
+            if condition:
+                if str(s.get("direct_conditional_price", "skip")).lower() != "show":
+                    # the post's price is not the price the buyer pays: no caption can
+                    # print it without the coupon/card/quantity it needs, and none of
+                    # that is checked here (owner, Dec 17 2026)
+                    sc.bump(ctx, "direct_skip_conditional_price")
+                    print(f"[direct] {pid}: {price:g} is conditional ({condition}) -> not posted")
+                    continue
+                list_price = None      # a conditional price has no plain "was" price
             if failures >= 3:
                 book["posts"].pop(pid, None)   # not tried: it is read again next run
                 continue
@@ -472,6 +665,11 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
             now_l = datetime.now(tz)
             if (weekly.in_quiet_hours(now_l, s.get("quiet_hours"))
                     or ctx["base_tg"] + ctx["tg_added"] >= s["max_alerts_per_day"]):
+                if weekly.in_quiet_hours(now_l, s.get("quiet_hours")):
+                    # the sources are asleep too: keep it and publish it when the channel
+                    # wakes, instead of letting it go stale overnight (owner, Dec 18 2026)
+                    quiet_held.setdefault(pid, now)
+                    sc.bump(ctx, "direct_held_for_morning")
                 book["posts"].pop(pid, None)
                 sc.bump(ctx, "direct_deferred_quiet_or_cap")
                 continue
@@ -487,7 +685,8 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
                 continue
             link = sc.product_link(asin, s)
             caption = caption_for(sc, s, title, price, list_price,
-                                  read_specs(p["lines"], title, price, list_price) if s.get("direct_specs", True) else None)
+                                  read_specs(p["lines"], title, price, list_price) if s.get("direct_specs", True) else None,
+                                  read_reference(p["text"]), condition)
             card = None
             text_only = pid.split("/")[0].lower() in {
                 str(c).lstrip("@").lower() for c in (s.get("direct_text_only_channels") or [])}
@@ -516,6 +715,7 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
                 book["posts"].pop(pid, None)   # nothing went out: try again next run
                 continue
             posted_run.add(asin)
+            quiet_held.pop(pid, None)
             # a post without a price still needs a number here: repost_blocked ignores a 0
             seen["asins"][asin] = {"price": price if price is not None else 1.0,
                                    "t": time.time()}
