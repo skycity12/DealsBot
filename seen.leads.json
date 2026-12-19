@@ -10363,6 +10363,10 @@
   "B0GN9GDVB5": {
    "price": 708.0,
    "t": 1797678654.5421956
+  },
+  "B09713JPRP": {
+   "price": 409.0,
+   "t": 1797679537.5261643
   }
  },
  "fps": {
@@ -14362,7 +14366,8 @@
    "AmazonEgyptOffers/24095": 1797678927.2807815,
    "AmazonEgyptOffers/24096": 1797678927.2807815,
    "AmazonEgyptOffers/24097": 1797678927.2807815,
-   "AmazonEgyptOffers/24098": 1797678927.2807815
+   "AmazonEgyptOffers/24098": 1797678927.2807815,
+   "EgyDiscounts/14325": 1797679528.6352446
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16353,21 +16358,21 @@
     "direct_skip_no_title": 14
    },
    "2026-12-19": {
-    "lead_read.Mego_Reviews": 2060,
+    "lead_read.Mego_Reviews": 2080,
     "lead_new.Mego_Reviews": 21,
-    "lead_read.Deals3alMashy": 2060,
+    "lead_read.Deals3alMashy": 2080,
     "lead_new.Deals3alMashy": 8,
-    "lead_read.EgyDiscounts": 1854,
-    "lead_new.EgyDiscounts": 12,
-    "lead_read.AmazonEgyptOffers": 2060,
+    "lead_read.EgyDiscounts": 1872,
+    "lead_new.EgyDiscounts": 13,
+    "lead_read.AmazonEgyptOffers": 2080,
     "lead_new.AmazonEgyptOffers": 19,
-    "direct_image_source": 36,
+    "direct_image_source": 37,
     "lead_published.Mego_Reviews": 7,
-    "fb_skipped_cap": 34,
+    "fb_skipped_cap": 35,
     "lead_published.Deals3alMashy": 8,
     "skip_on_channel": 4,
     "direct_skip_no_product": 6,
-    "lead_published.EgyDiscounts": 3,
+    "lead_published.EgyDiscounts": 4,
     "skip_multi": 9,
     "direct_skip_old": 3,
     "direct_skip_conditional_price": 2,
@@ -16375,14 +16380,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-19T13:20:33+02:00",
+   "at": "2026-12-19T13:25:44+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
