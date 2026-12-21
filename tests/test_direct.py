@@ -446,7 +446,7 @@ def test_grouped_caption_and_card_have_no_invented_price():
     cap = direct.caption_for(make_sc([]), SETTINGS, "خصومات على ساعات سكمي", None, None,
                              ["موديلات رياضية ورقمية"], grouped=True)
     assert "تشكيلة عروض مجمعة" in cap and "جنيه" not in cap
-    card = scanner.make_card(None, 0, None, None, "@OffersHunter2026", SETTINGS)
+    card = scanner.make_card(None, 0, None, None, "@Offerhunter2026", SETTINGS)
     assert card[:2] == b"\xff\xd8"                            # a real JPEG, no crash on None
 
 
@@ -468,6 +468,8 @@ def test_no_affiliate_disclosure_anywhere():
     import json as _json
     cfg = _json.load(open("scanner_config.json", encoding="utf-8"))
     assert cfg["settings"].get("affiliate_disclosure") == ""
+    assert cfg["settings"]["channel_handle"] == "@Offerhunter2026"  # no extra s
+    assert cfg["settings"]["channel_preview"] == "Offerhunter2026"
     assert scanner.DEFAULT_DISCLOSURE == ""
     assert scanner.disclosure_text({}) == ""
     assert not hasattr(direct, "DISCLOSURE_FALLBACK")
@@ -478,11 +480,11 @@ def test_no_affiliate_disclosure_anywhere():
 def test_card_v2_full_bleed_and_v1_still_available():
     from PIL import Image
     img = Image.new("RGB", (800, 600), (200, 30, 30))
-    v2 = scanner.make_card(img, 20, 25999, 32349, "@OffersHunter2026",
+    v2 = scanner.make_card(img, 20, 25999, 32349, "@Offerhunter2026",
                            {**SETTINGS, "card_style": "v2"})
-    v1 = scanner.make_card(img, 20, 25999, 32349, "@OffersHunter2026",
+    v1 = scanner.make_card(img, 20, 25999, 32349, "@Offerhunter2026",
                            {**SETTINGS, "card_style": "v1"})
-    grouped = scanner.make_card(img, 0, None, None, "@OffersHunter2026",
+    grouped = scanner.make_card(img, 0, None, None, "@Offerhunter2026",
                                 {**SETTINGS, "card_style": "v2"})
     for card in (v1, v2, grouped):
         assert card[:2] == b"\xff\xd8"
