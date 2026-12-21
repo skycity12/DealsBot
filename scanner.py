@@ -1751,7 +1751,7 @@ def _make_card_v2(product_img, discount, price, list_price, handle, s, cheap=Fal
 
     Full-bleed photo on top (no white panel inset), orange accent rule, then a
     deep-blue price band: big yellow price on the left, was-price + وفّر pill
-    on the right, logo/handle chip over the photo, discount pill top-right."""
+    on the right, logo/handle chip bottom-left over the photo, discount pill top-right."""
     W = H = 1080
     split = 730
     bg = Image.new("RGB", (W, H), "white")
@@ -1782,16 +1782,19 @@ def _make_card_v2(product_img, discount, price, list_price, handle, s, cheap=Fal
     d.rounded_rectangle([W - pw - 110, 36, W - 36, 124], radius=44, fill=color)
     _ctext(d, (W - 73 - pw / 2, 80), txt, f_pill, "white", "mm")
 
-    # logo + handle chip, top-left over the photo
+    # logo + handle chip, bottom-left over the photo (owner, Dec 21 2026:
+    # below on the left, just above the orange divider, not top-left)
     handle_txt = "@" + handle.lstrip("@") if handle else ""
     lg = _logo_circle(84)
     chip_w = 84 + 24 + (d.textlength(handle_txt, font=_font(36)) + 36 if handle_txt else 0)
-    d.rounded_rectangle([36, 36, 36 + chip_w, 132], radius=48, fill=(15, 27, 45, 215))
+    chip_top = split - 36 - 96
+    d.rounded_rectangle([36, chip_top, 36 + chip_w, chip_top + 96], radius=48,
+                        fill=(15, 27, 45, 215))
     if lg:
-        bg.paste(lg, (42, 42), lg)
+        bg.paste(lg, (42, chip_top + 6), lg)
         d = ImageDraw.Draw(bg, "RGBA")
     if handle_txt:
-        d.text((150, 84), handle_txt, font=_font(36), fill="white", anchor="lm")
+        d.text((150, chip_top + 48), handle_txt, font=_font(36), fill="white", anchor="lm")
 
     if price:
         _ctext(d, (56, split + 44), "دلوقتي", _font(34), SKY)
