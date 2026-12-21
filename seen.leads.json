@@ -10919,6 +10919,10 @@
   "B0BBWGC2Y8": {
    "price": 61.0,
    "t": 1797858958.4072242
+  },
+  "B091CVKV93": {
+   "price": 113.0,
+   "t": 1797860152.0848181
   }
  },
  "fps": {
@@ -15326,7 +15330,8 @@
    "Mego_Reviews/34744": 1797858947.3331614,
    "Deals3alMashy/19410": 1797858947.3331614,
    "AmazonEgyptOffers/24213": 1797858947.3331614,
-   "AmazonEgyptOffers/24215": 1797858947.3331614
+   "AmazonEgyptOffers/24215": 1797858947.3331614,
+   "AmazonEgyptOffers/24216": 1797860141.2167969
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17300,21 +17305,21 @@
     "direct_image_none": 1
    },
    "2026-12-21": {
-    "lead_read.Mego_Reviews": 2520,
+    "lead_read.Mego_Reviews": 2540,
     "lead_new.Mego_Reviews": 25,
-    "lead_read.Deals3alMashy": 2520,
+    "lead_read.Deals3alMashy": 2540,
     "lead_new.Deals3alMashy": 28,
-    "lead_read.EgyDiscounts": 2021,
+    "lead_read.EgyDiscounts": 2037,
     "lead_new.EgyDiscounts": 13,
     "direct_skip_conditional_price": 5,
-    "lead_read.AmazonEgyptOffers": 2520,
-    "lead_new.AmazonEgyptOffers": 26,
+    "lead_read.AmazonEgyptOffers": 2540,
+    "lead_new.AmazonEgyptOffers": 27,
     "skip_multi": 14,
-    "direct_image_source": 39,
+    "direct_image_source": 40,
     "lead_published.Deals3alMashy": 16,
-    "fb_skipped_cap": 36,
+    "fb_skipped_cap": 37,
     "skip_on_channel": 17,
-    "lead_published.AmazonEgyptOffers": 10,
+    "lead_published.AmazonEgyptOffers": 11,
     "direct_skip_old": 3,
     "lead_published.Mego_Reviews": 10,
     "direct_skip_no_product": 7,
@@ -17323,7 +17328,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-21T15:30:32+02:00",
+   "at": "2026-12-21T15:35:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -17332,7 +17337,10 @@
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
