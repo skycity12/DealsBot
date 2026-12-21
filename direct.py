@@ -1,7 +1,7 @@
-"""Direct mode for the lead channels (owner, Dec 14 2026).
+"""Direct mode for the lead channels (owner, Dec 14 2026; reworked Dec 21 2026).
 
-Every new post of the lead channels that names ONE amazon.eg product goes out on our
-channel, without opening a single Amazon page:
+Every new post of the lead channels that names an amazon.eg product — or one grouped
+collection/search link — goes out on our channel, without opening a single Amazon page:
 
   * the ASIN comes from the post's own link (short links are followed only across the
     approved redirect hosts, see leads.resolve_product);
@@ -17,9 +17,11 @@ channel's word, not the page's: the caption says so ("السعر زي ما نز�
 `run(sc, s, seen, ctx)` is called from scanner.main with the scanner module as `sc`,
 so this file needs no import of scanner (which would load it a second time).
 """
+import hashlib
 import random
 import re
 import time
+from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 from datetime import datetime, timezone
 from html import escape as html_escape
 
@@ -83,8 +85,9 @@ SKIP_LINE_RE = re.compile(
 BAD_TITLE_RE = re.compile(r"^[\d\s.,%:\-–|/+]+$")
 # where a name stops and the price phrase starts: "... موديل 2498 بـ 3,653ج (بدلا من ..."
 TITLE_CUT_RE = re.compile(
-    r"\s*(?:[\(\[]\s*(?:بدلا|بدلاً|بدل|كان|السعر|سعر|بسعر)|"
-    r"(?:بسعر|السعر|سعره|سعر|بدلا من|بدلاً من|بدل|كان|الآن|دلوقتي)\b|(?:بـ|ب)\s*[0-9])")
+    r"\s*(?:[\(\[]\s*(?:بدلا|بدلاً|بدل|كان|السعر|سعر|بسعر)(?![\u0600-\u06FF])|"
+    r"(?<![\u0600-\u06FF])(?:بسعر|السعر|سعره|سعر|بدلا من|بدلاً من|بدل|كان|الآن|دلوقتي)"
+    r"(?![\u0600-\u06FF])|(?<![\u0600-\u06FF])(?:بـ|ب)\s*[0-9])")
 
 
 def _norm(text):
@@ -261,7 +264,7 @@ def read_title(lines):
 SPEC_DROP_RE = re.compile(
     r"اشترك|اشتركوا|تابع|انضم|شارك(?:وا)?\s+القناة|قناتنا|جروب|"
     r"لينك|رابط|للشراء|اطلب|احجز|الحق|سارع|"
-    r"شحن|توصيل|بائع|البائع|يباع|مبيعات|مخزون|كوبون|كود\s*خصم|تقييم|مراجعة|ريفيو|"
+    r"شحن|توصيل|بائع|البائع|يباع|مبيعات|مخزون|تقييم|مراجعة|ريفيو|"
     r"\b(?:offers?\s*link|links?|buy|shop|order|click|telegram|channel|join|subscribe|follow|"
     r"amzn|coupon|promo\s*code)\b", re.I)
 SPEC_HEADER_RE = re.compile(
@@ -318,7 +321,9 @@ def _pair_specs(items):
     while i < len(items):
         cur = items[i]
         nxt = items[i + 1] if i + 1 < len(items) else ""
-        if nxt and len(cur) <= 45 and len(nxt) > len(cur) + 15 and not cur.endswith((".", "،")):
+        if (nxt and len(cur) <= 45 and len(nxt) > len(cur) + 15
+                and not cur.endswith((".", "،"))
+                and not re.search(r"السعر|بدلا|بدلاً|جنيه|ج\b", _norm(cur))):
             out.append(f"{cur}: {nxt}")
             i += 2
         else:
@@ -340,8 +345,11 @@ def read_specs(lines, title, price=None, list_price=None):
         if len(line) < 3 or BAD_TITLE_RE.match(EMOJI_RE.sub("", line)):
             continue
         n = _norm(line)
-        if name and (n == name or EMOJI_RE.sub("", n).strip() == name):
-            continue                                     # the product name itself
+        core = EMOJI_RE.sub("", n).strip(" -–|:*·")
+        core = TITLE_PREFIX_RE.sub("", core).strip(" -–|:*·")
+        if name and (core == name or (len(name) >= 12 and name in core)
+                     or (len(core) >= 12 and core in name)):
+            continue                                     # the product name itself, repeated
         if SPEC_DROP_RE.search(line) or SPEC_HEADER_RE.match(EMOJI_RE.sub("", line).strip()):
             continue
         if shown and re.search(CUR, n) and any(
@@ -405,6 +413,158 @@ def post_asins(urls, resolver=None):
         else:
             reasons.add(reason or "skip_category")
     return asins, reasons
+
+
+GROUPED_PATH_RE = re.compile(r"^/(?:s|b|stores|gp/search|gp/goldbox|gp/browse|promotion|deals)(?:/|$)")
+# tracking / source-attribution parameters that must never reach our readers
+_STRIP_PARAMS = {"tag", "ref", "ref_", "linkcode", "linkid", "ascsubtag", "btn_type",
+                 "btn_ref", "crid", "sprefix", "qid", "sr", "camp", "creative",
+                 "creativeasin", "subscriptionid", "bubble-id", "psc", "smid"}
+_SOURCE_TOKEN_RE = re.compile(r"mego|3lmashi|deals3almashy|egydiscounts|amazonegyptoffer|"
+                              r"hot_offer|telegram|offers?_on", re.I)
+
+
+def is_grouped_url(url):
+    """A search / collection / deals page (one link, many offers), not one product."""
+    if not url or leads.url_kind(url) != "amazon":
+        return False
+    path = re.sub(r"^/-/[a-z]{2}(?:-[a-z]{2})?/", "/", urlparse(url).path)
+    return bool(GROUPED_PATH_RE.match(path)) or len(leads.asins_in_query(url)) > 1
+
+
+def _clean_grouped_query(pairs):
+    """Keep the destination (search words, filters, ASIN lists); drop tracking and any
+    token that brands the link as a source channel's (k=Mego_Reviews, hidden-keywords
+    carrying the channel name). ASIN tokens inside hidden-keywords are the collection
+    itself, so they stay."""
+    out, hidden_asins = [], []
+    for k, v in pairs:
+        lk = k.lower()
+        if lk in _STRIP_PARAMS:
+            continue
+        if lk == "hidden-keywords":
+            toks = [x for x in v.split("|") if x and not _SOURCE_TOKEN_RE.search(x)]
+            hidden_asins = [x for x in toks if re.fullmatch(r"[A-Z0-9]{10}", x)]
+            if toks:
+                out.append((k, "|".join(toks)))
+            continue
+        if lk == "k" and _SOURCE_TOKEN_RE.search(v):
+            continue                     # replaced below by the ASIN list, if there is one
+        out.append((k, v))
+    if hidden_asins and not any(k.lower() == "k" for k, _ in out):
+        out.insert(0, ("k", "|".join(hidden_asins)))
+    return out
+
+
+def rewrite_grouped_link(url, s):
+    """The same grouped destination, with our affiliate tag instead of the source's."""
+    u = urlparse(url)
+    pairs = _clean_grouped_query(parse_qsl(u.query, keep_blank_values=True))
+    if s.get("affiliate_tag") and not s.get("growth_mode"):
+        pairs.append(("tag", s["affiliate_tag"]))
+    return urlunparse(("https", "www.amazon.eg", u.path, "", urlencode(pairs), ""))
+
+
+def classify_posts(urls, s, resolver=None):
+    """-> (deals, reasons). Each deal is {kind: single|grouped, asins, key, link, url}.
+
+    Owner, Dec 21 2026: a post naming several products is split — every product
+    gets its own post, caption, card and buy link, deduped per ASIN. The grouped
+    «تشكيلة عروض» treatment is only for ONE collection/search/deals link with no
+    individual product link. Short links are followed only across approved
+    redirect hosts to learn the destination; the Amazon page is never requested."""
+    asins, asin_url, grouped_url, reasons = [], {}, None, set()
+    for u in urls or []:
+        kind = leads.url_kind(u)
+        if kind is None:
+            reasons.add("not_amazon")
+            continue
+        final = u if kind == "amazon" else (leads.final_url(u) if resolver is None else None)
+        if final and leads.url_kind(final) == "amazon":
+            path = re.sub(r"^/-/[a-z]{2}(?:-[a-z]{2})?/", "/", urlparse(final).path)
+            asin = leads.asin_from(final) if re.match(
+                r"^/(?:[^/]+/)?(?:dp|gp/product|gp/aw/d)/", path) else None
+            if asin:
+                if asin not in asins:
+                    asins.append(asin)
+                    asin_url[asin] = u
+            elif is_grouped_url(final):
+                grouped_url = grouped_url or final
+            else:
+                reasons.add("skip_category")
+            continue
+        asin, reason = (resolver or leads.resolve_product)(u)
+        if asin:
+            if asin not in asins:
+                asins.append(asin)
+                asin_url[asin] = u
+        else:
+            reasons.add(reason or "skip_category")
+    if asins:
+        return [{"kind": "single", "asins": [a], "key": a, "link": None,
+                 "url": asin_url[a]} for a in asins], reasons
+    if grouped_url:
+        link = rewrite_grouped_link(grouped_url, s)
+        key = "grp:" + hashlib.sha1(link.split("&tag=")[0].encode()).hexdigest()[:16]
+        return [{"kind": "grouped", "asins": [], "key": key, "link": link,
+                 "url": grouped_url}], reasons
+    return [], reasons
+
+
+def classify_post(urls, s, resolver=None):
+    """First deal of classify_posts (kept for callers that preview one post)."""
+    deals, reasons = classify_posts(urls, s, resolver)
+    return (deals[0] if deals else None), reasons
+
+
+def split_segments(lines, deals):
+    """One slice of the post's lines per split product, so each product keeps its
+    own name, price and notes. Products are separated by their own link line when
+    the links are in the text, else by their price lines; when neither lines up,
+    every product falls back to the whole post."""
+    lines = list(lines or [])
+    if len(deals) <= 1:
+        return [lines]
+    idx = []
+    for d in deals:
+        hit = next((i for i, ln in enumerate(lines)
+                    if d.get("url") and d["url"] in ln), None)
+        idx.append(hit)
+    if all(i is not None for i in idx) and idx == sorted(idx):
+        out, start = [], 0
+        for i in idx:
+            out.append(lines[start:i + 1])
+            start = i + 1
+        return out
+    price_idx = [i for i, ln in enumerate(lines)
+                 if read_price(ln)[0] is not None and re.search(CUR, _norm(ln))]
+    if len(price_idx) == len(deals):
+        out, start = [], 0
+        for i in price_idx:
+            out.append(lines[start:i + 1])
+            start = i + 1
+            while start < len(lines) and URL_RE.search(lines[start]):
+                start += 1
+        return out
+    return [lines for _ in deals]
+
+
+def fallback_title(lines, grouped=False):
+    """A usable name when read_title finds none: the longest clean line that is not a
+    price, a link or a call to action; grouped posts fall back to a collection name."""
+    best = ""
+    for line in _title_lines(lines):
+        lead = TITLE_PREFIX_RE.sub("", line).strip(" -–|:*•·")
+        if len(lead) < 8 or SKIP_LINE_RE.match(lead) or SPEC_DROP_RE.search(lead):
+            continue
+        cut = TITLE_CUT_RE.search(_norm(lead))
+        if cut and cut.start() >= 8:
+            lead = lead[:cut.start()].strip(" -–|:*•·")
+        if len(lead) > len(best):
+            best = lead
+    if best:
+        return clean_title(best)[:200]
+    return "تشكيلة عروض مجمعة" if grouped else ""
 
 
 # Owner-approved crop (Dec 15 2026) for the screenshot-style sources: their corner
@@ -478,31 +638,35 @@ def looks_like_page_screenshot(img):
     return white >= 0.45 and flat >= 0.15
 
 
-def crop_for_channel(sc, img, channel, s):
-    """Trim the source channel's corner badge (owner, Dec 15 2026).
+def zoom_crop(img, s):
+    """Zoom into the source picture (owner, Dec 21 2026): trim every edge so a source
+    channel logo sitting in a corner is cut out of the frame before the picture goes
+    into our card. Modest by default so a collage keeps its products."""
+    w, h = img.size
+    left = float(s.get("direct_zoom_left", 0.07)); right = float(s.get("direct_zoom_right", 0.07))
+    top = float(s.get("direct_zoom_top", 0.05)); bottom = float(s.get("direct_zoom_bottom", 0.09))
+    box = (int(w * left), int(h * top), int(w * (1 - right)), int(h * (1 - bottom)))
+    if box[2] - box[0] < 200 or box[3] - box[1] < 120:
+        return img
+    return img.crop(box)
 
-    The screenshot-style sources put their logo in the bottom-left corner of an
-    Amazon page screenshot, and the product sits centre/right. Cutting 25% off the
-    left, 12% off the bottom and 4% off the top removes the badge and keeps the
-    whole product. Only the channels named in direct_crop_channels are trimmed:
-    a collage source (EgyDiscounts) would lose its first product instead."""
+
+def crop_for_channel(sc, img, channel, s):
+    """Screenshot-style sources get the strong trim (their badge sits inside the left
+    25% / bottom 12% of an Amazon page screenshot); every other source picture gets
+    the edge zoom so its corner logo does not reach our card."""
     raw = (s["direct_crop_channels"] if "direct_crop_channels" in s
            else DIRECT_CROP_DEFAULTS["direct_crop_channels"])
     chans = {str(c).lstrip("@").lower() for c in (raw or [])}
-    if not chans or str(channel or "").lower() not in chans:
-        return img
-    if not looks_like_page_screenshot(img):
-        print(f"[direct] crop skipped for {channel}: picture is not a page screenshot")
-        return img
-    left = float(s.get("direct_crop_left", DIRECT_CROP_DEFAULTS["direct_crop_left"]))
-    bottom = float(s.get("direct_crop_bottom", DIRECT_CROP_DEFAULTS["direct_crop_bottom"]))
-    top = float(s.get("direct_crop_top", DIRECT_CROP_DEFAULTS["direct_crop_top"]))
-    w, h = img.size
-    box = (int(w * left), int(h * top), w, int(h * (1 - bottom)))
-    if box[2] - box[0] < 200 or box[3] - box[1] < 120:
-        print(f"[direct] crop skipped for {channel}: {w}x{h} is too small")
-        return img
-    return img.crop(box)
+    if str(channel or "").lower() in chans and looks_like_page_screenshot(img):
+        left = float(s.get("direct_crop_left", DIRECT_CROP_DEFAULTS["direct_crop_left"]))
+        bottom = float(s.get("direct_crop_bottom", DIRECT_CROP_DEFAULTS["direct_crop_bottom"]))
+        top = float(s.get("direct_crop_top", DIRECT_CROP_DEFAULTS["direct_crop_top"]))
+        w, h = img.size
+        box = (int(w * left), int(h * top), w, int(h * (1 - bottom)))
+        if box[2] - box[0] >= 200 and box[3] - box[1] >= 120:
+            return img.crop(box)
+    return zoom_crop(img, s)
 
 
 HEADS_PLAIN = ["💰 <b>عرض النهاردة</b>", "🛒 <b>عرض جديد</b>", "👀 <b>لقطة النهاردة</b>"]
@@ -518,9 +682,12 @@ def _pick(options, key):
     return options[n % len(options)]
 
 
-def caption_for(sc, s, title, price, list_price, specs=None, ref_text=None, condition=None):
+def caption_for(sc, s, title, price, list_price, specs=None, ref_text=None, condition=None,
+                grouped=False):
     t = html_escape(sc.fit_title(clean_title(title)), quote=False)
-    if price is None:
+    if grouped:
+        head, price_lines = "🧺 <b>تشكيلة عروض مجمعة</b>", []
+    elif price is None:
         head, price_lines = _pick(HEADS_PLAIN, title), []
     elif list_price:
         discount = (1 - price / list_price) * 100
@@ -532,16 +699,17 @@ def caption_for(sc, s, title, price, list_price, specs=None, ref_text=None, cond
         ]
     else:
         line = f"✅ السعر: <b>{sc._money(price)} جنيه</b>"
-        if condition:
-            line += f" ({html_escape(condition, quote=False)})"
         head, price_lines = _pick(HEADS_PLAIN, title), [line]
+    if condition and price is not None:
+        price_lines = [*price_lines, f"🎟️ {html_escape(condition, quote=False)}"]
     if ref_text and price is not None:
         price_lines = [*price_lines,
                        f"💵 السعر الرسمي على الموقع: <b>{html_escape(ref_text, quote=False)}</b>"]
-    lines = [head, "", f"🛍 <b>{t}</b>", "", *price_lines]
+    lines = [head, "", f"🛍 <b>{t}</b>"] + (["", *price_lines] if price_lines else [])
     if specs:
         lines += [""] + [html_escape(x, quote=False) for x in specs]
-    lines += ["", _pick(NOTES, title)]
+    lines += ["", "⏱️ الأسعار والعروض داخل اللينك ممكن تتغير في أي لحظة" if grouped
+              else _pick(NOTES, title)]
     disc = sc.disclosure_text(s)
     if sc.affiliate_on(s) and disc:
         lines += ["", html_escape(disc, quote=False)]
@@ -558,7 +726,7 @@ def caption_for(sc, s, title, price, list_price, specs=None, ref_text=None, cond
                      specs[:-1] if len(specs) > 1 else None):
             if cand == specs:
                 continue
-            best = caption_for(sc, s, title, price, list_price, cand, ref_text, condition)
+            best = caption_for(sc, s, title, price, list_price, cand, ref_text, condition, grouped)
             if len(best) <= 980 or not cand:
                 return best
         return best
@@ -632,103 +800,110 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
                 quiet_held.pop(pid, None)             # too old to be worth posting now
                 sc.bump(ctx, "direct_skip_old")
                 continue
-            asins, reasons = post_asins(p["urls"], resolver)
-            if not asins:
+            deals, reasons = classify_posts(p["urls"], s, resolver)
+            if not deals:
                 sc.bump(ctx, "direct_skip_no_product")
                 print(f"[direct] {pid}: no product link ({', '.join(sorted(reasons)) or 'none'})")
                 continue
-            if len(asins) > 1:
-                sc.bump(ctx, "skip_multi")
-                print(f"[direct] {pid}: {len(asins)} products -> dropped (single product only)")
-                continue
-            asin = asins[0]
-            title = read_title(p["lines"])
-            if not title:
+            if len(deals) > 1:
+                sc.bump(ctx, "direct_split", len(deals))
+            segments = split_segments(p["lines"], deals)
+            for deal, seg_lines in zip(deals, segments):
+              grouped = deal["kind"] == "grouped"
+              asin = deal["key"]                  # dedup key: ASIN, or grp:<hash>
+              seg_text = "\n".join(seg_lines)
+              title = read_title(seg_lines) or fallback_title(seg_lines, grouped)
+              if not title:
                 sc.bump(ctx, "direct_skip_no_title")
                 print(f"[direct] {pid}: {asin} has no readable name -> skipped")
                 continue
-            price, list_price, condition = read_price(p["text"])
-            if condition:
-                if str(s.get("direct_conditional_price", "skip")).lower() != "show":
-                    # the post's price is not the price the buyer pays: no caption can
-                    # print it without the coupon/card/quantity it needs, and none of
-                    # that is checked here (owner, Dec 17 2026)
-                    sc.bump(ctx, "direct_skip_conditional_price")
-                    print(f"[direct] {pid}: {price:g} is conditional ({condition}) -> not posted")
-                    continue
-                list_price = None      # a conditional price has no plain "was" price
-            if failures >= 3:
-                book["posts"].pop(pid, None)   # not tried: it is read again next run
-                continue
-            if published >= per_run:
-                book["posts"].pop(pid, None)
-                sc.bump(ctx, "direct_deferred_run_cap")
-                continue
-            now_l = datetime.now(tz)
-            if (weekly.in_quiet_hours(now_l, s.get("quiet_hours"))
-                    or ctx["base_tg"] + ctx["tg_added"] >= s["max_alerts_per_day"]):
-                if weekly.in_quiet_hours(now_l, s.get("quiet_hours")):
-                    # the sources are asleep too: keep it and publish it when the channel
-                    # wakes, instead of letting it go stale overnight (owner, Dec 18 2026)
-                    quiet_held.setdefault(pid, now)
-                    sc.bump(ctx, "direct_held_for_morning")
-                book["posts"].pop(pid, None)
-                sc.bump(ctx, "direct_deferred_quiet_or_cap")
-                continue
-            prev = (seen.get("asins") or {}).get(asin)
-            ref_price = price if price is not None else (prev or {}).get("price")
-            held = bool(prev) and sc.repost_blocked(prev.get("price"), prev.get("t"),
-                                                    ref_price or 0, s)
-            # same rule as publish_telegram: the channel itself is the second memory
-            on_channel = asin in (ctx.get("channel_asins") or {}) and (not prev or held)
-            if asin in posted_run or held or on_channel:
-                sc.bump(ctx, "skip_on_channel")
-                print(f"[direct] {asin}: already on the channel inside the repost window")
-                continue
-            link = sc.product_link(asin, s)
-            caption = caption_for(sc, s, title, price, list_price,
-                                  read_specs(p["lines"], title, price, list_price) if s.get("direct_specs", True) else None,
-                                  read_reference(p["text"]), condition)
-            card = None
-            text_only = pid.split("/")[0].lower() in {
-                str(c).lstrip("@").lower() for c in (s.get("direct_text_only_channels") or [])}
-            if price is not None and not sc.DRY_RUN and not text_only:
-                disc = ((1 - price / list_price) * 100) if list_price else 0
-                # the source post's own picture first (owner, Dec 15 2026), then Amazon's
-                # picture by ASIN, and our logo only when neither has one
-                img = source_image(sc, p.get("photo"), s)
-                if img is not None:
-                    img = crop_for_channel(sc, img, ch, s)
-                    sc.bump(ctx, "direct_image_source")
-                else:
-                    img = amazon_image(sc, asin, s)
-                    sc.bump(ctx, "direct_image_ok" if img is not None else "direct_image_none")
-                card = _card(sc, img, disc, price, list_price, s)
-            mode = sc.send_deal(caption, None, card, link, s.get("channel_handle", ""))
-            print(f"[post][telegram] {asin} mode={mode} | {title[:60]} | {pid}")
-            if sc.DRY_RUN:
-                ctx["posted_new"]["telegram"][asin] = weekly._iso(now_l)
-                ctx["tg_added"] += 1
-                posted_run.add(asin)
-                published += 1
-                continue
-            if mode in ("failed", "none"):
-                failures += 1
-                book["posts"].pop(pid, None)   # nothing went out: try again next run
-                continue
-            posted_run.add(asin)
-            quiet_held.pop(pid, None)
-            # a post without a price still needs a number here: repost_blocked ignores a 0
-            seen["asins"][asin] = {"price": price if price is not None else 1.0,
-                                   "t": time.time()}
-            sc.save_seen(seen)                 # remember at once, even if the run dies later
-            sc.bump(ctx, f"lead_published.{pid.split('/')[0]}")
-            ctx["posted_new"]["telegram"][asin] = weekly._iso(now_l)
-            ctx["tg_added"] += 1
-            published += 1
-            print(f"[direct] {pid}: published #{sc.LAST_SENT.get('message_id')}")
-            facebook_mirror(sc, s, ctx, asin, title, price, list_price, link, caption, card)
-            lo, hi = s.get("direct_delay_between_posts") or s.get("delay_between_posts", [15, 15])
-            sleep(random.uniform(lo, hi))
+              price, list_price, condition = read_price(seg_text)
+              if grouped:
+                  # no single price speaks for a collection; per-item prices stay in the
+                  # description lines, and the card carries no invented price
+                  price = list_price = condition = None
+              # a conditional price (coupon / card / quantity) is shown WITH its condition
+              # in the caption, in the source's own words (owner, Dec 21 2026)
+              if failures >= 3:
+                  book["posts"].pop(pid, None)   # not tried: it is read again next run
+                  break
+              if published >= per_run:
+                  book["posts"].pop(pid, None)
+                  sc.bump(ctx, "direct_deferred_run_cap")
+                  break
+              now_l = datetime.now(tz)
+              if (weekly.in_quiet_hours(now_l, s.get("quiet_hours"))
+                      or ctx["base_tg"] + ctx["tg_added"] >= s["max_alerts_per_day"]):
+                  if weekly.in_quiet_hours(now_l, s.get("quiet_hours")):
+                      quiet_held.setdefault(pid, now)
+                      sc.bump(ctx, "direct_held_for_morning")
+                  book["posts"].pop(pid, None)
+                  sc.bump(ctx, "direct_deferred_quiet_or_cap")
+                  break
+              prev = (seen.get("asins") or {}).get(asin)
+              ref_price = price if price is not None else (prev or {}).get("price")
+              held = bool(prev) and sc.repost_blocked(prev.get("price"), prev.get("t"),
+                                                      ref_price or 0, s)
+              on_channel = (not grouped and asin in (ctx.get("channel_asins") or {})
+                            and (not prev or held))
+              if asin in posted_run or held or on_channel:
+                  sc.bump(ctx, "skip_on_channel")
+                  print(f"[direct] {asin}: already on the channel inside the repost window")
+                  continue
+              link = deal["link"] or sc.product_link(asin, s)
+              caption = caption_for(sc, s, title, price, list_price,
+                                    read_specs(seg_lines, title, price, list_price)
+                                    if s.get("direct_specs", True) else None,
+                                    read_reference(seg_text) if not grouped else None,
+                                    condition, grouped)
+              card = None
+              text_only = pid.split("/")[0].lower() in {
+                  str(c).lstrip("@").lower() for c in (s.get("direct_text_only_channels") or [])}
+              if not sc.DRY_RUN and not text_only:
+                  disc = ((1 - price / list_price) * 100) if price and list_price else 0
+                  img = None
+                  if len(deals) > 1 and not grouped:
+                      # the post photo is a collage of every product; this product's
+                      # own picture comes first, the collage is only a fallback
+                      img = amazon_image(sc, asin, s)
+                      if img is not None:
+                          sc.bump(ctx, "direct_image_ok")
+                  if img is None:
+                      img = source_image(sc, p.get("photo"), s)
+                      if img is not None:
+                          img = crop_for_channel(sc, img, ch, s)
+                          sc.bump(ctx, "direct_image_source")
+                      elif not grouped:
+                          img = amazon_image(sc, asin, s)
+                          sc.bump(ctx, "direct_image_ok" if img is not None
+                                  else "direct_image_none")
+                  card = _card(sc, img, disc, price, list_price, s)
+              mode = sc.send_deal(caption, None, card, link, s.get("channel_handle", ""))
+              print(f"[post][telegram] {asin} mode={mode} | {title[:60]} | {pid}")
+              if sc.DRY_RUN:
+                  ctx["posted_new"]["telegram"][asin] = weekly._iso(now_l)
+                  ctx["tg_added"] += 1
+                  posted_run.add(asin)
+                  published += 1
+                  continue
+              if mode in ("failed", "none"):
+                  failures += 1
+                  book["posts"].pop(pid, None)   # nothing went out: try again next run
+                  continue
+              posted_run.add(asin)
+              quiet_held.pop(pid, None)
+              seen["asins"][asin] = {"price": price if price is not None else 1.0,
+                                     "t": time.time()}
+              sc.save_seen(seen)                 # remember at once, even if the run dies later
+              sc.bump(ctx, f"lead_published.{pid.split('/')[0]}")
+              sc.bump(ctx, "direct_grouped" if grouped else "direct_single")
+              ctx["posted_new"]["telegram"][asin] = weekly._iso(now_l)
+              ctx["tg_added"] += 1
+              published += 1
+              print(f"[direct] {pid}: published #{sc.LAST_SENT.get('message_id')}")
+              facebook_mirror(sc, s, ctx, asin, title, price, list_price, link, caption, card)
+              lo, hi = s.get("direct_delay_between_posts") or s.get("delay_between_posts", [15, 15])
+              sleep(random.uniform(lo, hi))
+
     print(f"[direct] published {published} posts this run")
     return published

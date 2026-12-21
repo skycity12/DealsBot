@@ -8,6 +8,7 @@ import re
 import sys
 import time
 import traceback
+import unicodedata
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -1502,20 +1503,112 @@ def build_caption(title, price, list_price, discount, s, tags, seller=None, cate
 
 
 # ---------- product image card ----------
+# Card text is Arabic (owner, Dec 21 2026). The font is bundled with the repo so the
+# card looks the same on GitHub's runner and on the phone runner, neither of which can
+# be relied on to carry an Arabic font. Noto Sans Arabic, SIL OFL 1.1 (fonts/OFL.txt).
 FONT_CANDIDATES = [
+    str(BASE / "fonts" / "NotoSansArabic.ttf"),
+    "/usr/share/fonts/truetype/noto/NotoSansArabic-Bold.ttf",
     "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
     "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
-    "/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf",
 ]
 
 
 def _font(size):
     for p in FONT_CANDIDATES:
         try:
-            return ImageFont.truetype(p, size)
+            # BASIC layout on purpose: Arabic is shaped by _ar_visual() below, so the
+            # result is identical whether or not Pillow was built with libraqm.
+            f = ImageFont.truetype(p, size, layout_engine=ImageFont.Layout.BASIC)
         except OSError:
             continue
+        try:
+            f.set_variation_by_name("Bold")     # bundled font is variable-weight
+        except Exception:
+            pass
+        return f
     return ImageFont.load_default(size)
+
+
+# Arabic shaping without libraqm / arabic-reshaper: presentation forms are derived
+# from unicodedata decompositions, then runs are put in visual order. Card strings
+# are short (labels, prices), so a small bidi is enough and behaves the same on
+# every runner. Numbers stay Western digits, read left-to-right inside the line.
+_AR_FORMS = {}
+for _cp in range(0xFE80, 0x10000):
+    _dec = unicodedata.decomposition(chr(_cp))
+    if _dec.startswith("<"):
+        _kind, _rest = _dec.split(">")[0][1:], _dec.split(">")[1].split()
+        if len(_rest) == 1:
+            _AR_FORMS.setdefault(int(_rest[0], 16), {})[_kind] = chr(_cp)
+_AR_DUAL = {c for c, f in _AR_FORMS.items() if "medial" in f}   # joins both sides
+_AR_LAM_ALEF = {"لا": "\uFEFB", "لأ": "\uFEF7", "لإ": "\uFEF9", "لآ": "\uFEF5"}
+_AR_RE = re.compile(r"[\u0600-\u06FF\uFB50-\uFDFF\uFE70-\uFEFF]")
+
+
+def _ar_shape(text):
+    for k, v in _AR_LAM_ALEF.items():
+        text = text.replace(k, v)
+    chars, out = list(text), []
+    for i, ch in enumerate(chars):
+        cp = ord(ch)
+        if cp not in _AR_FORMS:
+            out.append(ch)
+            continue
+        prev = next((ord(c) for c in reversed(chars[:i])
+                     if not unicodedata.combining(c)), None)
+        nxt = next((ord(c) for c in chars[i + 1:]
+                    if not unicodedata.combining(c)), None)
+        join_prev, join_next = prev in _AR_DUAL, cp in _AR_DUAL and nxt in _AR_FORMS
+        kind = ("medial" if join_prev and join_next else "final" if join_prev
+                else "initial" if join_next else "isolated")
+        out.append(_AR_FORMS[cp].get(kind, _AR_FORMS[cp].get("isolated", ch)))
+    return "".join(out)
+
+
+def _ar_visual(text):
+    """Logical Arabic -> visual order for Pillow's basic layout engine."""
+    if not _AR_RE.search(text or ""):
+        return text
+    runs = re.findall(_AR_RE.pattern + r"+|[^\u0600-\u06FF\uFB50-\uFDFF\uFE70-\uFEFF]+",
+                      _ar_shape(text))
+    out = []
+    for r in reversed(runs):
+        if _AR_RE.match(r):
+            clusters = []
+            for ch in r:                       # keep combining marks on their letter
+                if unicodedata.combining(ch) and clusters:
+                    clusters[-1] += ch
+                else:
+                    clusters.append(ch)
+            out.append("".join(reversed(clusters)))
+        else:
+            out.append(r)
+    s = "".join(out).strip()
+    # the space between a number and an Arabic word lands at the wrong edge above
+    s = re.sub(r"([\uFE70-\uFEFF])([0-9])", r"\1 \2", s)
+    s = re.sub(r"([0-9%])([\uFE70-\uFEFF])", r"\1 \2", s)
+    return s
+
+
+def _ctext(d, xy, text, font, fill, anchor="la"):
+    d.text(xy, _ar_visual(text), font=font, fill=fill, anchor=anchor)
+
+
+def _cwidth(d, text, font):
+    return d.textlength(_ar_visual(text), font=font)
+
+
+def _draw_price(d, x, y, price, size, fill, max_w=970):
+    """Big Western-digit price with a smaller جنيه beside it (visual left)."""
+    num = f"{price:,.0f}"
+    while size > 48 and _cwidth(d, num, _font(size)) + _cwidth(d, "جنيه", _font(size // 2)) + 18 > max_w:
+        size -= 6
+    f_num, f_cur = _font(size), _font(max(28, size // 2))
+    w_cur = _cwidth(d, "جنيه", f_cur)
+    _ctext(d, (x, y + size - max(28, size // 2)), "جنيه", f_cur, fill)
+    d.text((x + w_cur + 18, y), num, font=f_num, fill=fill, anchor="la")
+    return w_cur + 18 + _cwidth(d, num, f_num)
 
 
 def big_image_url(url):
@@ -1560,11 +1653,11 @@ def _hex(c):
     return tuple(int(c[i:i + 2], 16) for i in (1, 3, 5))
 
 
-def make_card(product_img, discount, price, list_price, handle, s, cheap=False):
+def _make_card_v1(product_img, discount, price, list_price, handle, s, cheap=False):
     """1080x1080 branded card: product photo + big badge + prices.
 
     Same template for every post: scan deals show the discount badge, lead items
-    with no discount (mirror-all, cheap leads) show a DEAL badge instead."""
+    with no discount (mirror-all, cheap leads) show an عرض badge instead."""
     W = H = 1080
     bg = Image.new("RGB", (W, H), SEA)
     d = ImageDraw.Draw(bg)
@@ -1590,8 +1683,8 @@ def make_card(product_img, discount, price, list_price, handle, s, cheap=False):
         img = img.resize((max(1, round(img.width * scale)), max(1, round(img.height * scale))), Image.LANCZOS)
         bg.paste(img, ((panel[0] + panel[2] - img.width) // 2, (panel[1] + panel[3] - img.height) // 2))
 
-    # badge: discount percentage, or DEAL when there is no discount to show
-    has_discount = bool(list_price) and list_price > price and discount > 0
+    # badge: discount percentage, or عرض when there is no discount to show
+    has_discount = bool(price) and bool(list_price) and list_price > price and discount > 0
     if has_discount:
         if discount >= s["suspicious_discount"]:
             color = PURPLE
@@ -1599,33 +1692,37 @@ def make_card(product_img, discount, price, list_price, handle, s, cheap=False):
             color = RED
         else:
             color = ORANGE
-        txt = f"-{discount:.0f}%"
+        txt = f"خصم {discount:.0f}%"
     else:
         color = GREEN if cheap else ORANGE
-        txt = "DEAL"
+        txt = "عرض"
     cx, cy, r = 150, 150, 110       # smaller and tucked into the corner: it covered the photo
     d.ellipse([cx - r - 10, cy - r - 10, cx + r + 10, cy + r + 10], fill="white")
     d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=color)
-    d.text((cx, cy), txt, font=_font(62 if len(txt) <= 4 else 50), fill="white", anchor="mm")
+    _ctext(d, (cx, cy), txt, _font(56 if len(txt) <= 4 else 44), "white", "mm")
 
     # prices
-    d.text((60, 718), "NOW", font=_font(34), fill=SOFT, anchor="la")
-    d.text((60, 758), f"{price:,.0f} EGP", font=_font(112), fill=SUN, anchor="la")
+    if price:
+        _ctext(d, (60, 718), "دلوقتي", _font(34), SOFT)
+        _draw_price(d, 60, 758, price, 104, SUN, max_w=620 if has_discount else 960)
+    else:      # a grouped collection has no single price to print
+        _ctext(d, (60, 718), "لينك واحد.. عروض كتير", _font(36), SOFT)
+        _ctext(d, (60, 758), "تشكيلة عروض", _font(104), SUN)
     if has_discount:
-        old = f"{list_price:,.0f} EGP"
+        old = f"{list_price:,.0f} جنيه"
         f_old = _font(50)
-        d.text((60, 890), old, font=f_old, fill=SOFT, anchor="la")
-        b = d.textbbox((60, 890), old, font=f_old, anchor="la")
+        _ctext(d, (60, 890), old, f_old, SOFT)
+        b = d.textbbox((60, 890), _ar_visual(old), font=f_old, anchor="la")
         ym = (b[1] + b[3]) // 2
         d.line([(b[0] - 6, ym), (b[2] + 6, ym)], fill=RED, width=6)
 
-        save = f"SAVE {list_price - price:,.0f} EGP"
+        save = f"وفّر {list_price - price:,.0f} جنيه"
         f = _font(42)
-        sb = d.textbbox((0, 0), save, font=f, anchor="la")
+        sb = d.textbbox((0, 0), _ar_visual(save), font=f, anchor="la")
         w, h = sb[2] - sb[0], sb[3] - sb[1]
         x1, y1 = 1020 - w - 60, 885
         d.rounded_rectangle([x1, y1, 1020, y1 + h + 36], radius=30, fill=GREEN)
-        d.text(((x1 + 1020) // 2, y1 + (h + 36) // 2), save, font=f, fill=NAVY, anchor="mm")
+        _ctext(d, ((x1 + 1020) // 2, y1 + (h + 36) // 2), save, f, NAVY, "mm")
 
     # footer: logo + handle
     lg = _logo_circle(88)
@@ -1637,6 +1734,94 @@ def make_card(product_img, discount, price, list_price, handle, s, cheap=False):
     out = BytesIO()
     bg.save(out, "JPEG", quality=90)
     return out.getvalue()
+
+
+def _cover(img, box_w, box_h):
+    """Scale+crop to fill the box (full-bleed), centre-weighted."""
+    scale = max(box_w / img.width, box_h / img.height)
+    img = img.resize((max(box_w, round(img.width * scale)),
+                      max(box_h, round(img.height * scale))), Image.LANCZOS)
+    x = (img.width - box_w) // 2
+    y = (img.height - box_h) // 2
+    return img.crop((x, y, x + box_w, y + box_h))
+
+
+def _make_card_v2(product_img, discount, price, list_price, handle, s, cheap=False):
+    """1080x1080 card, design v2 (owner asked for another look, same colours).
+
+    Full-bleed photo on top (no white panel inset), orange accent rule, then a
+    deep-blue price band: big yellow price on the left, was-price + وفّر pill
+    on the right, logo/handle chip over the photo, discount pill top-right."""
+    W = H = 1080
+    split = 730
+    bg = Image.new("RGB", (W, H), "white")
+    if product_img is None:
+        lg_big = _logo_circle(460)
+        if lg_big:
+            bg.paste(lg_big, ((W - 460) // 2, (split - 460) // 2), lg_big)
+    else:
+        bg.paste(_cover(product_img.copy().convert("RGB"), W, split), (0, 0))
+    d = ImageDraw.Draw(bg, "RGBA")
+    # price band: navy -> sea-deep gradient with an orange rule on top
+    top, bot = _hex(NAVY), _hex(SEA_DEEP)
+    for y in range(split, H):
+        f = (y - split) / (H - split)
+        d.line([(0, y), (W, y)],
+               fill=tuple(int(top[i] + (bot[i] - top[i]) * f) for i in range(3)))
+    d.rectangle([0, split, W, split + 12], fill=ORANGE)
+
+    has_discount = bool(price) and bool(list_price) and list_price > price and discount > 0
+    # discount pill, top-right over the photo
+    if has_discount:
+        color = PURPLE if discount >= s["suspicious_discount"] else RED if discount >= 75 else ORANGE
+        txt = f"خصم {discount:.0f}%"
+    else:
+        color, txt = (GREEN if cheap else ORANGE), "عرض"
+    f_pill = _font(46)
+    pw = _cwidth(d, txt, f_pill)
+    d.rounded_rectangle([W - pw - 110, 36, W - 36, 124], radius=44, fill=color)
+    _ctext(d, (W - 73 - pw / 2, 80), txt, f_pill, "white", "mm")
+
+    # logo + handle chip, top-left over the photo
+    handle_txt = "@" + handle.lstrip("@") if handle else ""
+    lg = _logo_circle(84)
+    chip_w = 84 + 24 + (d.textlength(handle_txt, font=_font(36)) + 36 if handle_txt else 0)
+    d.rounded_rectangle([36, 36, 36 + chip_w, 132], radius=48, fill=(15, 27, 45, 215))
+    if lg:
+        bg.paste(lg, (42, 42), lg)
+        d = ImageDraw.Draw(bg, "RGBA")
+    if handle_txt:
+        d.text((150, 84), handle_txt, font=_font(36), fill="white", anchor="lm")
+
+    if price:
+        _ctext(d, (56, split + 44), "دلوقتي", _font(34), SKY)
+        _draw_price(d, 52, split + 82, price, 108, SUN,
+                    max_w=600 if has_discount else 970)
+    else:      # grouped collection: no single price to print
+        _ctext(d, (56, split + 44), "لينك واحد.. عروض كتير", _font(36), SKY)
+        _ctext(d, (52, split + 82), "تشكيلة عروض", _font(96), SUN)
+    if has_discount:
+        old = f"{list_price:,.0f} جنيه"
+        f_old = _font(48)
+        ow = _cwidth(d, old, f_old)
+        _ctext(d, (W - 56 - ow, split + 58), old, f_old, SOFT)
+        d.line([(W - 62 - ow, split + 88), (W - 50, split + 88)], fill=RED, width=6)
+        save = f"وفّر {list_price - price:,.0f} جنيه"
+        f_save = _font(40)
+        sw = _cwidth(d, save, f_save)
+        d.rounded_rectangle([W - sw - 116, split + 140, W - 56, split + 216],
+                            radius=38, fill=GREEN)
+        _ctext(d, (W - 86 - sw / 2, split + 178), save, f_save, NAVY, "mm")
+    out = BytesIO()
+    bg.save(out, "JPEG", quality=90)
+    return out.getvalue()
+
+
+def make_card(product_img, discount, price, list_price, handle, s, cheap=False):
+    """Card dispatcher: config card_style v2 = full-bleed design, else v1 panel."""
+    if str((s or {}).get("card_style", "v1")).lower() == "v2":
+        return _make_card_v2(product_img, discount, price, list_price, handle, s, cheap=cheap)
+    return _make_card_v1(product_img, discount, price, list_price, handle, s, cheap=cheap)
 
 
 def make_card_bytes(image_url, discount, price, list_price, s, cheap=False, bundle=None,
@@ -1663,11 +1848,11 @@ def _fit_label(d, text, max_w, size=23, floor=14):
     """Tile label: the biggest font size that fits the tile, then ellipsis if needed."""
     while size > floor:
         f = _font(size)
-        if d.textlength(text, font=f) <= max_w:
+        if _cwidth(d, text, f) <= max_w:
             return text, f
         size -= 1
     f = _font(floor)
-    while text and d.textlength(text + "...", font=f) > max_w:
+    while text and _cwidth(d, text + "...", f) > max_w:
         text = text[:-1]
     return (text.rstrip() + "...") if text else "", f
 
@@ -1685,12 +1870,12 @@ def make_bundle_card(bundle, headline_price, handle, s):
         t = y / H
         d.line([(0, y), (W, y)], fill=tuple(int(top[i] + (bot[i] - top[i]) * t) for i in range(3)))
 
-    label = f"BUNDLE  ·  {n} ITEMS"
+    label = f"باقة · {n} منتجات"
     pf = _font(34)
-    pb = d.textbbox((0, 0), label, font=pf, anchor="la")
+    pb = d.textbbox((0, 0), _ar_visual(label), font=pf, anchor="la")
     pw = pb[2] - pb[0]
     d.rounded_rectangle([60, 56, 60 + pw + 80, 146], radius=45, fill=SUN)
-    d.text((60 + (pw + 80) // 2, 101), label, font=pf, fill=NAVY, anchor="mm")
+    _ctext(d, (60 + (pw + 80) // 2, 101), label, pf, NAVY, "mm")
 
     d.rounded_rectangle([50, 174, 1030, 636], radius=40, fill="white")
     gap = 31 if n >= 3 else 32
@@ -1712,29 +1897,29 @@ def make_bundle_card(bundle, headline_price, handle, s):
                             (w + sm) // 2, (h + sm) // 2)).resize((side, side), Image.LANCZOS)
             bg.paste(img, (x + (tw - side) // 2, 216))
         small = n >= 4 and tw < 250
-        label, lf = _fit_label(d, it["short"].upper(), tw - 16,
+        label, lf = _fit_label(d, it["short"] if _AR_RE.search(it["short"]) else it["short"].upper(), tw - 16,
                                18 if small else (23 if n >= 3 else 26))
-        d.text((x + tw // 2, 194 + (306 if n >= 3 else 346)),
-               label, font=lf, fill="#5A7184", anchor="mm")
+        _ctext(d, (x + tw // 2, 194 + (306 if n >= 3 else 346)),
+               label, lf, "#5A7184", "mm")
         # the price must never run into the next tile: fit it to this tile's width
-        price_txt = f"{it['price']:,.0f} EGP"
+        price_txt = f"{it['price']:,.0f} جنيه"
         psize = 34 if small else (44 if n >= 3 else 46)
-        while psize > 16 and d.textlength(price_txt, font=_font(psize)) > tw - 16:
+        while psize > 16 and _cwidth(d, price_txt, _font(psize)) > tw - 16:
             psize -= 2
-        d.text((x + tw // 2, 194 + (356 if n >= 3 else 392)),
-               price_txt, font=_font(psize), fill=SEA_DEEP, anchor="mm")
+        _ctext(d, (x + tw // 2, 194 + (356 if n >= 3 else 392)),
+               price_txt, _font(psize), SEA_DEEP, "mm")
 
-    d.text((60, 664), "FROM", font=_font(34), fill=SOFT, anchor="la")
+    _ctext(d, (60, 664), "يبدأ من", _font(36), SOFT)
     if bundle.get("save"):
-        save_txt = f"SAVE {bundle['save']:,.0f} EGP"
+        save_txt = f"وفّر {bundle['save']:,.0f} جنيه"
         f = _font(38)
-        sb = d.textbbox((0, 0), save_txt, font=f, anchor="la")
+        sb = d.textbbox((0, 0), _ar_visual(save_txt), font=f, anchor="la")
         w, h = sb[2] - sb[0], sb[3] - sb[1]
         x1 = 1020 - w - 56
         d.rounded_rectangle([x1, 654, 1020, 654 + h + 34], radius=28, fill=GREEN)
-        d.text(((x1 + 1020) // 2, 654 + (h + 34) // 2), save_txt, font=f, fill=NAVY, anchor="mm")
-    d.text((60, 700), f"{headline_price:,.0f} EGP", font=_font(100), fill=SUN, anchor="la")
-    d.text((60, 836), f"{n} VARIANTS  ·  AMAZON.EG", font=_font(32), fill=SOFT, anchor="la")
+        _ctext(d, ((x1 + 1020) // 2, 654 + (h + 34) // 2), save_txt, f, NAVY, "mm")
+    _draw_price(d, 60, 700, headline_price, 96, SUN, max_w=700)
+    _ctext(d, (60, 836), f"{n} أصناف · أمازون مصر", _font(34), SOFT)
 
     lg = _logo_circle(88)
     if lg:
@@ -1912,10 +2097,8 @@ def page_hint(html):
         return "(unreadable)"
 
 
-DEFAULT_DISCLOSURE = (
-    "💡 بعض الروابط روابط تسويق بالعمولة. "
-    "As an Amazon Associate I earn from qualifying purchases."
-)
+# Owner (Dec 21 2026): no affiliate disclosure line at all.
+DEFAULT_DISCLOSURE = ""
 
 
 def alert_owner(text, live):

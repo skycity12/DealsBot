@@ -54,6 +54,17 @@ def _final_url(url, get=None, max_hops=5):
     return None
 
 
+def final_url(url, get=None, max_hops=5):
+    """The amazon.eg destination a short link lands on, learned from redirect headers
+    only; the Amazon page itself is never requested."""
+    return _final_url(url, get=get, max_hops=max_hops)
+
+
+def asins_in_query(url):
+    """ASINs named by a search link's k= list, in order, no duplicates."""
+    return _asins_in_query(url)
+
+
 def resolve_asin_set(url, get=None, trace=None):
     """Every ASIN a source link names: [asin] for a product link, the k=A|B|C list
     for an Amazon search link (a bundle post), [] when the link names no product."""
