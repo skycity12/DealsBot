@@ -62,10 +62,12 @@ def test_source_picture_goes_into_our_own_card():
                  make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
     n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
                    resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-    assert n == 1
+    assert n == 3                                    # post 11 splits into two single posts
     # the post's own picture feeds our card; its URL is never sent to Telegram as-is
-    assert urls == ["https://cdn.example/p10.jpg"]
-    assert cards[0] is not None and sent[0]["card"] == b"card"
+    assert urls[0] == "https://cdn.example/p10.jpg"
+    assert all("amazon-adsystem" in u for u in urls[1:])  # split: own picture each
+    assert cards[0] is not None and cards[0].size == (516, 516)   # edge zoom crop
+    assert sent[0]["card"] == b"card"
     assert sent[0]["image"] is None
 
 
@@ -77,7 +79,7 @@ def test_no_amazon_picture_means_a_card_with_our_logo_not_the_source_photo():
                  make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
     n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
                    resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-    assert n == 1 and cards == [None] and sent[0]["image"] is None
+    assert n == 3 and cards == [None, None, None] and sent[0]["image"] is None
 
 
 def test_parse_posts_reads_photo_time_and_links():
@@ -123,7 +125,7 @@ def test_run_posts_one_product_with_our_tag_and_never_opens_amazon():
         raise AssertionError("an Amazon page was requested")
     n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
                    resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-    assert n == 1                                    # 11 has two products, 12 is too old
+    assert n == 3                                    # 10 single, 11 splits in two, 12 is too old
     post = sent[0]
     assert post["link"] == "https://www.amazon.eg/dp/B012345678?tag=mytag-21"
     assert "otherchannel" not in post["caption"] + post["link"]
@@ -131,11 +133,16 @@ def test_run_posts_one_product_with_our_tag_and_never_opens_amazon():
     assert "البائع" not in post["caption"] and "الشحن" not in post["caption"]   # nothing claimed unchecked
     assert post["image"] is None and post["card"] == b"card"
     assert seen["asins"]["B012345678"]["price"] == 1250.0
-    assert c["tg_added"] == 1 and c["stats"]["skip_multi"] == 1 and c["stats"]["direct_skip_old"] == 1
+    assert c["tg_added"] == 3 and c["stats"]["direct_single"] == 3 and c["stats"]["direct_split"] == 2
+    assert c["stats"]["direct_skip_old"] == 1
+    # owner, Dec 21 2026: several product links split, each with its own link
+    assert sent[1]["link"] == "https://www.amazon.eg/dp/B0AAAAAAAA?tag=mytag-21"
+    assert sent[2]["link"] == "https://www.amazon.eg/dp/B0BBBBBBBB?tag=mytag-21"
+    assert all("تشكيلة عروض مجمعة" not in x["caption"] for x in sent[1:])
     # the same page read again posts nothing: every post id is remembered
     n2 = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
                     resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-    assert n2 == 0 and len(sent) == 1
+    assert n2 == 0 and len(sent) == 3
 
 
 def test_same_product_inside_window_is_not_posted_again():
@@ -143,7 +150,7 @@ def test_same_product_inside_window_is_not_posted_again():
     seen = {"asins": {"B012345678": {"price": 1250.0, "t": time.time() - 3600}}, "fps": {}}
     n = direct.run(make_sc(sent), SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
                    resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-    assert n == 0 and c["stats"]["skip_on_channel"] == 1
+    assert n == 2 and c["stats"]["skip_on_channel"] == 1   # the split products still go out
 
 
 def test_failed_send_is_retried_next_run_and_not_remembered():
@@ -171,7 +178,7 @@ def test_text_only_channel_posts_without_any_picture():
     st = dict(SETTINGS, direct_text_only_channels=["chan"])
     n = direct.run(sc, st, seen, c, fetch=lambda ch: direct.parse_posts(page()),
                    resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-    assert n == 1 and sent[0]["card"] is None and sent[0]["image"] is None
+    assert n == 3 and sent[0]["card"] is None and sent[0]["image"] is None
     assert "mytag-21" in sent[0]["link"]
 
 
@@ -185,9 +192,10 @@ def test_source_post_picture_is_the_first_choice_and_amazon_is_not_asked():
                  make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
     n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
                    resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-    assert n == 1
-    assert urls == ["https://cdn.example/p10.jpg"]      # the post's own picture, nothing else
-    assert cards[0] is not None and cards[0].size == (800, 452)
+    assert n == 3
+    assert urls[0] == "https://cdn.example/p10.jpg"     # single post: its own picture first
+    assert all("amazon-adsystem" in u for u in urls[1:])  # split products: their own picture
+    assert cards[0] is not None and cards[0].size == (688, 389)   # edge zoom crop
     assert c["stats"]["direct_image_source"] == 1
 
 
@@ -201,8 +209,8 @@ def test_a_post_without_a_picture_falls_back_to_amazon_then_the_logo():
                  make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
     n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
                    resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-    assert n == 1 and cards[0] is not None and cards[0].size == (600, 600)
-    assert c["stats"]["direct_image_ok"] == 1
+    assert n == 3 and cards[0] is not None and cards[0].size == (600, 600)
+    assert c["stats"]["direct_image_ok"] == 3
 
 
 def test_source_picture_too_small_counts_as_no_picture():
@@ -215,17 +223,17 @@ def test_source_picture_too_small_counts_as_no_picture():
                  make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
     n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
                    resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-    assert n == 1 and cards == [None] and c["stats"]["direct_image_none"] == 1
+    assert n == 3 and cards == [None, None, None] and c["stats"]["direct_image_none"] == 3
 
 
-def test_screenshot_sources_are_trimmed_and_collage_sources_are_not():
+def test_screenshot_sources_are_trimmed_and_collage_sources_get_the_edge_zoom():
     from PIL import Image
     direct_crop = {"direct_crop_channels": ["Deals3alMashy", "Mego_Reviews", "AmazonEgyptOffers"],
                    "direct_crop_left": 0.25, "direct_crop_bottom": 0.12, "direct_crop_top": 0.04}
     img = Image.new("RGB", (800, 400), "white")
     out = direct.crop_for_channel(None, img, "Deals3alMashy", direct_crop)
     assert out.size == (600, 336)                     # 25% left, 4% top, 12% bottom
-    assert direct.crop_for_channel(None, img, "EgyDiscounts", direct_crop) is img
+    assert direct.crop_for_channel(None, img, "EgyDiscounts", direct_crop).size == (688, 344)
     assert direct.crop_for_channel(None, img, "deals3almashy", direct_crop).size == (600, 336)
 
 
@@ -233,12 +241,12 @@ def test_crop_defaults_apply_when_the_config_does_not_name_them():
     from PIL import Image
     img = Image.new("RGB", (800, 400), "white")
     assert direct.crop_for_channel(None, img, "Mego_Reviews", {}).size == (600, 336)
-    assert direct.crop_for_channel(None, img, "EgyDiscounts", {}) is img
+    assert direct.crop_for_channel(None, img, "EgyDiscounts", {}).size == (688, 344)
 
 
 def test_a_tiny_picture_is_not_cropped():
     from PIL import Image
-    img = Image.new("RGB", (240, 160), "white")
+    img = Image.new("RGB", (200, 120), "white")
     assert direct.crop_for_channel(None, img, "Mego_Reviews", {}) is img
 
 
@@ -251,7 +259,7 @@ def test_run_crops_the_source_picture_for_a_screenshot_source():
     n = direct.run(sc, {**SETTINGS, "direct_crop_channels": ["Chan"]}, seen, c,
                    fetch=lambda ch: direct.parse_posts(page()),
                    resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-    assert n == 1 and cards[0].size == (600, 336)
+    assert n == 3 and cards[0].size == (600, 336)
 
 def _screenshot(w=800, h=533):
     """A stand-in for an Amazon page screenshot: white page, left text column, product."""
@@ -269,18 +277,18 @@ def test_a_page_screenshot_is_still_trimmed():
     assert out.size == (600, 448)                     # 800x533 minus 25% left, 4% top, 12% bottom
 
 
-def test_a_real_photo_is_never_trimmed():
+def test_a_real_photo_gets_only_the_edge_zoom_not_the_screenshot_trim():
     from PIL import Image
     portrait = Image.new("RGB", (600, 800), (40, 40, 40))      # card 2750, Camellion pack
-    assert direct.crop_for_channel(None, portrait, "Mego_Reviews", {}) is portrait
+    assert direct.crop_for_channel(None, portrait, "Mego_Reviews", {}).size == (516, 688)
     wide = Image.new("RGB", (800, 533), (35, 45, 35))           # wide but still a photo
-    assert direct.crop_for_channel(None, wide, "Mego_Reviews", {}) is wide
+    assert direct.crop_for_channel(None, wide, "Mego_Reviews", {}).size == (688, 459)
 
 
-def test_a_photo_on_a_light_background_is_not_trimmed_either():
+def test_a_photo_on_a_light_background_gets_only_the_edge_zoom():
     from PIL import Image
     img = Image.new("RGB", (800, 533), (246, 246, 246))         # light, but no flat white
-    assert direct.crop_for_channel(None, img, "Mego_Reviews", {}) is img
+    assert direct.crop_for_channel(None, img, "Mego_Reviews", {}).size == (688, 459)
 
 
 def test_clean_title_drops_channel_branding_but_keeps_the_product():
@@ -308,7 +316,7 @@ def test_facebook_mirror_hands_the_telegram_post_to_the_page_rules():
     st = dict(SETTINGS, direct_facebook=True)
     direct.run(sc, st, seen, c, fetch=lambda ch: direct.parse_posts(page()),
                resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-    assert len(got) == 1 and got[0]["fb_text"] and "mytag-21" in got[0]["fb_text"]
+    assert len(got) == 3 and got[0]["fb_text"] and "mytag-21" in got[0]["fb_text"]
     assert "B012345678" in got[0]["asin"]
     # off by default: nothing reaches the page
     got.clear(); c2 = ctx(); c2["fb_creds"] = {}
@@ -389,7 +397,7 @@ def test_button_labels_and_slogans_are_not_product_names():
     assert direct.read_title(["مناديل مبللة منعشة 7 علب"]) == "مناديل مبللة منعشة 7 علب"
 
 
-def test_conditional_price_is_not_posted_and_plain_price_is_read():
+def test_conditional_price_is_read_with_its_condition():
     assert direct.read_price("ساعة كاسيو\nبسعر 250 جنيه بدلا من 400 جنيه") == (250.0, 400.0, None)
     price, _, cond = direct.read_price("شاحن انكر\nالسعر 120 جنيه بعد خصم الكوبون")
     assert price == 120.0 and cond
@@ -400,3 +408,122 @@ def test_conditional_price_is_not_posted_and_plain_price_is_read():
 def test_a_price_phrase_alone_is_not_a_product_name():
     assert direct.read_title(["ب 1554.44 جنيه فقط", "🍳 طقم أواني نيوفلام 11 قطعة"]) == "طقم أواني نيوفلام 11 قطعة"
     assert direct.read_title(["ب 1554.44 جنيه فقط"]) == ""
+
+
+def test_grouped_collection_link_keeps_destination_and_swaps_the_tag():
+    src = ("https://www.amazon.eg/s?k=Mego_Reviews&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank"
+           "&hidden-keywords=Mego_offers_on_telegram%7C%D8%B3%D9%83%D9%85%D9%8A"
+           "&linkCode=sl2&tag=hot_offer-21&linkId=abc&ref_=as_li_ss_tl&ascsubtag=srctok-1")
+    deal, _ = direct.classify_post([src], SETTINGS)
+    assert deal["kind"] == "grouped"
+    assert "tag=mytag-21" in deal["link"] and "hot_offer" not in deal["link"]
+    assert "Mego" not in deal["link"] and "linkCode" not in deal["link"]
+    assert "rh=p_6%3AA1ZVRGNO5AYLOV" in deal["link"]          # destination preserved
+    assert "%D8%B3%D9%83%D9%85%D9%8A" in deal["link"]          # the search word survives
+
+
+def test_grouped_link_with_asin_list_in_hidden_keywords():
+    src = ("https://www.amazon.eg/s?k=Mego_offers_on_telegram"
+           "&hidden-keywords=Mego_offers_on_telegram%7CB0GX74746N%7CB0HQ1MSXJ5&tag=hot_offer-21")
+    deal, _ = direct.classify_post([src], SETTINGS)
+    assert deal["kind"] == "grouped" and "k=B0GX74746N%7CB0HQ1MSXJ5" in deal["link"]
+    assert "Mego" not in deal["link"]
+
+
+def test_coupon_and_condition_reach_the_caption_and_title_is_not_repeated():
+    title = "شاحن انكر سريع 20 وات"
+    lines = ["عرض على " + title, "منفذ USB-C وشحن سريع", "السعر 120 جنيه بعد خصم الكوبون",
+             "استخدم كود خصم SAVE10 عند الشراء"]
+    specs = direct.read_specs(lines, title, 120.0, None)
+    assert not any(title in x for x in specs)
+    assert any("SAVE10" in x for x in specs)
+    price, _, cond = direct.read_price("\n".join(lines))
+    cap = direct.caption_for(make_sc([]), SETTINGS, title, price, None, specs, None, cond)
+    assert "120" in cap and "الكوبون" in cap and "تسويق بالعمولة" not in cap
+
+
+def test_grouped_caption_and_card_have_no_invented_price():
+    cap = direct.caption_for(make_sc([]), SETTINGS, "خصومات على ساعات سكمي", None, None,
+                             ["موديلات رياضية ورقمية"], grouped=True)
+    assert "تشكيلة عروض مجمعة" in cap and "جنيه" not in cap
+    card = scanner.make_card(None, 0, None, None, "@OffersHunter2026", SETTINGS)
+    assert card[:2] == b"\xff\xd8"                            # a real JPEG, no crash on None
+
+
+def test_title_cut_does_not_match_inside_a_word():
+    assert direct.read_title(["شاشة شارب 65 بوصة سمارت 4K بدون فريم موديل"]) == \
+        "شاشة شارب 65 بوصة سمارت 4K بدون فريم موديل"
+
+
+def test_price_line_is_not_paired_with_the_next_product():
+    lines = ["مزيل عرق دراكون 50 مل", "السعر 199ج بدلا من 340ج",
+             "ديرماكتف أكتي وايت رول أون مضاد للتعرق 60 مل", "السعر 119ج بدلا من 179ج"]
+    specs = direct.read_specs(lines, "مزيل عرق دراكون 50 مل", None, None)
+    assert specs == ["السعر 199ج بدلا من 340ج",
+                     "ديرماكتف أكتي وايت رول أون مضاد للتعرق 60 مل",
+                     "السعر 119ج بدلا من 179ج"]
+
+
+def test_no_affiliate_disclosure_anywhere():
+    import json as _json
+    cfg = _json.load(open("scanner_config.json", encoding="utf-8"))
+    assert cfg["settings"].get("affiliate_disclosure") == ""
+    assert scanner.DEFAULT_DISCLOSURE == ""
+    assert scanner.disclosure_text({}) == ""
+    assert not hasattr(direct, "DISCLOSURE_FALLBACK")
+    cap = direct.caption_for(make_sc([]), SETTINGS, "منتج تجريبي للاختبار", 100.0, 200.0, [])
+    assert "تسويق بالعمولة" not in cap
+
+
+def test_card_v2_full_bleed_and_v1_still_available():
+    from PIL import Image
+    img = Image.new("RGB", (800, 600), (200, 30, 30))
+    v2 = scanner.make_card(img, 20, 25999, 32349, "@OffersHunter2026",
+                           {**SETTINGS, "card_style": "v2"})
+    v1 = scanner.make_card(img, 20, 25999, 32349, "@OffersHunter2026",
+                           {**SETTINGS, "card_style": "v1"})
+    grouped = scanner.make_card(img, 0, None, None, "@OffersHunter2026",
+                                {**SETTINGS, "card_style": "v2"})
+    for card in (v1, v2, grouped):
+        assert card[:2] == b"\xff\xd8"
+    assert v1 != v2
+
+
+def test_multi_product_post_splits_each_with_its_own_price_and_link():
+    html = """<div class="tgme_widget_message" data-post="Chan/20">
+     <div class="tgme_widget_message_text">مزيل عرق دراكون 50 مل<br>السعر 199ج بدلا من 340ج<br>
+       <a href="https://www.amazon.eg/dp/B0AAAAAAAA">لينك</a><br>
+       ديرماكتف أكتي وايت رول أون 60 مل<br>السعر 119ج بدلا من 179ج<br>
+       <a href="https://www.amazon.eg/dp/B0BBBBBBBB">لينك</a><br>
+       ستيك دوف للرجال 40 مل<br>السعر 270ج بدلا من 618ج<br>
+       <a href="https://www.amazon.eg/dp/B0CCCCCCCC">لينك</a></div>
+     <a class="tgme_widget_message_date"><time datetime="{now}"></time></a></div>"""
+    html = html.format(now=datetime.now(timezone.utc).isoformat())
+    sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
+    n = direct.run(make_sc(sent), SETTINGS, seen, c,
+                   fetch=lambda ch: direct.parse_posts(html),
+                   resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
+    assert n == 3
+    assert [x["link"] for x in sent] == [
+        f"https://www.amazon.eg/dp/{a}?tag=mytag-21"
+        for a in ("B0AAAAAAAA", "B0BBBBBBBB", "B0CCCCCCCC")]
+    assert "دراكون" in sent[0]["caption"] and "199" in sent[0]["caption"]
+    assert "ديرماكتف" in sent[1]["caption"] and "119" in sent[1]["caption"]
+    assert "دوف" in sent[2]["caption"] and "270" in sent[2]["caption"]
+    assert all("تشكيلة عروض مجمعة" not in x["caption"] for x in sent)
+    assert set(seen["asins"]) == {"B0AAAAAAAA", "B0BBBBBBBB", "B0CCCCCCCC"}
+
+
+def test_card_text_is_arabic_and_shaped_for_any_runner():
+    # bundled font ships with the repo; shaping needs no libraqm
+    assert (scanner.BASE / "fonts" / "NotoSansArabic.ttf").exists()
+    assert (scanner.BASE / "fonts" / "OFL.txt").exists()
+    for logical in ("تشكيلة عروض", "لينك واحد.. عروض كتير", "دلوقتي", "عرض"):
+        visual = scanner._ar_visual(logical)
+        assert visual != logical                     # presentation forms, visual order
+        assert not any("\u0600" <= ch <= "\u06FF" for ch in visual)
+    assert scanner._ar_visual("25,999 جنيه").endswith("25,999")
+    assert scanner._ar_visual("خصم 20%").startswith("20%")
+    src = open("scanner.py", encoding="utf-8").read()
+    for english in ('"NOW"', '"DEAL"', '"GROUPED OFFERS"', '"ONE LINK', 'EGP"', '"SAVE '):
+        assert english not in src
