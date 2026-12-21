@@ -10839,6 +10839,10 @@
   "B0CYY61S2V": {
    "price": 1799.0,
    "t": 1797807059.998889
+  },
+  "B0CKF5S65P": {
+   "price": 90.0,
+   "t": 1797830734.328588
   }
  },
  "fps": {
@@ -13437,11 +13441,17 @@
     "skip_permanent_block": 4,
     "fb_skipped_cap": 18
    },
-   "2026-12-21": {}
+   "2026-12-21": {
+    "skip_permanent_block": 2,
+    "fb_skipped_cap": 9
+   }
   },
   "last_run": {
-   "at": "2026-12-21T03:23:43+02:00",
-   "stats": {}
+   "at": "2026-12-21T09:28:10+02:00",
+   "stats": {
+    "skip_permanent_block": 2,
+    "fb_skipped_cap": 9
+   }
   }
  }
 }
