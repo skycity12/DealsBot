@@ -14551,7 +14551,8 @@
    "AmazonEgyptOffers/24300": 1797979829.31418,
    "Deals3alMashy/19540": 1797980142.224652,
    "AmazonEgyptOffers/24301": 1797980142.224652,
-   "AmazonEgyptOffers/24302": 1797980142.224652
+   "AmazonEgyptOffers/24302": 1797980142.224652,
+   "AmazonEgyptOffers/24304": 1797982243.856607
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16527,17 +16528,17 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 360,
+    "lead_read.Mego_Reviews": 380,
     "lead_new.Mego_Reviews": 2,
-    "direct_skip_quality": 26,
-    "lead_read.Deals3alMashy": 306,
+    "direct_skip_quality": 27,
+    "lead_read.Deals3alMashy": 323,
     "lead_new.Deals3alMashy": 10,
     "direct_split": 3,
     "direct_skip_no_title": 2,
-    "lead_read.EgyDiscounts": 332,
+    "lead_read.EgyDiscounts": 351,
     "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 360,
-    "lead_new.AmazonEgyptOffers": 12,
+    "lead_read.AmazonEgyptOffers": 380,
+    "lead_new.AmazonEgyptOffers": 13,
     "direct_image_source": 1,
     "lead_published.AmazonEgyptOffers": 1,
     "direct_single": 1,
@@ -16546,7 +16547,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T01:25:33+02:00",
+   "at": "2026-12-23T01:30:50+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -16555,7 +16556,8 @@
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_skip_quality": 1
    }
   },
   "block_log": [
@@ -19851,6 +19853,10 @@
    "AmazonEgyptOffers/24302": {
     "h": "0fdd395dff08b3a3",
     "t": 1797980142.224652
+   },
+   "AmazonEgyptOffers/24304": {
+    "h": "3f0501378c1afa2a",
+    "t": 1797982243.856607
    }
   },
   "done": {
@@ -20165,6 +20171,15 @@
      "B0CCPDF31L": {
       "seg": "6e6763c46616fe6a",
       "price": 62.1
+     }
+    }
+   },
+   "AmazonEgyptOffers/24304": {
+    "t": 1797982243.856607,
+    "deals": {
+     "B0C81LTWJY": {
+      "seg": "cab31a398b58594b",
+      "price": 899.0
      }
     }
    }
@@ -29555,7 +29570,15 @@
     [
      1797771641.7587295,
      943.0
+    ],
+    [
+     1797982243.856607,
+     899.0
     ]
+   ],
+   "tokens": [
+    "الحقي",
+    "دي"
    ]
   },
   "B0B49ZY1RS": {
