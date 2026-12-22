@@ -1155,7 +1155,7 @@ def _fetch(ch, max_age_minutes=90, max_pages=5, get=None, now=None):
     return sorted(posts, key=lambda p: p["time"])
 
 
-def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
+def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None):
     """Read the lead channels once and publish what is new. Never raises a post's
     failure into the run: one bad post is logged and skipped.
 
@@ -1173,8 +1173,13 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
     book.setdefault("done", {})
     seen.setdefault("asins", {})
     seen.setdefault("fps", {})
-    quiet_held = book.setdefault("quiet_seen", {})    # posts first seen during quiet hours
-    now = time.time()
+    quiet_held = book.setdefault("quiet_seen", {})    # legacy quiet-held posts (discarded)
+    now = time.time() if now is None else now
+    now_l = datetime.fromtimestamp(now, tz)
+    # Quiet hours restored (owner, Dec 22 2026): 02:00-07:00 Cairo nothing
+    # posts, and deals first seen then are discarded for good — marked read,
+    # never queued for a morning burst.
+    quiet_now = weekly.in_quiet_hours(now_l, s.get("quiet_hours"))
     _cleanup_book(book, seen, now)
     chans = list(dict.fromkeys(c for c in map(sc._norm_chan, s.get("lead_channels", [])) if c))
     max_age = float(s.get("direct_max_age_minutes", 90)) * 60
@@ -1218,11 +1223,13 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
                 book["hashes"][pid] = {"h": phash, "t": now}
                 quiet_held.pop(pid, None)
 
-            if p["time"] and now - p["time"] > max_age and pid not in quiet_held:
-                sc.bump(ctx, "direct_skip_old")
+            if quiet_now or pid in quiet_held:
+                # discard permanently: no posting in quiet hours and no
+                # backlog afterwards (legacy quiet-held posts included)
+                sc.bump(ctx, "direct_skip_quiet")
                 mark_read()
                 continue
-            if pid in quiet_held and now - quiet_held[pid] > 12 * 3600:
+            if p["time"] and now - p["time"] > max_age:
                 sc.bump(ctx, "direct_skip_old")
                 mark_read()
                 continue
@@ -1266,10 +1273,7 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
                         complete = False
                         sc.bump(ctx, "direct_deferred_run_cap")
                         break
-                    now_l = datetime.now(tz)
-                    # No quiet hours (owner, Dec 22 2026): posting runs 24 hours,
-                    # so nothing is held back for a morning burst. Only the
-                    # daily cap can defer a post.
+                    now_l = datetime.fromtimestamp(now, tz)
                     if ctx["base_tg"] + ctx["tg_added"] >= s["max_alerts_per_day"]:
                         complete = False
                         sc.bump(ctx, "direct_deferred_daily_cap")
@@ -1324,8 +1328,8 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
                         else:
                             img = source_image(sc, p.get("photo"), s)
                             if img is not None:
-                                # Approved Dec 22 2026: full picture, centred, zoomed
-                                # out on white in _cover — no pre-crop at all.
+                                # _cover zooms 10% past the full-picture fit,
+                                # anchored top-right (owner, Dec 22 2026).
                                 sc.bump(ctx, "direct_image_source")
                             elif not grouped:
                                 img = amazon_image(sc, asin, s)

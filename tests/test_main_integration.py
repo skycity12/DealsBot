@@ -134,11 +134,11 @@ class TestMainDryRun(MainBase):
         self.assertNotIn("FB_APP_SECRET", self.out)
         self.assertNotIn("Bearer", self.out)
 
-    def test_quiet_hours_no_longer_hold_posts(self):
-        # 24-hour posting: a legacy quiet_hours setting defers nothing.
+    def test_quiet_hours_block_scan_posting(self):
+        # Quiet hours restored: inside the window the scan path posts nothing.
         st = self.run_main({"quiet_hours": {"start": "00:00", "end": "23:59"}})
-        self.assertGreater(self.out.count("[post][facebook]"), 0)
-        self.assertNotEqual(st["posted"]["facebook"], {})
+        self.assertEqual(self.out.count("[post][facebook]"), 0)
+        self.assertEqual(st["posted"]["facebook"], {})
 
     def test_daily_caps_per_platform(self):
         # one Facebook post per run is the per-run cap, whatever the daily number is

@@ -32,7 +32,7 @@
     "weekly_live": false,
     "timezone": "Africa/Cairo",
     "max_alerts_per_day": 400,
-    "quiet_hours": null,
+    "quiet_hours": {"start": "02:00", "end": "07:00"},
     "growth_mode": false,
     "telegram_per_run": 10,
     "fb_per_run": 1,

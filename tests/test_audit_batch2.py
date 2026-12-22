@@ -117,13 +117,27 @@ def test_bundle_card_tile_and_save_use_exact_money(monkeypatch):
 
 # ---------- image cover ----------
 
-def test_cover_caps_upscale_at_2x_and_centres_on_white():
+def test_cover_caps_upscale_at_2x_zoom110_anchored_top_right():
+    # 100x50 -> crop 12% left/bottom = 88x44, fit capped 2x, +10% zoom
+    # = 194x97, right/top fixed
     out = scanner._cover(Image.new("RGB", (100, 50), (0, 0, 255)), 1080, 730)
     assert out.size == (1080, 730)
-    assert out.getpixel((540, 365)) == (0, 0, 255)
-    assert out.getpixel((439, 365)) == (255, 255, 255)   # 200px wide, not stretched
-    assert out.getpixel((440, 365)) == (0, 0, 255)
-    assert out.getpixel((0, 0)) == (255, 255, 255)
+    assert out.getpixel((1079, 0)) == (0, 0, 255)        # top-right corner kept
+    assert out.getpixel((886, 48)) == (0, 0, 255)        # left edge of picture
+    assert out.getpixel((885, 48)) == (255, 255, 255)    # white on the left
+    assert out.getpixel((1079, 96)) == (0, 0, 255)
+    assert out.getpixel((1079, 97)) == (255, 255, 255)   # white below
+
+
+def test_cover_zoom110_crops_left_and_bottom_only():
+    img = Image.new("RGB", (1080, 730), (0, 0, 255))
+    img.paste(Image.new("RGB", (200, 200), (255, 0, 0)), (880, 0))      # top-right
+    img.paste(Image.new("RGB", (200, 200), (0, 255, 0)), (0, 530))      # bottom-left
+    out = scanner._cover(img, 1080, 730)
+    assert out.getpixel((1079, 0)) == (255, 0, 0)        # right/top preserved
+    assert out.getpixel((0, 729)) == (0, 0, 255)         # bottom-left cropped away
+    # no green (the bottom-left "logo") anywhere in the output
+    assert (0, 255, 0) not in set(out.getdata())
 
 
 def test_cover_composites_transparency_onto_white():

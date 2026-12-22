@@ -163,15 +163,51 @@ def test_failed_send_is_retried_next_run_and_not_remembered():
     assert "Chan/10" not in seen["leads"]["posts"]
 
 
-def test_quiet_hours_no_longer_hold_posts_24h_posting():
-    # Owner, Dec 22 2026: quiet hours cancelled, posting runs 24 hours with
-    # no morning burst — even a legacy quiet_hours setting must not defer.
-    sent, c = [], ctx()
-    seen = {"asins": {}, "fps": {}}
-    s = {**SETTINGS, "quiet_hours": {"start": "00:00", "end": "23:59"}}
-    n = direct.run(make_sc(sent), s, seen, c, fetch=lambda ch: direct.parse_posts(page()),
-                   resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-    assert n == 3 and len(sent) == 3 and "Chan/10" in seen["leads"]["posts"]
+def _run_at(hour, minute, seen=None, sent=None):
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo("Africa/Cairo")
+    moment = datetime(2026, 12, 23, hour, minute, tzinfo=tz)
+    epoch = moment.timestamp()
+    sent = [] if sent is None else sent
+    seen = {"asins": {}, "fps": {}} if seen is None else seen
+    c = ctx()
+    s = {**SETTINGS, "quiet_hours": {"start": "02:00", "end": "07:00"}}
+    def fetch(ch):
+        posts = direct.parse_posts(page())
+        for p in posts:
+            if p["pid"] != "Chan/12":
+                p["time"] = epoch - 60
+        return posts
+    n = direct.run(make_sc(sent), s, seen, c, fetch=fetch,
+                   resolver=lambda u: (direct.leads.asin_from(u), None),
+                   sleep=lambda x: None, now=epoch)
+    return n, sent, seen, c
+
+
+def test_quiet_hours_discard_deals_permanently_no_morning_burst():
+    # Owner, Dec 22 2026: quiet 02:00-07:00 Cairo, nothing posts then and
+    # quiet-hour deals are discarded — not queued for the morning.
+    for hour, minute in ((2, 0), (4, 30), (6, 59)):
+        n, sent, seen, c = _run_at(hour, minute)
+        assert n == 0 and sent == []
+        assert "Chan/10" in seen["leads"]["posts"]      # marked read = discarded
+        # 07:00 same morning: the discarded deals do not come back
+        n2, sent2, _, _ = _run_at(7, 0, seen=seen, sent=sent)
+        assert n2 == 0 and sent2 == []
+
+
+def test_quiet_hours_boundaries_publish_outside():
+    for hour, minute in ((1, 59), (7, 0), (23, 30)):
+        n, sent, seen, c = _run_at(hour, minute)
+        assert n == 3 and len(sent) == 3
+
+
+def test_legacy_quiet_held_post_is_discarded_not_burst():
+    seen = {"asins": {}, "fps": {},
+            "leads": {"posts": {}, "quiet_seen": {"Chan/10": time.time()}}}
+    n, sent, seen, c = _run_at(8, 0, seen=seen)
+    assert all("B012345678" not in x["link"] for x in sent)
+    assert "Chan/10" in seen["leads"]["posts"]
 
 
 def test_text_only_channel_posts_without_any_picture():

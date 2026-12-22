@@ -1818,18 +1818,25 @@ def _make_card_v1(product_img, discount, price, list_price, handle, s, cheap=Fal
 
 
 def _cover(img, box_w, box_h):
-    """Whole picture inside the box, centred, zoomed out (owner, Dec 22 2026).
+    """Picture zoomed 10% past the full-picture fit, anchored top-right
+    (owner, Dec 22 2026: «تبتدي من اليمين فوق»).
 
-    The product usually sits on the right of the source picture and the old
-    fill-and-centre-crop cut it. Now nothing is cropped: the picture is scaled
-    to fit entirely and centred on white, even if that leaves white space."""
-    # upscale at most 2x: a tiny source picture stays small and centred
+    The product usually sits on the right of the source picture, so the right
+    and top edges stay fixed; the 10% overflow is cropped from the left and
+    bottom. The source channel logo sits bottom-left and must never appear
+    (owner, Dec 22 2026), so 12% is cropped from the left and 12% from the
+    bottom first — that corner is gone at any aspect ratio, while the
+    product on the right/top stays intact. Any remaining space (very
+    wide/tall pictures) is white on the left/bottom."""
+    img = img.crop((round(img.width * 0.12), 0, img.width,
+                    round(img.height * 0.88)))
+    # upscale at most 2x before the zoom: a tiny source picture stays small
     # rather than turning to mush stretched across the whole card
-    scale = min(box_w / img.width, box_h / img.height, 2.0)
+    scale = min(box_w / img.width, box_h / img.height, 2.0) * 1.10
     img = _on_white(img.resize((max(1, round(img.width * scale)),
                                 max(1, round(img.height * scale))), Image.LANCZOS))
     canvas = Image.new("RGB", (box_w, box_h), "white")
-    canvas.paste(img, ((box_w - img.width) // 2, (box_h - img.height) // 2))
+    canvas.paste(img, (box_w - img.width, 0))   # right + top edges fixed
     return canvas
 
 
@@ -2989,8 +2996,14 @@ def main():
     scanned, failures, pages_tried = 0, 0, 0
     empty_run, stop_all, stop_checks = 0, False, False
     promo_logged = set()
-    # Both platforms closed (daily caps reached; no quiet hours — posting runs
-    # 24 hours): scanning would only produce deals that are deferred anyway.
+    # Quiet hours (02:00-07:00 Cairo in config): nothing posts. The direct
+    # lead run still runs so quiet-hour deals are marked read and discarded,
+    # never queued for the morning; the Amazon scan path stays idle.
+    quiet_now = weekly.in_quiet_hours(datetime.now(tz), s.get("quiet_hours"))
+    if quiet_now:
+        print("[idle] quiet hours -> no posting; lead deals discarded, not queued")
+    # Both platforms closed (daily caps reached): scanning would only produce
+    # deals that are deferred anyway.
     tg_closed = ctx["base_tg"] >= s["max_alerts_per_day"]
     fb_closed = ctx["base_fb"] >= s["fb_max_per_day"]
     if tg_closed and (fb_closed or mirror):   # mirror: Facebook only follows Telegram
@@ -3000,7 +3013,7 @@ def main():
     prod_cache = {}
     ctx["prod_cache"] = prod_cache
     lead_cards = []
-    if s.get("lead_channels") and not stop_all:
+    if s.get("lead_channels") and (not stop_all or quiet_now):
         try:
             if s.get("lead_direct"):
                 # owner, Dec 14 2026: every new post of the lead channels goes out with
@@ -3011,7 +3024,7 @@ def main():
         except Exception:
             print("[leads] ERROR (normal scanning continues):\n" + traceback.format_exc())
     for source in (["leads:"] if lead_cards else []) + list(config["sources"]):
-        if len(pending) >= per_run_total or stop_all:
+        if len(pending) >= per_run_total or stop_all or quiet_now:
             break
         is_lead = source == "leads:"
         for page in range(1, 2 if is_lead else s["pages_per_source"] + 1):
