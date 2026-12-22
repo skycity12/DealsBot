@@ -14554,7 +14554,8 @@
    "AmazonEgyptOffers/24293": 1797976831.263596,
    "AmazonEgyptOffers/24294": 1797976831.263596,
    "AmazonEgyptOffers/24295": 1797976831.263596,
-   "AmazonEgyptOffers/24296": 1797976831.263596
+   "AmazonEgyptOffers/24296": 1797976831.263596,
+   "Mego_Reviews/34830": 1797978326.4210594
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16530,16 +16531,16 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 100,
-    "lead_new.Mego_Reviews": 1,
-    "direct_skip_quality": 16,
-    "lead_read.Deals3alMashy": 85,
+    "lead_read.Mego_Reviews": 120,
+    "lead_new.Mego_Reviews": 2,
+    "direct_skip_quality": 17,
+    "lead_read.Deals3alMashy": 102,
     "lead_new.Deals3alMashy": 7,
     "direct_split": 3,
     "direct_skip_no_title": 1,
-    "lead_read.EgyDiscounts": 90,
+    "lead_read.EgyDiscounts": 108,
     "lead_new.EgyDiscounts": 2,
-    "lead_read.AmazonEgyptOffers": 100,
+    "lead_read.AmazonEgyptOffers": 120,
     "lead_new.AmazonEgyptOffers": 6,
     "direct_image_source": 1,
     "lead_published.AmazonEgyptOffers": 1,
@@ -16548,10 +16549,11 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T00:20:51+02:00",
+   "at": "2026-12-23T00:25:29+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_skip_quality": 1,
     "lead_read.Deals3alMashy": 17,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
@@ -19805,6 +19807,10 @@
    "AmazonEgyptOffers/24296": {
     "h": "bf888405c47887a6",
     "t": 1797976831.263596
+   },
+   "Mego_Reviews/34830": {
+    "h": "2df057b87eba2a2d",
+    "t": 1797978326.4210594
    }
   },
   "done": {
@@ -20020,6 +20026,15 @@
      "B0GX6J8TJB": {
       "seg": "6b1038a412826b53",
       "price": 351.95
+     }
+    }
+   },
+   "Mego_Reviews/34830": {
+    "t": 1797978326.4210594,
+    "deals": {
+     "B0BYZVWMPF": {
+      "seg": "12296dc5dcc48296",
+      "price": 20.0
      }
     }
    }
@@ -43563,6 +43578,19 @@
     [
      1797976831.263596,
      351.95
+    ]
+   ]
+  },
+  "B0BYZVWMPF": {
+   "tokens": [
+    "مناديل",
+    "زينه",
+    "400"
+   ],
+   "obs": [
+    [
+     1797978326.4210594,
+     20.0
     ]
    ]
   }
