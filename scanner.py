@@ -2607,14 +2607,11 @@ def publish_telegram(deals, ctx):
             print("[telegram] stopping after 3 failures")
             break
         now_l = datetime.now(tz)
-        if (
-            weekly.in_quiet_hours(now_l, s.get("quiet_hours"))
-            or ctx["base_tg"] + ctx["tg_added"] >= s["max_alerts_per_day"]
-        ):
+        if ctx["base_tg"] + ctx["tg_added"] >= s["max_alerts_per_day"]:
             d["cand"]["deferred"] = True
             bump(ctx, "deferred")
-            print(f"[defer] {d['asin']} (telegram): quiet hours / daily cap -> "
-                  f"posts in the first run after 09:00 / under the cap")
+            print(f"[defer] {d['asin']} (telegram): daily cap -> "
+                  f"posts in the first run under the cap")
             continue
         caption = build_caption(
             d["title"], d["price"], d["list_price"], d["discount"], d["s_deal"],
@@ -2801,19 +2798,18 @@ def publish_facebook(deals, ctx):
         posted_fb.update(ctx.get("posted_new", {}).get("facebook", {}) or {})
         slot_open = fb_page_slot_open(posted_fb, now_l, s.get("fb_gap_minutes"))
         if (
-            weekly.in_quiet_hours(now_l, s.get("quiet_hours"))
-            or ctx["base_fb"] + ctx["fb_added"] >= s["fb_max_per_day"]
+            ctx["base_fb"] + ctx["fb_added"] >= s["fb_max_per_day"]
             or not slot_open
         ):
             if s.get("split_mode") == "mirror":
                 bump(ctx, "fb_skipped_cap")
-                why = "cadence gate" if not slot_open else "daily cap / quiet hours"
+                why = "cadence gate" if not slot_open else "daily cap"
                 print(f"[skip] {d['asin']} (facebook): {why} (mirror mode)")
                 continue
             d["cand"]["deferred"] = True
             bump(ctx, "deferred")
-            print(f"[defer] {d['asin']} (facebook): quiet hours / daily cap -> "
-                  f"posts in the first run after 09:00 / under the cap")
+            print(f"[defer] {d['asin']} (facebook): daily cap -> "
+                  f"posts in the first run under the cap")
             continue
         if s.get("split_mode") == "mirror" and repost_blocked(
                 ((ctx["seen"].get("asins") or {}).get(d["asin"]) or {}).get("price"),
@@ -2993,14 +2989,13 @@ def main():
     scanned, failures, pages_tried = 0, 0, 0
     empty_run, stop_all, stop_checks = 0, False, False
     promo_logged = set()
-    # Both platforms closed (quiet hours or daily cap reached): scanning would only
-    # produce deals that are deferred anyway, so do not touch Amazon at all.
-    quiet_now = weekly.in_quiet_hours(datetime.now(tz), s.get("quiet_hours"))
-    tg_closed = quiet_now or ctx["base_tg"] >= s["max_alerts_per_day"]
-    fb_closed = quiet_now or ctx["base_fb"] >= s["fb_max_per_day"]
+    # Both platforms closed (daily caps reached; no quiet hours — posting runs
+    # 24 hours): scanning would only produce deals that are deferred anyway.
+    tg_closed = ctx["base_tg"] >= s["max_alerts_per_day"]
+    fb_closed = ctx["base_fb"] >= s["fb_max_per_day"]
     if tg_closed and (fb_closed or mirror):   # mirror: Facebook only follows Telegram
         stop_all = True
-        why = "quiet hours" if quiet_now else "daily caps reached"
+        why = "daily caps reached"
         print(f"[idle] {why} on both platforms -> no Amazon requests this run")
     prod_cache = {}
     ctx["prod_cache"] = prod_cache
@@ -3102,16 +3097,10 @@ def main():
                     cands, asin, title, cats.classify(title, categories)["name"], datetime.now(tz)
                 )
                 if cand.get("deferred"):
-                    # a quiet-hours / daily-cap deferral is temporary, not a life
-                    # sentence: once posting is allowed again (after 09:00 Cairo,
-                    # or under the cap) the deal is collected normally and the
-                    # caps are re-checked at publish time. Before this fix a
-                    # deferred deal waited for the weekly digest forever.
-                    now_l = datetime.now(tz)
-                    if (
-                        weekly.in_quiet_hours(now_l, s.get("quiet_hours"))
-                        or ctx["base_tg"] + ctx["tg_added"] >= s["max_alerts_per_day"]
-                    ):
+                    # a daily-cap deferral is temporary, not a life sentence:
+                    # once under the cap the deal is collected normally and the
+                    # caps are re-checked at publish time.
+                    if ctx["base_tg"] + ctx["tg_added"] >= s["max_alerts_per_day"]:
                         bump(ctx, "skip_deferred_waiting")
                         continue
                     cand["deferred"] = False

@@ -1267,13 +1267,12 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
                         sc.bump(ctx, "direct_deferred_run_cap")
                         break
                     now_l = datetime.now(tz)
-                    if (weekly.in_quiet_hours(now_l, s.get("quiet_hours"))
-                            or ctx["base_tg"] + ctx["tg_added"] >= s["max_alerts_per_day"]):
-                        if weekly.in_quiet_hours(now_l, s.get("quiet_hours")):
-                            quiet_held.setdefault(pid, now)
-                            sc.bump(ctx, "direct_held_for_morning")
+                    # No quiet hours (owner, Dec 22 2026): posting runs 24 hours,
+                    # so nothing is held back for a morning burst. Only the
+                    # daily cap can defer a post.
+                    if ctx["base_tg"] + ctx["tg_added"] >= s["max_alerts_per_day"]:
                         complete = False
-                        sc.bump(ctx, "direct_deferred_quiet_or_cap")
+                        sc.bump(ctx, "direct_deferred_daily_cap")
                         break
                     prev = (seen.get("asins") or {}).get(asin)
                     ref_price = price if price is not None else (prev or {}).get("price")

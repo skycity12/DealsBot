@@ -163,13 +163,15 @@ def test_failed_send_is_retried_next_run_and_not_remembered():
     assert "Chan/10" not in seen["leads"]["posts"]
 
 
-def test_quiet_hours_post_nothing_and_keep_posts_unread():
+def test_quiet_hours_no_longer_hold_posts_24h_posting():
+    # Owner, Dec 22 2026: quiet hours cancelled, posting runs 24 hours with
+    # no morning burst — even a legacy quiet_hours setting must not defer.
     sent, c = [], ctx()
     seen = {"asins": {}, "fps": {}}
     s = {**SETTINGS, "quiet_hours": {"start": "00:00", "end": "23:59"}}
     n = direct.run(make_sc(sent), s, seen, c, fetch=lambda ch: direct.parse_posts(page()),
                    resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-    assert n == 0 and not sent and "Chan/10" not in seen["leads"]["posts"]
+    assert n == 3 and len(sent) == 3 and "Chan/10" in seen["leads"]["posts"]
 
 
 def test_text_only_channel_posts_without_any_picture():
