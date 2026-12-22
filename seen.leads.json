@@ -2090,7 +2090,7 @@
   },
   "B0DDYBT1V2": {
    "price": 129.0,
-   "t": 1796020322.4220953
+   "t": 1797973872.500278
   },
   "B0FQFK93TR": {
    "price": 89427.35,
@@ -11587,6 +11587,14 @@
   "grp:c6959462baf5f472": {
    "price": 1.0,
    "t": 1797973546.055687
+  },
+  "B0FT1GHS1B": {
+   "price": 129.0,
+   "t": 1797973859.4648793
+  },
+  "B0DDYC6QDK": {
+   "price": 129.0,
+   "t": 1797973885.508267
   }
  },
  "fps": {
@@ -13955,7 +13963,10 @@
   "جهاز amazon kindle بسعة 16 جيجابايت أحدث طراز|7400": 1797243977.559427,
   "باور بانك من أورايمو بسعة 10000 مللي أمبير|800": 1797245781.9507842,
   "بخاخ بليجر للجسم برائحة الفواكه يدوم طويلا للنساء|90": 1797246424.9358187,
-  "تكييف تورنيدو اسبليت 4 حصان بارد ساخن انفرتر|53240.00": 1797973556.6633675
+  "تكييف تورنيدو اسبليت 4 حصان بارد ساخن انفرتر|53240.00": 1797973556.6633675,
+  "زجاجه تانك من ماده تريتان بغطاء قلاب، سعه|129.00": 1797973859.464876,
+  "زجاجه مياه بلاستيك تريتان سعه 800 مل من|129.00": 1797973872.5002744,
+  "تانك مياه بلاستيك تريتان 800 مل من وردي|129.00": 1797973885.5082643
  },
  "leads": {
   "posts": {
@@ -14530,7 +14541,10 @@
    "Deals3alMashy/19529": 1797972634.0340354,
    "Deals3alMashy/19530": 1797972933.282578,
    "EgyDiscounts/14406": 1797973535.6008308,
-   "EgyDiscounts/14407": 1797973535.6008308
+   "EgyDiscounts/14407": 1797973535.6008308,
+   "AmazonEgyptOffers/24288": 1797973844.9039013,
+   "AmazonEgyptOffers/24289": 1797973844.9039013,
+   "AmazonEgyptOffers/24290": 1797973844.9039013
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16504,19 +16518,19 @@
     "direct_single": 8
    },
    "2026-12-22": {
-    "lead_read.Mego_Reviews": 4184,
+    "lead_read.Mego_Reviews": 4204,
     "lead_new.Mego_Reviews": 51,
-    "lead_read.Deals3alMashy": 4296,
+    "lead_read.Deals3alMashy": 4312,
     "lead_new.Deals3alMashy": 63,
-    "lead_read.EgyDiscounts": 3186,
+    "lead_read.EgyDiscounts": 3204,
     "lead_new.EgyDiscounts": 14,
-    "lead_read.AmazonEgyptOffers": 4380,
-    "lead_new.AmazonEgyptOffers": 45,
-    "direct_image_source": 149,
+    "lead_read.AmazonEgyptOffers": 4400,
+    "lead_new.AmazonEgyptOffers": 48,
+    "direct_image_source": 152,
     "lead_published.Mego_Reviews": 57,
-    "direct_single": 132,
-    "fb_skipped_cap": 143,
-    "lead_published.AmazonEgyptOffers": 28,
+    "direct_single": 135,
+    "fb_skipped_cap": 146,
+    "lead_published.AmazonEgyptOffers": 31,
     "direct_skip_old": 2,
     "direct_grouped": 17,
     "direct_skip_no_product": 7,
@@ -16527,21 +16541,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-22T23:06:04+02:00",
+   "at": "2026-12-22T23:11:32+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 16,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 2,
-    "direct_image_source": 2,
-    "lead_published.EgyDiscounts": 2,
-    "direct_grouped": 1,
-    "fb_skipped_cap": 2,
-    "direct_single": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 3,
+    "direct_image_source": 3,
+    "lead_published.AmazonEgyptOffers": 3,
+    "direct_single": 3,
+    "fb_skipped_cap": 3
    }
   },
   "block_log": [
@@ -19713,6 +19726,18 @@
    "EgyDiscounts/14407": {
     "h": "d4b15c98e28fab74",
     "t": 1797973535.6008308
+   },
+   "AmazonEgyptOffers/24288": {
+    "h": "77a8b55f11ca06f2",
+    "t": 1797973844.9039013
+   },
+   "AmazonEgyptOffers/24289": {
+    "h": "798a692cee99e5dc",
+    "t": 1797973844.9039013
+   },
+   "AmazonEgyptOffers/24290": {
+    "h": "d9d44f2c23b43f2f",
+    "t": 1797973844.9039013
    }
   },
   "done": {
@@ -19751,6 +19776,62 @@
       "price": 53240.0
      }
     }
+   },
+   "AmazonEgyptOffers/24288": {
+    "t": 1797973844.9039013,
+    "deals": {
+     "B0FT1GHS1B": {
+      "seg": "5533ef615edeac81",
+      "price": 129.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24289": {
+    "t": 1797973844.9039013,
+    "deals": {
+     "B0DDYBT1V2": {
+      "seg": "8db7c95dd3c9e013",
+      "price": 129.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24290": {
+    "t": 1797973844.9039013,
+    "deals": {
+     "B0DDYC6QDK": {
+      "seg": "a581d3922cdae0eb",
+      "price": 129.0
+     }
+    }
+   }
+  },
+  "repairs": {
+   "3506": {
+    "attempts": 1,
+    "done": true,
+    "t": 1797973844.9039013
+   },
+   "3507": {
+    "attempts": 1,
+    "done": true,
+    "t": 1797973844.9039013
+   }
+  },
+  "published": {
+   "3508": {
+    "fp": "زجاجه تانك من ماده تريتان بغطاء قلاب، سعه|129.00",
+    "hash": "d174c1b3bf3ff6b6",
+    "t": 1797973844.9039013
+   },
+   "3509": {
+    "fp": "زجاجه مياه بلاستيك تريتان سعه 800 مل من|129.00",
+    "hash": "bff4f0c878faa6ce",
+    "t": 1797973844.9039013
+   },
+   "3510": {
+    "fp": "تانك مياه بلاستيك تريتان 800 مل من وردي|129.00",
+    "hash": "4c9b1025ee528479",
+    "t": 1797973844.9039013
    }
   }
  }
