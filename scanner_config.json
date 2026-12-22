@@ -9,7 +9,10 @@
     "only_sold_by_amazon": false,
     "require_shipped_by_amazon": true,
     "max_product_checks": 80,
-    "delay_between_posts": [15, 15],
+    "delay_between_posts": [
+      15,
+      15
+    ],
     "affiliate_tag": "offershunte0f-21",
     "collection_shape": "single_only",
     "lead_channels": [
@@ -25,20 +28,32 @@
     "dry_run": false,
     "lead_direct": true,
     "direct_facebook": true,
-    "fb_gap_minutes": [70, 160],
+    "fb_gap_minutes": [
+      70,
+      160
+    ],
     "direct_max_age_minutes": 90,
-    "direct_max_per_run": 30,
-    "direct_delay_between_posts": [6, 10],
+    "direct_max_per_run": 2,
+    "direct_delay_between_posts": [
+      6,
+      10
+    ],
     "weekly_live": false,
     "timezone": "Africa/Cairo",
-    "max_alerts_per_day": 400,
-    "quiet_hours": {"start": "02:00", "end": "07:00"},
+    "max_alerts_per_day": 30,
+    "quiet_hours": {
+      "start": "02:00",
+      "end": "07:00"
+    },
     "growth_mode": false,
     "telegram_per_run": 10,
     "fb_per_run": 1,
     "split_mode": "mirror",
     "fb_max_per_day": 20,
-    "fb_delay_between_posts": [20, 30],
+    "fb_delay_between_posts": [
+      20,
+      30
+    ],
     "facebook_show_prices": true,
     "fb_graph_version": "v27.0",
     "fb_hashtags": "#عروض_امازون #خصومات",
@@ -63,7 +78,7 @@
       "olive oil": "#زيت_زيتون #اكل",
       "nuts": "#مكسرات #اكل"
     },
-    "lead_min_discount": 30,
+    "lead_min_discount": 40,
     "lead_max_checks": 3,
     "lead_rotation": true,
     "lead_cheap_max_price": 300,
@@ -74,7 +89,21 @@
     "standby_enabled": false,
     "standby_max": 2,
     "standby_stall_hours": 24,
-    "lead_blocked_cooldown_minutes": 45
+    "lead_blocked_cooldown_minutes": 45,
+    "quality": {
+      "enabled": true,
+      "daily_cap": 30,
+      "hourly_cap": 2,
+      "min_discount": 40,
+      "big_saving_egp": 1000,
+      "unproven_min_discount": 50,
+      "unproven_min_saving": 300,
+      "history_min_drop_vs_median": 10,
+      "history_max_above_lowest": 5,
+      "history_min_saving": 200,
+      "grouped_min_discount": 25,
+      "_note": "Strongest deals only (~20-30/day): price judged vs observed history (median/lowest), list discount is a weak signal; unproven products need 50%+ and 300+ EGP saving (or 40%+ and 1000+). Over-cap/below-gate discarded, never queued."
+    }
   },
   "sources": [
     "https://www.amazon.eg/s?k=laptop",

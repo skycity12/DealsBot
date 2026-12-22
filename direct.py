@@ -1120,6 +1120,15 @@ def _cleanup_book(book, seen, now):
     for k in [k for k, v in products.items()
               if not isinstance(v, dict) or float(v.get("t") or 0) < now - 60 * 86400]:
         products.pop(k, None)
+    hist = seen.setdefault("price_history", {})
+    for k in [k for k, v in hist.items()
+              if not isinstance(v, dict) or not v.get("obs")
+              or float(v["obs"][-1][0]) < now - 180 * 86400]:
+        hist.pop(k, None)
+    if len(hist) > 3000:
+        for k, _v in sorted(hist.items(),
+                            key=lambda kv: float(kv[1]["obs"][-1][0]))[:-3000]:
+            hist.pop(k, None)
     if len(products) > 2000:             # keep the newest signatures only
         for k, _v in sorted(products.items(),
                             key=lambda kv: float(kv[1].get("t") or 0))[:-2000]:
@@ -1469,6 +1478,151 @@ def repair_known_posts(sc, s, book, now, get=None):
         print(f"[repair] #{mid}: {'caption fixed' if ok else 'edit failed'} "
               f"(attempt {repairs[mid]['attempts']}/3)")
 
+
+# ---------- quality gate + price history (owner, Dec 22 2026) ----------
+# 142 posts/day to 62 subscribers kills the channel: only the strongest
+# deals go out (~20-30/day). A list-price discount alone proves nothing
+# (the "was" price is often invented), so every price a source channel
+# prints is recorded per product and the current price is judged against
+# what we have actually seen: below the median / near the lowest observed
+# is a real deal. Discount % is a weak signal only. A product with no
+# history is "unproven" and needs a stronger discount AND saving to pass.
+# Pacing: hourly + daily caps; over-cap and below-gate deals are discarded,
+# never queued for a burst later.
+
+def _quality_cfg(s):
+    q = s.get("quality") or {}
+    return q if q.get("enabled") else None
+
+
+def _history_key(asin, title):
+    if asin and not str(asin).startswith("grp:"):
+        return str(asin)
+    return "title:" + " ".join(_title_tokens(title)[:8])
+
+
+def _seed_price_history(seen):
+    """Seed history from what state already knows: last published price per
+    ASIN (seen["asins"]) and per product signature (seen["products"])."""
+    hist = seen.setdefault("price_history", {})
+    for asin, rec in (seen.get("asins") or {}).items():
+        if isinstance(rec, dict) and rec.get("price") and rec.get("t"):
+            entry = hist.setdefault(str(asin), {"obs": []})
+            if not entry["obs"]:
+                entry["obs"] = [[float(rec["t"]), float(rec["price"])]]
+    for asin, rec in (seen.get("products") or {}).items():
+        if isinstance(rec, dict) and rec.get("price") and rec.get("t"):
+            entry = hist.setdefault(str(asin), {"obs": []})
+            obs = [float(rec["t"]), float(rec["price"])]
+            if obs not in entry["obs"]:
+                entry["obs"].append(obs)
+    return hist
+
+
+def _record_observation(seen, asin, title, price, now):
+    if not price:
+        return
+    hist = seen.setdefault("price_history", {})
+    entry = hist.setdefault(_history_key(asin, title),
+                            {"tokens": _title_tokens(title), "obs": []})
+    entry["tokens"] = _title_tokens(title)
+    obs = entry.setdefault("obs", [])
+    # same price re-seen within an hour is the same observation, not history
+    if obs and abs(obs[-1][1] - float(price)) < 0.01 and now - obs[-1][0] < 3600:
+        return
+    obs.append([float(now), float(price)])
+    del obs[:-60]
+
+
+def _history_prices(seen, asin, title):
+    """Previously observed prices for this product (by ASIN, else by a
+    similar title signature), oldest first, current observation excluded
+    by the caller recording only after scoring."""
+    hist = seen.get("price_history") or {}
+    entry = hist.get(_history_key(asin, title))
+    if entry and entry.get("obs"):
+        return [float(pr) for _t, pr in entry["obs"]]
+    tokens = _title_tokens(title)
+    if len(set(tokens)) >= 3:
+        for rec in hist.values():
+            if isinstance(rec, dict) and rec.get("obs") and \
+                    _similar_product(tokens, rec.get("tokens")):
+                return [float(pr) for _t, pr in rec["obs"]]
+    return []
+
+
+def quality_decision(s, seen, asin, title, price, list_price, condition,
+                     seg_text, grouped):
+    """(passes, score, label, reason). Score ranks deals; the gate decides.
+    History beats list-price theatre: vs-median and vs-lowest observed are
+    the strong signals, absolute saving next, discount % weakest."""
+    q = _quality_cfg(s)
+    if q is None:
+        return True, 0.0, "off", "quality gate off"
+    if grouped:
+        m = re.search(r"(?:خصم|تخفيض)\s*(\d{1,3})\s*[%٪]", seg_text or "")
+        pct = int(m.group(1)) if m else 0
+        coupon = bool(re.search(r"كوبون|coupon|كود\s*خصم", seg_text or "", re.I))
+        need = float(q.get("grouped_min_discount", 25))
+        if pct >= need or coupon:
+            return True, float(pct) + (20 if coupon else 0), "grouped", \
+                f"grouped {pct}%{' +coupon' if coupon else ''}"
+        return False, float(pct), "grouped", f"grouped only {pct}% (<{need:.0f})"
+    if not price:
+        return False, 0.0, "no_price", "no readable price, cannot verify"
+    disc = (1 - price / list_price) * 100 if list_price and list_price > price else 0.0
+    saving = (list_price - price) if list_price and list_price > price else 0.0
+    hist = _history_prices(seen, asin, title)
+    # weak signals only: discount % and saving can support, never prove
+    score = disc * 0.3 + min(40.0, math.log10(saving + 1) * 12) if saving else disc * 0.3
+    if condition:
+        score += 5
+    if len(hist) >= 2:
+        ordered = sorted(hist)
+        median = ordered[len(ordered) // 2] if len(ordered) % 2 else \
+            (ordered[len(ordered) // 2 - 1] + ordered[len(ordered) // 2]) / 2
+        lowest = ordered[0]
+        vs_median = (1 - price / median) * 100 if median else 0.0
+        vs_lowest = (price / lowest - 1) * 100 if lowest else 999.0
+        score += max(0.0, vs_median) * 2 + (25 if vs_lowest <= 2 else 0)
+        need_drop = float(q.get("history_min_drop_vs_median", 10))
+        if vs_median >= need_drop:
+            return True, score, "proven", \
+                f"{vs_median:.0f}% below median seen ({median:.0f}), lowest {lowest:.0f}"
+        if vs_lowest <= float(q.get("history_max_above_lowest", 5)) and \
+                vs_median >= 5 and \
+                (median - price) >= float(q.get("history_min_saving", 200)):
+            return True, score, "proven", \
+                f"near lowest seen ({lowest:.0f}), saving {saving:.0f}"
+        return False, score, "proven", \
+            f"only {vs_median:.0f}% vs median seen ({median:.0f}), lowest {lowest:.0f}"
+    if len(hist) == 1:
+        drop = (1 - price / hist[0]) * 100 if hist[0] else 0.0
+        score += max(0.0, drop) * 2
+        if drop >= float(q.get("history_min_drop_vs_median", 10)):
+            return True, score, "proven", f"{drop:.0f}% below last seen ({hist[0]:.0f})"
+    # no usable history: unproven — list discount must be strong AND the
+    # saving real money, because either alone is easy to fake
+    if disc >= float(q.get("unproven_min_discount", 50)) and \
+            saving >= float(q.get("unproven_min_saving", 300)):
+        return True, score, "unproven", f"unproven: {disc:.0f}% and saving {saving:.0f}"
+    if disc >= float(q.get("min_discount", 40)) and \
+            saving >= float(q.get("big_saving_egp", 1000)):
+        return True, score, "unproven", f"unproven big saving: {disc:.0f}%, {saving:.0f}"
+    return False, score, "unproven", \
+        f"unproven: {disc:.0f}% saving {saving:.0f} not strong enough"
+
+
+def _published_this_hour(book, tz, now):
+    """Posts already published in the current Cairo clock hour, from the
+    self-review registry (survives across runs)."""
+    hour_start = datetime.fromtimestamp(now, tz).replace(
+        minute=0, second=0, microsecond=0).timestamp()
+    return sum(1 for rec in (book.get("published") or {}).values()
+               if isinstance(rec, dict) and float(rec.get("t") or 0) >= hour_start)
+
+
+
 def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None):
     """Read the lead channels once and publish what is new. Never raises a post's
     failure into the run: one bad post is logged and skipped.
@@ -1496,6 +1650,8 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
     # never queued for a morning burst.
     quiet_now = weekly.in_quiet_hours(now_l, s.get("quiet_hours"))
     _cleanup_book(book, seen, now)
+    if _quality_cfg(s):
+        _seed_price_history(seen)
     repair_known_posts(sc, s, book, now)
     chans = list(dict.fromkeys(c for c in map(sc._norm_chan, s.get("lead_channels", [])) if c))
     max_age = float(s.get("direct_max_age_minutes", 90)) * 60
@@ -1590,7 +1746,36 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
                         sc.bump(ctx, "direct_deferred_run_cap")
                         break
                     now_l = datetime.fromtimestamp(now, tz)
-                    if ctx["base_tg"] + ctx["tg_added"] >= s["max_alerts_per_day"]:
+                    q = _quality_cfg(s)
+                    if q:
+                        passes, qscore, qlabel, qreason = quality_decision(
+                            s, seen, asin, title, price, list_price,
+                            condition, seg_text, grouped)
+                        _record_observation(seen, asin, title, price, now)
+                        if not passes:
+                            sc.bump(ctx, "direct_skip_quality")
+                            print(f"[direct] {pid}: {asin} below quality gate "
+                                  f"({qreason}) -> discarded")
+                            _record_done(book, pid, asin, seg_hash, price, now)
+                            continue
+                        daily_cap = min(int(s["max_alerts_per_day"]),
+                                        int(q.get("daily_cap", 30)))
+                        if ctx["base_tg"] + ctx["tg_added"] >= daily_cap:
+                            sc.bump(ctx, "direct_skip_daily_cap")
+                            print(f"[direct] {pid}: {asin} daily cap "
+                                  f"{daily_cap} reached -> discarded, not queued")
+                            _record_done(book, pid, asin, seg_hash, price, now)
+                            continue
+                        hourly_cap = int(q.get("hourly_cap", 2))
+                        if max(_published_this_hour(book, tz, now), published) >= hourly_cap:
+                            sc.bump(ctx, "direct_skip_hourly_cap")
+                            print(f"[direct] {pid}: {asin} hourly cap "
+                                  f"{hourly_cap} reached -> discarded, not queued")
+                            _record_done(book, pid, asin, seg_hash, price, now)
+                            continue
+                        print(f"[direct] {pid}: {asin} quality {qlabel} "
+                              f"score={qscore:.0f} ({qreason})")
+                    elif ctx["base_tg"] + ctx["tg_added"] >= s["max_alerts_per_day"]:
                         complete = False
                         sc.bump(ctx, "direct_deferred_daily_cap")
                         break
