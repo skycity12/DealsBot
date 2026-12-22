@@ -326,6 +326,11 @@ def read_title(lines):
             continue
         if re.fullmatch(r"[\d\s.,]*(?:جنيه|ج\.م|EGP)?", _norm(line)):
             continue
+        if re.search(r"(?:موديل|model)\s*$", line, re.I):
+            for nxt_line in clean[i + 1:i + 3]:
+                if re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9\-]{2,}", nxt_line):
+                    line = f"{line} {nxt_line}"   # "… موديل" + "OK-1078" is one name
+                    break
         return clean_title(line)[:200]
     return ""
 
@@ -435,6 +440,11 @@ def read_specs(lines, title, price=None, list_price=None, condition=None):
         if name and (core == name or (len(name) >= 12 and name in core)
                      or (len(core) >= 12 and core in name)):
             continue                                     # the product name itself, repeated
+        # condition line repeating the price first ("ب 53,240: بالنسبة لمنتجات
+        # العربي…", post 3507): keep the condition, drop the repeated price
+        line = re.sub(r"^(?:بـ|ب)\s*[\d,]+(?:\.\d+)?\s*(?:جنيه|ج)?\s*[:：]\s*", "", line)
+        core = re.sub(r"^(?:بـ|ب)\s*[\d,]+(?:\.\d+)?\s*(?:جنيه|ج)?\s*[:：]\s*", "", core)
+        n = _norm(line)
         bare = _bare(core)
         coupon_code = bool(_COUPON_CODE_RE.search(line))
         if not coupon_code and (SPEC_DROP_RE.search(line)
@@ -461,8 +471,19 @@ def read_specs(lines, title, price=None, list_price=None, condition=None):
             continue                                     # a price phrase, not a spec
         if price is not None and re.search(r"(?:بدلا|بدلاً|بدل)\s*(?:من\s*)?\d", n):
             continue                                     # was-price phrase (maybe another product)
-        if price is not None and re.search(r"(?:^|\s)(?:بـ|ب)\s*\d[\d,]*(?:\.\d+)?\s*(?:جنيه|ج\b|$)", n) and len(core.split()) >= 3:
+        if price is not None and re.search(r"(?:^|\s)(?:بـ|ب)\s*\d[\d,]*(?:\.\d+)?\s*(?:جنيه|ج\b|[:：]|$)", n) and len(core.split()) >= 3:
             continue                                     # another product's "name ب119" line
+        if re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9\-]{2,}", core):
+            continue                                     # model code alone on a line
+        if price is None and not coupon_code and not _SPEND_PROMO_RE.search(bare) \
+                and not _DISCOUNT_LINE_RE.search(bare) \
+                and re.search(r"(?:^|\s)(?:بـ|ب)\s*\d[\d,]*(?:\.\d+)?\s*(?:جنيه|ج\b|[:：]|$)", n):
+            # grouped post (3506): a per-item price line means a second product
+            # leaked in; drop it and the product/model lines right before it
+            while out and (re.search(r"موديل", out[-1]) or _is_name_like(out[-1])):
+                out.pop()
+                break
+            continue
         if len(line) > 170:
             line = line[:170].rsplit(" ", 1)[0] + "…"
         # a word left over from a link's own text ("موجودة", "موقعها") is not a spec
@@ -1155,6 +1176,198 @@ def _fetch(ch, max_age_minutes=90, max_pages=5, get=None, now=None):
     return sorted(posts, key=lambda p: p["time"])
 
 
+# ---------- post-publish self-review (owner, Dec 22 2026) ----------
+# Full control loop: every published post is validated; a fixable caption is
+# edited in place, a duplicate is deleted, and the message_id + caption
+# fingerprint are kept in state so later runs can still reach the post.
+_MODEL_ONLY_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9\-]{2,}$")
+_PRICE_PREFIX_RE = re.compile(r"^(?:بـ|ب)\s*[\d,]+(?:\.\d+)?\s*(?:جنيه|ج)?\s*[:：]\s*")
+_LEAKED_PRICE_RE = re.compile(r"(?:^|\s)(?:بـ|ب)\s*\d[\d,]*(?:\.\d+)?\s*(?:جنيه|ج\b|[:：]|$)")
+
+
+def clean_caption(caption, grouped=False):
+    """(cleaned, issues): repair the known broken-caption patterns in place.
+    Idempotent — cleaning a clean caption returns it unchanged, so the
+    self-review edit can never loop."""
+    issues, out, seen_lines = [], [], set()
+    discount_kept = price_kept = grouped_kept = False
+    for raw in (caption or "").split("\n"):
+        line = raw.rstrip()
+        core = EMOJI_RE.sub("", re.sub(r"<[^>]+>", "", line)).strip()
+        if core.lower() in ("offer link", "offers link", "link"):
+            issues.append("offer_link_title")
+            continue
+        if "تشكيلة عروض" in core:
+            if grouped_kept:
+                issues.append("grouped_title_dup")
+                continue
+            grouped_kept = True
+        if line.startswith("📉"):
+            if discount_kept:
+                issues.append("discount_dup")
+                continue
+            discount_kept = True
+        elif _DISCOUNT_LINE_RE.search(_bare(core)) and re.search(r"\d", core) \
+                and not _COUPON_CODE_RE.search(core):
+            issues.append("source_discount_line")
+            continue
+        if line.startswith("✅"):
+            if price_kept:
+                issues.append("price_dup")
+                continue
+            price_kept = True
+        stripped = _PRICE_PREFIX_RE.sub("", line)
+        if stripped != line and len(stripped) >= 8:
+            issues.append("condition_price_repeat")
+            line = stripped
+            core = EMOJI_RE.sub("", re.sub(r"<[^>]+>", "", line)).strip()
+        if grouped and _LEAKED_PRICE_RE.search(_norm(core)) \
+                and not line.startswith(("✅", "❌", "📉", "🧺", "🛍")):
+            issues.append("grouped_price_leak")
+            # the leaked product's name/model lines sit right above its price
+            while out and out[-1].strip() and not out[-1].startswith(("🛍", "🧺", "⏱", "📢")) \
+                    and ("موديل" in out[-1] or _MODEL_ONLY_RE.match(
+                        EMOJI_RE.sub("", re.sub(r"<[^>]+>", "", out[-1])).strip())):
+                out.pop()
+            if out and out[-1].strip() and not out[-1].startswith(("🛍", "🧺", "⏱", "📢")) \
+                    and _is_name_like(re.sub(r"<[^>]+>", "", out[-1])):
+                # only when a model line was just removed is the name above a leak;
+                # a plain description line above a price stays
+                if "grouped_price_leak" in issues and any(
+                        "موديل" in x for x in [core]):
+                    out.pop()
+            continue
+        if _MODEL_ONLY_RE.match(core):
+            issues.append("model_only_line")
+            for j in range(len(out) - 1, -1, -1):
+                if out[j].strip():
+                    if re.search(r"موديل\s*(?:</b>)?\s*$", out[j]):
+                        out[j] = re.sub(r"(موديل)\s*(</b>)?\s*$",
+                                        rf"\1 {core}\2", out[j])
+                    break
+            continue
+        key = core.lower()
+        if key and key in seen_lines and not line.startswith(("⏱", "📢")):
+            issues.append("line_dup")
+            continue
+        if key:
+            seen_lines.add(key)
+        out.append(line)
+    cleaned = re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip()
+    if not grouped and not re.search(r"✅|بقى:", cleaned):
+        issues.append("empty_price")
+    return cleaned, issues
+
+
+def _caption_fp(caption):
+    return hashlib.sha1((caption or "").encode("utf-8", "replace")).hexdigest()[:16]
+
+
+def _register_published(book, message_id, fp, caption, now):
+    if not message_id:
+        return
+    reg = book.setdefault("published", {})
+    reg[str(message_id)] = {"fp": fp, "hash": _caption_fp(caption), "t": now}
+    # keep the registry bounded: newest 500, nothing older than 60 days
+    for mid in [k for k, v in reg.items()
+                if not isinstance(v, dict) or now - float(v.get("t") or 0) > 60 * 86400]:
+        reg.pop(mid, None)
+    if len(reg) > 500:
+        for mid in sorted(reg, key=lambda k: float(reg[k].get("t") or 0))[:len(reg) - 500]:
+            reg.pop(mid, None)
+
+
+def self_review(sc, s, book, message_id, caption, link, grouped, fp, now):
+    """Validate a just-published post and fix it in place. One edit attempt,
+    no loops; a duplicate fingerprint deletes the new post. Returns action."""
+    if not message_id or getattr(sc, "DRY_RUN", False):
+        return "skipped"
+    reg = book.get("published") or {}
+    if fp:
+        for mid, rec in reg.items():
+            if mid != str(message_id) and isinstance(rec, dict) and rec.get("fp") == fp \
+                    and now - float(rec.get("t") or 0) < 2 * 86400:
+                delete = getattr(sc, "delete_message", None)
+                if delete and delete(message_id):
+                    print(f"[review] #{message_id}: duplicate of #{mid} -> deleted")
+                    reg.pop(str(message_id), None)
+                    return "deleted_duplicate"
+                print(f"[review] #{message_id}: duplicate of #{mid}, delete failed")
+                return "duplicate_undeleted"
+    cleaned, issues = clean_caption(caption, grouped)
+    if issues:
+        print(f"[review] #{message_id}: issues {issues}")
+    if cleaned != (caption or "").strip() and cleaned:
+        edit = getattr(sc, "edit_caption", None)
+        if edit and edit(message_id, cleaned, link, s.get("channel_handle", "")):
+            print(f"[review] #{message_id}: caption edited in place")
+            _register_published(book, message_id, fp, cleaned, now)
+            return "edited"
+        print(f"[review] #{message_id}: edit failed (not admin / too old?)")
+        return "edit_failed"
+    return "clean"
+
+
+# One-time repair of the two broken posts the owner pointed at (Dec 22 2026).
+# Cleaned captions are exact; the buy-button link is read back from the
+# channel preview so the edit does not drop the button.
+REPAIR_POSTS = {
+    "3506": ("🧺 <b>تشكيلة عروض مجمعة</b>\n\n"
+             "🛍 <b>زجاجة مياة ترايتن من تانك 800 مل</b>\n\n"
+             "خالية من مادة BPA وآمنة للمياة والعصائر - مانعة التسريب ومقاومة للبقع والرائحة\n\n"
+             "⏱️ الأسعار والعروض داخل اللينك ممكن تتغير في أي لحظة\n\n"
+             "📢 اشترك في «صيّاد العروض» عشان توصلك أقوى العروض أول بأول"),
+    "3507": ("💰 <b>عرض حلو</b>\n\n"
+             "🛍 <b>تكييف تورنيدو اسبليت 4 حصان بارد - ساخن انفرتر ديچيتال بلازما شيلد موديل TY-X30CEE</b>\n\n"
+             "❌ كان: <s>79,310 جنيه</s>\n"
+             "✅ بقى: <b>53,240 جنيه</b>\n"
+             "📉 خصم <b>32%</b>\n\n"
+             "بالنسبة لمنتجات العربي, بعد الشراء من امازون تواصل مع خدمة عملاء العربي "
+             "وهيتم التركيب مجانا بدون اي رسوم اضافية\n\n"
+             "⏱️ السعر ممكن يتغير في أي لحظة، اتأكد منه عند الشراء\n\n"
+             "📢 اشترك في «صيّاد العروض» عشان توصلك أقوى العروض أول بأول"),
+}
+
+
+def _channel_button_link(handle, message_id, get=None):
+    """The buy-button URL of one of our channel posts, from its public preview."""
+    get = get or (lambda url: requests.get(url, headers=leads.UA, timeout=20))
+    try:
+        r = get(f"https://t.me/s/{handle}?before={int(message_id) + 1}")
+        if r.status_code != 200:
+            return None
+        soup = BeautifulSoup(r.text, "html.parser")
+        for msg in soup.select(".tgme_widget_message"):
+            if (msg.get("data-post") or "").rsplit("/", 1)[-1] != str(message_id):
+                continue
+            btn = msg.select_one("a.tgme_widget_message_inline_button")
+            if btn and btn.get("href"):
+                return btn["href"]
+    except Exception as e:
+        print(f"[repair] button link lookup failed: {str(e)[:80]}")
+    return None
+
+
+def repair_known_posts(sc, s, book, now, get=None):
+    """Edit posts 3506/3507 once (max 3 attempts across runs, then stop)."""
+    if getattr(sc, "DRY_RUN", False):
+        return
+    edit = getattr(sc, "edit_caption", None)
+    if not edit:
+        return
+    repairs = book.setdefault("repairs", {})
+    handle = (s.get("channel_handle") or "Offerhunter2026").lstrip("@")
+    for mid, caption in REPAIR_POSTS.items():
+        rec = repairs.get(mid) or {}
+        if rec.get("done") or int(rec.get("attempts") or 0) >= 3:
+            continue
+        link = _channel_button_link(handle, mid, get)
+        ok = bool(edit(int(mid), caption, link, s.get("channel_handle", "")))
+        repairs[mid] = {"attempts": int(rec.get("attempts") or 0) + 1,
+                        "done": ok, "t": now}
+        print(f"[repair] #{mid}: {'caption fixed' if ok else 'edit failed'} "
+              f"(attempt {repairs[mid]['attempts']}/3)")
+
 def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None):
     """Read the lead channels once and publish what is new. Never raises a post's
     failure into the run: one bad post is logged and skipped.
@@ -1181,6 +1394,7 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
     # never queued for a morning burst.
     quiet_now = weekly.in_quiet_hours(now_l, s.get("quiet_hours"))
     _cleanup_book(book, seen, now)
+    repair_known_posts(sc, s, book, now)
     chans = list(dict.fromkeys(c for c in map(sc._norm_chan, s.get("lead_channels", [])) if c))
     max_age = float(s.get("direct_max_age_minutes", 90)) * 60
     per_run = int(s.get("direct_max_per_run", s.get("telegram_per_run", 10)))
@@ -1309,6 +1523,7 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
                                           if s.get("direct_specs", True) else None,
                                           read_reference(seg_text) if not grouped else None,
                                           condition, grouped)
+                    caption, _issues = clean_caption(caption, grouped)
                     card = None
                     text_only = pid.split("/")[0].lower() in {
                         str(c).lstrip("@").lower()
@@ -1369,6 +1584,10 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
                     ctx["tg_added"] += 1
                     published += 1
                     print(f"[direct] {pid}: published #{sc.LAST_SENT.get('message_id')}")
+                    _mid = sc.LAST_SENT.get("message_id")
+                    _register_published(book, _mid, fp, caption, now)
+                    self_review(sc, s, book, _mid, caption, link, grouped, fp, now)
+                    sc.save_seen(seen)
                     facebook_mirror(sc, s, ctx, asin, title, price, list_price, link, caption, card)
                     lo, hi = s.get("direct_delay_between_posts") or s.get("delay_between_posts", [15, 15])
                     sleep(random.uniform(lo, hi))

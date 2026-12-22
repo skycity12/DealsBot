@@ -2166,16 +2166,7 @@ def send_deal(caption, image_url, card, link, handle, buttons=None):
         return "none"
 
     # a bundle post gets one button per product, so a reader can tap the one they want
-    rows = ([[{"text": label, "url": url}] for label, url in buttons] if buttons
-            else [[{"text": "🛒 اشتري الآن", "url": link}]])
-    if handle:
-        h = handle.lstrip("@")
-        share = (
-            f"https://t.me/share/url?url=https://t.me/{h}&text="
-            + quote("أقوى عروض أمازون مصر 🔥")
-        )
-        rows.append([{"text": "📤 شارك القناة مع صحابك", "url": share}])
-    markup = {"inline_keyboard": rows}
+    markup = _deal_markup(link, handle, buttons)
 
     photo_caption = _truncate_caption(caption, 1024)   # Telegram's photo-caption cap
     text_caption = _truncate_caption(caption, 4096)    # Telegram's message cap
@@ -2211,6 +2202,38 @@ def send_deal(caption, image_url, card, link, handle, buttons=None):
         first_mode = first_mode or mode
         time.sleep(1.5)  # stay under Telegram's rate limits
     return first_mode
+
+def _deal_markup(link, handle, buttons=None):
+    rows = ([[{"text": label, "url": url}] for label, url in buttons] if buttons
+            else [[{"text": "🛒 اشتري الآن", "url": link}]] if link else [])
+    if handle:
+        h = handle.lstrip("@")
+        share = (f"https://t.me/share/url?url=https://t.me/{h}&text="
+                 + quote("أقوى عروض أمازون مصر 🔥"))
+        rows.append([{"text": "📤 شارك القناة مع صحابك", "url": share}])
+    return {"inline_keyboard": rows}
+
+
+def edit_caption(message_id, caption, link=None, handle=""):
+    """Edit a channel post's caption in place (self-review repair). The buy
+    button is rebuilt and passed back, or Telegram would drop it. Returns
+    True only on an explicit ok; _post already retries one 429/5xx."""
+    if DRY_RUN or not TOKEN or not CHANNEL_ID or not message_id:
+        return False
+    payload = {"chat_id": CHANNEL_ID, "message_id": message_id,
+               "caption": _truncate_caption(caption, 1024), "parse_mode": "HTML"}
+    if link:
+        payload["reply_markup"] = json.dumps(_deal_markup(link, handle))
+    reply = _post("editMessageCaption", payload)
+    return bool(reply) and not reply.get("ambiguous") and reply.get("ok", True) is not False
+
+
+def delete_message(message_id):
+    """Delete a channel post (duplicate found by self-review)."""
+    if DRY_RUN or not TOKEN or not CHANNEL_ID or not message_id:
+        return False
+    reply = _post("deleteMessage", {"chat_id": CHANNEL_ID, "message_id": message_id})
+    return bool(reply) and not reply.get("ambiguous") and reply.get("ok", True) is not False
 
 
 # ---------- memory of what was already posted ----------
