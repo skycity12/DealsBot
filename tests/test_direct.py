@@ -66,7 +66,7 @@ def test_source_picture_goes_into_our_own_card():
     # the post's own picture feeds our card; its URL is never sent to Telegram as-is
     assert urls[0] == "https://cdn.example/p10.jpg"
     assert all("amazon-adsystem" in u for u in urls[1:])  # split: own picture each
-    assert cards[0] is not None and cards[0].size == (516, 516)   # edge zoom crop
+    assert cards[0] is not None and cards[0].size == (600, 600)   # full picture, no crop (Dec 22)
     assert sent[0]["card"] == b"card"
     assert sent[0]["image"] is None
 
@@ -195,7 +195,7 @@ def test_source_post_picture_is_the_first_choice_and_amazon_is_not_asked():
     assert n == 3
     assert urls[0] == "https://cdn.example/p10.jpg"     # single post: its own picture first
     assert all("amazon-adsystem" in u for u in urls[1:])  # split products: their own picture
-    assert cards[0] is not None and cards[0].size == (688, 389)   # edge zoom crop
+    assert cards[0] is not None and cards[0].size == (800, 452)   # full picture, no crop (Dec 22)
     assert c["stats"]["direct_image_source"] == 1
 
 
@@ -250,7 +250,7 @@ def test_a_tiny_picture_is_not_cropped():
     assert direct.crop_for_channel(None, img, "Mego_Reviews", {}) is img
 
 
-def test_run_crops_the_source_picture_for_a_screenshot_source():
+def test_run_keeps_full_source_picture_no_crop():
     from PIL import Image
     sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
     cards = []
@@ -259,7 +259,7 @@ def test_run_crops_the_source_picture_for_a_screenshot_source():
     n = direct.run(sc, {**SETTINGS, "direct_crop_channels": ["Chan"]}, seen, c,
                    fetch=lambda ch: direct.parse_posts(page()),
                    resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-    assert n == 3 and cards[0].size == (600, 336)
+    assert n == 3 and cards[0].size == (800, 400)  # full picture reaches card
 
 def _screenshot(w=800, h=533):
     """A stand-in for an Amazon page screenshot: white page, left text column, product."""
@@ -529,3 +529,33 @@ def test_card_text_is_arabic_and_shaped_for_any_runner():
     src = open("scanner.py", encoding="utf-8").read()
     for english in ('"NOW"', '"DEAL"', '"GROUPED OFFERS"', '"ONE LINK', 'EGP"', '"SAVE '):
         assert english not in src
+
+
+def test_broken_posts_dec22_no_duplicate_discount_or_price_specs():
+    lines = ["ولاعة قوس كهربائية قابلة للشحن", "كان 209 جنيه", "بقى 73 جنيه", "خصم 65%"]
+    specs = direct.read_specs(lines, lines[0], 73.0, 209.0)
+    assert not any("خصم" in x for x in specs), specs
+    assert direct.read_specs(["بوله طعام بلاستيك 600 مل", "بسعر 9"], "بوله طعام بلاستيك 600 مل", 9.0) == []
+    cond = "لما تشتري 3 باكيت بالخصم"
+    specs = direct.read_specs(["مناديل زينا تريو", f"بسعر 141: {cond}"], "مناديل زينا تريو", 141.0, None, cond)
+    assert specs == [], specs
+    # other products' price lines must not leak into this product's specs
+    lines = ["بسكويت سادة لوكس 12 قطعة", "قهوة نسكافيه ميكس 24 كيس ب119",
+             "مكرونة بالبيستو 158 جرام ب 19"]
+    assert direct.read_specs(lines, lines[0], 47.0) == []
+    lines = ["جل أكسجين باور 3 لتر", "مسحوق غسيل 1.5 لتر ب 76 بدلا من 186.5 في كارفور"]
+    assert direct.read_specs(lines, lines[0], 135.0, 186.5) == []
+
+
+def test_grouped_caption_title_not_duplicated():
+    import scanner as sc
+    cap = direct.caption_for(sc, {}, "تشكيلة عروض مجمعة", None, None,
+                             ["خصم 100ج لما تشتري ب 500ج"], grouped=True)
+    assert cap.count("تشكيلة عروض مجمعة") == 1, cap
+
+
+def test_split_segments_price_lines_without_currency():
+    lines = ["بسكويت لوكس ب47", "قهوة نسكافيه ب119", "مكرونة الضحى ب19"]
+    deals = [{"url": ""}, {"url": ""}, {"url": ""}]
+    segs = direct.split_segments(lines, deals)
+    assert segs == [[lines[0]], [lines[1]], [lines[2]]], segs
