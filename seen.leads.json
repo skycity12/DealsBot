@@ -13971,8 +13971,6 @@
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24139": 1797720640.2602859,
-   "Deals3alMashy/19315": 1797720930.591739,
    "Mego_Reviews/34672": 1797721249.5046082,
    "AmazonEgyptOffers/24141": 1797721249.5046082,
    "AmazonEgyptOffers/24142": 1797721528.8687356,
@@ -14554,7 +14552,10 @@
    "AmazonEgyptOffers/24298": 1797979529.3885562,
    "AmazonEgyptOffers/24299": 1797979529.3885562,
    "EgyDiscounts/14411": 1797979829.31418,
-   "AmazonEgyptOffers/24300": 1797979829.31418
+   "AmazonEgyptOffers/24300": 1797979829.31418,
+   "Deals3alMashy/19540": 1797980142.224652,
+   "AmazonEgyptOffers/24301": 1797980142.224652,
+   "AmazonEgyptOffers/24302": 1797980142.224652
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16530,35 +16531,37 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 220,
+    "lead_read.Mego_Reviews": 240,
     "lead_new.Mego_Reviews": 2,
-    "direct_skip_quality": 24,
-    "lead_read.Deals3alMashy": 187,
-    "lead_new.Deals3alMashy": 9,
+    "direct_skip_quality": 26,
+    "lead_read.Deals3alMashy": 204,
+    "lead_new.Deals3alMashy": 10,
     "direct_split": 3,
     "direct_skip_no_title": 2,
-    "lead_read.EgyDiscounts": 199,
+    "lead_read.EgyDiscounts": 218,
     "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 220,
-    "lead_new.AmazonEgyptOffers": 10,
+    "lead_read.AmazonEgyptOffers": 240,
+    "lead_new.AmazonEgyptOffers": 12,
     "direct_image_source": 1,
     "lead_published.AmazonEgyptOffers": 1,
     "direct_single": 1,
-    "fb_skipped_cap": 1
+    "fb_skipped_cap": 1,
+    "direct_skip_no_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-23T00:50:35+02:00",
+   "at": "2026-12-23T00:55:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 17,
-    "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 1,
+    "lead_new.Deals3alMashy": 1,
     "direct_skip_quality": 2,
+    "lead_read.EgyDiscounts": 19,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_skip_no_product": 1
    }
   },
   "block_log": [
@@ -19842,6 +19845,18 @@
    "AmazonEgyptOffers/24300": {
     "h": "fd8034849911f0e6",
     "t": 1797979829.31418
+   },
+   "Deals3alMashy/19540": {
+    "h": "847dafe9e7cee0c8",
+    "t": 1797980142.224652
+   },
+   "AmazonEgyptOffers/24301": {
+    "h": "e104f8d26281d90a",
+    "t": 1797980142.224652
+   },
+   "AmazonEgyptOffers/24302": {
+    "h": "0fdd395dff08b3a3",
+    "t": 1797980142.224652
    }
   },
   "done": {
@@ -20138,6 +20153,24 @@
      "B0DMT418T9": {
       "seg": "b1ce89a09febf0a4",
       "price": 70.57
+     }
+    }
+   },
+   "Deals3alMashy/19540": {
+    "t": 1797980142.224652,
+    "deals": {
+     "B0FY2YDSQY": {
+      "seg": "6da52549a12f5b0d",
+      "price": 3499.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24302": {
+    "t": 1797980142.224652,
+    "deals": {
+     "B0CCPDF31L": {
+      "seg": "6e6763c46616fe6a",
+      "price": 62.1
      }
     }
    }
@@ -24488,7 +24521,25 @@
     [
      1796022757.981053,
      51.0
+    ],
+    [
+     1797980142.224652,
+     62.1
     ]
+   ],
+   "tokens": [
+    "قهوه",
+    "تركيه",
+    "تحميص",
+    "فاتح",
+    "خليط",
+    "من",
+    "ابو",
+    "عوف",
+    "عبوه",
+    "وزن",
+    "50",
+    "جم"
    ]
   },
   "B09GMRNJFN": {
@@ -43793,16 +43844,13 @@
   "B0FY2YDSQY": {
    "tokens": [
     "فرن",
-    "ميكروويف",
-    "infiwave",
-    "lite",
+    "مايكرو",
+    "اوريمو",
+    "انفيويف",
+    "لايت",
+    "بتشغيل",
     "منخفض",
     "الضوضاء",
-    "20",
-    "لتر",
-    "من",
-    "اورايمو",
-    "موديل",
     "omo",
     "221a"
    ],
@@ -43814,6 +43862,10 @@
     [
      1797979829.31418,
      3500.0
+    ],
+    [
+     1797980142.224652,
+     3499.0
     ]
    ]
   }
