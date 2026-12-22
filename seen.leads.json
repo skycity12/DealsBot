@@ -13971,11 +13971,6 @@
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24134": 1797720340.8062453,
-   "AmazonEgyptOffers/24135": 1797720340.8062453,
-   "AmazonEgyptOffers/24136": 1797720340.8062453,
-   "AmazonEgyptOffers/24137": 1797720340.8062453,
-   "AmazonEgyptOffers/24138": 1797720340.8062453,
    "AmazonEgyptOffers/24139": 1797720640.2602859,
    "Deals3alMashy/19315": 1797720930.591739,
    "Mego_Reviews/34672": 1797721249.5046082,
@@ -14553,7 +14548,11 @@
    "AmazonEgyptOffers/24296": 1797976831.263596,
    "Mego_Reviews/34830": 1797978326.4210594,
    "Deals3alMashy/19538": 1797978947.2918613,
-   "EgyDiscounts/14410": 1797978947.2918613
+   "EgyDiscounts/14410": 1797978947.2918613,
+   "Deals3alMashy/19539": 1797979529.3885562,
+   "AmazonEgyptOffers/24297": 1797979529.3885562,
+   "AmazonEgyptOffers/24298": 1797979529.3885562,
+   "AmazonEgyptOffers/24299": 1797979529.3885562
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16529,17 +16528,17 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 180,
+    "lead_read.Mego_Reviews": 200,
     "lead_new.Mego_Reviews": 2,
-    "direct_skip_quality": 18,
-    "lead_read.Deals3alMashy": 153,
-    "lead_new.Deals3alMashy": 8,
+    "direct_skip_quality": 22,
+    "lead_read.Deals3alMashy": 170,
+    "lead_new.Deals3alMashy": 9,
     "direct_split": 3,
     "direct_skip_no_title": 2,
-    "lead_read.EgyDiscounts": 162,
+    "lead_read.EgyDiscounts": 180,
     "lead_new.EgyDiscounts": 3,
-    "lead_read.AmazonEgyptOffers": 180,
-    "lead_new.AmazonEgyptOffers": 6,
+    "lead_read.AmazonEgyptOffers": 200,
+    "lead_new.AmazonEgyptOffers": 9,
     "direct_image_source": 1,
     "lead_published.AmazonEgyptOffers": 1,
     "direct_single": 1,
@@ -16547,16 +16546,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T00:40:33+02:00",
+   "at": "2026-12-23T00:45:41+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 17,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_skip_quality": 4,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 3
    }
   },
   "block_log": [
@@ -19816,6 +19816,22 @@
    "EgyDiscounts/14410": {
     "h": "3922d2b650086086",
     "t": 1797978947.2918613
+   },
+   "Deals3alMashy/19539": {
+    "h": "39aae2bddee7291c",
+    "t": 1797979529.3885562
+   },
+   "AmazonEgyptOffers/24297": {
+    "h": "cb8fcc7a205e0bad",
+    "t": 1797979529.3885562
+   },
+   "AmazonEgyptOffers/24298": {
+    "h": "5a400effbca12815",
+    "t": 1797979529.3885562
+   },
+   "AmazonEgyptOffers/24299": {
+    "h": "96e629a4208610d9",
+    "t": 1797979529.3885562
    }
   },
   "done": {
@@ -20058,6 +20074,42 @@
      "B0HM1XWT9V": {
       "seg": "e84c5363f57f92d1",
       "price": null
+     }
+    }
+   },
+   "Deals3alMashy/19539": {
+    "t": 1797979529.3885562,
+    "deals": {
+     "B0HDZ3XY2V": {
+      "seg": "a5919ebeacbdcbad",
+      "price": 149.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24297": {
+    "t": 1797979529.3885562,
+    "deals": {
+     "B0DCFTZG8S": {
+      "seg": "e1b2cf5b50afdc09",
+      "price": 650.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24298": {
+    "t": 1797979529.3885562,
+    "deals": {
+     "B0FMXZ3KJK": {
+      "seg": "adbb852b21416d79",
+      "price": 129.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24299": {
+    "t": 1797979529.3885562,
+    "deals": {
+     "B0FY2YDSQY": {
+      "seg": "77ae4254f1cd51cb",
+      "price": 3499.0
      }
     }
    }
@@ -26064,7 +26116,29 @@
     [
      1796223696.5693421,
      650.0
+    ],
+    [
+     1797979529.3885562,
+     650.0
     ]
+   ],
+   "tokens": [
+    "شاحن",
+    "من",
+    "جوي",
+    "روم",
+    "حامل",
+    "لاسلكي",
+    "مغناطيسي",
+    "للسياره",
+    "متوافق",
+    "مع",
+    "الهواتف",
+    "الخلويه",
+    "طراز",
+    "zs408",
+    "لون",
+    "اسود"
    ]
   },
   "B0CD7BD33H": {
@@ -43614,6 +43688,73 @@
     [
      1797978326.4210594,
      20.0
+    ]
+   ]
+  },
+  "B0HDZ3XY2V": {
+   "tokens": [
+    "نيبولا",
+    "مزيل",
+    "عرق",
+    "رول",
+    "اون",
+    "شيلد",
+    "للرجال",
+    "حمايه",
+    "من",
+    "الروايح",
+    "الكريهه",
+    "لمده",
+    "48",
+    "ساعه",
+    "مبيض",
+    "ترطيب",
+    "مزدوج",
+    "50",
+    "مل"
+   ],
+   "obs": [
+    [
+     1797979529.3885562,
+     149.0
+    ]
+   ]
+  },
+  "B0FMXZ3KJK": {
+   "tokens": [
+    "مناديل",
+    "وجه",
+    "كلاسيكيه",
+    "من",
+    "زينه",
+    "480",
+    "منديل",
+    "عبوات"
+   ],
+   "obs": [
+    [
+     1797979529.3885562,
+     129.0
+    ]
+   ]
+  },
+  "B0FY2YDSQY": {
+   "tokens": [
+    "فرن",
+    "مايكرو",
+    "اوريمو",
+    "انفيويف",
+    "لايت",
+    "بتشغيل",
+    "منخفض",
+    "الضوضاء",
+    "omo",
+    "221a"
+   ],
+   "obs": [
+    [
+     1797979529.3885562,
+     3499.0
     ]
    ]
   }
