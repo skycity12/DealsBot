@@ -1,8 +1,9 @@
 # Leads workflow: lead channels only (see LEAD_CHANNELS below), mirror-all on.
 # No Amazon search pages, so a run takes about 1-3 minutes.
-# Shares the concurrency group "deal-scanner" with track.yml: the two never write
-# bot_state.json / seen.json at the same time. A leads cycle that lands while the
-# 14-minute Amazon scan is running is skipped (the next 5-minute tick picks it up).
+# The main job shares the job-level concurrency group "deal-scanner" with
+# track.yml's scan job, so the two state-writing jobs never run at the same time.
+# pick-runner stays outside the group so the busy gate below still decides
+# immediately whether this cycle runs at all.
 name: Leads Only (lead channels)
 
 on:
@@ -10,14 +11,16 @@ on:
     - cron: "*/5 * * * *"   # shortest interval GitHub allows for a schedule
   workflow_dispatch:
 
-permissions:
-  contents: write
-  actions: read       # the busy check reads this workflow's own runs
-
-# No concurrency group (owner, Dec 10 2026). A group keeps only one run pending,
-# so every new dispatch cancelled the run waiting in the queue. The busy check in
-# the job does that job instead: an overlapping dispatch exits at once, and nothing
-# is ever cancelled.
+# Permissions are per job (least privilege): pick-runner only reads Actions,
+# the main job writes state back and reads Actions for its busy check.
+# Concurrency is job-level on the main job only (see below), NOT workflow-level:
+# a workflow-level group kept only one run pending and every new dispatch
+# cancelled the waiting run (owner, Dec 10 2026). The busy gate in pick-runner
+# is kept unchanged: an overlapping leads dispatch still exits at once, and the
+# shared group only serialises leads vs. the Amazon scan. Note GitHub keeps at
+# most one job pending per concurrency group, so a leads job queued behind a
+# long scan can still be superseded by a newer pending job -- the busy gate
+# makes that a skipped cycle, not lost state, and the next tick picks it up.
 
 jobs:
   # Decides where the real job runs: the phone's self-hosted runner when it is online,
@@ -27,6 +30,8 @@ jobs:
   pick-runner:
     runs-on: ubuntu-latest
     timeout-minutes: 3
+    permissions:
+      actions: read
     outputs:
       runner: ${{ steps.pick.outputs.runner }}
       go: ${{ steps.gate.outputs.go }}
@@ -106,6 +111,12 @@ jobs:
     if: needs.pick-runner.outputs.go == 'true'
     runs-on: ${{ fromJSON(needs.pick-runner.outputs.runner) }}
     timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: read       # the busy check reads this workflow's own runs
+    concurrency:
+      group: deal-scanner
+      cancel-in-progress: false
     steps:
       # An outside scheduler dispatches this workflow every couple of minutes and a
       # run takes 4-5 minutes, so two runs would overlap and fight over the memory.
@@ -187,14 +198,18 @@ jobs:
         run: |
           git config user.name "price-bot"
           git config user.email "bot@users.noreply.github.com"
-          # Every tracked file the run touched must be staged before the rebase:
-          # one left unstaged makes `git pull --rebase` refuse to run ("cannot
-          # pull with rebase: You have unstaged changes"), the memory never
-          # reaches the repo, and the next run reposts the same deals
-          # (duplicate posts 2122-2133, Dec 10 2026).
-          git add -u
-          git add seen.leads.json review_log.jsonl collection_draft.json 2>/dev/null || true
-          for f in bot_state.leads.json bot_state.dryrun.json; do [ -f "$f" ] && git add "$f"; done
+          # This workflow's own state files must be staged before the rebase,
+          # or the memory never reaches the repo and the next run reposts the
+          # same deals (duplicate posts 2122-2133, Dec 10 2026).
+          # Stage ONLY this workflow's own state files. Never `git add -u` and
+          # never the scan's files (seen.json / bot_state.json /
+          # collection_draft.json): staging everything is how one workflow used
+          # to commit the other's half-written memory. Anything else the run
+          # touched stays unstaged; the rebase below uses autoStash, so it
+          # cannot block the push, and it is never committed by this job.
+          for f in seen.leads.json bot_state.leads.json review_log.jsonl; do
+            [ -f "$f" ] && git add "$f"
+          done
           if git diff --staged --quiet; then echo "memory unchanged"; exit 0; fi
           git commit -m "update memory of posted deals"
           for i in 1 2 3 4 5; do
@@ -208,3 +223,40 @@ jobs:
           done
           echo "FAILED to save memory - duplicates may be posted next run"
           exit 1
+
+      # Failure alert: tell the owner chat (TELEGRAM_CHAT_ID) that this run failed.
+      # The bot token is read from the environment only and is never printed; only
+      # the HTTP status of the sendMessage call is logged. Limits: this step only
+      # runs if the main job started and a step in it failed -- a failed/skipped
+      # pick-runner job, a cancelled run, or a run that never starts sends nothing
+      # here (heartbeat.yml is the backstop for leads silence). If Telegram itself
+      # or the secrets are unavailable the alert is lost; the job stays failed.
+      - name: Alert owner chat on failure
+        if: failure()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python3 - <<'PY'
+          import os, sys, urllib.parse, urllib.request
+          tok = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+          chat = os.environ.get("TELEGRAM_CHAT_ID", "")
+          if not tok or not chat:
+              print("failure alert skipped: TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set")
+              sys.exit(0)
+          run_url = "%s/%s/actions/runs/%s" % (
+              os.environ.get("GITHUB_SERVER_URL", "https://github.com"),
+              os.environ.get("GITHUB_REPOSITORY", ""),
+              os.environ.get("GITHUB_RUN_ID", ""))
+          text = "DealsBot FAILED: %s (run %s)\n%s" % (
+              os.environ.get("GITHUB_WORKFLOW", "workflow"),
+              os.environ.get("GITHUB_RUN_NUMBER", "?"), run_url)
+          data = urllib.parse.urlencode({"chat_id": chat, "text": text}).encode()
+          req = urllib.request.Request(
+              "https://api.telegram.org/bot%s/sendMessage" % tok, data=data)
+          try:
+              with urllib.request.urlopen(req, timeout=20) as r:
+                  print("failure alert sent, http=%s" % r.status)
+          except Exception as e:  # never print the token/URL, only the error type
+              print("failure alert could not be sent: %s" % type(e).__name__)
+          PY

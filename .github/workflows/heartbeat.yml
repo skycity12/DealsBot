@@ -1,0 +1,89 @@
+# Heartbeat: every 6 hours, check that the Leads workflow has had a successful
+# run in the last 2 hours; if not, alert the owner chat (TELEGRAM_CHAT_ID).
+# This is the backstop for failures the in-workflow alert step cannot see
+# (pick-runner failing, runs never starting, the schedule being disabled).
+#
+# Limits, kept deliberately simple (no quiet hours):
+# - Detection lag: with a 6-hour check interval and a 2-hour threshold, silence
+#   can go unreported for up to ~8 hours, plus GitHub schedule delays (scheduled
+#   runs are best-effort and can start late or be dropped under load).
+# - No quiet hours: an alert can arrive at night. It repeats every 6 hours
+#   while leads stays down; there is no acknowledgement/snooze.
+# - If GitHub, the Telegram bot/secrets, or this workflow itself is down (for
+#   example scheduled workflows auto-disabled after long repo inactivity), no
+#   alert is sent. A failed check below still tries to alert, then fails the job.
+# - Only leads is watched; the Amazon scan (track.yml) is not, by design.
+name: Heartbeat (leads silence check)
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # every 6 hours, offset from the top of the hour
+  workflow_dispatch:
+
+permissions:
+  actions: read
+
+jobs:
+  heartbeat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+    steps:
+      - name: Alert owner chat if no successful Leads run in over 2 hours
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.parse, urllib.request
+          from datetime import datetime, timezone
+
+          def alert(text):
+              # Token is read from the environment only and never printed.
+              tok = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+              chat = os.environ.get("TELEGRAM_CHAT_ID", "")
+              if not tok or not chat:
+                  print("alert skipped: TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID not set")
+                  return
+              data = urllib.parse.urlencode({"chat_id": chat, "text": text}).encode()
+              req = urllib.request.Request(
+                  "https://api.telegram.org/bot%s/sendMessage" % tok, data=data)
+              try:
+                  with urllib.request.urlopen(req, timeout=20) as r:
+                      print("alert sent, http=%s" % r.status)
+              except Exception as e:
+                  print("alert could not be sent: %s" % type(e).__name__)
+
+          repo = os.environ["GITHUB_REPOSITORY"]
+          url = ("https://api.github.com/repos/%s/actions/workflows/leads.yml/runs"
+                 "?status=success&per_page=1" % repo)
+          req = urllib.request.Request(url, headers={
+              "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+              "Accept": "application/vnd.github+json"})
+          try:
+              data = json.load(urllib.request.urlopen(req, timeout=20))
+          except Exception as e:
+              alert("DealsBot heartbeat: could not check Leads runs (%s). "
+                    "Check GitHub Actions." % type(e).__name__)
+              print("heartbeat check failed: %s" % type(e).__name__)
+              sys.exit(1)
+
+          runs = data.get("workflow_runs", [])
+          if not runs:
+              alert("DealsBot heartbeat: no successful Leads run found at all. "
+                    "Check GitHub Actions.")
+              print("no successful leads run found")
+              sys.exit(0)
+          last = runs[0]
+          stamp = last.get("updated_at") or last.get("created_at")
+          when = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+          age_h = (datetime.now(timezone.utc) - when).total_seconds() / 3600.0
+          print("last successful leads run #%s finished %s (%.1f h ago)"
+                % (last.get("run_number"), stamp, age_h))
+          if age_h > 2:
+              alert("DealsBot heartbeat: no successful Leads run for %.1f hours "
+                    "(last success %s). The channel may have stopped posting. "
+                    "Check GitHub Actions." % (age_h, stamp))
+          PY
