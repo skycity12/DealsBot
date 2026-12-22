@@ -1116,6 +1116,14 @@ def _cleanup_book(book, seen, now):
     for fp in [k for k, t in fps.items()
                if not isinstance(t, (int, float)) or t < now - 60 * 86400]:
         fps.pop(fp, None)
+    products = seen.setdefault("products", {})
+    for k in [k for k, v in products.items()
+              if not isinstance(v, dict) or float(v.get("t") or 0) < now - 60 * 86400]:
+        products.pop(k, None)
+    if len(products) > 2000:             # keep the newest signatures only
+        for k, _v in sorted(products.items(),
+                            key=lambda kv: float(kv[1].get("t") or 0))[:-2000]:
+            products.pop(k, None)
 
 
 def _fingerprint(sc, title, price):
@@ -1138,6 +1146,99 @@ def _fingerprint(sc, title, price):
     except (TypeError, ValueError):
         exact = ""
     return f"{' '.join(words[:8])}|{exact}"
+
+
+# Cross-channel dedup (owner, Dec 22 2026): if the four source channels post
+# the same product, only one goes out. Same ASIN was already blocked by the
+# repost window, but the same product under another ASIN/variant, reworded
+# title or a slightly different price slipped past the exact title+price
+# fingerprint. A normalized-title signature is now kept per published
+# product and compared by token similarity under the SAME repost policy:
+# nothing inside repost_after_days (24 h), between 24-48 h only a drop of
+# repost_min_drop (10%) or more earns a repost, after repost_hard_days
+# (48 h) any price does.
+_TITLE_STOP = {"عرض", "عروض", "خصم", "جديد", "جديده", "اصلي", "الاصلي",
+               "حصري", "لفتره", "محدوده", "الان", "دلوقتي", "بسعر", "سعر",
+               "جنيه", "offer", "sale", "new", "original", "best", "deal"}
+
+
+def _title_tokens(title):
+    text = unicodedata.normalize("NFKC", clean_title(title or "")).lower()
+    text = "".join(c for c in text if not unicodedata.combining(c))
+    text = text.translate(str.maketrans({"إ": "ا", "أ": "ا", "آ": "ا", "ة": "ه",
+                                         "ى": "ي", "ؤ": "و", "ئ": "ي", "ـ": ""}))
+    text = _norm(text)
+    words = re.sub(r"[^a-z0-9\u0600-\u06ff]+", " ", text).split()
+    return [w for w in words if w not in _TITLE_STOP and len(w) > 1]
+
+
+def _similar_product(tokens_a, tokens_b):
+    """Same product under reworded titles? Token-set similarity, with a hard
+    guard on number/model tokens: 55 vs 65 inch, iPhone 15 vs 16, 12 vs 24
+    pieces are different products and must both publish."""
+    a, b = set(tokens_a or []), set(tokens_b or [])
+    if not a or not b:
+        return False
+    if a == b:
+        return True
+    nums_a = {w for w in a if any(c.isdigit() for c in w)}
+    nums_b = {w for w in b if any(c.isdigit() for c in w)}
+    if nums_a and nums_b and not (nums_a <= nums_b or nums_b <= nums_a):
+        return False                      # conflicting size/model/quantity
+    inter = len(a & b)
+    if inter < 2:
+        return False
+    jaccard = inter / len(a | b)
+    containment = inter / min(len(a), len(b))
+    return jaccard >= 0.55 or (containment >= 0.8 and inter >= 3)
+
+
+def _repost_blocked_at(prev_price, prev_t, price, s, now):
+    """scanner.repost_blocked against an explicit clock (run()'s `now`)."""
+    if not prev_t:
+        return False
+    age = now - float(prev_t)
+    if age < float(s.get("repost_after_days", 1)) * 86400:
+        return True
+    if age < float(s.get("repost_hard_days", 2)) * 86400:
+        if not prev_price or price is None:
+            return True                   # no proven drop, no repost yet
+        return float(price) > float(prev_price) * (1 - float(s.get("repost_min_drop", 0.10)))
+    return False
+
+
+def _published_signatures(seen, posted_sigs):
+    """Signatures to compare against: this run's, the persisted product
+    book, and legacy title+price fingerprints (so state written before this
+    change still guards the first runs after it)."""
+    sigs = list(posted_sigs)
+    for rec in (seen.get("products") or {}).values():
+        if isinstance(rec, dict) and rec.get("tokens"):
+            sigs.append(rec)
+    known = [set(sig.get("tokens") or []) for sig in sigs]
+    for fp, t in (seen.get("fps") or {}).items():
+        words, _, exact = str(fp).rpartition("|")
+        if words and set(words.split()) not in known:
+            try:
+                price = float(exact)
+            except ValueError:
+                price = None
+            sigs.append({"tokens": words.split(), "price": price, "t": t})
+    return sigs
+
+
+def _duplicate_product(seen, posted_sigs, title, price, s, now):
+    """The earlier signature this deal duplicates, or None. Similarity plus
+    the repost policy: a close price inside the window is a duplicate, a
+    real drop after 24 h (or any price after 48 h) is a legitimate repost."""
+    tokens = _title_tokens(title)
+    if len(set(tokens)) < 3:
+        return None   # a short/generic fallback title names no product
+    for sig in _published_signatures(seen, posted_sigs):
+        if _similar_product(tokens, sig.get("tokens")) and _repost_blocked_at(
+                sig.get("price"), sig.get("t"), price, s, now):
+            return sig
+    return None
 
 
 def _fetch(ch, max_age_minutes=90, max_pages=5, get=None, now=None):
@@ -1386,6 +1487,7 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
     book.setdefault("done", {})
     seen.setdefault("asins", {})
     seen.setdefault("fps", {})
+    seen.setdefault("products", {})
     quiet_held = book.setdefault("quiet_seen", {})    # legacy quiet-held posts (discarded)
     now = time.time() if now is None else now
     now_l = datetime.fromtimestamp(now, tz)
@@ -1402,7 +1504,7 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
         ctx["channel_asins"] = sc.channel_recent_asins(
             s.get("channel_preview") or s.get("channel_handle") or "Offerhunter2026",
             s.get("repost_hard_days", 2))
-    posted_run, posted_keys, failures, published = set(), set(), 0, 0
+    posted_run, posted_keys, posted_sigs, failures, published = set(), set(), [], 0, 0
     print(f"[direct] channels={chans} max_age={max_age / 60:.0f}min per_run={per_run}")
     for ch in chans:
         try:
@@ -1517,6 +1619,17 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
                         print(f"[direct] {asin}: same title+price already posted (fingerprint)")
                         _record_done(book, pid, asin, seg_hash, price, now)
                         continue
+                    # same product from another channel under another
+                    # ASIN/variant, reworded title or slightly different
+                    # price: one post only (owner, Dec 22 2026)
+                    dup_sig = None if grouped else _duplicate_product(
+                        seen, posted_sigs, title, price, s, now)
+                    if dup_sig is not None:
+                        sc.bump(ctx, "direct_skip_duplicate_product")
+                        print(f"[direct] {asin}: same product already posted "
+                              f"({' '.join(dup_sig.get('tokens') or [])[:60]})")
+                        _record_done(book, pid, asin, seg_hash, price, now)
+                        continue
                     link = deal["link"] or _product_link(sc, asin, s, deal.get("url"))
                     caption = caption_for(sc, s, title, price, list_price,
                                           read_specs(seg_lines, title, price, list_price, condition)
@@ -1564,6 +1677,9 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
                         ctx["posted_new"]["telegram"][asin] = weekly._iso(now_l)
                         ctx["tg_added"] += 1
                         posted_run.add(asin); posted_keys.add(dup_key)
+                        if not grouped:
+                            posted_sigs.append({"tokens": _title_tokens(title),
+                                                "price": price, "t": now})
                         _record_done(book, pid, asin, seg_hash, price, now)
                         published += 1
                         continue
@@ -1573,8 +1689,13 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
                         continue
                     posted_run.add(asin); posted_keys.add(dup_key)
                     _record_done(book, pid, asin, seg_hash, price, now)
+                    if not grouped:
+                        sig = {"tokens": _title_tokens(title), "price": price,
+                               "t": now, "asin": asin}
+                        posted_sigs.append(sig)
+                        seen["products"][asin] = sig
                     if fp:
-                        seen["fps"][fp] = time.time()
+                        seen["fps"][fp] = now
                     seen["asins"][asin] = {"price": price if price is not None else 1.0,
                                            "t": time.time()}
                     sc.save_seen(seen)          # remember at once, even if the run dies later

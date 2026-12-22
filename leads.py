@@ -18,7 +18,9 @@ REDIRECT_HOSTS = {"3rrood.com", "www.3rrood.com", "amzn.eu", "www.amzn.eu",
                   "www.link.amazon", "amzlinks.in", "www.amzlinks.in",
                   "tinyurl.com", "www.tinyurl.com", "amzon.my", "www.amzon.my"}
 AMAZON_HOSTS = {"amazon.eg", "www.amazon.eg"}
-ASIN_RE = re.compile(r"/(?:dp|gp/product|gp/aw/d)/([A-Z0-9]{10})(?:[/?#]|$)")
+ASIN_RE = re.compile(
+    r"/(?:dp|gp/product(?:/glance)?|gp/aw/d|gp/offer-listing|"
+    r"exec/obidos/ASIN|product)/([A-Za-z0-9]{10})(?:[/?#]|$)", re.I)
 # scheme-ful links, plus the scheme-less forms channels paste as plain text
 # ("www.amazon.eg/dp/...", "amzn.to/...", "a.co/...", "link.amazon/...")
 _BARE_HOSTS = (r"(?:www\.)?(?:amazon\.eg|amzn\.to|amzn\.eu|amzn\.com|amzn\.asia|"
@@ -41,8 +43,19 @@ def normalize_url(url):
 
 
 def asin_from(url):
-    m = ASIN_RE.search(urlparse(normalize_url(url)).path)
-    return m.group(1) if m else None
+    """ASIN from a product route (/dp/, /gp/product/, /gp/aw/d/,
+    /gp/offer-listing/, /exec/obidos/ASIN/, /product/) or an asin=/ASIN=
+    query parameter. Normalized to upper case; no page is opened."""
+    parsed = urlparse(normalize_url(url))
+    m = ASIN_RE.search(parsed.path)
+    if m:
+        return m.group(1).upper()
+    query = parse_qs(parsed.query)
+    for name in ("asin", "ASIN", "creativeASIN"):
+        for tok in query.get(name) or []:
+            if re.fullmatch(r"[A-Za-z0-9]{10}", tok.strip()):
+                return tok.strip().upper()
+    return None
 
 
 def _asins_in_query(url):
@@ -145,7 +158,9 @@ def resolve_product(url, get=None, max_hops=5):
             path = urlparse(url).path
             path = re.sub(r"^/-/[a-z]{2}(?:-[a-z]{2})?/", "/", path)
             nonproduct = re.match(r"^/(?:s|b|stores|gp/search|promotion|deals)(?:/|$)", path)
-            if not nonproduct and re.match(r"^/(?:[^/]+/)?(?:dp|gp/product|gp/aw/d)/", path):
+            if not nonproduct and re.match(
+                    r"^/(?:[^/]+/)?(?:dp|gp/product(?:/glance)?|gp/aw/d|"
+                    r"gp/offer-listing|exec/obidos/ASIN|product)(?:/|$)", path, re.I):
                 asin = asin_from(url)
                 if asin:
                     return asin, None
