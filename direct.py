@@ -332,7 +332,7 @@ def _pair_specs(items):
     return out
 
 
-def read_specs(lines, title, price=None, list_price=None):
+def read_specs(lines, title, price=None, list_price=None, condition=None):
     """The description of the source post, in its own order and wording. Links, @channels,
     calls to follow the source channel and claims about seller, shipping or coupons are left
     out, and so are lines that only repeat the price we already show."""
@@ -355,6 +355,19 @@ def read_specs(lines, title, price=None, list_price=None):
         if shown and re.search(CUR, n) and any(
                 v in {_num(m) for m in re.findall(NUM, n)} for v in shown):
             continue                                     # a price we print ourselves
+        # Broken-post fixes (Dec 22 2026, channel posts 3472-3490): the source's
+        # own discount/price lines duplicated our computed lines (sometimes with
+        # a different %), and other products' price lines leaked into specs.
+        if list_price and re.fullmatch(r"(?:خصم|تخفيض|وفر|وفّر)\s*\d+(?:\.\d+)?\s*%?", core):
+            continue                                     # discount line we print ourselves
+        if condition and _norm(condition) in n:
+            continue                                     # condition already in price lines
+        if price is not None and "رسمي" not in core and re.match(r"(?:بسعر|السعر|سعر|بقى|بقي|كان|بدلا|بدلاً|بدل)\b", core) and re.search(r"\d", core):
+            continue                                     # a price phrase, not a spec
+        if price is not None and re.search(r"(?:بدلا|بدلاً|بدل)\s*(?:من\s*)?\d", n):
+            continue                                     # was-price phrase (maybe another product)
+        if price is not None and re.search(r"(?:^|\s)(?:بـ|ب)\s*\d[\d,]*(?:\.\d+)?\s*(?:جنيه|ج\b|$)", n) and len(core.split()) >= 3:
+            continue                                     # another product's "name ب119" line
         if len(line) > 170:
             line = line[:170].rsplit(" ", 1)[0] + "…"
         # a word left over from a link's own text ("موجودة", "موقعها") is not a spec
@@ -537,7 +550,8 @@ def split_segments(lines, deals):
             start = i + 1
         return out
     price_idx = [i for i, ln in enumerate(lines)
-                 if read_price(ln)[0] is not None and re.search(CUR, _norm(ln))]
+                 if read_price(ln)[0] is not None
+                 and (re.search(CUR, _norm(ln)) or re.search(r"(?:بـ|ب)\s*\d", _norm(ln)))]
     if len(price_idx) == len(deals):
         out, start = [], 0
         for i in price_idx:
@@ -705,7 +719,8 @@ def caption_for(sc, s, title, price, list_price, specs=None, ref_text=None, cond
     if ref_text and price is not None:
         price_lines = [*price_lines,
                        f"💵 السعر الرسمي على الموقع: <b>{html_escape(ref_text, quote=False)}</b>"]
-    lines = [head, "", f"🛍 <b>{t}</b>"] + (["", *price_lines] if price_lines else [])
+    dup_title = grouped and _norm(title or "").strip() in ("تشكيلة عروض مجمعة", "تشكيلة عروض")
+    lines = [head] + ([] if dup_title else ["", f"🛍 <b>{t}</b>"]) + (["", *price_lines] if price_lines else [])
     if specs:
         lines += [""] + [html_escape(x, quote=False) for x in specs]
     lines += ["", "⏱️ الأسعار والعروض داخل اللينك ممكن تتغير في أي لحظة" if grouped
@@ -778,7 +793,7 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
         ctx["channel_asins"] = sc.channel_recent_asins(
             s.get("channel_preview") or s.get("channel_handle") or "Offerhunter2026",
             s.get("repost_hard_days", 2))
-    posted_run, failures, published = set(), 0, 0
+    posted_run, posted_keys, failures, published = set(), set(), 0, 0
     print(f"[direct] channels={chans} max_age={max_age / 60:.0f}min per_run={per_run}")
     for ch in chans:
         try:
@@ -846,13 +861,18 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
                                                       ref_price or 0, s)
               on_channel = (not grouped and asin in (ctx.get("channel_asins") or {})
                             and (not prev or held))
+              dup_key = (_norm(title).strip(), price)
+              if price is not None and dup_key in posted_keys:
+                  sc.bump(ctx, "direct_skip_duplicate_caption")
+                  print(f"[direct] {pid}: same title+price already posted this run")
+                  continue
               if asin in posted_run or held or on_channel:
                   sc.bump(ctx, "skip_on_channel")
                   print(f"[direct] {asin}: already on the channel inside the repost window")
                   continue
               link = deal["link"] or sc.product_link(asin, s)
               caption = caption_for(sc, s, title, price, list_price,
-                                    read_specs(seg_lines, title, price, list_price)
+                                    read_specs(seg_lines, title, price, list_price, condition)
                                     if s.get("direct_specs", True) else None,
                                     read_reference(seg_text) if not grouped else None,
                                     condition, grouped)
@@ -871,7 +891,8 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
                   if img is None:
                       img = source_image(sc, p.get("photo"), s)
                       if img is not None:
-                          img = crop_for_channel(sc, img, ch, s)
+                          # Approved Dec 22 2026: full picture, centred, zoomed
+                          # out on white in _cover — no pre-crop at all.
                           sc.bump(ctx, "direct_image_source")
                       elif not grouped:
                           img = amazon_image(sc, asin, s)
@@ -883,14 +904,14 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
               if sc.DRY_RUN:
                   ctx["posted_new"]["telegram"][asin] = weekly._iso(now_l)
                   ctx["tg_added"] += 1
-                  posted_run.add(asin)
+                  posted_run.add(asin); posted_keys.add(dup_key)
                   published += 1
                   continue
               if mode in ("failed", "none"):
                   failures += 1
                   book["posts"].pop(pid, None)   # nothing went out: try again next run
                   continue
-              posted_run.add(asin)
+              posted_run.add(asin); posted_keys.add(dup_key)
               quiet_held.pop(pid, None)
               seen["asins"][asin] = {"price": price if price is not None else 1.0,
                                      "t": time.time()}

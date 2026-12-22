@@ -1737,13 +1737,17 @@ def _make_card_v1(product_img, discount, price, list_price, handle, s, cheap=Fal
 
 
 def _cover(img, box_w, box_h):
-    """Scale+crop to fill the box (full-bleed), centre-weighted."""
-    scale = max(box_w / img.width, box_h / img.height)
-    img = img.resize((max(box_w, round(img.width * scale)),
-                      max(box_h, round(img.height * scale))), Image.LANCZOS)
-    x = (img.width - box_w) // 2
-    y = (img.height - box_h) // 2
-    return img.crop((x, y, x + box_w, y + box_h))
+    """Whole picture inside the box, centred, zoomed out (owner, Dec 22 2026).
+
+    The product usually sits on the right of the source picture and the old
+    fill-and-centre-crop cut it. Now nothing is cropped: the picture is scaled
+    to fit entirely and centred on white, even if that leaves white space."""
+    scale = min(box_w / img.width, box_h / img.height)
+    img = img.resize((max(1, round(img.width * scale)),
+                      max(1, round(img.height * scale))), Image.LANCZOS)
+    canvas = Image.new("RGB", (box_w, box_h), "white")
+    canvas.paste(img, ((box_w - img.width) // 2, (box_h - img.height) // 2))
+    return canvas
 
 
 def _make_card_v2(product_img, discount, price, list_price, handle, s, cheap=False):
