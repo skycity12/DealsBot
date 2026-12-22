@@ -12,21 +12,42 @@ from urllib.parse import parse_qs, unquote, urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
 
-REDIRECT_HOSTS = {"3rrood.com", "www.3rrood.com", "amzn.eu", "amzn.to", "a.co", "amzn.com", "link.amazon", "amzlinks.in", "www.amzlinks.in", "tinyurl.com", "www.tinyurl.com", "amzon.my", "www.amzon.my"}
+REDIRECT_HOSTS = {"3rrood.com", "www.3rrood.com", "amzn.eu", "www.amzn.eu",
+                  "amzn.to", "www.amzn.to", "a.co", "www.a.co", "amzn.com",
+                  "www.amzn.com", "amzn.asia", "www.amzn.asia", "link.amazon",
+                  "www.link.amazon", "amzlinks.in", "www.amzlinks.in",
+                  "tinyurl.com", "www.tinyurl.com", "amzon.my", "www.amzon.my"}
 AMAZON_HOSTS = {"amazon.eg", "www.amazon.eg"}
 ASIN_RE = re.compile(r"/(?:dp|gp/product|gp/aw/d)/([A-Z0-9]{10})(?:[/?#]|$)")
-URL_RE = re.compile(r"https?://[^\s\"'<>]+")
+# scheme-ful links, plus the scheme-less forms channels paste as plain text
+# ("www.amazon.eg/dp/...", "amzn.to/...", "a.co/...", "link.amazon/...")
+_BARE_HOSTS = (r"(?:www\.)?(?:amazon\.eg|amzn\.to|amzn\.eu|amzn\.com|amzn\.asia|"
+               r"a\.co|link\.amazon|3rrood\.com|amzlinks\.in|amzon\.my|tinyurl\.com)")
+URL_RE = re.compile(r"https?://[^\s\"'<>]+|www\.[^\s\"'<>]+|" + _BARE_HOSTS + r"/[^\s\"'<>]+",
+                    re.I)
 UA = {"User-Agent": "Mozilla/5.0 (compatible; DealsBot-leads/1.0)"}
 
 
+def normalize_url(url):
+    """Give a scheme-less link its scheme ("www.amazon.eg/dp/X", "amzn.to/X",
+    "//amzn.to/X" -> https://...). Anything else is returned stripped, unchanged;
+    classification still happens by exact hostname in url_kind."""
+    u = (url or "").strip().strip("<>\"'")
+    if u.startswith("//"):
+        return "https:" + u
+    if re.match(r"(?:www\.|" + _BARE_HOSTS + r"/)", u, re.I):
+        return "https://" + u
+    return u
+
+
 def asin_from(url):
-    m = ASIN_RE.search(urlparse(url).path)
+    m = ASIN_RE.search(urlparse(normalize_url(url)).path)
     return m.group(1) if m else None
 
 
 def _asins_in_query(url):
     """ASINs named by an amazon.eg search link (k=A|B|C), in order, no duplicates."""
-    raw = (parse_qs(urlparse(url).query).get("k") or [""])[0]
+    raw = (parse_qs(urlparse(normalize_url(url)).query).get("k") or [""])[0]
     out = []
     for tok in re.split(r"[|,\s]+", raw):
         if re.fullmatch(r"[A-Z0-9]{10}", tok) and tok not in out:
@@ -37,9 +58,10 @@ def _asins_in_query(url):
 def _final_url(url, get=None, max_hops=5):
     """Follow the redirect chain to the page it lands on (no ASIN logic)."""
     get = get or (lambda u: requests.get(u, headers=UA, timeout=15, allow_redirects=False))
+    url = normalize_url(url)
     for _ in range(max_hops):
-        host = urlparse(url).netloc.lower()
-        if host in AMAZON_HOSTS:
+        host = (urlparse(url).hostname or "").lower()
+        if host in AMAZON_HOSTS or host.endswith(".amazon.eg"):
             return url
         if host not in REDIRECT_HOSTS:
             return None
@@ -50,7 +72,7 @@ def _final_url(url, get=None, max_hops=5):
         loc = r.headers.get("location") or ""
         if not loc:
             return None
-        url = urljoin(url, loc)
+        url = urljoin(url, normalize_url(loc))
     return None
 
 
@@ -88,16 +110,18 @@ CATEGORY_WORDS = ("الأكثر مبيعا", "الأكثر مبيعاً", "ال�
 PRICE_RE = re.compile(r"(?:\d[\d,\.]*\s*(?:جنيه|ج\.م|ج))|(?:بسعر\s*\d)|"
                       r"(?:بدلا من\s*\d)|(?:بدلاً من\s*\d)|(?:بـ?\s*\d)")
 def url_kind(url):
-    """Classify by exact hostname, never by a substring of a link's domain."""
+    """Classify by exact hostname, never by a substring of a link's domain.
+    Scheme-less forms ("www.amazon.eg/...", "amzn.to/...") are normalized first."""
     try:
-        loc = urlparse(url)
+        loc = urlparse(normalize_url(url))
         if loc.scheme not in {"http", "https"} or loc.username or loc.password:
             return None
         if loc.port not in (None, 80, 443):
             return None
-        if loc.hostname in AMAZON_HOSTS:
+        host = (loc.hostname or "").lower()
+        if host in AMAZON_HOSTS or host.endswith(".amazon.eg"):
             return "amazon"
-        if loc.hostname in REDIRECT_HOSTS:
+        if host in REDIRECT_HOSTS:
             return "short"
     except ValueError:
         return None
@@ -111,6 +135,7 @@ def resolve_product(url, get=None, max_hops=5):
     rejected destinations and unresolved redirects separately.
     """
     get = get or (lambda u: requests.get(u, headers=UA, timeout=15, allow_redirects=False))
+    url = normalize_url(url)
     short = url_kind(url) == "short"
     for _ in range(max_hops + 1):
         kind = url_kind(url)
@@ -134,7 +159,7 @@ def resolve_product(url, get=None, max_hops=5):
         location = r.headers.get("Location")
         if r.status_code not in (301, 302, 303, 307, 308) or not location:
             break
-        url = urljoin(url, location)
+        url = urljoin(url, normalize_url(location))
     return None, "skip_short_domain" if short else "skip_category"
 
 
@@ -197,9 +222,9 @@ def parse_channel(html, limit=30):
         urls = []
 
         def add(u):
-            u = (u or "").strip()
+            u = normalize_url((u or "").strip().rstrip(".,)"))
             p = urlparse(u)
-            if (u.startswith("http") and p.netloc.lower() != "t.me" and u not in urls
+            if (u.startswith("http") and (p.hostname or "").lower() != "t.me" and u not in urls
                     and (p.path.strip("/") or p.query)):          # a bare homepage is no product
                 urls.append(u)
         # links in the text AND the inline buttons under the post (deal channels put the product there)
@@ -227,9 +252,10 @@ def resolve_asin(url, get=None, max_hops=5, trace=None):
     so the log can explain a failure."""
     get = get or (lambda u: requests.get(u, headers=UA, timeout=15, allow_redirects=False))
     note = trace.append if trace is not None else (lambda _: None)
+    url = normalize_url(url)
     for _ in range(max_hops):
-        host = urlparse(url).netloc.lower()
-        if host in AMAZON_HOSTS:
+        host = (urlparse(url).hostname or "").lower()
+        if host in AMAZON_HOSTS or host.endswith(".amazon.eg"):
             return asin_from(url)
         if host not in REDIRECT_HOSTS:
             note(f"left to {host or url[:40]}")
@@ -242,19 +268,19 @@ def resolve_asin(url, get=None, max_hops=5, trace=None):
         loc = r.headers.get("Location")
         note(f"{host}: HTTP {r.status_code}" + (f" -> {urlparse(loc).netloc or loc[:30]}" if loc else ""))
         if r.status_code in (301, 302, 303, 307, 308) and loc:
-            url = urljoin(url, loc)
+            url = urljoin(url, normalize_url(loc))
             continue
         # no HTTP redirect: some shorteners redirect with a meta refresh / script
-        links = _links_in(r.text)
+        links = [normalize_url(u) for u in _links_in(r.text)]
         for u in links:
-            if urlparse(u).netloc.lower() in AMAZON_HOSTS and asin_from(u):
+            if url_kind(u) == "amazon" and asin_from(u):
                 return asin_from(u)
         for u in links:      # a shortener of Amazon's own inside the page
-            if urlparse(u).netloc.lower() in REDIRECT_HOSTS and urlparse(u).netloc.lower() != host:
+            if url_kind(u) == "short" and (urlparse(u).hostname or "").lower() != host:
                 url = u
                 break
         else:
-            hosts = sorted({urlparse(u).netloc.lower() for u in links})[:5]
+            hosts = sorted({(urlparse(u).hostname or "").lower() for u in links})[:5]
             note(f"page has no amazon link (body {len(r.text or '')} bytes, hosts in page: {hosts})")
             return None
     note("too many hops")

@@ -18,7 +18,9 @@ channel's word, not the page's: the caption says so ("السعر زي ما نز�
 so this file needs no import of scanner (which would load it a second time).
 """
 import hashlib
+import math
 import random
+import unicodedata
 import re
 import time
 from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
@@ -32,22 +34,39 @@ import leads
 import weekly
 
 _AR_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩٫٬،", "0123456789.,,")
-NUM = r"([0-9][0-9,]*(?:\.[0-9]+)?)"
+# a comma followed by digits is part of the number: "12,50" (decimal comma) and
+# "1,250" (thousands) are told apart in _num; a comma with no digit after it is not
+NUM = r"([0-9](?:[0-9]|,(?=[0-9]))*(?:\.[0-9]+)?)"
 CUR = r"(?:جنيه|جنية|ج\.م|ج\.?\s*م|EGP|LE|L\.E|ج(?![\u0600-\u06FF]))"
+_UNIT_AFTER = r"(?!\s*(?:لتر|كجم|كيلو|جم|جرام|قطعة|قطع|سم|ملم|مل|بوصة|شهر|شهور|سنة|سنه|رام|جيجا|واط|وات|%|٪))"
 PRICE_RES = (
-    re.compile(r"(?:السعر|سعره|بسعر|سعر)\s*(?:الحالي|الان|الآن|اليوم)?\s*[:：]?\s*" + NUM, re.I),
-    re.compile(r"(?:بقى|بقي|بقا|الآن|دلوقتي|دلوقت)\s*[:：]?\s*" + NUM + r"\s*" + CUR, re.I),
+    # "السعر الحالي/الآن 700" — but never "السعر قبل الخصم 1000" (قبل blocks the match
+    # here, and the was-price span check in read_price excludes it everywhere else)
+    re.compile(r"(?:السعر|سعره|سعرها|بسعر|سعر)\s*(?:الحالي|الان|الآن|اليوم|بعد\s+الخصم)?\s*[:：]?\s*(?:بـ|ب)?\s*" + NUM + _UNIT_AFTER, re.I),
+    re.compile(r"(?:بعد\s+(?:الخصم|التخفيض))\s*[:：]?\s*(?:بـ|ب)?\s*" + NUM + _UNIT_AFTER, re.I),
+    # "بقى بـ700" / "دلوقتي 700 جنيه" / "الآن بـ700 بس"
+    re.compile(r"(?:بقى|بقي|بقا|الآن|دلوقتي|دلوقت)\s*[:：]?\s*(?:بـ|ب)?\s*" + NUM +
+               r"(?:\s*" + CUR + r"|\s*(?:بس|فقط)(?![\u0600-\u06FF])|" + _UNIT_AFTER + r")", re.I),
+    # a floor or an installment is still the stated price, with its condition attached
+    re.compile(r"(?:يبدأ\s+من|تبدأ\s+من|ابتداءً\s+من|ابتداء\s+من|من\s+أول)\s*[:：]?\s*(?:بـ|ب)?\s*" + NUM + _UNIT_AFTER, re.I),
+    re.compile(r"(?:تقسيط|القسط\s+الشهري|قسط\s+شهري|القسط)\s*[:：]?\s*(?:بـ|ب)?\s*" + NUM + _UNIT_AFTER, re.I),
     re.compile(r"(?:بـ|ب)\s*" + NUM + r"\s*" + CUR, re.I),      # "بـ 3,653ج"
     re.compile(NUM + r"\s*" + CUR, re.I),
     re.compile(r"(?:بـ|ب)\s*" + NUM + r"\s*(?:بس|فقط)(?![\u0600-\u06FF])", re.I),   # "ب 240 بس"
     re.compile(r"(?:بـ|ب)\s*" + NUM + r"[ \t]*$", re.I | re.M),                       # "بـ119" alone on a line
     # last resort: "ب119" with no currency at all, unless the number counts something
-    re.compile(r"(?:بـ|ب)\s*" + NUM +
-               r"(?!\s*(?:لتر|كجم|كيلو|جم|جرام|قطعة|قطع|سم|ملم|مل|بوصة|شهر|سنة|سنه|رام|جيجا|واط|وات))",
-               re.I),
+    re.compile(r"(?:بـ|ب)\s*" + NUM + _UNIT_AFTER, re.I),
 )
+# the "was" price: كان/بدلاً من/قبل الخصم govern their number, so that number is the
+# list price and never the current one ("كان بـ1000 وبقى بـ700" -> 700, was 1000)
 LIST_RES = (
-    re.compile(r"(?:بدلا من|بدلاً من|بدلا|بدلاً|بدل|كان|السعر قبل|السعر الاصلي|السعر الأصلي)\s*[:：]?\s*" + NUM, re.I),
+    re.compile(r"(?:بدلاً\s*من|بدلا\s*من|بدلاً|بدلا|بدل|قبل\s+الخصم|قبل\s+التخفيض|"
+               r"السعر\s+قبل(?:\s+الخصم)?|سعر\s+قبل(?:\s+الخصم)?|"
+               r"السعر\s+الأصلي|السعر\s+الاصلي|سعره\s+الأصلي|سعرها\s+الأصلي)"
+               r"\s*[:：]?\s*(?:بـ|ب)?\s*" + NUM, re.I),
+    re.compile(r"كان(?:ت)?\s+(?:سعره|سعرها|السعر|سعر)\s*[:：]?\s*(?:بـ|ب)?\s*" + NUM, re.I),
+    re.compile(r"كان(?:ت)?\s*(?:بـ|ب)\s*" + NUM, re.I),
+    re.compile(r"كان(?:ت)?\s+" + NUM + r"\s*" + CUR, re.I),
 )
 # a reference price the source states in another currency ("سعرها الرسمي 75 دولار"): printed
 # as the source's own words, never converted and never used to compute a discount
@@ -75,18 +94,32 @@ _CONDITION_AFTER = re.compile(
 _CONDITION_BEFORE = re.compile(
     r"(?:(?:بعد|مع)\s+(?:خصم|تطبيق)\s+(?:الكوبون|كوبون|الكود|كود)"
     r"|(?:عند\s*شراء|لما\s*تشتري|لما\s*تشترى)\s*[^✅\n🔗]{0,14})\s*$")
+# an installment or a starting-from floor is a condition on the price, not the
+# plain price: "بـ500 شهرياً", "تقسيط 500", "يبدأ من 500 جنيه"
+_INSTALLMENT_BEFORE = re.compile(
+    r"(?:تقسيط|القسط\s+الشهري|قسط\s+شهري|القسط|شهرياً|شهريا|شهري)\s*[:：]?\s*(?:بـ|ب)?\s*$")
+_INSTALLMENT_AFTER = re.compile(
+    r"^\s*[-–—:،,|]?\s*(?:جنيه|جنية|ج\.م|ج)?\s*"
+    r"(?:شهرياً|شهريا|شهري|في\s+الشهر|كل\s+شهر|تقسيط|بالأقساط|بالاقساط|"
+    r"على\s+(?P<months>[0-9]+)\s*(?:شهر|شهور|أقساط|اقساط|قسط))")
+_STARTING_BEFORE = re.compile(
+    r"(?:يبدأ\s+من|تبدأ\s+من|ابتداءً\s+من|ابتداء\s+من|من\s+أول)\s*[:：]?\s*(?:بـ|ب)?\s*$")
 EMOJI_RE = re.compile(
     "[\U0001F000-\U0001FAFF☀-➿⬀-⯿️‍‎‏←-⇿"
     "■-◿•✅❌]+")
-URL_RE = re.compile(r"https?://\S+|t\.me/\S+|@\w+", re.I)
+URL_RE = re.compile(r"https?://\S+|www\.\S+|"
+                    r"(?:amzn\.to|amzn\.eu|amzn\.com|amzn\.asia|a\.co|link\.amazon|"
+                    r"amazon\.eg|3rrood\.com|amzlinks\.in|amzon\.my)/\S+|t\.me/\S+|@\w+", re.I)
 SKIP_LINE_RE = re.compile(
-    r"^(?:السعر|بسعر|سعر|بدلا|بدلاً|كان|خصم|وفر|وفّر|اشتري|اشترى|لينك|رابط|للشراء|الرابط|"
+    r"^(?:السعر|بسعر|سعر|بدلا|بدلاً|كان|قبل\s+الخصم|يبدأ\s+من|تبدأ\s+من|تقسيط|القسط|"
+    r"خصم|وفر|وفّر|اشتري|اشترى|لينك|رابط|للشراء|الرابط|"
     r"شحن|البائع|الكود|كوبون|اشترك|تابع|انضم|قناة|اطلب|اطلبوا|احجز|اشتر|من هنا)", re.I)
 BAD_TITLE_RE = re.compile(r"^[\d\s.,%:\-–|/+]+$")
 # where a name stops and the price phrase starts: "... موديل 2498 بـ 3,653ج (بدلا من ..."
 TITLE_CUT_RE = re.compile(
     r"\s*(?:[\(\[]\s*(?:بدلا|بدلاً|بدل|كان|السعر|سعر|بسعر)(?![\u0600-\u06FF])|"
-    r"(?<![\u0600-\u06FF])(?:بسعر|السعر|سعره|سعر|بدلا من|بدلاً من|بدل|كان|الآن|دلوقتي)"
+    r"(?<![\u0600-\u06FF])(?:بسعر|السعر|سعره|سعر|بدلا من|بدلاً من|بدل|كان|الآن|دلوقتي|"
+    r"يبدأ من|تبدأ من|تقسيط|القسط الشهري|قبل الخصم)"
     r"(?![\u0600-\u06FF])|(?<![\u0600-\u06FF])(?:بـ|ب)\s*[0-9])")
 
 
@@ -95,8 +128,23 @@ def _norm(text):
 
 
 def _num(raw):
+    """A stated number as a float. A comma before exactly three digits groups
+    thousands ("1,250" -> 1250, "1,250,000" -> 1250000); a comma before one or
+    two final digits is a decimal comma ("12,50" -> 12.5, never 1250)."""
     try:
-        return float(raw.replace(",", ""))
+        s = str(raw).strip().replace(" ", "")
+        if "," in s and "." in s:
+            if s.rfind(",") > s.rfind("."):        # "1.250,50": dot groups, comma decimals
+                s = s.replace(".", "").replace(",", ".")
+            else:                                  # "1,250.50"
+                s = s.replace(",", "")
+        elif "," in s:
+            head, _, tail = s.rpartition(",")
+            if len(tail) in (1, 2) and head.replace(",", "").isdigit():
+                s = head.replace(",", "") + "." + tail
+            else:
+                s = s.replace(",", "")
+        return float(s)
     except (ValueError, AttributeError):
         return None
 
@@ -113,41 +161,62 @@ def read_price(text):
     """(price, list_price, condition) from the post's own words.
 
     The price is the first number the post states as what the buyer pays: a number that
-    is a discount, a saving or a spend threshold is skipped, never printed as the price.
-    A condition the post attaches to the price (a coupon, a card, a quantity) comes back
-    with it in the post's own words, so the caller can print it or leave the post alone.
+    is a discount, a saving or a spend threshold is skipped, never printed as the price,
+    and a number governed by كان/بدلاً من/قبل الخصم is the "was" price, never the
+    current one ("كان بـ1000 وبقى بـ700" -> 700, was 1000). A condition the post
+    attaches to the price (a coupon, a card, a quantity, an installment شهري/تقسيط,
+    a starting-from يبدأ من floor) comes back with it, so the caller can print it.
     A price the text does not state is None, never a guess; a "was" price below the
-    price is dropped."""
+    price is dropped. A text stating only a "was" price returns (None, was, None)."""
     # the channels stretch words ("بــــ 240"); the marks are dropped but the line breaks stay
     t = re.sub("[" + _STRETCH + "]", "", _norm(text))
+    was = []                                    # (value, number_start, number_end)
+    for rx in LIST_RES:
+        for m in rx.finditer(t):
+            v = _num(m.group(1))
+            if v and v > 0:
+                was.append((v, m.start(1), m.end(1)))
+    was.sort(key=lambda x: x[1])
     price = condition = None
     for rx in PRICE_RES:
         for m in rx.finditer(t):
             value = _num(m.group(1))
             if not value or value <= 0:
                 continue
-            before = t[max(0, m.start(1) - 24):m.start(1)]
+            if any(m.start(1) < end and start < m.end(1) for _, start, end in was):
+                continue                        # كان/بدلاً/قبل الخصم number: not current
+            before = t[max(0, m.start(1) - 32):m.start(1)]
             tail = _CUR_RE.sub("", t[m.end():m.end() + 64], count=1)
-            if _NOT_A_PRICE_BEFORE.search(before) or _NOT_A_PRICE_AFTER.search(tail):
+            if (_NOT_A_PRICE_BEFORE.search(before)
+                    and not re.search(r"(?:بعد|قبل)\s+(?:الخصم|التخفيض)\s*[:：]?\s*(?:بـ|ب)?\s*$", before)) \
+                    or _NOT_A_PRICE_AFTER.search(tail):
                 continue
             price = value
+            conds = []
             hit = _CONDITION_AFTER.match(EMOJI_RE.sub(" ", tail))
             if hit:
-                condition = _clean_condition(hit.group("cond")) or None
+                conds.append(_clean_condition(hit.group("cond")))
             else:
                 hit = _CONDITION_BEFORE.search(before)
-                condition = (_clean_condition(hit.group(0)) or None) if hit else None
+                if hit:
+                    conds.append(_clean_condition(hit.group(0)))
+            if _STARTING_BEFORE.search(before):
+                conds.append("يبدأ من")
+            inst_after = _INSTALLMENT_AFTER.match(EMOJI_RE.sub(" ", tail))
+            if _INSTALLMENT_BEFORE.search(before) or inst_after:
+                if inst_after and inst_after.group("months"):
+                    conds.append(f"تقسيط على {inst_after.group('months')} شهر")
+                elif "شهري" in before or (inst_after and "شهر" in inst_after.group(0)):
+                    conds.append("تقسيط شهري")
+                else:
+                    conds.append("تقسيط")
+            condition = "، ".join(dict.fromkeys(c for c in conds if c)) or None
             break
         if price is not None:
             break
+    list_price = was[0][0] if was else None
     if price is None:
-        return None, None, None
-    list_price = None
-    for rx in LIST_RES:
-        m = rx.search(t)
-        if m:
-            list_price = _num(m.group(1))
-            break
+        return None, list_price, None
     if list_price is not None and list_price <= price:
         list_price = None
     return price, list_price, condition
@@ -332,6 +401,22 @@ def _pair_specs(items):
     return out
 
 
+_COUPON_CODE_RE = re.compile(
+    r"(?:كود|كوبون|coupon|promo(?:\s*code)?)[^\n]{0,24}?\b(?=[A-Za-z0-9]*[A-Za-z])[A-Za-z0-9]{3,}\b",
+    re.I)
+_DISCOUNT_LINE_RE = re.compile(
+    r"^(?:خصم|تخفيض|وفر|وفرت|وفروا|توفير|هتوفر|بتوفر)\b[^\n]*\d"
+    r"|(?:خصم|تخفيض)\s*(?:إضافي|اضافي|إضافية)?\s*\d+(?:[.,]\d+)?\s*(?:%|٪|جنيه|جنية|ج\b)"
+    r"|\d+(?:[.,]\d+)?\s*(?:%|٪)\s*(?:خصم|تخفيض)"
+    r"|(?:وفر|وفرت|توفير|هتوفر|بتوفر)\s*(?:بـ|ب)?\s*\d")
+_SPEND_PROMO_RE = re.compile(r"(?:عند\s*(?:شراء|الشراء)|لما\s*تشتري|لما\s*تشترى|لو\s*اشتريت)")
+
+
+def _bare(text):
+    """Core text without Arabic diacritics, so وفّرت matches وفرت."""
+    return re.sub(r"[\u064b-\u0652\u0640]", "", text or "")
+
+
 def read_specs(lines, title, price=None, list_price=None, condition=None):
     """The description of the source post, in its own order and wording. Links, @channels,
     calls to follow the source channel and claims about seller, shipping or coupons are left
@@ -350,16 +435,26 @@ def read_specs(lines, title, price=None, list_price=None, condition=None):
         if name and (core == name or (len(name) >= 12 and name in core)
                      or (len(core) >= 12 and core in name)):
             continue                                     # the product name itself, repeated
-        if SPEC_DROP_RE.search(line) or SPEC_HEADER_RE.match(EMOJI_RE.sub("", line).strip()):
+        bare = _bare(core)
+        coupon_code = bool(_COUPON_CODE_RE.search(line))
+        if not coupon_code and (SPEC_DROP_RE.search(line)
+                                or SPEC_HEADER_RE.match(EMOJI_RE.sub("", line).strip())):
             continue
-        if shown and re.search(CUR, n) and any(
+        if not coupon_code and shown and re.search(CUR, n) and any(
                 v in {_num(m) for m in re.findall(NUM, n)} for v in shown):
             continue                                     # a price we print ourselves
         # Broken-post fixes (Dec 22 2026, channel posts 3472-3490): the source's
         # own discount/price lines duplicated our computed lines (sometimes with
-        # a different %), and other products' price lines leaked into specs.
-        if list_price and re.fullmatch(r"(?:خصم|تخفيض|وفر|وفّر)\s*\d+(?:\.\d+)?\s*%?", core):
-            continue                                     # discount line we print ourselves
+        # a different %), and other products' price lines leaked into specs. Any
+        # source discount/saving line carrying a number goes ("خصم 65% لفترة
+        # محدودة", "وفّرت 136 جنيه"); a coupon-code line stays, and so does a
+        # spend-threshold promo on a grouped post (no single price speaks for it).
+        if not coupon_code and _DISCOUNT_LINE_RE.search(bare) \
+                and not (price is None and _SPEND_PROMO_RE.search(bare)):
+            continue
+        if price is not None and re.search(r"(?:تقسيط|شهرياً|شهريا|شهري|يبدأ\s+من|تبدأ\s+من)", bare) \
+                and price in {_num(m) for m in re.findall(NUM, n)}:
+            continue                                     # installment/floor price we print
         if condition and _norm(condition) in n:
             continue                                     # condition already in price lines
         if price is not None and "رسمي" not in core and re.match(r"(?:بسعر|السعر|سعر|بقى|بقي|كان|بدلا|بدلاً|بدل)\b", core) and re.search(r"\d", core):
@@ -429,31 +524,63 @@ def post_asins(urls, resolver=None):
 
 
 GROUPED_PATH_RE = re.compile(r"^/(?:s|b|stores|gp/search|gp/goldbox|gp/browse|promotion|deals)(?:/|$)")
-# tracking / source-attribution parameters that must never reach our readers
-_STRIP_PARAMS = {"tag", "ref", "ref_", "linkcode", "linkid", "ascsubtag", "btn_type",
-                 "btn_ref", "crid", "sprefix", "qid", "sr", "camp", "creative",
-                 "creativeasin", "subscriptionid", "bubble-id", "psc", "smid"}
 _SOURCE_TOKEN_RE = re.compile(r"mego|3lmashi|deals3almashy|egydiscounts|amazonegyptoffer|"
                               r"hot_offer|telegram|offers?_on", re.I)
+# grouped links keep ONLY parameters that define the destination; everything else
+# (tag/ref/linkCode/ascsubtag/qid/crid/sprefix/pf_rd_*/dib/... and any parameter
+# Amazon invents next) is tracking or source attribution and never reaches readers
+_GROUPED_ALLOWED = {"k", "rh", "hidden-keywords", "i", "node", "bb", "s", "dc",
+                    "page", "low-price", "high-price", "field-keywords",
+                    "field-brandtextbin", "field-price", "url", "language",
+                    "currency", "dealid", "promoid", "promotionid"}
+
+
+def _grouped_path(url):
+    return re.sub(r"^/-/[a-z]{2}(?:-[a-z]{2})?/", "/",
+                  urlparse(leads.normalize_url(url)).path)
+
+
+def _is_generic_search(url):
+    """A plain keyword search (amazon.eg/s?k=شاشة) is not a collection: no ASIN
+    list, no filter (rh), no hidden-keywords, no node/deals id defines it, so
+    there is no grouped destination to preserve — it must not go out as
+    «تشكيلة عروض». A filtered search (rh=..., hidden-keywords, k=A|B|C) is."""
+    if _grouped_path(url) not in ("/s", "/gp/search"):
+        return False
+    if len(leads.asins_in_query(url)) > 1:
+        return False
+    pairs = parse_qsl(urlparse(leads.normalize_url(url)).query, keep_blank_values=True)
+    for k, v in pairs:
+        lk = k.lower()
+        if lk in ("rh", "node", "dc") and v:
+            return False
+        if lk == "hidden-keywords" and any(
+                x and not _SOURCE_TOKEN_RE.search(x) for x in v.split("|")):
+            return False
+    return True
 
 
 def is_grouped_url(url):
-    """A search / collection / deals page (one link, many offers), not one product."""
+    """A collection / deals page (one link, many offers), not one product and
+    not a generic keyword search."""
     if not url or leads.url_kind(url) != "amazon":
         return False
-    path = re.sub(r"^/-/[a-z]{2}(?:-[a-z]{2})?/", "/", urlparse(url).path)
-    return bool(GROUPED_PATH_RE.match(path)) or len(leads.asins_in_query(url)) > 1
+    if _is_generic_search(url):
+        return False
+    return bool(GROUPED_PATH_RE.match(_grouped_path(url))) \
+        or len(leads.asins_in_query(url)) > 1
 
 
 def _clean_grouped_query(pairs):
-    """Keep the destination (search words, filters, ASIN lists); drop tracking and any
-    token that brands the link as a source channel's (k=Mego_Reviews, hidden-keywords
-    carrying the channel name). ASIN tokens inside hidden-keywords are the collection
-    itself, so they stay."""
+    """Allowlist-clean a grouped link's query: keep the destination (search words,
+    filters, ASIN lists, node/deals ids); drop every other parameter and any
+    token that brands the link as a source channel's (k=Mego_Reviews,
+    hidden-keywords carrying the channel name). ASIN tokens inside
+    hidden-keywords are the collection itself, so they stay."""
     out, hidden_asins = [], []
     for k, v in pairs:
         lk = k.lower()
-        if lk in _STRIP_PARAMS:
+        if lk not in _GROUPED_ALLOWED:
             continue
         if lk == "hidden-keywords":
             toks = [x for x in v.split("|") if x and not _SOURCE_TOKEN_RE.search(x)]
@@ -461,8 +588,21 @@ def _clean_grouped_query(pairs):
             if toks:
                 out.append((k, "|".join(toks)))
             continue
-        if lk == "k" and _SOURCE_TOKEN_RE.search(v):
-            continue                     # replaced below by the ASIN list, if there is one
+        if lk == "k":
+            toks = [x for x in re.split(r"[|]", v)
+                    if x and not _SOURCE_TOKEN_RE.search(x)]
+            toks = [" ".join(w for w in x.split()
+                             if not _SOURCE_TOKEN_RE.search(w)) for x in toks]
+            toks = [x for x in toks if x]
+            if toks:
+                out.append((k, "|".join(toks)))
+            continue                     # else replaced below by the ASIN list
+        if _SOURCE_TOKEN_RE.search(v):
+            continue
+        if lk == "s" and not re.fullmatch(r"[A-Za-z0-9_-]+", v):
+            continue
+        if lk in ("page", "node") and not re.fullmatch(r"[0-9,]+", v):
+            continue
         out.append((k, v))
     if hidden_asins and not any(k.lower() == "k" for k, _ in out):
         out.insert(0, ("k", "|".join(hidden_asins)))
@@ -471,11 +611,21 @@ def _clean_grouped_query(pairs):
 
 def rewrite_grouped_link(url, s):
     """The same grouped destination, with our affiliate tag instead of the source's."""
-    u = urlparse(url)
+    u = urlparse(leads.normalize_url(url))
     pairs = _clean_grouped_query(parse_qsl(u.query, keep_blank_values=True))
     if s.get("affiliate_tag") and not s.get("growth_mode"):
         pairs.append(("tag", s["affiliate_tag"]))
     return urlunparse(("https", "www.amazon.eg", u.path, "", urlencode(pairs), ""))
+
+
+def _product_link(sc, asin, s, url=None):
+    """Our buy link for a product. The source/final URL is passed through so
+    variant parameters (th/psc) survive when scanner.product_link accepts the
+    optional url kwarg; older signatures fall back to the plain ASIN link."""
+    try:
+        return sc.product_link(asin, s, url=url)
+    except TypeError:
+        return sc.product_link(asin, s)
 
 
 def classify_posts(urls, s, resolver=None):
@@ -487,22 +637,28 @@ def classify_posts(urls, s, resolver=None):
     individual product link. Short links are followed only across approved
     redirect hosts to learn the destination; the Amazon page is never requested."""
     asins, asin_url, grouped_url, reasons = [], {}, None, set()
-    for u in urls or []:
+    for raw_u in urls or []:
+        u = leads.normalize_url(raw_u)
         kind = leads.url_kind(u)
         if kind is None:
             reasons.add("not_amazon")
             continue
         final = u if kind == "amazon" else (leads.final_url(u) if resolver is None else None)
         if final and leads.url_kind(final) == "amazon":
+            final = leads.normalize_url(final)
             path = re.sub(r"^/-/[a-z]{2}(?:-[a-z]{2})?/", "/", urlparse(final).path)
             asin = leads.asin_from(final) if re.match(
                 r"^/(?:[^/]+/)?(?:dp|gp/product|gp/aw/d)/", path) else None
             if asin:
                 if asin not in asins:
                     asins.append(asin)
-                    asin_url[asin] = u
+                    # the final Amazon URL, so variant params (th/psc) can be
+                    # preserved by product_link; the short link itself cannot
+                    asin_url[asin] = final
             elif is_grouped_url(final):
                 grouped_url = grouped_url or final
+            elif _is_generic_search(final):
+                reasons.add("generic_search")
             else:
                 reasons.add("skip_category")
             continue
@@ -514,6 +670,8 @@ def classify_posts(urls, s, resolver=None):
         else:
             reasons.add(reason or "skip_category")
     if asins:
+        # individual products win over a grouped link clustered at the end of
+        # the same post: each product splits, the collection link is dropped
         return [{"kind": "single", "asins": [a], "key": a, "link": None,
                  "url": asin_url[a]} for a in asins], reasons
     if grouped_url:
@@ -530,37 +688,149 @@ def classify_post(urls, s, resolver=None):
     return (deals[0] if deals else None), reasons
 
 
+def _line_core(line):
+    """A line stripped of links/emoji/stretching, digits normalized, for classifying it."""
+    core = URL_RE.sub(" ", line or "")
+    core = EMOJI_RE.sub(" ", core)
+    core = re.sub(r"#\S+", " ", core)
+    return _norm(_unstyle(re.sub(r"\s+", " ", core).strip(" -–|:*•·")))
+
+
+def _is_link_only(line):
+    core = _line_core(line)
+    return not core or bool(re.fullmatch(
+        r"(?:لينك|رابط|اشتري|اشترى|من هنا|اضغط هنا|تشكيلة عروض|كل العروض|عروض أكتر|"
+        r"offer link|buy now|link)", core, re.I))
+
+
+def _line_has_price(line):
+    """A current price stated on this line. A كان/بدلاً من line states only the
+    "was" price (read_price returns price None for it), so it never counts as a
+    product's price line; a bare size number ("مكرونة بصوص المشروم 158", grams)
+    is not a price either."""
+    core = _line_core(line)
+    if read_price(core)[0] is None:
+        return False
+    return bool(re.search(CUR, core) or re.search(
+        r"(?:بـ|ب|السعر|بسعر|سعر|بقى|بقي|دلوقتي|يبدأ من|تقسيط)\s*[:：]?\s*(?:بـ|ب)?\s*\d", core))
+
+
+def _is_was_or_discount(line):
+    core = _bare(_line_core(line))
+    return bool(re.match(r"(?:كان|بدلا|بدلاً|بدل|قبل الخصم|خصم|تخفيض|وفر|وفرت|توفير)\b", core)
+                or _DISCOUNT_LINE_RE.search(core))
+
+
+def _is_name_like(line):
+    """A line that can start a product block: a readable name (a name+price line
+    counts), not a price/was/discount/coupon/link/call-to-action line."""
+    core = _line_core(line)
+    if len(core) < 6 or _is_link_only(line) or _is_was_or_discount(line):
+        return False
+    if SKIP_LINE_RE.match(core) or TITLE_JUNK_RE.match(core) or SPEC_DROP_RE.search(core):
+        return False
+    if _COUPON_CODE_RE.search(core):
+        return False
+    cut = TITLE_CUT_RE.search(core)
+    name_part = core[:cut.start()].strip() if cut else core
+    letters = re.sub(r"[\d\s.,%:\-–|/+]+", "", name_part)
+    return len(name_part) >= 6 and len(letters) >= 4
+
+
+def _segment_score(seg, first=False, expected=0):
+    prices = sum(1 for ln in seg if _line_has_price(ln))
+    score = 12 if prices == 1 else (0 if prices == 0 else -25 * (prices - 1))
+    if _is_name_like(seg[0]):
+        score += 8
+        if re.search(r"\d", _line_core(seg[0])):
+            score += 2                   # a size/model number reads as a product name,
+                                         # not as a description line starting a block
+    elif _line_has_price(seg[0]) or _is_was_or_discount(seg[0]):
+        score -= 8
+    elif first and (TITLE_JUNK_RE.match(_line_core(seg[0]))
+                    or SKIP_LINE_RE.match(_line_core(seg[0]))):
+        score -= 3                       # a marketing header above product one
+    else:
+        score -= 4
+    score += 4 if read_title(seg) else -6
+    # a name+price line buried inside the segment is another product starting
+    for ln in seg[1:]:
+        if _is_name_like(ln) and _line_has_price(ln):
+            score -= 12
+    if _line_has_price(seg[-1]) or _is_was_or_discount(seg[-1]):
+        score += 2
+    elif prices == 1 and _is_name_like(seg[-1]) and len(seg) > 1:
+        score -= 4                       # trailing name: likely the next product
+    score -= 0.3 * max(0, len(seg) - 4)
+    if expected:
+        score -= abs(len(seg) - expected)   # split blocks are usually alike in size
+    return score
+
+
 def split_segments(lines, deals):
     """One slice of the post's lines per split product, so each product keeps its
-    own name, price and notes. Products are separated by their own link line when
-    the links are in the text, else by their price lines; when neither lines up,
-    every product falls back to the whole post."""
-    lines = list(lines or [])
+    own name, price and notes and nothing leaks into a neighbour's caption.
+
+    The post is partitioned into exactly len(deals) contiguous blocks on
+    product-name/price boundaries (best-scoring partition): link-only lines —
+    interleaved or clustered at the end — carry no product text and are dropped;
+    كان/بدلاً lines belong to their product and never count as a price line; a
+    product with no stated price (e.g. "مكرونة بصوص المشروم 158", where 158 is
+    grams) still gets its own block. The whole post is only repeated for every
+    product when no confident partition exists."""
+    lines = [ln for ln in (lines or []) if not _is_link_only(ln)]
     if len(deals) <= 1:
-        return [lines]
-    idx = []
-    for d in deals:
-        hit = next((i for i, ln in enumerate(lines)
-                    if d.get("url") and d["url"] in ln), None)
-        idx.append(hit)
-    if all(i is not None for i in idx) and idx == sorted(idx):
-        out, start = [], 0
-        for i in idx:
-            out.append(lines[start:i + 1])
-            start = i + 1
-        return out
-    price_idx = [i for i, ln in enumerate(lines)
-                 if read_price(ln)[0] is not None
-                 and (re.search(CUR, _norm(ln)) or re.search(r"(?:بـ|ب)\s*\d", _norm(ln)))]
-    if len(price_idx) == len(deals):
-        out, start = [], 0
-        for i in price_idx:
-            out.append(lines[start:i + 1])
-            start = i + 1
-            while start < len(lines) and URL_RE.search(lines[start]):
-                start += 1
-        return out
-    return [lines for _ in deals]
+        return [list(lines or [])]
+    n = len(deals)
+    if len(lines) < n:
+        return [list(lines) for _ in deals]
+    # best partition of lines into n non-empty contiguous segments (DP)
+    neg = float("-inf")
+    dp = [[neg] * (len(lines) + 1) for _ in range(n + 1)]
+    cut_at = [[None] * (len(lines) + 1) for _ in range(n + 1)]
+    dp[0][0] = 0
+    seg_score = {}
+    for k in range(1, n + 1):
+        for end in range(k, len(lines) + 1):
+            for start in range(k - 1, end):
+                if dp[k - 1][start] == neg:
+                    continue
+                key = (start, end, k == 1)
+                if key not in seg_score:
+                    seg_score[key] = _segment_score(lines[start:end], first=(k == 1),
+                                                    expected=len(lines) / n)
+                val = dp[k - 1][start] + seg_score[key]
+                if val > dp[k][end]:
+                    dp[k][end], cut_at[k][end] = val, start
+    if dp[n][len(lines)] == neg:
+        return [list(lines) for _ in deals]
+    segs, end = [], len(lines)
+    for k in range(n, 0, -1):
+        start = cut_at[k][end]
+        segs.append(lines[start:end])
+        end = start
+    segs.reverse()
+    # confident? every block reads as one product: a title, at most one current
+    # price, and either enough price lines or a clean name line per product
+    price_lines = sum(1 for ln in lines if _line_has_price(ln))
+    name_lines = sum(1 for ln in lines if _is_name_like(ln))
+    confident = (
+        all(read_title(seg) for seg in segs)
+        and all(sum(1 for ln in seg if _line_has_price(ln)) <= 1 for seg in segs)
+        and (price_lines >= n - 1 or name_lines == n
+             or all(sum(1 for ln in seg if _is_name_like(ln)) == 1 for seg in segs)))
+    if not confident:
+        return [list(lines) for _ in deals]
+    out = []
+    for seg in segs:
+        seg = list(seg)
+        # drop a marketing header sitting above the first real name in a block
+        while len(seg) > 1 and not _is_name_like(seg[0]) \
+                and not _COUPON_CODE_RE.search(seg[0]) \
+                and any(_is_name_like(ln) for ln in seg[1:]):
+            seg.pop(0)
+        out.append(seg)
+    return out
 
 
 def fallback_title(lines, grouped=False):
@@ -705,11 +975,12 @@ def caption_for(sc, s, title, price, list_price, specs=None, ref_text=None, cond
         head, price_lines = _pick(HEADS_PLAIN, title), []
     elif list_price:
         discount = (1 - price / list_price) * 100
+        shown_discount = min(99, math.floor(discount))   # never round a saving up
         head = sc.headline(discount, s) if discount >= 10 else _pick(HEADS_SMALL, title)
         price_lines = [
             f"❌ كان: <s>{sc._money(list_price)} جنيه</s>",
             f"✅ بقى: <b>{sc._money(price)} جنيه</b>",
-            f"📉 خصم <b>{discount:.0f}%</b>",
+            f"📉 خصم <b>{shown_discount}%</b>",
         ]
     else:
         line = f"✅ السعر: <b>{sc._money(price)} جنيه</b>"
@@ -767,28 +1038,147 @@ def facebook_mirror(sc, s, ctx, asin, title, price, list_price, link, caption, c
         print(f"[direct] facebook mirror failed (Telegram unaffected): {str(e)[:120]}")
 
 
-def _fetch(ch):
-    r = requests.get(f"https://t.me/s/{ch}", headers=leads.UA, timeout=20)
-    if r.status_code != 200:
-        print(f"[direct] {ch}: HTTP {r.status_code}")
-        return []
-    return parse_posts(r.text)
+def _post_hash(post):
+    """Hash of a source post's text and links: an edit that changes the price,
+    title or link changes the hash and the post is reprocessed (within the age
+    limit, dedup still guarding); a photo-only change does not."""
+    raw = (post.get("text") or "") + "\n" + "\n".join(post.get("urls") or [])
+    return hashlib.sha1(raw.encode("utf-8", "replace")).hexdigest()[:16]
+
+
+def _stored_hash(book, pid):
+    rec = (book.get("hashes") or {}).get(pid)
+    if isinstance(rec, dict):
+        return rec.get("h")
+    return rec if isinstance(rec, str) else None
+
+
+def _record_done(book, pid, key, seg_hash, price, now):
+    """Remember one deal's known outcome for this exact segment of the post, so
+    a retry after a partial failure redoes only the deals that did not finish,
+    and an edit elsewhere in the post does not redo an unchanged product."""
+    rec = book.setdefault("done", {}).setdefault(pid, {"t": now, "deals": {}})
+    if not isinstance(rec, dict) or "deals" not in rec:
+        rec = book["done"][pid] = {"t": now, "deals": {}}
+    rec["t"] = now
+    rec["deals"][key] = {"seg": seg_hash, "price": price}
+
+
+def _done_seg(book, pid, key):
+    rec = (book.get("done") or {}).get(pid)
+    if isinstance(rec, dict):
+        deal = (rec.get("deals") or {}).get(key)
+        if isinstance(deal, dict):
+            return deal.get("seg")
+    return None
+
+
+def _cleanup_book(book, seen, now):
+    """Forget old leads-book entries so seen state does not grow forever:
+    quiet-held posts after a day, read posts/hashes/done records after 14 days
+    (far beyond the age limit and the repost window), fingerprints after 60."""
+    quiet = book.setdefault("quiet_seen", {})
+    for k in [k for k, t in quiet.items() if now - float(t or 0) > 24 * 3600]:
+        quiet.pop(k, None)
+    cutoff = now - 14 * 86400
+    for pid in [k for k, t in (book.get("posts") or {}).items()
+                if not isinstance(t, (int, float)) or t < cutoff]:
+        book["posts"].pop(pid, None)
+        (book.get("hashes") or {}).pop(pid, None)
+        (book.get("done") or {}).pop(pid, None)
+    for name in ("hashes", "done"):
+        recs = book.setdefault(name, {})
+        for pid in [k for k, v in recs.items()
+                    if isinstance(v, dict) and float(v.get("t") or 0) < cutoff]:
+            recs.pop(pid, None)
+    fps = seen.setdefault("fps", {})
+    for fp in [k for k, t in fps.items()
+               if not isinstance(t, (int, float)) or t < now - 60 * 86400]:
+        fps.pop(fp, None)
+
+
+def _fingerprint(sc, title, price):
+    """Title+price fingerprint (scanner.fingerprint when available): the same
+    product under another ASIN/variant at the same price is one post, not two."""
+    fn = getattr(sc, "fingerprint", None)
+    if fn is not None:
+        try:
+            return fn(title, price)
+        except Exception:
+            pass
+    text = unicodedata.normalize("NFKC", clean_title(title or "")).lower()
+    text = "".join(c for c in text if not unicodedata.combining(c))
+    text = text.translate(str.maketrans({"إ": "ا", "أ": "ا", "آ": "ا", "ة": "ه",
+                                         "ى": "ي", "ؤ": "و", "ئ": "ي", "ـ": ""}))
+    text = _norm(text)
+    words = re.sub(r"[^a-z0-9\u0600-\u06ff]+", " ", text).split()
+    try:
+        exact = f"{float(price):.2f}"
+    except (TypeError, ValueError):
+        exact = ""
+    return f"{' '.join(words[:8])}|{exact}"
+
+
+def _fetch(ch, max_age_minutes=90, max_pages=5, get=None, now=None):
+    """Read a channel's public preview, paging backwards (?before=<id>) while
+    the oldest post on the page is still inside the age limit — a burst of
+    posts must not push still-fresh ones off the first page unseen. Bounded
+    by max_pages; a failed later page keeps what was already read."""
+    get = get or (lambda url: requests.get(url, headers=leads.UA, timeout=20))
+    now = time.time() if now is None else now
+    max_age = float(max_age_minutes) * 60
+    pages = max(1, min(int(max_pages or 1), 10))
+    posts, seen_pids, before = [], set(), None
+    for _ in range(pages):
+        url = f"https://t.me/s/{ch}" + (f"?before={before}" if before else "")
+        r = get(url)
+        if r.status_code != 200:
+            print(f"[direct] {ch}: HTTP {r.status_code}")
+            break
+        page = parse_posts(r.text)
+        fresh = [p for p in page if p["pid"] not in seen_pids]
+        for p in fresh:
+            seen_pids.add(p["pid"])
+        posts.extend(fresh)
+        if not page:
+            break
+        oldest = min(page, key=lambda p: p["time"] or float("inf"))
+        if not oldest["time"] or now - oldest["time"] > max_age:
+            break                        # already past the age limit: stop paging
+        try:
+            next_before = int(str(oldest["pid"]).rsplit("/", 1)[-1])
+        except ValueError:
+            break
+        if before is not None and next_before >= before:
+            break                        # not moving backwards: do not loop
+        before = next_before
+    return sorted(posts, key=lambda p: p["time"])
 
 
 def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
     """Read the lead channels once and publish what is new. Never raises a post's
-    failure into the run: one bad post is logged and skipped."""
+    failure into the run: one bad post is logged and skipped.
+
+    A source post is marked read (with its text hash) only when every deal in
+    it has a known outcome — published, or terminally skipped. A deferred or
+    failed deal leaves the post unread for the next run, with the finished
+    deals recorded in book["done"] so a partial failure retries only the
+    remainder. An edited post whose hash changed is reprocessed within the
+    age limit; ASIN/fingerprint dedup still guards against a repost."""
     fetch = fetch or _fetch
     tz = ctx["tz"]
     book = seen.setdefault("leads", {"posts": {}, "asins": {}})
     book.setdefault("posts", {})
+    book.setdefault("hashes", {})
+    book.setdefault("done", {})
+    seen.setdefault("asins", {})
+    seen.setdefault("fps", {})
     quiet_held = book.setdefault("quiet_seen", {})    # posts first seen during quiet hours
-    for stale in [k for k, t in quiet_held.items() if time.time() - t > 24 * 3600]:
-        quiet_held.pop(stale, None)                   # a day is long enough to wait
+    now = time.time()
+    _cleanup_book(book, seen, now)
     chans = list(dict.fromkeys(c for c in map(sc._norm_chan, s.get("lead_channels", [])) if c))
     max_age = float(s.get("direct_max_age_minutes", 90)) * 60
     per_run = int(s.get("direct_max_per_run", s.get("telegram_per_run", 10)))
-    now = time.time()
     if "channel_asins" not in ctx:
         ctx["channel_asins"] = sc.channel_recent_asins(
             s.get("channel_preview") or s.get("channel_handle") or "Offerhunter2026",
@@ -797,134 +1187,196 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep):
     print(f"[direct] channels={chans} max_age={max_age / 60:.0f}min per_run={per_run}")
     for ch in chans:
         try:
-            posts = fetch(ch)
+            if fetch is _fetch:
+                posts = fetch(ch, max_age_minutes=max_age / 60,
+                              max_pages=s.get("direct_fetch_max_pages", 5))
+            else:
+                posts = fetch(ch)
         except Exception as e:
             print(f"[direct] {ch}: {e}")
             continue
-        new = [p for p in posts if p["pid"] not in book["posts"]]
-        print(f"[direct] {ch}: {len(posts)} posts read, {len(new)} new")
+        candidates, edited = [], set()
+        for p in posts:
+            pid, phash = p["pid"], _post_hash(p)
+            stored = _stored_hash(book, pid)
+            if pid not in book["posts"]:
+                candidates.append(p)                 # new, or a retry not yet done
+            elif stored is None:
+                book["hashes"][pid] = {"h": phash, "t": now}   # legacy: adopt, don't redo
+            elif stored != phash:
+                candidates.append(p)                 # edited since it was read
+                edited.add(pid)
+                sc.bump(ctx, "direct_edited_reprocess")
+        print(f"[direct] {ch}: {len(posts)} posts read, {len(candidates)} new/edited")
         sc.bump(ctx, f"lead_read.{ch}", len(posts))
-        sc.bump(ctx, f"lead_new.{ch}", len(new))
-        for p in sorted(new, key=lambda x: x["time"]):
-            pid = p["pid"]
-            book["posts"][pid] = now          # read once, whatever happens next
+        sc.bump(ctx, f"lead_new.{ch}", len(candidates))
+        for p in sorted(candidates, key=lambda x: x["time"]):
+            pid, phash = p["pid"], _post_hash(p)
+
+            def mark_read():
+                book["posts"][pid] = now
+                book["hashes"][pid] = {"h": phash, "t": now}
+                quiet_held.pop(pid, None)
+
             if p["time"] and now - p["time"] > max_age and pid not in quiet_held:
                 sc.bump(ctx, "direct_skip_old")
+                mark_read()
                 continue
             if pid in quiet_held and now - quiet_held[pid] > 12 * 3600:
-                quiet_held.pop(pid, None)             # too old to be worth posting now
                 sc.bump(ctx, "direct_skip_old")
+                mark_read()
                 continue
-            deals, reasons = classify_posts(p["urls"], s, resolver)
-            if not deals:
-                sc.bump(ctx, "direct_skip_no_product")
-                print(f"[direct] {pid}: no product link ({', '.join(sorted(reasons)) or 'none'})")
-                continue
-            if len(deals) > 1:
-                sc.bump(ctx, "direct_split", len(deals))
-            segments = split_segments(p["lines"], deals)
-            for deal, seg_lines in zip(deals, segments):
-              grouped = deal["kind"] == "grouped"
-              asin = deal["key"]                  # dedup key: ASIN, or grp:<hash>
-              seg_text = "\n".join(seg_lines)
-              title = read_title(seg_lines) or fallback_title(seg_lines, grouped)
-              if not title:
-                sc.bump(ctx, "direct_skip_no_title")
-                print(f"[direct] {pid}: {asin} has no readable name -> skipped")
-                continue
-              price, list_price, condition = read_price(seg_text)
-              if grouped:
-                  # no single price speaks for a collection; per-item prices stay in the
-                  # description lines, and the card carries no invented price
-                  price = list_price = condition = None
-              # a conditional price (coupon / card / quantity) is shown WITH its condition
-              # in the caption, in the source's own words (owner, Dec 21 2026)
-              if failures >= 3:
-                  book["posts"].pop(pid, None)   # not tried: it is read again next run
-                  break
-              if published >= per_run:
-                  book["posts"].pop(pid, None)
-                  sc.bump(ctx, "direct_deferred_run_cap")
-                  break
-              now_l = datetime.now(tz)
-              if (weekly.in_quiet_hours(now_l, s.get("quiet_hours"))
-                      or ctx["base_tg"] + ctx["tg_added"] >= s["max_alerts_per_day"]):
-                  if weekly.in_quiet_hours(now_l, s.get("quiet_hours")):
-                      quiet_held.setdefault(pid, now)
-                      sc.bump(ctx, "direct_held_for_morning")
-                  book["posts"].pop(pid, None)
-                  sc.bump(ctx, "direct_deferred_quiet_or_cap")
-                  break
-              prev = (seen.get("asins") or {}).get(asin)
-              ref_price = price if price is not None else (prev or {}).get("price")
-              held = bool(prev) and sc.repost_blocked(prev.get("price"), prev.get("t"),
-                                                      ref_price or 0, s)
-              on_channel = (not grouped and asin in (ctx.get("channel_asins") or {})
-                            and (not prev or held))
-              dup_key = (_norm(title).strip(), price)
-              if price is not None and dup_key in posted_keys:
-                  sc.bump(ctx, "direct_skip_duplicate_caption")
-                  print(f"[direct] {pid}: same title+price already posted this run")
-                  continue
-              if asin in posted_run or held or on_channel:
-                  sc.bump(ctx, "skip_on_channel")
-                  print(f"[direct] {asin}: already on the channel inside the repost window")
-                  continue
-              link = deal["link"] or sc.product_link(asin, s)
-              caption = caption_for(sc, s, title, price, list_price,
-                                    read_specs(seg_lines, title, price, list_price, condition)
-                                    if s.get("direct_specs", True) else None,
-                                    read_reference(seg_text) if not grouped else None,
-                                    condition, grouped)
-              card = None
-              text_only = pid.split("/")[0].lower() in {
-                  str(c).lstrip("@").lower() for c in (s.get("direct_text_only_channels") or [])}
-              if not sc.DRY_RUN and not text_only:
-                  disc = ((1 - price / list_price) * 100) if price and list_price else 0
-                  img = None
-                  if len(deals) > 1 and not grouped:
-                      # the post photo is a collage of every product; this product's
-                      # own picture comes first, the collage is only a fallback
-                      img = amazon_image(sc, asin, s)
-                      if img is not None:
-                          sc.bump(ctx, "direct_image_ok")
-                  if img is None:
-                      img = source_image(sc, p.get("photo"), s)
-                      if img is not None:
-                          # Approved Dec 22 2026: full picture, centred, zoomed
-                          # out on white in _cover — no pre-crop at all.
-                          sc.bump(ctx, "direct_image_source")
-                      elif not grouped:
-                          img = amazon_image(sc, asin, s)
-                          sc.bump(ctx, "direct_image_ok" if img is not None
-                                  else "direct_image_none")
-                  card = _card(sc, img, disc, price, list_price, s)
-              mode = sc.send_deal(caption, None, card, link, s.get("channel_handle", ""))
-              print(f"[post][telegram] {asin} mode={mode} | {title[:60]} | {pid}")
-              if sc.DRY_RUN:
-                  ctx["posted_new"]["telegram"][asin] = weekly._iso(now_l)
-                  ctx["tg_added"] += 1
-                  posted_run.add(asin); posted_keys.add(dup_key)
-                  published += 1
-                  continue
-              if mode in ("failed", "none"):
-                  failures += 1
-                  book["posts"].pop(pid, None)   # nothing went out: try again next run
-                  continue
-              posted_run.add(asin); posted_keys.add(dup_key)
-              quiet_held.pop(pid, None)
-              seen["asins"][asin] = {"price": price if price is not None else 1.0,
-                                     "t": time.time()}
-              sc.save_seen(seen)                 # remember at once, even if the run dies later
-              sc.bump(ctx, f"lead_published.{pid.split('/')[0]}")
-              sc.bump(ctx, "direct_grouped" if grouped else "direct_single")
-              ctx["posted_new"]["telegram"][asin] = weekly._iso(now_l)
-              ctx["tg_added"] += 1
-              published += 1
-              print(f"[direct] {pid}: published #{sc.LAST_SENT.get('message_id')}")
-              facebook_mirror(sc, s, ctx, asin, title, price, list_price, link, caption, card)
-              lo, hi = s.get("direct_delay_between_posts") or s.get("delay_between_posts", [15, 15])
-              sleep(random.uniform(lo, hi))
+            try:
+                deals, reasons = classify_posts(p["urls"], s, resolver)
+                if not deals:
+                    sc.bump(ctx, "direct_skip_no_product")
+                    print(f"[direct] {pid}: no product link ({', '.join(sorted(reasons)) or 'none'})")
+                    mark_read()
+                    continue
+                if len(deals) > 1:
+                    sc.bump(ctx, "direct_split", len(deals))
+                segments = split_segments(p["lines"], deals)
+                complete = True
+                for deal, seg_lines in zip(deals, segments):
+                    grouped = deal["kind"] == "grouped"
+                    asin = deal["key"]          # dedup key: ASIN, or grp:<hash>
+                    seg_text = "\n".join(seg_lines)
+                    seg_hash = hashlib.sha1(
+                        (asin + "\n" + seg_text + "\n" + str(deal.get("url") or ""))
+                        .encode("utf-8", "replace")).hexdigest()[:16]
+                    if _done_seg(book, pid, asin) == seg_hash:
+                        continue                # this exact deal already has an outcome
+                    title = read_title(seg_lines) or fallback_title(seg_lines, grouped)
+                    price, list_price, condition = read_price(seg_text)
+                    if grouped:
+                        # no single price speaks for a collection; per-item prices stay
+                        # in the description lines, the card carries no invented price
+                        price = list_price = condition = None
+                    if not title:
+                        sc.bump(ctx, "direct_skip_no_title")
+                        print(f"[direct] {pid}: {asin} has no readable name -> skipped")
+                        _record_done(book, pid, asin, seg_hash, price, now)
+                        continue
+                    # a conditional price (coupon / card / quantity / installment /
+                    # starting-from) is shown WITH its condition in the caption
+                    if failures >= 3:
+                        complete = False        # not tried: read again next run
+                        break
+                    if published >= per_run:
+                        complete = False
+                        sc.bump(ctx, "direct_deferred_run_cap")
+                        break
+                    now_l = datetime.now(tz)
+                    if (weekly.in_quiet_hours(now_l, s.get("quiet_hours"))
+                            or ctx["base_tg"] + ctx["tg_added"] >= s["max_alerts_per_day"]):
+                        if weekly.in_quiet_hours(now_l, s.get("quiet_hours")):
+                            quiet_held.setdefault(pid, now)
+                            sc.bump(ctx, "direct_held_for_morning")
+                        complete = False
+                        sc.bump(ctx, "direct_deferred_quiet_or_cap")
+                        break
+                    prev = (seen.get("asins") or {}).get(asin)
+                    ref_price = price if price is not None else (prev or {}).get("price")
+                    held = bool(prev) and sc.repost_blocked(prev.get("price"), prev.get("t"),
+                                                            ref_price or 0, s)
+                    on_channel = (not grouped and asin in (ctx.get("channel_asins") or {})
+                                  and (not prev or held))
+                    dup_key = (_norm(title).strip(), price)
+                    if price is not None and dup_key in posted_keys:
+                        sc.bump(ctx, "direct_skip_duplicate_caption")
+                        print(f"[direct] {pid}: same title+price already posted this run")
+                        _record_done(book, pid, asin, seg_hash, price, now)
+                        continue
+                    fp = _fingerprint(sc, title, price) if price is not None and not grouped else None
+                    fp_recent = bool(fp) and float(seen["fps"].get(fp) or 0) > \
+                        now - float(s.get("repost_after_days", 1)) * 86400
+                    if asin in posted_run or held or on_channel:
+                        sc.bump(ctx, "skip_on_channel")
+                        print(f"[direct] {asin}: already on the channel inside the repost window")
+                        _record_done(book, pid, asin, seg_hash, price, now)
+                        continue
+                    if fp_recent:
+                        sc.bump(ctx, "direct_skip_fingerprint")
+                        print(f"[direct] {asin}: same title+price already posted (fingerprint)")
+                        _record_done(book, pid, asin, seg_hash, price, now)
+                        continue
+                    link = deal["link"] or _product_link(sc, asin, s, deal.get("url"))
+                    caption = caption_for(sc, s, title, price, list_price,
+                                          read_specs(seg_lines, title, price, list_price, condition)
+                                          if s.get("direct_specs", True) else None,
+                                          read_reference(seg_text) if not grouped else None,
+                                          condition, grouped)
+                    card = None
+                    text_only = pid.split("/")[0].lower() in {
+                        str(c).lstrip("@").lower()
+                        for c in (s.get("direct_text_only_channels") or [])}
+                    if not sc.DRY_RUN and not text_only:
+                        disc = min(99, math.floor((1 - price / list_price) * 100)) \
+                            if price and list_price else 0
+                        img = None
+                        if len(deals) > 1 and not grouped:
+                            # split product: only its own Amazon picture. The source
+                            # photo is a collage of every product (with the source
+                            # logo) — never use it; no Amazon picture means the
+                            # logo placeholder card (img=None)
+                            img = amazon_image(sc, asin, s)
+                            sc.bump(ctx, "direct_image_ok" if img is not None
+                                    else "direct_image_none")
+                        else:
+                            img = source_image(sc, p.get("photo"), s)
+                            if img is not None:
+                                # Approved Dec 22 2026: full picture, centred, zoomed
+                                # out on white in _cover — no pre-crop at all.
+                                sc.bump(ctx, "direct_image_source")
+                            elif not grouped:
+                                img = amazon_image(sc, asin, s)
+                                sc.bump(ctx, "direct_image_ok" if img is not None
+                                        else "direct_image_none")
+                        card = _card(sc, img, disc, price, list_price, s)
+                    try:
+                        mode = sc.send_deal(caption, None, card, link,
+                                            s.get("channel_handle", ""))
+                    except Exception as e:
+                        failures += 1
+                        complete = False
+                        print(f"[direct] {pid}: {asin} send raised {str(e)[:90]} -> retry")
+                        continue
+                    print(f"[post][telegram] {asin} mode={mode} | {title[:60]} | {pid}")
+                    if sc.DRY_RUN:
+                        ctx["posted_new"]["telegram"][asin] = weekly._iso(now_l)
+                        ctx["tg_added"] += 1
+                        posted_run.add(asin); posted_keys.add(dup_key)
+                        _record_done(book, pid, asin, seg_hash, price, now)
+                        published += 1
+                        continue
+                    if mode in ("failed", "none"):
+                        failures += 1
+                        complete = False        # nothing went out: try again next run
+                        continue
+                    posted_run.add(asin); posted_keys.add(dup_key)
+                    _record_done(book, pid, asin, seg_hash, price, now)
+                    if fp:
+                        seen["fps"][fp] = time.time()
+                    seen["asins"][asin] = {"price": price if price is not None else 1.0,
+                                           "t": time.time()}
+                    sc.save_seen(seen)          # remember at once, even if the run dies later
+                    sc.bump(ctx, f"lead_published.{pid.split('/')[0]}")
+                    sc.bump(ctx, "direct_grouped" if grouped else "direct_single")
+                    ctx["posted_new"]["telegram"][asin] = weekly._iso(now_l)
+                    ctx["tg_added"] += 1
+                    published += 1
+                    print(f"[direct] {pid}: published #{sc.LAST_SENT.get('message_id')}")
+                    facebook_mirror(sc, s, ctx, asin, title, price, list_price, link, caption, card)
+                    lo, hi = s.get("direct_delay_between_posts") or s.get("delay_between_posts", [15, 15])
+                    sleep(random.uniform(lo, hi))
+                if complete:
+                    mark_read()
+                else:
+                    book["posts"].pop(pid, None)   # retry the remainder next run
+            except Exception as e:
+                failures += 1
+                book["posts"].pop(pid, None)
+                print(f"[direct] {pid}: {str(e)[:120]} -> left unread for next run")
 
     print(f"[direct] published {published} posts this run")
     return published

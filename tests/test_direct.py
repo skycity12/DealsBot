@@ -129,7 +129,7 @@ def test_run_posts_one_product_with_our_tag_and_never_opens_amazon():
     post = sent[0]
     assert post["link"] == "https://www.amazon.eg/dp/B012345678?tag=mytag-21"
     assert "otherchannel" not in post["caption"] + post["link"]
-    assert "1,250" in post["caption"] and "2,000" in post["caption"] and "38%" in post["caption"]
+    assert "1,250" in post["caption"] and "2,000" in post["caption"] and "37%" in post["caption"]  # 37.5 floored, never rounded up
     assert "البائع" not in post["caption"] and "الشحن" not in post["caption"]   # nothing claimed unchecked
     assert post["image"] is None and post["card"] == b"card"
     assert seen["asins"]["B012345678"]["price"] == 1250.0
@@ -559,3 +559,333 @@ def test_split_segments_price_lines_without_currency():
     deals = [{"url": ""}, {"url": ""}, {"url": ""}]
     segs = direct.split_segments(lines, deals)
     assert segs == [[lines[0]], [lines[1]], [lines[2]]], segs
+
+
+# ---- audit batches 1-2 (Dec 22 2026) ----
+
+def _post_html(pid, body, photo=None, when=None):
+    when = when or datetime.now(timezone.utc).isoformat()
+    img = (f'<a class="tgme_widget_message_photo_wrap" '
+           f'style="background-image:url(\'{photo}\')"></a>') if photo else ""
+    return (f'<div class="tgme_widget_message" data-post="{pid}">{img}'
+            f'<div class="tgme_widget_message_text">{body}</div>'
+            f'<a class="tgme_widget_message_date"><time datetime="{when}"></time></a></div>')
+
+
+def test_was_price_is_never_the_current_price():
+    assert direct.read_price("كان بـ1000 وبقى بـ700") == (700.0, 1000.0, None)
+    assert direct.read_price("كان 1000 جنيه، بقى 700 جنيه") == (700.0, 1000.0, None)
+    assert direct.read_price("السعر قبل الخصم 1000 وبعد الخصم 700") == (700.0, 1000.0, None)
+    assert direct.read_price("قبل الخصم: 1000 جنيه، دلوقتي 700 جنيه") == (700.0, 1000.0, None)
+    assert direct.read_price("بدلاً من 2000 بسعر 1250") == (1250.0, 2000.0, None)
+    assert direct.read_price("كان 209 جنيه") == (None, 209.0, None)   # was-only line
+    assert direct.read_price("بقى 73 جنيه") == (73.0, None, None)
+
+
+def test_installment_and_starting_from_are_conditions():
+    price, _, cond = direct.read_price("منتج بـ500 جنيه شهرياً")
+    assert price == 500.0 and cond and "شهري" in cond
+    price, _, cond = direct.read_price("تقسيط بـ500 جنيه")
+    assert price == 500.0 and cond and "تقسيط" in cond
+    price, _, cond = direct.read_price("القسط الشهري 500 جنيه")
+    assert price == 500.0 and cond and "شهري" in cond
+    price, _, cond = direct.read_price("بـ500 على 12 شهر")
+    assert price == 500.0 and cond and "12" in cond
+    price, _, cond = direct.read_price("يبدأ من 500 جنيه")
+    assert price == 500.0 and cond == "يبدأ من"
+    price, _, cond = direct.read_price("السعر يبدأ من 500 جنيه")
+    assert price == 500.0 and cond == "يبدأ من"
+    cap = direct.caption_for(make_sc([]), SETTINGS, "منتج تجريبي للتقسيط", 500.0, None,
+                             None, None, "تقسيط شهري")
+    assert "تقسيط شهري" in cap
+
+
+def test_decimal_comma_is_not_thousands():
+    assert direct.read_prices("منتج 12,50 جنيه") == (12.5, None)
+    assert direct.read_prices("بسعر 12,5 جنيه") == (12.5, None)
+    assert direct.read_prices("جهاز 1,250ج") == (1250.0, None)
+    assert direct.read_prices("بسعر 1,250,000 جنيه") == (1250000.0, None)
+    assert direct._num("1,250.50") == 1250.5
+    assert direct._num("1.250,50") == 1250.5
+
+
+def test_specs_drop_discount_and_saving_lines_but_keep_coupon_codes():
+    title = "ولاعة قوس كهربائية قابلة للشحن"
+    lines = [title, "خصم 65% لفترة محدودة", "وفّرت 136 جنيه", "وفر 50 جنيه",
+             "تخفيض 20% النهاردة", "استخدم كود خصم SAVE10 عند الشراء",
+             "خصم إضافي 10% بكود SAVE10", "تعمل بمنفذ USB-C سريع"]
+    specs = direct.read_specs(lines, title, 73.0, 209.0)
+    assert not any("65%" in x or "136" in x or "وفر 50" in x or "تخفيض 20" in x
+                   for x in specs), specs
+    assert any("SAVE10" in x for x in specs), specs
+    assert any("USB" in x for x in specs), specs
+    # a spend-threshold promo on a grouped post (no single price) is information
+    assert direct.read_specs(["خصم 100ج لما تشتري ب 500ج"], "تشكيلة", None) == \
+        ["خصم 100ج لما تشتري ب 500ج"]
+
+
+def test_caption_discount_is_floored_and_capped_at_99():
+    sc = make_sc([])
+    assert "خصم <b>66%</b>" in direct.caption_for(sc, SETTINGS, "منتج أ", 100.0, 300.0)
+    assert "خصم <b>37%</b>" in direct.caption_for(sc, SETTINGS, "منتج ب", 1250.0, 2000.0)
+    cap = direct.caption_for(sc, SETTINGS, "منتج ج", 1.0, 10000.0)
+    assert "خصم <b>99%</b>" in cap and "100%" not in cap
+
+
+def test_grouped_link_allowlist_and_generic_search_rejected():
+    src = ("https://www.amazon.eg/s?k=سكمي&rh=p_6%3AA1ZVRGNO5AYLOV&i=electronics"
+           "&s=price-asc-rank&unknown=tracking&pf_rd_r=abc&dib=xyz&th=1&psc=1"
+           "&tag=hot_offer-21&ascsubtag=srctok&social_share=1&qid=123&crid=zz")
+    deal, _ = direct.classify_post([src], SETTINGS)
+    assert deal["kind"] == "grouped"
+    for kept in ("k=", "rh=p_6", "i=electronics", "s=price-asc-rank", "tag=mytag-21"):
+        assert kept in deal["link"], deal["link"]
+    for dropped in ("unknown", "pf_rd_r", "dib", "th=", "psc=", "hot_offer",
+                    "ascsubtag", "social_share", "qid", "crid"):
+        assert dropped not in deal["link"], deal["link"]
+    # a plain keyword search is not a collection
+    for generic in ("https://www.amazon.eg/s?k=شاشة+سامسونج",
+                    "https://www.amazon.eg/s?k=شاشة&s=price-asc-rank",
+                    "https://www.amazon.eg/s?k=Mego_Reviews"):
+        deals, reasons = direct.classify_posts([generic], SETTINGS)
+        assert deals == [] and "generic_search" in reasons, generic
+        assert not direct.is_grouped_url(generic)
+    # filtered / ASIN-list searches are collections
+    assert direct.is_grouped_url("https://www.amazon.eg/s?k=B0AAAAAAAA%7CB0BBBBBBBB")
+    assert direct.is_grouped_url("https://www.amazon.eg/s?rh=p_89%3ABrand")
+    assert direct.is_grouped_url("https://www.amazon.eg/stores/page/ABC")
+
+
+def test_product_link_variant_params_pass_through_with_fallback():
+    src = "https://www.amazon.eg/dp/B012345678?th=1&psc=1&tag=otherchannel-21"
+    deal, _ = direct.classify_post([src], SETTINGS,
+                                  resolver=lambda u: (direct.leads.asin_from(u), None))
+    assert deal["url"] == src                       # final URL kept for th/psc
+    seen_url = {}
+
+    def new_link(asin, s, url=None):
+        seen_url["url"] = url
+        return f"https://www.amazon.eg/dp/{asin}?th=1&psc=1&tag=mytag-21"
+    sc = SimpleNamespace(product_link=new_link)
+    assert "th=1" in direct._product_link(sc, "B012345678", SETTINGS, deal["url"])
+    assert seen_url["url"] == src
+    old = SimpleNamespace(product_link=lambda asin, s: f"https://www.amazon.eg/dp/{asin}")
+    assert direct._product_link(old, "B012345678", SETTINGS, src) == \
+        "https://www.amazon.eg/dp/B012345678"       # TypeError fallback, no crash
+
+
+def test_scheme_less_and_extra_amazon_short_hosts():
+    leads = direct.leads
+    assert leads.url_kind("www.amazon.eg/dp/B012345678") == "amazon"
+    assert leads.url_kind("amzn.to/abc") == "short"
+    assert leads.url_kind("www.amzn.to/abc") == "short"
+    assert leads.url_kind("amzn.asia/abc") == "short"
+    assert leads.url_kind("www.amzn.asia/abc") == "short"
+    assert leads.url_kind("link.amazon/abc") == "short"
+    assert leads.normalize_url("www.amazon.eg/dp/B012345678") == \
+        "https://www.amazon.eg/dp/B012345678"
+    assert leads.asin_from("www.amazon.eg/dp/B012345678?th=1") == "B012345678"
+    html = _post_html("Chan/40", "شاشة سامسونج 55 بوصة بسعر 1250 جنيه "
+                                 "www.amazon.eg/dp/B012345678 و amzn.asia/xyz")
+    posts = direct.parse_posts(html)
+    assert "https://www.amazon.eg/dp/B012345678" in posts[0]["urls"]
+    assert "https://amzn.asia/xyz" in posts[0]["urls"]
+    deal, _ = direct.classify_post(["www.amazon.eg/dp/B012345678?th=1"], SETTINGS,
+                                   resolver=lambda u: (leads.asin_from(u), None))
+    assert deal["kind"] == "single" and deal["url"].startswith("https://www.amazon.eg/")
+    def redirect(url):
+        return SimpleNamespace(status_code=302,
+                               headers={"Location": "https://www.amazon.eg/dp/B012345678"})
+    assert leads.resolve_product("www.amzn.to/abc", get=redirect) == ("B012345678", None)
+
+
+def test_split_biscuit_post_exact_no_leak_no_repeat():
+    lines = ["بسكويت سادة لوكس 12 قطعة ب47", "قهوة نسكافيه ميكس 24 كيس ب119",
+             "مكرونة بصوص المشروم 158"]          # 158 is grams, not a price
+    segs = direct.split_segments(lines + ["لينك", "لينك", "لينك"], [{}] * 3)
+    assert segs == [[lines[0]], [lines[1]], [lines[2]]], segs
+    body = ("<br>".join(lines) + "<br>"
+            '<a href="https://www.amazon.eg/dp/B0AAAAAAAA">لينك</a><br>'
+            '<a href="https://www.amazon.eg/dp/B0BBBBBBBB">لينك</a><br>'
+            '<a href="https://www.amazon.eg/dp/B0CCCCCCCC">لينك</a><br>'
+            '<a href="https://www.amazon.eg/s?k=B0AAAAAAAA%7CB0BBBBBBBB">تشكيلة عروض</a>')
+    sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
+    n = direct.run(make_sc(sent), SETTINGS, seen, c,
+                   fetch=lambda ch: direct.parse_posts(_post_html("Chan/50", body)),
+                   resolver=lambda u: (direct.leads.asin_from(u), None),
+                   sleep=lambda x: None)
+    assert n == 3                                    # grouped link at the end is dropped
+    assert "بسكويت" in sent[0]["caption"] and "47" in sent[0]["caption"]
+    assert "قهوة" not in sent[0]["caption"] and "مكرونة" not in sent[0]["caption"]
+    assert "قهوة" in sent[1]["caption"] and "119" in sent[1]["caption"]
+    assert "بسكويت" not in sent[1]["caption"] and "مكرونة" not in sent[1]["caption"]
+    assert "مكرونة بصوص المشروم 158" in sent[2]["caption"]
+    assert "جنيه" not in sent[2]["caption"]          # no invented price for the pasta
+    assert "بسكويت" not in sent[2]["caption"] and "قهوة" not in sent[2]["caption"]
+    assert all("تشكيلة عروض مجمعة" not in x["caption"] for x in sent)
+
+
+def test_split_was_lines_and_name_spec_price_blocks():
+    lines = ["مزيل عرق دراكون 50 مل", "كان 340ج", "بقى 199ج",
+             "ديرماكتف أكتي وايت 60 مل", "كان 179ج", "السعر 119ج",
+             "ستيك دوف للرجال 40 مل", "السعر 270ج بدلا من 618ج"]
+    segs = direct.split_segments(lines, [{}] * 3)
+    assert segs == [lines[0:3], lines[3:6], lines[6:8]], segs
+    assert [direct.read_price("\n".join(s))[:2] for s in segs] == \
+        [(199.0, 340.0), (119.0, 179.0), (270.0, 618.0)]
+    lines = ["بسكويت لوكس 12 قطعة", "طعم الشوكولاتة الغني", "ب47 جنيه",
+             "مكرونة بصوص المشروم 158", "صوص كريمي جاهز للتقديم",
+             "قهوة نسكافيه ميكس", "ب119 جنيه"]
+    segs = direct.split_segments(lines, [{}] * 3)
+    assert segs == [lines[0:3], lines[3:5], lines[5:7]], segs
+
+
+def test_fetch_paginates_until_age_limit_and_is_bounded():
+    now = time.time()
+    def page_html(*specs):
+        return "".join(_post_html(
+            f"Chan/{pid}", f'منتج رقم {pid} بسعر 100 جنيه '
+                           f'<a href="https://www.amazon.eg/dp/B0{pid:08d}">لينك</a>',
+            when=datetime.fromtimestamp(now - age * 60, timezone.utc).isoformat())
+            for pid, age in specs)
+    pages = {"https://t.me/s/Chan": page_html((30, 5), (29, 20)),
+             "https://t.me/s/Chan?before=29": page_html((28, 80), (27, 120))}
+    asked = []
+    def get(url):
+        asked.append(url)
+        return SimpleNamespace(status_code=200, text=pages[url])
+    posts = direct._fetch("Chan", max_age_minutes=90, max_pages=5, get=get, now=now)
+    assert asked == ["https://t.me/s/Chan", "https://t.me/s/Chan?before=29"]
+    assert [p["pid"] for p in posts] == ["Chan/27", "Chan/28", "Chan/29", "Chan/30"]
+    # bounded: every page still fresh, but max_pages stops it
+    asked.clear()
+    fresh = {u: page_html((30, 1), (29, 2)) for u in pages}
+    fresh["https://t.me/s/Chan?before=29"] = page_html((28, 3), (27, 4))
+    posts = direct._fetch("Chan", max_age_minutes=90, max_pages=2,
+                          get=lambda u: (asked.append(u),
+                                         SimpleNamespace(status_code=200, text=fresh[u]))[1],
+                          now=now)
+    assert len(asked) == 2 and len(posts) == 4
+    # oldest already past the age limit: one page only
+    asked.clear()
+    old = {"https://t.me/s/Chan": page_html((30, 5), (29, 200))}
+    direct._fetch("Chan", max_age_minutes=90, max_pages=5,
+                  get=lambda u: (asked.append(u),
+                                 SimpleNamespace(status_code=200, text=old[u]))[1],
+                  now=now)
+    assert asked == ["https://t.me/s/Chan"]
+
+
+def test_edited_post_is_reprocessed_within_age_and_dedup_guards():
+    holder = {"html": _post_html(
+        "Chan/60", '<a href="https://www.amazon.eg/dp/B0EDITED01">لينك</a>')}
+    sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
+    sc = make_sc(sent)
+    fetch = lambda ch: direct.parse_posts(holder["html"])
+    resolver = lambda u: (direct.leads.asin_from(u), None)
+    assert direct.run(sc, SETTINGS, seen, c, fetch=fetch, resolver=resolver,
+                      sleep=lambda x: None) == 0    # no readable name yet
+    assert "Chan/60" in seen["leads"]["posts"] and seen["leads"]["hashes"]["Chan/60"]
+    holder["html"] = _post_html(
+        "Chan/60", 'شاشة سامسونج 55 بوصة<br>السعر 1250 جنيه بدلا من 2000 جنيه<br>'
+                   '<a href="https://www.amazon.eg/dp/B0EDITED01">لينك</a>')
+    assert direct.run(sc, SETTINGS, seen, c, fetch=fetch, resolver=resolver,
+                      sleep=lambda x: None) == 1    # the edit is picked up
+    assert "1,250" in sent[0]["caption"]
+    holder["html"] = _post_html(
+        "Chan/60", 'شاشة سامسونج 55 بوصة<br>السعر 1000 جنيه بدلا من 2000 جنيه<br>'
+                   '<a href="https://www.amazon.eg/dp/B0EDITED01">لينك</a>')
+    assert direct.run(sc, SETTINGS, seen, c, fetch=fetch, resolver=resolver,
+                      sleep=lambda x: None) == 0    # dedup: already posted, held
+    assert len(sent) == 1
+    assert direct.run(sc, SETTINGS, seen, c, fetch=fetch, resolver=resolver,
+                      sleep=lambda x: None) == 0    # unchanged: not reprocessed again
+    assert c["stats"]["direct_edited_reprocess"] == 2
+
+
+def test_split_product_never_uses_source_collage_image():
+    from PIL import Image
+    body = ('بسكويت لوكس 12 قطعة ب47<br>قهوة نسكافيه 24 كيس ب119<br>'
+            '<a href="https://www.amazon.eg/dp/B0AAAAAAAA">لينك</a><br>'
+            '<a href="https://www.amazon.eg/dp/B0BBBBBBBB">لينك</a>')
+    sent, c, seen, urls, cards = [], ctx(), {"asins": {}, "fps": {}}, [], []
+    def download(url):
+        urls.append(url)
+        return Image.new("RGB", (600, 600), "red") if "cdn.example" in url else None
+    sc = make_sc(sent, download_image=download,
+                 make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
+    n = direct.run(sc, SETTINGS, seen, c,
+                   fetch=lambda ch: direct.parse_posts(
+                       _post_html("Chan/70", body, photo="https://cdn.example/collage.jpg")),
+                   resolver=lambda u: (direct.leads.asin_from(u), None),
+                   sleep=lambda x: None)
+    assert n == 2 and cards == [None, None]          # logo placeholder, not the collage
+    assert urls and all("amazon-adsystem" in u for u in urls)
+    assert c["stats"]["direct_image_none"] == 2
+
+
+def test_fingerprint_dedup_across_runs_and_old_book_cleanup():
+    assert direct._fingerprint(SimpleNamespace(), "شاشة سامسونج 55 بوصة", 1250.0) == \
+        scanner.fingerprint("شاشة سامسونج 55 بوصة", 1250.0)
+    body = ('شاشة سامسونج 55 بوصة<br>السعر 1250 جنيه<br>'
+            '<a href="https://www.amazon.eg/dp/{asin}">لينك</a>')
+    sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
+    sc = make_sc(sent, fingerprint=scanner.fingerprint)
+    resolver = lambda u: (direct.leads.asin_from(u), None)
+    n = direct.run(sc, SETTINGS, seen, c,
+                   fetch=lambda ch: direct.parse_posts(
+                       _post_html("Chan/80", body.format(asin="B0AAAAAAAA"))),
+                   resolver=resolver, sleep=lambda x: None)
+    assert n == 1 and len(seen["fps"]) == 1          # persisted on publish
+    n = direct.run(sc, SETTINGS, seen, c,
+                   fetch=lambda ch: direct.parse_posts(
+                       _post_html("Chan/81", body.format(asin="B0BBBBBBBB"))),
+                   resolver=resolver, sleep=lambda x: None)
+    assert n == 0 and len(sent) == 1                 # same title+price, other ASIN
+    assert c["stats"]["direct_skip_fingerprint"] == 1
+    # old leads-book entries are cleaned, recent ones kept
+    now = time.time()
+    seen["leads"]["posts"]["Old/1"] = now - 30 * 86400
+    seen["leads"]["hashes"]["Old/1"] = {"h": "x", "t": now - 30 * 86400}
+    seen["leads"]["done"]["Old/1"] = {"t": now - 30 * 86400, "deals": {}}
+    seen["leads"]["quiet_seen"] = {"Old/2": now - 2 * 86400}
+    seen["fps"]["stale|100"] = now - 90 * 86400
+    direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: [], resolver=resolver,
+               sleep=lambda x: None)
+    assert "Old/1" not in seen["leads"]["posts"]
+    assert "Old/1" not in seen["leads"]["hashes"]
+    assert "Old/1" not in seen["leads"]["done"]
+    assert "Old/2" not in seen["leads"]["quiet_seen"]
+    assert "stale|100" not in seen["fps"] and len(seen["fps"]) == 1
+    assert "Chan/80" in seen["leads"]["posts"]
+
+
+def test_partial_failure_retries_only_the_remaining_deal():
+    body = ('بسكويت لوكس 12 قطعة ب47<br>قهوة نسكافيه 24 كيس ب119<br>'
+            'مكرونة الضحى 400 جرام ب19<br>'
+            '<a href="https://www.amazon.eg/dp/B0AAAAAAAA">لينك</a><br>'
+            '<a href="https://www.amazon.eg/dp/B0BBBBBBBB">لينك</a><br>'
+            '<a href="https://www.amazon.eg/dp/B0CCCCCCCC">لينك</a>')
+    sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
+    state = {"fail_middle": True}
+    def send(caption, image, card, link, handle, buttons=None):
+        if state["fail_middle"] and "B0BBBBBBBB" in link:
+            return "failed"
+        sent.append({"caption": caption, "link": link})
+        return "card"
+    sc = make_sc(sent, send_deal=send)
+    fetch = lambda ch: direct.parse_posts(_post_html("Chan/90", body))
+    resolver = lambda u: (direct.leads.asin_from(u), None)
+    n = direct.run(sc, SETTINGS, seen, c, fetch=fetch, resolver=resolver,
+                   sleep=lambda x: None)
+    assert n == 2 and len(sent) == 2
+    assert "Chan/90" not in seen["leads"]["posts"]   # not read: outcome incomplete
+    assert set(seen["leads"]["done"]["Chan/90"]["deals"]) == {"B0AAAAAAAA", "B0CCCCCCCC"}
+    state["fail_middle"] = False
+    n = direct.run(sc, SETTINGS, seen, c, fetch=fetch, resolver=resolver,
+                   sleep=lambda x: None)
+    assert n == 1 and len(sent) == 3                 # only the middle deal retried
+    assert "B0BBBBBBBB" in sent[-1]["link"] and "قهوة" in sent[-1]["caption"]
+    assert "Chan/90" in seen["leads"]["posts"]
+    assert direct.run(sc, SETTINGS, seen, c, fetch=fetch, resolver=resolver,
+                      sleep=lambda x: None) == 0

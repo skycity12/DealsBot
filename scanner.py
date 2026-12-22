@@ -2,6 +2,7 @@
 """Amazon.eg deal scanner: scans listing/search pages and alerts on huge
 discounts or suspiciously low prices (possible pricing errors)."""
 import json
+import math
 import os
 import random
 import re
@@ -25,7 +26,7 @@ SEEN_EXTRA = [Path(x.strip()) for x in (os.environ.get("SEEN_EXTRA") or "").spli
 
 from html import escape as html_escape
 from io import BytesIO
-from urllib.parse import parse_qs, quote, urlparse
+from urllib.parse import parse_qs, quote, urlencode, urlparse
 
 from PIL import Image, ImageDraw, ImageFont
 
@@ -63,11 +64,37 @@ HEADERS = {
 
 
 def parse_price(text):
+    """A price as a float, whichever separator style wrote it.
+
+    A comma is a decimal comma when it is not a thousands separator:
+    "12,50" is 12.50, while "1,234" and "1,234.50" keep their thousands.
+    The mirror image ("1.234,50") works too, as do the Arabic separators.
+    """
     if not text:
         return None
-    cleaned = re.sub(r"[^\d.,]", "", text).replace(",", "")
+    cleaned = (str(text).replace("\u066b", ".").replace("\u066c", ","))
+    cleaned = re.sub(r"[^\d.,]", "", cleaned).strip(".,")
+    if not cleaned:
+        return None
+    if "," in cleaned and "." in cleaned:
+        # the last separator is the decimal one, the other groups thousands
+        if cleaned.rfind(",") > cleaned.rfind("."):
+            cleaned = cleaned.replace(".", "").replace(",", ".")
+        else:
+            cleaned = cleaned.replace(",", "")
+    elif "," in cleaned:
+        if re.fullmatch(r"\d{1,3}(,\d{3})+", cleaned):
+            cleaned = cleaned.replace(",", "")          # 1,234 / 12,500: thousands
+        elif cleaned.count(",") == 1:
+            cleaned = cleaned.replace(",", ".")         # 12,50: decimal comma
+        else:                                           # 1,234,56: last comma is decimal
+            head, _, tail = cleaned.rpartition(",")
+            cleaned = head.replace(",", "") + "." + tail
+    elif cleaned.count(".") > 1:
+        head, _, tail = cleaned.rpartition(".")
+        cleaned = head.replace(".", "") + "." + tail
     try:
-        return float(cleaned) if cleaned else None
+        return float(cleaned)
     except ValueError:
         return None
 
@@ -1288,15 +1315,37 @@ def affiliate_on(s):
     return bool(s.get("affiliate_tag")) and not s.get("growth_mode")
 
 
-def product_link(asin, s):
+# The only source-URL parameters a rebuilt link keeps: th/psc pin the exact
+# variant the source post priced, language/currency keep the buyer's locale.
+# Everything else (the source channel's tag, ref, tracking ids) is stripped.
+_LINK_KEEP_PARAMS = ("th", "psc", "language", "currency")
+
+
+def product_link(asin, s, url=None):
+    """Our amazon.eg link for an ASIN, carrying our tag when affiliate is on.
+
+    url is the source post's link when known: its variant/locale parameters
+    survive (see _LINK_KEEP_PARAMS) so the buyer lands on the priced variant,
+    but its tag and tracking parameters never do.
+    """
+    kept = []
+    if url:
+        try:
+            query = parse_qs(urlparse(str(url)).query)
+        except ValueError:
+            query = {}
+        for name in _LINK_KEEP_PARAMS:
+            values = [v for v in query.get(name) or [] if v]
+            if values:
+                kept.append((name, values[0]))
+    if affiliate_on(s):
+        kept.append(("tag", s.get("affiliate_tag")))
     if "+" in asin:      # bundle: the amazon.eg page that lists exactly these ASINs
         key = "|".join(sorted(asin.split("+")))
         link = f"{DOMAIN}/s?k={key}"
-        tag = s.get("affiliate_tag")
-        return f"{link}&tag={tag}" if affiliate_on(s) else link
+        return f"{link}&{urlencode(kept)}" if kept else link
     link = f"{DOMAIN}/dp/{asin}"
-    tag = s.get("affiliate_tag")   # the tag itself is never changed or removed from config
-    return f"{link}?tag={tag}" if affiliate_on(s) else link
+    return f"{link}?{urlencode(kept)}" if kept else link
 
 
 DEFAULT_TAGS = {
@@ -1388,6 +1437,21 @@ def _money(value):
     return f"{value:,.2f}".rstrip("0").rstrip(".")
 
 
+def discount_label(discount):
+    """The printed discount: floored, never rounded up, and capped at 99%.
+
+    89.9% prints as 89%, and a 99.6% pricing error prints as 99%, not 100%.
+    Only the label is capped; headline() still judges the raw discount.
+    """
+    try:
+        value = float(discount)
+    except (TypeError, ValueError):
+        value = 0.0
+    if not math.isfinite(value):
+        value = 0.0
+    return f"{max(0, min(99, math.floor(value)))}%"
+
+
 def _word_cut(text, room):
     """The longest prefix of text that fits in room characters, ending on a word."""
     if room <= 0:
@@ -1455,23 +1519,23 @@ def build_caption(title, price, list_price, discount, s, tags, seller=None, cate
         variant_lines.extend(coupons)
     elif cheap:                     # lead-channel item under the cheap threshold: no discount needed
         head = "🏷️ <b>سعر لقطة</b>"
-        price_lines = [f"✅ السعر: <b>{price:,.0f} جنيه</b>"]
+        price_lines = [f"✅ السعر: <b>{_money(price)} جنيه</b>"]
     elif list_price is None or discount <= 0:   # no discount to show (promo or mirrored lead)
         # one product is never a bundle, even when a promo is what makes it a deal
         # (owner, Dec 9 2026: no "باقة" wording on a single-product post)
         head = "💰 <b>عرض النهاردة</b>"
-        price_lines = [f"✅ السعر: <b>{price:,.0f} جنيه</b>"]
+        price_lines = [f"✅ السعر: <b>{_money(price)} جنيه</b>"]
     else:
         head = headline(discount, s)
         price_lines = [
-            f"❌ كان: <s>{list_price:,.0f} جنيه</s>",
-            f"✅ بقى: <b>{price:,.0f} جنيه</b>",
-            f"📉 خصم <b>{discount:.0f}%</b>  ·  💸 وفّرت <b>{list_price - price:,.0f} جنيه</b>",
+            f"❌ كان: <s>{_money(list_price)} جنيه</s>",
+            f"✅ بقى: <b>{_money(price)} جنيه</b>",
+            f"📉 خصم <b>{discount_label(discount)}</b>  ·  💸 وفّرت <b>{_money(list_price - price)} جنيه</b>",
         ]
     promo_lines = []
     if promo:
         promo_lines = [f"🎁 العرض: <b>{html_escape(promo['label'], quote=False)}</b>"
-                       f" (يعني خصم حوالي {promo['effective']:.0f}%)"]
+                       f" (يعني خصم حوالي {discount_label(promo['effective'])})"]
     lines = [
         head,
         "",
@@ -1601,7 +1665,7 @@ def _cwidth(d, text, font):
 
 def _draw_price(d, x, y, price, size, fill, max_w=970):
     """Big Western-digit price with a smaller جنيه beside it (visual left)."""
-    num = f"{price:,.0f}"
+    num = _money(price)
     while size > 48 and _cwidth(d, num, _font(size)) + _cwidth(d, "جنيه", _font(size // 2)) + 18 > max_w:
         size -= 6
     f_num, f_cur = _font(size), _font(max(28, size // 2))
@@ -1623,11 +1687,28 @@ def download_image(url):
         try:
             r = requests.get(u, headers=HEADERS, timeout=20)
             if r.ok and r.content:
-                return Image.open(BytesIO(r.content)).convert("RGB")
+                img = Image.open(BytesIO(r.content))
+                img.load()
+                # keep transparency: converting straight to RGB turns the
+                # transparent parts of a PNG black; _on_white() composites
+                # them onto white when the card is drawn
+                if img.mode in ("RGBA", "LA") or (img.mode == "P" and "transparency" in img.info):
+                    return img.convert("RGBA")
+                return img.convert("RGB")
             print(f"[!] image HTTP {r.status_code} for {u}")
         except Exception as e:
             print(f"[!] image download failed: {e}")
     return None
+
+
+def _on_white(img):
+    """The picture as RGB, any transparency composited onto white."""
+    if img.mode in ("RGBA", "LA") or (img.mode == "P" and "transparency" in img.info):
+        rgba = img.convert("RGBA")
+        canvas = Image.new("RGB", rgba.size, "white")
+        canvas.paste(rgba, (0, 0), rgba.split()[3])
+        return canvas
+    return img.convert("RGB")
 
 
 # Brand palette (matches the fisherman logo)
@@ -1679,8 +1760,8 @@ def _make_card_v1(product_img, discount, price, list_price, handle, s, cheap=Fal
     else:
         img = product_img.copy()
         box_w, box_h = panel[2] - panel[0] - 40, panel[3] - panel[1] - 40
-        scale = min(box_w / img.width, box_h / img.height, 3.0)
-        img = img.resize((max(1, round(img.width * scale)), max(1, round(img.height * scale))), Image.LANCZOS)
+        scale = min(box_w / img.width, box_h / img.height, 2.0)
+        img = _on_white(img.resize((max(1, round(img.width * scale)), max(1, round(img.height * scale))), Image.LANCZOS))
         bg.paste(img, ((panel[0] + panel[2] - img.width) // 2, (panel[1] + panel[3] - img.height) // 2))
 
     # badge: discount percentage, or عرض when there is no discount to show
@@ -1692,7 +1773,7 @@ def _make_card_v1(product_img, discount, price, list_price, handle, s, cheap=Fal
             color = RED
         else:
             color = ORANGE
-        txt = f"خصم {discount:.0f}%"
+        txt = f"خصم {discount_label(discount)}"
     else:
         color = GREEN if cheap else ORANGE
         txt = "عرض"
@@ -1709,14 +1790,14 @@ def _make_card_v1(product_img, discount, price, list_price, handle, s, cheap=Fal
         _ctext(d, (60, 718), "لينك واحد.. عروض كتير", _font(36), SOFT)
         _ctext(d, (60, 758), "تشكيلة عروض", _font(104), SUN)
     if has_discount:
-        old = f"{list_price:,.0f} جنيه"
+        old = f"{_money(list_price)} جنيه"
         f_old = _font(50)
         _ctext(d, (60, 890), old, f_old, SOFT)
         b = d.textbbox((60, 890), _ar_visual(old), font=f_old, anchor="la")
         ym = (b[1] + b[3]) // 2
         d.line([(b[0] - 6, ym), (b[2] + 6, ym)], fill=RED, width=6)
 
-        save = f"وفّر {list_price - price:,.0f} جنيه"
+        save = f"وفّر {_money(list_price - price)} جنيه"
         f = _font(42)
         sb = d.textbbox((0, 0), _ar_visual(save), font=f, anchor="la")
         w, h = sb[2] - sb[0], sb[3] - sb[1]
@@ -1742,9 +1823,11 @@ def _cover(img, box_w, box_h):
     The product usually sits on the right of the source picture and the old
     fill-and-centre-crop cut it. Now nothing is cropped: the picture is scaled
     to fit entirely and centred on white, even if that leaves white space."""
-    scale = min(box_w / img.width, box_h / img.height)
-    img = img.resize((max(1, round(img.width * scale)),
-                      max(1, round(img.height * scale))), Image.LANCZOS)
+    # upscale at most 2x: a tiny source picture stays small and centred
+    # rather than turning to mush stretched across the whole card
+    scale = min(box_w / img.width, box_h / img.height, 2.0)
+    img = _on_white(img.resize((max(1, round(img.width * scale)),
+                                max(1, round(img.height * scale))), Image.LANCZOS))
     canvas = Image.new("RGB", (box_w, box_h), "white")
     canvas.paste(img, ((box_w - img.width) // 2, (box_h - img.height) // 2))
     return canvas
@@ -1764,7 +1847,7 @@ def _make_card_v2(product_img, discount, price, list_price, handle, s, cheap=Fal
         if lg_big:
             bg.paste(lg_big, ((W - 460) // 2, (split - 460) // 2), lg_big)
     else:
-        bg.paste(_cover(product_img.copy().convert("RGB"), W, split), (0, 0))
+        bg.paste(_cover(product_img.copy(), W, split), (0, 0))
     d = ImageDraw.Draw(bg, "RGBA")
     # price band: navy -> sea-deep gradient with an orange rule on top
     top, bot = _hex(NAVY), _hex(SEA_DEEP)
@@ -1778,7 +1861,7 @@ def _make_card_v2(product_img, discount, price, list_price, handle, s, cheap=Fal
     # discount pill, top-right over the photo
     if has_discount:
         color = PURPLE if discount >= s["suspicious_discount"] else RED if discount >= 75 else ORANGE
-        txt = f"خصم {discount:.0f}%"
+        txt = f"خصم {discount_label(discount)}"
     else:
         color, txt = (GREEN if cheap else ORANGE), "عرض"
     f_pill = _font(46)
@@ -1808,12 +1891,12 @@ def _make_card_v2(product_img, discount, price, list_price, handle, s, cheap=Fal
         _ctext(d, (56, split + 44), "لينك واحد.. عروض كتير", _font(36), SKY)
         _ctext(d, (52, split + 82), "تشكيلة عروض", _font(96), SUN)
     if has_discount:
-        old = f"{list_price:,.0f} جنيه"
+        old = f"{_money(list_price)} جنيه"
         f_old = _font(48)
         ow = _cwidth(d, old, f_old)
         _ctext(d, (W - 56 - ow, split + 58), old, f_old, SOFT)
         d.line([(W - 62 - ow, split + 88), (W - 50, split + 88)], fill=RED, width=6)
-        save = f"وفّر {list_price - price:,.0f} جنيه"
+        save = f"وفّر {_money(list_price - price)} جنيه"
         f_save = _font(40)
         sw = _cwidth(d, save, f_save)
         d.rounded_rectangle([W - sw - 116, split + 140, W - 56, split + 216],
@@ -1900,16 +1983,17 @@ def make_bundle_card(bundle, headline_price, handle, s):
         if img is not None:
             w, h = img.size
             sm = min(w, h)
-            img = img.crop(((w - sm) // 2, (h - sm) // 2,
-                            (w + sm) // 2, (h + sm) // 2)).resize((side, side), Image.LANCZOS)
-            bg.paste(img, (x + (tw - side) // 2, 216))
+            tile = min(side, max(1, round(sm * 2.0)))   # never upscale past 2x
+            img = _on_white(img.crop(((w - sm) // 2, (h - sm) // 2,
+                                      (w + sm) // 2, (h + sm) // 2)).resize((tile, tile), Image.LANCZOS))
+            bg.paste(img, (x + (tw - tile) // 2, 216 + (side - tile) // 2))
         small = n >= 4 and tw < 250
         label, lf = _fit_label(d, it["short"] if _AR_RE.search(it["short"]) else it["short"].upper(), tw - 16,
                                18 if small else (23 if n >= 3 else 26))
         _ctext(d, (x + tw // 2, 194 + (306 if n >= 3 else 346)),
                label, lf, "#5A7184", "mm")
         # the price must never run into the next tile: fit it to this tile's width
-        price_txt = f"{it['price']:,.0f} جنيه"
+        price_txt = f"{_money(it['price'])} جنيه"
         psize = 34 if small else (44 if n >= 3 else 46)
         while psize > 16 and _cwidth(d, price_txt, _font(psize)) > tw - 16:
             psize -= 2
@@ -1918,7 +2002,7 @@ def make_bundle_card(bundle, headline_price, handle, s):
 
     _ctext(d, (60, 664), "يبدأ من", _font(36), SOFT)
     if bundle.get("save"):
-        save_txt = f"وفّر {bundle['save']:,.0f} جنيه"
+        save_txt = f"وفّر {_money(bundle['save'])} جنيه"
         f = _font(38)
         sb = d.textbbox((0, 0), _ar_visual(save_txt), font=f, anchor="la")
         w, h = sb[2] - sb[0], sb[3] - sb[1]
@@ -1940,19 +2024,105 @@ def make_bundle_card(bundle, headline_price, handle, s):
     return out.getvalue()
 
 
-def _post(method, payload, files=None):
-    url = f"https://api.telegram.org/bot{TOKEN}/{method}"
-    if files:
-        resp = requests.post(url, data=payload, files=files, timeout=60)
-    else:
-        resp = requests.post(url, json=payload, timeout=30)
-    if not resp.ok:
-        print(f"[!] Telegram {method} error:", resp.text[:300])
-        return None
+# A network failure mid-send is ambiguous: Telegram may already have the post,
+# so it is never retried and send_deal must not fall back to another form of
+# the same post either (that is how duplicates happen). _post reports it with
+# this marker instead of the plain None an explicit Telegram error returns.
+_POST_AMBIGUOUS = {"ok": False, "ambiguous": True}
+_TELEGRAM_RETRY_WAIT_CAP = 30     # seconds; a longer retry_after is not waited out
+
+
+def _telegram_retry_wait(resp, body, status):
+    """How long to wait before the one retry of an explicit 429/5xx."""
+    wait = None
+    if isinstance(body, dict):
+        wait = (body.get("parameters") or {}).get("retry_after")
+    if wait is None:
+        wait = (getattr(resp, "headers", None) or {}).get("Retry-After")
     try:
-        return resp.json()
-    except ValueError:
-        return {}
+        wait = float(wait)
+    except (TypeError, ValueError):
+        wait = 5.0 if status == 429 else 2.0
+    return max(0.0, min(wait, _TELEGRAM_RETRY_WAIT_CAP))
+
+
+def _post(method, payload, files=None):
+    """One Telegram API call, retried exactly once on an explicit 429/5xx.
+
+    Telegram saying "too many requests" or "server error" means the post was
+    not accepted, so one retry (after retry_after, capped) is safe. Any other
+    error is final, and a network timeout/exception is ambiguous -- the post
+    may have landed -- so it is never retried.
+    """
+    url = f"https://api.telegram.org/bot{TOKEN}/{method}"
+    for attempt in (0, 1):
+        try:
+            if files:
+                for value in files.values():   # a retry re-reads the upload
+                    stream = value[1] if isinstance(value, (tuple, list)) and len(value) > 1 else value
+                    if hasattr(stream, "seek"):
+                        try:
+                            stream.seek(0)
+                        except Exception:
+                            pass
+                resp = requests.post(url, data=payload, files=files, timeout=60)
+            else:
+                resp = requests.post(url, json=payload, timeout=30)
+        except requests.RequestException as e:
+            print(f"[!] Telegram {method} network error (not retried, "
+                  f"the post may have landed): {e}")
+            return dict(_POST_AMBIGUOUS)
+        try:
+            body = resp.json()
+        except ValueError:
+            body = None
+        status = getattr(resp, "status_code", None)
+        if isinstance(body, dict) and body.get("error_code"):
+            status = body["error_code"]
+        if resp.ok and not (isinstance(body, dict) and body.get("ok") is False):
+            return body if isinstance(body, dict) else {}
+        print(f"[!] Telegram {method} error:", (resp.text or "")[:300])
+        if attempt == 0 and (status == 429 or (isinstance(status, int) and 500 <= status < 600)):
+            wait = _telegram_retry_wait(resp, body, status)
+            print(f"[!] Telegram {method} {status}: retrying once after {wait:g}s")
+            time.sleep(wait)
+            continue
+        return None
+    return None
+
+
+def _truncate_caption(caption, limit=1024):
+    """Caption cut to Telegram's limit without breaking its HTML.
+
+    A photo caption over 1024 characters is rejected outright, which used to
+    cost the branded card (the text fallback went out instead). Cutting the
+    tail keeps the card; tags are closed and entities are never split.
+    """
+    caption = caption or ""
+
+    def units(text):   # Telegram counts UTF-16 code units, emoji count double
+        return len(text.encode("utf-16-le")) // 2
+
+    if units(caption) <= limit:
+        return caption
+    out, stack, used = [], [], 0
+    for token in re.findall(r"<[^>]+>|&[^;\s]+;|.", caption, flags=re.S):
+        m = re.fullmatch(r"<(/?)([a-zA-Z][\w-]*)(?:\s[^>]*)?>", token)
+        after = list(stack)
+        if m:
+            if m.group(1):
+                if m.group(2).lower() in after:
+                    after.remove(m.group(2).lower())
+            elif not token.endswith("/>"):
+                after.append(m.group(2).lower())
+        closing = "".join(f"</{tag}>" for tag in reversed(after))
+        if used + units(token) + 1 + len(closing) > limit:   # 1 = the ellipsis
+            break
+        out.append(token)
+        used += units(token)
+        stack = after
+    text = "".join(out).rstrip()
+    return text + "…" + "".join(f"</{tag}>" for tag in reversed(stack))
 
 
 def bundle_buttons(key, s):
@@ -1966,7 +2136,7 @@ def bundle_buttons(key, s):
         name = (it.get("cap_name") or it["short"]).strip()
         if len(name) > 40:
             name = name[:40].rstrip() + "…"
-        out.append((f"🛒 {name} · {it['price']:,.0f} جنيه", product_link(it["asin"], s)))
+        out.append((f"🛒 {name} · {_money(it['price'])} جنيه", product_link(it["asin"], s)))
     return out
 
 
@@ -2000,10 +2170,16 @@ def send_deal(caption, image_url, card, link, handle, buttons=None):
         rows.append([{"text": "📤 شارك القناة مع صحابك", "url": share}])
     markup = {"inline_keyboard": rows}
 
+    photo_caption = _truncate_caption(caption, 1024)   # Telegram's photo-caption cap
+    text_caption = _truncate_caption(caption, 4096)    # Telegram's message cap
+
+    def _landed(reply):
+        return bool(reply) and not reply.get("ambiguous")
+
     first_mode = None
     for chat in targets:
         mode = "failed"
-        base = {"chat_id": chat, "caption": caption, "parse_mode": "HTML"}
+        base = {"chat_id": chat, "caption": photo_caption, "parse_mode": "HTML"}
         reply = None
         if card:
             reply = _post(
@@ -2011,17 +2187,19 @@ def send_deal(caption, image_url, card, link, handle, buttons=None):
                 {**base, "reply_markup": json.dumps(markup)},
                 files={"photo": ("deal.jpg", card, "image/jpeg")},
             )
-            mode = "card" if reply else "failed"
+            mode = "card" if _landed(reply) else "failed"
+        # an ambiguous failure may already be on the channel: no fallback
+        # form of the same post goes to this chat, or it would duplicate
         if not reply and image_url:
             reply = _post("sendPhoto", {**base, "photo": image_url, "reply_markup": markup})
-            mode = "url-photo" if reply else "failed"
+            mode = "url-photo" if _landed(reply) else "failed"
         if not reply:
             reply = _post(
                 "sendMessage",
-                {"chat_id": chat, "text": caption, "parse_mode": "HTML", "reply_markup": markup},
+                {"chat_id": chat, "text": text_caption, "parse_mode": "HTML", "reply_markup": markup},
             )
-            mode = "text" if reply else "failed"
-        if reply and chat == CHANNEL_ID:
+            mode = "text" if _landed(reply) else "failed"
+        if _landed(reply) and chat == CHANNEL_ID:
             LAST_SENT["message_id"] = (reply.get("result") or {}).get("message_id")
         first_mode = first_mode or mode
         time.sleep(1.5)  # stay under Telegram's rate limits
@@ -2032,21 +2210,95 @@ def send_deal(caption, image_url, card, link, handle, buttons=None):
 SCRIPT_VERSION = "2026-11-23-v8 (v6 + verdict expiry, idle when closed, seen.json untouched in dry-run, no CAPTCHA retry)"
 
 
+# How long each part of the seen memory is kept. asins/fps guard against
+# reposting a deal (60 days, as before); unknown-seller strikes fade in a
+# week; lead posts are only re-read for a few days (build_lead_cards already
+# cut them at 3), and a post held by quiet hours is only worth a day.
+_SEEN_KEEP_DAYS = {"asins": 60, "fps": 60, "unknown": 7}
+_LEADS_KEEP_DAYS = {"posts": 3, "quiet_seen": 1}
+
+
+def _epoch(value):
+    """A stored timestamp as a float, or None when it is not one."""
+    if isinstance(value, dict):
+        value = value.get("t")
+    if isinstance(value, bool) or not isinstance(value, (int, float)):
+        return None
+    return float(value) if math.isfinite(value) else None
+
+
+def _pruned_seen(seen, now=None):
+    """seen with every expired entry dropped; the input is not mutated."""
+    now = time.time() if now is None else now
+    out = dict(seen) if isinstance(seen, dict) else {}
+    for key, days in _SEEN_KEEP_DAYS.items():
+        entries = out.get(key)
+        if isinstance(entries, dict):
+            cutoff = now - days * 86400
+            out[key] = {k: v for k, v in entries.items()
+                        if (_epoch(v) or 0) > cutoff}
+    book = out.get("leads")
+    if isinstance(book, dict):
+        book = dict(book)
+        for key, days in _LEADS_KEEP_DAYS.items():
+            entries = book.get(key)
+            if isinstance(entries, dict):
+                cutoff = now - days * 86400
+                book[key] = {k: v for k, v in entries.items()
+                             if (_epoch(v) or 0) > cutoff}
+        out["leads"] = book
+    return out
+
+
+def _backup_corrupt_seen(path, data):
+    """Keep a copy of an unreadable seen file before anything replaces it."""
+    try:
+        for old in path.parent.glob(path.name + ".corrupt-*"):
+            if old.read_bytes() == data:
+                return old          # this exact corruption is already backed up
+        backup = path.with_name(f"{path.name}.corrupt-{int(time.time())}")
+        n = 1
+        while backup.exists():
+            n += 1
+            backup = path.with_name(f"{path.name}.corrupt-{int(time.time())}-{n}")
+        backup.write_bytes(data)
+        return backup
+    except Exception as e:
+        print(f"[!] could not back up corrupt {path.name}: {e}")
+        return None
+
+
 def load_seen():
-    """seen.json = {"asins": {asin: {"price", "t"}}, "fps": {fingerprint: t}}"""
+    """seen.json = {"asins": {asin: {"price", "t"}}, "fps": {fingerprint: t}}
+
+    A corrupt file is backed up (seen.json.corrupt-<epoch>) and the run
+    starts from an empty memory instead of crashing; the original is left
+    in place until save_seen() atomically replaces it, so nothing is wiped
+    without a copy surviving.
+    """
     now = time.time()
     raw = {}
     if SEEN_FILE.exists():
+        data = b""
         try:
-            raw = json.loads(SEEN_FILE.read_text(encoding="utf-8"))
+            data = SEEN_FILE.read_bytes()
+            raw = json.loads(data.decode("utf-8"))
+            if not isinstance(raw, dict):
+                raise ValueError("top level is not an object")
+            for key in ("asins", "fps", "unknown", "leads"):
+                if key in raw and not isinstance(raw[key], dict):
+                    raise ValueError(f"{key} is not an object")
         except Exception as e:
-            print(f"[!] seen.json unreadable ({e}); starting empty")
+            backup = _backup_corrupt_seen(SEEN_FILE, data)
+            print(f"[!] seen.json unreadable ({e}); starting empty"
+                  + (f", corrupt copy kept at {backup.name}" if backup else ""))
+            raw = {}
     if "asins" not in raw:  # migrate old flat format {asin: price}
         raw = {
             "asins": {
                 k: {"price": v, "t": now}
                 for k, v in raw.items()
-                if isinstance(v, (int, float))
+                if isinstance(v, (int, float)) and not isinstance(v, bool)
             },
             "fps": {},
         }
@@ -2057,29 +2309,74 @@ def load_seen():
             _other = json.loads(Path(_extra).read_text(encoding="utf-8"))
         except Exception:
             continue
+        if not isinstance(_other, dict):
+            continue
         for _a, _v in (_other.get("asins") or {}).items():
             _cur = raw["asins"].get(_a)
-            if not _cur or _v.get("t", 0) > _cur.get("t", 0):
+            if not _cur or (_epoch(_v) or 0) > (_epoch(_cur) or 0):
                 raw["asins"][_a] = _v
         for _f, _t in (_other.get("fps") or {}).items():
-            raw["fps"][_f] = max(_t, raw["fps"].get(_f, 0))
-    cutoff = now - 60 * 86400  # forget things older than 60 days
-    raw["asins"] = {k: v for k, v in raw["asins"].items() if v.get("t", 0) > cutoff}
-    raw["fps"] = {k: t for k, t in raw["fps"].items() if t > cutoff}
-    ucut = now - 7 * 86400     # unknown-seller strikes fade after a week
-    raw["unknown"] = {k: v for k, v in raw["unknown"].items() if v.get("t", 0) > ucut}
-    return raw
+            if _epoch(_t) is not None:
+                raw["fps"][_f] = max(_t, raw["fps"].get(_f, 0)
+                                     if _epoch(raw["fps"].get(_f)) is not None else 0)
+    return _pruned_seen(raw, now)
 
 
 def save_seen(seen):
-    out = {k: v for k, v in seen.items() if not (k == "unknown" and not v)}
-    SEEN_FILE.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    """Write seen.json atomically: temp file in the same folder, fsync, replace.
+
+    A run killed mid-write leaves the previous seen.json intact instead of a
+    truncated one the next run would have to discard. Expired entries are
+    pruned on the way out too, so the file cannot grow without bound.
+    """
+    out = {k: v for k, v in _pruned_seen(seen).items()
+           if not (k == "unknown" and not v)}
+    SEEN_FILE.parent.mkdir(parents=True, exist_ok=True)
+    tmp = SEEN_FILE.with_name(f".{SEEN_FILE.name}.tmp-{os.getpid()}")
+    try:
+        with open(tmp, "w", encoding="utf-8") as f:
+            f.write(json.dumps(out, ensure_ascii=False, indent=1))
+            f.flush()
+            os.fsync(f.fileno())
+        os.replace(tmp, SEEN_FILE)
+    except BaseException:
+        try:
+            tmp.unlink()
+        except OSError:
+            pass
+        raise
+    try:   # make the rename itself durable, where the platform allows it
+        fd = os.open(SEEN_FILE.parent, os.O_RDONLY)
+        try:
+            os.fsync(fd)
+        finally:
+            os.close(fd)
+    except OSError:
+        pass
+
+
+_AR_FOLD = str.maketrans({"إ": "ا", "أ": "ا", "آ": "ا", "ة": "ه", "ى": "ي",
+                          "ؤ": "و", "ئ": "ي", "ـ": ""})
 
 
 def fingerprint(title, price):
-    """Same product sold as several variants/ASINs gets the same fingerprint."""
-    base = re.sub(r"[^a-z0-9؀-ۿ]+", " ", title.lower()).split()
-    return f"{' '.join(base[:8])}|{round(price, -1):.0f}"
+    """Same product sold as several variants/ASINs gets the same fingerprint.
+
+    The title is normalized (case, punctuation, Arabic letter variants and
+    diacritics, Arabic-Indic digits) and the price is exact: 73.50 and 74
+    are different deals, where the old nearest-10 rounding merged them.
+    """
+    text = unicodedata.normalize("NFKC", clean_title(title or "")).lower()
+    text = "".join(c for c in text if not unicodedata.combining(c))
+    text = text.translate(_AR_FOLD)
+    text = "".join(str(unicodedata.digit(c)) if c.isdigit() and not c.isascii() else c
+                   for c in text)
+    words = re.sub(r"[^a-z0-9\u0600-\u06ff]+", " ", text).split()
+    try:
+        exact = f"{float(price):.2f}"
+    except (TypeError, ValueError):
+        exact = ""
+    return f"{' '.join(words[:8])}|{exact}"
 
 
 def is_recent(t, days):

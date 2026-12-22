@@ -1,3 +1,7 @@
-requests
-beautifulsoup4
-Pillow
+# Pinned to known-good releases so a new upstream release cannot break a run
+# overnight. All three publish ARM64 (aarch64) wheels, so the phone's
+# self-hosted ARM64 runner installs binaries instead of compiling.
+# Bump deliberately, after CI (tests.yml) passes on the new versions.
+requests==2.32.3
+beautifulsoup4==4.12.3
+Pillow==11.1.0
