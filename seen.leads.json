@@ -2217,8 +2217,8 @@
    "t": 1796033277.9415808
   },
   "B0FPJRVW58": {
-   "price": 45991.0,
-   "t": 1797483653.443898
+   "price": 53240.0,
+   "t": 1797973556.6633697
   },
   "B0F5VFNLVH": {
    "price": 27252.0,
@@ -11583,6 +11583,10 @@
   "grp:49a5352eb292aac8": {
    "price": 1.0,
    "t": 1797972940.2032397
+  },
+  "grp:c6959462baf5f472": {
+   "price": 1.0,
+   "t": 1797973546.055687
   }
  },
  "fps": {
@@ -13950,7 +13954,8 @@
   "ريكسونا بخاخ مزيل العرق ثيرموكول 72h للرجال مضاد|160": 1797235588.5750713,
   "جهاز amazon kindle بسعة 16 جيجابايت أحدث طراز|7400": 1797243977.559427,
   "باور بانك من أورايمو بسعة 10000 مللي أمبير|800": 1797245781.9507842,
-  "بخاخ بليجر للجسم برائحة الفواكه يدوم طويلا للنساء|90": 1797246424.9358187
+  "بخاخ بليجر للجسم برائحة الفواكه يدوم طويلا للنساء|90": 1797246424.9358187,
+  "تكييف تورنيدو اسبليت 4 حصان بارد ساخن انفرتر|53240.00": 1797973556.6633675
  },
  "leads": {
   "posts": {
@@ -14523,7 +14528,9 @@
    "EgyDiscounts/14405": 1797971755.2310753,
    "Deals3alMashy/19528": 1797972634.0340354,
    "Deals3alMashy/19529": 1797972634.0340354,
-   "Deals3alMashy/19530": 1797972933.282578
+   "Deals3alMashy/19530": 1797972933.282578,
+   "EgyDiscounts/14406": 1797973535.6008308,
+   "EgyDiscounts/14407": 1797973535.6008308
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16497,37 +16504,42 @@
     "direct_single": 8
    },
    "2026-12-22": {
-    "lead_read.Mego_Reviews": 4164,
+    "lead_read.Mego_Reviews": 4184,
     "lead_new.Mego_Reviews": 51,
-    "lead_read.Deals3alMashy": 4280,
+    "lead_read.Deals3alMashy": 4296,
     "lead_new.Deals3alMashy": 63,
-    "lead_read.EgyDiscounts": 3168,
-    "lead_new.EgyDiscounts": 12,
-    "lead_read.AmazonEgyptOffers": 4360,
+    "lead_read.EgyDiscounts": 3186,
+    "lead_new.EgyDiscounts": 14,
+    "lead_read.AmazonEgyptOffers": 4380,
     "lead_new.AmazonEgyptOffers": 45,
-    "direct_image_source": 147,
+    "direct_image_source": 149,
     "lead_published.Mego_Reviews": 57,
-    "direct_single": 131,
-    "fb_skipped_cap": 141,
+    "direct_single": 132,
+    "fb_skipped_cap": 143,
     "lead_published.AmazonEgyptOffers": 28,
     "direct_skip_old": 2,
-    "direct_grouped": 16,
+    "direct_grouped": 17,
     "direct_skip_no_product": 7,
     "direct_split": 44,
     "skip_on_channel": 43,
-    "lead_published.EgyDiscounts": 10,
+    "lead_published.EgyDiscounts": 12,
     "lead_published.Deals3alMashy": 52
    }
   },
   "last_run": {
-   "at": "2026-12-22T23:00:51+02:00",
+   "at": "2026-12-22T23:06:04+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 16,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 0,
+    "lead_read.EgyDiscounts": 18,
+    "lead_new.EgyDiscounts": 2,
+    "direct_image_source": 2,
+    "lead_published.EgyDiscounts": 2,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 2,
+    "direct_single": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -19693,6 +19705,14 @@
    "Deals3alMashy/19530": {
     "h": "9d10192ac2c5ff8b",
     "t": 1797972933.282578
+   },
+   "EgyDiscounts/14406": {
+    "h": "0630f0e2cdf5fbf5",
+    "t": 1797973535.6008308
+   },
+   "EgyDiscounts/14407": {
+    "h": "d4b15c98e28fab74",
+    "t": 1797973535.6008308
    }
   },
   "done": {
@@ -19711,6 +19731,24 @@
      "grp:49a5352eb292aac8": {
       "seg": "b1040b18428bab3f",
       "price": null
+     }
+    }
+   },
+   "EgyDiscounts/14406": {
+    "t": 1797973535.6008308,
+    "deals": {
+     "grp:c6959462baf5f472": {
+      "seg": "d6cc2d7c85e62752",
+      "price": null
+     }
+    }
+   },
+   "EgyDiscounts/14407": {
+    "t": 1797973535.6008308,
+    "deals": {
+     "B0FPJRVW58": {
+      "seg": "29d67a5c13f8c836",
+      "price": 53240.0
      }
     }
    }
