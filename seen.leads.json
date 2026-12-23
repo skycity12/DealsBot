@@ -12095,6 +12095,14 @@
   "B0F194DNX7": {
    "price": 23279.0,
    "t": 1798049757.1662014
+  },
+  "B0HCW471LN": {
+   "price": 10304.0,
+   "t": 1798050039.2741945
+  },
+  "B0HCW4FR9T": {
+   "price": 10304.0,
+   "t": 1798050050.867882
   }
  },
  "fps": {
@@ -14608,12 +14616,12 @@
   "تكييف 5 حصان بارد ساخن انفرتر ديجيتال موديل|61467.00": 1798049129.6848426,
   "شارب تلفزيون سمارت 4k بدون اطار 65 بوصه|23299.00": 1798049441.581826,
   "بوتاجاز هوفر مسطح بلت ان 90 60 5|15199.00": 1798049441.581826,
-  "فرن غاز هوفر بلت ان 60 60 سم|23279.00": 1798049746.4142163
+  "فرن غاز هوفر بلت ان 60 60 سم|23279.00": 1798049746.4142163,
+  "شفاط مطبخ بيلت ان موديل hd9pebma1leg 3 سرعات،|10304.00": 1798050030.247898,
+  "شفاط مطبخ مقاس 90 سم موديل hd9psxma1leg مصنوع|10304.00": 1798050030.247898
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19370": 1797790836.6659162,
-   "Deals3alMashy/19371": 1797790836.6659162,
    "EgyDiscounts/14358": 1797791727.3545482,
    "AmazonEgyptOffers/24181": 1797791727.3545482,
    "Mego_Reviews/34713": 1797792029.9744356,
@@ -15235,7 +15243,9 @@
    "Mego_Reviews/34902": 1798049746.4142163,
    "Deals3alMashy/19586": 1798049746.4142163,
    "EgyDiscounts/14430": 1798049746.4142163,
-   "EgyDiscounts/14431": 1798049746.4142163
+   "EgyDiscounts/14431": 1798049746.4142163,
+   "Deals3alMashy/19587": 1798050030.247898,
+   "Deals3alMashy/19588": 1798050030.247898
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17211,28 +17221,28 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5380,
+    "lead_read.Mego_Reviews": 5400,
     "lead_new.Mego_Reviews": 88,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 4729,
-    "lead_new.Deals3alMashy": 103,
+    "lead_read.Deals3alMashy": 4749,
+    "lead_new.Deals3alMashy": 106,
     "direct_split": 72,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4760,
+    "lead_read.EgyDiscounts": 4780,
     "lead_new.EgyDiscounts": 51,
-    "lead_read.AmazonEgyptOffers": 5020,
+    "lead_read.AmazonEgyptOffers": 5040,
     "lead_new.AmazonEgyptOffers": 213,
-    "direct_image_source": 143,
+    "direct_image_source": 145,
     "lead_published.AmazonEgyptOffers": 37,
-    "direct_single": 143,
-    "fb_skipped_cap": 156,
+    "direct_single": 145,
+    "fb_skipped_cap": 158,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 60,
     "direct_grouped": 19,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 195,
-    "lead_published.Deals3alMashy": 48,
+    "direct_deferred_run_cap": 196,
+    "lead_published.Deals3alMashy": 50,
     "lead_published.EgyDiscounts": 17,
     "skip_on_channel": 75,
     "direct_image_source_split": 15,
@@ -17244,20 +17254,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T20:16:08+02:00",
+   "at": "2026-12-23T20:21:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_split": 2,
-    "skip_on_channel": 4,
-    "direct_image_source_split": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 2,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -21343,6 +21352,14 @@
    "EgyDiscounts/14431": {
     "h": "04497b49eaa86ec9",
     "t": 1798049746.4142163
+   },
+   "Deals3alMashy/19587": {
+    "h": "474af799484ad760",
+    "t": 1798050030.247898
+   },
+   "Deals3alMashy/19588": {
+    "h": "cff8490e063941a2",
+    "t": 1798050030.247898
    }
   },
   "done": {
@@ -23376,6 +23393,24 @@
       "price": 33599.0
      }
     }
+   },
+   "Deals3alMashy/19587": {
+    "t": 1798050030.247898,
+    "deals": {
+     "B0HCW471LN": {
+      "seg": "005bf65266b36aaa",
+      "price": 10304.0
+     }
+    }
+   },
+   "Deals3alMashy/19588": {
+    "t": 1798050030.247898,
+    "deals": {
+     "B0HCW4FR9T": {
+      "seg": "74b56f90f232ab1c",
+      "price": 10304.0
+     }
+    }
    }
   },
   "repairs": {
@@ -25097,6 +25132,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0F194DNX7?tag=offershunte0f-21",
     "price": 23279.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3675": {
+    "fp": "شفاط مطبخ بيلت ان موديل hd9pebma1leg 3 سرعات،|10304.00",
+    "hash": "97266e530b0b8835",
+    "t": 1798050030.247898,
+    "asin": "B0HCW471LN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HCW471LN?tag=offershunte0f-21",
+    "price": 10304.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3676": {
+    "fp": "شفاط مطبخ مقاس 90 سم موديل hd9psxma1leg مصنوع|10304.00",
+    "hash": "02686abcc05260c9",
+    "t": 1798050030.247898,
+    "asin": "B0HCW4FR9T",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HCW4FR9T?tag=offershunte0f-21",
+    "price": 10304.0,
     "list_price": null,
     "disc": 0
    }
@@ -27499,6 +27556,60 @@
    "price": 23279.0,
    "t": 1798049746.4142163,
    "asin": "B0F194DNX7"
+  },
+  "B0HCW471LN": {
+   "tokens": [
+    "شفاط",
+    "مطبخ",
+    "بيلت",
+    "ان",
+    "موديل",
+    "hd9pebma1leg",
+    "سرعات",
+    "فلتر",
+    "الومنيوم",
+    "فلتر",
+    "كربون",
+    "منخفض",
+    "الضوضاء",
+    "من",
+    "هيلر",
+    "اسود",
+    "مقاس",
+    "90",
+    "سم"
+   ],
+   "price": 10304.0,
+   "t": 1798050030.247898,
+   "asin": "B0HCW471LN"
+  },
+  "B0HCW4FR9T": {
+   "tokens": [
+    "شفاط",
+    "مطبخ",
+    "مقاس",
+    "90",
+    "سم",
+    "موديل",
+    "hd9psxma1leg",
+    "مصنوع",
+    "من",
+    "الفولاذ",
+    "المقاوم",
+    "للصدا",
+    "سرعات",
+    "فلتر",
+    "الومنيوم",
+    "فلتر",
+    "كربون",
+    "منخفض",
+    "الضوضاء",
+    "من",
+    "هيلير"
+   ],
+   "price": 10304.0,
+   "t": 1798050030.247898,
+   "asin": "B0HCW4FR9T"
   }
  },
  "price_history": {
