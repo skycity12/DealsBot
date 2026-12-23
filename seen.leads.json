@@ -15459,7 +15459,8 @@
    "Deals3alMashy/19620": 1798067743.7179382,
    "AmazonEgyptOffers/24367": 1798068640.4381566,
    "EgyDiscounts/14447": 1798068937.8827214,
-   "Deals3alMashy/19621": 1798069531.341367
+   "Deals3alMashy/19621": 1798069531.341367,
+   "Deals3alMashy/19622": 1798069828.2693276
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17446,16 +17447,16 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 440,
+    "lead_read.Mego_Reviews": 460,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 440,
-    "lead_new.Deals3alMashy": 9,
-    "lead_read.EgyDiscounts": 418,
+    "lead_read.Deals3alMashy": 460,
+    "lead_new.Deals3alMashy": 10,
+    "lead_read.EgyDiscounts": 437,
     "lead_new.EgyDiscounts": 6,
-    "lead_read.AmazonEgyptOffers": 440,
+    "lead_read.AmazonEgyptOffers": 460,
     "lead_new.AmazonEgyptOffers": 1,
     "direct_split": 9,
-    "direct_skip_review": 6,
+    "direct_skip_review": 7,
     "direct_image_source_split": 1,
     "lead_published.EgyDiscounts": 3,
     "direct_single": 11,
@@ -17468,16 +17469,13 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T01:45:47+02:00",
+   "at": "2026-12-24T01:50:31+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "direct_skip_review": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -21849,6 +21847,10 @@
    "Deals3alMashy/19621": {
     "h": "1579c2d9fd6d0c68",
     "t": 1798069531.341367
+   },
+   "Deals3alMashy/19622": {
+    "h": "2a19cd30e23faf30",
+    "t": 1798069828.2693276
    }
   },
   "done": {
@@ -24587,6 +24589,15 @@
      "B09H64Q28X": {
       "seg": "67df78e26440baa3",
       "price": 312.0
+     }
+    }
+   },
+   "Deals3alMashy/19622": {
+    "t": 1798069828.2693276,
+    "deals": {
+     "grp:66177b10e990ffd5": {
+      "seg": "7769bb1ea175f802",
+      "price": null
      }
     }
    }
