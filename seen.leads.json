@@ -1929,8 +1929,8 @@
    "t": 1796013997.5054414
   },
   "B07TKKDYN3": {
-   "price": 2967.68,
-   "t": 1797864103.3364573
+   "price": 2937.0,
+   "t": 1798057546.1466143
   },
   "B0GGJ1T6WK": {
    "price": 1,
@@ -12171,6 +12171,10 @@
   "B0DGDNJHQL": {
    "price": 292.0,
    "t": 1798056929.8314443
+  },
+  "B07V2WSPBN": {
+   "price": 310.0,
+   "t": 1798057536.0223885
   }
  },
  "fps": {
@@ -14709,11 +14713,12 @@
   "بادي سبلاش برايحه العود من ماء الذهب 100|91.00": 1798056328.7963202,
   "غلايه كهرباييه، 1 7 لتر، 2200 وات، ابيض،|1356.00": 1798056629.0596304,
   "بيكو مفرمه طعام 500 واط سعه 1 1|999.00": 1798056629.0596304,
-  "تيشيرت بيسيك للرجال بقصه ضيقه قصه ضيقه مصنوع|292.00": 1798056924.7366447
+  "تيشيرت بيسيك للرجال بقصه ضيقه قصه ضيقه مصنوع|292.00": 1798056924.7366447,
+  "عطر الورنج او دي تواليت برايحه عطر تدوم|310.00": 1798057530.971518,
+  "ماكينه صنع القهوه قابله للبرمجه بشاشه ال سي|2937.00": 1798057530.971518
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34714": 1797798344.2368937,
    "EgyDiscounts/14359": 1797798638.159768,
    "AmazonEgyptOffers/24188": 1797798638.159768,
    "EgyDiscounts/14361": 1797798930.6605623,
@@ -15363,7 +15368,9 @@
    "Deals3alMashy/19605": 1798056328.7963202,
    "Deals3alMashy/19606": 1798056328.7963202,
    "Deals3alMashy/19607": 1798056629.0596304,
-   "Deals3alMashy/19608": 1798056924.7366447
+   "Deals3alMashy/19608": 1798056924.7366447,
+   "Deals3alMashy/19609": 1798057530.971518,
+   "Deals3alMashy/19610": 1798057530.971518
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17339,28 +17346,28 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5880,
+    "lead_read.Mego_Reviews": 5900,
     "lead_new.Mego_Reviews": 98,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 5229,
-    "lead_new.Deals3alMashy": 130,
+    "lead_read.Deals3alMashy": 5249,
+    "lead_new.Deals3alMashy": 132,
     "direct_split": 82,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 5260,
+    "lead_read.EgyDiscounts": 5280,
     "lead_new.EgyDiscounts": 60,
-    "lead_read.AmazonEgyptOffers": 5520,
+    "lead_read.AmazonEgyptOffers": 5540,
     "lead_new.AmazonEgyptOffers": 213,
-    "direct_image_source": 162,
+    "direct_image_source": 164,
     "lead_published.AmazonEgyptOffers": 37,
-    "direct_single": 168,
-    "fb_skipped_cap": 182,
+    "direct_single": 170,
+    "fb_skipped_cap": 184,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 68,
     "direct_grouped": 20,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 203,
-    "lead_published.Deals3alMashy": 60,
+    "lead_published.Deals3alMashy": 62,
     "lead_published.EgyDiscounts": 23,
     "skip_on_channel": 91,
     "direct_image_source_split": 22,
@@ -17372,12 +17379,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T22:20:34+02:00",
+   "at": "2026-12-23T22:25:53+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -21617,6 +21628,14 @@
    "Deals3alMashy/19608": {
     "h": "5e1b198b158e0913",
     "t": 1798056924.7366447
+   },
+   "Deals3alMashy/19609": {
+    "h": "933c426c13ea73ba",
+    "t": 1798057530.971518
+   },
+   "Deals3alMashy/19610": {
+    "h": "e04cf56e78d78376",
+    "t": 1798057530.971518
    }
   },
   "done": {
@@ -24008,6 +24027,24 @@
       "price": 292.0
      }
     }
+   },
+   "Deals3alMashy/19609": {
+    "t": 1798057530.971518,
+    "deals": {
+     "B07V2WSPBN": {
+      "seg": "07ac7fac63e69738",
+      "price": 310.0
+     }
+    }
+   },
+   "Deals3alMashy/19610": {
+    "t": 1798057530.971518,
+    "deals": {
+     "B07TKKDYN3": {
+      "seg": "5aae2bd13e1f8068",
+      "price": 2937.0
+     }
+    }
    }
   },
   "repairs": {
@@ -26017,6 +26054,28 @@
     "price": 292.0,
     "list_price": null,
     "disc": 0
+   },
+   "3701": {
+    "fp": "عطر الورنج او دي تواليت برايحه عطر تدوم|310.00",
+    "hash": "d6d94e79fa1c3780",
+    "t": 1798057530.971518,
+    "asin": "B07V2WSPBN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07V2WSPBN?tag=offershunte0f-21",
+    "price": 310.0,
+    "list_price": 559.0,
+    "disc": 44
+   },
+   "3702": {
+    "fp": "ماكينه صنع القهوه قابله للبرمجه بشاشه ال سي|2937.00",
+    "hash": "d8d09bb767d9a005",
+    "t": 1798057530.971518,
+    "asin": "B07TKKDYN3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07TKKDYN3?tag=offershunte0f-21",
+    "price": 2937.0,
+    "list_price": 4998.0,
+    "disc": 41
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -28883,6 +28942,55 @@
    "price": 292.0,
    "t": 1798056924.7366447,
    "asin": "B0DGDNJHQL"
+  },
+  "B07V2WSPBN": {
+   "tokens": [
+    "عطر",
+    "الورنج",
+    "او",
+    "دي",
+    "تواليت",
+    "برايحه",
+    "عطر",
+    "تدوم",
+    "طويله",
+    "للنساء",
+    "من",
+    "انشانتور",
+    "100",
+    "مل"
+   ],
+   "price": 310.0,
+   "t": 1798057530.971518,
+   "asin": "B07V2WSPBN"
+  },
+  "B07TKKDYN3": {
+   "tokens": [
+    "ماكينه",
+    "صنع",
+    "القهوه",
+    "قابله",
+    "للبرمجه",
+    "بشاشه",
+    "ال",
+    "سي",
+    "دي",
+    "من",
+    "بلاك",
+    "اند",
+    "ديكر",
+    "dcm85",
+    "b5",
+    "900",
+    "وات",
+    "اسود",
+    "وفضي",
+    "ماده",
+    "صناعيه"
+   ],
+   "price": 2937.0,
+   "t": 1798057530.971518,
+   "asin": "B07TKKDYN3"
   }
  },
  "price_history": {
