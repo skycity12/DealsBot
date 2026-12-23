@@ -11799,6 +11799,14 @@
   "B09CF1KHPR": {
    "price": 132.99,
    "t": 1798025763.9538548
+  },
+  "grp:590787d62df3fc94": {
+   "price": 1.0,
+   "t": 1798026036.474501
+  },
+  "B0D2W11LXN": {
+   "price": 137.0,
+   "t": 1798026049.754529
   }
  },
  "fps": {
@@ -14234,11 +14242,11 @@
   "3 بانتي للنساء من ديفاكتو مقاس s|161.00": 1798024828.8718739,
   "زيت محرك من شل بلزوجه 15w 50، سعه|1181.00": 1798025432.4717097,
   "bugaboo donkey 5|16808.00": 1798025741.941938,
-  "عبوه قهوه بخلطه محمصه غامقه من ابو عوف|132.99": 1798025741.941938
+  "عبوه قهوه بخلطه محمصه غامقه من ابو عوف|132.99": 1798025741.941938,
+  "تيشرت من فايروود|137.00": 1798026030.9778233
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34689": 1797766838.485125,
    "AmazonEgyptOffers/24149": 1797767425.8746393,
    "EgyDiscounts/14346": 1797768336.30552,
    "Mego_Reviews/34690": 1797768640.506027,
@@ -14837,7 +14845,9 @@
    "Mego_Reviews/34867": 1798025432.4717097,
    "Mego_Reviews/34868": 1798025432.4717097,
    "EgyDiscounts/14419": 1798025741.941938,
-   "AmazonEgyptOffers/24315": 1798025741.941938
+   "AmazonEgyptOffers/24315": 1798025741.941938,
+   "Mego_Reviews/34869": 1798026030.9778233,
+   "Mego_Reviews/34870": 1798026030.9778233
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16813,27 +16823,27 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 3760,
-    "lead_new.Mego_Reviews": 50,
+    "lead_read.Mego_Reviews": 3780,
+    "lead_new.Mego_Reviews": 52,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3110,
-    "lead_new.Deals3alMashy": 37,
+    "lead_read.Deals3alMashy": 3129,
+    "lead_new.Deals3alMashy": 38,
     "direct_split": 28,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3144,
+    "lead_read.EgyDiscounts": 3163,
     "lead_new.EgyDiscounts": 27,
-    "lead_read.AmazonEgyptOffers": 3320,
-    "lead_new.AmazonEgyptOffers": 80,
-    "direct_image_source": 62,
+    "lead_read.AmazonEgyptOffers": 3340,
+    "lead_new.AmazonEgyptOffers": 84,
+    "direct_image_source": 64,
     "lead_published.AmazonEgyptOffers": 15,
-    "direct_single": 65,
-    "fb_skipped_cap": 68,
+    "direct_single": 66,
+    "fb_skipped_cap": 70,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 32,
-    "direct_grouped": 5,
+    "lead_published.Mego_Reviews": 34,
+    "direct_grouped": 6,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 64,
+    "direct_deferred_run_cap": 69,
     "lead_published.Deals3alMashy": 14,
     "lead_published.EgyDiscounts": 9,
     "skip_on_channel": 22,
@@ -16845,22 +16855,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T13:36:22+02:00",
+   "at": "2026-12-23T13:41:06+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 19,
-    "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 1,
+    "lead_new.Mego_Reviews": 2,
     "direct_image_source": 2,
-    "lead_published.EgyDiscounts": 1,
-    "direct_single": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_grouped": 1,
     "fb_skipped_cap": 2,
+    "direct_single": 1,
+    "lead_read.Deals3alMashy": 19,
+    "lead_new.Deals3alMashy": 1,
+    "direct_deferred_run_cap": 5,
+    "lead_read.EgyDiscounts": 19,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 5,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 4
+    "lead_new.AmazonEgyptOffers": 4
    }
   },
   "block_log": [
@@ -20444,6 +20454,14 @@
    "AmazonEgyptOffers/24315": {
     "h": "3bbd3370927be84b",
     "t": 1798025741.941938
+   },
+   "Mego_Reviews/34869": {
+    "h": "0bb8fd65f1a8de00",
+    "t": 1798026030.9778233
+   },
+   "Mego_Reviews/34870": {
+    "h": "f9739b9b49260757",
+    "t": 1798026030.9778233
    }
   },
   "done": {
@@ -21305,6 +21323,24 @@
       "price": 132.99
      }
     }
+   },
+   "Mego_Reviews/34869": {
+    "t": 1798026030.9778233,
+    "deals": {
+     "grp:590787d62df3fc94": {
+      "seg": "3412de07c7ef825b",
+      "price": null
+     }
+    }
+   },
+   "Mego_Reviews/34870": {
+    "t": 1798026030.9778233,
+    "deals": {
+     "B0D2W11LXN": {
+      "seg": "f345d501b27b4923",
+      "price": 137.0
+     }
+    }
    }
   },
   "repairs": {
@@ -22014,6 +22050,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B09CF1KHPR?tag=offershunte0f-21",
     "price": 132.99,
+    "list_price": null,
+    "disc": 0
+   },
+   "3583": {
+    "fp": null,
+    "hash": "45da23628b425b1e",
+    "t": 1798026030.9778233,
+    "asin": "grp:590787d62df3fc94",
+    "img": "source",
+    "link": "https://www.amazon.eg/-/ar/promotion/psp/A2EMES7OKKPI28?tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "3584": {
+    "fp": "تيشرت من فايروود|137.00",
+    "hash": "d6696883ec5cdf24",
+    "t": 1798026030.9778233,
+    "asin": "B0D2W11LXN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D2W11LXN?th=1&psc=1&tag=offershunte0f-21",
+    "price": 137.0,
     "list_price": null,
     "disc": 0
    }
@@ -23071,6 +23129,16 @@
    "price": 132.99,
    "t": 1798025741.941938,
    "asin": "B09CF1KHPR"
+  },
+  "B0D2W11LXN": {
+   "tokens": [
+    "تيشرت",
+    "من",
+    "فايروود"
+   ],
+   "price": 137.0,
+   "t": 1798026030.9778233,
+   "asin": "B0D2W11LXN"
   }
  },
  "price_history": {
