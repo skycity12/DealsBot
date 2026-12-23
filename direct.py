@@ -1589,6 +1589,24 @@ def _channel_post(handle, message_id, get=None):
     return None, None
 
 
+def _source_picture_for_asin(sc, s, asin, fetch=None):
+    """The picture of the recent source post that carried this ASIN, for
+    repairing a logo-card post when Amazon serves no picture."""
+    fetch = fetch or _fetch
+    chans = list(dict.fromkeys(c for c in map(sc._norm_chan, s.get("lead_channels", [])) if c))
+    for ch in chans:
+        try:
+            posts = fetch(ch, max_age_minutes=780, max_pages=5) if fetch is _fetch else fetch(ch)
+        except Exception:
+            continue
+        for post in posts:
+            if any(asin in (u or "") for u in post.get("urls") or []):
+                img = source_image(sc, post.get("photo"), s)
+                if img is not None:
+                    return img
+    return None
+
+
 def repair_image_posts(sc, s, book, now, get=None):
     """Replace the logo card on posts that went out without a product picture:
     the two the owner named, plus any recent registry entry marked img=none.
@@ -1615,8 +1633,10 @@ def repair_image_posts(sc, s, book, now, get=None):
             continue
         img = amazon_image(sc, info["asin"], s)
         if img is None:
+            img = _source_picture_for_asin(sc, s, info["asin"])
+        if img is None:
             repairs[key] = {"attempts": int(rec.get("attempts") or 0) + 1,
-                            "done": False, "t": now}
+                            "done": False, "t": now, "reason": "no_image"}
             print(f"[repair] #{mid}: still no product picture for {info['asin']} "
                   f"(attempt {repairs[key]['attempts']}/3)")
             continue
@@ -1630,7 +1650,9 @@ def repair_image_posts(sc, s, book, now, get=None):
         ok = bool(card and caption and edit_media(
             int(mid), card, caption, link, s.get("channel_handle", "")))
         repairs[key] = {"attempts": int(rec.get("attempts") or 0) + 1,
-                        "done": ok, "t": now}
+                        "done": ok, "t": now,
+                        "reason": "ok" if ok else ("no_caption" if not caption
+                                                    else "edit_failed")}
         if ok and str(mid) in (book.get("published") or {}):
             book["published"][str(mid)]["img"] = "amazon-repaired"
         print(f"[repair] #{mid}: {'picture fixed' if ok else 'media edit failed'} "
