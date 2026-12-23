@@ -9485,8 +9485,8 @@
    "t": 1797375630.903435
   },
   "B0GLMJKNYG": {
-   "price": 1257.88,
-   "t": 1797401429.8983667
+   "price": 1305.0,
+   "t": 1798017954.5481467
   },
   "B0F8BJVR57": {
    "price": 4997.41,
@@ -11695,6 +11695,10 @@
   "B07QJ7SWHN": {
    "price": 34.0,
    "t": 1798016140.814206
+  },
+  "B0F2BH7TRZ": {
+   "price": 1586.0,
+   "t": 1798017965.6774564
   }
  },
  "fps": {
@@ -14100,11 +14104,12 @@
   "سيروم hyaltoin flooding smoothie من eqqualberry حجم 30|630.00": 1798015829.038368,
   "علبتين فول مدمس ساده من هارفست، 400 جم|34.00": 1798016134.078041,
   "مجموعه هدايا كلوب دي نوي من ارماف للنساء|1921.00": 1798017028.917135,
-  "لوشن الشمس بعامل وقايه من الشمس 200 مل|176.00": 1798017028.917135
+  "لوشن الشمس بعامل وقايه من الشمس 200 مل|176.00": 1798017028.917135,
+  "موزع هب usb c بتصميم محطه عمل مكتبيه|1305.00": 1798017948.004116,
+  "كوتشي كلاود فوم من اديداس|1586.00": 1798017948.004116
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34676": 1797758440.6306484,
    "Mego_Reviews/34677": 1797759033.235273,
    "Mego_Reviews/34678": 1797759330.8341267,
    "Mego_Reviews/34680": 1797760530.4577587,
@@ -14691,7 +14696,9 @@
    "Mego_Reviews/34842": 1798015829.038368,
    "Mego_Reviews/34843": 1798016134.078041,
    "Mego_Reviews/34844": 1798017028.917135,
-   "Mego_Reviews/34845": 1798017028.917135
+   "Mego_Reviews/34845": 1798017028.917135,
+   "Mego_Reviews/34846": 1798017948.004116,
+   "Mego_Reviews/34847": 1798017948.004116
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16667,24 +16674,24 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 2780,
-    "lead_new.Mego_Reviews": 26,
+    "lead_read.Mego_Reviews": 2800,
+    "lead_new.Mego_Reviews": 28,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 2629,
+    "lead_read.Deals3alMashy": 2646,
     "lead_new.Deals3alMashy": 32,
     "direct_split": 20,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 2631,
+    "lead_read.EgyDiscounts": 2650,
     "lead_new.EgyDiscounts": 17,
-    "lead_read.AmazonEgyptOffers": 2780,
+    "lead_read.AmazonEgyptOffers": 2800,
     "lead_new.AmazonEgyptOffers": 59,
-    "direct_image_source": 30,
+    "direct_image_source": 32,
     "lead_published.AmazonEgyptOffers": 10,
-    "direct_single": 35,
-    "fb_skipped_cap": 36,
+    "direct_single": 37,
+    "fb_skipped_cap": 38,
     "direct_skip_no_product": 3,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 14,
+    "lead_published.Mego_Reviews": 16,
     "direct_grouped": 2,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 55,
@@ -16696,10 +16703,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T11:20:35+02:00",
+   "at": "2026-12-23T11:26:17+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 17,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -20101,6 +20112,14 @@
    "Mego_Reviews/34845": {
     "h": "7c028a38f01b63c2",
     "t": 1798017028.917135
+   },
+   "Mego_Reviews/34846": {
+    "h": "b921478d579afd02",
+    "t": 1798017948.004116
+   },
+   "Mego_Reviews/34847": {
+    "h": "f2b0717a2f5b2bd5",
+    "t": 1798017948.004116
    }
   },
   "done": {
@@ -20536,6 +20555,24 @@
       "price": 176.0
      }
     }
+   },
+   "Mego_Reviews/34846": {
+    "t": 1798017948.004116,
+    "deals": {
+     "B0GLMJKNYG": {
+      "seg": "3f610a9756e713cc",
+      "price": 1305.0
+     }
+    }
+   },
+   "Mego_Reviews/34847": {
+    "t": 1798017948.004116,
+    "deals": {
+     "B0F2BH7TRZ": {
+      "seg": "59a397913eaecdea",
+      "price": 1586.0
+     }
+    }
    }
   },
   "repairs": {
@@ -20884,6 +20921,28 @@
     "price": 176.0,
     "list_price": null,
     "disc": 0
+   },
+   "3550": {
+    "fp": "موزع هب usb c بتصميم محطه عمل مكتبيه|1305.00",
+    "hash": "7084518be188af6d",
+    "t": 1798017948.004116,
+    "asin": "B0GLMJKNYG",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GLMJKNYG?tag=offershunte0f-21",
+    "price": 1305.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3551": {
+    "fp": "كوتشي كلاود فوم من اديداس|1586.00",
+    "hash": "7f13b7959cafc27f",
+    "t": 1798017948.004116,
+    "asin": "B0F2BH7TRZ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F2BH7TRZ?th=1&psc=1&tag=offershunte0f-21",
+    "price": 1586.0,
+    "list_price": 4799.0,
+    "disc": 66
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -21454,6 +21513,38 @@
    "price": 176.0,
    "t": 1798017028.917135,
    "asin": "B06XHPMN71"
+  },
+  "B0GLMJKNYG": {
+   "tokens": [
+    "موزع",
+    "هب",
+    "usb",
+    "بتصميم",
+    "محطه",
+    "عمل",
+    "مكتبيه",
+    "officedok",
+    "من",
+    "aukey",
+    "موديل",
+    "uh",
+    "cuh02"
+   ],
+   "price": 1305.0,
+   "t": 1798017948.004116,
+   "asin": "B0GLMJKNYG"
+  },
+  "B0F2BH7TRZ": {
+   "tokens": [
+    "كوتشي",
+    "كلاود",
+    "فوم",
+    "من",
+    "اديداس"
+   ],
+   "price": 1586.0,
+   "t": 1798017948.004116,
+   "asin": "B0F2BH7TRZ"
   }
  },
  "price_history": {
