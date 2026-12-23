@@ -14555,7 +14555,8 @@
    "Mego_Reviews/34833": 1797994841.7591126,
    "Mego_Reviews/34834": 1797995131.227328,
    "Mego_Reviews/34835": 1798006244.6292245,
-   "Mego_Reviews/34836": 1798006540.5288627
+   "Mego_Reviews/34836": 1798006540.5288627,
+   "Mego_Reviews/34837": 1798007753.78933
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16531,16 +16532,16 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 2080,
-    "lead_new.Mego_Reviews": 8,
-    "direct_skip_quality": 32,
-    "lead_read.Deals3alMashy": 1768,
+    "lead_read.Mego_Reviews": 2100,
+    "lead_new.Mego_Reviews": 9,
+    "direct_skip_quality": 33,
+    "lead_read.Deals3alMashy": 1785,
     "lead_new.Deals3alMashy": 10,
     "direct_split": 7,
     "direct_skip_no_title": 2,
-    "lead_read.EgyDiscounts": 1966,
+    "lead_read.EgyDiscounts": 1985,
     "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 2080,
+    "lead_read.AmazonEgyptOffers": 2100,
     "lead_new.AmazonEgyptOffers": 13,
     "direct_image_source": 1,
     "lead_published.AmazonEgyptOffers": 1,
@@ -16551,10 +16552,11 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T08:30:48+02:00",
+   "at": "2026-12-23T08:35:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_skip_quality": 1,
     "lead_read.Deals3alMashy": 17,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -19884,6 +19886,10 @@
    "Mego_Reviews/34836": {
     "h": "97b91814158aaa99",
     "t": 1798006540.5288627
+   },
+   "Mego_Reviews/34837": {
+    "h": "08a92e89c70cd94e",
+    "t": 1798007753.78933
    }
   },
   "done": {
@@ -20237,6 +20243,15 @@
      "B0GY97MPT2": {
       "seg": "dd5dbe90a5748e0d",
       "price": 200.0
+     }
+    }
+   },
+   "Mego_Reviews/34837": {
+    "t": 1798007753.78933,
+    "deals": {
+     "B091Q7TL1D": {
+      "seg": "ac1e5a89a3c1438b",
+      "price": 1477.0
      }
     }
    }
@@ -41930,7 +41945,17 @@
     [
      1797789670.7180734,
      1641.0
+    ],
+    [
+     1798007753.78933,
+     1477.0
     ]
+   ],
+   "tokens": [
+    "عربه",
+    "اطفال",
+    "من",
+    "ارجو"
    ]
   },
   "B0D4VJJZTM": {
