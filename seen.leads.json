@@ -9822,7 +9822,7 @@
   },
   "B00UGC39SW": {
    "price": 99.0,
-   "t": 1797506175.1658952
+   "t": 1798040460.9555674
   },
   "B09L8LNQBB": {
    "price": 1921.0,
@@ -14450,7 +14450,8 @@
   "تيشرت عصري بولو باكمام قصيره للرجال من سوتكس|165.00": 1798038930.5249443,
   "دعامه ركبه طبيه مع دعم السيليكون، شبكيه رماديه|165.00": 1798039230.4597886,
   "6 منهم aa|139.00": 1798039834.1258278,
-  "ماكينه حلاقه فلامينجو للنساء من ايليت شفره صلبه|19.00": 1798040131.3197546
+  "ماكينه حلاقه فلامينجو للنساء من ايليت شفره صلبه|19.00": 1798040131.3197546,
+  "قهوه بالهيل اليمني بوزن 200 جرام فاتح|99.00": 1798040455.5727303
  },
  "leads": {
   "posts": {
@@ -15067,7 +15068,9 @@
    "AmazonEgyptOffers/24344": 1798039230.4597886,
    "Mego_Reviews/34882": 1798039834.1258278,
    "EgyDiscounts/14424": 1798040131.3197546,
-   "AmazonEgyptOffers/24345": 1798040131.3197546
+   "AmazonEgyptOffers/24345": 1798040131.3197546,
+   "Mego_Reviews/34883": 1798040455.5727303,
+   "EgyDiscounts/14425": 1798040455.5727303
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17043,30 +17046,30 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4720,
-    "lead_new.Mego_Reviews": 65,
+    "lead_read.Mego_Reviews": 4740,
+    "lead_new.Mego_Reviews": 66,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 4069,
+    "lead_read.Deals3alMashy": 4089,
     "lead_new.Deals3alMashy": 76,
     "direct_split": 54,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4100,
-    "lead_new.EgyDiscounts": 37,
-    "lead_read.AmazonEgyptOffers": 4360,
+    "lead_read.EgyDiscounts": 4120,
+    "lead_new.EgyDiscounts": 38,
+    "lead_read.AmazonEgyptOffers": 4380,
     "lead_new.AmazonEgyptOffers": 139,
-    "direct_image_source": 110,
+    "direct_image_source": 111,
     "lead_published.AmazonEgyptOffers": 30,
-    "direct_single": 113,
-    "fb_skipped_cap": 118,
+    "direct_single": 114,
+    "fb_skipped_cap": 119,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 45,
+    "lead_published.Mego_Reviews": 46,
     "direct_grouped": 9,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 112,
     "lead_published.Deals3alMashy": 32,
     "lead_published.EgyDiscounts": 15,
-    "skip_on_channel": 52,
+    "skip_on_channel": 53,
     "direct_image_source_split": 7,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 6,
@@ -17076,21 +17079,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T17:35:50+02:00",
+   "at": "2026-12-23T17:41:08+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 1,
     "skip_on_channel": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -20962,6 +20965,14 @@
    "AmazonEgyptOffers/24345": {
     "h": "98b29e8853ea4e6d",
     "t": 1798040131.3197546
+   },
+   "Mego_Reviews/34883": {
+    "h": "c7164e0c7aaa103b",
+    "t": 1798040455.5727303
+   },
+   "EgyDiscounts/14425": {
+    "h": "ddc1424d3f3bd783",
+    "t": 1798040455.5727303
    }
   },
   "done": {
@@ -22503,6 +22514,24 @@
       "price": 19.0
      }
     }
+   },
+   "Mego_Reviews/34883": {
+    "t": 1798040455.5727303,
+    "deals": {
+     "B00UGC39SW": {
+      "seg": "41a8748aa9454185",
+      "price": 99.0
+     }
+    }
+   },
+   "EgyDiscounts/14425": {
+    "t": 1798040455.5727303,
+    "deals": {
+     "B0FXH9N788": {
+      "seg": "6338bdbda2cbcb18",
+      "price": 139.0
+     }
+    }
    }
   },
   "repairs": {
@@ -23784,6 +23813,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DYZ3GNCL?tag=offershunte0f-21",
     "price": 19.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3635": {
+    "fp": "قهوه بالهيل اليمني بوزن 200 جرام فاتح|99.00",
+    "hash": "a84145d13f71e954",
+    "t": 1798040455.5727303,
+    "asin": "B00UGC39SW",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B00UGC39SW?tag=offershunte0f-21",
+    "price": 99.0,
     "list_price": null,
     "disc": 0
    }
@@ -25648,6 +25688,20 @@
    "price": 19.0,
    "t": 1798040131.3197546,
    "asin": "B0DYZ3GNCL"
+  },
+  "B00UGC39SW": {
+   "tokens": [
+    "قهوه",
+    "بالهيل",
+    "اليمني",
+    "بوزن",
+    "200",
+    "جرام",
+    "فاتح"
+   ],
+   "price": 99.0,
+   "t": 1798040455.5727303,
+   "asin": "B00UGC39SW"
   }
  },
  "price_history": {
