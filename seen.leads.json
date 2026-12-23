@@ -11991,6 +11991,14 @@
   "grp:f6e9f8a36f679225": {
    "price": 1.0,
    "t": 1798042839.6280937
+  },
+  "grp:284da8b4bed53efe": {
+   "price": 1.0,
+   "t": 1798043434.533893
+  },
+  "B0CL5M64CR": {
+   "price": 38.0,
+   "t": 1798043443.7453885
   }
  },
  "fps": {
@@ -14480,7 +14488,8 @@
   "مزيل الوبر الالكتروني من سوكاني sk 880|229.00": 1798041330.5229428,
   "حله طهي جرانيت مقاس 24 سم حله طهي|2895.00": 1798041637.683386,
   "حاويات تخزين طعام من امايجا، مصنوعه من البلاستيك،|269.00": 1798041932.7281857,
-  "لعبه حصاله الكترونيه بنمط جهاز صراف الي صغير،|347.00": 1798042231.6544087
+  "لعبه حصاله الكترونيه بنمط جهاز صراف الي صغير،|347.00": 1798042231.6544087,
+  "برطمان مخلل مختلط من العجيبي، 1 كيلوجرام|38.00": 1798043429.4658275
  },
  "leads": {
   "posts": {
@@ -15099,7 +15108,9 @@
    "Mego_Reviews/34886": 1798042231.6544087,
    "Deals3alMashy/19574": 1798042231.6544087,
    "Deals3alMashy/19575": 1798042829.4085352,
-   "Mego_Reviews/34887": 1798043130.2980626
+   "Mego_Reviews/34887": 1798043130.2980626,
+   "Mego_Reviews/34888": 1798043429.4658275,
+   "Mego_Reviews/34889": 1798043429.4658275
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17075,27 +17086,27 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4920,
-    "lead_new.Mego_Reviews": 70,
+    "lead_read.Mego_Reviews": 4940,
+    "lead_new.Mego_Reviews": 72,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 4269,
-    "lead_new.Deals3alMashy": 80,
+    "lead_read.Deals3alMashy": 4289,
+    "lead_new.Deals3alMashy": 81,
     "direct_split": 54,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4300,
+    "lead_read.EgyDiscounts": 4320,
     "lead_new.EgyDiscounts": 39,
-    "lead_read.AmazonEgyptOffers": 4560,
+    "lead_read.AmazonEgyptOffers": 4580,
     "lead_new.AmazonEgyptOffers": 141,
-    "direct_image_source": 118,
+    "direct_image_source": 120,
     "lead_published.AmazonEgyptOffers": 31,
-    "direct_single": 119,
-    "fb_skipped_cap": 125,
+    "direct_single": 120,
+    "fb_skipped_cap": 127,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 47,
-    "direct_grouped": 11,
+    "lead_published.Mego_Reviews": 49,
+    "direct_grouped": 12,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 112,
+    "direct_deferred_run_cap": 113,
     "lead_published.Deals3alMashy": 36,
     "lead_published.EgyDiscounts": 16,
     "skip_on_channel": 56,
@@ -17108,13 +17119,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T18:25:40+02:00",
+   "at": "2026-12-23T18:30:55+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 2,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 2,
+    "direct_single": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -21042,6 +21058,14 @@
    "Mego_Reviews/34887": {
     "h": "36ec835445e0150d",
     "t": 1798043130.2980626
+   },
+   "Mego_Reviews/34888": {
+    "h": "2d009a5a1cc77d20",
+    "t": 1798043429.4658275
+   },
+   "Mego_Reviews/34889": {
+    "h": "82de5f690cb6dde1",
+    "t": 1798043429.4658275
    }
   },
   "done": {
@@ -22691,6 +22715,24 @@
       "price": 135.0
      }
     }
+   },
+   "Mego_Reviews/34888": {
+    "t": 1798043429.4658275,
+    "deals": {
+     "grp:284da8b4bed53efe": {
+      "seg": "8b2612695ed2545f",
+      "price": null
+     }
+    }
+   },
+   "Mego_Reviews/34889": {
+    "t": 1798043429.4658275,
+    "deals": {
+     "B0CL5M64CR": {
+      "seg": "f650f5756d359cf8",
+      "price": 38.0
+     }
+    }
    }
   },
   "repairs": {
@@ -24060,6 +24102,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/promotion/psp/A1NTTAV9A772FV?tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "3643": {
+    "fp": null,
+    "hash": "1c4a907fec59cc25",
+    "t": 1798043429.4658275,
+    "asin": "grp:284da8b4bed53efe",
+    "img": "source",
+    "link": "https://www.amazon.eg/-/en/promotion/psp/A1NTTAV9A772FV?tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "3644": {
+    "fp": "برطمان مخلل مختلط من العجيبي، 1 كيلوجرام|38.00",
+    "hash": "f0620dbfdc0879fe",
+    "t": 1798043429.4658275,
+    "asin": "B0CL5M64CR",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CL5M64CR?tag=offershunte0f-21",
+    "price": 38.0,
     "list_price": null,
     "disc": 0
    }
@@ -26048,6 +26112,19 @@
    "price": 347.0,
    "t": 1798042231.6544087,
    "asin": "B0DXD8FH6T"
+  },
+  "B0CL5M64CR": {
+   "tokens": [
+    "برطمان",
+    "مخلل",
+    "مختلط",
+    "من",
+    "العجيبي",
+    "كيلوجرام"
+   ],
+   "price": 38.0,
+   "t": 1798043429.4658275,
+   "asin": "B0CL5M64CR"
   }
  },
  "price_history": {
