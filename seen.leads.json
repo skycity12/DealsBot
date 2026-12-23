@@ -5278,7 +5278,7 @@
   },
   "B09YDD7G8Y": {
    "price": 210.0,
-   "t": 1797879038.9711106
+   "t": 1798055162.280523
   },
   "B0CBKK5BF8": {
    "price": 92.94,
@@ -6762,7 +6762,7 @@
   },
   "B01BRGLKPE": {
    "price": 480.0,
-   "t": 1796758877.8220537
+   "t": 1798055151.0628023
   },
   "B0BVMVX5B4": {
    "price": 46.64,
@@ -14693,7 +14693,9 @@
   "كوتشي الشمواه من lcw|499.00": 1798054548.382053,
   "علبه كيت كات مكونه من اصبعين17 7 جرام|54.00": 1798054548.382053,
   "ساندويتش بسكويت كاكاو بكريمه الكاكاو من كوكو لافرز،|74.00": 1798054831.7923367,
-  "ام اند امز شوكولاته بالحليب مع قشره ملونه،|96.00": 1798054831.7923367
+  "ام اند امز شوكولاته بالحليب مع قشره ملونه،|96.00": 1798054831.7923367,
+  "ايكيا اطباق اوفتاست باللون الابيض، 25 سم ،|480.00": 1798055141.697786,
+  "وعاء غسيل ارز فولاذ مقاوم للصدا، 180 سم،|210.00": 1798055141.697786
  },
  "leads": {
   "posts": {
@@ -15336,7 +15338,9 @@
    "EgyDiscounts/14438": 1798053344.9705198,
    "Deals3alMashy/19598": 1798054255.2487752,
    "Mego_Reviews/34909": 1798054548.382053,
-   "Mego_Reviews/34910": 1798054831.7923367
+   "Mego_Reviews/34910": 1798054831.7923367,
+   "Deals3alMashy/19599": 1798055141.697786,
+   "Deals3alMashy/19600": 1798055141.697786
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17312,28 +17316,28 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5720,
+    "lead_read.Mego_Reviews": 5740,
     "lead_new.Mego_Reviews": 97,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 5069,
-    "lead_new.Deals3alMashy": 119,
+    "lead_read.Deals3alMashy": 5089,
+    "lead_new.Deals3alMashy": 122,
     "direct_split": 80,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 5100,
-    "lead_new.EgyDiscounts": 58,
-    "lead_read.AmazonEgyptOffers": 5360,
+    "lead_read.EgyDiscounts": 5120,
+    "lead_new.EgyDiscounts": 59,
+    "lead_read.AmazonEgyptOffers": 5380,
     "lead_new.AmazonEgyptOffers": 213,
-    "direct_image_source": 156,
+    "direct_image_source": 158,
     "lead_published.AmazonEgyptOffers": 37,
-    "direct_single": 160,
-    "fb_skipped_cap": 174,
+    "direct_single": 162,
+    "fb_skipped_cap": 176,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 67,
     "direct_grouped": 20,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 201,
-    "lead_published.Deals3alMashy": 54,
+    "direct_deferred_run_cap": 203,
+    "lead_published.Deals3alMashy": 56,
     "lead_published.EgyDiscounts": 22,
     "skip_on_channel": 86,
     "direct_image_source_split": 20,
@@ -17345,21 +17349,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T21:41:02+02:00",
+   "at": "2026-12-23T21:46:13+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_split": 3,
-    "skip_on_channel": 1,
-    "direct_image_source_split": 2,
-    "lead_published.Mego_Reviews": 2,
+    "lead_new.Mego_Reviews": 0,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
     "direct_deferred_run_cap": 2,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -21549,6 +21551,14 @@
    "Mego_Reviews/34910": {
     "h": "b14338d4b938e469",
     "t": 1798054831.7923367
+   },
+   "Deals3alMashy/19599": {
+    "h": "468420ab798afb0c",
+    "t": 1798055141.697786
+   },
+   "Deals3alMashy/19600": {
+    "h": "6bc5c2a9e3d01463",
+    "t": 1798055141.697786
    }
   },
   "done": {
@@ -23828,6 +23838,24 @@
       "price": 96.0
      }
     }
+   },
+   "Deals3alMashy/19599": {
+    "t": 1798055141.697786,
+    "deals": {
+     "B01BRGLKPE": {
+      "seg": "9804365bf7186545",
+      "price": 480.0
+     }
+    }
+   },
+   "Deals3alMashy/19600": {
+    "t": 1798055141.697786,
+    "deals": {
+     "B09YDD7G8Y": {
+      "seg": "a6510bba9db916ca",
+      "price": 210.0
+     }
+    }
    }
   },
   "repairs": {
@@ -25749,6 +25777,28 @@
     "price": 96.0,
     "list_price": null,
     "disc": 0
+   },
+   "3693": {
+    "fp": "ايكيا اطباق اوفتاست باللون الابيض، 25 سم ،|480.00",
+    "hash": "fc23000d7e15e058",
+    "t": 1798055141.697786,
+    "asin": "B01BRGLKPE",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B01BRGLKPE?psc=1&tag=offershunte0f-21",
+    "price": 480.0,
+    "list_price": 713.0,
+    "disc": 32
+   },
+   "3694": {
+    "fp": "وعاء غسيل ارز فولاذ مقاوم للصدا، 180 سم،|210.00",
+    "hash": "0f1a21049db060a5",
+    "t": 1798055141.697786,
+    "asin": "B09YDD7G8Y",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09YDD7G8Y?tag=offershunte0f-21",
+    "price": 210.0,
+    "list_price": 738.0,
+    "disc": 71
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -28440,6 +28490,55 @@
    "price": 96.0,
    "t": 1798054831.7923367,
    "asin": "B0BWC4MV6V"
+  },
+  "B01BRGLKPE": {
+   "tokens": [
+    "ايكيا",
+    "اطباق",
+    "اوفتاست",
+    "باللون",
+    "الابيض",
+    "25",
+    "سم",
+    "عبوه",
+    "من",
+    "قطع"
+   ],
+   "price": 480.0,
+   "t": 1798055141.697786,
+   "asin": "B01BRGLKPE"
+  },
+  "B09YDD7G8Y": {
+   "tokens": [
+    "وعاء",
+    "غسيل",
+    "ارز",
+    "فولاذ",
+    "مقاوم",
+    "للصدا",
+    "180",
+    "سم",
+    "فضي",
+    "قطع",
+    "طقم",
+    "مبشره",
+    "ومصفاه",
+    "ووعاء",
+    "للمطبخ",
+    "متعدد",
+    "الوظايف",
+    "في",
+    "وعاء",
+    "لصنع",
+    "السلطه",
+    "حوض",
+    "مصفاه",
+    "متعدد",
+    "الوظايف"
+   ],
+   "price": 210.0,
+   "t": 1798055141.697786,
+   "asin": "B09YDD7G8Y"
   }
  },
  "price_history": {
