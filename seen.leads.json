@@ -11711,6 +11711,10 @@
   "B07H4RWMYF": {
    "price": 33.0,
    "t": 1798019437.9567833
+  },
+  "B0GXG44PGS": {
+   "price": 129.0,
+   "t": 1798020034.4558609
   }
  },
  "fps": {
@@ -14121,7 +14125,8 @@
   "كوتشي كلاود فوم من اديداس|1586.00": 1798017948.004116,
   "مطحنه وماكينه تحضير الاسبريسو من ويننج ستار 15|11454.00": 1798018529.8173409,
   "دراجه جبليه اكس رايدر بفرامل قرصيه مقاس 20|3228.00": 1798018849.4381304,
-  "سانتيه جو اون بروتين بار شوكولاته وفانيليا 50|33.00": 1798019431.3507497
+  "سانتيه جو اون بروتين بار شوكولاته وفانيليا 50|33.00": 1798019431.3507497,
+  "مشترك الاماكن الضيقه بمنفذين شوكو ومنفذ universal مع|129.00": 1798020028.0814183
  },
  "leads": {
   "posts": {
@@ -14715,7 +14720,8 @@
    "EgyDiscounts/14413": 1798018849.4381304,
    "Mego_Reviews/34848": 1798018849.4381304,
    "EgyDiscounts/14414": 1798018849.4381304,
-   "Mego_Reviews/34849": 1798019431.3507497
+   "Mego_Reviews/34849": 1798019431.3507497,
+   "Mego_Reviews/34850": 1798020028.0814183
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16691,24 +16697,24 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 3000,
-    "lead_new.Mego_Reviews": 31,
+    "lead_read.Mego_Reviews": 3040,
+    "lead_new.Mego_Reviews": 32,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 2748,
+    "lead_read.Deals3alMashy": 2765,
     "lead_new.Deals3alMashy": 32,
     "direct_split": 24,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 2764,
+    "lead_read.EgyDiscounts": 2783,
     "lead_new.EgyDiscounts": 21,
-    "lead_read.AmazonEgyptOffers": 2920,
+    "lead_read.AmazonEgyptOffers": 2940,
     "lead_new.AmazonEgyptOffers": 59,
-    "direct_image_source": 36,
+    "direct_image_source": 37,
     "lead_published.AmazonEgyptOffers": 10,
-    "direct_single": 40,
-    "fb_skipped_cap": 42,
+    "direct_single": 41,
+    "fb_skipped_cap": 43,
     "direct_skip_no_product": 3,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 18,
+    "lead_published.Mego_Reviews": 19,
     "direct_grouped": 3,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 55,
@@ -16722,10 +16728,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T11:55:30+02:00",
+   "at": "2026-12-23T12:00:43+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 40,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 17,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -20155,6 +20165,10 @@
    "Mego_Reviews/34849": {
     "h": "b3b041e1e73f7143",
     "t": 1798019431.3507497
+   },
+   "Mego_Reviews/34850": {
+    "h": "1ab583b2acb7a8df",
+    "t": 1798020028.0814183
    }
   },
   "done": {
@@ -20657,6 +20671,15 @@
       "price": 33.0
      }
     }
+   },
+   "Mego_Reviews/34850": {
+    "t": 1798020028.0814183,
+    "deals": {
+     "B0GXG44PGS": {
+      "seg": "b28c8f0d2546ac1f",
+      "price": 129.0
+     }
+    }
    }
   },
   "repairs": {
@@ -21069,6 +21092,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B07H4RWMYF?psc=1&tag=offershunte0f-21",
     "price": 33.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3556": {
+    "fp": "مشترك الاماكن الضيقه بمنفذين شوكو ومنفذ universal مع|129.00",
+    "hash": "2e355b4af9e79fbd",
+    "t": 1798020028.0814183,
+    "asin": "B0GXG44PGS",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GXG44PGS?th=1&tag=offershunte0f-21",
+    "price": 129.0,
     "list_price": null,
     "disc": 0
    }
@@ -21725,6 +21759,25 @@
    "price": 33.0,
    "t": 1798019431.3507497,
    "asin": "B07H4RWMYF"
+  },
+  "B0GXG44PGS": {
+   "tokens": [
+    "مشترك",
+    "الاماكن",
+    "الضيقه",
+    "بمنفذين",
+    "شوكو",
+    "ومنفذ",
+    "universal",
+    "مع",
+    "سلك",
+    "متر",
+    "من",
+    "ilock"
+   ],
+   "price": 129.0,
+   "t": 1798020028.0814183,
+   "asin": "B0GXG44PGS"
   }
  },
  "price_history": {
