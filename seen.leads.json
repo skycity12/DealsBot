@@ -11735,6 +11735,14 @@
   "B0DMKJ4Q38": {
    "price": 781.0,
    "t": 1798021537.5454733
+  },
+  "B00EOTSSNY": {
+   "price": 540.0,
+   "t": 1798021837.8757474
+  },
+  "B09FZLP55B": {
+   "price": 4996.0,
+   "t": 1798021848.3392022
   }
  },
  "fps": {
@@ -14152,11 +14160,12 @@
   "ماكينه صنع الزبادي من سيتي 8 اكواب الكريمي|399.00": 1798020929.7255838,
   "فاتيكا ناتشورالز شامبو نوريش اند بروتكت 180 مل|54.00": 1798020929.7255838,
   "مجفف شعر صغير sk 14028 للسفر، تصميم مدمج|280.00": 1798020929.7255838,
-  "زيت موتور 20 وات 50 من كاسترول|781.00": 1798021532.0162203
+  "زيت موتور 20 وات 50 من كاسترول|781.00": 1798021532.0162203,
+  "اضافات زيت لحمايه المحرك من ليكوي مولي زيت|540.00": 1798021832.444708,
+  "عجان ستاند 3 في 1 1200 وات 6|4996.00": 1798021832.444708
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34681": 1797762631.7859175,
    "Mego_Reviews/34682": 1797763230.9236414,
    "Deals3alMashy/19322": 1797763230.9236414,
    "Deals3alMashy/19323": 1797763230.9236414,
@@ -14750,7 +14759,9 @@
    "AmazonEgyptOffers/24306": 1798020929.7255838,
    "AmazonEgyptOffers/24307": 1798020929.7255838,
    "AmazonEgyptOffers/24308": 1798020929.7255838,
-   "Mego_Reviews/34853": 1798021532.0162203
+   "Mego_Reviews/34853": 1798021532.0162203,
+   "Mego_Reviews/34854": 1798021832.444708,
+   "Mego_Reviews/34855": 1798021832.444708
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16726,24 +16737,24 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 3240,
-    "lead_new.Mego_Reviews": 35,
+    "lead_read.Mego_Reviews": 3280,
+    "lead_new.Mego_Reviews": 37,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 2850,
+    "lead_read.Deals3alMashy": 2867,
     "lead_new.Deals3alMashy": 32,
     "direct_split": 24,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 2878,
+    "lead_read.EgyDiscounts": 2897,
     "lead_new.EgyDiscounts": 24,
-    "lead_read.AmazonEgyptOffers": 3040,
+    "lead_read.AmazonEgyptOffers": 3060,
     "lead_new.AmazonEgyptOffers": 63,
-    "direct_image_source": 43,
+    "direct_image_source": 45,
     "lead_published.AmazonEgyptOffers": 13,
-    "direct_single": 47,
-    "fb_skipped_cap": 48,
+    "direct_single": 49,
+    "fb_skipped_cap": 50,
     "direct_skip_no_product": 3,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 20,
+    "lead_published.Mego_Reviews": 22,
     "direct_grouped": 3,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 55,
@@ -16758,14 +16769,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T12:25:46+02:00",
+   "at": "2026-12-23T12:30:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 40,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Mego_Reviews": 2,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 17,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -20235,6 +20246,14 @@
    "Mego_Reviews/34853": {
     "h": "67b911009be889c9",
     "t": 1798021532.0162203
+   },
+   "Mego_Reviews/34854": {
+    "h": "2002cb9a161c573f",
+    "t": 1798021832.444708
+   },
+   "Mego_Reviews/34855": {
+    "h": "f808f8b9faffe109",
+    "t": 1798021832.444708
    }
   },
   "done": {
@@ -20827,6 +20846,24 @@
       "price": 781.0
      }
     }
+   },
+   "Mego_Reviews/34854": {
+    "t": 1798021832.444708,
+    "deals": {
+     "B00EOTSSNY": {
+      "seg": "827df487accfa3f0",
+      "price": 540.0
+     }
+    }
+   },
+   "Mego_Reviews/34855": {
+    "t": 1798021832.444708,
+    "deals": {
+     "B09FZLP55B": {
+      "seg": "325cfe84d0414edd",
+      "price": 4996.0
+     }
+    }
    }
   },
   "repairs": {
@@ -21318,6 +21355,28 @@
     "price": 781.0,
     "list_price": null,
     "disc": 0
+   },
+   "3563": {
+    "fp": "اضافات زيت لحمايه المحرك من ليكوي مولي زيت|540.00",
+    "hash": "a92feec266cde19a",
+    "t": 1798021832.444708,
+    "asin": "B00EOTSSNY",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B00EOTSSNY?tag=offershunte0f-21",
+    "price": 540.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3564": {
+    "fp": "عجان ستاند 3 في 1 1200 وات 6|4996.00",
+    "hash": "533db1f097935a52",
+    "t": 1798021832.444708,
+    "asin": "B09FZLP55B",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09FZLP55B?th=1&psc=1&tag=offershunte0f-21",
+    "price": 4996.0,
+    "list_price": 7315.0,
+    "disc": 31
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -22085,6 +22144,40 @@
    "price": 781.0,
    "t": 1798021532.0162203,
    "asin": "B0DMKJ4Q38"
+  },
+  "B00EOTSSNY": {
+   "tokens": [
+    "اضافات",
+    "زيت",
+    "لحمايه",
+    "المحرك",
+    "من",
+    "ليكوي",
+    "مولي",
+    "زيت",
+    "فرامل",
+    "sl6",
+    "دوت",
+    "500",
+    "مل"
+   ],
+   "price": 540.0,
+   "t": 1798021832.444708,
+   "asin": "B00EOTSSNY"
+  },
+  "B09FZLP55B": {
+   "tokens": [
+    "عجان",
+    "ستاند",
+    "في",
+    "1200",
+    "وات",
+    "لتر",
+    "km3025"
+   ],
+   "price": 4996.0,
+   "t": 1798021832.444708,
+   "asin": "B09FZLP55B"
   }
  },
  "price_history": {
