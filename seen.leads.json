@@ -11923,6 +11923,14 @@
   "B093GQJ1X4": {
    "price": 566.0,
    "t": 1798035048.1732166
+  },
+  "B07XG74754": {
+   "price": 394.0,
+   "t": 1798035340.246396
+  },
+  "B0F9X58Y9Z": {
+   "price": 300.0,
+   "t": 1798035349.5525506
   }
  },
  "fps": {
@@ -14394,7 +14402,9 @@
   "ماكينه صنع الساندويتشات 3 في 1 من كينوود،|1699.00": 1798034729.937678,
   "بلوزه جيرسي مطبوعه برقبه دايريه للرجال من ال|179.00": 1798034729.937678,
   "3 كيلوا مسحوق فنش كلاسيك لغساله الاطباق 2|779.00": 1798035028.7861435,
-  "حليب بودره جولد المرحله الثالثه من اس 26،|566.00": 1798035028.7861435
+  "حليب بودره جولد المرحله الثالثه من اس 26،|566.00": 1798035028.7861435,
+  "قميص كاجوال c8315ax منسوج ومزود باكمام قصيره ورقبه|394.00": 1798035334.3012164,
+  "عبوات شفرات حلاقه حورس من 5 شفرات مع|300.00": 1798035334.3012164
  },
  "leads": {
   "posts": {
@@ -15002,7 +15012,9 @@
    "Deals3alMashy/19562": 1798034729.937678,
    "Deals3alMashy/19563": 1798034729.937678,
    "Mego_Reviews/34879": 1798035028.7861435,
-   "Mego_Reviews/34880": 1798035028.7861435
+   "Mego_Reviews/34880": 1798035028.7861435,
+   "Deals3alMashy/19564": 1798035334.3012164,
+   "Deals3alMashy/19565": 1798035334.3012164
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16978,28 +16990,28 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4380,
+    "lead_read.Mego_Reviews": 4400,
     "lead_new.Mego_Reviews": 63,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3729,
-    "lead_new.Deals3alMashy": 66,
-    "direct_split": 48,
+    "lead_read.Deals3alMashy": 3749,
+    "lead_new.Deals3alMashy": 70,
+    "direct_split": 51,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3760,
+    "lead_read.EgyDiscounts": 3780,
     "lead_new.EgyDiscounts": 36,
-    "lead_read.AmazonEgyptOffers": 4020,
-    "lead_new.AmazonEgyptOffers": 124,
-    "direct_image_source": 98,
+    "lead_read.AmazonEgyptOffers": 4040,
+    "lead_new.AmazonEgyptOffers": 125,
+    "direct_image_source": 100,
     "lead_published.AmazonEgyptOffers": 25,
-    "direct_single": 101,
-    "fb_skipped_cap": 106,
+    "direct_single": 103,
+    "fb_skipped_cap": 108,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 44,
     "direct_grouped": 9,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 107,
-    "lead_published.Deals3alMashy": 26,
+    "direct_deferred_run_cap": 110,
+    "lead_published.Deals3alMashy": 28,
     "lead_published.EgyDiscounts": 15,
     "skip_on_channel": 40,
     "direct_image_source_split": 7,
@@ -17011,18 +17023,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T16:11:02+02:00",
+   "at": "2026-12-23T16:16:04+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 2,
+    "lead_new.Mego_Reviews": 0,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 4,
     "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 2,
+    "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
-    "direct_deferred_run_cap": 4,
     "direct_split": 3,
+    "direct_deferred_run_cap": 3,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -20806,6 +20818,14 @@
    "Mego_Reviews/34880": {
     "h": "5ebf3d20fad01cef",
     "t": 1798035028.7861435
+   },
+   "Deals3alMashy/19564": {
+    "h": "21905a079eeb2c17",
+    "t": 1798035334.3012164
+   },
+   "Deals3alMashy/19565": {
+    "h": "ff2a24f15b331748",
+    "t": 1798035334.3012164
    }
   },
   "done": {
@@ -22132,6 +22152,24 @@
       "price": 566.0
      }
     }
+   },
+   "Deals3alMashy/19564": {
+    "t": 1798035334.3012164,
+    "deals": {
+     "B07XG74754": {
+      "seg": "cd456304bdc2e73f",
+      "price": 394.0
+     }
+    }
+   },
+   "Deals3alMashy/19565": {
+    "t": 1798035334.3012164,
+    "deals": {
+     "B0F9X58Y9Z": {
+      "seg": "ad4bec92ef04099f",
+      "price": 300.0
+     }
+    }
    }
   },
   "repairs": {
@@ -23283,6 +23321,28 @@
     "price": 566.0,
     "list_price": null,
     "disc": 0
+   },
+   "3623": {
+    "fp": "قميص كاجوال c8315ax منسوج ومزود باكمام قصيره ورقبه|394.00",
+    "hash": "a2070cdae8ade580",
+    "t": 1798035334.3012164,
+    "asin": "B07XG74754",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07XG74754?th=1&psc=1&tag=offershunte0f-21",
+    "price": 394.0,
+    "list_price": 1299.0,
+    "disc": 69
+   },
+   "3624": {
+    "fp": "عبوات شفرات حلاقه حورس من 5 شفرات مع|300.00",
+    "hash": "639b0f6d38c94bb7",
+    "t": 1798035334.3012164,
+    "asin": "B0F9X58Y9Z",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F9X58Y9Z?psc=1&tag=offershunte0f-21",
+    "price": 300.0,
+    "list_price": 500.0,
+    "disc": 40
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -24921,6 +24981,48 @@
    "price": 566.0,
    "t": 1798035028.7861435,
    "asin": "B093GQJ1X4"
+  },
+  "B07XG74754": {
+   "tokens": [
+    "قميص",
+    "كاجوال",
+    "c8315ax",
+    "منسوج",
+    "ومزود",
+    "باكمام",
+    "قصيره",
+    "ورقبه",
+    "بولو",
+    "للرجال",
+    "بقصه",
+    "عاديه",
+    "من",
+    "ديفاكتو"
+   ],
+   "price": 394.0,
+   "t": 1798035334.3012164,
+   "asin": "B07XG74754"
+  },
+  "B0F9X58Y9Z": {
+   "tokens": [
+    "عبوات",
+    "شفرات",
+    "حلاقه",
+    "حورس",
+    "من",
+    "شفرات",
+    "مع",
+    "رووس",
+    "غيار",
+    "لحلاقه",
+    "ناعمه",
+    "ودقيقه",
+    "من",
+    "لورد"
+   ],
+   "price": 300.0,
+   "t": 1798035334.3012164,
+   "asin": "B0F9X58Y9Z"
   }
  },
  "price_history": {
