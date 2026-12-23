@@ -11979,6 +11979,10 @@
   "B0CCSRFLKK": {
    "price": 2895.0,
    "t": 1798041643.5665832
+  },
+  "B087Q52HS3": {
+   "price": 269.0,
+   "t": 1798041939.8006108
   }
  },
  "fps": {
@@ -14466,7 +14470,8 @@
   "قهوه بالهيل اليمني بوزن 200 جرام فاتح|99.00": 1798040455.5727303,
   "مبرد مياه كولدير كلاسيك تحميل علوي بارد فاتر|5499.00": 1798040728.4719975,
   "مزيل الوبر الالكتروني من سوكاني sk 880|229.00": 1798041330.5229428,
-  "حله طهي جرانيت مقاس 24 سم حله طهي|2895.00": 1798041637.683386
+  "حله طهي جرانيت مقاس 24 سم حله طهي|2895.00": 1798041637.683386,
+  "حاويات تخزين طعام من امايجا، مصنوعه من البلاستيك،|269.00": 1798041932.7281857
  },
  "leads": {
   "posts": {
@@ -15090,7 +15095,8 @@
    "EgyDiscounts/14426": 1798041034.0177305,
    "Mego_Reviews/34884": 1798041330.5229428,
    "Deals3alMashy/19572": 1798041330.5229428,
-   "Mego_Reviews/34885": 1798041637.683386
+   "Mego_Reviews/34885": 1798041637.683386,
+   "Deals3alMashy/19573": 1798041932.7281857
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17066,28 +17072,28 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4820,
+    "lead_read.Mego_Reviews": 4840,
     "lead_new.Mego_Reviews": 68,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 4169,
-    "lead_new.Deals3alMashy": 77,
+    "lead_read.Deals3alMashy": 4189,
+    "lead_new.Deals3alMashy": 78,
     "direct_split": 54,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4200,
+    "lead_read.EgyDiscounts": 4220,
     "lead_new.EgyDiscounts": 39,
-    "lead_read.AmazonEgyptOffers": 4460,
+    "lead_read.AmazonEgyptOffers": 4480,
     "lead_new.AmazonEgyptOffers": 141,
-    "direct_image_source": 115,
+    "direct_image_source": 116,
     "lead_published.AmazonEgyptOffers": 31,
-    "direct_single": 117,
-    "fb_skipped_cap": 122,
+    "direct_single": 118,
+    "fb_skipped_cap": 123,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 47,
     "direct_grouped": 10,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 112,
-    "lead_published.Deals3alMashy": 33,
+    "lead_published.Deals3alMashy": 34,
     "lead_published.EgyDiscounts": 16,
     "skip_on_channel": 54,
     "direct_image_source_split": 7,
@@ -17099,15 +17105,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T18:01:20+02:00",
+   "at": "2026-12-23T18:05:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -21015,6 +21022,10 @@
    "Mego_Reviews/34885": {
     "h": "ae9371b0aa225da2",
     "t": 1798041637.683386
+   },
+   "Deals3alMashy/19573": {
+    "h": "f2672046f4c280ff",
+    "t": 1798041932.7281857
    }
   },
   "done": {
@@ -22619,6 +22630,15 @@
       "price": 2895.0
      }
     }
+   },
+   "Deals3alMashy/19573": {
+    "t": 1798041932.7281857,
+    "deals": {
+     "B087Q52HS3": {
+      "seg": "098eb2b7723c6637",
+      "price": 269.0
+     }
+    }
    }
   },
   "repairs": {
@@ -23957,6 +23977,17 @@
     "price": 2895.0,
     "list_price": null,
     "disc": 0
+   },
+   "3640": {
+    "fp": "حاويات تخزين طعام من امايجا، مصنوعه من البلاستيك،|269.00",
+    "hash": "ea684b2f8e107b45",
+    "t": 1798041932.7281857,
+    "asin": "B087Q52HS3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B087Q52HS3?psc=1&tag=offershunte0f-21",
+    "price": 269.0,
+    "list_price": 606.0,
+    "disc": 55
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -25885,6 +25916,32 @@
    "price": 2895.0,
    "t": 1798041637.683386,
    "asin": "B0CCSRFLKK"
+  },
+  "B087Q52HS3": {
+   "tokens": [
+    "حاويات",
+    "تخزين",
+    "طعام",
+    "من",
+    "امايجا",
+    "مصنوعه",
+    "من",
+    "البلاستيك",
+    "مجموعه",
+    "من",
+    "17",
+    "قطعه",
+    "بسعات",
+    "متنوعه",
+    "من",
+    "180",
+    "الي",
+    "2060",
+    "مل"
+   ],
+   "price": 269.0,
+   "t": 1798041932.7281857,
+   "asin": "B087Q52HS3"
   }
  },
  "price_history": {
