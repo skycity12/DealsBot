@@ -1711,6 +1711,32 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
     chans = list(dict.fromkeys(c for c in map(sc._norm_chan, s.get("lead_channels", [])) if c))
     max_age = float(s.get("direct_max_age_minutes", 90)) * 60
     per_run = int(s.get("direct_max_per_run", s.get("telegram_per_run", 10)))
+    # One-time reprocess window (owner, Dec 23 2026): deals the quality gate
+    # rejected earlier today were recorded as read, so forgetting today's
+    # non-quiet read markers once lets them publish now that the gate is off
+    # (dedup still blocks anything already on the channel, and the
+    # pre-publish mistake review still applies). Quiet-hours discards stay
+    # discarded. The window self-expires at direct_reprocess_until.
+    repro_until = float(s.get("direct_reprocess_until") or 0)
+    if repro_until and now < repro_until:
+        max_age = max(max_age, float(s.get("direct_reprocess_max_age_minutes", 780)) * 60)
+        per_run = max(per_run, int(s.get("direct_reprocess_per_run", 8)))
+        if book.get("reprocess_done_for") != repro_until:
+            since = float(s.get("direct_reprocess_since") or 0)
+            cleared = 0
+            for pid, t in list(book["posts"].items()):
+                if not isinstance(t, (int, float)) or t < since:
+                    continue
+                read_l = datetime.fromtimestamp(t, tz)
+                if weekly.in_quiet_hours(read_l, s.get("quiet_hours")):
+                    continue
+                book["posts"].pop(pid, None)
+                book["hashes"].pop(pid, None)
+                book["done"].pop(pid, None)
+                cleared += 1
+            book["reprocess_done_for"] = repro_until
+            print(f"[direct] reprocess window: forgot {cleared} read markers "
+                  f"from today so gate-rejected deals can publish")
     if "channel_asins" not in ctx:
         ctx["channel_asins"] = sc.channel_recent_asins(
             s.get("channel_preview") or s.get("channel_handle") or "Offerhunter2026",
