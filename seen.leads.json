@@ -12019,6 +12019,14 @@
   "B0CZ3MJM66": {
    "price": 255.0,
    "t": 1798045262.406347
+  },
+  "grp:2cf558d455044cc1": {
+   "price": 1.0,
+   "t": 1798045534.512258
+  },
+  "B09NLQ76ZK": {
+   "price": 256.0,
+   "t": 1798045545.4823878
   }
  },
  "fps": {
@@ -14513,11 +14521,11 @@
   "حلاوه بالشوكولاته قابله للدهن من البوادي 300 جرام|63.00": 1798044930.8255947,
   "صوص شطه حاره من هاينز، وزن 165 جرام|42.00": 1798044930.8255947,
   "زيت عباد الشمس المعصور علي البارد من بيوهايا،|107.00": 1798045232.7330887,
-  "بنطلون كاروت مرتفع الخصر برباط للنساء من كوتون|255.00": 1798045232.7330887
+  "بنطلون كاروت مرتفع الخصر برباط للنساء من كوتون|255.00": 1798045232.7330887,
+  "حامل اجهزه الكترونيه متنقله من جويروم بمقاس عالمي|256.00": 1798045528.257142
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19353": 1797786334.5909722,
    "Deals3alMashy/19354": 1797786643.449928,
    "AmazonEgyptOffers/24172": 1797786643.449928,
    "Deals3alMashy/19355": 1797786932.7101164,
@@ -15138,7 +15146,9 @@
    "Mego_Reviews/34890": 1798044042.4318855,
    "Mego_Reviews/34891": 1798045232.7330887,
    "Deals3alMashy/19577": 1798045232.7330887,
-   "Deals3alMashy/19578": 1798045232.7330887
+   "Deals3alMashy/19578": 1798045232.7330887,
+   "Mego_Reviews/34892": 1798045528.257142,
+   "Deals3alMashy/19579": 1798045528.257142
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17114,28 +17124,28 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5080,
-    "lead_new.Mego_Reviews": 75,
+    "lead_read.Mego_Reviews": 5100,
+    "lead_new.Mego_Reviews": 76,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 4429,
-    "lead_new.Deals3alMashy": 87,
+    "lead_read.Deals3alMashy": 4449,
+    "lead_new.Deals3alMashy": 89,
     "direct_split": 62,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4460,
+    "lead_read.EgyDiscounts": 4480,
     "lead_new.EgyDiscounts": 39,
-    "lead_read.AmazonEgyptOffers": 4720,
-    "lead_new.AmazonEgyptOffers": 146,
-    "direct_image_source": 122,
+    "lead_read.AmazonEgyptOffers": 4740,
+    "lead_new.AmazonEgyptOffers": 152,
+    "direct_image_source": 124,
     "lead_published.AmazonEgyptOffers": 31,
-    "direct_single": 124,
-    "fb_skipped_cap": 132,
+    "direct_single": 125,
+    "fb_skipped_cap": 134,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 50,
-    "direct_grouped": 13,
+    "lead_published.Mego_Reviews": 51,
+    "direct_grouped": 14,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 120,
-    "lead_published.Deals3alMashy": 40,
+    "direct_deferred_run_cap": 127,
+    "lead_published.Deals3alMashy": 41,
     "lead_published.EgyDiscounts": 16,
     "skip_on_channel": 62,
     "direct_image_source_split": 10,
@@ -17147,25 +17157,23 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T19:01:17+02:00",
+   "at": "2026-12-23T19:06:04+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 3,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 4,
-    "direct_split": 4,
-    "direct_skip_duplicate_product": 1,
-    "direct_image_source_split": 1,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_grouped": 1,
     "fb_skipped_cap": 2,
-    "direct_image_source": 1,
-    "direct_deferred_run_cap": 6,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 2,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "direct_deferred_run_cap": 7,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4
+    "lead_new.AmazonEgyptOffers": 6
    }
   },
   "block_log": [
@@ -21121,6 +21129,14 @@
    "Deals3alMashy/19578": {
     "h": "07d21b8cf54c72c5",
     "t": 1798045232.7330887
+   },
+   "Mego_Reviews/34892": {
+    "h": "cdde2914ef577623",
+    "t": 1798045528.257142
+   },
+   "Deals3alMashy/19579": {
+    "h": "ac38352028a4713b",
+    "t": 1798045528.257142
    }
   },
   "done": {
@@ -22854,6 +22870,24 @@
       "price": 255.0
      }
     }
+   },
+   "Mego_Reviews/34892": {
+    "t": 1798045528.257142,
+    "deals": {
+     "grp:2cf558d455044cc1": {
+      "seg": "7564114779a78401",
+      "price": null
+     }
+    }
+   },
+   "Deals3alMashy/19579": {
+    "t": 1798045528.257142,
+    "deals": {
+     "B09NLQ76ZK": {
+      "seg": "9ad44af51d1832d7",
+      "price": 256.0
+     }
+    }
    }
   },
   "repairs": {
@@ -24302,6 +24336,28 @@
     "price": 255.0,
     "list_price": null,
     "disc": 0
+   },
+   "3650": {
+    "fp": null,
+    "hash": "971c091cf8c20803",
+    "t": 1798045528.257142,
+    "asin": "grp:2cf558d455044cc1",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=B0FN4BBB4K%7CB0BTMJBX8S%7CB0FN7R8Q5D%7CB0FN4BLZDH%7CB09SPXJQYY%7CB0FN7KXM1V%7CB0BTMFFQDC%7CB0FN4BX9JK%7CB0DXV8YW8L&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&hidden-keywords=B0FN4BBB4K%7CB0BTMJBX8S%7CB0FN7R8Q5D%7CB0FN4BLZDH%7CB09SPXJQYY%7CB0FN7KXM1V%7CB0BTMFFQDC%7CB0FN4BX9JK%7CB0DXV8YW8L&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "3651": {
+    "fp": "حامل اجهزه الكترونيه متنقله من جويروم بمقاس عالمي|256.00",
+    "hash": "c54c1208f4fcb94d",
+    "t": 1798045528.257142,
+    "asin": "B09NLQ76ZK",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09NLQ76ZK?tag=offershunte0f-21",
+    "price": 256.0,
+    "list_price": 313.0,
+    "disc": 18
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -26368,6 +26424,33 @@
    "price": 255.0,
    "t": 1798045232.7330887,
    "asin": "B0CZ3MJM66"
+  },
+  "B09NLQ76ZK": {
+   "tokens": [
+    "حامل",
+    "اجهزه",
+    "الكترونيه",
+    "متنقله",
+    "من",
+    "جويروم",
+    "بمقاس",
+    "عالمي",
+    "متوافق",
+    "مع",
+    "الهواتف",
+    "الذكيه",
+    "اسود",
+    "دوران",
+    "360",
+    "درجه",
+    "وقبضه",
+    "قويه",
+    "وتركيب",
+    "سهل"
+   ],
+   "price": 256.0,
+   "t": 1798045528.257142,
+   "asin": "B09NLQ76ZK"
   }
  },
  "price_history": {
