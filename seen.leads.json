@@ -11839,6 +11839,14 @@
   "B07P67QBWZ": {
    "price": 199.95,
    "t": 1798027561.6950066
+  },
+  "B093QCZWF1": {
+   "price": 45.0,
+   "t": 1798027842.250423
+  },
+  "B0D1LQY2FF": {
+   "price": 29.0,
+   "t": 1798027853.6313045
   }
  },
  "fps": {
@@ -14284,12 +14292,12 @@
   "دقيق الضحي كامل الحبه 1 كيلو|35.00": 1798027236.2223256,
   "ابو عوف بن فلتر امريكي 200 جم|229.19": 1798027236.2223256,
   "2 مكرونه سباجيتي من الضحي 400 جرام|21.00": 1798027531.767725,
-  "فوط يوميه معطره طويله من فريش دايز، 72|199.95": 1798027531.767725
+  "فوط يوميه معطره طويله من فريش دايز، 72|199.95": 1798027531.767725,
+  "فرشاه اسنان للكبار توتال اكشن من فوكس، متوسطه|45.00": 1798027831.539469,
+  "سكر بني من دريا 250 جرام|29.00": 1798027831.539469
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34690": 1797768640.506027,
-   "AmazonEgyptOffers/24150": 1797768640.506027,
    "Mego_Reviews/34691": 1797768953.513731,
    "AmazonEgyptOffers/24151": 1797768953.513731,
    "AmazonEgyptOffers/24152": 1797768953.513731,
@@ -14903,7 +14911,9 @@
    "EgyDiscounts/14420": 1798027531.767725,
    "AmazonEgyptOffers/24324": 1798027236.2223256,
    "AmazonEgyptOffers/24325": 1798027236.2223256,
-   "AmazonEgyptOffers/24326": 1798027531.767725
+   "AmazonEgyptOffers/24326": 1798027531.767725,
+   "AmazonEgyptOffers/24327": 1798027831.539469,
+   "AmazonEgyptOffers/24328": 1798027831.539469
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16879,27 +16889,27 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 3880,
+    "lead_read.Mego_Reviews": 3900,
     "lead_new.Mego_Reviews": 52,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3229,
+    "lead_read.Deals3alMashy": 3249,
     "lead_new.Deals3alMashy": 43,
     "direct_split": 31,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3260,
+    "lead_read.EgyDiscounts": 3280,
     "lead_new.EgyDiscounts": 29,
-    "lead_read.AmazonEgyptOffers": 3460,
-    "lead_new.AmazonEgyptOffers": 112,
-    "direct_image_source": 73,
-    "lead_published.AmazonEgyptOffers": 20,
-    "direct_single": 75,
-    "fb_skipped_cap": 79,
+    "lead_read.AmazonEgyptOffers": 3500,
+    "lead_new.AmazonEgyptOffers": 116,
+    "direct_image_source": 75,
+    "lead_published.AmazonEgyptOffers": 22,
+    "direct_single": 77,
+    "fb_skipped_cap": 81,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 34,
     "direct_grouped": 7,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 86,
+    "direct_deferred_run_cap": 88,
     "lead_published.Deals3alMashy": 17,
     "lead_published.EgyDiscounts": 11,
     "skip_on_channel": 30,
@@ -16912,27 +16922,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T14:06:15+02:00",
+   "at": "2026-12-23T14:11:06+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "direct_edited_reprocess": 1,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 3,
-    "skip_on_channel": 1,
-    "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_skip_duplicate_product": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 40,
     "lead_new.AmazonEgyptOffers": 4,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 3
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -20592,6 +20596,14 @@
    "AmazonEgyptOffers/24326": {
     "h": "2b1b79359925caa1",
     "t": 1798027531.767725
+   },
+   "AmazonEgyptOffers/24327": {
+    "h": "9398dc6013ef2f39",
+    "t": 1798027831.539469
+   },
+   "AmazonEgyptOffers/24328": {
+    "h": "6bb93f2eb2de46a3",
+    "t": 1798027831.539469
    }
   },
   "done": {
@@ -21632,6 +21644,24 @@
       "price": 199.95
      }
     }
+   },
+   "AmazonEgyptOffers/24327": {
+    "t": 1798027831.539469,
+    "deals": {
+     "B093QCZWF1": {
+      "seg": "708e5051a127adbc",
+      "price": 45.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24328": {
+    "t": 1798027831.539469,
+    "deals": {
+     "B0D1LQY2FF": {
+      "seg": "42bcaa3386e006cc",
+      "price": 29.0
+     }
+    }
    }
   },
   "repairs": {
@@ -22473,6 +22503,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B07P67QBWZ?tag=offershunte0f-21",
     "price": 199.95,
+    "list_price": null,
+    "disc": 0
+   },
+   "3595": {
+    "fp": "فرشاه اسنان للكبار توتال اكشن من فوكس، متوسطه|45.00",
+    "hash": "c7886d7d468f9a59",
+    "t": 1798027831.539469,
+    "asin": "B093QCZWF1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B093QCZWF1?tag=offershunte0f-21",
+    "price": 45.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3596": {
+    "fp": "سكر بني من دريا 250 جرام|29.00",
+    "hash": "9b836b83ffa8c3a3",
+    "t": 1798027831.539469,
+    "asin": "B0D1LQY2FF",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D1LQY2FF?tag=offershunte0f-21",
+    "price": 29.0,
     "list_price": null,
     "disc": 0
    }
@@ -23669,6 +23721,36 @@
    "price": 199.95,
    "t": 1798027531.767725,
    "asin": "B07P67QBWZ"
+  },
+  "B093QCZWF1": {
+   "tokens": [
+    "فرشاه",
+    "اسنان",
+    "للكبار",
+    "توتال",
+    "اكشن",
+    "من",
+    "فوكس",
+    "متوسطه",
+    "متعدده",
+    "الالوان"
+   ],
+   "price": 45.0,
+   "t": 1798027831.539469,
+   "asin": "B093QCZWF1"
+  },
+  "B0D1LQY2FF": {
+   "tokens": [
+    "سكر",
+    "بني",
+    "من",
+    "دريا",
+    "250",
+    "جرام"
+   ],
+   "price": 29.0,
+   "t": 1798027831.539469,
+   "asin": "B0D1LQY2FF"
   }
  },
  "price_history": {
