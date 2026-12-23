@@ -15049,7 +15049,8 @@
    "Mego_Reviews/34881": 1798036542.9321263,
    "Deals3alMashy/19570": 1798037146.4781952,
    "AmazonEgyptOffers/24339": 1798038029.5718575,
-   "AmazonEgyptOffers/24340": 1798038337.331539
+   "AmazonEgyptOffers/24340": 1798038337.331539,
+   "AmazonEgyptOffers/24342": 1798038630.0451062
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17025,17 +17026,17 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4600,
+    "lead_read.Mego_Reviews": 4620,
     "lead_new.Mego_Reviews": 64,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3949,
+    "lead_read.Deals3alMashy": 3969,
     "lead_new.Deals3alMashy": 75,
     "direct_split": 54,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3980,
+    "lead_read.EgyDiscounts": 4000,
     "lead_new.EgyDiscounts": 36,
-    "lead_read.AmazonEgyptOffers": 4240,
-    "lead_new.AmazonEgyptOffers": 135,
+    "lead_read.AmazonEgyptOffers": 4260,
+    "lead_new.AmazonEgyptOffers": 136,
     "direct_image_source": 106,
     "lead_published.AmazonEgyptOffers": 28,
     "direct_single": 109,
@@ -17048,7 +17049,7 @@
     "direct_deferred_run_cap": 112,
     "lead_published.Deals3alMashy": 31,
     "lead_published.EgyDiscounts": 15,
-    "skip_on_channel": 49,
+    "skip_on_channel": 50,
     "direct_image_source_split": 7,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 6,
@@ -17058,7 +17059,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T17:05:43+02:00",
+   "at": "2026-12-23T17:10:34+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -20912,6 +20913,10 @@
    "AmazonEgyptOffers/24340": {
     "h": "545bb1507d698d31",
     "t": 1798038337.331539
+   },
+   "AmazonEgyptOffers/24342": {
+    "h": "7d66b0029ab8737a",
+    "t": 1798038630.0451062
    }
   },
   "done": {
@@ -22388,6 +22393,15 @@
      "B0BB2Q9DQR": {
       "seg": "914b4ff5d5f853f0",
       "price": 4299.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24342": {
+    "t": 1798038630.0451062,
+    "deals": {
+     "B07QJ7SWHN": {
+      "seg": "3cc6feb95e9c3adc",
+      "price": 34.0
      }
     }
    }
