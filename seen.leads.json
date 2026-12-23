@@ -11955,6 +11955,10 @@
   "B0FV327HMN": {
    "price": 390.0,
    "t": 1798037155.4758992
+  },
+  "B0D2D856MV": {
+   "price": 165.0,
+   "t": 1798038935.958927
   }
  },
  "fps": {
@@ -14434,13 +14438,11 @@
   "كريم بالجلسرين من ايفا سكين كير، 170 جم|63.00": 1798035932.5684338,
   "برطمان زجاج مربي الفراوله والفواكه من حلواني اخوان|34.99": 1798036228.3275857,
   "شامبو هيد اند شولدرز smooth silky، 1000 مل|349.99": 1798036228.3275857,
-  "بنطلون للرجال c3930ax بقصه مريحه ونسيج محبوك من|390.00": 1798037146.4781952
+  "بنطلون للرجال c3930ax بقصه مريحه ونسيج محبوك من|390.00": 1798037146.4781952,
+  "تيشرت عصري بولو باكمام قصيره للرجال من سوتكس|165.00": 1798038930.5249443
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24166": 1797779434.8349266,
-   "Mego_Reviews/34702": 1797779729.9612012,
-   "AmazonEgyptOffers/24168": 1797779729.9612012,
    "AmazonEgyptOffers/24169": 1797780030.3779893,
    "EgyDiscounts/14356": 1797780930.795112,
    "Mego_Reviews/34703": 1797781546.488539,
@@ -15050,7 +15052,9 @@
    "Deals3alMashy/19570": 1798037146.4781952,
    "AmazonEgyptOffers/24339": 1798038029.5718575,
    "AmazonEgyptOffers/24340": 1798038337.331539,
-   "AmazonEgyptOffers/24342": 1798038630.0451062
+   "AmazonEgyptOffers/24342": 1798038630.0451062,
+   "Deals3alMashy/19571": 1798038930.5249443,
+   "AmazonEgyptOffers/24343": 1798038930.5249443
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17026,30 +17030,30 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4620,
+    "lead_read.Mego_Reviews": 4640,
     "lead_new.Mego_Reviews": 64,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3969,
-    "lead_new.Deals3alMashy": 75,
+    "lead_read.Deals3alMashy": 3989,
+    "lead_new.Deals3alMashy": 76,
     "direct_split": 54,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4000,
+    "lead_read.EgyDiscounts": 4020,
     "lead_new.EgyDiscounts": 36,
-    "lead_read.AmazonEgyptOffers": 4260,
-    "lead_new.AmazonEgyptOffers": 136,
-    "direct_image_source": 106,
+    "lead_read.AmazonEgyptOffers": 4280,
+    "lead_new.AmazonEgyptOffers": 137,
+    "direct_image_source": 107,
     "lead_published.AmazonEgyptOffers": 28,
-    "direct_single": 109,
-    "fb_skipped_cap": 114,
+    "direct_single": 110,
+    "fb_skipped_cap": 115,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 44,
     "direct_grouped": 9,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 112,
-    "lead_published.Deals3alMashy": 31,
+    "lead_published.Deals3alMashy": 32,
     "lead_published.EgyDiscounts": 15,
-    "skip_on_channel": 50,
+    "skip_on_channel": 51,
     "direct_image_source_split": 7,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 6,
@@ -17059,12 +17063,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T17:10:34+02:00",
+   "at": "2026-12-23T17:15:43+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -20917,6 +20925,14 @@
    "AmazonEgyptOffers/24342": {
     "h": "7d66b0029ab8737a",
     "t": 1798038630.0451062
+   },
+   "Deals3alMashy/19571": {
+    "h": "98ff3a264d913ad4",
+    "t": 1798038930.5249443
+   },
+   "AmazonEgyptOffers/24343": {
+    "h": "c5db94c2f4e1b7ba",
+    "t": 1798038930.5249443
    }
   },
   "done": {
@@ -22404,6 +22420,24 @@
       "price": 34.0
      }
     }
+   },
+   "Deals3alMashy/19571": {
+    "t": 1798038930.5249443,
+    "deals": {
+     "B0D2D856MV": {
+      "seg": "2cfa466e830c98b4",
+      "price": 165.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24343": {
+    "t": 1798038930.5249443,
+    "deals": {
+     "B0FGQ27SFL": {
+      "seg": "b85155da0ab9f03f",
+      "price": 657.0
+     }
+    }
    }
   },
   "repairs": {
@@ -23643,6 +23677,17 @@
     "price": 390.0,
     "list_price": 1874.0,
     "disc": 79
+   },
+   "3631": {
+    "fp": "تيشرت عصري بولو باكمام قصيره للرجال من سوتكس|165.00",
+    "hash": "b58866f39dbc820a",
+    "t": 1798038930.5249443,
+    "asin": "B0D2D856MV",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D2D856MV?tag=offershunte0f-21",
+    "price": 165.0,
+    "list_price": 295.0,
+    "disc": 44
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -25439,6 +25484,21 @@
    "price": 390.0,
    "t": 1798037146.4781952,
    "asin": "B0FV327HMN"
+  },
+  "B0D2D856MV": {
+   "tokens": [
+    "تيشرت",
+    "عصري",
+    "بولو",
+    "باكمام",
+    "قصيره",
+    "للرجال",
+    "من",
+    "سوتكس"
+   ],
+   "price": 165.0,
+   "t": 1798038930.5249443,
+   "asin": "B0D2D856MV"
   }
  },
  "price_history": {
