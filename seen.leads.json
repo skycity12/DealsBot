@@ -12219,6 +12219,14 @@
   "B09NNFZK6J": {
    "price": 700.0,
    "t": 1798064138.7373872
+  },
+  "B0GNKLW2KK": {
+   "price": 87.0,
+   "t": 1798064436.9652514
+  },
+  "B0B2LBKLYY": {
+   "price": 56.0,
+   "t": 1798064447.910518
   }
  },
  "fps": {
@@ -14773,12 +14781,12 @@
   "جل اكسجين باور من فيلفيتا، 3 لتر، عبوه|300.00": 1798062333.2616067,
   "غني بمركب كيرا بانثينول 400 مل|260.00": 1798063531.6580281,
   "باساباهس زجاجه بيسيك جالون اخضر، 1 5 لتر|124.00": 1798063829.3516097,
-  "كوزينور وسايد سرير للنوم عبوه من قطعتين وساده|700.00": 1798064131.9603825
+  "كوزينور وسايد سرير للنوم عبوه من قطعتين وساده|700.00": 1798064131.9603825,
+  "طقم ملابس داخليه من القطن بدون اكمام للبنات|87.00": 1798064430.4129982,
+  "شاور جل بينك ليجانس ايسنس من موشن، 1|56.00": 1798064430.4129982
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19383": 1797805227.4878185,
-   "EgyDiscounts/14367": 1797805227.4878185,
    "Deals3alMashy/19384": 1797805528.3559792,
    "AmazonEgyptOffers/24189": 1797805528.3559792,
    "AmazonEgyptOffers/24190": 1797805528.3559792,
@@ -15426,7 +15434,9 @@
    "Mego_Reviews/34913": 1798062626.452738,
    "EgyDiscounts/14444": 1798063531.6580281,
    "Deals3alMashy/19613": 1798063829.3516097,
-   "Deals3alMashy/19614": 1798064131.9603825
+   "Deals3alMashy/19614": 1798064131.9603825,
+   "Deals3alMashy/19615": 1798064430.4129982,
+   "Deals3alMashy/19616": 1798064430.4129982
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17413,35 +17423,35 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 80,
+    "lead_read.Mego_Reviews": 100,
     "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 80,
-    "lead_new.Deals3alMashy": 2,
-    "lead_read.EgyDiscounts": 76,
+    "lead_read.Deals3alMashy": 100,
+    "lead_new.Deals3alMashy": 4,
+    "lead_read.EgyDiscounts": 95,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 80,
+    "lead_read.AmazonEgyptOffers": 100,
     "lead_new.AmazonEgyptOffers": 0,
     "direct_split": 5,
     "direct_skip_review": 4,
     "direct_image_source_split": 1,
     "lead_published.EgyDiscounts": 1,
-    "direct_single": 3,
-    "fb_skipped_cap": 3,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2
+    "direct_single": 5,
+    "fb_skipped_cap": 5,
+    "direct_image_source": 4,
+    "lead_published.Deals3alMashy": 4
    }
   },
   "last_run": {
-   "at": "2026-12-24T00:15:48+02:00",
+   "at": "2026-12-24T00:20:55+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -21765,6 +21775,14 @@
    "Deals3alMashy/19614": {
     "h": "7a9692fd2e7d9102",
     "t": 1798064131.9603825
+   },
+   "Deals3alMashy/19615": {
+    "h": "09a63fc1f7c61258",
+    "t": 1798064430.4129982
+   },
+   "Deals3alMashy/19616": {
+    "h": "342e1c689e6322c5",
+    "t": 1798064430.4129982
    }
   },
   "done": {
@@ -24389,6 +24407,24 @@
       "price": 700.0
      }
     }
+   },
+   "Deals3alMashy/19615": {
+    "t": 1798064430.4129982,
+    "deals": {
+     "B0GNKLW2KK": {
+      "seg": "48fd3261db6c5f45",
+      "price": 87.0
+     }
+    }
+   },
+   "Deals3alMashy/19616": {
+    "t": 1798064430.4129982,
+    "deals": {
+     "B0B2LBKLYY": {
+      "seg": "4f76a221fc18b145",
+      "price": 56.0
+     }
+    }
    }
   },
   "repairs": {
@@ -26574,6 +26610,28 @@
     "price": 700.0,
     "list_price": 999.0,
     "disc": 29
+   },
+   "3717": {
+    "fp": "طقم ملابس داخليه من القطن بدون اكمام للبنات|87.00",
+    "hash": "5b0c245059ac3e28",
+    "t": 1798064430.4129982,
+    "asin": "B0GNKLW2KK",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GNKLW2KK?th=1&psc=1&tag=offershunte0f-21",
+    "price": 87.0,
+    "list_price": 177.0,
+    "disc": 50
+   },
+   "3718": {
+    "fp": "شاور جل بينك ليجانس ايسنس من موشن، 1|56.00",
+    "hash": "b3d3f96430aa4546",
+    "t": 1798064430.4129982,
+    "asin": "B0B2LBKLYY",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0B2LBKLYY?tag=offershunte0f-21",
+    "price": 56.0,
+    "list_price": 78.0,
+    "disc": 28
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -29745,6 +29803,49 @@
    "price": 700.0,
    "t": 1798064131.9603825,
    "asin": "B09NNFZK6J"
+  },
+  "B0GNKLW2KK": {
+   "tokens": [
+    "طقم",
+    "ملابس",
+    "داخليه",
+    "من",
+    "القطن",
+    "بدون",
+    "اكمام",
+    "للبنات",
+    "من",
+    "بابيلون",
+    "يتضمن",
+    "فانله",
+    "داخليه",
+    "وملابس",
+    "داخليه",
+    "طبقه",
+    "اساسيه",
+    "عبوه",
+    "من",
+    "قطعه",
+    "واحده"
+   ],
+   "price": 87.0,
+   "t": 1798064430.4129982,
+   "asin": "B0GNKLW2KK"
+  },
+  "B0B2LBKLYY": {
+   "tokens": [
+    "شاور",
+    "جل",
+    "بينك",
+    "ليجانس",
+    "ايسنس",
+    "من",
+    "موشن",
+    "لتر"
+   ],
+   "price": 56.0,
+   "t": 1798064430.4129982,
+   "asin": "B0B2LBKLYY"
   }
  },
  "price_history": {
