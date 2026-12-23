@@ -11975,6 +11975,10 @@
   "B0BV39X1CD": {
    "price": 229.0,
    "t": 1798041340.9173286
+  },
+  "B0CCSRFLKK": {
+   "price": 2895.0,
+   "t": 1798041643.5665832
   }
  },
  "fps": {
@@ -14461,7 +14465,8 @@
   "ماكينه حلاقه فلامينجو للنساء من ايليت شفره صلبه|19.00": 1798040131.3197546,
   "قهوه بالهيل اليمني بوزن 200 جرام فاتح|99.00": 1798040455.5727303,
   "مبرد مياه كولدير كلاسيك تحميل علوي بارد فاتر|5499.00": 1798040728.4719975,
-  "مزيل الوبر الالكتروني من سوكاني sk 880|229.00": 1798041330.5229428
+  "مزيل الوبر الالكتروني من سوكاني sk 880|229.00": 1798041330.5229428,
+  "حله طهي جرانيت مقاس 24 سم حله طهي|2895.00": 1798041637.683386
  },
  "leads": {
   "posts": {
@@ -15084,7 +15089,8 @@
    "AmazonEgyptOffers/24347": 1798040728.4719975,
    "EgyDiscounts/14426": 1798041034.0177305,
    "Mego_Reviews/34884": 1798041330.5229428,
-   "Deals3alMashy/19572": 1798041330.5229428
+   "Deals3alMashy/19572": 1798041330.5229428,
+   "Mego_Reviews/34885": 1798041637.683386
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17060,24 +17066,24 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4800,
-    "lead_new.Mego_Reviews": 67,
+    "lead_read.Mego_Reviews": 4820,
+    "lead_new.Mego_Reviews": 68,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 4149,
+    "lead_read.Deals3alMashy": 4169,
     "lead_new.Deals3alMashy": 77,
     "direct_split": 54,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4180,
+    "lead_read.EgyDiscounts": 4200,
     "lead_new.EgyDiscounts": 39,
-    "lead_read.AmazonEgyptOffers": 4440,
+    "lead_read.AmazonEgyptOffers": 4460,
     "lead_new.AmazonEgyptOffers": 141,
-    "direct_image_source": 114,
+    "direct_image_source": 115,
     "lead_published.AmazonEgyptOffers": 31,
-    "direct_single": 116,
+    "direct_single": 117,
     "fb_skipped_cap": 122,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 46,
+    "lead_published.Mego_Reviews": 47,
     "direct_grouped": 10,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 112,
@@ -17093,17 +17099,15 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T17:55:50+02:00",
+   "at": "2026-12-23T18:01:20+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "direct_skip_no_product": 1,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
     "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
+    "lead_published.Mego_Reviews": 1,
     "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -21007,6 +21011,10 @@
    "Deals3alMashy/19572": {
     "h": "9460994a7cfb63f4",
     "t": 1798041330.5229428
+   },
+   "Mego_Reviews/34885": {
+    "h": "ae9371b0aa225da2",
+    "t": 1798041637.683386
    }
   },
   "done": {
@@ -22602,6 +22610,15 @@
       "price": 229.0
      }
     }
+   },
+   "Mego_Reviews/34885": {
+    "t": 1798041637.683386,
+    "deals": {
+     "B0CCSRFLKK": {
+      "seg": "abfff3378ba37a3b",
+      "price": 2895.0
+     }
+    }
    }
   },
   "repairs": {
@@ -23927,6 +23944,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0BV39X1CD?psc=1&tag=offershunte0f-21",
     "price": 229.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3639": {
+    "fp": "حله طهي جرانيت مقاس 24 سم حله طهي|2895.00",
+    "hash": "ab55b1036d6b4303",
+    "t": 1798041637.683386,
+    "asin": "B0CCSRFLKK",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CCSRFLKK?tag=offershunte0f-21",
+    "price": 2895.0,
     "list_price": null,
     "disc": 0
    }
@@ -25835,6 +25863,28 @@
    "price": 229.0,
    "t": 1798041330.5229428,
    "asin": "B0BV39X1CD"
+  },
+  "B0CCSRFLKK": {
+   "tokens": [
+    "حله",
+    "طهي",
+    "جرانيت",
+    "مقاس",
+    "24",
+    "سم",
+    "حله",
+    "طهي",
+    "جرانيت",
+    "مقاس",
+    "22",
+    "سم",
+    "من",
+    "توب",
+    "شيف"
+   ],
+   "price": 2895.0,
+   "t": 1798041637.683386,
+   "asin": "B0CCSRFLKK"
   }
  },
  "price_history": {
