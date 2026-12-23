@@ -12091,6 +12091,10 @@
   "B0GMCLT976": {
    "price": 15199.0,
    "t": 1798049463.7506382
+  },
+  "B0F194DNX7": {
+   "price": 23279.0,
+   "t": 1798049757.1662014
   }
  },
  "fps": {
@@ -14603,7 +14607,8 @@
   "غساله اطباق هوفر 15 فرد 60 سم انفرتر|33599.00": 1798049129.6848426,
   "تكييف 5 حصان بارد ساخن انفرتر ديجيتال موديل|61467.00": 1798049129.6848426,
   "شارب تلفزيون سمارت 4k بدون اطار 65 بوصه|23299.00": 1798049441.581826,
-  "بوتاجاز هوفر مسطح بلت ان 90 60 5|15199.00": 1798049441.581826
+  "بوتاجاز هوفر مسطح بلت ان 90 60 5|15199.00": 1798049441.581826,
+  "فرن غاز هوفر بلت ان 60 60 سم|23279.00": 1798049746.4142163
  },
  "leads": {
   "posts": {
@@ -15226,7 +15231,11 @@
    "Mego_Reviews/34898": 1798049129.6848426,
    "Mego_Reviews/34899": 1798049129.6848426,
    "Mego_Reviews/34900": 1798049129.6848426,
-   "Mego_Reviews/34901": 1798049441.581826
+   "Mego_Reviews/34901": 1798049441.581826,
+   "Mego_Reviews/34902": 1798049746.4142163,
+   "Deals3alMashy/19586": 1798049746.4142163,
+   "EgyDiscounts/14430": 1798049746.4142163,
+   "EgyDiscounts/14431": 1798049746.4142163
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17202,31 +17211,31 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5360,
-    "lead_new.Mego_Reviews": 87,
+    "lead_read.Mego_Reviews": 5380,
+    "lead_new.Mego_Reviews": 88,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 4709,
-    "lead_new.Deals3alMashy": 102,
-    "direct_split": 70,
+    "lead_read.Deals3alMashy": 4729,
+    "lead_new.Deals3alMashy": 103,
+    "direct_split": 72,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4740,
-    "lead_new.EgyDiscounts": 49,
-    "lead_read.AmazonEgyptOffers": 5000,
+    "lead_read.EgyDiscounts": 4760,
+    "lead_new.EgyDiscounts": 51,
+    "lead_read.AmazonEgyptOffers": 5020,
     "lead_new.AmazonEgyptOffers": 213,
     "direct_image_source": 143,
     "lead_published.AmazonEgyptOffers": 37,
-    "direct_single": 142,
-    "fb_skipped_cap": 155,
+    "direct_single": 143,
+    "fb_skipped_cap": 156,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 59,
+    "lead_published.Mego_Reviews": 60,
     "direct_grouped": 19,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 195,
     "lead_published.Deals3alMashy": 48,
     "lead_published.EgyDiscounts": 17,
-    "skip_on_channel": 71,
-    "direct_image_source_split": 14,
+    "skip_on_channel": 75,
+    "direct_image_source_split": 15,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 7,
     "direct_skip_fingerprint": 5,
@@ -17235,19 +17244,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T20:11:13+02:00",
+   "at": "2026-12-23T20:16:08+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 2,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 1,
     "direct_split": 2,
+    "skip_on_channel": 4,
     "direct_image_source_split": 1,
-    "direct_deferred_run_cap": 3,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 2,
     "lead_read.AmazonEgyptOffers": 20,
@@ -21319,6 +21327,22 @@
    "Mego_Reviews/34901": {
     "h": "b23215ef7d85f9c9",
     "t": 1798049441.581826
+   },
+   "Mego_Reviews/34902": {
+    "h": "7bb989876f3cf08e",
+    "t": 1798049746.4142163
+   },
+   "Deals3alMashy/19586": {
+    "h": "b3e0c60edab4bb41",
+    "t": 1798049746.4142163
+   },
+   "EgyDiscounts/14430": {
+    "h": "8165f034810c6dd5",
+    "t": 1798049746.4142163
+   },
+   "EgyDiscounts/14431": {
+    "h": "04497b49eaa86ec9",
+    "t": 1798049746.4142163
    }
   },
   "done": {
@@ -23314,11 +23338,42 @@
     }
    },
    "Mego_Reviews/34902": {
-    "t": 1798049441.581826,
+    "t": 1798049746.4142163,
     "deals": {
      "B0GMCLT976": {
-      "seg": "165a798007ac0b01",
+      "seg": "7d923c743507e362",
       "price": 15199.0
+     },
+     "B0F194DNX7": {
+      "seg": "3631a2d1e2bbf73c",
+      "price": 23279.0
+     }
+    }
+   },
+   "Deals3alMashy/19586": {
+    "t": 1798049746.4142163,
+    "deals": {
+     "B0DFYJKVXC": {
+      "seg": "2305972d086a8056",
+      "price": 33599.0
+     }
+    }
+   },
+   "EgyDiscounts/14430": {
+    "t": 1798049746.4142163,
+    "deals": {
+     "B0H9Z8ZGZH": {
+      "seg": "931efbd571541bf7",
+      "price": 61467.0
+     }
+    }
+   },
+   "EgyDiscounts/14431": {
+    "t": 1798049746.4142163,
+    "deals": {
+     "B0DFYJKVXC": {
+      "seg": "b78cf10f8297cf96",
+      "price": 33599.0
      }
     }
    }
@@ -25031,6 +25086,17 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0GMCLT976?tag=offershunte0f-21",
     "price": 15199.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3674": {
+    "fp": "فرن غاز هوفر بلت ان 60 60 سم|23279.00",
+    "hash": "299e6132399b71a6",
+    "t": 1798049746.4142163,
+    "asin": "B0F194DNX7",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0F194DNX7?tag=offershunte0f-21",
+    "price": 23279.0,
     "list_price": null,
     "disc": 0
    }
@@ -27412,6 +27478,27 @@
    "price": 15199.0,
    "t": 1798049441.581826,
    "asin": "B0GMCLT976"
+  },
+  "B0F194DNX7": {
+   "tokens": [
+    "فرن",
+    "غاز",
+    "هوفر",
+    "بلت",
+    "ان",
+    "60",
+    "60",
+    "سم",
+    "70",
+    "لتر",
+    "استانلس",
+    "ستيل",
+    "hou611g6",
+    "egy"
+   ],
+   "price": 23279.0,
+   "t": 1798049746.4142163,
+   "asin": "B0F194DNX7"
   }
  },
  "price_history": {
