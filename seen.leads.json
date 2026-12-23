@@ -12123,6 +12123,14 @@
   "B083B5P2X7": {
    "price": 853.0,
    "t": 1798051558.2627707
+  },
+  "B01JOBZXIO": {
+   "price": 161.0,
+   "t": 1798052137.7393575
+  },
+  "B07FPKC6QP": {
+   "price": 495.0,
+   "t": 1798052148.8545542
   }
  },
  "fps": {
@@ -14642,7 +14650,9 @@
   "فرن بلت ان فريش استانلس ستيل 90 سم|19171.00": 1798050330.8657024,
   "ديب فريزر فريش 130 لتر 5 ادراج ورفين|18449.00": 1798050928.332805,
   "1 طقم تيل فرامل امامي من بوش موديل|754.00": 1798051533.2116609,
-  "ل subaru impreza subaru forester subaru legacy subaru|853.00": 1798051533.2116609
+  "ل subaru impreza subaru forester subaru legacy subaru|853.00": 1798051533.2116609,
+  "احمد تي شاي ايرل جراي 250جم|161.00": 1798052132.124894,
+  "حفاضات اطفال من بامبرز، 56 قطعه، مقاس 4|495.00": 1798052132.124894
  },
  "leads": {
   "posts": {
@@ -15274,7 +15284,10 @@
    "Mego_Reviews/34904": 1798050928.332805,
    "EgyDiscounts/14434": 1798050928.332805,
    "Mego_Reviews/34905": 1798051236.789657,
-   "EgyDiscounts/14435": 1798051533.2116609
+   "EgyDiscounts/14435": 1798051533.2116609,
+   "Mego_Reviews/34906": 1798052132.124894,
+   "Mego_Reviews/34907": 1798052132.124894,
+   "Deals3alMashy/19591": 1798052132.124894
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17250,30 +17263,30 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5520,
-    "lead_new.Mego_Reviews": 91,
+    "lead_read.Mego_Reviews": 5540,
+    "lead_new.Mego_Reviews": 93,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 4869,
-    "lead_new.Deals3alMashy": 108,
+    "lead_read.Deals3alMashy": 4889,
+    "lead_new.Deals3alMashy": 109,
     "direct_split": 74,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4900,
-    "lead_new.EgyDiscounts": 55,
-    "lead_read.AmazonEgyptOffers": 5160,
+    "lead_read.EgyDiscounts": 4920,
+    "lead_new.EgyDiscounts": 56,
+    "lead_read.AmazonEgyptOffers": 5180,
     "lead_new.AmazonEgyptOffers": 213,
-    "direct_image_source": 148,
+    "direct_image_source": 150,
     "lead_published.AmazonEgyptOffers": 37,
-    "direct_single": 149,
-    "fb_skipped_cap": 163,
+    "direct_single": 151,
+    "fb_skipped_cap": 165,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 61,
+    "lead_published.Mego_Reviews": 62,
     "direct_grouped": 20,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 196,
-    "lead_published.Deals3alMashy": 50,
+    "direct_deferred_run_cap": 197,
+    "lead_published.Deals3alMashy": 51,
     "lead_published.EgyDiscounts": 21,
-    "skip_on_channel": 79,
+    "skip_on_channel": 80,
     "direct_image_source_split": 17,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 7,
@@ -17283,14 +17296,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T20:50:37+02:00",
+   "at": "2026-12-23T20:56:01+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "skip_on_channel": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "lead_published.Deals3alMashy": 1,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -21420,6 +21440,18 @@
    "EgyDiscounts/14435": {
     "h": "c1e394212fbcd763",
     "t": 1798051533.2116609
+   },
+   "Mego_Reviews/34906": {
+    "h": "2d3e0bb2419c385b",
+    "t": 1798052132.124894
+   },
+   "Mego_Reviews/34907": {
+    "h": "3667a2a67986eccd",
+    "t": 1798052132.124894
+   },
+   "Deals3alMashy/19591": {
+    "h": "2f0618785d134eca",
+    "t": 1798052132.124894
    }
   },
   "done": {
@@ -23556,6 +23588,33 @@
       "price": 853.0
      }
     }
+   },
+   "Mego_Reviews/34906": {
+    "t": 1798052132.124894,
+    "deals": {
+     "B08WJMRLWL": {
+      "seg": "3466cfc17097641b",
+      "price": 44.0
+     }
+    }
+   },
+   "Mego_Reviews/34907": {
+    "t": 1798052132.124894,
+    "deals": {
+     "B01JOBZXIO": {
+      "seg": "d798737f0c715fd4",
+      "price": 161.0
+     }
+    }
+   },
+   "Deals3alMashy/19591": {
+    "t": 1798052132.124894,
+    "deals": {
+     "B07FPKC6QP": {
+      "seg": "4c9a4edacda24889",
+      "price": 495.0
+     }
+    }
    }
   },
   "repairs": {
@@ -25356,6 +25415,28 @@
     "price": 853.0,
     "list_price": 1670.0,
     "disc": 48
+   },
+   "3682": {
+    "fp": "احمد تي شاي ايرل جراي 250جم|161.00",
+    "hash": "898eb26841dca379",
+    "t": 1798052132.124894,
+    "asin": "B01JOBZXIO",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B01JOBZXIO?th=1&tag=offershunte0f-21",
+    "price": 161.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3683": {
+    "fp": "حفاضات اطفال من بامبرز، 56 قطعه، مقاس 4|495.00",
+    "hash": "56191e5852890a0d",
+    "t": 1798052132.124894,
+    "asin": "B07FPKC6QP",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07FPKC6QP?th=1&tag=offershunte0f-21",
+    "price": 495.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -27882,6 +27963,35 @@
    "price": 853.0,
    "t": 1798051533.2116609,
    "asin": "B083B5P2X7"
+  },
+  "B01JOBZXIO": {
+   "tokens": [
+    "احمد",
+    "تي",
+    "شاي",
+    "ايرل",
+    "جراي",
+    "250جم"
+   ],
+   "price": 161.0,
+   "t": 1798052132.124894,
+   "asin": "B01JOBZXIO"
+  },
+  "B07FPKC6QP": {
+   "tokens": [
+    "حفاضات",
+    "اطفال",
+    "من",
+    "بامبرز",
+    "56",
+    "قطعه",
+    "مقاس",
+    "14",
+    "كجم"
+   ],
+   "price": 495.0,
+   "t": 1798052132.124894,
+   "asin": "B07FPKC6QP"
   }
  },
  "price_history": {
