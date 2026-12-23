@@ -12135,6 +12135,14 @@
   "B0CZPPD51K": {
    "price": 49.0,
    "t": 1798052434.0194786
+  },
+  "B0CVL7483Y": {
+   "price": 163.0,
+   "t": 1798052751.5389512
+  },
+  "B0BTM97X6L": {
+   "price": 45.0,
+   "t": 1798052764.8891761
   }
  },
  "fps": {
@@ -14657,7 +14665,9 @@
   "ل subaru impreza subaru forester subaru legacy subaru|853.00": 1798051533.2116609,
   "احمد تي شاي ايرل جراي 250جم|161.00": 1798052132.124894,
   "حفاضات اطفال من بامبرز، 56 قطعه، مقاس 4|495.00": 1798052132.124894,
-  "وعاء ميلامين كابانا من مومنتس، مقاس 12 سم،|49.00": 1798052427.6490736
+  "وعاء ميلامين كابانا من مومنتس، مقاس 12 سم،|49.00": 1798052427.6490736,
+  "كريم اساس سيروم راديانت 355 جرام كراميل فاتح|163.00": 1798052746.7248642,
+  "شطه قرون وفري 75 جم|45.00": 1798052746.7248642
  },
  "leads": {
   "posts": {
@@ -15295,7 +15305,9 @@
    "Deals3alMashy/19591": 1798052132.124894,
    "Deals3alMashy/19592": 1798052427.6490736,
    "Deals3alMashy/19593": 1798052427.6490736,
-   "EgyDiscounts/14436": 1798052427.6490736
+   "EgyDiscounts/14436": 1798052427.6490736,
+   "Mego_Reviews/34908": 1798052746.7248642,
+   "Deals3alMashy/19594": 1798052746.7248642
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17271,28 +17283,28 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5560,
-    "lead_new.Mego_Reviews": 93,
+    "lead_read.Mego_Reviews": 5580,
+    "lead_new.Mego_Reviews": 94,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 4909,
-    "lead_new.Deals3alMashy": 111,
+    "lead_read.Deals3alMashy": 4929,
+    "lead_new.Deals3alMashy": 112,
     "direct_split": 74,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4940,
+    "lead_read.EgyDiscounts": 4960,
     "lead_new.EgyDiscounts": 57,
-    "lead_read.AmazonEgyptOffers": 5200,
+    "lead_read.AmazonEgyptOffers": 5220,
     "lead_new.AmazonEgyptOffers": 213,
-    "direct_image_source": 151,
+    "direct_image_source": 153,
     "lead_published.AmazonEgyptOffers": 37,
-    "direct_single": 152,
-    "fb_skipped_cap": 166,
+    "direct_single": 154,
+    "fb_skipped_cap": 168,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 62,
+    "lead_published.Mego_Reviews": 63,
     "direct_grouped": 20,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 197,
-    "lead_published.Deals3alMashy": 52,
+    "lead_published.Deals3alMashy": 53,
     "lead_published.EgyDiscounts": 21,
     "skip_on_channel": 82,
     "direct_image_source_split": 17,
@@ -17304,19 +17316,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T21:00:42+02:00",
+   "at": "2026-12-23T21:06:13+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "skip_on_channel": 2,
-    "direct_image_source": 1,
+    "lead_new.Deals3alMashy": 1,
     "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -21470,6 +21482,14 @@
    "EgyDiscounts/14436": {
     "h": "9b0256b42bfba678",
     "t": 1798052427.6490736
+   },
+   "Mego_Reviews/34908": {
+    "h": "e4c47f6151c9efbc",
+    "t": 1798052746.7248642
+   },
+   "Deals3alMashy/19594": {
+    "h": "8fd4448b9a1ba54c",
+    "t": 1798052746.7248642
    }
   },
   "done": {
@@ -23660,6 +23680,24 @@
       "price": 24639.0
      }
     }
+   },
+   "Mego_Reviews/34908": {
+    "t": 1798052746.7248642,
+    "deals": {
+     "B0CVL7483Y": {
+      "seg": "1c78166941ec9a43",
+      "price": 163.0
+     }
+    }
+   },
+   "Deals3alMashy/19594": {
+    "t": 1798052746.7248642,
+    "deals": {
+     "B0BTM97X6L": {
+      "seg": "5acebe678d10e83f",
+      "price": 45.0
+     }
+    }
    }
   },
   "repairs": {
@@ -25491,6 +25529,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CZPPD51K?th=1&psc=1&tag=offershunte0f-21",
     "price": 49.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3685": {
+    "fp": "كريم اساس سيروم راديانت 355 جرام كراميل فاتح|163.00",
+    "hash": "425a3ee85c3afef0",
+    "t": 1798052746.7248642,
+    "asin": "B0CVL7483Y",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CVL7483Y?th=1&tag=offershunte0f-21",
+    "price": 163.0,
+    "list_price": 690.0,
+    "disc": 76
+   },
+   "3686": {
+    "fp": "شطه قرون وفري 75 جم|45.00",
+    "hash": "f3b4583ce5a3176c",
+    "t": 1798052746.7248642,
+    "asin": "B0BTM97X6L",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BTM97X6L?th=1&psc=1&tag=offershunte0f-21",
+    "price": 45.0,
     "list_price": null,
     "disc": 0
    }
@@ -28065,6 +28125,33 @@
    "price": 49.0,
    "t": 1798052427.6490736,
    "asin": "B0CZPPD51K"
+  },
+  "B0CVL7483Y": {
+   "tokens": [
+    "كريم",
+    "اساس",
+    "سيروم",
+    "راديانت",
+    "355",
+    "جرام",
+    "كراميل",
+    "فاتح"
+   ],
+   "price": 163.0,
+   "t": 1798052746.7248642,
+   "asin": "B0CVL7483Y"
+  },
+  "B0BTM97X6L": {
+   "tokens": [
+    "شطه",
+    "قرون",
+    "وفري",
+    "75",
+    "جم"
+   ],
+   "price": 45.0,
+   "t": 1798052746.7248642,
+   "asin": "B0BTM97X6L"
   }
  },
  "price_history": {
