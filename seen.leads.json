@@ -10434,7 +10434,7 @@
   },
   "B09WLSYZ8H": {
    "price": 92.0,
-   "t": 1797687047.206964
+   "t": 1798046149.1206903
   },
   "B07P8J988S": {
    "price": 70.0,
@@ -12035,6 +12035,10 @@
   "B09WLSP4JB": {
    "price": 89.0,
    "t": 1798045881.4969718
+  },
+  "grp:0682e7f01572a81f": {
+   "price": 1.0,
+   "t": 1798046137.3027976
   }
  },
  "fps": {
@@ -14532,13 +14536,11 @@
   "بنطلون كاروت مرتفع الخصر برباط للنساء من كوتون|255.00": 1798045232.7330887,
   "حامل اجهزه الكترونيه متنقله من جويروم بمقاس عالمي|256.00": 1798045528.257142,
   "كورونا ويفر مونشي نباتي|92.00": 1798045854.843588,
-  "بسكويت ويفر مونشي بالشوكولاته والبندق من كورونا|89.00": 1798045854.843588
+  "بسكويت ويفر مونشي بالشوكولاته والبندق من كورونا|89.00": 1798045854.843588,
+  "ويفر كورونا بنكهه الفانيليا|92.00": 1798046131.6206775
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19355": 1797786932.7101164,
-   "Deals3alMashy/19356": 1797786932.7101164,
-   "Deals3alMashy/19357": 1797786932.7101164,
    "Deals3alMashy/19358": 1797787228.69553,
    "Mego_Reviews/34709": 1797787533.8844874,
    "Deals3alMashy/19359": 1797787533.8844874,
@@ -15157,7 +15159,9 @@
    "Deals3alMashy/19578": 1798045232.7330887,
    "Mego_Reviews/34892": 1798045528.257142,
    "Deals3alMashy/19579": 1798045528.257142,
-   "Deals3alMashy/19580": 1798045854.843588
+   "Deals3alMashy/19580": 1798045854.843588,
+   "Mego_Reviews/34893": 1798046131.6206775,
+   "Deals3alMashy/19581": 1798046131.6206775
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17133,31 +17137,31 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5120,
-    "lead_new.Mego_Reviews": 77,
+    "lead_read.Mego_Reviews": 5140,
+    "lead_new.Mego_Reviews": 78,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 4469,
-    "lead_new.Deals3alMashy": 91,
-    "direct_split": 65,
+    "lead_read.Deals3alMashy": 4489,
+    "lead_new.Deals3alMashy": 95,
+    "direct_split": 68,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4500,
-    "lead_new.EgyDiscounts": 39,
-    "lead_read.AmazonEgyptOffers": 4760,
-    "lead_new.AmazonEgyptOffers": 160,
-    "direct_image_source": 125,
+    "lead_read.EgyDiscounts": 4520,
+    "lead_new.EgyDiscounts": 40,
+    "lead_read.AmazonEgyptOffers": 4780,
+    "lead_new.AmazonEgyptOffers": 168,
+    "direct_image_source": 126,
     "lead_published.AmazonEgyptOffers": 31,
-    "direct_single": 127,
-    "fb_skipped_cap": 136,
+    "direct_single": 128,
+    "fb_skipped_cap": 138,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 51,
-    "direct_grouped": 14,
+    "lead_published.Mego_Reviews": 52,
+    "direct_grouped": 15,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 136,
-    "lead_published.Deals3alMashy": 43,
+    "direct_deferred_run_cap": 148,
+    "lead_published.Deals3alMashy": 44,
     "lead_published.EgyDiscounts": 16,
-    "skip_on_channel": 63,
-    "direct_image_source_split": 12,
+    "skip_on_channel": 65,
+    "direct_image_source_split": 13,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 7,
     "direct_skip_fingerprint": 5,
@@ -17166,22 +17170,24 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T19:11:35+02:00",
+   "at": "2026-12-23T19:16:06+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
     "direct_image_source": 1,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "skip_on_channel": 1,
-    "direct_split": 3,
-    "direct_image_source_split": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_grouped": 1,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 9,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 4,
+    "direct_split": 3,
+    "skip_on_channel": 2,
+    "direct_image_source_split": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "direct_deferred_run_cap": 12,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 8
    }
@@ -21151,6 +21157,14 @@
    "Deals3alMashy/19580": {
     "h": "415ea85bc16a7389",
     "t": 1798045854.843588
+   },
+   "Mego_Reviews/34893": {
+    "h": "7bf9d6f6bd5a9b82",
+    "t": 1798046131.6206775
+   },
+   "Deals3alMashy/19581": {
+    "h": "ab99870b4cfe92ba",
+    "t": 1798046131.6206775
    }
   },
   "done": {
@@ -22913,15 +22927,28 @@
     }
    },
    "Deals3alMashy/19581": {
-    "t": 1798045854.843588,
+    "t": 1798046131.6206775,
     "deals": {
      "B09WLVQMB1": {
-      "seg": "84d74b90ecd0e63e",
+      "seg": "1d71da799e9b6d52",
       "price": 92.0
      },
      "B09WLSP4JB": {
-      "seg": "c52607c039af7108",
+      "seg": "52e63321c05da278",
       "price": 89.0
+     },
+     "B09WLSYZ8H": {
+      "seg": "b8572f0d4afa7cd6",
+      "price": 92.0
+     }
+    }
+   },
+   "Mego_Reviews/34893": {
+    "t": 1798046131.6206775,
+    "deals": {
+     "grp:0682e7f01572a81f": {
+      "seg": "8ac1c8deeb321597",
+      "price": null
      }
     }
    }
@@ -24414,6 +24441,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B09WLSP4JB?th=1&psc=1&tag=offershunte0f-21",
     "price": 89.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3654": {
+    "fp": null,
+    "hash": "184f8878047686fc",
+    "t": 1798046131.6206775,
+    "asin": "grp:0682e7f01572a81f",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=B0CW1YHRFG%7CB0GXG44PGS%7CB0HLS5C8CL%7CB0FXH9N788%7CB0CYY61S2V%7CB0G1VHKMKZ%7CB0BJ7BKF8F%7CB0CSSS1LH8%7CB0CSSFS52L%7CB0GY3QF68B%7CB0D4VMKPDV%7CB0F6XV7SJS%7CB0G1YS2Q8B%7CB0FRNLG1XR%7CB0CKFFXL28%7CB0CTFP77XC%7CB0DGV2SVVJ%7CB0FRNLGBL9%7CB0CGZXTKG4%7CB0FRN787QX&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&hidden-keywords=B0CW1YHRFG%7CB0GXG44PGS%7CB0HLS5C8CL%7CB0FXH9N788%7CB0CYY61S2V%7CB0G1VHKMKZ%7CB0BJ7BKF8F%7CB0CSSS1LH8%7CB0CSSFS52L%7CB0GY3QF68B%7CB0D4VMKPDV%7CB0F6XV7SJS%7CB0G1YS2Q8B%7CB0FRNLG1XR%7CB0CKFFXL28%7CB0CTFP77XC%7CB0DGV2SVVJ%7CB0FRNLGBL9%7CB0CGZXTKG4%7CB0FRN787QX&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "3655": {
+    "fp": "ويفر كورونا بنكهه الفانيليا|92.00",
+    "hash": "e3bfca26d2cee7a2",
+    "t": 1798046131.6206775,
+    "asin": "B09WLSYZ8H",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B09WLSYZ8H?th=1&psc=1&tag=offershunte0f-21",
+    "price": 92.0,
     "list_price": null,
     "disc": 0
    }
@@ -26534,6 +26583,17 @@
    "price": 89.0,
    "t": 1798045854.843588,
    "asin": "B09WLSP4JB"
+  },
+  "B09WLSYZ8H": {
+   "tokens": [
+    "ويفر",
+    "كورونا",
+    "بنكهه",
+    "الفانيليا"
+   ],
+   "price": 92.0,
+   "t": 1798046131.6206775,
+   "asin": "B09WLSYZ8H"
   }
  },
  "price_history": {
