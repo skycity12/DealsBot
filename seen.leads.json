@@ -5341,8 +5341,8 @@
    "t": 1796565686.809451
   },
   "B0BB2N6J5H": {
-   "price": 70.75,
-   "t": 1796565713.3082528
+   "price": 65.0,
+   "t": 1798030858.9120698
   },
   "B0F4ZSNJ8D": {
    "price": 87.95,
@@ -11875,6 +11875,10 @@
   "grp:14f9e79cacfea5e4": {
    "price": 1.0,
    "t": 1798030541.778739
+  },
+  "B0CG9X95T3": {
+   "price": 166.0,
+   "t": 1798030839.2056372
   }
  },
  "fps": {
@@ -14329,12 +14333,12 @@
   "موبايل redmi note 17 4g نسخه ال256 جيجا|15999.00": 1798029941.0402834,
   "محول محور من النوع c 5 في 1|355.00": 1798029941.0402834,
   "5ك رز من ريحانه|169.00": 1798030230.906704,
-  "مكيف هواء سمارت ايكو انفرتر 1 5 حصان|19190.00": 1798030230.906704
+  "مكيف هواء سمارت ايكو انفرتر 1 5 حصان|19190.00": 1798030230.906704,
+  "تيشرت للرجال من astk|166.00": 1798030830.9232574,
+  "1 منظف زجاج من فريدا 600 مل قطعتين|65.00": 1798030830.9232574
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14348": 1797771630.3457623,
-   "EgyDiscounts/14349": 1797771630.3457623,
    "Mego_Reviews/34696": 1797772227.3556893,
    "Mego_Reviews/34697": 1797772527.6626842,
    "Deals3alMashy/19339": 1797772527.6626842,
@@ -14945,7 +14949,8 @@
    "Deals3alMashy/19556": 1798030531.5475838,
    "EgyDiscounts/14421": 1798030531.5475838,
    "AmazonEgyptOffers/24331": 1798030531.5475838,
-   "AmazonEgyptOffers/24332": 1798030531.5475838
+   "AmazonEgyptOffers/24332": 1798030531.5475838,
+   "Mego_Reviews/34874": 1798030830.9232574
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16921,31 +16926,31 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4080,
-    "lead_new.Mego_Reviews": 55,
+    "lead_read.Mego_Reviews": 4100,
+    "lead_new.Mego_Reviews": 56,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3429,
+    "lead_read.Deals3alMashy": 3449,
     "lead_new.Deals3alMashy": 53,
-    "direct_split": 31,
+    "direct_split": 35,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3460,
-    "lead_new.EgyDiscounts": 32,
-    "lead_read.AmazonEgyptOffers": 3720,
+    "lead_read.EgyDiscounts": 3480,
+    "lead_new.EgyDiscounts": 33,
+    "lead_read.AmazonEgyptOffers": 3740,
     "lead_new.AmazonEgyptOffers": 122,
-    "direct_image_source": 84,
+    "direct_image_source": 85,
     "lead_published.AmazonEgyptOffers": 25,
-    "direct_single": 84,
-    "fb_skipped_cap": 90,
+    "direct_single": 86,
+    "fb_skipped_cap": 92,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 37,
+    "lead_published.Mego_Reviews": 38,
     "direct_grouped": 9,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 97,
+    "direct_deferred_run_cap": 98,
     "lead_published.Deals3alMashy": 20,
-    "lead_published.EgyDiscounts": 11,
+    "lead_published.EgyDiscounts": 12,
     "skip_on_channel": 34,
-    "direct_image_source_split": 3,
+    "direct_image_source_split": 4,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 5,
     "direct_skip_fingerprint": 4,
@@ -16954,21 +16959,24 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T14:55:49+02:00",
+   "at": "2026-12-23T15:01:08+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "skip_on_channel": 4,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 1,
+    "direct_split": 4,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_grouped": 1,
-    "fb_skipped_cap": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -20688,6 +20696,10 @@
    "AmazonEgyptOffers/24332": {
     "h": "649fa82b7f787d66",
     "t": 1798030531.5475838
+   },
+   "Mego_Reviews/34874": {
+    "h": "223f003844d10e0c",
+    "t": 1798030830.9232574
    }
   },
   "done": {
@@ -21863,6 +21875,24 @@
       "price": 169.99
      }
     }
+   },
+   "Mego_Reviews/34874": {
+    "t": 1798030830.9232574,
+    "deals": {
+     "B0CG9X95T3": {
+      "seg": "8f41995f83494d74",
+      "price": 166.0
+     }
+    }
+   },
+   "EgyDiscounts/14422": {
+    "t": 1798030830.9232574,
+    "deals": {
+     "B0BB2N6J5H": {
+      "seg": "256633e47d2e16e9",
+      "price": 65.0
+     }
+    }
    }
   },
   "repairs": {
@@ -22825,6 +22855,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/promotion/psp/A2K5OVR59YYSH9?tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "3606": {
+    "fp": "تيشرت للرجال من astk|166.00",
+    "hash": "36e8a40157b95734",
+    "t": 1798030830.9232574,
+    "asin": "B0CG9X95T3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CG9X95T3?th=1&psc=1&tag=offershunte0f-21",
+    "price": 166.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3607": {
+    "fp": "1 منظف زجاج من فريدا 600 مل قطعتين|65.00",
+    "hash": "d66d02e7005168a2",
+    "t": 1798030830.9232574,
+    "asin": "B0BB2N6J5H",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0BB2N6J5H?th=1&tag=offershunte0f-21",
+    "price": 65.0,
     "list_price": null,
     "disc": 0
    }
@@ -24178,6 +24230,31 @@
    "price": 19190.0,
    "t": 1798030230.906704,
    "asin": "B0DFCMFD8J"
+  },
+  "B0CG9X95T3": {
+   "tokens": [
+    "تيشرت",
+    "للرجال",
+    "من",
+    "astk"
+   ],
+   "price": 166.0,
+   "t": 1798030830.9232574,
+   "asin": "B0CG9X95T3"
+  },
+  "B0BB2N6J5H": {
+   "tokens": [
+    "منظف",
+    "زجاج",
+    "من",
+    "فريدا",
+    "600",
+    "مل",
+    "قطعتين"
+   ],
+   "price": 65.0,
+   "t": 1798030830.9232574,
+   "asin": "B0BB2N6J5H"
   }
  },
  "price_history": {
