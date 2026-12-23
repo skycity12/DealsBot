@@ -11959,6 +11959,10 @@
   "B0D2D856MV": {
    "price": 165.0,
    "t": 1798038935.958927
+  },
+  "B0G46DSCC9": {
+   "price": 165.0,
+   "t": 1798039239.8357837
   }
  },
  "fps": {
@@ -14439,11 +14443,11 @@
   "برطمان زجاج مربي الفراوله والفواكه من حلواني اخوان|34.99": 1798036228.3275857,
   "شامبو هيد اند شولدرز smooth silky، 1000 مل|349.99": 1798036228.3275857,
   "بنطلون للرجال c3930ax بقصه مريحه ونسيج محبوك من|390.00": 1798037146.4781952,
-  "تيشرت عصري بولو باكمام قصيره للرجال من سوتكس|165.00": 1798038930.5249443
+  "تيشرت عصري بولو باكمام قصيره للرجال من سوتكس|165.00": 1798038930.5249443,
+  "دعامه ركبه طبيه مع دعم السيليكون، شبكيه رماديه|165.00": 1798039230.4597886
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24169": 1797780030.3779893,
    "EgyDiscounts/14356": 1797780930.795112,
    "Mego_Reviews/34703": 1797781546.488539,
    "Mego_Reviews/34704": 1797782856.8696346,
@@ -15054,7 +15058,8 @@
    "AmazonEgyptOffers/24340": 1798038337.331539,
    "AmazonEgyptOffers/24342": 1798038630.0451062,
    "Deals3alMashy/19571": 1798038930.5249443,
-   "AmazonEgyptOffers/24343": 1798038930.5249443
+   "AmazonEgyptOffers/24343": 1798038930.5249443,
+   "AmazonEgyptOffers/24344": 1798039230.4597886
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17030,21 +17035,21 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4640,
+    "lead_read.Mego_Reviews": 4660,
     "lead_new.Mego_Reviews": 64,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3989,
+    "lead_read.Deals3alMashy": 4009,
     "lead_new.Deals3alMashy": 76,
     "direct_split": 54,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4020,
+    "lead_read.EgyDiscounts": 4040,
     "lead_new.EgyDiscounts": 36,
-    "lead_read.AmazonEgyptOffers": 4280,
-    "lead_new.AmazonEgyptOffers": 137,
-    "direct_image_source": 107,
-    "lead_published.AmazonEgyptOffers": 28,
-    "direct_single": 110,
-    "fb_skipped_cap": 115,
+    "lead_read.AmazonEgyptOffers": 4300,
+    "lead_new.AmazonEgyptOffers": 138,
+    "direct_image_source": 108,
+    "lead_published.AmazonEgyptOffers": 29,
+    "direct_single": 111,
+    "fb_skipped_cap": 116,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 44,
@@ -17063,21 +17068,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T17:15:43+02:00",
+   "at": "2026-12-23T17:20:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 1,
-    "skip_on_channel": 1
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -20933,6 +20937,10 @@
    "AmazonEgyptOffers/24343": {
     "h": "c5db94c2f4e1b7ba",
     "t": 1798038930.5249443
+   },
+   "AmazonEgyptOffers/24344": {
+    "h": "c5262c5e1568cf5c",
+    "t": 1798039230.4597886
    }
   },
   "done": {
@@ -22438,6 +22446,15 @@
       "price": 657.0
      }
     }
+   },
+   "AmazonEgyptOffers/24344": {
+    "t": 1798039230.4597886,
+    "deals": {
+     "B0G46DSCC9": {
+      "seg": "5d226127b2731ffd",
+      "price": 165.0
+     }
+    }
    }
   },
   "repairs": {
@@ -23688,6 +23705,17 @@
     "price": 165.0,
     "list_price": 295.0,
     "disc": 44
+   },
+   "3632": {
+    "fp": "دعامه ركبه طبيه مع دعم السيليكون، شبكيه رماديه|165.00",
+    "hash": "64c66aed8535fb35",
+    "t": 1798039230.4597886,
+    "asin": "B0G46DSCC9",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0G46DSCC9?th=1&tag=offershunte0f-21",
+    "price": 165.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -25499,6 +25527,30 @@
    "price": 165.0,
    "t": 1798038930.5249443,
    "asin": "B0D2D856MV"
+  },
+  "B0G46DSCC9": {
+   "tokens": [
+    "دعامه",
+    "ركبه",
+    "طبيه",
+    "مع",
+    "دعم",
+    "السيليكون",
+    "شبكيه",
+    "رماديه",
+    "وزرقاء",
+    "42",
+    "سم",
+    "مشد",
+    "مفصل",
+    "الركبه",
+    "للرياضه",
+    "والتهاب",
+    "المفاصل"
+   ],
+   "price": 165.0,
+   "t": 1798039230.4597886,
+   "asin": "B0G46DSCC9"
   }
  },
  "price_history": {
