@@ -12103,6 +12103,10 @@
   "B0HCW4FR9T": {
    "price": 10304.0,
    "t": 1798050050.867882
+  },
+  "B0D9WB2JHB": {
+   "price": 19171.0,
+   "t": 1798050339.7315192
   }
  },
  "fps": {
@@ -14618,7 +14622,8 @@
   "بوتاجاز هوفر مسطح بلت ان 90 60 5|15199.00": 1798049441.581826,
   "فرن غاز هوفر بلت ان 60 60 سم|23279.00": 1798049746.4142163,
   "شفاط مطبخ بيلت ان موديل hd9pebma1leg 3 سرعات،|10304.00": 1798050030.247898,
-  "شفاط مطبخ مقاس 90 سم موديل hd9psxma1leg مصنوع|10304.00": 1798050030.247898
+  "شفاط مطبخ مقاس 90 سم موديل hd9psxma1leg مصنوع|10304.00": 1798050030.247898,
+  "فرن بلت ان فريش استانلس ستيل 90 سم|19171.00": 1798050330.8657024
  },
  "leads": {
   "posts": {
@@ -15245,7 +15250,9 @@
    "EgyDiscounts/14430": 1798049746.4142163,
    "EgyDiscounts/14431": 1798049746.4142163,
    "Deals3alMashy/19587": 1798050030.247898,
-   "Deals3alMashy/19588": 1798050030.247898
+   "Deals3alMashy/19588": 1798050030.247898,
+   "Deals3alMashy/19589": 1798050330.8657024,
+   "EgyDiscounts/14432": 1798050330.8657024
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17221,21 +17228,21 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5400,
+    "lead_read.Mego_Reviews": 5420,
     "lead_new.Mego_Reviews": 88,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 4749,
-    "lead_new.Deals3alMashy": 106,
+    "lead_read.Deals3alMashy": 4769,
+    "lead_new.Deals3alMashy": 107,
     "direct_split": 72,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4780,
-    "lead_new.EgyDiscounts": 51,
-    "lead_read.AmazonEgyptOffers": 5040,
+    "lead_read.EgyDiscounts": 4800,
+    "lead_new.EgyDiscounts": 52,
+    "lead_read.AmazonEgyptOffers": 5060,
     "lead_new.AmazonEgyptOffers": 213,
-    "direct_image_source": 145,
+    "direct_image_source": 146,
     "lead_published.AmazonEgyptOffers": 37,
-    "direct_single": 145,
-    "fb_skipped_cap": 158,
+    "direct_single": 146,
+    "fb_skipped_cap": 159,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 60,
@@ -17243,8 +17250,8 @@
     "direct_image_none": 7,
     "direct_deferred_run_cap": 196,
     "lead_published.Deals3alMashy": 50,
-    "lead_published.EgyDiscounts": 17,
-    "skip_on_channel": 75,
+    "lead_published.EgyDiscounts": 18,
+    "skip_on_channel": 76,
     "direct_image_source_split": 15,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 7,
@@ -17254,19 +17261,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T20:21:02+02:00",
+   "at": "2026-12-23T20:25:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1,
+    "lead_new.Deals3alMashy": 1,
+    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -21360,6 +21367,14 @@
    "Deals3alMashy/19588": {
     "h": "cff8490e063941a2",
     "t": 1798050030.247898
+   },
+   "Deals3alMashy/19589": {
+    "h": "7ce081a9b02e1558",
+    "t": 1798050330.8657024
+   },
+   "EgyDiscounts/14432": {
+    "h": "a4a6e081ea3a2aa3",
+    "t": 1798050330.8657024
    }
   },
   "done": {
@@ -23411,6 +23426,24 @@
       "price": 10304.0
      }
     }
+   },
+   "Deals3alMashy/19589": {
+    "t": 1798050330.8657024,
+    "deals": {
+     "B0GMCLT976": {
+      "seg": "9f89040017bbd9d7",
+      "price": 15199.0
+     }
+    }
+   },
+   "EgyDiscounts/14432": {
+    "t": 1798050330.8657024,
+    "deals": {
+     "B0D9WB2JHB": {
+      "seg": "4fb64cb48d5936ec",
+      "price": 19171.0
+     }
+    }
    }
   },
   "repairs": {
@@ -25154,6 +25187,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0HCW4FR9T?tag=offershunte0f-21",
     "price": 10304.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3677": {
+    "fp": "فرن بلت ان فريش استانلس ستيل 90 سم|19171.00",
+    "hash": "faafafe47142d470",
+    "t": 1798050330.8657024,
+    "asin": "B0D9WB2JHB",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D9WB2JHB?tag=offershunte0f-21",
+    "price": 19171.0,
     "list_price": null,
     "disc": 0
    }
@@ -27610,6 +27654,29 @@
    "price": 10304.0,
    "t": 1798050030.247898,
    "asin": "B0HCW4FR9T"
+  },
+  "B0D9WB2JHB": {
+   "tokens": [
+    "فرن",
+    "بلت",
+    "ان",
+    "فريش",
+    "استانلس",
+    "ستيل",
+    "90",
+    "سم",
+    "110",
+    "لتر",
+    "غاز",
+    "مع",
+    "شوايه",
+    "كهرباييه",
+    "موديل",
+    "500009661"
+   ],
+   "price": 19171.0,
+   "t": 1798050330.8657024,
+   "asin": "B0D9WB2JHB"
   }
  },
  "price_history": {
