@@ -1902,7 +1902,13 @@ def _make_card_v2(product_img, discount, price, list_price, handle, s, cheap=Fal
         f_old = _font(48)
         ow = _cwidth(d, old, f_old)
         _ctext(d, (W - 56 - ow, split + 58), old, f_old, SOFT)
-        d.line([(W - 62 - ow, split + 88), (W - 50, split + 88)], fill=RED, width=6)
+        # strike through the middle of the old-price text itself: the fixed
+        # split+88 sat just above the glyphs (owner, Dec 23 2026), so take
+        # the line's y from the drawn text's own bbox, as v1 does
+        b = d.textbbox((W - 56 - ow, split + 58), _ar_visual(old),
+                       font=f_old, anchor="la")
+        ym = (b[1] + b[3]) // 2
+        d.line([(b[0] - 6, ym), (b[2] + 6, ym)], fill=RED, width=6)
         save = f"وفّر {_money(list_price - price)} جنيه"
         f_save = _font(40)
         sw = _cwidth(d, save, f_save)
