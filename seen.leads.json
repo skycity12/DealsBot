@@ -2545,8 +2545,8 @@
    "t": 1796078802.9107432
   },
   "B08WJQ2LM6": {
-   "price": 782.75,
-   "t": 1796079172.582535
+   "price": 779.0,
+   "t": 1798035036.2797601
   },
   "B0932QJ2JZ": {
    "price": 3899.0,
@@ -11919,6 +11919,10 @@
   "B0HJWD6TQQ": {
    "price": 179.0,
    "t": 1798034750.9435222
+  },
+  "B093GQJ1X4": {
+   "price": 566.0,
+   "t": 1798035048.1732166
   }
  },
  "fps": {
@@ -14388,11 +14392,12 @@
   "مربي الفراوله البوادي 680 جم|680.00": 1798034429.0080423,
   "شوكولاته ميني ديري ميلك اريزيستبل 136 5 جرام،|199.00": 1798034429.0080423,
   "ماكينه صنع الساندويتشات 3 في 1 من كينوود،|1699.00": 1798034729.937678,
-  "بلوزه جيرسي مطبوعه برقبه دايريه للرجال من ال|179.00": 1798034729.937678
+  "بلوزه جيرسي مطبوعه برقبه دايريه للرجال من ال|179.00": 1798034729.937678,
+  "3 كيلوا مسحوق فنش كلاسيك لغساله الاطباق 2|779.00": 1798035028.7861435,
+  "حليب بودره جولد المرحله الثالثه من اس 26،|566.00": 1798035028.7861435
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14354": 1797775844.3536317,
    "Mego_Reviews/34701": 1797776735.0277019,
    "Deals3alMashy/19344": 1797776735.0277019,
    "Deals3alMashy/19345": 1797777822.6818984,
@@ -14995,7 +15000,9 @@
    "Mego_Reviews/34878": 1798034429.0080423,
    "Deals3alMashy/19561": 1798034429.0080423,
    "Deals3alMashy/19562": 1798034729.937678,
-   "Deals3alMashy/19563": 1798034729.937678
+   "Deals3alMashy/19563": 1798034729.937678,
+   "Mego_Reviews/34879": 1798035028.7861435,
+   "Mego_Reviews/34880": 1798035028.7861435
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16971,27 +16978,27 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4360,
-    "lead_new.Mego_Reviews": 61,
+    "lead_read.Mego_Reviews": 4380,
+    "lead_new.Mego_Reviews": 63,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3709,
-    "lead_new.Deals3alMashy": 63,
-    "direct_split": 45,
+    "lead_read.Deals3alMashy": 3729,
+    "lead_new.Deals3alMashy": 66,
+    "direct_split": 48,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3740,
+    "lead_read.EgyDiscounts": 3760,
     "lead_new.EgyDiscounts": 36,
-    "lead_read.AmazonEgyptOffers": 4000,
-    "lead_new.AmazonEgyptOffers": 123,
-    "direct_image_source": 96,
+    "lead_read.AmazonEgyptOffers": 4020,
+    "lead_new.AmazonEgyptOffers": 124,
+    "direct_image_source": 98,
     "lead_published.AmazonEgyptOffers": 25,
-    "direct_single": 99,
-    "fb_skipped_cap": 104,
+    "direct_single": 101,
+    "fb_skipped_cap": 106,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 42,
+    "lead_published.Mego_Reviews": 44,
     "direct_grouped": 9,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 103,
+    "direct_deferred_run_cap": 107,
     "lead_published.Deals3alMashy": 26,
     "lead_published.EgyDiscounts": 15,
     "skip_on_channel": 40,
@@ -17004,17 +17011,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T16:06:03+02:00",
+   "at": "2026-12-23T16:11:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
+    "lead_new.Mego_Reviews": 2,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
+    "lead_published.Mego_Reviews": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 2,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 3,
+    "direct_deferred_run_cap": 4,
+    "direct_split": 3,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -20790,6 +20798,14 @@
    "Deals3alMashy/19563": {
     "h": "d7ce514339d7a8e9",
     "t": 1798034729.937678
+   },
+   "Mego_Reviews/34879": {
+    "h": "286b90fac41e7ee8",
+    "t": 1798035028.7861435
+   },
+   "Mego_Reviews/34880": {
+    "h": "5ebf3d20fad01cef",
+    "t": 1798035028.7861435
    }
   },
   "done": {
@@ -22098,6 +22114,24 @@
       "price": 179.0
      }
     }
+   },
+   "Mego_Reviews/34879": {
+    "t": 1798035028.7861435,
+    "deals": {
+     "B08WJQ2LM6": {
+      "seg": "95fdcadb809e6ffe",
+      "price": 779.0
+     }
+    }
+   },
+   "Mego_Reviews/34880": {
+    "t": 1798035028.7861435,
+    "deals": {
+     "B093GQJ1X4": {
+      "seg": "ff071f8b6ad6d7fd",
+      "price": 566.0
+     }
+    }
    }
   },
   "repairs": {
@@ -23225,6 +23259,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0HJWD6TQQ?th=1&psc=1&tag=offershunte0f-21",
     "price": 179.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3621": {
+    "fp": "3 كيلوا مسحوق فنش كلاسيك لغساله الاطباق 2|779.00",
+    "hash": "7d7db73aa40f67b3",
+    "t": 1798035028.7861435,
+    "asin": "B08WJQ2LM6",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJQ2LM6?th=1&tag=offershunte0f-21",
+    "price": 779.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3622": {
+    "fp": "حليب بودره جولد المرحله الثالثه من اس 26،|566.00",
+    "hash": "cf710c43247e0a3a",
+    "t": 1798035028.7861435,
+    "asin": "B093GQJ1X4",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B093GQJ1X4?tag=offershunte0f-21",
+    "price": 566.0,
     "list_price": null,
     "disc": 0
    }
@@ -24835,6 +24891,36 @@
    "price": 179.0,
    "t": 1798034729.937678,
    "asin": "B0HJWD6TQQ"
+  },
+  "B08WJQ2LM6": {
+   "tokens": [
+    "كيلوا",
+    "مسحوق",
+    "فنش",
+    "كلاسيك",
+    "لغساله",
+    "الاطباق"
+   ],
+   "price": 779.0,
+   "t": 1798035028.7861435,
+   "asin": "B08WJQ2LM6"
+  },
+  "B093GQJ1X4": {
+   "tokens": [
+    "حليب",
+    "بودره",
+    "جولد",
+    "المرحله",
+    "الثالثه",
+    "من",
+    "اس",
+    "26",
+    "900",
+    "جرام"
+   ],
+   "price": 566.0,
+   "t": 1798035028.7861435,
+   "asin": "B093GQJ1X4"
   }
  },
  "price_history": {
