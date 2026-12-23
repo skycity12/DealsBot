@@ -11863,6 +11863,14 @@
   "B09GNM5B3C": {
    "price": 355.0,
    "t": 1798029962.318202
+  },
+  "B07RRQY8F5": {
+   "price": 169.0,
+   "t": 1798030237.355216
+  },
+  "B0DFCMFD8J": {
+   "price": 19190.0,
+   "t": 1798030248.8457034
   }
  },
  "fps": {
@@ -14315,11 +14323,12 @@
   "فستان من جونيور|197.00": 1798029628.8987522,
   "طقم اطباق عميقه من 3 قطع، بوله سلطه|230.00": 1798029628.8987522,
   "موبايل redmi note 17 4g نسخه ال256 جيجا|15999.00": 1798029941.0402834,
-  "محول محور من النوع c 5 في 1|355.00": 1798029941.0402834
+  "محول محور من النوع c 5 في 1|355.00": 1798029941.0402834,
+  "5ك رز من ريحانه|169.00": 1798030230.906704,
+  "مكيف هواء سمارت ايكو انفرتر 1 5 حصان|19190.00": 1798030230.906704
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34694": 1797771028.9695609,
    "Mego_Reviews/34695": 1797771328.7799416,
    "AmazonEgyptOffers/24155": 1797771328.7799416,
    "AmazonEgyptOffers/24156": 1797771328.7799416,
@@ -14928,7 +14937,9 @@
    "Mego_Reviews/34871": 1798029628.8987522,
    "Deals3alMashy/19552": 1798029628.8987522,
    "Mego_Reviews/34872": 1798029941.0402834,
-   "Deals3alMashy/19553": 1798029941.0402834
+   "Deals3alMashy/19553": 1798029941.0402834,
+   "Mego_Reviews/34873": 1798030230.906704,
+   "Deals3alMashy/19554": 1798030230.906704
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16904,28 +16915,28 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4040,
-    "lead_new.Mego_Reviews": 54,
+    "lead_read.Mego_Reviews": 4060,
+    "lead_new.Mego_Reviews": 55,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3389,
-    "lead_new.Deals3alMashy": 48,
+    "lead_read.Deals3alMashy": 3409,
+    "lead_new.Deals3alMashy": 51,
     "direct_split": 31,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3420,
-    "lead_new.EgyDiscounts": 30,
-    "lead_read.AmazonEgyptOffers": 3680,
-    "lead_new.AmazonEgyptOffers": 118,
-    "direct_image_source": 81,
+    "lead_read.EgyDiscounts": 3440,
+    "lead_new.EgyDiscounts": 31,
+    "lead_read.AmazonEgyptOffers": 3700,
+    "lead_new.AmazonEgyptOffers": 120,
+    "direct_image_source": 83,
     "lead_published.AmazonEgyptOffers": 24,
-    "direct_single": 82,
-    "fb_skipped_cap": 87,
+    "direct_single": 84,
+    "fb_skipped_cap": 89,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 36,
+    "lead_published.Mego_Reviews": 37,
     "direct_grouped": 8,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 92,
-    "lead_published.Deals3alMashy": 19,
+    "direct_deferred_run_cap": 97,
+    "lead_published.Deals3alMashy": 20,
     "lead_published.EgyDiscounts": 11,
     "skip_on_channel": 30,
     "direct_image_source_split": 3,
@@ -16937,7 +16948,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T14:46:14+02:00",
+   "at": "2026-12-23T14:51:00+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
@@ -16946,13 +16957,13 @@
     "direct_single": 2,
     "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 4,
+    "lead_new.Deals3alMashy": 3,
     "lead_published.Deals3alMashy": 1,
-    "direct_deferred_run_cap": 4,
+    "direct_deferred_run_cap": 5,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2
    }
   },
   "block_log": [
@@ -20644,6 +20655,14 @@
    "Deals3alMashy/19553": {
     "h": "a8a248044006c6f9",
     "t": 1798029941.0402834
+   },
+   "Mego_Reviews/34873": {
+    "h": "bbc0e2ba69840cac",
+    "t": 1798030230.906704
+   },
+   "Deals3alMashy/19554": {
+    "h": "cc5d9dd1ecefe288",
+    "t": 1798030230.906704
    }
   },
   "done": {
@@ -21756,6 +21775,24 @@
       "price": 355.0
      }
     }
+   },
+   "Mego_Reviews/34873": {
+    "t": 1798030230.906704,
+    "deals": {
+     "B07RRQY8F5": {
+      "seg": "20b3ba4e6cb5bdb5",
+      "price": 169.0
+     }
+    }
+   },
+   "Deals3alMashy/19554": {
+    "t": 1798030230.906704,
+    "deals": {
+     "B0DFCMFD8J": {
+      "seg": "99e83d0c8cc4a82c",
+      "price": 19190.0
+     }
+    }
    }
   },
   "repairs": {
@@ -22687,6 +22724,28 @@
     "price": 355.0,
     "list_price": null,
     "disc": 0
+   },
+   "3603": {
+    "fp": "5ك رز من ريحانه|169.00",
+    "hash": "c26ece49d5f971e7",
+    "t": 1798030230.906704,
+    "asin": "B07RRQY8F5",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07RRQY8F5?th=1&tag=offershunte0f-21",
+    "price": 169.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3604": {
+    "fp": "مكيف هواء سمارت ايكو انفرتر 1 5 حصان|19190.00",
+    "hash": "d91ed4342a495dac",
+    "t": 1798030230.906704,
+    "asin": "B0DFCMFD8J",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DFCMFD8J?tag=offershunte0f-21",
+    "price": 19190.0,
+    "list_price": 28765.0,
+    "disc": 33
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -24008,6 +24067,36 @@
    "price": 355.0,
    "t": 1798029941.0402834,
    "asin": "B09GNM5B3C"
+  },
+  "B07RRQY8F5": {
+   "tokens": [
+    "5ك",
+    "رز",
+    "من",
+    "ريحانه"
+   ],
+   "price": 169.0,
+   "t": 1798030230.906704,
+   "asin": "B07RRQY8F5"
+  },
+  "B0DFCMFD8J": {
+   "tokens": [
+    "مكيف",
+    "هواء",
+    "سمارت",
+    "ايكو",
+    "انفرتر",
+    "حصان",
+    "تبريد",
+    "فقط",
+    "من",
+    "هاير",
+    "لون",
+    "ابيض"
+   ],
+   "price": 19190.0,
+   "t": 1798030230.906704,
+   "asin": "B0DFCMFD8J"
   }
  },
  "price_history": {
