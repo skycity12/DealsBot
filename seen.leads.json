@@ -11899,6 +11899,10 @@
   "B07MJM1LVJ": {
    "price": 98.0,
    "t": 1798033250.7759771
+  },
+  "B0H9Z27N7R": {
+   "price": 144.0,
+   "t": 1798033835.9142168
   }
  },
  "fps": {
@@ -14362,11 +14366,11 @@
   "مكفيتيز بسكويت دايجستيف اوريجينال 384 جم|54.00": 1798032045.0019865,
   "مضخه مياه طرفيه ذاتيه مستر لايت من توتال،|1640.00": 1798032933.362259,
   "النسخه ال 5g كما موضح في الصوره علشان|17799.00": 1798032933.362259,
-  "شرايط شمع لازاله الشعر من فيت|98.00": 1798033244.527202
+  "شرايط شمع لازاله الشعر من فيت|98.00": 1798033244.527202,
+  "بلسم لوريال باريس الفيف كولاجن ليفتر 360 مل|144.00": 1798033829.8230407
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14353": 1797774627.9267058,
    "Deals3alMashy/19341": 1797774718.6903508,
    "Mego_Reviews/34700": 1797774930.6694052,
    "Deals3alMashy/19342": 1797775232.3332763,
@@ -14968,7 +14972,8 @@
    "Deals3alMashy/19558": 1798032045.0019865,
    "Deals3alMashy/19560": 1798032933.362259,
    "EgyDiscounts/14423": 1798032933.362259,
-   "Mego_Reviews/34875": 1798033244.527202
+   "Mego_Reviews/34875": 1798033244.527202,
+   "Mego_Reviews/34876": 1798033829.8230407
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16944,24 +16949,24 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4280,
-    "lead_new.Mego_Reviews": 57,
+    "lead_read.Mego_Reviews": 4300,
+    "lead_new.Mego_Reviews": 58,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3629,
+    "lead_read.Deals3alMashy": 3649,
     "lead_new.Deals3alMashy": 56,
     "direct_split": 43,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3660,
+    "lead_read.EgyDiscounts": 3680,
     "lead_new.EgyDiscounts": 36,
-    "lead_read.AmazonEgyptOffers": 3920,
+    "lead_read.AmazonEgyptOffers": 3940,
     "lead_new.AmazonEgyptOffers": 122,
-    "direct_image_source": 90,
+    "direct_image_source": 91,
     "lead_published.AmazonEgyptOffers": 25,
-    "direct_single": 93,
-    "fb_skipped_cap": 99,
+    "direct_single": 94,
+    "fb_skipped_cap": 100,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 39,
+    "lead_published.Mego_Reviews": 40,
     "direct_grouped": 9,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 99,
@@ -16977,10 +16982,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T15:45:33+02:00",
+   "at": "2026-12-23T15:50:44+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
@@ -20734,6 +20743,10 @@
    "Mego_Reviews/34875": {
     "h": "1d58b4755b92055d",
     "t": 1798033244.527202
+   },
+   "Mego_Reviews/34876": {
+    "h": "10623a48f5a28246",
+    "t": 1798033829.8230407
    }
   },
   "done": {
@@ -21984,6 +21997,15 @@
       "price": 98.0
      }
     }
+   },
+   "Mego_Reviews/34876": {
+    "t": 1798033829.8230407,
+    "deals": {
+     "B0H9Z27N7R": {
+      "seg": "59f1825856404a87",
+      "price": 144.0
+     }
+    }
    }
   },
   "repairs": {
@@ -23045,6 +23067,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B07MJM1LVJ?tag=offershunte0f-21",
     "price": 98.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3615": {
+    "fp": "بلسم لوريال باريس الفيف كولاجن ليفتر 360 مل|144.00",
+    "hash": "355fb9bca9cb12d7",
+    "t": 1798033829.8230407,
+    "asin": "B0H9Z27N7R",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H9Z27N7R?tag=offershunte0f-21",
+    "price": 144.0,
     "list_price": null,
     "disc": 0
    }
@@ -24565,6 +24598,21 @@
    "price": 98.0,
    "t": 1798033244.527202,
    "asin": "B07MJM1LVJ"
+  },
+  "B0H9Z27N7R": {
+   "tokens": [
+    "بلسم",
+    "لوريال",
+    "باريس",
+    "الفيف",
+    "كولاجن",
+    "ليفتر",
+    "360",
+    "مل"
+   ],
+   "price": 144.0,
+   "t": 1798033829.8230407,
+   "asin": "B0H9Z27N7R"
   }
  },
  "price_history": {
