@@ -11895,6 +11895,10 @@
   "B0FLDJKZ9J": {
    "price": 17799.0,
    "t": 1798032954.2404938
+  },
+  "B07MJM1LVJ": {
+   "price": 98.0,
+   "t": 1798033250.7759771
   }
  },
  "fps": {
@@ -14357,16 +14361,11 @@
   "بطانيه للاريكه، من الصوف والبوليستر الناعم، مريحه وخفيفه|400.00": 1798031425.9233527,
   "مكفيتيز بسكويت دايجستيف اوريجينال 384 جم|54.00": 1798032045.0019865,
   "مضخه مياه طرفيه ذاتيه مستر لايت من توتال،|1640.00": 1798032933.362259,
-  "النسخه ال 5g كما موضح في الصوره علشان|17799.00": 1798032933.362259
+  "النسخه ال 5g كما موضح في الصوره علشان|17799.00": 1798032933.362259,
+  "شرايط شمع لازاله الشعر من فيت|98.00": 1798033244.527202
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24158": 1797774042.040981,
-   "AmazonEgyptOffers/24159": 1797774042.040981,
-   "AmazonEgyptOffers/24160": 1797774042.040981,
-   "AmazonEgyptOffers/24161": 1797774042.040981,
-   "AmazonEgyptOffers/24162": 1797774042.040981,
-   "AmazonEgyptOffers/24163": 1797774042.040981,
    "EgyDiscounts/14353": 1797774627.9267058,
    "Deals3alMashy/19341": 1797774718.6903508,
    "Mego_Reviews/34700": 1797774930.6694052,
@@ -14968,7 +14967,8 @@
    "EgyDiscounts/14422": 1798031425.9233527,
    "Deals3alMashy/19558": 1798032045.0019865,
    "Deals3alMashy/19560": 1798032933.362259,
-   "EgyDiscounts/14423": 1798032933.362259
+   "EgyDiscounts/14423": 1798032933.362259,
+   "Mego_Reviews/34875": 1798033244.527202
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16944,24 +16944,24 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4240,
-    "lead_new.Mego_Reviews": 56,
+    "lead_read.Mego_Reviews": 4260,
+    "lead_new.Mego_Reviews": 57,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3589,
+    "lead_read.Deals3alMashy": 3609,
     "lead_new.Deals3alMashy": 56,
     "direct_split": 43,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3620,
+    "lead_read.EgyDiscounts": 3640,
     "lead_new.EgyDiscounts": 36,
-    "lead_read.AmazonEgyptOffers": 3880,
+    "lead_read.AmazonEgyptOffers": 3900,
     "lead_new.AmazonEgyptOffers": 122,
-    "direct_image_source": 89,
+    "direct_image_source": 90,
     "lead_published.AmazonEgyptOffers": 25,
-    "direct_single": 92,
-    "fb_skipped_cap": 98,
+    "direct_single": 93,
+    "fb_skipped_cap": 99,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 38,
+    "lead_published.Mego_Reviews": 39,
     "direct_grouped": 9,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 99,
@@ -16977,19 +16977,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T15:36:02+02:00",
+   "at": "2026-12-23T15:41:00+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 1,
-    "lead_published.EgyDiscounts": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -20735,6 +20734,10 @@
    "EgyDiscounts/14423": {
     "h": "f5df926a3c4bfff8",
     "t": 1798032933.362259
+   },
+   "Mego_Reviews/34875": {
+    "h": "1d58b4755b92055d",
+    "t": 1798033244.527202
    }
   },
   "done": {
@@ -21976,6 +21979,15 @@
       "price": 17799.0
      }
     }
+   },
+   "Mego_Reviews/34875": {
+    "t": 1798033244.527202,
+    "deals": {
+     "B07MJM1LVJ": {
+      "seg": "ddf9f63191e4e028",
+      "price": 98.0
+     }
+    }
    }
   },
   "repairs": {
@@ -23028,6 +23040,17 @@
     "price": 17799.0,
     "list_price": 23850.0,
     "disc": 25
+   },
+   "3614": {
+    "fp": "شرايط شمع لازاله الشعر من فيت|98.00",
+    "hash": "2828c275bbdee7cc",
+    "t": 1798033244.527202,
+    "asin": "B07MJM1LVJ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07MJM1LVJ?tag=offershunte0f-21",
+    "price": 98.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -24533,6 +24556,19 @@
    "price": 17799.0,
    "t": 1798032933.362259,
    "asin": "B0FLDJKZ9J"
+  },
+  "B07MJM1LVJ": {
+   "tokens": [
+    "شرايط",
+    "شمع",
+    "لازاله",
+    "الشعر",
+    "من",
+    "فيت"
+   ],
+   "price": 98.0,
+   "t": 1798033244.527202,
+   "asin": "B07MJM1LVJ"
   }
  },
  "price_history": {
