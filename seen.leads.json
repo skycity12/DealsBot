@@ -12231,6 +12231,10 @@
   "B0FWRPPVJW": {
    "price": 447.0,
    "t": 1798064731.098819
+  },
+  "B08B8XGFGS": {
+   "price": 2549.0,
+   "t": 1798065947.2194195
   }
  },
  "fps": {
@@ -14788,12 +14792,11 @@
   "كوزينور وسايد سرير للنوم عبوه من قطعتين وساده|700.00": 1798064131.9603825,
   "طقم ملابس داخليه من القطن بدون اكمام للبنات|87.00": 1798064430.4129982,
   "شاور جل بينك ليجانس ايسنس من موشن، 1|56.00": 1798064430.4129982,
-  "بنطلون جينز طراز e9122ax بارجل واسعه بنمط التسعينيات|447.00": 1798064725.5965507
+  "بنطلون جينز طراز e9122ax بارجل واسعه بنمط التسعينيات|447.00": 1798064725.5965507,
+  "خلاط يدوي 3 في 1 من بلاك اند|2549.00": 1798065942.7047372
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19387": 1797806441.5664673,
-   "Deals3alMashy/19388": 1797806725.6604676,
    "Deals3alMashy/19389": 1797807042.463308,
    "Deals3alMashy/19390": 1797807042.463308,
    "Deals3alMashy/19391": 1797807042.463308,
@@ -15435,7 +15438,9 @@
    "Deals3alMashy/19614": 1798064131.9603825,
    "Deals3alMashy/19615": 1798064430.4129982,
    "Deals3alMashy/19616": 1798064430.4129982,
-   "Deals3alMashy/19617": 1798064725.5965507
+   "Deals3alMashy/19617": 1798064725.5965507,
+   "Mego_Reviews/34914": 1798065942.7047372,
+   "Deals3alMashy/19618": 1798065942.7047372
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17422,31 +17427,37 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 180,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 180,
-    "lead_new.Deals3alMashy": 5,
-    "lead_read.EgyDiscounts": 171,
+    "lead_read.Mego_Reviews": 200,
+    "lead_new.Mego_Reviews": 1,
+    "lead_read.Deals3alMashy": 200,
+    "lead_new.Deals3alMashy": 6,
+    "lead_read.EgyDiscounts": 190,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 180,
+    "lead_read.AmazonEgyptOffers": 200,
     "lead_new.AmazonEgyptOffers": 0,
     "direct_split": 5,
     "direct_skip_review": 4,
     "direct_image_source_split": 1,
     "lead_published.EgyDiscounts": 1,
-    "direct_single": 6,
-    "fb_skipped_cap": 6,
-    "direct_image_source": 5,
-    "lead_published.Deals3alMashy": 5
+    "direct_single": 7,
+    "fb_skipped_cap": 7,
+    "direct_image_source": 6,
+    "lead_published.Deals3alMashy": 6,
+    "skip_on_channel": 1
    }
   },
   "last_run": {
-   "at": "2026-12-24T00:40:36+02:00",
+   "at": "2026-12-24T00:45:54+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "skip_on_channel": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -21782,6 +21793,14 @@
    "Deals3alMashy/19617": {
     "h": "49fa3a8b00242207",
     "t": 1798064725.5965507
+   },
+   "Mego_Reviews/34914": {
+    "h": "db1b0bf57b882afe",
+    "t": 1798065942.7047372
+   },
+   "Deals3alMashy/19618": {
+    "h": "2a79e5e4591b3cc7",
+    "t": 1798065942.7047372
    }
   },
   "done": {
@@ -24433,6 +24452,24 @@
       "price": 447.0
      }
     }
+   },
+   "Mego_Reviews/34914": {
+    "t": 1798065942.7047372,
+    "deals": {
+     "B0FXH9N788": {
+      "seg": "8e4a1b5ae616ccea",
+      "price": 139.0
+     }
+    }
+   },
+   "Deals3alMashy/19618": {
+    "t": 1798065942.7047372,
+    "deals": {
+     "B08B8XGFGS": {
+      "seg": "a7e9937f75898d50",
+      "price": 2549.0
+     }
+    }
    }
   },
   "repairs": {
@@ -26651,6 +26688,17 @@
     "price": 447.0,
     "list_price": 1484.0,
     "disc": 69
+   },
+   "3720": {
+    "fp": "خلاط يدوي 3 في 1 من بلاك اند|2549.00",
+    "hash": "2258183c3aaf6b89",
+    "t": 1798065942.7047372,
+    "asin": "B08B8XGFGS",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08B8XGFGS?tag=offershunte0f-21",
+    "price": 2549.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -29886,6 +29934,31 @@
    "price": 447.0,
    "t": 1798064725.5965507,
    "asin": "B0FWRPPVJW"
+  },
+  "B08B8XGFGS": {
+   "tokens": [
+    "خلاط",
+    "يدوي",
+    "في",
+    "من",
+    "بلاك",
+    "اند",
+    "ديكر",
+    "600",
+    "وات",
+    "مع",
+    "قطاعه",
+    "اسود",
+    "hb600",
+    "b5",
+    "ضمان",
+    "سنتان",
+    "600",
+    "واط"
+   ],
+   "price": 2549.0,
+   "t": 1798065942.7047372,
+   "asin": "B08B8XGFGS"
   }
  },
  "price_history": {
