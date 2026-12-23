@@ -11707,6 +11707,10 @@
   "B0H1HQVJ3Q": {
    "price": 3228.0,
    "t": 1798018857.933884
+  },
+  "B07H4RWMYF": {
+   "price": 33.0,
+   "t": 1798019437.9567833
   }
  },
  "fps": {
@@ -14116,7 +14120,8 @@
   "موزع هب usb c بتصميم محطه عمل مكتبيه|1305.00": 1798017948.004116,
   "كوتشي كلاود فوم من اديداس|1586.00": 1798017948.004116,
   "مطحنه وماكينه تحضير الاسبريسو من ويننج ستار 15|11454.00": 1798018529.8173409,
-  "دراجه جبليه اكس رايدر بفرامل قرصيه مقاس 20|3228.00": 1798018849.4381304
+  "دراجه جبليه اكس رايدر بفرامل قرصيه مقاس 20|3228.00": 1798018849.4381304,
+  "سانتيه جو اون بروتين بار شوكولاته وفانيليا 50|33.00": 1798019431.3507497
  },
  "leads": {
   "posts": {
@@ -14710,7 +14715,8 @@
    "EgyDiscounts/14412": 1798018529.8173409,
    "EgyDiscounts/14413": 1798018849.4381304,
    "Mego_Reviews/34848": 1798018849.4381304,
-   "EgyDiscounts/14414": 1798018849.4381304
+   "EgyDiscounts/14414": 1798018849.4381304,
+   "Mego_Reviews/34849": 1798019431.3507497
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16686,24 +16692,24 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 2920,
-    "lead_new.Mego_Reviews": 30,
+    "lead_read.Mego_Reviews": 2960,
+    "lead_new.Mego_Reviews": 31,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 2714,
+    "lead_read.Deals3alMashy": 2731,
     "lead_new.Deals3alMashy": 32,
     "direct_split": 24,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 2726,
+    "lead_read.EgyDiscounts": 2745,
     "lead_new.EgyDiscounts": 21,
-    "lead_read.AmazonEgyptOffers": 2880,
+    "lead_read.AmazonEgyptOffers": 2900,
     "lead_new.AmazonEgyptOffers": 59,
-    "direct_image_source": 35,
+    "direct_image_source": 36,
     "lead_published.AmazonEgyptOffers": 10,
-    "direct_single": 39,
-    "fb_skipped_cap": 41,
+    "direct_single": 40,
+    "fb_skipped_cap": 42,
     "direct_skip_no_product": 3,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 17,
+    "lead_published.Mego_Reviews": 18,
     "direct_grouped": 3,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 55,
@@ -16717,10 +16723,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T11:45:46+02:00",
+   "at": "2026-12-23T11:50:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 40,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 17,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -20146,6 +20156,10 @@
    "EgyDiscounts/14414": {
     "h": "ce9573e6182c61f6",
     "t": 1798018849.4381304
+   },
+   "Mego_Reviews/34849": {
+    "h": "b3b041e1e73f7143",
+    "t": 1798019431.3507497
    }
   },
   "done": {
@@ -20639,6 +20653,15 @@
       "price": 150.0
      }
     }
+   },
+   "Mego_Reviews/34849": {
+    "t": 1798019431.3507497,
+    "deals": {
+     "B07H4RWMYF": {
+      "seg": "97d3c0803cb0cfd9",
+      "price": 33.0
+     }
+    }
    }
   },
   "repairs": {
@@ -21040,6 +21063,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0H1HQVJ3Q?th=1&tag=offershunte0f-21",
     "price": 3228.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3555": {
+    "fp": "سانتيه جو اون بروتين بار شوكولاته وفانيليا 50|33.00",
+    "hash": "282e888db8bf851e",
+    "t": 1798019431.3507497,
+    "asin": "B07H4RWMYF",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07H4RWMYF?psc=1&tag=offershunte0f-21",
+    "price": 33.0,
     "list_price": null,
     "disc": 0
    }
@@ -21680,6 +21714,22 @@
    "price": 3228.0,
    "t": 1798018849.4381304,
    "asin": "B0H1HQVJ3Q"
+  },
+  "B07H4RWMYF": {
+   "tokens": [
+    "سانتيه",
+    "جو",
+    "اون",
+    "بروتين",
+    "بار",
+    "شوكولاته",
+    "وفانيليا",
+    "50",
+    "جم"
+   ],
+   "price": 33.0,
+   "t": 1798019431.3507497,
+   "asin": "B07H4RWMYF"
   }
  },
  "price_history": {
