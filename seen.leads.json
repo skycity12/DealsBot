@@ -12215,6 +12215,10 @@
   "B0B7RPDXYP": {
    "price": 124.0,
    "t": 1798063836.5665364
+  },
+  "B09NNFZK6J": {
+   "price": 700.0,
+   "t": 1798064138.7373872
   }
  },
  "fps": {
@@ -14768,7 +14772,8 @@
   "بنطلون جينز قصير للكاحل للرجال بقصه ضيقه من|536.53": 1798061129.4768054,
   "جل اكسجين باور من فيلفيتا، 3 لتر، عبوه|300.00": 1798062333.2616067,
   "غني بمركب كيرا بانثينول 400 مل|260.00": 1798063531.6580281,
-  "باساباهس زجاجه بيسيك جالون اخضر، 1 5 لتر|124.00": 1798063829.3516097
+  "باساباهس زجاجه بيسيك جالون اخضر، 1 5 لتر|124.00": 1798063829.3516097,
+  "كوزينور وسايد سرير للنوم عبوه من قطعتين وساده|700.00": 1798064131.9603825
  },
  "leads": {
   "posts": {
@@ -15420,7 +15425,8 @@
    "Deals3alMashy/19612": 1798062333.2616067,
    "Mego_Reviews/34913": 1798062626.452738,
    "EgyDiscounts/14444": 1798063531.6580281,
-   "Deals3alMashy/19613": 1798063829.3516097
+   "Deals3alMashy/19613": 1798063829.3516097,
+   "Deals3alMashy/19614": 1798064131.9603825
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17407,26 +17413,26 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 60,
+    "lead_read.Mego_Reviews": 80,
     "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 60,
-    "lead_new.Deals3alMashy": 1,
-    "lead_read.EgyDiscounts": 57,
+    "lead_read.Deals3alMashy": 80,
+    "lead_new.Deals3alMashy": 2,
+    "lead_read.EgyDiscounts": 76,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 60,
+    "lead_read.AmazonEgyptOffers": 80,
     "lead_new.AmazonEgyptOffers": 0,
     "direct_split": 5,
     "direct_skip_review": 4,
     "direct_image_source_split": 1,
     "lead_published.EgyDiscounts": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1
+    "direct_single": 3,
+    "fb_skipped_cap": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2
    }
   },
   "last_run": {
-   "at": "2026-12-24T00:10:45+02:00",
+   "at": "2026-12-24T00:15:48+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -21755,6 +21761,10 @@
    "Deals3alMashy/19613": {
     "h": "8550143f5a4a6951",
     "t": 1798063829.3516097
+   },
+   "Deals3alMashy/19614": {
+    "h": "7a9692fd2e7d9102",
+    "t": 1798064131.9603825
    }
   },
   "done": {
@@ -24370,6 +24380,15 @@
       "price": 124.0
      }
     }
+   },
+   "Deals3alMashy/19614": {
+    "t": 1798064131.9603825,
+    "deals": {
+     "B09NNFZK6J": {
+      "seg": "2eb1c0299849a381",
+      "price": 700.0
+     }
+    }
    }
   },
   "repairs": {
@@ -26544,6 +26563,17 @@
     "price": 124.0,
     "list_price": 139.0,
     "disc": 10
+   },
+   "3716": {
+    "fp": "كوزينور وسايد سرير للنوم عبوه من قطعتين وساده|700.00",
+    "hash": "010b20d1f9c98093",
+    "t": 1798064131.9603825,
+    "asin": "B09NNFZK6J",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09NNFZK6J?th=1&tag=offershunte0f-21",
+    "price": 700.0,
+    "list_price": 999.0,
+    "disc": 29
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -29679,6 +29709,42 @@
    "price": 124.0,
    "t": 1798063829.3516097,
    "asin": "B0B7RPDXYP"
+  },
+  "B09NNFZK6J": {
+   "tokens": [
+    "كوزينور",
+    "وسايد",
+    "سرير",
+    "للنوم",
+    "عبوه",
+    "من",
+    "قطعتين",
+    "وساده",
+    "قطيفه",
+    "بديله",
+    "فاخره",
+    "بجوده",
+    "الفنادق",
+    "غطاء",
+    "من",
+    "المايكروفايبر",
+    "الفاخر",
+    "جيد",
+    "التهويه",
+    "للتبريد",
+    "لمن",
+    "ينامون",
+    "علي",
+    "الجانب",
+    "الخلفي",
+    "والبطن",
+    "مقاس",
+    "كينج",
+    "ابيض"
+   ],
+   "price": 700.0,
+   "t": 1798064131.9603825,
+   "asin": "B09NNFZK6J"
   }
  },
  "price_history": {
