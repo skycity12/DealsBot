@@ -8225,8 +8225,8 @@
    "t": 1797068601.8085418
   },
   "B0HP2581QK": {
-   "price": 39.99,
-   "t": 1797068623.6170375
+   "price": 35.0,
+   "t": 1798027242.9543476
   },
   "B0HFPRMGMT": {
    "price": 399.0,
@@ -11831,6 +11831,10 @@
   "B09CF3FF8V": {
    "price": 89.99,
    "t": 1798026962.7061868
+  },
+  "B08WJN1RZL": {
+   "price": 229.19,
+   "t": 1798027262.5360997
   }
  },
  "fps": {
@@ -14272,7 +14276,9 @@
   "سيروم الاظافر من كابيكسي|125.00": 1798026329.1500514,
   "مربي تين من البوادي، 650 جرام|39.99": 1798026628.4185112,
   "فوط صحيه دريم سوفت نيس طويله 40 فوطه|108.00": 1798026930.3748603,
-  "قهوه تركيه خفيفه التحميص من ابو عوف،عبوه 100|89.99": 1798026930.3748603
+  "قهوه تركيه خفيفه التحميص من ابو عوف،عبوه 100|89.99": 1798026930.3748603,
+  "دقيق الضحي كامل الحبه 1 كيلو|35.00": 1798027236.2223256,
+  "ابو عوف بن فلتر امريكي 200 جم|229.19": 1798027236.2223256
  },
  "leads": {
   "posts": {
@@ -14888,7 +14894,10 @@
    "AmazonEgyptOffers/24320": 1798026930.3748603,
    "AmazonEgyptOffers/24321": 1798026930.3748603,
    "AmazonEgyptOffers/24322": 1798026930.3748603,
-   "AmazonEgyptOffers/24323": 1798026930.3748603
+   "AmazonEgyptOffers/24323": 1798026930.3748603,
+   "EgyDiscounts/14420": 1798027236.2223256,
+   "AmazonEgyptOffers/24324": 1798027236.2223256,
+   "AmazonEgyptOffers/24325": 1798027236.2223256
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16864,54 +16873,56 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 3840,
+    "lead_read.Mego_Reviews": 3860,
     "lead_new.Mego_Reviews": 52,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3189,
+    "lead_read.Deals3alMashy": 3209,
     "lead_new.Deals3alMashy": 43,
     "direct_split": 28,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3220,
-    "lead_new.EgyDiscounts": 27,
-    "lead_read.AmazonEgyptOffers": 3400,
-    "lead_new.AmazonEgyptOffers": 104,
-    "direct_image_source": 70,
-    "lead_published.AmazonEgyptOffers": 18,
-    "direct_single": 71,
-    "fb_skipped_cap": 75,
+    "lead_read.EgyDiscounts": 3240,
+    "lead_new.EgyDiscounts": 28,
+    "lead_read.AmazonEgyptOffers": 3420,
+    "lead_new.AmazonEgyptOffers": 108,
+    "direct_image_source": 72,
+    "lead_published.AmazonEgyptOffers": 19,
+    "direct_single": 73,
+    "fb_skipped_cap": 77,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 34,
     "direct_grouped": 7,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 81,
+    "direct_deferred_run_cap": 83,
     "lead_published.Deals3alMashy": 17,
-    "lead_published.EgyDiscounts": 9,
+    "lead_published.EgyDiscounts": 10,
     "skip_on_channel": 29,
     "direct_image_source_split": 2,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 4,
     "direct_skip_fingerprint": 4,
-    "direct_skip_review": 1
+    "direct_skip_review": 1,
+    "direct_skip_duplicate_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-23T13:56:22+02:00",
+   "at": "2026-12-23T14:01:20+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 10,
-    "skip_on_channel": 5,
+    "lead_read.EgyDiscounts": 20,
+    "lead_new.EgyDiscounts": 1,
     "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
+    "lead_published.EgyDiscounts": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 3
+    "lead_read.AmazonEgyptOffers": 20,
+    "lead_new.AmazonEgyptOffers": 4,
+    "direct_skip_duplicate_product": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -20555,6 +20566,18 @@
    "AmazonEgyptOffers/24323": {
     "h": "ff7e35a25ca19fc2",
     "t": 1798026930.3748603
+   },
+   "EgyDiscounts/14420": {
+    "h": "1d1e3065c40ba220",
+    "t": 1798027236.2223256
+   },
+   "AmazonEgyptOffers/24324": {
+    "h": "3b1b44c281c93307",
+    "t": 1798027236.2223256
+   },
+   "AmazonEgyptOffers/24325": {
+    "h": "e78f032f07a6b1d3",
+    "t": 1798027236.2223256
    }
   },
   "done": {
@@ -21551,6 +21574,33 @@
       "price": 89.99
      }
     }
+   },
+   "EgyDiscounts/14420": {
+    "t": 1798027236.2223256,
+    "deals": {
+     "B0HP2581QK": {
+      "seg": "00ff7c5d7fa23b8b",
+      "price": 35.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24324": {
+    "t": 1798027236.2223256,
+    "deals": {
+     "B09CF2TWZC": {
+      "seg": "d3542e9a784eb72e",
+      "price": 99.99
+     }
+    }
+   },
+   "AmazonEgyptOffers/24325": {
+    "t": 1798027236.2223256,
+    "deals": {
+     "B08WJN1RZL": {
+      "seg": "5449b9a79217f377",
+      "price": 229.19
+     }
+    }
    }
   },
   "repairs": {
@@ -22348,6 +22398,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B09CF3FF8V?tag=offershunte0f-21",
     "price": 89.99,
+    "list_price": null,
+    "disc": 0
+   },
+   "3591": {
+    "fp": "دقيق الضحي كامل الحبه 1 كيلو|35.00",
+    "hash": "30d77a9e49d074c3",
+    "t": 1798027236.2223256,
+    "asin": "B0HP2581QK",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HP2581QK?tag=offershunte0f-21",
+    "price": 35.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3592": {
+    "fp": "ابو عوف بن فلتر امريكي 200 جم|229.19",
+    "hash": "fdf92e0acc933e5d",
+    "t": 1798027236.2223256,
+    "asin": "B08WJN1RZL",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJN1RZL?tag=offershunte0f-21",
+    "price": 229.19,
     "list_price": null,
     "disc": 0
    }
@@ -23489,6 +23561,32 @@
    "price": 89.99,
    "t": 1798026930.3748603,
    "asin": "B09CF3FF8V"
+  },
+  "B0HP2581QK": {
+   "tokens": [
+    "دقيق",
+    "الضحي",
+    "كامل",
+    "الحبه",
+    "كيلو"
+   ],
+   "price": 35.0,
+   "t": 1798027236.2223256,
+   "asin": "B0HP2581QK"
+  },
+  "B08WJN1RZL": {
+   "tokens": [
+    "ابو",
+    "عوف",
+    "بن",
+    "فلتر",
+    "امريكي",
+    "200",
+    "جم"
+   ],
+   "price": 229.19,
+   "t": 1798027236.2223256,
+   "asin": "B08WJN1RZL"
   }
  },
  "price_history": {
