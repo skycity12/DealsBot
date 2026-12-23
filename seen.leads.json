@@ -14556,7 +14556,8 @@
    "Mego_Reviews/34835": 1798006244.6292245,
    "Mego_Reviews/34836": 1798006540.5288627,
    "Mego_Reviews/34837": 1798007753.78933,
-   "Mego_Reviews/34838": 1798008629.457914
+   "Mego_Reviews/34838": 1798008629.457914,
+   "Mego_Reviews/34839": 1798010430.1584249
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16532,16 +16533,16 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 2260,
-    "lead_new.Mego_Reviews": 10,
-    "direct_skip_quality": 34,
-    "lead_read.Deals3alMashy": 1921,
+    "lead_read.Mego_Reviews": 2280,
+    "lead_new.Mego_Reviews": 11,
+    "direct_skip_quality": 35,
+    "lead_read.Deals3alMashy": 1938,
     "lead_new.Deals3alMashy": 10,
     "direct_split": 7,
     "direct_skip_no_title": 2,
-    "lead_read.EgyDiscounts": 2137,
+    "lead_read.EgyDiscounts": 2156,
     "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 2260,
+    "lead_read.AmazonEgyptOffers": 2280,
     "lead_new.AmazonEgyptOffers": 13,
     "direct_image_source": 1,
     "lead_published.AmazonEgyptOffers": 1,
@@ -16552,10 +16553,11 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T09:15:33+02:00",
+   "at": "2026-12-23T09:20:34+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_skip_quality": 1,
     "lead_read.Deals3alMashy": 17,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -19893,6 +19895,10 @@
    "Mego_Reviews/34838": {
     "h": "2d0c1ef9d28b905c",
     "t": 1798008629.457914
+   },
+   "Mego_Reviews/34839": {
+    "h": "e58303ba6d3b5017",
+    "t": 1798010430.1584249
    }
   },
   "done": {
@@ -20264,6 +20270,15 @@
      "B0GYNMNF6X": {
       "seg": "9246acd2990fd5ec",
       "price": 56.0
+     }
+    }
+   },
+   "Mego_Reviews/34839": {
+    "t": 1798010430.1584249,
+    "deals": {
+     "grp:8f974e28b3fef0e2": {
+      "seg": "347d1977cd265096",
+      "price": null
      }
     }
    }
