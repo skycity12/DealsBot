@@ -11883,6 +11883,10 @@
   "B07S31J528": {
    "price": 400.0,
    "t": 1798031432.3111532
+  },
+  "B07G88G1WW": {
+   "price": 54.0,
+   "t": 1798032052.9406757
   }
  },
  "fps": {
@@ -14342,12 +14346,11 @@
   "1 منظف زجاج من فريدا 600 مل قطعتين|65.00": 1798030830.9232574,
   "2 واقي ومنظف سيارات 3 في 1 من|50.00": 1798031133.4705791,
   "3 اريال 10 كيلو داوني|549.00": 1798031133.4705791,
-  "بطانيه للاريكه، من الصوف والبوليستر الناعم، مريحه وخفيفه|400.00": 1798031425.9233527
+  "بطانيه للاريكه، من الصوف والبوليستر الناعم، مريحه وخفيفه|400.00": 1798031425.9233527,
+  "مكفيتيز بسكويت دايجستيف اوريجينال 384 جم|54.00": 1798032045.0019865
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34698": 1797772829.113549,
-   "AmazonEgyptOffers/24157": 1797772829.113549,
    "Mego_Reviews/34699": 1797773125.7796628,
    "AmazonEgyptOffers/24158": 1797774042.040981,
    "AmazonEgyptOffers/24159": 1797774042.040981,
@@ -14953,7 +14956,8 @@
    "AmazonEgyptOffers/24332": 1798030531.5475838,
    "Mego_Reviews/34874": 1798030830.9232574,
    "Deals3alMashy/19557": 1798031425.9233527,
-   "EgyDiscounts/14422": 1798031425.9233527
+   "EgyDiscounts/14422": 1798031425.9233527,
+   "Deals3alMashy/19558": 1798032045.0019865
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16929,28 +16933,28 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4160,
+    "lead_read.Mego_Reviews": 4180,
     "lead_new.Mego_Reviews": 56,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3509,
-    "lead_new.Deals3alMashy": 54,
+    "lead_read.Deals3alMashy": 3529,
+    "lead_new.Deals3alMashy": 55,
     "direct_split": 43,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3540,
+    "lead_read.EgyDiscounts": 3560,
     "lead_new.EgyDiscounts": 35,
-    "lead_read.AmazonEgyptOffers": 3800,
+    "lead_read.AmazonEgyptOffers": 3820,
     "lead_new.AmazonEgyptOffers": 122,
-    "direct_image_source": 86,
+    "direct_image_source": 87,
     "lead_published.AmazonEgyptOffers": 25,
-    "direct_single": 89,
-    "fb_skipped_cap": 95,
+    "direct_single": 90,
+    "fb_skipped_cap": 96,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 38,
     "direct_grouped": 9,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 99,
-    "lead_published.Deals3alMashy": 21,
+    "lead_published.Deals3alMashy": 22,
     "lead_published.EgyDiscounts": 14,
     "skip_on_channel": 39,
     "direct_image_source_split": 6,
@@ -16962,12 +16966,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T15:15:35+02:00",
+   "at": "2026-12-23T15:21:00+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -20703,6 +20711,10 @@
    "EgyDiscounts/14422": {
     "h": "88d5f10c6ac75038",
     "t": 1798031425.9233527
+   },
+   "Deals3alMashy/19558": {
+    "h": "6ca641e567cd425a",
+    "t": 1798032045.0019865
    }
   },
   "done": {
@@ -21917,6 +21929,15 @@
       "price": 400.0
      }
     }
+   },
+   "Deals3alMashy/19558": {
+    "t": 1798032045.0019865,
+    "deals": {
+     "B07G88G1WW": {
+      "seg": "c0868019689a96c8",
+      "price": 54.0
+     }
+    }
    }
   },
   "repairs": {
@@ -22936,6 +22957,17 @@
     "price": 400.0,
     "list_price": 474.0,
     "disc": 15
+   },
+   "3611": {
+    "fp": "مكفيتيز بسكويت دايجستيف اوريجينال 384 جم|54.00",
+    "hash": "8ac4bc3a5e895dc9",
+    "t": 1798032045.0019865,
+    "asin": "B07G88G1WW",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07G88G1WW?tag=offershunte0f-21",
+    "price": 54.0,
+    "list_price": 70.0,
+    "disc": 22
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -24370,6 +24402,19 @@
    "price": 400.0,
    "t": 1798031425.9233527,
    "asin": "B07S31J528"
+  },
+  "B07G88G1WW": {
+   "tokens": [
+    "مكفيتيز",
+    "بسكويت",
+    "دايجستيف",
+    "اوريجينال",
+    "384",
+    "جم"
+   ],
+   "price": 54.0,
+   "t": 1798032045.0019865,
+   "asin": "B07G88G1WW"
   }
  },
  "price_history": {
