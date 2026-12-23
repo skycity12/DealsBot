@@ -1065,8 +1065,8 @@
    "t": 1795462694.8902879
   },
   "B0C6QZNL42": {
-   "price": 2499.0,
-   "t": 1795462728.3944337
+   "price": 2199.0,
+   "t": 1798028139.379544
   },
   "B09NQH1P4S": {
    "price": 460.92,
@@ -11847,6 +11847,10 @@
   "B0D1LQY2FF": {
    "price": 29.0,
    "t": 1798027853.6313045
+  },
+  "grp:3050af27ddc15f4a": {
+   "price": 1.0,
+   "t": 1798028152.4330451
   }
  },
  "fps": {
@@ -14294,13 +14298,11 @@
   "2 مكرونه سباجيتي من الضحي 400 جرام|21.00": 1798027531.767725,
   "فوط يوميه معطره طويله من فريش دايز، 72|199.95": 1798027531.767725,
   "فرشاه اسنان للكبار توتال اكشن من فوكس، متوسطه|45.00": 1798027831.539469,
-  "سكر بني من دريا 250 جرام|29.00": 1798027831.539469
+  "سكر بني من دريا 250 جرام|29.00": 1798027831.539469,
+  "مقلاه هواييه من سوكاني، sk zg 8027، متعدد|2199.00": 1798028128.0674667
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34691": 1797768953.513731,
-   "AmazonEgyptOffers/24151": 1797768953.513731,
-   "AmazonEgyptOffers/24152": 1797768953.513731,
    "Deals3alMashy/19335": 1797769230.4643483,
    "Mego_Reviews/34692": 1797769842.1477003,
    "Deals3alMashy/19336": 1797769842.1477003,
@@ -14913,7 +14915,9 @@
    "AmazonEgyptOffers/24325": 1798027236.2223256,
    "AmazonEgyptOffers/24326": 1798027531.767725,
    "AmazonEgyptOffers/24327": 1798027831.539469,
-   "AmazonEgyptOffers/24328": 1798027831.539469
+   "AmazonEgyptOffers/24328": 1798027831.539469,
+   "AmazonEgyptOffers/24329": 1798028128.0674667,
+   "AmazonEgyptOffers/24330": 1798028128.0674667
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16889,25 +16893,25 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 3900,
+    "lead_read.Mego_Reviews": 3920,
     "lead_new.Mego_Reviews": 52,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3249,
+    "lead_read.Deals3alMashy": 3269,
     "lead_new.Deals3alMashy": 43,
     "direct_split": 31,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3280,
+    "lead_read.EgyDiscounts": 3300,
     "lead_new.EgyDiscounts": 29,
-    "lead_read.AmazonEgyptOffers": 3500,
-    "lead_new.AmazonEgyptOffers": 116,
-    "direct_image_source": 75,
-    "lead_published.AmazonEgyptOffers": 22,
-    "direct_single": 77,
-    "fb_skipped_cap": 81,
+    "lead_read.AmazonEgyptOffers": 3540,
+    "lead_new.AmazonEgyptOffers": 118,
+    "direct_image_source": 77,
+    "lead_published.AmazonEgyptOffers": 24,
+    "direct_single": 78,
+    "fb_skipped_cap": 83,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 34,
-    "direct_grouped": 7,
+    "direct_grouped": 8,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 88,
     "lead_published.Deals3alMashy": 17,
@@ -16922,7 +16926,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T14:11:06+02:00",
+   "at": "2026-12-23T14:16:01+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -16931,12 +16935,12 @@
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 40,
-    "lead_new.AmazonEgyptOffers": 4,
+    "lead_new.AmazonEgyptOffers": 2,
     "direct_image_source": 2,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
+    "direct_single": 1,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 2
+    "direct_grouped": 1
    }
   },
   "block_log": [
@@ -20604,6 +20608,14 @@
    "AmazonEgyptOffers/24328": {
     "h": "6bb93f2eb2de46a3",
     "t": 1798027831.539469
+   },
+   "AmazonEgyptOffers/24329": {
+    "h": "6d6f59b2e1018b1e",
+    "t": 1798028128.0674667
+   },
+   "AmazonEgyptOffers/24330": {
+    "h": "835a7e8a5cb4dd37",
+    "t": 1798028128.0674667
    }
   },
   "done": {
@@ -21662,6 +21674,24 @@
       "price": 29.0
      }
     }
+   },
+   "AmazonEgyptOffers/24329": {
+    "t": 1798028128.0674667,
+    "deals": {
+     "B0C6QZNL42": {
+      "seg": "57535d7e59a66d38",
+      "price": 2199.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24330": {
+    "t": 1798028128.0674667,
+    "deals": {
+     "grp:3050af27ddc15f4a": {
+      "seg": "3fa1b57b9ec08688",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -22525,6 +22555,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0D1LQY2FF?tag=offershunte0f-21",
     "price": 29.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3597": {
+    "fp": "مقلاه هواييه من سوكاني، sk zg 8027، متعدد|2199.00",
+    "hash": "f8744b8eccad0042",
+    "t": 1798028128.0674667,
+    "asin": "B0C6QZNL42",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0C6QZNL42?tag=offershunte0f-21",
+    "price": 2199.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3598": {
+    "fp": null,
+    "hash": "651a254e92c3e10e",
+    "t": 1798028128.0674667,
+    "asin": "grp:3050af27ddc15f4a",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=B07NDN8TWW%7CB0B5VBGCBL%7CB0B6HV8G94%7CB0B6LYW2VV%7CB0B6MH7S5R%7CB0B6RRP6Z8&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&hidden-keywords=B07NDN8TWW%7CB0B5VBGCBL%7CB0B6HV8G94%7CB0B6LYW2VV%7CB0B6MH7S5R%7CB0B6RRP6Z8&tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
@@ -23751,6 +23803,24 @@
    "price": 29.0,
    "t": 1798027831.539469,
    "asin": "B0D1LQY2FF"
+  },
+  "B0C6QZNL42": {
+   "tokens": [
+    "مقلاه",
+    "هواييه",
+    "من",
+    "سوكاني",
+    "sk",
+    "zg",
+    "8027",
+    "متعدد",
+    "الالوان",
+    "1300",
+    "واط"
+   ],
+   "price": 2199.0,
+   "t": 1798028128.0674667,
+   "asin": "B0C6QZNL42"
   }
  },
  "price_history": {
