@@ -9434,7 +9434,7 @@
   },
   "B0FN4BTTP8": {
    "price": 1115.0,
-   "t": 1797363639.1422873
+   "t": 1798024265.1946592
   },
   "B0BFF2FHQT": {
    "price": 297.0,
@@ -11775,6 +11775,10 @@
   "grp:494d924290427e36": {
    "price": 1.0,
    "t": 1798023935.8058815
+  },
+  "B0FRN787QX": {
+   "price": 4568.0,
+   "t": 1798024250.7364724
   }
  },
  "fps": {
@@ -14203,7 +14207,9 @@
   "ارز مصري من الضحي 1 كجم|35.00": 1798022725.1316328,
   "بنص سعرها|890.00": 1798023329.181818,
   "دراجه m8 gb للاطفال بعمر 10 سنوات، مقاس|2857.45": 1798023329.181818,
-  "شوايه كهرباييه من اي هوم kb 6000 اسود|499.00": 1798023631.4695785
+  "شوايه كهرباييه من اي هوم kb 6000 اسود|499.00": 1798023631.4695785,
+  "موزع مبرد مياه pd002، 3 عروات 109 سم|4568.00": 1798024243.169201,
+  "لما تشتري قطعتين بالخصم|1115.00": 1798024243.169201
  },
  "leads": {
   "posts": {
@@ -14803,7 +14809,12 @@
    "AmazonEgyptOffers/24311": 1798023631.4695785,
    "Mego_Reviews/34860": 1798023631.4695785,
    "EgyDiscounts/14418": 1798023631.4695785,
-   "Mego_Reviews/34861": 1798023928.6608732
+   "Mego_Reviews/34861": 1798023928.6608732,
+   "Mego_Reviews/34862": 1798024243.169201,
+   "Mego_Reviews/34863": 1798024243.169201,
+   "AmazonEgyptOffers/24312": 1798024243.169201,
+   "AmazonEgyptOffers/24313": 1798024243.169201,
+   "AmazonEgyptOffers/24314": 1798024243.169201
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16779,30 +16790,30 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 3560,
-    "lead_new.Mego_Reviews": 43,
+    "lead_read.Mego_Reviews": 3600,
+    "lead_new.Mego_Reviews": 45,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 2996,
+    "lead_read.Deals3alMashy": 3015,
     "lead_new.Deals3alMashy": 37,
     "direct_split": 28,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3030,
+    "lead_read.EgyDiscounts": 3049,
     "lead_new.EgyDiscounts": 26,
-    "lead_read.AmazonEgyptOffers": 3200,
-    "lead_new.AmazonEgyptOffers": 67,
-    "direct_image_source": 54,
+    "lead_read.AmazonEgyptOffers": 3220,
+    "lead_new.AmazonEgyptOffers": 70,
+    "direct_image_source": 56,
     "lead_published.AmazonEgyptOffers": 14,
-    "direct_single": 58,
-    "fb_skipped_cap": 60,
+    "direct_single": 60,
+    "fb_skipped_cap": 62,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 26,
+    "lead_published.Mego_Reviews": 28,
     "direct_grouped": 4,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 55,
     "lead_published.Deals3alMashy": 14,
     "lead_published.EgyDiscounts": 8,
-    "skip_on_channel": 18,
+    "skip_on_channel": 21,
     "direct_image_source_split": 2,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 4,
@@ -16811,20 +16822,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T13:05:43+02:00",
+   "at": "2026-12-23T13:11:19+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 40,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_grouped": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Mego_Reviews": 2,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 19,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 3,
+    "skip_on_channel": 3
    }
   },
   "block_log": [
@@ -20360,6 +20372,26 @@
    "Mego_Reviews/34861": {
     "h": "8e8806d416ec31c3",
     "t": 1798023928.6608732
+   },
+   "Mego_Reviews/34862": {
+    "h": "525b76cc2699a74d",
+    "t": 1798024243.169201
+   },
+   "Mego_Reviews/34863": {
+    "h": "1ba5ed0046445060",
+    "t": 1798024243.169201
+   },
+   "AmazonEgyptOffers/24312": {
+    "h": "dacda1479b33b357",
+    "t": 1798024243.169201
+   },
+   "AmazonEgyptOffers/24313": {
+    "h": "be26d898d458fc39",
+    "t": 1798024243.169201
+   },
+   "AmazonEgyptOffers/24314": {
+    "h": "a9108053e16873d6",
+    "t": 1798024243.169201
    }
   },
   "done": {
@@ -21113,6 +21145,51 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/34862": {
+    "t": 1798024243.169201,
+    "deals": {
+     "B0FRN787QX": {
+      "seg": "e6a7f392f235b58c",
+      "price": 4568.0
+     }
+    }
+   },
+   "Mego_Reviews/34863": {
+    "t": 1798024243.169201,
+    "deals": {
+     "B0FN4BTTP8": {
+      "seg": "fb4eee6f917f3b8e",
+      "price": 1115.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24312": {
+    "t": 1798024243.169201,
+    "deals": {
+     "B0FN4BTTP8": {
+      "seg": "568f238af93dc845",
+      "price": 1115.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24313": {
+    "t": 1798024243.169201,
+    "deals": {
+     "B0FRN787QX": {
+      "seg": "f11cc697a803924d",
+      "price": 4568.38
+     }
+    }
+   },
+   "AmazonEgyptOffers/24314": {
+    "t": 1798024243.169201,
+    "deals": {
+     "B09BDLP7ZD": {
+      "seg": "1fb80a9636d2ff1c",
+      "price": 499.0
+     }
+    }
    }
   },
   "repairs": {
@@ -21734,6 +21811,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/s?k=%D8%A8%D9%86%D8%B7%D9%84%D9%88%D9%86+%D8%AC%D9%8A%D9%86%D8%B2&rh=p_123%3A18082510%257C685592&s=price-asc-rank&dc=&tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "3575": {
+    "fp": "موزع مبرد مياه pd002، 3 عروات 109 سم|4568.00",
+    "hash": "4ecfb777636681a3",
+    "t": 1798024243.169201,
+    "asin": "B0FRN787QX",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FRN787QX?tag=offershunte0f-21",
+    "price": 4568.0,
+    "list_price": 6200.0,
+    "disc": 26
+   },
+   "3576": {
+    "fp": "لما تشتري قطعتين بالخصم|1115.00",
+    "hash": "46b78af803bf62f7",
+    "t": 1798024243.169201,
+    "asin": "B0FN4BTTP8",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FN4BTTP8?tag=offershunte0f-21",
+    "price": 1115.0,
     "list_price": null,
     "disc": 0
    }
@@ -22689,6 +22788,37 @@
    "price": 499.0,
    "t": 1798023631.4695785,
    "asin": "B09BDLP7ZD"
+  },
+  "B0FRN787QX": {
+   "tokens": [
+    "موزع",
+    "مبرد",
+    "مياه",
+    "pd002",
+    "عروات",
+    "109",
+    "سم",
+    "مع",
+    "حافظه",
+    "قروره",
+    "pd002",
+    "من",
+    "بينجوين"
+   ],
+   "price": 4568.0,
+   "t": 1798024243.169201,
+   "asin": "B0FRN787QX"
+  },
+  "B0FN4BTTP8": {
+   "tokens": [
+    "لما",
+    "تشتري",
+    "قطعتين",
+    "بالخصم"
+   ],
+   "price": 1115.0,
+   "t": 1798024243.169201,
+   "asin": "B0FN4BTTP8"
   }
  },
  "price_history": {
