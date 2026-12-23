@@ -11903,6 +11903,14 @@
   "B0H9Z27N7R": {
    "price": 144.0,
    "t": 1798033835.9142168
+  },
+  "B0CSZ1SKPV": {
+   "price": 680.0,
+   "t": 1798034437.881428
+  },
+  "B0G1HMMQYS": {
+   "price": 199.0,
+   "t": 1798034451.7635174
   }
  },
  "fps": {
@@ -14368,12 +14376,12 @@
   "النسخه ال 5g كما موضح في الصوره علشان|17799.00": 1798032933.362259,
   "شرايط شمع لازاله الشعر من فيت|98.00": 1798033244.527202,
   "بلسم لوريال باريس الفيف كولاجن ليفتر 360 مل|144.00": 1798033829.8230407,
-  "حلاوه طحينيه من الميزان، 900 جرام|129.00": 1798034127.187091
+  "حلاوه طحينيه من الميزان، 900 جرام|129.00": 1798034127.187091,
+  "مربي الفراوله البوادي 680 جم|680.00": 1798034429.0080423,
+  "شوكولاته ميني ديري ميلك اريزيستبل 136 5 جرام،|199.00": 1798034429.0080423
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19342": 1797775232.3332763,
-   "Deals3alMashy/19343": 1797775232.3332763,
    "EgyDiscounts/14354": 1797775844.3536317,
    "Mego_Reviews/34701": 1797776735.0277019,
    "Deals3alMashy/19344": 1797776735.0277019,
@@ -14973,7 +14981,9 @@
    "EgyDiscounts/14423": 1798032933.362259,
    "Mego_Reviews/34875": 1798033244.527202,
    "Mego_Reviews/34876": 1798033829.8230407,
-   "Mego_Reviews/34877": 1798034127.187091
+   "Mego_Reviews/34877": 1798034429.0080423,
+   "Mego_Reviews/34878": 1798034429.0080423,
+   "Deals3alMashy/19561": 1798034429.0080423
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16949,48 +16959,56 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4320,
-    "lead_new.Mego_Reviews": 59,
+    "lead_read.Mego_Reviews": 4340,
+    "lead_new.Mego_Reviews": 61,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3669,
-    "lead_new.Deals3alMashy": 57,
-    "direct_split": 43,
+    "lead_read.Deals3alMashy": 3689,
+    "lead_new.Deals3alMashy": 60,
+    "direct_split": 45,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3700,
+    "lead_read.EgyDiscounts": 3720,
     "lead_new.EgyDiscounts": 36,
-    "lead_read.AmazonEgyptOffers": 3960,
+    "lead_read.AmazonEgyptOffers": 3980,
     "lead_new.AmazonEgyptOffers": 122,
-    "direct_image_source": 93,
+    "direct_image_source": 94,
     "lead_published.AmazonEgyptOffers": 25,
-    "direct_single": 95,
-    "fb_skipped_cap": 100,
+    "direct_single": 97,
+    "fb_skipped_cap": 102,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 41,
+    "lead_published.Mego_Reviews": 42,
     "direct_grouped": 9,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 99,
-    "lead_published.Deals3alMashy": 23,
+    "direct_deferred_run_cap": 101,
+    "lead_published.Deals3alMashy": 24,
     "lead_published.EgyDiscounts": 15,
-    "skip_on_channel": 39,
-    "direct_image_source_split": 6,
+    "skip_on_channel": 40,
+    "direct_image_source_split": 7,
     "direct_skip_duplicate_caption": 2,
-    "direct_edited_reprocess": 5,
+    "direct_edited_reprocess": 6,
     "direct_skip_fingerprint": 4,
     "direct_skip_review": 1,
-    "direct_skip_duplicate_product": 2
+    "direct_skip_duplicate_product": 3
    }
   },
   "last_run": {
-   "at": "2026-12-23T15:56:10+02:00",
+   "at": "2026-12-23T16:01:01+02:00",
    "stats": {
+    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
+    "lead_new.Mego_Reviews": 2,
+    "direct_split": 2,
+    "skip_on_channel": 1,
+    "direct_image_source_split": 1,
     "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_skip_duplicate_product": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_deferred_run_cap": 2,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -20748,8 +20766,16 @@
     "t": 1798033829.8230407
    },
    "Mego_Reviews/34877": {
-    "h": "4b9d7e9183e8f1bc",
-    "t": 1798034127.187091
+    "h": "ea60e76833430c36",
+    "t": 1798034429.0080423
+   },
+   "Mego_Reviews/34878": {
+    "h": "0691fc13d8d0e5be",
+    "t": 1798034429.0080423
+   },
+   "Deals3alMashy/19561": {
+    "h": "31c49cb237a2f1af",
+    "t": 1798034429.0080423
    }
   },
   "done": {
@@ -22011,11 +22037,33 @@
     }
    },
    "Mego_Reviews/34877": {
-    "t": 1798034127.187091,
+    "t": 1798034429.0080423,
     "deals": {
      "B0BTMJ6S8J": {
-      "seg": "7cd95efff80b39c3",
+      "seg": "0ed5fa907323751e",
       "price": 129.0
+     },
+     "B0CSZ1SKPV": {
+      "seg": "216f38f38c234db3",
+      "price": 680.0
+     }
+    }
+   },
+   "Mego_Reviews/34878": {
+    "t": 1798034429.0080423,
+    "deals": {
+     "B07BPLFNM8": {
+      "seg": "9f21634e0271f0d6",
+      "price": 305.0
+     }
+    }
+   },
+   "Deals3alMashy/19561": {
+    "t": 1798034429.0080423,
+    "deals": {
+     "B0G1HMMQYS": {
+      "seg": "757d3f7f102bd595",
+      "price": 199.0
      }
     }
    }
@@ -23103,6 +23151,28 @@
     "price": 129.0,
     "list_price": null,
     "disc": 0
+   },
+   "3617": {
+    "fp": "مربي الفراوله البوادي 680 جم|680.00",
+    "hash": "4d2132afd1ba968d",
+    "t": 1798034429.0080423,
+    "asin": "B0CSZ1SKPV",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0CSZ1SKPV?th=1&tag=offershunte0f-21",
+    "price": 680.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3618": {
+    "fp": "شوكولاته ميني ديري ميلك اريزيستبل 136 5 جرام،|199.00",
+    "hash": "928a14351ff01816",
+    "t": 1798034429.0080423,
+    "asin": "B0G1HMMQYS",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0G1HMMQYS?tag=offershunte0f-21",
+    "price": 199.0,
+    "list_price": 275.0,
+    "disc": 27
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -24649,6 +24719,34 @@
    "price": 129.0,
    "t": 1798034127.187091,
    "asin": "B0BTMJ6S8J"
+  },
+  "B0CSZ1SKPV": {
+   "tokens": [
+    "مربي",
+    "الفراوله",
+    "البوادي",
+    "680",
+    "جم"
+   ],
+   "price": 680.0,
+   "t": 1798034429.0080423,
+   "asin": "B0CSZ1SKPV"
+  },
+  "B0G1HMMQYS": {
+   "tokens": [
+    "شوكولاته",
+    "ميني",
+    "ديري",
+    "ميلك",
+    "اريزيستبل",
+    "136",
+    "جرام",
+    "من",
+    "كادبوري"
+   ],
+   "price": 199.0,
+   "t": 1798034429.0080423,
+   "asin": "B0G1HMMQYS"
   }
  },
  "price_history": {
