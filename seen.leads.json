@@ -12163,6 +12163,10 @@
   "B0BWC4MV6V": {
    "price": 96.0,
    "t": 1798054850.309662
+  },
+  "B0FH6V4WY1": {
+   "price": 91.0,
+   "t": 1798056334.938006
   }
  },
  "fps": {
@@ -14697,7 +14701,8 @@
   "ايكيا اطباق اوفتاست باللون الابيض، 25 سم ،|480.00": 1798055141.697786,
   "وعاء غسيل ارز فولاذ مقاوم للصدا، 180 سم،|210.00": 1798055141.697786,
   "سماعات للراس لاسلكيه تدعم خاصيه الغاء الضوضاء الفايقه|2300.00": 1798055430.79437,
-  "توفرت من جديد وبتخلص بسرعه|2300.00": 1798055430.79437
+  "توفرت من جديد وبتخلص بسرعه|2300.00": 1798055430.79437,
+  "بادي سبلاش برايحه العود من ماء الذهب 100|91.00": 1798056328.7963202
  },
  "leads": {
   "posts": {
@@ -15346,7 +15351,10 @@
    "Deals3alMashy/19602": 1798055430.79437,
    "EgyDiscounts/14439": 1798055430.79437,
    "Deals3alMashy/19603": 1798056032.775266,
-   "Deals3alMashy/19604": 1798056032.775266
+   "Deals3alMashy/19604": 1798056032.775266,
+   "Mego_Reviews/34911": 1798056328.7963202,
+   "Deals3alMashy/19605": 1798056328.7963202,
+   "Deals3alMashy/19606": 1798056328.7963202
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17322,30 +17330,30 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5800,
-    "lead_new.Mego_Reviews": 97,
+    "lead_read.Mego_Reviews": 5820,
+    "lead_new.Mego_Reviews": 98,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 5149,
-    "lead_new.Deals3alMashy": 126,
+    "lead_read.Deals3alMashy": 5169,
+    "lead_new.Deals3alMashy": 128,
     "direct_split": 80,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 5180,
+    "lead_read.EgyDiscounts": 5200,
     "lead_new.EgyDiscounts": 60,
-    "lead_read.AmazonEgyptOffers": 5440,
+    "lead_read.AmazonEgyptOffers": 5460,
     "lead_new.AmazonEgyptOffers": 213,
-    "direct_image_source": 160,
+    "direct_image_source": 161,
     "lead_published.AmazonEgyptOffers": 37,
-    "direct_single": 164,
-    "fb_skipped_cap": 178,
+    "direct_single": 165,
+    "fb_skipped_cap": 179,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 67,
+    "lead_published.Mego_Reviews": 68,
     "direct_grouped": 20,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 203,
     "lead_published.Deals3alMashy": 57,
     "lead_published.EgyDiscounts": 23,
-    "skip_on_channel": 89,
+    "skip_on_channel": 91,
     "direct_image_source_split": 20,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 7,
@@ -17355,10 +17363,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T22:00:37+02:00",
+   "at": "2026-12-23T22:05:44+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 2,
     "skip_on_channel": 2,
@@ -21581,6 +21593,18 @@
    "Deals3alMashy/19604": {
     "h": "9d10192ac2c5ff8b",
     "t": 1798056032.775266
+   },
+   "Mego_Reviews/34911": {
+    "h": "cd6ddf3ddd7f727f",
+    "t": 1798056328.7963202
+   },
+   "Deals3alMashy/19605": {
+    "h": "c5e7b3eab6add95d",
+    "t": 1798056328.7963202
+   },
+   "Deals3alMashy/19606": {
+    "h": "21905a079eeb2c17",
+    "t": 1798056328.7963202
    }
   },
   "done": {
@@ -23923,6 +23947,33 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/34911": {
+    "t": 1798056328.7963202,
+    "deals": {
+     "B0FH6V4WY1": {
+      "seg": "87ac195f3b886681",
+      "price": 91.0
+     }
+    }
+   },
+   "Deals3alMashy/19605": {
+    "t": 1798056328.7963202,
+    "deals": {
+     "B09DPZPPS6": {
+      "seg": "43dd647d13659bd3",
+      "price": 590.0
+     }
+    }
+   },
+   "Deals3alMashy/19606": {
+    "t": 1798056328.7963202,
+    "deals": {
+     "B07XG74754": {
+      "seg": "8b3a8283ac1e3e7e",
+      "price": 394.0
+     }
+    }
    }
   },
   "repairs": {
@@ -25888,6 +25939,17 @@
     "price": 2300.0,
     "list_price": 3750.0,
     "disc": 38
+   },
+   "3697": {
+    "fp": "بادي سبلاش برايحه العود من ماء الذهب 100|91.00",
+    "hash": "eaa2915be7a57c74",
+    "t": 1798056328.7963202,
+    "asin": "B0FH6V4WY1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FH6V4WY1?tag=offershunte0f-21",
+    "price": 91.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -28671,6 +28733,22 @@
    "price": 2300.0,
    "t": 1798055430.79437,
    "asin": "B0CWV4ZG6H"
+  },
+  "B0FH6V4WY1": {
+   "tokens": [
+    "بادي",
+    "سبلاش",
+    "برايحه",
+    "العود",
+    "من",
+    "ماء",
+    "الذهب",
+    "100",
+    "مل"
+   ],
+   "price": 91.0,
+   "t": 1798056328.7963202,
+   "asin": "B0FH6V4WY1"
   }
  },
  "price_history": {
