@@ -12183,6 +12183,14 @@
   "B0FPBHXJCS": {
    "price": 507.0,
    "t": 1798058149.191356
+  },
+  "B0H46LKWTY": {
+   "price": 3254.0,
+   "t": 1798059351.8773913
+  },
+  "B09BDGPD49": {
+   "price": 87.75,
+   "t": 1798059367.9243026
   }
  },
  "fps": {
@@ -14727,11 +14735,12 @@
   "لفه اكياس قمامه من الفتح، 30 قطعه، مقاس|77.99": 1798057826.6260147,
   "1 لعبه مطابقه اشكال والوان البيض للاطفال من|112.00": 1798058128.7815793,
   "2 انتيكس لعبه كره السله ميجا العايمه القابله|507.00": 1798058128.7815793,
-  "اداه لخفق اللبن والبيض كهرباييه محموله قابله لاعاده|118.00": 1798059032.3530076
+  "اداه لخفق اللبن والبيض كهرباييه محموله قابله لاعاده|118.00": 1798059032.3530076,
+  "ايرفراير 2000 واط من لوما بيلا 8 لتر|3254.00": 1798059346.8081636,
+  "جل استحمام كلير سكاي من فريدا 650 مل|87.75": 1798059346.8081636
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19372": 1797800129.0247529,
    "Deals3alMashy/19373": 1797800727.224766,
    "Deals3alMashy/19374": 1797800727.224766,
    "Deals3alMashy/19375": 1797800727.224766,
@@ -15380,7 +15389,9 @@
    "AmazonEgyptOffers/24358": 1798057826.6260147,
    "EgyDiscounts/14440": 1798058128.7815793,
    "EgyDiscounts/14442": 1798058428.3382967,
-   "Deals3alMashy/19611": 1798059032.3530076
+   "Deals3alMashy/19611": 1798059032.3530076,
+   "Mego_Reviews/34912": 1798059346.8081636,
+   "AmazonEgyptOffers/24359": 1798059346.8081636
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17356,27 +17367,27 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 6000,
-    "lead_new.Mego_Reviews": 98,
+    "lead_read.Mego_Reviews": 6020,
+    "lead_new.Mego_Reviews": 99,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 5349,
+    "lead_read.Deals3alMashy": 5369,
     "lead_new.Deals3alMashy": 133,
     "direct_split": 84,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 5376,
+    "lead_read.EgyDiscounts": 5395,
     "lead_new.EgyDiscounts": 63,
-    "lead_read.AmazonEgyptOffers": 5640,
-    "lead_new.AmazonEgyptOffers": 214,
-    "direct_image_source": 166,
-    "lead_published.AmazonEgyptOffers": 38,
-    "direct_single": 174,
-    "fb_skipped_cap": 188,
+    "lead_read.AmazonEgyptOffers": 5660,
+    "lead_new.AmazonEgyptOffers": 220,
+    "direct_image_source": 168,
+    "lead_published.AmazonEgyptOffers": 39,
+    "direct_single": 176,
+    "fb_skipped_cap": 190,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 68,
+    "lead_published.Mego_Reviews": 69,
     "direct_grouped": 20,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 203,
+    "direct_deferred_run_cap": 208,
     "lead_published.Deals3alMashy": 63,
     "lead_published.EgyDiscounts": 25,
     "skip_on_channel": 93,
@@ -17389,20 +17400,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T22:50:47+02:00",
+   "at": "2026-12-23T22:56:20+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 6,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 5
    }
   },
   "block_log": [
@@ -21662,6 +21675,14 @@
    "Deals3alMashy/19611": {
     "h": "d24790f1ac6a2e96",
     "t": 1798059032.3530076
+   },
+   "Mego_Reviews/34912": {
+    "h": "e9d7d725875b1c60",
+    "t": 1798059346.8081636
+   },
+   "AmazonEgyptOffers/24359": {
+    "h": "0ece0bff0e0b43cc",
+    "t": 1798059346.8081636
    }
   },
   "done": {
@@ -24115,6 +24136,24 @@
       "price": 118.0
      }
     }
+   },
+   "Mego_Reviews/34912": {
+    "t": 1798059346.8081636,
+    "deals": {
+     "B0H46LKWTY": {
+      "seg": "2928a8a4767a2fce",
+      "price": 3254.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24359": {
+    "t": 1798059346.8081636,
+    "deals": {
+     "B09BDGPD49": {
+      "seg": "81596ece089de3d7",
+      "price": 87.75
+     }
+    }
    }
   },
   "repairs": {
@@ -26190,6 +26229,28 @@
     "price": 118.0,
     "list_price": 193.0,
     "disc": 38
+   },
+   "3707": {
+    "fp": "ايرفراير 2000 واط من لوما بيلا 8 لتر|3254.00",
+    "hash": "84e1592275978298",
+    "t": 1798059346.8081636,
+    "asin": "B0H46LKWTY",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H46LKWTY?tag=offershunte0f-21",
+    "price": 3254.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3708": {
+    "fp": "جل استحمام كلير سكاي من فريدا 650 مل|87.75",
+    "hash": "17d1021e7ca671f4",
+    "t": 1798059346.8081636,
+    "asin": "B09BDGPD49",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09BDGPD49?tag=offershunte0f-21",
+    "price": 87.75,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -29191,6 +29252,35 @@
    "price": 118.0,
    "t": 1798059032.3530076,
    "asin": "B086HLZSCT"
+  },
+  "B0H46LKWTY": {
+   "tokens": [
+    "ايرفراير",
+    "2000",
+    "واط",
+    "من",
+    "لوما",
+    "بيلا",
+    "لتر"
+   ],
+   "price": 3254.0,
+   "t": 1798059346.8081636,
+   "asin": "B0H46LKWTY"
+  },
+  "B09BDGPD49": {
+   "tokens": [
+    "جل",
+    "استحمام",
+    "كلير",
+    "سكاي",
+    "من",
+    "فريدا",
+    "650",
+    "مل"
+   ],
+   "price": 87.75,
+   "t": 1798059346.8081636,
+   "asin": "B09BDGPD49"
   }
  },
  "price_history": {
