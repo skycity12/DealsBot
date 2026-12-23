@@ -34,6 +34,10 @@
     ],
     "direct_max_age_minutes": 90,
     "direct_max_per_run": 2,
+    "direct_reprocess_since": 1797976800,
+    "direct_reprocess_until": 1798025400,
+    "direct_reprocess_max_age_minutes": 780,
+    "direct_reprocess_per_run": 8,
     "direct_delay_between_posts": [
       6,
       10
