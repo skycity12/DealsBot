@@ -336,6 +336,8 @@ def read_title(lines):
 
 
 SPEC_DROP_RE = re.compile(
+    r"للدعم\s+والاستفسارات|جميع\s+كوبونات\s+الخصم|كل\s+كوبونات\s+الخصم|"
+    r"^باقي\s+(?:عروض|منتجات)\b|صفحة\s+العروض\s+اليومية|"
     r"اشترك|اشتركوا|تابع|انضم|شارك(?:وا)?\s+القناة|قناتنا|جروب|"
     r"لينك|رابط|للشراء|اطلب|احجز|الحق|سارع|"
     r"شحن|توصيل|بائع|البائع|يباع|مبيعات|مخزون|تقييم|مراجعة|ريفيو|"
@@ -1312,6 +1314,9 @@ def clean_caption(caption, grouped=False):
     for raw in (caption or "").split("\n"):
         line = raw.rstrip()
         core = EMOJI_RE.sub("", re.sub(r"<[^>]+>", "", line)).strip()
+        if _SOURCE_REMNANT_RE.search(_bare(core)):
+            issues.append("source_remnant_removed")
+            continue
         if core.lower() in ("offer link", "offers link", "link"):
             issues.append("offer_link_title")
             continue
@@ -1377,21 +1382,125 @@ def clean_caption(caption, grouped=False):
     return cleaned, issues
 
 
+
+# Explicit source-channel remnants that must never reach our readers
+# (owner, Dec 23 2026: post 3696 carried «للدعم والاستفسارات» and
+# «جميع كوبونات الخصم»). clean_caption strips the line; the pre-publish
+# review still blocks if one somehow survives.
+_SOURCE_REMNANT_RE = re.compile(
+    r"للدعم\s+والاستفسارات|(?:جميع|كل)\s+كوبونات\s+الخصم|"
+    r"^باقي\s+(?:عروض|منتجات)\b|صفحة\s+العروض\s+اليومية")
+
+# Marketing words that are not a product name: a title made only of these
+# («توفرت من جديد وبتخلص بسرعه», post 3696) names nothing the reader can buy.
+_MARKETING_WORDS = {
+    "توفرت", "اتوفرت", "اتوفر", "توفر", "كمية", "كميه", "وبيخلص", "بيخلص",
+    "وبتخلص", "بتخلص", "بسرعة", "بسرعه", "جديد", "جديدة", "جديده", "من",
+    "عرض", "عروض", "لقطة", "لقطه", "خصم", "تخفيض", "النهاردة", "النهارده",
+    "الحق", "سارع", "فرصة", "فرصه", "حصري", "حصرى", "ممتاز", "رائع", "كبير",
+    "قوي", "خرافي", "مميز", "رجع", "تاني", "وصل", "نزل", "نزلت", "خلص",
+    "ينفد", "محدودة", "محدوده", "لفترة", "لفتره", "بسعر", "باقل", "بأقل",
+    "ارخص", "أرخص", "ببلاش", "الآن", "دلوقتي", "علي", "على", "في", "لحد",
+    "حتى", "بالكود", "بالكوبون", "كود", "كوبون", "الكود", "الكوبون",
+}
+
+
+def _title_name_problem(clean_t):
+    """Why this title does not name a product, or None. Conservative: only
+    empty/digits-only, pure marketing, a coupon-code fragment, a descriptive
+    fragment («النسخة ال 5G كما موضح فى الصورة…», post 3613) or a title cut
+    mid-phrase («أقراص غسالة الاطباق الكل في واحد 30 قرص من», post 3535)."""
+    t = _bare(_norm(clean_t or "")).strip()
+    if len(t) < 8 or t.lower() in ("offer link", "offers link", "link"):
+        return "bad_title"
+    if BAD_TITLE_RE.match(t) or not re.search(r"[\u0600-\u06FFA-Za-z]{3,}", t):
+        return "bad_title"
+    words = [w.strip(" -–|:*•·،.") for w in t.split()]
+    real = [w for w in words if w and w not in _MARKETING_WORDS
+            and not re.fullmatch(r"[\d.,%]+", w)]
+    if not real or sum(len(w) for w in real) < 4:
+        return "marketing_title"
+    if len(words) <= 4 and re.search(r"كود|كوبون", t):
+        return "marketing_title"   # «بالكود الس8اعة» (post 3660) names no product
+    if re.search(r"كما\s+موضح|نفس\s+الفون|نفس\s+الموبايل", t):
+        return "fragment_title"
+    if words and words[-1] in ("من", "في", "على", "علي", "الى", "إلى", "مع", "موديل"):
+        return "truncated_title"
+    return None
+
+
+def _implausible_price(title, caption, price):
+    """A price that cannot be what the buyer pays (owner, Dec 23 2026):
+    under 10 EGP (post 3538 went out at 2 EGP, lifted from «اشتري 3 بسعر 2»),
+    a quantity-deal count read as the price, or the pack weight in grams/ml
+    read as the price at 500+ (post 3617: 680 g jam at 680 EGP). The weight
+    rule starts at 500 so a real 200 g coffee at 200 EGP (post 3520) passes."""
+    if price is None:
+        return False
+    if price < 10:
+        return True
+    text = _bare(_norm(caption or ""))
+    if re.search(r"(?:اشتري|اشترى|خد|خذ)\s+\d+\s+بسعر\s+"
+                 + re.escape(f"{price:g}") + r"(?![\d.,])", text):
+        return True
+    if price >= 500:
+        for m in re.finditer(r"([0-9][0-9,]*(?:\.[0-9]+)?)\s*"
+                             r"(?:جم|جرام|غرام|مل|ملليلتر)(?![\u0600-\u06FF])",
+                             _norm(title or "")):
+            if _num(m.group(1)) == price:
+                return True
+    return False
+
+
+# A currency amount in a spec line that contradicts the printed price
+# (post 3696: «و 5570ج» under a 2,300 EGP price; post 3534: «و 1350ج»).
+# Coupon caps, savings, spend thresholds, installments, shipping and the
+# official-price reference are legitimate amounts, never a contradiction.
+_EXTRA_PRICE_OK_RE = re.compile(
+    r"خصم|وفر|وفّر|كوبون|كود|بحد|لحد|حتى|عند\s+شراء|لما\s+تشتري|تقسيط|"
+    r"شهري|رسمي|شحن|هدية|كاش\s*باك|اشتري|اشترى")
+_EXTRA_PRICE_RE = re.compile(NUM + r"\s*" + CUR, re.I)
+
+
+def _extra_price_mismatch(caption, price, list_price):
+    shown = {float(x) for x in (price, list_price) if x}
+    for raw in (caption or "").splitlines():
+        if raw.startswith(("✅", "❌", "📉", "⏱", "📢", "🛍", "💵", "🎟")):
+            continue
+        core = _bare(_norm(EMOJI_RE.sub("", re.sub(r"<[^>]+>", "", raw))))
+        if _EXTRA_PRICE_OK_RE.search(core):
+            continue
+        for m in _EXTRA_PRICE_RE.finditer(core):
+            val = _num(m.group(1))
+            if val and val not in shown:
+                return True
+    return False
+
+
 def pre_publish_issues(caption, grouped, title, price, list_price, link,
                        clean_issues=(), source_channels=()):
     """Final mistake check before anything goes out (owner, Dec 23 2026:
     publish source deals normally, but review well so no post carries an
     error). This is NOT a quality gate — it never judges whether a deal is
     strong enough, only whether the post itself is correct and complete:
-    a readable title, a real price line that matches the parsed price, a
-    discount % that matches the two prices, a buy link, and no leaked
-    source-channel name/link. Returns a list of blocking issue names;
+    a title that actually names a product, a present and plausible price
+    whose printed line matches the parsed price, a discount % that matches
+    the two prices, no contradicting extra amount, a buy link, and no
+    leaked source-channel name/link/remnant. Tightened Dec 23 2026 after
+    eight broken posts (3535-3696) slipped through; still no judgement of
+    deal strength, discount size or volume. Returns blocking issue names;
     empty means publish."""
     issues = []
     text = caption or ""
     clean_t = clean_title(title or "")
-    if len(clean_t) < 8 or clean_t.lower() in ("offer link", "offers link", "link"):
-        issues.append("bad_title")
+    # a grouped collection may carry no product title at all; a single
+    # product must name what is being sold
+    if not grouped or clean_t.strip() not in ("", "تشكيلة عروض مجمعة", "تشكيلة عروض"):
+        problem = _title_name_problem(clean_t)
+        if problem:
+            issues.append(problem)
+    if _SOURCE_REMNANT_RE.search(_bare(_norm(text))):
+        issues.append("source_remnant")
     if not link or not str(link).startswith("http"):
         issues.append("no_link")
     low = text.lower()
@@ -1406,14 +1515,29 @@ def pre_publish_issues(caption, grouped, title, price, list_price, link,
     if grouped:
         if "تشكيلة عروض" not in text:
             issues.append("grouped_title_missing")
+        # one named device with its specs is a single product misfiled as a
+        # collection, and it carries no price (post 3637: an Infinix phone
+        # under «تشكيلة عروض مجمعة»). A real collection title stays exempt.
+        if (re.search(r"موبايل|هاتف|تليفون|تلفون", clean_t)
+                and re.search(r"رام|جيجا|\bGB\b|\bRAM\b", _norm(clean_t), re.I)
+                and re.search(r"[A-Za-z]{3,}", clean_t)):
+            issues.append("grouped_single_product")
         return issues
+    if not any(line.startswith("🛍") and len(
+            EMOJI_RE.sub("", re.sub(r"<[^>]+>", "", line)).strip()) >= 4
+            for line in text.splitlines()):
+        issues.append("title_line_missing")   # post 3670: prices, no product
     if not price or price <= 0:
-        # a source post with no readable price still goes out (established
-        # behaviour; the caption invents no price and points at the link) —
-        # but it must not carry a price/discount line we cannot verify
+        # a single product with no readable price does not go out (owner,
+        # Dec 23 2026, post 3535); grouped collections above stay exempt
+        issues.append("no_price")
         if "✅" in text or "📉" in text:
             issues.append("unverified_price_line")
         return issues
+    if _implausible_price(clean_t, text, float(price)):
+        issues.append("implausible_price")
+    if _extra_price_mismatch(text, price, list_price):
+        issues.append("extra_price_mismatch")
     # the printed price must be the parsed price (Arabic digits normalised)
     m = re.search(r"✅[^\n]*?([0-9][0-9,]*(?:\.[0-9]+)?)", text.translate(_AR_DIGITS))
     if not m:

@@ -13,8 +13,9 @@ HTML = """
  <a class="tgme_widget_message_date"><time datetime="{now}"></time></a>
 </div>
 <div class="tgme_widget_message" data-post="Chan/11">
- <div class="tgme_widget_message_text">عرضين حلوين<br>
-   <a href="https://www.amazon.eg/dp/B0AAAAAAAA">اول</a> <a href="https://www.amazon.eg/dp/B0BBBBBBBB">تاني</a></div>
+ <div class="tgme_widget_message_text">سماعة بلوتوث لاسلكية بعزل ضوضاء<br>السعر: 500 جنيه<br>
+   <a href="https://www.amazon.eg/dp/B0AAAAAAAA">اول</a><br>كيبورد ميكانيكي مضيء للالعاب<br>السعر: 700 جنيه<br>
+   <a href="https://www.amazon.eg/dp/B0BBBBBBBB">تاني</a></div>
  <a class="tgme_widget_message_date"><time datetime="{now}"></time></a>
 </div>
 <div class="tgme_widget_message" data-post="Chan/12">
@@ -752,14 +753,13 @@ def test_split_biscuit_post_exact_no_leak_no_repeat():
                    fetch=lambda ch: direct.parse_posts(_post_html("Chan/50", body)),
                    resolver=lambda u: (direct.leads.asin_from(u), None),
                    sleep=lambda x: None)
-    assert n == 3                                    # grouped link at the end is dropped
+    # grouped link at the end is dropped; the pasta carries no price (158 is
+    # grams), so the tightened review holds it (owner, Dec 23 2026)
+    assert n == 2
     assert "بسكويت" in sent[0]["caption"] and "47" in sent[0]["caption"]
     assert "قهوة" not in sent[0]["caption"] and "مكرونة" not in sent[0]["caption"]
     assert "قهوة" in sent[1]["caption"] and "119" in sent[1]["caption"]
     assert "بسكويت" not in sent[1]["caption"] and "مكرونة" not in sent[1]["caption"]
-    assert "مكرونة بصوص المشروم 158" in sent[2]["caption"]
-    assert "جنيه" not in sent[2]["caption"]          # no invented price for the pasta
-    assert "بسكويت" not in sent[2]["caption"] and "قهوة" not in sent[2]["caption"]
     assert all("تشكيلة عروض مجمعة" not in x["caption"] for x in sent)
 
 
