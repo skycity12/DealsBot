@@ -11731,6 +11731,10 @@
   "B0GGSBFQQN": {
    "price": 280.0,
    "t": 1798020999.4761927
+  },
+  "B0DMKJ4Q38": {
+   "price": 781.0,
+   "t": 1798021537.5454733
   }
  },
  "fps": {
@@ -14147,7 +14151,8 @@
   "توفرت من جديد|719.00": 1798020629.904691,
   "ماكينه صنع الزبادي من سيتي 8 اكواب الكريمي|399.00": 1798020929.7255838,
   "فاتيكا ناتشورالز شامبو نوريش اند بروتكت 180 مل|54.00": 1798020929.7255838,
-  "مجفف شعر صغير sk 14028 للسفر، تصميم مدمج|280.00": 1798020929.7255838
+  "مجفف شعر صغير sk 14028 للسفر، تصميم مدمج|280.00": 1798020929.7255838,
+  "زيت موتور 20 وات 50 من كاسترول|781.00": 1798021532.0162203
  },
  "leads": {
   "posts": {
@@ -14744,7 +14749,8 @@
    "AmazonEgyptOffers/24305": 1798020929.7255838,
    "AmazonEgyptOffers/24306": 1798020929.7255838,
    "AmazonEgyptOffers/24307": 1798020929.7255838,
-   "AmazonEgyptOffers/24308": 1798020929.7255838
+   "AmazonEgyptOffers/24308": 1798020929.7255838,
+   "Mego_Reviews/34853": 1798021532.0162203
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16720,24 +16726,24 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 3200,
-    "lead_new.Mego_Reviews": 34,
+    "lead_read.Mego_Reviews": 3240,
+    "lead_new.Mego_Reviews": 35,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 2833,
+    "lead_read.Deals3alMashy": 2850,
     "lead_new.Deals3alMashy": 32,
     "direct_split": 24,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 2859,
+    "lead_read.EgyDiscounts": 2878,
     "lead_new.EgyDiscounts": 24,
-    "lead_read.AmazonEgyptOffers": 3020,
+    "lead_read.AmazonEgyptOffers": 3040,
     "lead_new.AmazonEgyptOffers": 63,
-    "direct_image_source": 42,
+    "direct_image_source": 43,
     "lead_published.AmazonEgyptOffers": 13,
-    "direct_single": 46,
-    "fb_skipped_cap": 47,
+    "direct_single": 47,
+    "fb_skipped_cap": 48,
     "direct_skip_no_product": 3,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 19,
+    "lead_published.Mego_Reviews": 20,
     "direct_grouped": 3,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 55,
@@ -16752,10 +16758,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T12:20:33+02:00",
+   "at": "2026-12-23T12:25:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 40,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 17,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -20221,6 +20231,10 @@
    "AmazonEgyptOffers/24308": {
     "h": "390891bf46d4ca10",
     "t": 1798020929.7255838
+   },
+   "Mego_Reviews/34853": {
+    "h": "67b911009be889c9",
+    "t": 1798021532.0162203
    }
   },
   "done": {
@@ -20804,6 +20818,15 @@
       "price": 280.0
      }
     }
+   },
+   "Mego_Reviews/34853": {
+    "t": 1798021532.0162203,
+    "deals": {
+     "B0DMKJ4Q38": {
+      "seg": "81df23af989e2bc9",
+      "price": 781.0
+     }
+    }
    }
   },
   "repairs": {
@@ -21282,6 +21305,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0GGSBFQQN?tag=offershunte0f-21",
     "price": 280.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3562": {
+    "fp": "زيت موتور 20 وات 50 من كاسترول|781.00",
+    "hash": "c005b33418a0a6b0",
+    "t": 1798021532.0162203,
+    "asin": "B0DMKJ4Q38",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DMKJ4Q38?tag=offershunte0f-21",
+    "price": 781.0,
     "list_price": null,
     "disc": 0
    }
@@ -22037,6 +22071,20 @@
    "price": 280.0,
    "t": 1798020929.7255838,
    "asin": "B0GGSBFQQN"
+  },
+  "B0DMKJ4Q38": {
+   "tokens": [
+    "زيت",
+    "موتور",
+    "20",
+    "وات",
+    "50",
+    "من",
+    "كاسترول"
+   ],
+   "price": 781.0,
+   "t": 1798021532.0162203,
+   "asin": "B0DMKJ4Q38"
   }
  },
  "price_history": {
