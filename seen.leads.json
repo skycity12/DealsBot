@@ -11687,6 +11687,10 @@
   "B0FMXZ3KJK": {
    "price": 129.0,
    "t": 1798013810.625598
+  },
+  "B0FGQ27SFL": {
+   "price": 630.0,
+   "t": 1798015834.9770763
   }
  },
  "fps": {
@@ -14088,7 +14092,8 @@
   "مناديل وجه كلاسيكيه من زينه، 480 منديل 6|129.00": 1798013738.919462,
   "لو كاريتيه جل استحمام مرطب 500 مل غني|70.57": 1798013738.919462,
   "قهوه تركيه تحميص فاتح خليط من ابو عوف،|62.10": 1798013738.919462,
-  "الحقي دي|899.00": 1798013738.919462
+  "الحقي دي|899.00": 1798013738.919462,
+  "سيروم hyaltoin flooding smoothie من eqqualberry حجم 30|630.00": 1798015829.038368
  },
  "leads": {
   "posts": {
@@ -14679,7 +14684,8 @@
    "AmazonEgyptOffers/24300": 1798013738.919462,
    "AmazonEgyptOffers/24302": 1798013738.919462,
    "AmazonEgyptOffers/24304": 1798013738.919462,
-   "Mego_Reviews/34841": 1798014636.9396038
+   "Mego_Reviews/34841": 1798014636.9396038,
+   "Mego_Reviews/34842": 1798015829.038368
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16655,24 +16661,24 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 2620,
-    "lead_new.Mego_Reviews": 22,
+    "lead_read.Mego_Reviews": 2640,
+    "lead_new.Mego_Reviews": 23,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 2417,
+    "lead_read.Deals3alMashy": 2453,
     "lead_new.Deals3alMashy": 32,
     "direct_split": 17,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 2479,
+    "lead_read.EgyDiscounts": 2498,
     "lead_new.EgyDiscounts": 17,
-    "lead_read.AmazonEgyptOffers": 2620,
+    "lead_read.AmazonEgyptOffers": 2640,
     "lead_new.AmazonEgyptOffers": 59,
-    "direct_image_source": 27,
+    "direct_image_source": 28,
     "lead_published.AmazonEgyptOffers": 10,
-    "direct_single": 31,
-    "fb_skipped_cap": 32,
+    "direct_single": 32,
+    "fb_skipped_cap": 33,
     "direct_skip_no_product": 3,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 10,
+    "lead_published.Mego_Reviews": 11,
     "direct_grouped": 2,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 55,
@@ -16682,10 +16688,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T10:45:29+02:00",
+   "at": "2026-12-23T10:50:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 36,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -20071,6 +20081,10 @@
    "Mego_Reviews/34841": {
     "h": "922a6000624a62a1",
     "t": 1798014636.9396038
+   },
+   "Mego_Reviews/34842": {
+    "h": "059bbf49ffa8e2d1",
+    "t": 1798015829.038368
    }
   },
   "done": {
@@ -20462,6 +20476,15 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/34842": {
+    "t": 1798015829.038368,
+    "deals": {
+     "B0FGQ27SFL": {
+      "seg": "05df9bd2e7842473",
+      "price": 630.0
+     }
+    }
    }
   },
   "repairs": {
@@ -20766,6 +20789,17 @@
     "price": 899.0,
     "list_price": null,
     "disc": 0
+   },
+   "3546": {
+    "fp": "سيروم hyaltoin flooding smoothie من eqqualberry حجم 30|630.00",
+    "hash": "5d48321f4840028d",
+    "t": 1798015829.038368,
+    "asin": "B0FGQ27SFL",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FGQ27SFL?psc=1&tag=offershunte0f-21",
+    "price": 630.0,
+    "list_price": 1400.0,
+    "disc": 55
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -21273,6 +21307,22 @@
    "price": 899.0,
    "t": 1798013738.919462,
    "asin": "B0C81LTWJY"
+  },
+  "B0FGQ27SFL": {
+   "tokens": [
+    "سيروم",
+    "hyaltoin",
+    "flooding",
+    "smoothie",
+    "من",
+    "eqqualberry",
+    "حجم",
+    "30",
+    "مل"
+   ],
+   "price": 630.0,
+   "t": 1798015829.038368,
+   "asin": "B0FGQ27SFL"
   }
  },
  "price_history": {
