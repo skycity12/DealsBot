@@ -12003,6 +12003,14 @@
   "grp:25f2571802253a8d": {
    "price": 1.0,
    "t": 1798044047.2100112
+  },
+  "B0C3YSB1BG": {
+   "price": 63.0,
+   "t": 1798044937.9901674
+  },
+  "B08X6R21RQ": {
+   "price": 42.0,
+   "t": 1798044950.0320733
   }
  },
  "fps": {
@@ -14493,7 +14501,9 @@
   "حله طهي جرانيت مقاس 24 سم حله طهي|2895.00": 1798041637.683386,
   "حاويات تخزين طعام من امايجا، مصنوعه من البلاستيك،|269.00": 1798041932.7281857,
   "لعبه حصاله الكترونيه بنمط جهاز صراف الي صغير،|347.00": 1798042231.6544087,
-  "برطمان مخلل مختلط من العجيبي، 1 كيلوجرام|38.00": 1798043429.4658275
+  "برطمان مخلل مختلط من العجيبي، 1 كيلوجرام|38.00": 1798043429.4658275,
+  "حلاوه بالشوكولاته قابله للدهن من البوادي 300 جرام|63.00": 1798044930.8255947,
+  "صوص شطه حاره من هاينز، وزن 165 جرام|42.00": 1798044930.8255947
  },
  "leads": {
   "posts": {
@@ -17092,31 +17102,31 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5040,
+    "lead_read.Mego_Reviews": 5060,
     "lead_new.Mego_Reviews": 74,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 4389,
-    "lead_new.Deals3alMashy": 82,
-    "direct_split": 54,
+    "lead_read.Deals3alMashy": 4409,
+    "lead_new.Deals3alMashy": 83,
+    "direct_split": 58,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4420,
+    "lead_read.EgyDiscounts": 4440,
     "lead_new.EgyDiscounts": 39,
-    "lead_read.AmazonEgyptOffers": 4680,
+    "lead_read.AmazonEgyptOffers": 4700,
     "lead_new.AmazonEgyptOffers": 142,
     "direct_image_source": 121,
     "lead_published.AmazonEgyptOffers": 31,
-    "direct_single": 120,
-    "fb_skipped_cap": 128,
+    "direct_single": 122,
+    "fb_skipped_cap": 130,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 50,
     "direct_grouped": 13,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 113,
-    "lead_published.Deals3alMashy": 36,
+    "direct_deferred_run_cap": 114,
+    "lead_published.Deals3alMashy": 38,
     "lead_published.EgyDiscounts": 16,
     "skip_on_channel": 59,
-    "direct_image_source_split": 7,
+    "direct_image_source_split": 9,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 7,
     "direct_skip_fingerprint": 5,
@@ -17125,12 +17135,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T18:50:51+02:00",
+   "at": "2026-12-23T18:55:57+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_split": 4,
+    "direct_image_source_split": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -22772,6 +22788,19 @@
       "price": null
      }
     }
+   },
+   "Deals3alMashy/19577": {
+    "t": 1798044930.8255947,
+    "deals": {
+     "B0C3YSB1BG": {
+      "seg": "825c788efd7e5805",
+      "price": 63.0
+     },
+     "B08X6R21RQ": {
+      "seg": "67bcf991dbb0396b",
+      "price": 42.0
+     }
+    }
    }
   },
   "repairs": {
@@ -24176,6 +24205,28 @@
     "price": null,
     "list_price": null,
     "disc": 0
+   },
+   "3646": {
+    "fp": "حلاوه بالشوكولاته قابله للدهن من البوادي 300 جرام|63.00",
+    "hash": "3e1099e0c683c739",
+    "t": 1798044930.8255947,
+    "asin": "B0C3YSB1BG",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0C3YSB1BG?th=1&tag=offershunte0f-21",
+    "price": 63.0,
+    "list_price": 76.0,
+    "disc": 17
+   },
+   "3647": {
+    "fp": "صوص شطه حاره من هاينز، وزن 165 جرام|42.00",
+    "hash": "acd9f64e55691de4",
+    "t": 1798044930.8255947,
+    "asin": "B08X6R21RQ",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B08X6R21RQ?th=1&tag=offershunte0f-21",
+    "price": 42.0,
+    "list_price": 55.0,
+    "disc": 23
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -26175,6 +26226,36 @@
    "price": 38.0,
    "t": 1798043429.4658275,
    "asin": "B0CL5M64CR"
+  },
+  "B0C3YSB1BG": {
+   "tokens": [
+    "حلاوه",
+    "بالشوكولاته",
+    "قابله",
+    "للدهن",
+    "من",
+    "البوادي",
+    "300",
+    "جرام"
+   ],
+   "price": 63.0,
+   "t": 1798044930.8255947,
+   "asin": "B0C3YSB1BG"
+  },
+  "B08X6R21RQ": {
+   "tokens": [
+    "صوص",
+    "شطه",
+    "حاره",
+    "من",
+    "هاينز",
+    "وزن",
+    "165",
+    "جرام"
+   ],
+   "price": 42.0,
+   "t": 1798044930.8255947,
+   "asin": "B08X6R21RQ"
   }
  },
  "price_history": {
