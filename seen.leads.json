@@ -12079,6 +12079,14 @@
   "grp:7eb8a4996e1870d4": {
    "price": 1.0,
    "t": 1798048270.4426067
+  },
+  "B0DFYJKVXC": {
+   "price": 33599.0,
+   "t": 1798049136.5064285
+  },
+  "B0H9Z8ZGZH": {
+   "price": 61467.0,
+   "t": 1798049174.2336466
   }
  },
  "fps": {
@@ -14587,11 +14595,12 @@
   "تلفزيون كريستال uhd مقاس 65 بوصه من سامسونج،|25499.00": 1798047658.5425925,
   "مسحوق كرياتين مونوهيدرات ميكروني من ليمتلس الفا، يكفي|829.00": 1798047929.0009625,
   "برطمانات تخزين من ماكس بلاست، مصنوعه من البلاستيك،|74.00": 1798047929.0009625,
-  "جوارب كاحل كاجوال للنساء، مريحه للارتداء اليومي، عبوه|87.00": 1798048248.8992581
+  "جوارب كاحل كاجوال للنساء، مريحه للارتداء اليومي، عبوه|87.00": 1798048248.8992581,
+  "غساله اطباق هوفر 15 فرد 60 سم انفرتر|33599.00": 1798049129.6848426,
+  "تكييف 5 حصان بارد ساخن انفرتر ديجيتال موديل|61467.00": 1798049129.6848426
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19367": 1797789930.5043275,
    "Deals3alMashy/19368": 1797790227.6474125,
    "Deals3alMashy/19369": 1797790227.6474125,
    "Deals3alMashy/19370": 1797790836.6659162,
@@ -15209,7 +15218,10 @@
    "Deals3alMashy/19585": 1798048248.8992581,
    "EgyDiscounts/14429": 1798048248.8992581,
    "AmazonEgyptOffers/24356": 1798048248.8992581,
-   "AmazonEgyptOffers/24357": 1798048248.8992581
+   "AmazonEgyptOffers/24357": 1798048248.8992581,
+   "Mego_Reviews/34898": 1798049129.6848426,
+   "Mego_Reviews/34899": 1798049129.6848426,
+   "Mego_Reviews/34900": 1798049129.6848426
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17185,30 +17197,30 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5320,
-    "lead_new.Mego_Reviews": 82,
+    "lead_read.Mego_Reviews": 5340,
+    "lead_new.Mego_Reviews": 85,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 4669,
+    "lead_read.Deals3alMashy": 4689,
     "lead_new.Deals3alMashy": 102,
     "direct_split": 68,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4700,
-    "lead_new.EgyDiscounts": 45,
-    "lead_read.AmazonEgyptOffers": 4960,
+    "lead_read.EgyDiscounts": 4720,
+    "lead_new.EgyDiscounts": 47,
+    "lead_read.AmazonEgyptOffers": 4980,
     "lead_new.AmazonEgyptOffers": 213,
-    "direct_image_source": 140,
+    "direct_image_source": 142,
     "lead_published.AmazonEgyptOffers": 37,
-    "direct_single": 138,
-    "fb_skipped_cap": 152,
+    "direct_single": 140,
+    "fb_skipped_cap": 153,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 55,
+    "lead_published.Mego_Reviews": 57,
     "direct_grouped": 19,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 190,
+    "direct_deferred_run_cap": 192,
     "lead_published.Deals3alMashy": 48,
     "lead_published.EgyDiscounts": 17,
-    "skip_on_channel": 70,
+    "skip_on_channel": 71,
     "direct_image_source_split": 13,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 7,
@@ -17218,14 +17230,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T20:00:39+02:00",
+   "at": "2026-12-23T20:06:25+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 3,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "skip_on_channel": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 2,
+    "direct_deferred_run_cap": 2,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -21279,6 +21297,18 @@
    "AmazonEgyptOffers/24357": {
     "h": "9e37beba03887194",
     "t": 1798048248.8992581
+   },
+   "Mego_Reviews/34898": {
+    "h": "d143d48c1b45c30e",
+    "t": 1798049129.6848426
+   },
+   "Mego_Reviews/34899": {
+    "h": "965b99d027ec196e",
+    "t": 1798049129.6848426
+   },
+   "Mego_Reviews/34900": {
+    "h": "72893fb17e0b3845",
+    "t": 1798049129.6848426
    }
   },
   "done": {
@@ -23236,6 +23266,33 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/34898": {
+    "t": 1798049129.6848426,
+    "deals": {
+     "B0DFYJKVXC": {
+      "seg": "38bfc9383d3ec1ea",
+      "price": 33599.0
+     }
+    }
+   },
+   "Mego_Reviews/34899": {
+    "t": 1798049129.6848426,
+    "deals": {
+     "B00FFE8TDG": {
+      "seg": "7b14f21498ec9e9a",
+      "price": 29.0
+     }
+    }
+   },
+   "Mego_Reviews/34900": {
+    "t": 1798049129.6848426,
+    "deals": {
+     "B0H9Z8ZGZH": {
+      "seg": "574022d6ea72bfb1",
+      "price": 61467.0
+     }
+    }
    }
   },
   "repairs": {
@@ -24904,6 +24961,28 @@
     "price": null,
     "list_price": null,
     "disc": 0
+   },
+   "3670": {
+    "fp": "غساله اطباق هوفر 15 فرد 60 سم انفرتر|33599.00",
+    "hash": "0c50e6a8aae1bb81",
+    "t": 1798049129.6848426,
+    "asin": "B0DFYJKVXC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DFYJKVXC?tag=offershunte0f-21",
+    "price": 33599.0,
+    "list_price": 47089.0,
+    "disc": 28
+   },
+   "3671": {
+    "fp": "تكييف 5 حصان بارد ساخن انفرتر ديجيتال موديل|61467.00",
+    "hash": "d6deaac5e49f64da",
+    "t": 1798049129.6848426,
+    "asin": "B0H9Z8ZGZH",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H9Z8ZGZH?tag=offershunte0f-21",
+    "price": 61467.0,
+    "list_price": 85645.0,
+    "disc": 28
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -27210,6 +27289,43 @@
    "price": 87.0,
    "t": 1798048248.8992581,
    "asin": "B0F6CYBZ9W"
+  },
+  "B0DFYJKVXC": {
+   "tokens": [
+    "غساله",
+    "اطباق",
+    "هوفر",
+    "15",
+    "فرد",
+    "60",
+    "سم",
+    "انفرتر",
+    "شاشه",
+    "ديجيتال",
+    "hf5c7f1pb",
+    "eg"
+   ],
+   "price": 33599.0,
+   "t": 1798049129.6848426,
+   "asin": "B0DFYJKVXC"
+  },
+  "B0H9Z8ZGZH": {
+   "tokens": [
+    "تكييف",
+    "حصان",
+    "بارد",
+    "ساخن",
+    "انفرتر",
+    "ديجيتال",
+    "موديل",
+    "ty",
+    "x36cee",
+    "من",
+    "تورنيدو"
+   ],
+   "price": 61467.0,
+   "t": 1798049129.6848426,
+   "asin": "B0H9Z8ZGZH"
   }
  },
  "price_history": {
