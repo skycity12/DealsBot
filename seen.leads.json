@@ -12235,6 +12235,10 @@
   "B08B8XGFGS": {
    "price": 2549.0,
    "t": 1798065947.2194195
+  },
+  "B0DYJYHNGQ": {
+   "price": 2650.0,
+   "t": 1798066231.8814113
   }
  },
  "fps": {
@@ -14793,7 +14797,8 @@
   "طقم ملابس داخليه من القطن بدون اكمام للبنات|87.00": 1798064430.4129982,
   "شاور جل بينك ليجانس ايسنس من موشن، 1|56.00": 1798064430.4129982,
   "بنطلون جينز طراز e9122ax بارجل واسعه بنمط التسعينيات|447.00": 1798064725.5965507,
-  "خلاط يدوي 3 في 1 من بلاك اند|2549.00": 1798065942.7047372
+  "خلاط يدوي 3 في 1 من بلاك اند|2549.00": 1798065942.7047372,
+  "قطعه لكل حساب|2650.00": 1798066225.9450243
  },
  "leads": {
   "posts": {
@@ -15440,7 +15445,8 @@
    "Deals3alMashy/19616": 1798064430.4129982,
    "Deals3alMashy/19617": 1798064725.5965507,
    "Mego_Reviews/34914": 1798065942.7047372,
-   "Deals3alMashy/19618": 1798065942.7047372
+   "Deals3alMashy/19618": 1798065942.7047372,
+   "EgyDiscounts/14445": 1798066225.9450243
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17427,39 +17433,38 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 200,
+    "lead_read.Mego_Reviews": 220,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 200,
+    "lead_read.Deals3alMashy": 220,
     "lead_new.Deals3alMashy": 6,
-    "lead_read.EgyDiscounts": 190,
-    "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 200,
+    "lead_read.EgyDiscounts": 209,
+    "lead_new.EgyDiscounts": 2,
+    "lead_read.AmazonEgyptOffers": 220,
     "lead_new.AmazonEgyptOffers": 0,
     "direct_split": 5,
     "direct_skip_review": 4,
     "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 1,
-    "direct_single": 7,
-    "fb_skipped_cap": 7,
-    "direct_image_source": 6,
+    "lead_published.EgyDiscounts": 2,
+    "direct_single": 8,
+    "fb_skipped_cap": 8,
+    "direct_image_source": 7,
     "lead_published.Deals3alMashy": 6,
     "skip_on_channel": 1
    }
   },
   "last_run": {
-   "at": "2026-12-24T00:45:54+02:00",
+   "at": "2026-12-24T00:50:38+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 0,
+    "lead_read.EgyDiscounts": 19,
+    "lead_new.EgyDiscounts": 1,
     "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
+    "lead_published.EgyDiscounts": 1,
     "direct_single": 1,
     "fb_skipped_cap": 1,
-    "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -21801,6 +21806,10 @@
    "Deals3alMashy/19618": {
     "h": "2a79e5e4591b3cc7",
     "t": 1798065942.7047372
+   },
+   "EgyDiscounts/14445": {
+    "h": "de9de62bec4ac04e",
+    "t": 1798066225.9450243
    }
   },
   "done": {
@@ -24470,6 +24479,15 @@
       "price": 2549.0
      }
     }
+   },
+   "EgyDiscounts/14445": {
+    "t": 1798066225.9450243,
+    "deals": {
+     "B0DYJYHNGQ": {
+      "seg": "0e947dfe8b7f6e32",
+      "price": 2650.0
+     }
+    }
    }
   },
   "repairs": {
@@ -26697,6 +26715,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08B8XGFGS?tag=offershunte0f-21",
     "price": 2549.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3721": {
+    "fp": "قطعه لكل حساب|2650.00",
+    "hash": "9a87272f86662c70",
+    "t": 1798066225.9450243,
+    "asin": "B0DYJYHNGQ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DYJYHNGQ?th=1&tag=offershunte0f-21",
+    "price": 2650.0,
     "list_price": null,
     "disc": 0
    }
@@ -29959,6 +29988,16 @@
    "price": 2549.0,
    "t": 1798065942.7047372,
    "asin": "B08B8XGFGS"
+  },
+  "B0DYJYHNGQ": {
+   "tokens": [
+    "قطعه",
+    "لكل",
+    "حساب"
+   ],
+   "price": 2650.0,
+   "t": 1798066225.9450243,
+   "asin": "B0DYJYHNGQ"
   }
  },
  "price_history": {
