@@ -9022,7 +9022,7 @@
   },
   "B0HLXXYXFM": {
    "price": 15999.0,
-   "t": 1797314725.7790556
+   "t": 1798029948.1480193
   },
   "B0GCNS5NMN": {
    "price": 22999.0,
@@ -11859,6 +11859,10 @@
   "B0CZJTJ8PJ": {
    "price": 230.0,
    "t": 1798029649.514515
+  },
+  "B09GNM5B3C": {
+   "price": 355.0,
+   "t": 1798029962.318202
   }
  },
  "fps": {
@@ -14309,7 +14313,9 @@
   "سكر بني من دريا 250 جرام|29.00": 1798027831.539469,
   "مقلاه هواييه من سوكاني، sk zg 8027، متعدد|2199.00": 1798028128.0674667,
   "فستان من جونيور|197.00": 1798029628.8987522,
-  "طقم اطباق عميقه من 3 قطع، بوله سلطه|230.00": 1798029628.8987522
+  "طقم اطباق عميقه من 3 قطع، بوله سلطه|230.00": 1798029628.8987522,
+  "موبايل redmi note 17 4g نسخه ال256 جيجا|15999.00": 1798029941.0402834,
+  "محول محور من النوع c 5 في 1|355.00": 1798029941.0402834
  },
  "leads": {
   "posts": {
@@ -14920,7 +14926,9 @@
    "AmazonEgyptOffers/24329": 1798028128.0674667,
    "AmazonEgyptOffers/24330": 1798028128.0674667,
    "Mego_Reviews/34871": 1798029628.8987522,
-   "Deals3alMashy/19552": 1798029628.8987522
+   "Deals3alMashy/19552": 1798029628.8987522,
+   "Mego_Reviews/34872": 1798029941.0402834,
+   "Deals3alMashy/19553": 1798029941.0402834
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16896,28 +16904,28 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4020,
-    "lead_new.Mego_Reviews": 53,
+    "lead_read.Mego_Reviews": 4040,
+    "lead_new.Mego_Reviews": 54,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3369,
-    "lead_new.Deals3alMashy": 44,
+    "lead_read.Deals3alMashy": 3389,
+    "lead_new.Deals3alMashy": 48,
     "direct_split": 31,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3400,
-    "lead_new.EgyDiscounts": 29,
-    "lead_read.AmazonEgyptOffers": 3660,
+    "lead_read.EgyDiscounts": 3420,
+    "lead_new.EgyDiscounts": 30,
+    "lead_read.AmazonEgyptOffers": 3680,
     "lead_new.AmazonEgyptOffers": 118,
-    "direct_image_source": 79,
+    "direct_image_source": 81,
     "lead_published.AmazonEgyptOffers": 24,
-    "direct_single": 80,
-    "fb_skipped_cap": 85,
+    "direct_single": 82,
+    "fb_skipped_cap": 87,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 35,
+    "lead_published.Mego_Reviews": 36,
     "direct_grouped": 8,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 88,
-    "lead_published.Deals3alMashy": 18,
+    "direct_deferred_run_cap": 92,
+    "lead_published.Deals3alMashy": 19,
     "lead_published.EgyDiscounts": 11,
     "skip_on_channel": 30,
     "direct_image_source_split": 3,
@@ -16929,7 +16937,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T14:40:58+02:00",
+   "at": "2026-12-23T14:46:14+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
@@ -16938,10 +16946,11 @@
     "direct_single": 2,
     "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 4,
     "lead_published.Deals3alMashy": 1,
+    "direct_deferred_run_cap": 4,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -20627,6 +20636,14 @@
    "Deals3alMashy/19552": {
     "h": "486cc9da071bdfc7",
     "t": 1798029628.8987522
+   },
+   "Mego_Reviews/34872": {
+    "h": "5383580aaa85622e",
+    "t": 1798029941.0402834
+   },
+   "Deals3alMashy/19553": {
+    "h": "a8a248044006c6f9",
+    "t": 1798029941.0402834
    }
   },
   "done": {
@@ -21721,6 +21738,24 @@
       "price": 230.0
      }
     }
+   },
+   "Mego_Reviews/34872": {
+    "t": 1798029941.0402834,
+    "deals": {
+     "B0HLXXYXFM": {
+      "seg": "ba211c63239b582b",
+      "price": 15999.0
+     }
+    }
+   },
+   "Deals3alMashy/19553": {
+    "t": 1798029941.0402834,
+    "deals": {
+     "B09GNM5B3C": {
+      "seg": "7a6fd921f429fbd7",
+      "price": 355.0
+     }
+    }
    }
   },
   "repairs": {
@@ -22630,6 +22665,28 @@
     "price": 230.0,
     "list_price": 408.0,
     "disc": 43
+   },
+   "3601": {
+    "fp": "موبايل redmi note 17 4g نسخه ال256 جيجا|15999.00",
+    "hash": "9bfd64efe49895e8",
+    "t": 1798029941.0402834,
+    "asin": "B0HLXXYXFM",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HLXXYXFM?th=1&tag=offershunte0f-21",
+    "price": 15999.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3602": {
+    "fp": "محول محور من النوع c 5 في 1|355.00",
+    "hash": "c97d1973b141fce5",
+    "t": 1798029941.0402834,
+    "asin": "B09GNM5B3C",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09GNM5B3C?th=1&psc=1&tag=offershunte0f-21",
+    "price": 355.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -23909,6 +23966,48 @@
    "price": 230.0,
    "t": 1798029628.8987522,
    "asin": "B0CZJTJ8PJ"
+  },
+  "B0HLXXYXFM": {
+   "tokens": [
+    "موبايل",
+    "redmi",
+    "note",
+    "17",
+    "4g",
+    "نسخه",
+    "ال256",
+    "جيجا",
+    "و8",
+    "جيجا",
+    "رام",
+    "من",
+    "شاومي"
+   ],
+   "price": 15999.0,
+   "t": 1798029941.0402834,
+   "asin": "B0HLXXYXFM"
+  },
+  "B09GNM5B3C": {
+   "tokens": [
+    "محول",
+    "محور",
+    "من",
+    "النوع",
+    "في",
+    "متوافق",
+    "مع",
+    "ماك",
+    "بوك",
+    "a531h",
+    "من",
+    "دبليو",
+    "يو",
+    "دبليو",
+    "اوه"
+   ],
+   "price": 355.0,
+   "t": 1798029941.0402834,
+   "asin": "B09GNM5B3C"
   }
  },
  "price_history": {
