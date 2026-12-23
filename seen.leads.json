@@ -12239,6 +12239,10 @@
   "B0DYJYHNGQ": {
    "price": 2650.0,
    "t": 1798066231.8814113
+  },
+  "B09W4FRCG2": {
+   "price": 98.0,
+   "t": 1798067436.340957
   }
  },
  "fps": {
@@ -14799,7 +14803,8 @@
   "بنطلون جينز طراز e9122ax بارجل واسعه بنمط التسعينيات|447.00": 1798064725.5965507,
   "خلاط يدوي 3 في 1 من بلاك اند|2549.00": 1798065942.7047372,
   "قطعه لكل حساب|2650.00": 1798066225.9450243,
-  "مكواه بخار سمارت 1500 واط من اورايمو موديل|1549.00": 1798066827.323708
+  "مكواه بخار سمارت 1500 واط من اورايمو موديل|1549.00": 1798066827.323708,
+  "اداه خفق اللبن، اله كهرباييه صغيره محموله|98.00": 1798067430.1593752
  },
  "leads": {
   "posts": {
@@ -15444,7 +15449,8 @@
    "Mego_Reviews/34914": 1798065942.7047372,
    "Deals3alMashy/19618": 1798065942.7047372,
    "EgyDiscounts/14445": 1798066530.2183352,
-   "EgyDiscounts/14446": 1798067132.5220113
+   "EgyDiscounts/14446": 1798067132.5220113,
+   "Deals3alMashy/19619": 1798067430.1593752
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17431,40 +17437,40 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 280,
+    "lead_read.Mego_Reviews": 300,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 280,
-    "lead_new.Deals3alMashy": 6,
-    "lead_read.EgyDiscounts": 266,
+    "lead_read.Deals3alMashy": 300,
+    "lead_new.Deals3alMashy": 7,
+    "lead_read.EgyDiscounts": 285,
     "lead_new.EgyDiscounts": 5,
-    "lead_read.AmazonEgyptOffers": 280,
+    "lead_read.AmazonEgyptOffers": 300,
     "lead_new.AmazonEgyptOffers": 0,
     "direct_split": 7,
     "direct_skip_review": 4,
     "direct_image_source_split": 1,
     "lead_published.EgyDiscounts": 3,
-    "direct_single": 9,
-    "fb_skipped_cap": 9,
-    "direct_image_source": 8,
-    "lead_published.Deals3alMashy": 6,
+    "direct_single": 10,
+    "fb_skipped_cap": 10,
+    "direct_image_source": 9,
+    "lead_published.Deals3alMashy": 7,
     "skip_on_channel": 3,
     "direct_edited_reprocess": 2,
     "direct_skip_duplicate_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-24T01:05:36+02:00",
+   "at": "2026-12-24T01:10:43+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
-    "direct_edited_reprocess": 1,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 2,
-    "skip_on_channel": 1,
-    "direct_skip_duplicate_product": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -21814,6 +21820,10 @@
    "EgyDiscounts/14446": {
     "h": "b8ce2c7de9efa9aa",
     "t": 1798067132.5220113
+   },
+   "Deals3alMashy/19619": {
+    "h": "cca70dbbdac3471d",
+    "t": 1798067430.1593752
    }
   },
   "done": {
@@ -24505,6 +24515,15 @@
       "price": 1549.0
      }
     }
+   },
+   "Deals3alMashy/19619": {
+    "t": 1798067430.1593752,
+    "deals": {
+     "B09W4FRCG2": {
+      "seg": "ccb3ca37a6ad16a0",
+      "price": 98.0
+     }
+    }
    }
   },
   "repairs": {
@@ -26756,6 +26775,17 @@
     "price": 1549.0,
     "list_price": 2100.0,
     "disc": 26
+   },
+   "3723": {
+    "fp": "اداه خفق اللبن، اله كهرباييه صغيره محموله|98.00",
+    "hash": "47a9aa1afe7a90bd",
+    "t": 1798067430.1593752,
+    "asin": "B09W4FRCG2",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09W4FRCG2?th=1&psc=1&tag=offershunte0f-21",
+    "price": 98.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -30043,6 +30073,20 @@
    "price": 1549.0,
    "t": 1798066827.323708,
    "asin": "B0DYKZF2PJ"
+  },
+  "B09W4FRCG2": {
+   "tokens": [
+    "اداه",
+    "خفق",
+    "اللبن",
+    "اله",
+    "كهرباييه",
+    "صغيره",
+    "محموله"
+   ],
+   "price": 98.0,
+   "t": 1798067430.1593752,
+   "asin": "B09W4FRCG2"
   }
  },
  "price_history": {
