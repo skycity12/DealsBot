@@ -10469,8 +10469,8 @@
    "t": 1797700550.3047755
   },
   "B0F4RKN8RK": {
-   "price": 23749.0,
-   "t": 1797700594.0928845
+   "price": 23299.0,
+   "t": 1798049451.6393223
   },
   "B0DTLJ33J2": {
    "price": 120.0,
@@ -12087,6 +12087,10 @@
   "B0H9Z8ZGZH": {
    "price": 61467.0,
    "t": 1798049174.2336466
+  },
+  "B0GMCLT976": {
+   "price": 15199.0,
+   "t": 1798049463.7506382
   }
  },
  "fps": {
@@ -14597,12 +14601,12 @@
   "برطمانات تخزين من ماكس بلاست، مصنوعه من البلاستيك،|74.00": 1798047929.0009625,
   "جوارب كاحل كاجوال للنساء، مريحه للارتداء اليومي، عبوه|87.00": 1798048248.8992581,
   "غساله اطباق هوفر 15 فرد 60 سم انفرتر|33599.00": 1798049129.6848426,
-  "تكييف 5 حصان بارد ساخن انفرتر ديجيتال موديل|61467.00": 1798049129.6848426
+  "تكييف 5 حصان بارد ساخن انفرتر ديجيتال موديل|61467.00": 1798049129.6848426,
+  "شارب تلفزيون سمارت 4k بدون اطار 65 بوصه|23299.00": 1798049441.581826,
+  "بوتاجاز هوفر مسطح بلت ان 90 60 5|15199.00": 1798049441.581826
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19368": 1797790227.6474125,
-   "Deals3alMashy/19369": 1797790227.6474125,
    "Deals3alMashy/19370": 1797790836.6659162,
    "Deals3alMashy/19371": 1797790836.6659162,
    "EgyDiscounts/14358": 1797791727.3545482,
@@ -15221,7 +15225,8 @@
    "AmazonEgyptOffers/24357": 1798048248.8992581,
    "Mego_Reviews/34898": 1798049129.6848426,
    "Mego_Reviews/34899": 1798049129.6848426,
-   "Mego_Reviews/34900": 1798049129.6848426
+   "Mego_Reviews/34900": 1798049129.6848426,
+   "Mego_Reviews/34901": 1798049441.581826
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17197,31 +17202,31 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5340,
-    "lead_new.Mego_Reviews": 85,
+    "lead_read.Mego_Reviews": 5360,
+    "lead_new.Mego_Reviews": 87,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 4689,
+    "lead_read.Deals3alMashy": 4709,
     "lead_new.Deals3alMashy": 102,
-    "direct_split": 68,
+    "direct_split": 70,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4720,
-    "lead_new.EgyDiscounts": 47,
-    "lead_read.AmazonEgyptOffers": 4980,
+    "lead_read.EgyDiscounts": 4740,
+    "lead_new.EgyDiscounts": 49,
+    "lead_read.AmazonEgyptOffers": 5000,
     "lead_new.AmazonEgyptOffers": 213,
-    "direct_image_source": 142,
+    "direct_image_source": 143,
     "lead_published.AmazonEgyptOffers": 37,
-    "direct_single": 140,
-    "fb_skipped_cap": 153,
+    "direct_single": 142,
+    "fb_skipped_cap": 155,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 57,
+    "lead_published.Mego_Reviews": 59,
     "direct_grouped": 19,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 192,
+    "direct_deferred_run_cap": 195,
     "lead_published.Deals3alMashy": 48,
     "lead_published.EgyDiscounts": 17,
     "skip_on_channel": 71,
-    "direct_image_source_split": 13,
+    "direct_image_source_split": 14,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 7,
     "direct_skip_fingerprint": 5,
@@ -17230,20 +17235,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T20:06:25+02:00",
+   "at": "2026-12-23T20:11:13+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 3,
-    "direct_image_source": 2,
+    "lead_new.Mego_Reviews": 2,
+    "direct_image_source": 1,
     "lead_published.Mego_Reviews": 2,
     "direct_single": 2,
-    "skip_on_channel": 1,
-    "fb_skipped_cap": 1,
+    "fb_skipped_cap": 2,
+    "direct_split": 2,
+    "direct_image_source_split": 1,
+    "direct_deferred_run_cap": 3,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 2,
-    "direct_deferred_run_cap": 2,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -21309,6 +21315,10 @@
    "Mego_Reviews/34900": {
     "h": "72893fb17e0b3845",
     "t": 1798049129.6848426
+   },
+   "Mego_Reviews/34901": {
+    "h": "b23215ef7d85f9c9",
+    "t": 1798049441.581826
    }
   },
   "done": {
@@ -23293,6 +23303,24 @@
       "price": 61467.0
      }
     }
+   },
+   "Mego_Reviews/34901": {
+    "t": 1798049441.581826,
+    "deals": {
+     "B0F4RKN8RK": {
+      "seg": "b62c2ed875e118a9",
+      "price": 23299.0
+     }
+    }
+   },
+   "Mego_Reviews/34902": {
+    "t": 1798049441.581826,
+    "deals": {
+     "B0GMCLT976": {
+      "seg": "165a798007ac0b01",
+      "price": 15199.0
+     }
+    }
    }
   },
   "repairs": {
@@ -24983,6 +25011,28 @@
     "price": 61467.0,
     "list_price": 85645.0,
     "disc": 28
+   },
+   "3672": {
+    "fp": "شارب تلفزيون سمارت 4k بدون اطار 65 بوصه|23299.00",
+    "hash": "34b9462d5e0246f3",
+    "t": 1798049441.581826,
+    "asin": "B0F4RKN8RK",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F4RKN8RK?th=1&tag=offershunte0f-21",
+    "price": 23299.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3673": {
+    "fp": "بوتاجاز هوفر مسطح بلت ان 90 60 5|15199.00",
+    "hash": "80284b7b0b7e3274",
+    "t": 1798049441.581826,
+    "asin": "B0GMCLT976",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0GMCLT976?tag=offershunte0f-21",
+    "price": 15199.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -27326,6 +27376,42 @@
    "price": 61467.0,
    "t": 1798049129.6848426,
    "asin": "B0H9Z8ZGZH"
+  },
+  "B0F4RKN8RK": {
+   "tokens": [
+    "شارب",
+    "تلفزيون",
+    "سمارت",
+    "4k",
+    "بدون",
+    "اطار",
+    "65",
+    "بوصه",
+    "4t",
+    "c65fj16ex"
+   ],
+   "price": 23299.0,
+   "t": 1798049441.581826,
+   "asin": "B0F4RKN8RK"
+  },
+  "B0GMCLT976": {
+   "tokens": [
+    "بوتاجاز",
+    "هوفر",
+    "مسطح",
+    "بلت",
+    "ان",
+    "90",
+    "60",
+    "شعله",
+    "غاز",
+    "استانلس",
+    "hhg94k3x",
+    "egy"
+   ],
+   "price": 15199.0,
+   "t": 1798049441.581826,
+   "asin": "B0GMCLT976"
   }
  },
  "price_history": {
