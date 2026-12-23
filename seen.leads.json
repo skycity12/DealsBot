@@ -15451,7 +15451,8 @@
    "EgyDiscounts/14445": 1798066530.2183352,
    "EgyDiscounts/14446": 1798067132.5220113,
    "Deals3alMashy/19619": 1798067430.1593752,
-   "Deals3alMashy/19620": 1798067743.7179382
+   "Deals3alMashy/19620": 1798067743.7179382,
+   "AmazonEgyptOffers/24367": 1798068640.4381566
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17438,14 +17439,14 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 360,
+    "lead_read.Mego_Reviews": 380,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 360,
+    "lead_read.Deals3alMashy": 380,
     "lead_new.Deals3alMashy": 8,
-    "lead_read.EgyDiscounts": 342,
+    "lead_read.EgyDiscounts": 361,
     "lead_new.EgyDiscounts": 5,
-    "lead_read.AmazonEgyptOffers": 360,
-    "lead_new.AmazonEgyptOffers": 0,
+    "lead_read.AmazonEgyptOffers": 380,
+    "lead_new.AmazonEgyptOffers": 1,
     "direct_split": 9,
     "direct_skip_review": 6,
     "direct_image_source_split": 1,
@@ -17454,13 +17455,13 @@
     "fb_skipped_cap": 10,
     "direct_image_source": 9,
     "lead_published.Deals3alMashy": 7,
-    "skip_on_channel": 3,
+    "skip_on_channel": 4,
     "direct_edited_reprocess": 2,
     "direct_skip_duplicate_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-24T01:25:36+02:00",
+   "at": "2026-12-24T01:30:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -17469,7 +17470,8 @@
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "skip_on_channel": 1
    }
   },
   "block_log": [
@@ -21825,6 +21827,10 @@
    "Deals3alMashy/19620": {
     "h": "c455e542b312e9c3",
     "t": 1798067743.7179382
+   },
+   "AmazonEgyptOffers/24367": {
+    "h": "d1ce467d2968138f",
+    "t": 1798068640.4381566
    }
   },
   "done": {
@@ -24536,6 +24542,15 @@
      "B08HVZZ1NH": {
       "seg": "534e58b945eb2809",
       "price": 177.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24367": {
+    "t": 1798068640.4381566,
+    "deals": {
+     "B08MVSZ79P": {
+      "seg": "621a97519e923a33",
+      "price": 429.09
      }
     }
    }
