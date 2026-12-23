@@ -12107,6 +12107,10 @@
   "B0D9WB2JHB": {
    "price": 19171.0,
    "t": 1798050339.7315192
+  },
+  "B0DJPNPFWY": {
+   "price": 18449.0,
+   "t": 1798050938.7109547
   }
  },
  "fps": {
@@ -14623,12 +14627,11 @@
   "فرن غاز هوفر بلت ان 60 60 سم|23279.00": 1798049746.4142163,
   "شفاط مطبخ بيلت ان موديل hd9pebma1leg 3 سرعات،|10304.00": 1798050030.247898,
   "شفاط مطبخ مقاس 90 سم موديل hd9psxma1leg مصنوع|10304.00": 1798050030.247898,
-  "فرن بلت ان فريش استانلس ستيل 90 سم|19171.00": 1798050330.8657024
+  "فرن بلت ان فريش استانلس ستيل 90 سم|19171.00": 1798050330.8657024,
+  "ديب فريزر فريش 130 لتر 5 ادراج ورفين|18449.00": 1798050928.332805
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14358": 1797791727.3545482,
-   "AmazonEgyptOffers/24181": 1797791727.3545482,
    "Mego_Reviews/34713": 1797792029.9744356,
    "AmazonEgyptOffers/24182": 1797792029.9744356,
    "AmazonEgyptOffers/24183": 1797795332.0465095,
@@ -15255,7 +15258,9 @@
    "EgyDiscounts/14432": 1798050330.8657024,
    "Mego_Reviews/34903": 1798050632.9354706,
    "Deals3alMashy/19590": 1798050632.9354706,
-   "EgyDiscounts/14433": 1798050632.9354706
+   "EgyDiscounts/14433": 1798050632.9354706,
+   "Mego_Reviews/34904": 1798050928.332805,
+   "EgyDiscounts/14434": 1798050928.332805
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17231,21 +17236,21 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5440,
-    "lead_new.Mego_Reviews": 89,
+    "lead_read.Mego_Reviews": 5460,
+    "lead_new.Mego_Reviews": 90,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 4789,
+    "lead_read.Deals3alMashy": 4809,
     "lead_new.Deals3alMashy": 108,
     "direct_split": 72,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4820,
-    "lead_new.EgyDiscounts": 53,
-    "lead_read.AmazonEgyptOffers": 5080,
+    "lead_read.EgyDiscounts": 4840,
+    "lead_new.EgyDiscounts": 54,
+    "lead_read.AmazonEgyptOffers": 5100,
     "lead_new.AmazonEgyptOffers": 213,
-    "direct_image_source": 146,
+    "direct_image_source": 147,
     "lead_published.AmazonEgyptOffers": 37,
-    "direct_single": 146,
-    "fb_skipped_cap": 159,
+    "direct_single": 147,
+    "fb_skipped_cap": 160,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 60,
@@ -17253,8 +17258,8 @@
     "direct_image_none": 7,
     "direct_deferred_run_cap": 196,
     "lead_published.Deals3alMashy": 50,
-    "lead_published.EgyDiscounts": 18,
-    "skip_on_channel": 78,
+    "lead_published.EgyDiscounts": 19,
+    "skip_on_channel": 79,
     "direct_image_source_split": 15,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 7,
@@ -17264,16 +17269,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T20:30:47+02:00",
+   "at": "2026-12-23T20:35:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 2,
+    "skip_on_channel": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 1,
-    "direct_skip_duplicate_product": 1,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -21387,6 +21395,14 @@
    "EgyDiscounts/14433": {
     "h": "e2b1ad1604bc497c",
     "t": 1798050632.9354706
+   },
+   "Mego_Reviews/34904": {
+    "h": "b1ba080aac79679a",
+    "t": 1798050928.332805
+   },
+   "EgyDiscounts/14434": {
+    "h": "ba83b6b1447b4f10",
+    "t": 1798050928.332805
    }
   },
   "done": {
@@ -23483,6 +23499,24 @@
       "price": 21059.0
      }
     }
+   },
+   "Mego_Reviews/34904": {
+    "t": 1798050928.332805,
+    "deals": {
+     "B0CBS97398": {
+      "seg": "dd9e9ea66fd4da52",
+      "price": 5499.0
+     }
+    }
+   },
+   "EgyDiscounts/14434": {
+    "t": 1798050928.332805,
+    "deals": {
+     "B0DJPNPFWY": {
+      "seg": "5120a9ebe56ef1c9",
+      "price": 18449.0
+     }
+    }
    }
   },
   "repairs": {
@@ -25237,6 +25271,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0D9WB2JHB?tag=offershunte0f-21",
     "price": 19171.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3678": {
+    "fp": "ديب فريزر فريش 130 لتر 5 ادراج ورفين|18449.00",
+    "hash": "e3fac65b82092def",
+    "t": 1798050928.332805,
+    "asin": "B0DJPNPFWY",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DJPNPFWY?tag=offershunte0f-21",
+    "price": 18449.0,
     "list_price": null,
     "disc": 0
    }
@@ -27716,6 +27761,23 @@
    "price": 19171.0,
    "t": 1798050330.8657024,
    "asin": "B0D9WB2JHB"
+  },
+  "B0DJPNPFWY": {
+   "tokens": [
+    "ديب",
+    "فريزر",
+    "فريش",
+    "130",
+    "لتر",
+    "ادراج",
+    "ورفين",
+    "موديل",
+    "fnu",
+    "lr251bc"
+   ],
+   "price": 18449.0,
+   "t": 1798050928.332805,
+   "asin": "B0DJPNPFWY"
   }
  },
  "price_history": {
