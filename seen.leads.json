@@ -11851,6 +11851,14 @@
   "grp:3050af27ddc15f4a": {
    "price": 1.0,
    "t": 1798028152.4330451
+  },
+  "B0GQZKCZL2": {
+   "price": 197.0,
+   "t": 1798029637.188533
+  },
+  "B0CZJTJ8PJ": {
+   "price": 230.0,
+   "t": 1798029649.514515
   }
  },
  "fps": {
@@ -14299,15 +14307,12 @@
   "فوط يوميه معطره طويله من فريش دايز، 72|199.95": 1798027531.767725,
   "فرشاه اسنان للكبار توتال اكشن من فوكس، متوسطه|45.00": 1798027831.539469,
   "سكر بني من دريا 250 جرام|29.00": 1798027831.539469,
-  "مقلاه هواييه من سوكاني، sk zg 8027، متعدد|2199.00": 1798028128.0674667
+  "مقلاه هواييه من سوكاني، sk zg 8027، متعدد|2199.00": 1798028128.0674667,
+  "فستان من جونيور|197.00": 1798029628.8987522,
+  "طقم اطباق عميقه من 3 قطع، بوله سلطه|230.00": 1798029628.8987522
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19337": 1797770142.1948762,
-   "Deals3alMashy/19338": 1797770142.1948762,
-   "AmazonEgyptOffers/24153": 1797770142.1948762,
-   "Mego_Reviews/34693": 1797770429.290419,
-   "AmazonEgyptOffers/24154": 1797770429.290419,
    "Mego_Reviews/34694": 1797771028.9695609,
    "Mego_Reviews/34695": 1797771328.7799416,
    "AmazonEgyptOffers/24155": 1797771328.7799416,
@@ -14913,7 +14918,9 @@
    "AmazonEgyptOffers/24327": 1798027831.539469,
    "AmazonEgyptOffers/24328": 1798027831.539469,
    "AmazonEgyptOffers/24329": 1798028128.0674667,
-   "AmazonEgyptOffers/24330": 1798028128.0674667
+   "AmazonEgyptOffers/24330": 1798028128.0674667,
+   "Mego_Reviews/34871": 1798029628.8987522,
+   "Deals3alMashy/19552": 1798029628.8987522
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16889,28 +16896,28 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4000,
-    "lead_new.Mego_Reviews": 52,
+    "lead_read.Mego_Reviews": 4020,
+    "lead_new.Mego_Reviews": 53,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3349,
-    "lead_new.Deals3alMashy": 43,
+    "lead_read.Deals3alMashy": 3369,
+    "lead_new.Deals3alMashy": 44,
     "direct_split": 31,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3380,
+    "lead_read.EgyDiscounts": 3400,
     "lead_new.EgyDiscounts": 29,
-    "lead_read.AmazonEgyptOffers": 3640,
+    "lead_read.AmazonEgyptOffers": 3660,
     "lead_new.AmazonEgyptOffers": 118,
-    "direct_image_source": 77,
+    "direct_image_source": 79,
     "lead_published.AmazonEgyptOffers": 24,
-    "direct_single": 78,
-    "fb_skipped_cap": 83,
+    "direct_single": 80,
+    "fb_skipped_cap": 85,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 34,
+    "lead_published.Mego_Reviews": 35,
     "direct_grouped": 8,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 88,
-    "lead_published.Deals3alMashy": 17,
+    "lead_published.Deals3alMashy": 18,
     "lead_published.EgyDiscounts": 11,
     "skip_on_channel": 30,
     "direct_image_source_split": 3,
@@ -16922,12 +16929,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T14:35:36+02:00",
+   "at": "2026-12-23T14:40:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "lead_published.Deals3alMashy": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -20607,6 +20619,14 @@
    "AmazonEgyptOffers/24330": {
     "h": "835a7e8a5cb4dd37",
     "t": 1798028128.0674667
+   },
+   "Mego_Reviews/34871": {
+    "h": "43c33ad39be7b2be",
+    "t": 1798029628.8987522
+   },
+   "Deals3alMashy/19552": {
+    "h": "486cc9da071bdfc7",
+    "t": 1798029628.8987522
    }
   },
   "done": {
@@ -21683,6 +21703,24 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/34871": {
+    "t": 1798029628.8987522,
+    "deals": {
+     "B0GQZKCZL2": {
+      "seg": "ed9409a54e0fe451",
+      "price": 197.0
+     }
+    }
+   },
+   "Deals3alMashy/19552": {
+    "t": 1798029628.8987522,
+    "deals": {
+     "B0CZJTJ8PJ": {
+      "seg": "096445ab56940c1b",
+      "price": 230.0
+     }
+    }
    }
   },
   "repairs": {
@@ -22570,6 +22608,28 @@
     "price": null,
     "list_price": null,
     "disc": 0
+   },
+   "3599": {
+    "fp": "فستان من جونيور|197.00",
+    "hash": "7d051f5abbcd2895",
+    "t": 1798029628.8987522,
+    "asin": "B0GQZKCZL2",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GQZKCZL2?th=1&psc=1&tag=offershunte0f-21",
+    "price": 197.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3600": {
+    "fp": "طقم اطباق عميقه من 3 قطع، بوله سلطه|230.00",
+    "hash": "2d6a02fb93833643",
+    "t": 1798029628.8987522,
+    "asin": "B0CZJTJ8PJ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CZJTJ8PJ?psc=1&tag=offershunte0f-21",
+    "price": 230.0,
+    "list_price": 408.0,
+    "disc": 43
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -23812,6 +23872,43 @@
    "price": 2199.0,
    "t": 1798028128.0674667,
    "asin": "B0C6QZNL42"
+  },
+  "B0GQZKCZL2": {
+   "tokens": [
+    "فستان",
+    "من",
+    "جونيور"
+   ],
+   "price": 197.0,
+   "t": 1798029628.8987522,
+   "asin": "B0GQZKCZL2"
+  },
+  "B0CZJTJ8PJ": {
+   "tokens": [
+    "طقم",
+    "اطباق",
+    "عميقه",
+    "من",
+    "قطع",
+    "بوله",
+    "سلطه",
+    "زجاجيه",
+    "مزخرفه",
+    "للمطبخ",
+    "بوله",
+    "ايس",
+    "كريم",
+    "اوعيه",
+    "تقديم",
+    "الفشار",
+    "اطباق",
+    "حلويات",
+    "لطاوله",
+    "الطعام"
+   ],
+   "price": 230.0,
+   "t": 1798029628.8987522,
+   "asin": "B0CZJTJ8PJ"
   }
  },
  "price_history": {
