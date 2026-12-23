@@ -12211,6 +12211,10 @@
   "B0FS842PX3": {
    "price": 260.0,
    "t": 1798063541.3909252
+  },
+  "B0B7RPDXYP": {
+   "price": 124.0,
+   "t": 1798063836.5665364
   }
  },
  "fps": {
@@ -14763,7 +14767,8 @@
   "خصومات ممتازه ب نصف|160.00": 1798060550.5362089,
   "بنطلون جينز قصير للكاحل للرجال بقصه ضيقه من|536.53": 1798061129.4768054,
   "جل اكسجين باور من فيلفيتا، 3 لتر، عبوه|300.00": 1798062333.2616067,
-  "غني بمركب كيرا بانثينول 400 مل|260.00": 1798063531.6580281
+  "غني بمركب كيرا بانثينول 400 مل|260.00": 1798063531.6580281,
+  "باساباهس زجاجه بيسيك جالون اخضر، 1 5 لتر|124.00": 1798063829.3516097
  },
  "leads": {
   "posts": {
@@ -15414,7 +15419,8 @@
    "AmazonEgyptOffers/24366": 1798061129.4768054,
    "Deals3alMashy/19612": 1798062333.2616067,
    "Mego_Reviews/34913": 1798062626.452738,
-   "EgyDiscounts/14444": 1798063531.6580281
+   "EgyDiscounts/14444": 1798063531.6580281,
+   "Deals3alMashy/19613": 1798063829.3516097
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17401,37 +17407,37 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 40,
+    "lead_read.Mego_Reviews": 60,
     "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 40,
-    "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 38,
+    "lead_read.Deals3alMashy": 60,
+    "lead_new.Deals3alMashy": 1,
+    "lead_read.EgyDiscounts": 57,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 40,
+    "lead_read.AmazonEgyptOffers": 60,
     "lead_new.AmazonEgyptOffers": 0,
     "direct_split": 5,
     "direct_skip_review": 4,
     "direct_image_source_split": 1,
     "lead_published.EgyDiscounts": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1
    }
   },
   "last_run": {
-   "at": "2026-12-24T00:05:51+02:00",
+   "at": "2026-12-24T00:10:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 5,
-    "direct_skip_review": 4,
-    "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 1,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
     "direct_single": 1,
     "fb_skipped_cap": 1,
+    "lead_read.EgyDiscounts": 19,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -21745,6 +21751,10 @@
    "EgyDiscounts/14444": {
     "h": "2ec853d8fed8991c",
     "t": 1798063531.6580281
+   },
+   "Deals3alMashy/19613": {
+    "h": "8550143f5a4a6951",
+    "t": 1798063829.3516097
    }
   },
   "done": {
@@ -24351,6 +24361,15 @@
       "price": 184.0
      }
     }
+   },
+   "Deals3alMashy/19613": {
+    "t": 1798063829.3516097,
+    "deals": {
+     "B0B7RPDXYP": {
+      "seg": "cc360aa75ac1e504",
+      "price": 124.0
+     }
+    }
    }
   },
   "repairs": {
@@ -26514,6 +26533,17 @@
     "price": 260.0,
     "list_price": null,
     "disc": 0
+   },
+   "3715": {
+    "fp": "باساباهس زجاجه بيسيك جالون اخضر، 1 5 لتر|124.00",
+    "hash": "7d56be18da7738ef",
+    "t": 1798063829.3516097,
+    "asin": "B0B7RPDXYP",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0B7RPDXYP?th=1&psc=1&tag=offershunte0f-21",
+    "price": 124.0,
+    "list_price": 139.0,
+    "disc": 10
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -29636,6 +29666,19 @@
    "price": 260.0,
    "t": 1798063531.6580281,
    "asin": "B0FS842PX3"
+  },
+  "B0B7RPDXYP": {
+   "tokens": [
+    "باساباهس",
+    "زجاجه",
+    "بيسيك",
+    "جالون",
+    "اخضر",
+    "لتر"
+   ],
+   "price": 124.0,
+   "t": 1798063829.3516097,
+   "asin": "B0B7RPDXYP"
   }
  },
  "price_history": {
