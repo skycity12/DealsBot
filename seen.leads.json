@@ -11951,6 +11951,10 @@
   "B07BPLFNM8": {
    "price": 349.99,
    "t": 1798036250.0968106
+  },
+  "B0FV327HMN": {
+   "price": 390.0,
+   "t": 1798037155.4758992
   }
  },
  "fps": {
@@ -14429,15 +14433,11 @@
   "مشط تدليك كهربايي بوساده هواييه، يفك التشابك ويحد|154.00": 1798035932.5684338,
   "كريم بالجلسرين من ايفا سكين كير، 170 جم|63.00": 1798035932.5684338,
   "برطمان زجاج مربي الفراوله والفواكه من حلواني اخوان|34.99": 1798036228.3275857,
-  "شامبو هيد اند شولدرز smooth silky، 1000 مل|349.99": 1798036228.3275857
+  "شامبو هيد اند شولدرز smooth silky، 1000 مل|349.99": 1798036228.3275857,
+  "بنطلون للرجال c3930ax بقصه مريحه ونسيج محبوك من|390.00": 1798037146.4781952
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19345": 1797777822.6818984,
-   "Deals3alMashy/19346": 1797777822.6818984,
-   "Deals3alMashy/19347": 1797777822.6818984,
-   "AmazonEgyptOffers/24164": 1797777822.6818984,
-   "AmazonEgyptOffers/24165": 1797777822.6818984,
    "Deals3alMashy/19348": 1797778829.3260872,
    "EgyDiscounts/14355": 1797778829.3260872,
    "AmazonEgyptOffers/24166": 1797779434.8349266,
@@ -15048,7 +15048,8 @@
    "AmazonEgyptOffers/24336": 1798036228.3275857,
    "AmazonEgyptOffers/24337": 1798036228.3275857,
    "AmazonEgyptOffers/24338": 1798036228.3275857,
-   "Mego_Reviews/34881": 1798036542.9321263
+   "Mego_Reviews/34881": 1798036542.9321263,
+   "Deals3alMashy/19570": 1798037146.4781952
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17024,28 +17025,28 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4500,
+    "lead_read.Mego_Reviews": 4520,
     "lead_new.Mego_Reviews": 64,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3849,
-    "lead_new.Deals3alMashy": 74,
+    "lead_read.Deals3alMashy": 3869,
+    "lead_new.Deals3alMashy": 75,
     "direct_split": 54,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3880,
+    "lead_read.EgyDiscounts": 3900,
     "lead_new.EgyDiscounts": 36,
-    "lead_read.AmazonEgyptOffers": 4140,
+    "lead_read.AmazonEgyptOffers": 4160,
     "lead_new.AmazonEgyptOffers": 133,
-    "direct_image_source": 105,
+    "direct_image_source": 106,
     "lead_published.AmazonEgyptOffers": 28,
-    "direct_single": 108,
-    "fb_skipped_cap": 113,
+    "direct_single": 109,
+    "fb_skipped_cap": 114,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 44,
     "direct_grouped": 9,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 112,
-    "lead_published.Deals3alMashy": 30,
+    "lead_published.Deals3alMashy": 31,
     "lead_published.EgyDiscounts": 15,
     "skip_on_channel": 47,
     "direct_image_source_split": 7,
@@ -17057,12 +17058,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T16:40:36+02:00",
+   "at": "2026-12-23T16:46:05+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -20898,6 +20903,10 @@
    "Mego_Reviews/34881": {
     "h": "a2ff15bebeca7975",
     "t": 1798036542.9321263
+   },
+   "Deals3alMashy/19570": {
+    "h": "7155ee55ae42c01f",
+    "t": 1798037146.4781952
    }
   },
   "done": {
@@ -22349,6 +22358,15 @@
       "price": 4299.0
      }
     }
+   },
+   "Deals3alMashy/19570": {
+    "t": 1798037146.4781952,
+    "deals": {
+     "B0FV327HMN": {
+      "seg": "478b58e602274972",
+      "price": 390.0
+     }
+    }
    }
   },
   "repairs": {
@@ -23577,6 +23595,17 @@
     "price": 349.99,
     "list_price": null,
     "disc": 0
+   },
+   "3630": {
+    "fp": "بنطلون للرجال c3930ax بقصه مريحه ونسيج محبوك من|390.00",
+    "hash": "4232082aae6053cc",
+    "t": 1798037146.4781952,
+    "asin": "B0FV327HMN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FV327HMN?th=1&psc=1&tag=offershunte0f-21",
+    "price": 390.0,
+    "list_price": 1874.0,
+    "disc": 79
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -25353,6 +25382,26 @@
    "price": 349.99,
    "t": 1798036228.3275857,
    "asin": "B07BPLFNM8"
+  },
+  "B0FV327HMN": {
+   "tokens": [
+    "بنطلون",
+    "للرجال",
+    "c3930ax",
+    "بقصه",
+    "مريحه",
+    "ونسيج",
+    "محبوك",
+    "من",
+    "ديفاكتو",
+    "عبوه",
+    "من",
+    "قطعه",
+    "واحده"
+   ],
+   "price": 390.0,
+   "t": 1798037146.4781952,
+   "asin": "B0FV327HMN"
   }
  },
  "price_history": {
