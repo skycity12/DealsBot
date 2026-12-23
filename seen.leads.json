@@ -12063,6 +12063,14 @@
   "grp:b09f75b2ad8c24a4": {
    "price": 1.0,
    "t": 1798047371.309611
+  },
+  "B0CLP9CH2K": {
+   "price": 829.0,
+   "t": 1798047941.695216
+  },
+  "B0CY4TJ2SL": {
+   "price": 74.0,
+   "t": 1798047951.396704
   }
  },
  "fps": {
@@ -14568,7 +14576,9 @@
   "بالكود الس8اعه|64.00": 1798047031.0780509,
   "شنطه سفر رياضيه كبيره من القماش محموله قماش|360.00": 1798047031.0780509,
   "مقشه ومساحه مطاطيه سيليكون متينه بمقبض طويل 1|49.00": 1798047658.5425925,
-  "تلفزيون كريستال uhd مقاس 65 بوصه من سامسونج،|25499.00": 1798047658.5425925
+  "تلفزيون كريستال uhd مقاس 65 بوصه من سامسونج،|25499.00": 1798047658.5425925,
+  "مسحوق كرياتين مونوهيدرات ميكروني من ليمتلس الفا، يكفي|829.00": 1798047929.0009625,
+  "برطمانات تخزين من ماكس بلاست، مصنوعه من البلاستيك،|74.00": 1798047929.0009625
  },
  "leads": {
   "posts": {
@@ -15199,7 +15209,9 @@
    "AmazonEgyptOffers/24350": 1798047658.5425925,
    "AmazonEgyptOffers/24351": 1798047658.5425925,
    "AmazonEgyptOffers/24352": 1798047658.5425925,
-   "AmazonEgyptOffers/24353": 1798047658.5425925
+   "AmazonEgyptOffers/24353": 1798047658.5425925,
+   "AmazonEgyptOffers/24354": 1798047929.0009625,
+   "AmazonEgyptOffers/24355": 1798047929.0009625
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17175,27 +17187,27 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5240,
+    "lead_read.Mego_Reviews": 5260,
     "lead_new.Mego_Reviews": 82,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 4589,
+    "lead_read.Deals3alMashy": 4609,
     "lead_new.Deals3alMashy": 101,
     "direct_split": 68,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4620,
+    "lead_read.EgyDiscounts": 4640,
     "lead_new.EgyDiscounts": 44,
-    "lead_read.AmazonEgyptOffers": 4880,
-    "lead_new.AmazonEgyptOffers": 207,
-    "direct_image_source": 136,
-    "lead_published.AmazonEgyptOffers": 34,
-    "direct_single": 135,
-    "fb_skipped_cap": 148,
+    "lead_read.AmazonEgyptOffers": 4900,
+    "lead_new.AmazonEgyptOffers": 211,
+    "direct_image_source": 138,
+    "lead_published.AmazonEgyptOffers": 36,
+    "direct_single": 137,
+    "fb_skipped_cap": 150,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 55,
     "direct_grouped": 18,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 188,
+    "direct_deferred_run_cap": 190,
     "lead_published.Deals3alMashy": 47,
     "lead_published.EgyDiscounts": 17,
     "skip_on_channel": 68,
@@ -17208,7 +17220,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T19:41:30+02:00",
+   "at": "2026-12-23T19:46:04+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -17217,13 +17229,12 @@
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 7,
-    "skip_on_channel": 2,
+    "lead_new.AmazonEgyptOffers": 4,
     "direct_image_source": 2,
     "lead_published.AmazonEgyptOffers": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 3
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -21251,6 +21262,14 @@
    "AmazonEgyptOffers/24353": {
     "h": "97df11b79f25c8f6",
     "t": 1798047658.5425925
+   },
+   "AmazonEgyptOffers/24354": {
+    "h": "07654819cb779fbf",
+    "t": 1798047929.0009625
+   },
+   "AmazonEgyptOffers/24355": {
+    "h": "98b0293009ce427f",
+    "t": 1798047929.0009625
    }
   },
   "done": {
@@ -23154,6 +23173,24 @@
       "price": 25499.0
      }
     }
+   },
+   "AmazonEgyptOffers/24354": {
+    "t": 1798047929.0009625,
+    "deals": {
+     "B0CLP9CH2K": {
+      "seg": "7e29dda40deafa07",
+      "price": 829.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24355": {
+    "t": 1798047929.0009625,
+    "deals": {
+     "B0CY4TJ2SL": {
+      "seg": "4d5e24d711224c2d",
+      "price": 74.0
+     }
+    }
    }
   },
   "repairs": {
@@ -24776,6 +24813,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0GWK5HWQB?th=1&tag=offershunte0f-21",
     "price": 25499.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3666": {
+    "fp": "مسحوق كرياتين مونوهيدرات ميكروني من ليمتلس الفا، يكفي|829.00",
+    "hash": "38c28a2bbdee8bec",
+    "t": 1798047929.0009625,
+    "asin": "B0CLP9CH2K",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CLP9CH2K?psc=1&tag=offershunte0f-21",
+    "price": 829.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3667": {
+    "fp": "برطمانات تخزين من ماكس بلاست، مصنوعه من البلاستيك،|74.00",
+    "hash": "adbf203895111b20",
+    "t": 1798047929.0009625,
+    "asin": "B0CY4TJ2SL",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CY4TJ2SL?tag=offershunte0f-21",
+    "price": 74.0,
     "list_price": null,
     "disc": 0
    }
@@ -27029,6 +27088,44 @@
    "price": 25499.0,
    "t": 1798047658.5425925,
    "asin": "B0GWK5HWQB"
+  },
+  "B0CLP9CH2K": {
+   "tokens": [
+    "مسحوق",
+    "كرياتين",
+    "مونوهيدرات",
+    "ميكروني",
+    "من",
+    "ليمتلس",
+    "الفا",
+    "يكفي",
+    "90",
+    "جرعه"
+   ],
+   "price": 829.0,
+   "t": 1798047929.0009625,
+   "asin": "B0CLP9CH2K"
+  },
+  "B0CY4TJ2SL": {
+   "tokens": [
+    "برطمانات",
+    "تخزين",
+    "من",
+    "ماكس",
+    "بلاست",
+    "مصنوعه",
+    "من",
+    "البلاستيك",
+    "طقم",
+    "من",
+    "قطعتين",
+    "سعه",
+    "700",
+    "مل"
+   ],
+   "price": 74.0,
+   "t": 1798047929.0009625,
+   "asin": "B0CY4TJ2SL"
   }
  },
  "price_history": {
