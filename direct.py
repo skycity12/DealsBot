@@ -1553,8 +1553,8 @@ def repair_known_posts(sc, s, book, now, get=None):
 # because the product picture was not fetched. Repaired in place with a real
 # product picture (caption and buy button read back from the channel preview).
 REPAIR_IMAGE_POSTS = {
-    "3520": {"asin": "B0GY97MPT2", "price": 200.0},
-    "3521": {"asin": "B091Q7TL1D", "price": 1477.0},
+    "3520": {"asin": "B0GY97MPT2", "price": 200.0, "title": "قهوة سادة فاتحة العبد"},
+    "3521": {"asin": "B091Q7TL1D", "price": 1477.0, "title": "عربة أطفال ارجو"},
 }
 
 
@@ -1589,18 +1589,23 @@ def _channel_post(handle, message_id, get=None):
     return None, None
 
 
-def _source_picture_for_asin(sc, s, asin, fetch=None):
-    """The picture of the recent source post that carried this ASIN, for
-    repairing a logo-card post when Amazon serves no picture."""
+def _source_picture_for_asin(sc, s, asin, title=None, fetch=None):
+    """The picture of the recent source post that carried this product, for
+    repairing a logo-card post when Amazon serves no picture. Source links
+    are usually shortened, so match by title tokens as well as by ASIN."""
     fetch = fetch or _fetch
     chans = list(dict.fromkeys(c for c in map(sc._norm_chan, s.get("lead_channels", [])) if c))
+    want = set(_title_tokens(title or ""))
     for ch in chans:
         try:
             posts = fetch(ch, max_age_minutes=780, max_pages=5) if fetch is _fetch else fetch(ch)
         except Exception:
             continue
         for post in posts:
-            if any(asin in (u or "") for u in post.get("urls") or []):
+            by_asin = any(asin in (u or "") for u in post.get("urls") or [])
+            by_title = bool(want) and len(want & set(_title_tokens(
+                " ".join(post.get("lines") or [])))) >= max(2, len(want) - 1)
+            if by_asin or by_title:
                 img = source_image(sc, post.get("photo"), s)
                 if img is not None:
                     return img
@@ -1629,16 +1634,16 @@ def repair_image_posts(sc, s, book, now, get=None):
     for mid, info in targets.items():
         key = f"img:{mid}"
         rec = repairs.get(key) or {}
-        if rec.get("done") or int(rec.get("attempts") or 0) >= 3:
+        if rec.get("done") or int(rec.get("attempts") or 0) >= 6:
             continue
         img = amazon_image(sc, info["asin"], s)
         if img is None:
-            img = _source_picture_for_asin(sc, s, info["asin"])
+            img = _source_picture_for_asin(sc, s, info["asin"], info.get("title"))
         if img is None:
             repairs[key] = {"attempts": int(rec.get("attempts") or 0) + 1,
                             "done": False, "t": now, "reason": "no_image"}
             print(f"[repair] #{mid}: still no product picture for {info['asin']} "
-                  f"(attempt {repairs[key]['attempts']}/3)")
+                  f"(attempt {repairs[key]['attempts']}/6)")
             continue
         caption, link = _channel_post(handle, mid, get)
         price, list_price = info.get("price"), info.get("list_price")
@@ -1656,7 +1661,7 @@ def repair_image_posts(sc, s, book, now, get=None):
         if ok and str(mid) in (book.get("published") or {}):
             book["published"][str(mid)]["img"] = "amazon-repaired"
         print(f"[repair] #{mid}: {'picture fixed' if ok else 'media edit failed'} "
-              f"(attempt {repairs[key]['attempts']}/3)")
+              f"(attempt {repairs[key]['attempts']}/6)")
 
 
 # ---------- quality gate + price history (owner, Dec 22 2026) ----------
