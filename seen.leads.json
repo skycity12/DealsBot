@@ -2909,8 +2909,8 @@
    "t": 1796206171.3695962
   },
   "B08B8YJHGQ": {
-   "price": 999.0,
-   "t": 1797764147.040275
+   "price": 849.0,
+   "t": 1798046743.8717988
   },
   "B0CXPWMZQS": {
    "price": 7065.69,
@@ -12047,6 +12047,10 @@
   "B09F3P5Y72": {
    "price": 5966.0,
    "t": 1798046446.4521012
+  },
+  "B08WT1FTT2": {
+   "price": 41.0,
+   "t": 1798046756.543263
   }
  },
  "fps": {
@@ -14546,12 +14550,12 @@
   "كورونا ويفر مونشي نباتي|92.00": 1798045854.843588,
   "بسكويت ويفر مونشي بالشوكولاته والبندق من كورونا|89.00": 1798045854.843588,
   "ويفر كورونا بنكهه الفانيليا|92.00": 1798046131.6206775,
-  "طقم اواني الطبخ من الدهان، مصنوع من الستانلس|5966.00": 1798046425.954968
+  "طقم اواني الطبخ من الدهان، مصنوع من الستانلس|5966.00": 1798046425.954968,
+  "طقم سكاكين كامل من ترامونتينا 9 قطع|849.00": 1798046734.9065287,
+  "علبه تخزين البقوليات من لمسه بلاست متعدد الالوان|41.00": 1798046734.9065287
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34709": 1797787533.8844874,
-   "Deals3alMashy/19359": 1797787533.8844874,
    "AmazonEgyptOffers/24173": 1797787829.5290349,
    "AmazonEgyptOffers/24174": 1797787829.5290349,
    "Mego_Reviews/34710": 1797788429.827892,
@@ -15172,7 +15176,9 @@
    "Deals3alMashy/19581": 1798046131.6206775,
    "Mego_Reviews/34894": 1798046425.954968,
    "Mego_Reviews/34895": 1798046425.954968,
-   "Deals3alMashy/19582": 1798046425.954968
+   "Deals3alMashy/19582": 1798046425.954968,
+   "Mego_Reviews/34896": 1798046734.9065287,
+   "Deals3alMashy/19583": 1798046734.9065287
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17148,28 +17154,28 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5160,
-    "lead_new.Mego_Reviews": 80,
+    "lead_read.Mego_Reviews": 5180,
+    "lead_new.Mego_Reviews": 81,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 4509,
-    "lead_new.Deals3alMashy": 98,
+    "lead_read.Deals3alMashy": 4529,
+    "lead_new.Deals3alMashy": 100,
     "direct_split": 68,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4540,
-    "lead_new.EgyDiscounts": 41,
-    "lead_read.AmazonEgyptOffers": 4800,
-    "lead_new.AmazonEgyptOffers": 176,
-    "direct_image_source": 128,
+    "lead_read.EgyDiscounts": 4560,
+    "lead_new.EgyDiscounts": 42,
+    "lead_read.AmazonEgyptOffers": 4820,
+    "lead_new.AmazonEgyptOffers": 184,
+    "direct_image_source": 130,
     "lead_published.AmazonEgyptOffers": 31,
-    "direct_single": 129,
-    "fb_skipped_cap": 140,
+    "direct_single": 131,
+    "fb_skipped_cap": 142,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 53,
+    "lead_published.Mego_Reviews": 54,
     "direct_grouped": 16,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 159,
-    "lead_published.Deals3alMashy": 45,
+    "direct_deferred_run_cap": 169,
+    "lead_published.Deals3alMashy": 46,
     "lead_published.EgyDiscounts": 16,
     "skip_on_channel": 66,
     "direct_image_source_split": 13,
@@ -17181,20 +17187,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T19:21:06+02:00",
+   "at": "2026-12-23T19:26:21+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 2,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 1,
     "direct_image_source": 2,
     "lead_published.Mego_Reviews": 1,
-    "direct_grouped": 1,
+    "direct_single": 2,
     "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
+    "lead_new.Deals3alMashy": 2,
     "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "direct_deferred_run_cap": 11,
+    "direct_deferred_run_cap": 10,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
@@ -21186,6 +21190,14 @@
    "Deals3alMashy/19582": {
     "h": "542a3b7a0d36e13d",
     "t": 1798046425.954968
+   },
+   "Mego_Reviews/34896": {
+    "h": "d9851a6e4e13c06d",
+    "t": 1798046734.9065287
+   },
+   "Deals3alMashy/19583": {
+    "h": "6a479286c231664b",
+    "t": 1798046734.9065287
    }
   },
   "done": {
@@ -22999,6 +23011,24 @@
       "price": 5966.0
      }
     }
+   },
+   "Mego_Reviews/34896": {
+    "t": 1798046734.9065287,
+    "deals": {
+     "B08B8YJHGQ": {
+      "seg": "f7f290387765402a",
+      "price": 849.0
+     }
+    }
+   },
+   "Deals3alMashy/19583": {
+    "t": 1798046734.9065287,
+    "deals": {
+     "B08WT1FTT2": {
+      "seg": "4e7b688b8ebe6f70",
+      "price": 41.0
+     }
+    }
    }
   },
   "repairs": {
@@ -24533,6 +24563,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B09F3P5Y72?th=1&psc=1&tag=offershunte0f-21",
     "price": 5966.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3658": {
+    "fp": "طقم سكاكين كامل من ترامونتينا 9 قطع|849.00",
+    "hash": "07a89624c3359d65",
+    "t": 1798046734.9065287,
+    "asin": "B08B8YJHGQ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08B8YJHGQ?tag=offershunte0f-21",
+    "price": 849.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3659": {
+    "fp": "علبه تخزين البقوليات من لمسه بلاست متعدد الالوان|41.00",
+    "hash": "fc762622337fb691",
+    "t": 1798046734.9065287,
+    "asin": "B08WT1FTT2",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WT1FTT2?tag=offershunte0f-21",
+    "price": 41.0,
     "list_price": null,
     "disc": 0
    }
@@ -26688,6 +26740,34 @@
    "price": 5966.0,
    "t": 1798046425.954968,
    "asin": "B09F3P5Y72"
+  },
+  "B08B8YJHGQ": {
+   "tokens": [
+    "طقم",
+    "سكاكين",
+    "كامل",
+    "من",
+    "ترامونتينا",
+    "قطع"
+   ],
+   "price": 849.0,
+   "t": 1798046734.9065287,
+   "asin": "B08B8YJHGQ"
+  },
+  "B08WT1FTT2": {
+   "tokens": [
+    "علبه",
+    "تخزين",
+    "البقوليات",
+    "من",
+    "لمسه",
+    "بلاست",
+    "متعدد",
+    "الالوان"
+   ],
+   "price": 41.0,
+   "t": 1798046734.9065287,
+   "asin": "B08WT1FTT2"
   }
  },
  "price_history": {
