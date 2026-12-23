@@ -11815,6 +11815,14 @@
   "B0HK1CZ716": {
    "price": 125.0,
    "t": 1798026349.2121475
+  },
+  "grp:0cf7bbe367f48bb5": {
+   "price": 1.0,
+   "t": 1798026634.7435815
+  },
+  "B0CSZ3LPGW": {
+   "price": 39.99,
+   "t": 1798026649.9921408
   }
  },
  "fps": {
@@ -14253,11 +14261,11 @@
   "عبوه قهوه بخلطه محمصه غامقه من ابو عوف|132.99": 1798025741.941938,
   "تيشرت من فايروود|137.00": 1798026030.9778233,
   "منظف مراحيض باور بلس برايحه الليمون من هاربيك،|92.00": 1798026329.1500514,
-  "سيروم الاظافر من كابيكسي|125.00": 1798026329.1500514
+  "سيروم الاظافر من كابيكسي|125.00": 1798026329.1500514,
+  "مربي تين من البوادي، 650 جرام|39.99": 1798026628.4185112
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24149": 1797767425.8746393,
    "EgyDiscounts/14346": 1797768336.30552,
    "Mego_Reviews/34690": 1797768640.506027,
    "AmazonEgyptOffers/24150": 1797768640.506027,
@@ -14860,7 +14868,10 @@
    "Mego_Reviews/34870": 1798026030.9778233,
    "Deals3alMashy/19546": 1798026329.1500514,
    "Deals3alMashy/19547": 1798026329.1500514,
-   "Deals3alMashy/19548": 1798026329.1500514
+   "Deals3alMashy/19548": 1798026329.1500514,
+   "Deals3alMashy/19549": 1798026628.4185112,
+   "Deals3alMashy/19550": 1798026628.4185112,
+   "AmazonEgyptOffers/24316": 1798026628.4185112
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16836,30 +16847,30 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 3800,
+    "lead_read.Mego_Reviews": 3820,
     "lead_new.Mego_Reviews": 52,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3149,
-    "lead_new.Deals3alMashy": 41,
+    "lead_read.Deals3alMashy": 3169,
+    "lead_new.Deals3alMashy": 43,
     "direct_split": 28,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3182,
+    "lead_read.EgyDiscounts": 3201,
     "lead_new.EgyDiscounts": 27,
-    "lead_read.AmazonEgyptOffers": 3360,
-    "lead_new.AmazonEgyptOffers": 88,
-    "direct_image_source": 66,
-    "lead_published.AmazonEgyptOffers": 15,
-    "direct_single": 68,
-    "fb_skipped_cap": 71,
+    "lead_read.AmazonEgyptOffers": 3380,
+    "lead_new.AmazonEgyptOffers": 94,
+    "direct_image_source": 68,
+    "lead_published.AmazonEgyptOffers": 16,
+    "direct_single": 69,
+    "fb_skipped_cap": 73,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 34,
-    "direct_grouped": 6,
+    "direct_grouped": 7,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 73,
-    "lead_published.Deals3alMashy": 16,
+    "direct_deferred_run_cap": 78,
+    "lead_published.Deals3alMashy": 17,
     "lead_published.EgyDiscounts": 9,
-    "skip_on_channel": 23,
+    "skip_on_channel": 24,
     "direct_image_source_split": 2,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 4,
@@ -16868,22 +16879,24 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T13:46:40+02:00",
+   "at": "2026-12-23T13:51:07+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
+    "lead_new.Deals3alMashy": 2,
     "skip_on_channel": 1,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4,
-    "direct_deferred_run_cap": 4
+    "lead_new.AmazonEgyptOffers": 6,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "direct_deferred_run_cap": 5
    }
   },
   "block_log": [
@@ -20487,6 +20500,18 @@
    "Deals3alMashy/19548": {
     "h": "5c27cede0bf20f87",
     "t": 1798026329.1500514
+   },
+   "Deals3alMashy/19549": {
+    "h": "afe439075a75979b",
+    "t": 1798026628.4185112
+   },
+   "Deals3alMashy/19550": {
+    "h": "58d9e7fb6c5c3a44",
+    "t": 1798026628.4185112
+   },
+   "AmazonEgyptOffers/24316": {
+    "h": "ecfbd9a31752afe6",
+    "t": 1798026628.4185112
    }
   },
   "done": {
@@ -21393,6 +21418,33 @@
       "price": 125.0
      }
     }
+   },
+   "Deals3alMashy/19549": {
+    "t": 1798026628.4185112,
+    "deals": {
+     "B0BB2Q9DQR": {
+      "seg": "647fcd4f37c33f3f",
+      "price": 4299.0
+     }
+    }
+   },
+   "Deals3alMashy/19550": {
+    "t": 1798026628.4185112,
+    "deals": {
+     "grp:0cf7bbe367f48bb5": {
+      "seg": "54617fd71850d413",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24316": {
+    "t": 1798026628.4185112,
+    "deals": {
+     "B0CSZ3LPGW": {
+      "seg": "c111d87525ffc0f5",
+      "price": 39.99
+     }
+    }
    }
   },
   "repairs": {
@@ -22148,6 +22200,28 @@
     "price": 125.0,
     "list_price": 250.0,
     "disc": 50
+   },
+   "3587": {
+    "fp": null,
+    "hash": "45da23628b425b1e",
+    "t": 1798026628.4185112,
+    "asin": "grp:0cf7bbe367f48bb5",
+    "img": "source",
+    "link": "https://www.amazon.eg/promotion/psp/A2EMES7OKKPI28?tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "3588": {
+    "fp": "مربي تين من البوادي، 650 جرام|39.99",
+    "hash": "bdc56e73826bf87d",
+    "t": 1798026628.4185112,
+    "asin": "B0CSZ3LPGW",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CSZ3LPGW?tag=offershunte0f-21",
+    "price": 39.99,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -23241,6 +23315,19 @@
    "price": 125.0,
    "t": 1798026329.1500514,
    "asin": "B0HK1CZ716"
+  },
+  "B0CSZ3LPGW": {
+   "tokens": [
+    "مربي",
+    "تين",
+    "من",
+    "البوادي",
+    "650",
+    "جرام"
+   ],
+   "price": 39.99,
+   "t": 1798026628.4185112,
+   "asin": "B0CSZ3LPGW"
   }
  },
  "price_history": {
