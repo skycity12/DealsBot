@@ -12207,6 +12207,10 @@
   "B0FLBH92NP": {
    "price": 300.0,
    "t": 1798062340.066487
+  },
+  "B0FS842PX3": {
+   "price": 260.0,
+   "t": 1798063541.3909252
   }
  },
  "fps": {
@@ -14758,7 +14762,8 @@
   "فريش غساله صحون 60 سم، 13 اعداد، تحكم|16299.00": 1798059631.3608503,
   "خصومات ممتازه ب نصف|160.00": 1798060550.5362089,
   "بنطلون جينز قصير للكاحل للرجال بقصه ضيقه من|536.53": 1798061129.4768054,
-  "جل اكسجين باور من فيلفيتا، 3 لتر، عبوه|300.00": 1798062333.2616067
+  "جل اكسجين باور من فيلفيتا، 3 لتر، عبوه|300.00": 1798062333.2616067,
+  "غني بمركب كيرا بانثينول 400 مل|260.00": 1798063531.6580281
  },
  "leads": {
   "posts": {
@@ -15408,7 +15413,8 @@
    "EgyDiscounts/14443": 1798060550.5362089,
    "AmazonEgyptOffers/24366": 1798061129.4768054,
    "Deals3alMashy/19612": 1798062333.2616067,
-   "Mego_Reviews/34913": 1798062626.452738
+   "Mego_Reviews/34913": 1798062626.452738,
+   "EgyDiscounts/14444": 1798063531.6580281
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17395,25 +17401,37 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 20,
+    "lead_read.Mego_Reviews": 40,
     "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
+    "lead_read.Deals3alMashy": 40,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_read.EgyDiscounts": 38,
+    "lead_new.EgyDiscounts": 1,
+    "lead_read.AmazonEgyptOffers": 40,
+    "lead_new.AmazonEgyptOffers": 0,
+    "direct_split": 5,
+    "direct_skip_review": 4,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "last_run": {
-   "at": "2026-12-24T00:00:36+02:00",
+   "at": "2026-12-24T00:05:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 5,
+    "direct_skip_review": 4,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -21723,6 +21741,10 @@
    "Mego_Reviews/34913": {
     "h": "c883763f488a7a0e",
     "t": 1798062626.452738
+   },
+   "EgyDiscounts/14444": {
+    "h": "2ec853d8fed8991c",
+    "t": 1798063531.6580281
    }
   },
   "done": {
@@ -24304,6 +24326,31 @@
       "price": 429.0
      }
     }
+   },
+   "EgyDiscounts/14444": {
+    "t": 1798063531.6580281,
+    "deals": {
+     "B0G1NG7HX6": {
+      "seg": "a4b65e9919d4b9c3",
+      "price": 86.0
+     },
+     "B0FS842PX3": {
+      "seg": "03475322420f52c6",
+      "price": 260.0
+     },
+     "B0FNKFDXH2": {
+      "seg": "ad32ab9c494ec2eb",
+      "price": 160.0
+     },
+     "B0DD3DZ5MB": {
+      "seg": "987806aa38c2f70d",
+      "price": 80.0
+     },
+     "B0DG64ZH48": {
+      "seg": "1bc8421265f6daed",
+      "price": 184.0
+     }
+    }
    }
   },
   "repairs": {
@@ -26454,6 +26501,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FLBH92NP?th=1&tag=offershunte0f-21",
     "price": 300.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3714": {
+    "fp": "غني بمركب كيرا بانثينول 400 مل|260.00",
+    "hash": "d8196ffcdb3659ec",
+    "t": 1798063531.6580281,
+    "asin": "B0FS842PX3",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FS842PX3?tag=offershunte0f-21",
+    "price": 260.0,
     "list_price": null,
     "disc": 0
    }
@@ -29565,6 +29623,19 @@
    "price": 300.0,
    "t": 1798062333.2616067,
    "asin": "B0FLBH92NP"
+  },
+  "B0FS842PX3": {
+   "tokens": [
+    "غني",
+    "بمركب",
+    "كيرا",
+    "بانثينول",
+    "400",
+    "مل"
+   ],
+   "price": 260.0,
+   "t": 1798063531.6580281,
+   "asin": "B0FS842PX3"
   }
  },
  "price_history": {
