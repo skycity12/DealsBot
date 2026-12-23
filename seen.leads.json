@@ -12147,6 +12147,14 @@
   "B0CVN4B41K": {
    "price": 298.0,
    "t": 1798053356.175776
+  },
+  "B0GYZ2GNCJ": {
+   "price": 499.0,
+   "t": 1798054558.688446
+  },
+  "B0DDL9XHF3": {
+   "price": 54.0,
+   "t": 1798054572.4354439
   }
  },
  "fps": {
@@ -14673,14 +14681,12 @@
   "كريم اساس سيروم راديانت 355 جرام كراميل فاتح|163.00": 1798052746.7248642,
   "شطه قرون وفري 75 جم|45.00": 1798052746.7248642,
   "بنطلون باراشوت برباط للنساء من كوتون، مقاس 36|298.00": 1798053344.9705198,
-  "مكنسه بلاك اند ديكر لاسلكيه موديل pv1420l b5|3299.00": 1798053344.9705198
+  "مكنسه بلاك اند ديكر لاسلكيه موديل pv1420l b5|3299.00": 1798053344.9705198,
+  "كوتشي الشمواه من lcw|499.00": 1798054548.382053,
+  "علبه كيت كات مكونه من اصبعين17 7 جرام|54.00": 1798054548.382053
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24183": 1797795332.0465095,
-   "AmazonEgyptOffers/24184": 1797795332.0465095,
-   "AmazonEgyptOffers/24185": 1797795332.0465095,
-   "AmazonEgyptOffers/24186": 1797795332.0465095,
    "AmazonEgyptOffers/24187": 1797796176.5307307,
    "Mego_Reviews/34714": 1797798344.2368937,
    "EgyDiscounts/14359": 1797798638.159768,
@@ -15318,7 +15324,8 @@
    "Deals3alMashy/19596": 1798053344.9705198,
    "Deals3alMashy/19597": 1798053344.9705198,
    "EgyDiscounts/14438": 1798053344.9705198,
-   "Deals3alMashy/19598": 1798054255.2487752
+   "Deals3alMashy/19598": 1798054255.2487752,
+   "Mego_Reviews/34909": 1798054548.382053
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17294,31 +17301,31 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5680,
-    "lead_new.Mego_Reviews": 94,
+    "lead_read.Mego_Reviews": 5700,
+    "lead_new.Mego_Reviews": 96,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 5029,
-    "lead_new.Deals3alMashy": 116,
-    "direct_split": 74,
+    "lead_read.Deals3alMashy": 5049,
+    "lead_new.Deals3alMashy": 117,
+    "direct_split": 77,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 5060,
+    "lead_read.EgyDiscounts": 5080,
     "lead_new.EgyDiscounts": 58,
-    "lead_read.AmazonEgyptOffers": 5320,
+    "lead_read.AmazonEgyptOffers": 5340,
     "lead_new.AmazonEgyptOffers": 213,
-    "direct_image_source": 155,
+    "direct_image_source": 156,
     "lead_published.AmazonEgyptOffers": 37,
-    "direct_single": 156,
-    "fb_skipped_cap": 170,
+    "direct_single": 158,
+    "fb_skipped_cap": 172,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 63,
+    "lead_published.Mego_Reviews": 65,
     "direct_grouped": 20,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 197,
+    "direct_deferred_run_cap": 199,
     "lead_published.Deals3alMashy": 54,
     "lead_published.EgyDiscounts": 22,
     "skip_on_channel": 85,
-    "direct_image_source_split": 17,
+    "direct_image_source_split": 18,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 7,
     "direct_skip_fingerprint": 5,
@@ -17327,13 +17334,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T21:31:05+02:00",
+   "at": "2026-12-23T21:36:24+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_split": 3,
+    "direct_image_source_split": 1,
+    "direct_deferred_run_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -21517,6 +21530,10 @@
    "Deals3alMashy/19598": {
     "h": "51c97f4958fc439c",
     "t": 1798054255.2487752
+   },
+   "Mego_Reviews/34909": {
+    "h": "f9644943560db7e2",
+    "t": 1798054548.382053
    }
   },
   "done": {
@@ -23770,6 +23787,24 @@
       "price": 99.0
      }
     }
+   },
+   "Mego_Reviews/34909": {
+    "t": 1798054548.382053,
+    "deals": {
+     "B0GYZ2GNCJ": {
+      "seg": "695dbc290a97cb85",
+      "price": 499.0
+     }
+    }
+   },
+   "Mego_Reviews/34910": {
+    "t": 1798054548.382053,
+    "deals": {
+     "B0DDL9XHF3": {
+      "seg": "56057c20cdee141f",
+      "price": 54.0
+     }
+    }
    }
   },
   "repairs": {
@@ -25647,6 +25682,28 @@
     "price": 3299.0,
     "list_price": 8800.0,
     "disc": 62
+   },
+   "3689": {
+    "fp": "كوتشي الشمواه من lcw|499.00",
+    "hash": "f9959804d6f244eb",
+    "t": 1798054548.382053,
+    "asin": "B0GYZ2GNCJ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GYZ2GNCJ?th=1&psc=1&tag=offershunte0f-21",
+    "price": 499.0,
+    "list_price": 1099.0,
+    "disc": 54
+   },
+   "3690": {
+    "fp": "علبه كيت كات مكونه من اصبعين17 7 جرام|54.00",
+    "hash": "0099411535755f2f",
+    "t": 1798054548.382053,
+    "asin": "B0DDL9XHF3",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0DDL9XHF3?th=1&tag=offershunte0f-21",
+    "price": 54.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -28278,6 +28335,32 @@
    "price": 3299.0,
    "t": 1798053344.9705198,
    "asin": "B07FSSKG48"
+  },
+  "B0GYZ2GNCJ": {
+   "tokens": [
+    "كوتشي",
+    "الشمواه",
+    "من",
+    "lcw"
+   ],
+   "price": 499.0,
+   "t": 1798054548.382053,
+   "asin": "B0GYZ2GNCJ"
+  },
+  "B0DDL9XHF3": {
+   "tokens": [
+    "علبه",
+    "كيت",
+    "كات",
+    "مكونه",
+    "من",
+    "اصبعين17",
+    "جرام",
+    "قطع"
+   ],
+   "price": 54.0,
+   "t": 1798054548.382053,
+   "asin": "B0DDL9XHF3"
   }
  },
  "price_history": {
