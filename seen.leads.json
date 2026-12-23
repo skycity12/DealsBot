@@ -14553,7 +14553,8 @@
    "Mego_Reviews/34831": 1797984329.4401684,
    "Mego_Reviews/34832": 1797994541.8392043,
    "Mego_Reviews/34833": 1797994841.7591126,
-   "Mego_Reviews/34834": 1797995131.227328
+   "Mego_Reviews/34834": 1797995131.227328,
+   "Mego_Reviews/34835": 1798006244.6292245
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16529,16 +16530,16 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 1980,
-    "lead_new.Mego_Reviews": 6,
-    "direct_skip_quality": 27,
-    "lead_read.Deals3alMashy": 1683,
+    "lead_read.Mego_Reviews": 2000,
+    "lead_new.Mego_Reviews": 7,
+    "direct_skip_quality": 31,
+    "lead_read.Deals3alMashy": 1700,
     "lead_new.Deals3alMashy": 10,
-    "direct_split": 3,
+    "direct_split": 7,
     "direct_skip_no_title": 2,
-    "lead_read.EgyDiscounts": 1871,
+    "lead_read.EgyDiscounts": 1890,
     "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 1980,
+    "lead_read.AmazonEgyptOffers": 2000,
     "lead_new.AmazonEgyptOffers": 13,
     "direct_image_source": 1,
     "lead_published.AmazonEgyptOffers": 1,
@@ -16549,10 +16550,12 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T08:05:35+02:00",
+   "at": "2026-12-23T08:10:50+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_split": 4,
+    "direct_skip_quality": 4,
     "lead_read.Deals3alMashy": 17,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -19874,6 +19877,10 @@
    "Mego_Reviews/34834": {
     "h": "5721209c52992c86",
     "t": 1797995131.227328
+   },
+   "Mego_Reviews/34835": {
+    "h": "907360a5708c2259",
+    "t": 1798006244.6292245
    }
   },
   "done": {
@@ -20197,6 +20204,27 @@
      "B0C81LTWJY": {
       "seg": "cab31a398b58594b",
       "price": 899.0
+     }
+    }
+   },
+   "Mego_Reviews/34835": {
+    "t": 1798006244.6292245,
+    "deals": {
+     "B09471ZRC5": {
+      "seg": "5ea73992f2d17d72",
+      "price": 76.0
+     },
+     "B0DHTTY77V": {
+      "seg": "85f43c9a84b09d8a",
+      "price": 360.0
+     },
+     "B0DHTTV9PZ": {
+      "seg": "18fd9de0bf22bb96",
+      "price": 454.0
+     },
+     "B0FQ43K614": {
+      "seg": "7b21a8ab0e093ba6",
+      "price": 185.0
      }
     }
    }
@@ -43900,6 +43928,61 @@
     [
      1797980142.224652,
      3499.0
+    ]
+   ]
+  },
+  "B09471ZRC5": {
+   "tokens": [
+    "توب",
+    "كات",
+    "من",
+    "هيرو",
+    "بيسيك"
+   ],
+   "obs": [
+    [
+     1798006244.6292245,
+     76.0
+    ]
+   ]
+  },
+  "B0DHTTY77V": {
+   "tokens": [
+    "معطف",
+    "ديفاكتو"
+   ],
+   "obs": [
+    [
+     1798006244.6292245,
+     360.0
+    ]
+   ]
+  },
+  "B0DHTTV9PZ": {
+   "tokens": [
+    "بدله",
+    "رياضيه",
+    "ديفاكتو"
+   ],
+   "obs": [
+    [
+     1798006244.6292245,
+     454.0
+    ]
+   ]
+  },
+  "B0FQ43K614": {
+   "tokens": [
+    "طقم",
+    "دفايه",
+    "اولادي",
+    "من",
+    "بابليون"
+   ],
+   "obs": [
+    [
+     1798006244.6292245,
+     185.0
     ]
    ]
   }
