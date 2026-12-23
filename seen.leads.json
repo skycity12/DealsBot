@@ -4985,8 +4985,8 @@
    "t": 1796499964.5472958
   },
   "B07CF4CKSH": {
-   "price": 23.5,
-   "t": 1796499987.7738187
+   "price": 21.0,
+   "t": 1798027543.799486
   },
   "B0DBLYMRMP": {
    "price": 47.0,
@@ -11835,6 +11835,10 @@
   "B08WJN1RZL": {
    "price": 229.19,
    "t": 1798027262.5360997
+  },
+  "B07P67QBWZ": {
+   "price": 199.95,
+   "t": 1798027561.6950066
   }
  },
  "fps": {
@@ -14278,11 +14282,12 @@
   "فوط صحيه دريم سوفت نيس طويله 40 فوطه|108.00": 1798026930.3748603,
   "قهوه تركيه خفيفه التحميص من ابو عوف،عبوه 100|89.99": 1798026930.3748603,
   "دقيق الضحي كامل الحبه 1 كيلو|35.00": 1798027236.2223256,
-  "ابو عوف بن فلتر امريكي 200 جم|229.19": 1798027236.2223256
+  "ابو عوف بن فلتر امريكي 200 جم|229.19": 1798027236.2223256,
+  "2 مكرونه سباجيتي من الضحي 400 جرام|21.00": 1798027531.767725,
+  "فوط يوميه معطره طويله من فريش دايز، 72|199.95": 1798027531.767725
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14346": 1797768336.30552,
    "Mego_Reviews/34690": 1797768640.506027,
    "AmazonEgyptOffers/24150": 1797768640.506027,
    "Mego_Reviews/34691": 1797768953.513731,
@@ -14895,9 +14900,10 @@
    "AmazonEgyptOffers/24321": 1798026930.3748603,
    "AmazonEgyptOffers/24322": 1798026930.3748603,
    "AmazonEgyptOffers/24323": 1798026930.3748603,
-   "EgyDiscounts/14420": 1798027236.2223256,
+   "EgyDiscounts/14420": 1798027531.767725,
    "AmazonEgyptOffers/24324": 1798027236.2223256,
-   "AmazonEgyptOffers/24325": 1798027236.2223256
+   "AmazonEgyptOffers/24325": 1798027236.2223256,
+   "AmazonEgyptOffers/24326": 1798027531.767725
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16873,56 +16879,60 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 3860,
+    "lead_read.Mego_Reviews": 3880,
     "lead_new.Mego_Reviews": 52,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3209,
+    "lead_read.Deals3alMashy": 3229,
     "lead_new.Deals3alMashy": 43,
-    "direct_split": 28,
+    "direct_split": 31,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3240,
-    "lead_new.EgyDiscounts": 28,
-    "lead_read.AmazonEgyptOffers": 3420,
-    "lead_new.AmazonEgyptOffers": 108,
-    "direct_image_source": 72,
-    "lead_published.AmazonEgyptOffers": 19,
-    "direct_single": 73,
-    "fb_skipped_cap": 77,
+    "lead_read.EgyDiscounts": 3260,
+    "lead_new.EgyDiscounts": 29,
+    "lead_read.AmazonEgyptOffers": 3460,
+    "lead_new.AmazonEgyptOffers": 112,
+    "direct_image_source": 73,
+    "lead_published.AmazonEgyptOffers": 20,
+    "direct_single": 75,
+    "fb_skipped_cap": 79,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 34,
     "direct_grouped": 7,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 83,
+    "direct_deferred_run_cap": 86,
     "lead_published.Deals3alMashy": 17,
-    "lead_published.EgyDiscounts": 10,
-    "skip_on_channel": 29,
-    "direct_image_source_split": 2,
+    "lead_published.EgyDiscounts": 11,
+    "skip_on_channel": 30,
+    "direct_image_source_split": 3,
     "direct_skip_duplicate_caption": 2,
-    "direct_edited_reprocess": 4,
+    "direct_edited_reprocess": 5,
     "direct_skip_fingerprint": 4,
     "direct_skip_review": 1,
-    "direct_skip_duplicate_product": 1
+    "direct_skip_duplicate_product": 2
    }
   },
   "last_run": {
-   "at": "2026-12-23T14:01:20+02:00",
+   "at": "2026-12-23T14:06:15+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
+    "direct_edited_reprocess": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 1,
-    "direct_image_source": 2,
+    "direct_split": 3,
+    "skip_on_channel": 1,
+    "direct_image_source_split": 1,
     "lead_published.EgyDiscounts": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4,
     "direct_skip_duplicate_product": 1,
+    "lead_read.AmazonEgyptOffers": 40,
+    "lead_new.AmazonEgyptOffers": 4,
+    "direct_image_source": 1,
     "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 2
+    "direct_deferred_run_cap": 3
    }
   },
   "block_log": [
@@ -20568,8 +20578,8 @@
     "t": 1798026930.3748603
    },
    "EgyDiscounts/14420": {
-    "h": "1d1e3065c40ba220",
-    "t": 1798027236.2223256
+    "h": "81382aa2303c80fb",
+    "t": 1798027531.767725
    },
    "AmazonEgyptOffers/24324": {
     "h": "3b1b44c281c93307",
@@ -20578,6 +20588,10 @@
    "AmazonEgyptOffers/24325": {
     "h": "e78f032f07a6b1d3",
     "t": 1798027236.2223256
+   },
+   "AmazonEgyptOffers/24326": {
+    "h": "2b1b79359925caa1",
+    "t": 1798027531.767725
    }
   },
   "done": {
@@ -21576,11 +21590,19 @@
     }
    },
    "EgyDiscounts/14420": {
-    "t": 1798027236.2223256,
+    "t": 1798027531.767725,
     "deals": {
      "B0HP2581QK": {
-      "seg": "00ff7c5d7fa23b8b",
+      "seg": "326542bc779fe159",
       "price": 35.0
+     },
+     "B07CF4CKSH": {
+      "seg": "9de012671f3d700a",
+      "price": 21.0
+     },
+     "B07BYDJ3L6": {
+      "seg": "8e58a4f92129473b",
+      "price": 21.0
      }
     }
    },
@@ -21599,6 +21621,15 @@
      "B08WJN1RZL": {
       "seg": "5449b9a79217f377",
       "price": 229.19
+     }
+    }
+   },
+   "AmazonEgyptOffers/24326": {
+    "t": 1798027531.767725,
+    "deals": {
+     "B07P67QBWZ": {
+      "seg": "2542d94259668f41",
+      "price": 199.95
      }
     }
    }
@@ -22420,6 +22451,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08WJN1RZL?tag=offershunte0f-21",
     "price": 229.19,
+    "list_price": null,
+    "disc": 0
+   },
+   "3593": {
+    "fp": "2 مكرونه سباجيتي من الضحي 400 جرام|21.00",
+    "hash": "63492fcc221b09e7",
+    "t": 1798027531.767725,
+    "asin": "B07CF4CKSH",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B07CF4CKSH?th=1&tag=offershunte0f-21",
+    "price": 21.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3594": {
+    "fp": "فوط يوميه معطره طويله من فريش دايز، 72|199.95",
+    "hash": "6ca02140d50ee6fd",
+    "t": 1798027531.767725,
+    "asin": "B07P67QBWZ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07P67QBWZ?tag=offershunte0f-21",
+    "price": 199.95,
     "list_price": null,
     "disc": 0
    }
@@ -23587,6 +23640,35 @@
    "price": 229.19,
    "t": 1798027236.2223256,
    "asin": "B08WJN1RZL"
+  },
+  "B07CF4CKSH": {
+   "tokens": [
+    "مكرونه",
+    "سباجيتي",
+    "من",
+    "الضحي",
+    "400",
+    "جرام"
+   ],
+   "price": 21.0,
+   "t": 1798027531.767725,
+   "asin": "B07CF4CKSH"
+  },
+  "B07P67QBWZ": {
+   "tokens": [
+    "فوط",
+    "يوميه",
+    "معطره",
+    "طويله",
+    "من",
+    "فريش",
+    "دايز",
+    "72",
+    "فوطه"
+   ],
+   "price": 199.95,
+   "t": 1798027531.767725,
+   "asin": "B07P67QBWZ"
   }
  },
  "price_history": {
