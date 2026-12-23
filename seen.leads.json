@@ -12115,6 +12115,14 @@
   "grp:bf6cebcc03e4c3d2": {
    "price": 1.0,
    "t": 1798051241.7956288
+  },
+  "B00BHHMGTI": {
+   "price": 754.0,
+   "t": 1798051545.003491
+  },
+  "B083B5P2X7": {
+   "price": 853.0,
+   "t": 1798051558.2627707
   }
  },
  "fps": {
@@ -14632,7 +14640,9 @@
   "شفاط مطبخ بيلت ان موديل hd9pebma1leg 3 سرعات،|10304.00": 1798050030.247898,
   "شفاط مطبخ مقاس 90 سم موديل hd9psxma1leg مصنوع|10304.00": 1798050030.247898,
   "فرن بلت ان فريش استانلس ستيل 90 سم|19171.00": 1798050330.8657024,
-  "ديب فريزر فريش 130 لتر 5 ادراج ورفين|18449.00": 1798050928.332805
+  "ديب فريزر فريش 130 لتر 5 ادراج ورفين|18449.00": 1798050928.332805,
+  "1 طقم تيل فرامل امامي من بوش موديل|754.00": 1798051533.2116609,
+  "ل subaru impreza subaru forester subaru legacy subaru|853.00": 1798051533.2116609
  },
  "leads": {
   "posts": {
@@ -15263,7 +15273,8 @@
    "EgyDiscounts/14433": 1798050632.9354706,
    "Mego_Reviews/34904": 1798050928.332805,
    "EgyDiscounts/14434": 1798050928.332805,
-   "Mego_Reviews/34905": 1798051236.789657
+   "Mego_Reviews/34905": 1798051236.789657,
+   "EgyDiscounts/14435": 1798051533.2116609
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17239,21 +17250,21 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5480,
+    "lead_read.Mego_Reviews": 5500,
     "lead_new.Mego_Reviews": 91,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 4829,
+    "lead_read.Deals3alMashy": 4849,
     "lead_new.Deals3alMashy": 108,
-    "direct_split": 72,
+    "direct_split": 74,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4860,
-    "lead_new.EgyDiscounts": 54,
-    "lead_read.AmazonEgyptOffers": 5120,
+    "lead_read.EgyDiscounts": 4880,
+    "lead_new.EgyDiscounts": 55,
+    "lead_read.AmazonEgyptOffers": 5140,
     "lead_new.AmazonEgyptOffers": 213,
     "direct_image_source": 148,
     "lead_published.AmazonEgyptOffers": 37,
-    "direct_single": 147,
-    "fb_skipped_cap": 161,
+    "direct_single": 149,
+    "fb_skipped_cap": 163,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 61,
@@ -17261,9 +17272,9 @@
     "direct_image_none": 7,
     "direct_deferred_run_cap": 196,
     "lead_published.Deals3alMashy": 50,
-    "lead_published.EgyDiscounts": 19,
+    "lead_published.EgyDiscounts": 21,
     "skip_on_channel": 79,
-    "direct_image_source_split": 15,
+    "direct_image_source_split": 17,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 7,
     "direct_skip_fingerprint": 5,
@@ -17272,18 +17283,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T20:40:53+02:00",
+   "at": "2026-12-23T20:46:08+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_grouped": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
+    "direct_image_source_split": 2,
+    "lead_published.EgyDiscounts": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -21409,6 +21421,10 @@
    "Mego_Reviews/34905": {
     "h": "a16a46b9e4828c07",
     "t": 1798051236.789657
+   },
+   "EgyDiscounts/14435": {
+    "h": "c1e394212fbcd763",
+    "t": 1798051533.2116609
    }
   },
   "done": {
@@ -23532,6 +23548,19 @@
       "price": null
      }
     }
+   },
+   "EgyDiscounts/14435": {
+    "t": 1798051533.2116609,
+    "deals": {
+     "B00BHHMGTI": {
+      "seg": "541386dc39293022",
+      "price": 754.0
+     },
+     "B083B5P2X7": {
+      "seg": "76f3e8f5fec58baa",
+      "price": 853.0
+     }
+    }
    }
   },
   "repairs": {
@@ -25310,6 +25339,28 @@
     "price": null,
     "list_price": null,
     "disc": 0
+   },
+   "3680": {
+    "fp": "1 طقم تيل فرامل امامي من بوش موديل|754.00",
+    "hash": "7e990c893dc03019",
+    "t": 1798051533.2116609,
+    "asin": "B00BHHMGTI",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B00BHHMGTI?tag=offershunte0f-21",
+    "price": 754.0,
+    "list_price": 1380.0,
+    "disc": 45
+   },
+   "3681": {
+    "fp": "ل subaru impreza subaru forester subaru legacy subaru|853.00",
+    "hash": "1fb4edf804a3741c",
+    "t": 1798051533.2116609,
+    "asin": "B083B5P2X7",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B083B5P2X7?tag=offershunte0f-21",
+    "price": 853.0,
+    "list_price": 1670.0,
+    "disc": 48
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -27804,6 +27855,38 @@
    "price": 18449.0,
    "t": 1798050928.332805,
    "asin": "B0DJPNPFWY"
+  },
+  "B00BHHMGTI": {
+   "tokens": [
+    "طقم",
+    "تيل",
+    "فرامل",
+    "امامي",
+    "من",
+    "بوش",
+    "موديل",
+    "0986494315"
+   ],
+   "price": 754.0,
+   "t": 1798051533.2116609,
+   "asin": "B00BHHMGTI"
+  },
+  "B083B5P2X7": {
+   "tokens": [
+    "subaru",
+    "impreza",
+    "subaru",
+    "forester",
+    "subaru",
+    "legacy",
+    "subaru",
+    "outback",
+    "subaru",
+    "xv"
+   ],
+   "price": 853.0,
+   "t": 1798051533.2116609,
+   "asin": "B083B5P2X7"
   }
  },
  "price_history": {
