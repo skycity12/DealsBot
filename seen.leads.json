@@ -11931,6 +11931,10 @@
   "B0F9X58Y9Z": {
    "price": 300.0,
    "t": 1798035349.5525506
+  },
+  "B07XBZWM45": {
+   "price": 535.0,
+   "t": 1798035643.1606019
   }
  },
  "fps": {
@@ -14404,7 +14408,8 @@
   "3 كيلوا مسحوق فنش كلاسيك لغساله الاطباق 2|779.00": 1798035028.7861435,
   "حليب بودره جولد المرحله الثالثه من اس 26،|566.00": 1798035028.7861435,
   "قميص كاجوال c8315ax منسوج ومزود باكمام قصيره ورقبه|394.00": 1798035334.3012164,
-  "عبوات شفرات حلاقه حورس من 5 شفرات مع|300.00": 1798035334.3012164
+  "عبوات شفرات حلاقه حورس من 5 شفرات مع|300.00": 1798035334.3012164,
+  "ديفاكتو بنطلون تشينو كاجوال بقصه ضيقه للرجال b2089ax|535.00": 1798035634.939532
  },
  "leads": {
   "posts": {
@@ -15014,7 +15019,10 @@
    "Mego_Reviews/34879": 1798035028.7861435,
    "Mego_Reviews/34880": 1798035028.7861435,
    "Deals3alMashy/19564": 1798035334.3012164,
-   "Deals3alMashy/19565": 1798035334.3012164
+   "Deals3alMashy/19565": 1798035334.3012164,
+   "Deals3alMashy/19566": 1798035634.939532,
+   "Deals3alMashy/19567": 1798035634.939532,
+   "AmazonEgyptOffers/24333": 1798035634.939532
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16990,51 +16998,52 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4400,
+    "lead_read.Mego_Reviews": 4420,
     "lead_new.Mego_Reviews": 63,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3749,
-    "lead_new.Deals3alMashy": 70,
-    "direct_split": 51,
+    "lead_read.Deals3alMashy": 3769,
+    "lead_new.Deals3alMashy": 72,
+    "direct_split": 54,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3780,
+    "lead_read.EgyDiscounts": 3800,
     "lead_new.EgyDiscounts": 36,
-    "lead_read.AmazonEgyptOffers": 4040,
-    "lead_new.AmazonEgyptOffers": 125,
-    "direct_image_source": 100,
+    "lead_read.AmazonEgyptOffers": 4060,
+    "lead_new.AmazonEgyptOffers": 126,
+    "direct_image_source": 101,
     "lead_published.AmazonEgyptOffers": 25,
-    "direct_single": 103,
-    "fb_skipped_cap": 108,
+    "direct_single": 104,
+    "fb_skipped_cap": 109,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 44,
     "direct_grouped": 9,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 110,
-    "lead_published.Deals3alMashy": 28,
+    "lead_published.Deals3alMashy": 29,
     "lead_published.EgyDiscounts": 15,
-    "skip_on_channel": 40,
+    "skip_on_channel": 43,
     "direct_image_source_split": 7,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 6,
-    "direct_skip_fingerprint": 4,
+    "direct_skip_fingerprint": 5,
     "direct_skip_review": 1,
     "direct_skip_duplicate_product": 3
    }
   },
   "last_run": {
-   "at": "2026-12-23T16:16:04+02:00",
+   "at": "2026-12-23T16:20:55+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 4,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 2,
     "direct_split": 3,
-    "direct_deferred_run_cap": 3,
+    "skip_on_channel": 3,
+    "direct_skip_fingerprint": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -20826,6 +20835,18 @@
    "Deals3alMashy/19565": {
     "h": "ff2a24f15b331748",
     "t": 1798035334.3012164
+   },
+   "Deals3alMashy/19566": {
+    "h": "cfdb6fe1cb884044",
+    "t": 1798035634.939532
+   },
+   "Deals3alMashy/19567": {
+    "h": "a41cfbc1b638a607",
+    "t": 1798035634.939532
+   },
+   "AmazonEgyptOffers/24333": {
+    "h": "76d11e004c005387",
+    "t": 1798035634.939532
    }
   },
   "done": {
@@ -22170,6 +22191,41 @@
       "price": 300.0
      }
     }
+   },
+   "Deals3alMashy/19566": {
+    "t": 1798035634.939532,
+    "deals": {
+     "B0BTMJ6S8J": {
+      "seg": "f9b6f002776a2540",
+      "price": 129.0
+     },
+     "B0CSZ1SKPV": {
+      "seg": "2670ead863d5d391",
+      "price": 129.0
+     },
+     "B0F3XMB9XF": {
+      "seg": "f99b5ab53759a079",
+      "price": 129.0
+     }
+    }
+   },
+   "Deals3alMashy/19567": {
+    "t": 1798035634.939532,
+    "deals": {
+     "B07XBZWM45": {
+      "seg": "da6ea146cc6b3080",
+      "price": 535.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24333": {
+    "t": 1798035634.939532,
+    "deals": {
+     "B07MJM1LVJ": {
+      "seg": "b932cc6a78ab6d7c",
+      "price": 98.4
+     }
+    }
    }
   },
   "repairs": {
@@ -23343,6 +23399,17 @@
     "price": 300.0,
     "list_price": 500.0,
     "disc": 40
+   },
+   "3625": {
+    "fp": "ديفاكتو بنطلون تشينو كاجوال بقصه ضيقه للرجال b2089ax|535.00",
+    "hash": "8d6638bfbcae0160",
+    "t": 1798035634.939532,
+    "asin": "B07XBZWM45",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07XBZWM45?tag=offershunte0f-21",
+    "price": 535.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -25023,6 +25090,25 @@
    "price": 300.0,
    "t": 1798035334.3012164,
    "asin": "B0F9X58Y9Z"
+  },
+  "B07XBZWM45": {
+   "tokens": [
+    "ديفاكتو",
+    "بنطلون",
+    "تشينو",
+    "كاجوال",
+    "بقصه",
+    "ضيقه",
+    "للرجال",
+    "b2089ax",
+    "لون",
+    "ستون",
+    "36",
+    "32"
+   ],
+   "price": 535.0,
+   "t": 1798035634.939532,
+   "asin": "B07XBZWM45"
   }
  },
  "price_history": {
