@@ -11759,6 +11759,14 @@
   "B09JCLZB7J": {
    "price": 2149.0,
    "t": 1798022745.3927226
+  },
+  "B0CZS3K762": {
+   "price": 890.0,
+   "t": 1798023337.7917302
+  },
+  "B0F1Q6NWZT": {
+   "price": 2857.45,
+   "t": 1798023355.872852
   }
  },
  "fps": {
@@ -14184,13 +14192,12 @@
   "ضمان سنتين 360 درجه رويه ليليه 12 متر|1399.00": 1798022427.738996,
   "ايرفراير بقدره 1400 واط بسعه 8 لتر من|2649.00": 1798022725.1316328,
   "hfx10b03 lb|2149.00": 1798022725.1316328,
-  "ارز مصري من الضحي 1 كجم|35.00": 1798022725.1316328
+  "ارز مصري من الضحي 1 كجم|35.00": 1798022725.1316328,
+  "بنص سعرها|890.00": 1798023329.181818,
+  "دراجه m8 gb للاطفال بعمر 10 سنوات، مقاس|2857.45": 1798023329.181818
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19325": 1797764127.1766822,
-   "Deals3alMashy/19326": 1797764127.1766822,
-   "Deals3alMashy/19327": 1797764127.1766822,
    "Mego_Reviews/34685": 1797764430.9635117,
    "Mego_Reviews/34686": 1797764430.9635117,
    "EgyDiscounts/14343": 1797764430.9635117,
@@ -14784,7 +14791,12 @@
    "Mego_Reviews/34857": 1798022725.1316328,
    "Deals3alMashy/19543": 1798022725.1316328,
    "Deals3alMashy/19544": 1798022725.1316328,
-   "Deals3alMashy/19545": 1798022725.1316328
+   "Deals3alMashy/19545": 1798022725.1316328,
+   "Mego_Reviews/34858": 1798023329.181818,
+   "Mego_Reviews/34859": 1798023329.181818,
+   "AmazonEgyptOffers/24309": 1798023329.181818,
+   "AmazonEgyptOffers/24310": 1798023329.181818,
+   "AmazonEgyptOffers/24311": 1798023329.181818
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16760,48 +16772,56 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 3440,
-    "lead_new.Mego_Reviews": 39,
+    "lead_read.Mego_Reviews": 3480,
+    "lead_new.Mego_Reviews": 41,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 2939,
+    "lead_read.Deals3alMashy": 2958,
     "lead_new.Deals3alMashy": 37,
-    "direct_split": 26,
+    "direct_split": 28,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 2973,
+    "lead_read.EgyDiscounts": 2992,
     "lead_new.EgyDiscounts": 25,
-    "lead_read.AmazonEgyptOffers": 3140,
-    "lead_new.AmazonEgyptOffers": 63,
-    "direct_image_source": 50,
-    "lead_published.AmazonEgyptOffers": 13,
-    "direct_single": 55,
-    "fb_skipped_cap": 56,
+    "lead_read.AmazonEgyptOffers": 3160,
+    "lead_new.AmazonEgyptOffers": 66,
+    "direct_image_source": 52,
+    "lead_published.AmazonEgyptOffers": 14,
+    "direct_single": 57,
+    "fb_skipped_cap": 58,
     "direct_skip_no_product": 3,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 23,
+    "lead_published.Mego_Reviews": 24,
     "direct_grouped": 3,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 55,
     "lead_published.Deals3alMashy": 14,
     "lead_published.EgyDiscounts": 8,
-    "skip_on_channel": 14,
+    "skip_on_channel": 17,
     "direct_image_source_split": 2,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 3,
-    "direct_skip_fingerprint": 3,
+    "direct_skip_fingerprint": 4,
     "direct_skip_review": 1
    }
   },
   "last_run": {
-   "at": "2026-12-23T12:50:35+02:00",
+   "at": "2026-12-23T12:56:05+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 40,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "direct_split": 2,
+    "direct_skip_fingerprint": 1,
+    "skip_on_channel": 3,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 19,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 3,
+    "lead_published.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -20305,6 +20325,26 @@
    "Deals3alMashy/19545": {
     "h": "c9611ae025d3991f",
     "t": 1798022725.1316328
+   },
+   "Mego_Reviews/34858": {
+    "h": "8ca5e063cbdab669",
+    "t": 1798023329.181818
+   },
+   "Mego_Reviews/34859": {
+    "h": "dd2b9c4ea70ef717",
+    "t": 1798023329.181818
+   },
+   "AmazonEgyptOffers/24309": {
+    "h": "b286189bf2c0f060",
+    "t": 1798023329.181818
+   },
+   "AmazonEgyptOffers/24310": {
+    "h": "681fa9c703a892b3",
+    "t": 1798023329.181818
+   },
+   "AmazonEgyptOffers/24311": {
+    "h": "501d7562248dfac9",
+    "t": 1798023329.181818
    }
   },
   "done": {
@@ -20991,6 +21031,55 @@
       "price": 150.0
      }
     }
+   },
+   "Mego_Reviews/34858": {
+    "t": 1798023329.181818,
+    "deals": {
+     "B0F1Q6NWZT": {
+      "seg": "4c9de61e8105d7b5",
+      "price": 3228.0
+     },
+     "B0H1HQVJ3Q": {
+      "seg": "32b874cde0fd0bd0",
+      "price": 3228.0
+     }
+    }
+   },
+   "Mego_Reviews/34859": {
+    "t": 1798023329.181818,
+    "deals": {
+     "B0CZS3K762": {
+      "seg": "3a18bcc0a50ac9c0",
+      "price": 890.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24309": {
+    "t": 1798023329.181818,
+    "deals": {
+     "B0C8NXYT44": {
+      "seg": "bb4864d104ada104",
+      "price": 2649.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24310": {
+    "t": 1798023329.181818,
+    "deals": {
+     "B0CZS3K762": {
+      "seg": "37f3fe71259f8f55",
+      "price": 890.76
+     }
+    }
+   },
+   "AmazonEgyptOffers/24311": {
+    "t": 1798023329.181818,
+    "deals": {
+     "B0F1Q6NWZT": {
+      "seg": "828db11d2026b46d",
+      "price": 2857.45
+     }
+    }
    }
   },
   "repairs": {
@@ -21570,6 +21659,28 @@
     "price": 35.0,
     "list_price": 42.0,
     "disc": 16
+   },
+   "3571": {
+    "fp": "بنص سعرها|890.00",
+    "hash": "639f646148c6ac2d",
+    "t": 1798023329.181818,
+    "asin": "B0CZS3K762",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CZS3K762?th=1&tag=offershunte0f-21",
+    "price": 890.0,
+    "list_price": 1999.0,
+    "disc": 55
+   },
+   "3572": {
+    "fp": "دراجه m8 gb للاطفال بعمر 10 سنوات، مقاس|2857.45",
+    "hash": "57a342db708d669d",
+    "t": 1798023329.181818,
+    "asin": "B0F1Q6NWZT",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F1Q6NWZT?tag=offershunte0f-21",
+    "price": 2857.45,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -22478,6 +22589,36 @@
    "price": 35.0,
    "t": 1798022725.1316328,
    "asin": "B00FFE8TDG"
+  },
+  "B0CZS3K762": {
+   "tokens": [
+    "بنص",
+    "سعرها"
+   ],
+   "price": 890.0,
+   "t": 1798023329.181818,
+   "asin": "B0CZS3K762"
+  },
+  "B0F1Q6NWZT": {
+   "tokens": [
+    "دراجه",
+    "m8",
+    "gb",
+    "للاطفال",
+    "بعمر",
+    "10",
+    "سنوات",
+    "مقاس",
+    "50",
+    "سم",
+    "متعدده",
+    "الالوان",
+    "من",
+    "هاب"
+   ],
+   "price": 2857.45,
+   "t": 1798023329.181818,
+   "asin": "B0F1Q6NWZT"
   }
  },
  "price_history": {
