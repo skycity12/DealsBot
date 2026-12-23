@@ -2228,6 +2228,22 @@ def edit_caption(message_id, caption, link=None, handle=""):
     return bool(reply) and not reply.get("ambiguous") and reply.get("ok", True) is not False
 
 
+def edit_media(message_id, card, caption, link=None, handle=""):
+    """Replace a channel post's photo in place (logo-card repair), keeping the
+    caption and buy button. Returns True only on an explicit ok."""
+    if DRY_RUN or not TOKEN or not CHANNEL_ID or not message_id or not card:
+        return False
+    media = {"type": "photo", "media": "attach://deal.jpg",
+             "caption": _truncate_caption(caption, 1024), "parse_mode": "HTML"}
+    payload = {"chat_id": CHANNEL_ID, "message_id": message_id,
+               "media": json.dumps(media)}
+    if link:
+        payload["reply_markup"] = json.dumps(_deal_markup(link, handle))
+    reply = _post("editMessageMedia", payload,
+                  files={"deal.jpg": ("deal.jpg", card, "image/jpeg")})
+    return bool(reply) and not reply.get("ambiguous") and reply.get("ok", True) is not False
+
+
 def delete_message(message_id):
     """Delete a channel post (duplicate found by self-review)."""
     if DRY_RUN or not TOKEN or not CHANNEL_ID or not message_id:

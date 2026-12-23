@@ -884,13 +884,21 @@ def amazon_image(sc, asin, s):
     product page, so it has no robot check. Another channel's picture (with its own logo
     on it) is never used. A placeholder (smaller than 150 px) counts as no picture."""
     tag = s.get("affiliate_tag") or ""
+    urls = []
     for host in IMAGE_HOSTS:
-        url = (f"https://{host}/widgets/q?_encoding=UTF8&ASIN={asin}&Format=_SL600_"
-               f"&ID=AsinImage&MarketPlace=EG&ServiceVersion=20070822&WS=1&tag={tag}")
+        for fmt in ("_SL600_", "_AC_SL600_", "_SL500_"):
+            urls.append(f"https://{host}/widgets/q?_encoding=UTF8&ASIN={asin}&Format={fmt}"
+                        f"&ID=AsinImage&MarketPlace=EG&ServiceVersion=20070822&WS=1&tag={tag}")
+    # Amazon's static product-image pattern: works for ASINs the affiliate
+    # widget only serves a placeholder for (owner report, Dec 23 2026: posts
+    # went out with our logo instead of the product picture)
+    urls.append(f"https://images-na.ssl-images-amazon.com/images/P/{asin}.01._SL600_.jpg")
+    urls.append(f"https://images-eu.ssl-images-amazon.com/images/P/{asin}.01._SL600_.jpg")
+    for url in urls:
         try:
             img = sc.download_image(url)
         except Exception as e:                      # a failing image must never stop a post
-            print(f"[direct] image {host}: {e}")
+            print(f"[direct] image {url.split('/')[2]}: {e}")
             img = None
         if img is not None and min(img.size) >= 150:
             return img
@@ -1428,11 +1436,14 @@ def _caption_fp(caption):
     return hashlib.sha1((caption or "").encode("utf-8", "replace")).hexdigest()[:16]
 
 
-def _register_published(book, message_id, fp, caption, now):
+def _register_published(book, message_id, fp, caption, now, extra=None):
     if not message_id:
         return
     reg = book.setdefault("published", {})
-    reg[str(message_id)] = {"fp": fp, "hash": _caption_fp(caption), "t": now}
+    rec = {"fp": fp, "hash": _caption_fp(caption), "t": now}
+    if extra:
+        rec.update(extra)
+    reg[str(message_id)] = rec
     # keep the registry bounded: newest 500, nothing older than 60 days
     for mid in [k for k, v in reg.items()
                 if not isinstance(v, dict) or now - float(v.get("t") or 0) > 60 * 86400]:
@@ -1466,7 +1477,11 @@ def self_review(sc, s, book, message_id, caption, link, grouped, fp, now):
         edit = getattr(sc, "edit_caption", None)
         if edit and edit(message_id, cleaned, link, s.get("channel_handle", "")):
             print(f"[review] #{message_id}: caption edited in place")
-            _register_published(book, message_id, fp, cleaned, now)
+            old_rec = reg.get(str(message_id)) or {}
+            _register_published(book, message_id, fp, cleaned, now,
+                                extra={k: old_rec[k] for k in
+                                       ("asin", "img", "link", "price", "list_price", "disc")
+                                       if k in old_rec})
             return "edited"
         print(f"[review] #{message_id}: edit failed (not admin / too old?)")
         return "edit_failed"
@@ -1532,6 +1547,94 @@ def repair_known_posts(sc, s, book, now, get=None):
                         "done": ok, "t": now}
         print(f"[repair] #{mid}: {'caption fixed' if ok else 'edit failed'} "
               f"(attempt {repairs[mid]['attempts']}/3)")
+
+
+# Posts the owner pointed at on Dec 23 2026: published with our logo card
+# because the product picture was not fetched. Repaired in place with a real
+# product picture (caption and buy button read back from the channel preview).
+REPAIR_IMAGE_POSTS = {
+    "3520": {"asin": "B0GY97MPT2", "price": 200.0},
+    "3521": {"asin": "B091Q7TL1D", "price": 1477.0},
+}
+
+
+def _channel_post(handle, message_id, get=None):
+    """(caption_html, buy_link) of one of our channel posts, from its preview."""
+    get = get or (lambda url: requests.get(url, headers=leads.UA, timeout=20))
+    try:
+        r = get(f"https://t.me/s/{handle}?before={int(message_id) + 1}")
+        if r.status_code != 200:
+            return None, None
+        soup = BeautifulSoup(r.text, "html.parser")
+        for msg in soup.select(".tgme_widget_message"):
+            if (msg.get("data-post") or "").rsplit("/", 1)[-1] != str(message_id):
+                continue
+            btn = msg.select_one("a.tgme_widget_message_inline_button")
+            link = btn.get("href") if btn else None
+            node = msg.select_one(".tgme_widget_message_text")
+            if not node:
+                return None, link
+            for br in node.find_all("br"):
+                br.replace_with("\n")
+            for tag in node.find_all(True):
+                if tag.name not in ("b", "s", "i", "u", "code", "a"):
+                    tag.unwrap()
+                else:
+                    tag.attrs = {"href": tag["href"]} if tag.name == "a" and tag.get("href") else {}
+            caption = node.decode_contents().strip()
+            caption = re.sub(r"\n{3,}", "\n\n", caption)
+            return caption or None, link
+    except Exception as e:
+        print(f"[repair] channel post lookup failed: {str(e)[:80]}")
+    return None, None
+
+
+def repair_image_posts(sc, s, book, now, get=None):
+    """Replace the logo card on posts that went out without a product picture:
+    the two the owner named, plus any recent registry entry marked img=none.
+    Max 3 attempts per post across runs, then stop."""
+    if getattr(sc, "DRY_RUN", False):
+        return
+    edit_media = getattr(sc, "edit_media", None)
+    if not edit_media:
+        return
+    repairs = book.setdefault("repairs", {})
+    handle = (s.get("channel_handle") or "Offerhunter2026").lstrip("@")
+    targets = dict(REPAIR_IMAGE_POSTS)
+    for mid, rec in (book.get("published") or {}).items():
+        if isinstance(rec, dict) and rec.get("img") == "none" and rec.get("asin") \
+                and now - float(rec.get("t") or 0) < 48 * 3600:
+            targets.setdefault(str(mid), {"asin": rec["asin"],
+                                          "price": rec.get("price"),
+                                          "list_price": rec.get("list_price"),
+                                          "disc": rec.get("disc")})
+    for mid, info in targets.items():
+        key = f"img:{mid}"
+        rec = repairs.get(key) or {}
+        if rec.get("done") or int(rec.get("attempts") or 0) >= 3:
+            continue
+        img = amazon_image(sc, info["asin"], s)
+        if img is None:
+            repairs[key] = {"attempts": int(rec.get("attempts") or 0) + 1,
+                            "done": False, "t": now}
+            print(f"[repair] #{mid}: still no product picture for {info['asin']} "
+                  f"(attempt {repairs[key]['attempts']}/3)")
+            continue
+        caption, link = _channel_post(handle, mid, get)
+        price, list_price = info.get("price"), info.get("list_price")
+        disc = info.get("disc")
+        if disc is None:
+            disc = min(99, math.floor((1 - price / list_price) * 100)) \
+                if price and list_price else 0
+        card = _card(sc, img, disc, price, list_price, s)
+        ok = bool(card and caption and edit_media(
+            int(mid), card, caption, link, s.get("channel_handle", "")))
+        repairs[key] = {"attempts": int(rec.get("attempts") or 0) + 1,
+                        "done": ok, "t": now}
+        if ok and str(mid) in (book.get("published") or {}):
+            book["published"][str(mid)]["img"] = "amazon-repaired"
+        print(f"[repair] #{mid}: {'picture fixed' if ok else 'media edit failed'} "
+              f"(attempt {repairs[key]['attempts']}/3)")
 
 
 # ---------- quality gate + price history (owner, Dec 22 2026) ----------
@@ -1708,6 +1811,7 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
     if _quality_cfg(s):
         _seed_price_history(seen)
     repair_known_posts(sc, s, book, now)
+    repair_image_posts(sc, s, book, now)
     chans = list(dict.fromkeys(c for c in map(sc._norm_chan, s.get("lead_channels", [])) if c))
     max_age = float(s.get("direct_max_age_minutes", 90)) * 60
     per_run = int(s.get("direct_max_per_run", s.get("telegram_per_run", 10)))
@@ -1914,7 +2018,7 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
                               f"({', '.join(review)}) -> not published")
                         _record_done(book, pid, asin, seg_hash, price, now)
                         continue
-                    card = None
+                    card, img_kind, disc = None, "none", 0
                     text_only = pid.split("/")[0].lower() in {
                         str(c).lstrip("@").lower()
                         for c in (s.get("direct_text_only_channels") or [])}
@@ -1923,21 +2027,32 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
                             if price and list_price else 0
                         img = None
                         if len(deals) > 1 and not grouped:
-                            # split product: only its own Amazon picture. The source
-                            # photo is a collage of every product (with the source
-                            # logo) — never use it; no Amazon picture means the
-                            # logo placeholder card (img=None)
+                            # split product: its own Amazon picture first. If
+                            # Amazon serves none, the source post's picture is
+                            # still better than our logo placeholder (owner,
+                            # Dec 23 2026); the card cover-zooms past the
+                            # source corner logo.
                             img = amazon_image(sc, asin, s)
-                            sc.bump(ctx, "direct_image_ok" if img is not None
-                                    else "direct_image_none")
+                            if img is not None:
+                                img_kind = "amazon"
+                                sc.bump(ctx, "direct_image_ok")
+                            else:
+                                img = source_image(sc, p.get("photo"), s)
+                                if img is not None:
+                                    img_kind = "source-split"
+                                    sc.bump(ctx, "direct_image_source_split")
+                                else:
+                                    sc.bump(ctx, "direct_image_none")
                         else:
                             img = source_image(sc, p.get("photo"), s)
                             if img is not None:
+                                img_kind = "source"
                                 # _cover zooms 10% past the full-picture fit,
                                 # anchored top-right (owner, Dec 22 2026).
                                 sc.bump(ctx, "direct_image_source")
                             elif not grouped:
                                 img = amazon_image(sc, asin, s)
+                                img_kind = "amazon" if img is not None else "none"
                                 sc.bump(ctx, "direct_image_ok" if img is not None
                                         else "direct_image_none")
                         card = _card(sc, img, disc, price, list_price, s)
@@ -1983,7 +2098,9 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
                     published += 1
                     print(f"[direct] {pid}: published #{sc.LAST_SENT.get('message_id')}")
                     _mid = sc.LAST_SENT.get("message_id")
-                    _register_published(book, _mid, fp, caption, now)
+                    _register_published(book, _mid, fp, caption, now, extra={
+                        "asin": asin, "img": img_kind, "link": link,
+                        "price": price, "list_price": list_price, "disc": disc})
                     self_review(sc, s, book, _mid, caption, link, grouped, fp, now)
                     sc.save_seen(seen)
                     facebook_mirror(sc, s, ctx, asin, title, price, list_price, link, caption, card)

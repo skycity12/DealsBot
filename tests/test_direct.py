@@ -841,7 +841,7 @@ def test_edited_post_is_reprocessed_within_age_and_dedup_guards():
     assert c["stats"]["direct_edited_reprocess"] == 2
 
 
-def test_split_product_never_uses_source_collage_image():
+def test_split_product_falls_back_to_source_picture_not_logo():
     from PIL import Image
     body = ('بسكويت لوكس 12 قطعة ب47<br>قهوة نسكافيه 24 كيس ب119<br>'
             '<a href="https://www.amazon.eg/dp/B0AAAAAAAA">لينك</a><br>'
@@ -857,9 +857,11 @@ def test_split_product_never_uses_source_collage_image():
                        _post_html("Chan/70", body, photo="https://cdn.example/collage.jpg")),
                    resolver=lambda u: (direct.leads.asin_from(u), None),
                    sleep=lambda x: None)
-    assert n == 2 and cards == [None, None]          # logo placeholder, not the collage
-    assert urls and all("amazon-adsystem" in u for u in urls)
-    assert c["stats"]["direct_image_none"] == 2
+    # owner, Dec 23 2026: no logo placeholder posts — when Amazon serves no
+    # picture, the source post's picture goes on the card instead
+    assert n == 2 and all(card is not None for card in cards)
+    assert any("cdn.example" in u for u in urls)
+    assert c["stats"]["direct_image_source_split"] == 2
 
 
 def test_fingerprint_dedup_across_runs_and_old_book_cleanup():
