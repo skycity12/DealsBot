@@ -7118,7 +7118,7 @@
   },
   "B0CKNDK6JQ": {
    "price": 1356.0,
-   "t": 1797858636.5729663
+   "t": 1798056635.5309303
   },
   "B0HR6C3F9K": {
    "price": 6628.5,
@@ -10854,7 +10854,7 @@
   },
   "B0G2YHPF2P": {
    "price": 999.0,
-   "t": 1797848433.82577
+   "t": 1798056647.5656512
   },
   "B0CYTBMXL8": {
    "price": 1421.0,
@@ -14702,7 +14702,9 @@
   "وعاء غسيل ارز فولاذ مقاوم للصدا، 180 سم،|210.00": 1798055141.697786,
   "سماعات للراس لاسلكيه تدعم خاصيه الغاء الضوضاء الفايقه|2300.00": 1798055430.79437,
   "توفرت من جديد وبتخلص بسرعه|2300.00": 1798055430.79437,
-  "بادي سبلاش برايحه العود من ماء الذهب 100|91.00": 1798056328.7963202
+  "بادي سبلاش برايحه العود من ماء الذهب 100|91.00": 1798056328.7963202,
+  "غلايه كهرباييه، 1 7 لتر، 2200 وات، ابيض،|1356.00": 1798056629.0596304,
+  "بيكو مفرمه طعام 500 واط سعه 1 1|999.00": 1798056629.0596304
  },
  "leads": {
   "posts": {
@@ -15354,7 +15356,8 @@
    "Deals3alMashy/19604": 1798056032.775266,
    "Mego_Reviews/34911": 1798056328.7963202,
    "Deals3alMashy/19605": 1798056328.7963202,
-   "Deals3alMashy/19606": 1798056328.7963202
+   "Deals3alMashy/19606": 1798056328.7963202,
+   "Deals3alMashy/19607": 1798056629.0596304
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17330,31 +17333,31 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5820,
+    "lead_read.Mego_Reviews": 5840,
     "lead_new.Mego_Reviews": 98,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 5169,
-    "lead_new.Deals3alMashy": 128,
-    "direct_split": 80,
+    "lead_read.Deals3alMashy": 5189,
+    "lead_new.Deals3alMashy": 129,
+    "direct_split": 82,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 5200,
+    "lead_read.EgyDiscounts": 5220,
     "lead_new.EgyDiscounts": 60,
-    "lead_read.AmazonEgyptOffers": 5460,
+    "lead_read.AmazonEgyptOffers": 5480,
     "lead_new.AmazonEgyptOffers": 213,
     "direct_image_source": 161,
     "lead_published.AmazonEgyptOffers": 37,
-    "direct_single": 165,
-    "fb_skipped_cap": 179,
+    "direct_single": 167,
+    "fb_skipped_cap": 181,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 68,
     "direct_grouped": 20,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 203,
-    "lead_published.Deals3alMashy": 57,
+    "lead_published.Deals3alMashy": 59,
     "lead_published.EgyDiscounts": 23,
     "skip_on_channel": 91,
-    "direct_image_source_split": 20,
+    "direct_image_source_split": 22,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 7,
     "direct_skip_fingerprint": 5,
@@ -17363,17 +17366,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T22:05:44+02:00",
+   "at": "2026-12-23T22:10:56+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "skip_on_channel": 2,
+    "lead_new.Deals3alMashy": 1,
+    "direct_split": 2,
+    "direct_image_source_split": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -21605,6 +21608,10 @@
    "Deals3alMashy/19606": {
     "h": "21905a079eeb2c17",
     "t": 1798056328.7963202
+   },
+   "Deals3alMashy/19607": {
+    "h": "9cf99fd07ea73db7",
+    "t": 1798056629.0596304
    }
   },
   "done": {
@@ -23974,6 +23981,19 @@
       "price": 394.0
      }
     }
+   },
+   "Deals3alMashy/19607": {
+    "t": 1798056629.0596304,
+    "deals": {
+     "B0CKNDK6JQ": {
+      "seg": "2d8c8a10fa692998",
+      "price": 1356.0
+     },
+     "B0G2YHPF2P": {
+      "seg": "e9afbc768345afc0",
+      "price": 999.0
+     }
+    }
    }
   },
   "repairs": {
@@ -25950,6 +25970,28 @@
     "price": 91.0,
     "list_price": null,
     "disc": 0
+   },
+   "3698": {
+    "fp": "غلايه كهرباييه، 1 7 لتر، 2200 وات، ابيض،|1356.00",
+    "hash": "d1981a615e74c013",
+    "t": 1798056629.0596304,
+    "asin": "B0CKNDK6JQ",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0CKNDK6JQ?tag=offershunte0f-21",
+    "price": 1356.0,
+    "list_price": 2557.0,
+    "disc": 46
+   },
+   "3699": {
+    "fp": "بيكو مفرمه طعام 500 واط سعه 1 1|999.00",
+    "hash": "7749dafa5f4e0397",
+    "t": 1798056629.0596304,
+    "asin": "B0G2YHPF2P",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0G2YHPF2P?tag=offershunte0f-21",
+    "price": 999.0,
+    "list_price": 1299.0,
+    "disc": 23
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -28749,6 +28791,48 @@
    "price": 91.0,
    "t": 1798056328.7963202,
    "asin": "B0FH6V4WY1"
+  },
+  "B0CKNDK6JQ": {
+   "tokens": [
+    "غلايه",
+    "كهرباييه",
+    "لتر",
+    "2200",
+    "وات",
+    "ابيض",
+    "wkm",
+    "4215",
+    "من",
+    "بيكو"
+   ],
+   "price": 1356.0,
+   "t": 1798056629.0596304,
+   "asin": "B0CKNDK6JQ"
+  },
+  "B0G2YHPF2P": {
+   "tokens": [
+    "بيكو",
+    "مفرمه",
+    "طعام",
+    "500",
+    "واط",
+    "سعه",
+    "لتر",
+    "اعدادات",
+    "السرعه",
+    "شفرات",
+    "من",
+    "الستانلس",
+    "ستيل",
+    "تحكم",
+    "بلمسه",
+    "واحده",
+    "ابيض",
+    "chp34546w"
+   ],
+   "price": 999.0,
+   "t": 1798056629.0596304,
+   "asin": "B0G2YHPF2P"
   }
  },
  "price_history": {
