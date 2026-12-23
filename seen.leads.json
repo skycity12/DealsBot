@@ -11767,6 +11767,10 @@
   "B0F1Q6NWZT": {
    "price": 2857.45,
    "t": 1798023355.872852
+  },
+  "B09BDLP7ZD": {
+   "price": 499.0,
+   "t": 1798023638.4250476
   }
  },
  "fps": {
@@ -14194,13 +14198,11 @@
   "hfx10b03 lb|2149.00": 1798022725.1316328,
   "ارز مصري من الضحي 1 كجم|35.00": 1798022725.1316328,
   "بنص سعرها|890.00": 1798023329.181818,
-  "دراجه m8 gb للاطفال بعمر 10 سنوات، مقاس|2857.45": 1798023329.181818
+  "دراجه m8 gb للاطفال بعمر 10 سنوات، مقاس|2857.45": 1798023329.181818,
+  "شوايه كهرباييه من اي هوم kb 6000 اسود|499.00": 1798023631.4695785
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34685": 1797764430.9635117,
-   "Mego_Reviews/34686": 1797764430.9635117,
-   "EgyDiscounts/14343": 1797764430.9635117,
    "Deals3alMashy/19328": 1797764737.3899176,
    "Deals3alMashy/19329": 1797764737.3899176,
    "Mego_Reviews/34687": 1797765331.6986756,
@@ -14796,7 +14798,9 @@
    "Mego_Reviews/34859": 1798023329.181818,
    "AmazonEgyptOffers/24309": 1798023329.181818,
    "AmazonEgyptOffers/24310": 1798023329.181818,
-   "AmazonEgyptOffers/24311": 1798023329.181818
+   "AmazonEgyptOffers/24311": 1798023631.4695785,
+   "Mego_Reviews/34860": 1798023631.4695785,
+   "EgyDiscounts/14418": 1798023631.4695785
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16772,56 +16776,55 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 3480,
-    "lead_new.Mego_Reviews": 41,
+    "lead_read.Mego_Reviews": 3520,
+    "lead_new.Mego_Reviews": 42,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 2958,
+    "lead_read.Deals3alMashy": 2977,
     "lead_new.Deals3alMashy": 37,
     "direct_split": 28,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 2992,
-    "lead_new.EgyDiscounts": 25,
-    "lead_read.AmazonEgyptOffers": 3160,
-    "lead_new.AmazonEgyptOffers": 66,
-    "direct_image_source": 52,
+    "lead_read.EgyDiscounts": 3011,
+    "lead_new.EgyDiscounts": 26,
+    "lead_read.AmazonEgyptOffers": 3180,
+    "lead_new.AmazonEgyptOffers": 67,
+    "direct_image_source": 53,
     "lead_published.AmazonEgyptOffers": 14,
-    "direct_single": 57,
-    "fb_skipped_cap": 58,
-    "direct_skip_no_product": 3,
+    "direct_single": 58,
+    "fb_skipped_cap": 59,
+    "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 24,
+    "lead_published.Mego_Reviews": 25,
     "direct_grouped": 3,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 55,
     "lead_published.Deals3alMashy": 14,
     "lead_published.EgyDiscounts": 8,
-    "skip_on_channel": 17,
+    "skip_on_channel": 18,
     "direct_image_source_split": 2,
     "direct_skip_duplicate_caption": 2,
-    "direct_edited_reprocess": 3,
+    "direct_edited_reprocess": 4,
     "direct_skip_fingerprint": 4,
     "direct_skip_review": 1
    }
   },
   "last_run": {
-   "at": "2026-12-23T12:56:05+02:00",
+   "at": "2026-12-23T13:00:53+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 40,
-    "lead_new.Mego_Reviews": 2,
-    "direct_split": 2,
-    "direct_skip_fingerprint": 1,
-    "skip_on_channel": 3,
-    "direct_image_source": 2,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
     "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 19,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_skip_no_product": 1,
+    "direct_edited_reprocess": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
-    "lead_published.AmazonEgyptOffers": 1
+    "lead_new.AmazonEgyptOffers": 1,
+    "skip_on_channel": 1
    }
   },
   "block_log": [
@@ -20343,8 +20346,16 @@
     "t": 1798023329.181818
    },
    "AmazonEgyptOffers/24311": {
-    "h": "501d7562248dfac9",
-    "t": 1798023329.181818
+    "h": "911e3850747814a7",
+    "t": 1798023631.4695785
+   },
+   "Mego_Reviews/34860": {
+    "h": "a9af5ed065c46362",
+    "t": 1798023631.4695785
+   },
+   "EgyDiscounts/14418": {
+    "h": "87f0b69960113410",
+    "t": 1798023631.4695785
    }
   },
   "done": {
@@ -21073,11 +21084,20 @@
     }
    },
    "AmazonEgyptOffers/24311": {
-    "t": 1798023329.181818,
+    "t": 1798023631.4695785,
     "deals": {
      "B0F1Q6NWZT": {
-      "seg": "828db11d2026b46d",
+      "seg": "2c113f88ff7ba52a",
       "price": 2857.45
+     }
+    }
+   },
+   "Mego_Reviews/34860": {
+    "t": 1798023631.4695785,
+    "deals": {
+     "B09BDLP7ZD": {
+      "seg": "75a46655e941f138",
+      "price": 499.0
      }
     }
    }
@@ -21679,6 +21699,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0F1Q6NWZT?tag=offershunte0f-21",
     "price": 2857.45,
+    "list_price": null,
+    "disc": 0
+   },
+   "3573": {
+    "fp": "شوايه كهرباييه من اي هوم kb 6000 اسود|499.00",
+    "hash": "25ac7ba140800d9a",
+    "t": 1798023631.4695785,
+    "asin": "B09BDLP7ZD",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09BDLP7ZD?tag=offershunte0f-21",
+    "price": 499.0,
     "list_price": null,
     "disc": 0
    }
@@ -22619,6 +22650,21 @@
    "price": 2857.45,
    "t": 1798023329.181818,
    "asin": "B0F1Q6NWZT"
+  },
+  "B09BDLP7ZD": {
+   "tokens": [
+    "شوايه",
+    "كهرباييه",
+    "من",
+    "اي",
+    "هوم",
+    "kb",
+    "6000",
+    "اسود"
+   ],
+   "price": 499.0,
+   "t": 1798023631.4695785,
+   "asin": "B09BDLP7ZD"
   }
  },
  "price_history": {
