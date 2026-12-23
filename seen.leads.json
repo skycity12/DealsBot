@@ -11943,6 +11943,14 @@
   "B00GKRTM38": {
    "price": 63.0,
    "t": 1798035955.3883398
+  },
+  "B0058ORRPO": {
+   "price": 34.99,
+   "t": 1798036239.345435
+  },
+  "B07BPLFNM8": {
+   "price": 349.99,
+   "t": 1798036250.0968106
   }
  },
  "fps": {
@@ -14419,7 +14427,9 @@
   "عبوات شفرات حلاقه حورس من 5 شفرات مع|300.00": 1798035334.3012164,
   "ديفاكتو بنطلون تشينو كاجوال بقصه ضيقه للرجال b2089ax|535.00": 1798035634.939532,
   "مشط تدليك كهربايي بوساده هواييه، يفك التشابك ويحد|154.00": 1798035932.5684338,
-  "كريم بالجلسرين من ايفا سكين كير، 170 جم|63.00": 1798035932.5684338
+  "كريم بالجلسرين من ايفا سكين كير، 170 جم|63.00": 1798035932.5684338,
+  "برطمان زجاج مربي الفراوله والفواكه من حلواني اخوان|34.99": 1798036228.3275857,
+  "شامبو هيد اند شولدرز smooth silky، 1000 مل|349.99": 1798036228.3275857
  },
  "leads": {
   "posts": {
@@ -15032,7 +15042,12 @@
    "Deals3alMashy/19567": 1798035634.939532,
    "AmazonEgyptOffers/24333": 1798035634.939532,
    "Deals3alMashy/19568": 1798035932.5684338,
-   "AmazonEgyptOffers/24334": 1798035932.5684338
+   "AmazonEgyptOffers/24334": 1798035932.5684338,
+   "Deals3alMashy/19569": 1798036228.3275857,
+   "AmazonEgyptOffers/24335": 1798036228.3275857,
+   "AmazonEgyptOffers/24336": 1798036228.3275857,
+   "AmazonEgyptOffers/24337": 1798036228.3275857,
+   "AmazonEgyptOffers/24338": 1798036228.3275857
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17008,21 +17023,21 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4440,
+    "lead_read.Mego_Reviews": 4460,
     "lead_new.Mego_Reviews": 63,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3789,
-    "lead_new.Deals3alMashy": 73,
+    "lead_read.Deals3alMashy": 3809,
+    "lead_new.Deals3alMashy": 74,
     "direct_split": 54,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3820,
+    "lead_read.EgyDiscounts": 3840,
     "lead_new.EgyDiscounts": 36,
-    "lead_read.AmazonEgyptOffers": 4080,
-    "lead_new.AmazonEgyptOffers": 129,
-    "direct_image_source": 103,
-    "lead_published.AmazonEgyptOffers": 26,
-    "direct_single": 106,
-    "fb_skipped_cap": 111,
+    "lead_read.AmazonEgyptOffers": 4100,
+    "lead_new.AmazonEgyptOffers": 133,
+    "direct_image_source": 105,
+    "lead_published.AmazonEgyptOffers": 28,
+    "direct_single": 108,
+    "fb_skipped_cap": 113,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 44,
@@ -17031,7 +17046,7 @@
     "direct_deferred_run_cap": 112,
     "lead_published.Deals3alMashy": 30,
     "lead_published.EgyDiscounts": 15,
-    "skip_on_channel": 43,
+    "skip_on_channel": 46,
     "direct_image_source_split": 7,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 6,
@@ -17041,22 +17056,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T16:26:05+02:00",
+   "at": "2026-12-23T16:30:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "skip_on_channel": 3,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 2
+    "lead_new.AmazonEgyptOffers": 4,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2
    }
   },
   "block_log": [
@@ -20864,6 +20878,26 @@
    "AmazonEgyptOffers/24334": {
     "h": "614f352d29d716d2",
     "t": 1798035932.5684338
+   },
+   "Deals3alMashy/19569": {
+    "h": "c9611ae025d3991f",
+    "t": 1798036228.3275857
+   },
+   "AmazonEgyptOffers/24335": {
+    "h": "cb879e6a03881fdc",
+    "t": 1798036228.3275857
+   },
+   "AmazonEgyptOffers/24336": {
+    "h": "b18e91ad1559648e",
+    "t": 1798036228.3275857
+   },
+   "AmazonEgyptOffers/24337": {
+    "h": "4333306e734a4f07",
+    "t": 1798036228.3275857
+   },
+   "AmazonEgyptOffers/24338": {
+    "h": "401f91a041b07be3",
+    "t": 1798036228.3275857
    }
   },
   "done": {
@@ -22261,6 +22295,51 @@
       "price": 63.0
      }
     }
+   },
+   "Deals3alMashy/19569": {
+    "t": 1798036228.3275857,
+    "deals": {
+     "B0CL4Q9GMY": {
+      "seg": "27399951d432402f",
+      "price": 150.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24335": {
+    "t": 1798036228.3275857,
+    "deals": {
+     "B0BTMJ6S8J": {
+      "seg": "a443a1d624334630",
+      "price": 129.99
+     }
+    }
+   },
+   "AmazonEgyptOffers/24336": {
+    "t": 1798036228.3275857,
+    "deals": {
+     "B0058ORRPO": {
+      "seg": "7e9237d3b1d82b3a",
+      "price": 34.99
+     }
+    }
+   },
+   "AmazonEgyptOffers/24337": {
+    "t": 1798036228.3275857,
+    "deals": {
+     "B0CL4Q9GMY": {
+      "seg": "28a87924f21ab056",
+      "price": 135.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24338": {
+    "t": 1798036228.3275857,
+    "deals": {
+     "B07BPLFNM8": {
+      "seg": "13ef6ddd4d8a932b",
+      "price": 349.99
+     }
+    }
    }
   },
   "repairs": {
@@ -23465,6 +23544,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B00GKRTM38?tag=offershunte0f-21",
     "price": 63.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3628": {
+    "fp": "برطمان زجاج مربي الفراوله والفواكه من حلواني اخوان|34.99",
+    "hash": "69db2ec90c763003",
+    "t": 1798036228.3275857,
+    "asin": "B0058ORRPO",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0058ORRPO?tag=offershunte0f-21",
+    "price": 34.99,
+    "list_price": null,
+    "disc": 0
+   },
+   "3629": {
+    "fp": "شامبو هيد اند شولدرز smooth silky، 1000 مل|349.99",
+    "hash": "fff32159528776a8",
+    "t": 1798036228.3275857,
+    "asin": "B07BPLFNM8",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07BPLFNM8?tag=offershunte0f-21",
+    "price": 349.99,
     "list_price": null,
     "disc": 0
    }
@@ -25211,6 +25312,38 @@
    "price": 63.0,
    "t": 1798035932.5684338,
    "asin": "B00GKRTM38"
+  },
+  "B0058ORRPO": {
+   "tokens": [
+    "برطمان",
+    "زجاج",
+    "مربي",
+    "الفراوله",
+    "والفواكه",
+    "من",
+    "حلواني",
+    "اخوان",
+    "380",
+    "جرام"
+   ],
+   "price": 34.99,
+   "t": 1798036228.3275857,
+   "asin": "B0058ORRPO"
+  },
+  "B07BPLFNM8": {
+   "tokens": [
+    "شامبو",
+    "هيد",
+    "اند",
+    "شولدرز",
+    "smooth",
+    "silky",
+    "1000",
+    "مل"
+   ],
+   "price": 349.99,
+   "t": 1798036228.3275857,
+   "asin": "B07BPLFNM8"
   }
  },
  "price_history": {
