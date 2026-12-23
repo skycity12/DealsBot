@@ -9429,8 +9429,8 @@
    "t": 1797843936.8158357
   },
   "B0CBS97398": {
-   "price": 1.0,
-   "t": 1797363628.841052
+   "price": 5499.0,
+   "t": 1798040736.8773763
   },
   "B0FN4BTTP8": {
    "price": 1115.0,
@@ -14451,7 +14451,8 @@
   "دعامه ركبه طبيه مع دعم السيليكون، شبكيه رماديه|165.00": 1798039230.4597886,
   "6 منهم aa|139.00": 1798039834.1258278,
   "ماكينه حلاقه فلامينجو للنساء من ايليت شفره صلبه|19.00": 1798040131.3197546,
-  "قهوه بالهيل اليمني بوزن 200 جرام فاتح|99.00": 1798040455.5727303
+  "قهوه بالهيل اليمني بوزن 200 جرام فاتح|99.00": 1798040455.5727303,
+  "مبرد مياه كولدير كلاسيك تحميل علوي بارد فاتر|5499.00": 1798040728.4719975
  },
  "leads": {
   "posts": {
@@ -15070,7 +15071,9 @@
    "EgyDiscounts/14424": 1798040131.3197546,
    "AmazonEgyptOffers/24345": 1798040131.3197546,
    "Mego_Reviews/34883": 1798040455.5727303,
-   "EgyDiscounts/14425": 1798040455.5727303
+   "EgyDiscounts/14425": 1798040455.5727303,
+   "AmazonEgyptOffers/24346": 1798040728.4719975,
+   "AmazonEgyptOffers/24347": 1798040728.4719975
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17046,21 +17049,21 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4740,
+    "lead_read.Mego_Reviews": 4760,
     "lead_new.Mego_Reviews": 66,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 4089,
+    "lead_read.Deals3alMashy": 4109,
     "lead_new.Deals3alMashy": 76,
     "direct_split": 54,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4120,
+    "lead_read.EgyDiscounts": 4140,
     "lead_new.EgyDiscounts": 38,
-    "lead_read.AmazonEgyptOffers": 4380,
-    "lead_new.AmazonEgyptOffers": 139,
-    "direct_image_source": 111,
-    "lead_published.AmazonEgyptOffers": 30,
-    "direct_single": 114,
-    "fb_skipped_cap": 119,
+    "lead_read.AmazonEgyptOffers": 4400,
+    "lead_new.AmazonEgyptOffers": 141,
+    "direct_image_source": 112,
+    "lead_published.AmazonEgyptOffers": 31,
+    "direct_single": 115,
+    "fb_skipped_cap": 120,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 46,
@@ -17069,7 +17072,7 @@
     "direct_deferred_run_cap": 112,
     "lead_published.Deals3alMashy": 32,
     "lead_published.EgyDiscounts": 15,
-    "skip_on_channel": 53,
+    "skip_on_channel": 54,
     "direct_image_source_split": 7,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 6,
@@ -17079,21 +17082,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T17:41:08+02:00",
+   "at": "2026-12-23T17:45:43+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 1,
-    "skip_on_channel": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2,
+    "skip_on_channel": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -20973,6 +20976,14 @@
    "EgyDiscounts/14425": {
     "h": "ddc1424d3f3bd783",
     "t": 1798040455.5727303
+   },
+   "AmazonEgyptOffers/24346": {
+    "h": "6efed149e1bf1d38",
+    "t": 1798040728.4719975
+   },
+   "AmazonEgyptOffers/24347": {
+    "h": "1fb61cc14cbd4e3e",
+    "t": 1798040728.4719975
    }
   },
   "done": {
@@ -22532,6 +22543,24 @@
       "price": 139.0
      }
     }
+   },
+   "AmazonEgyptOffers/24346": {
+    "t": 1798040728.4719975,
+    "deals": {
+     "B00UGC39SW": {
+      "seg": "61e97c033c54f841",
+      "price": 99.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24347": {
+    "t": 1798040728.4719975,
+    "deals": {
+     "B0CBS97398": {
+      "seg": "610988a65e53d541",
+      "price": 5499.0
+     }
+    }
    }
   },
   "repairs": {
@@ -23824,6 +23853,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B00UGC39SW?tag=offershunte0f-21",
     "price": 99.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3636": {
+    "fp": "مبرد مياه كولدير كلاسيك تحميل علوي بارد فاتر|5499.00",
+    "hash": "1054a8d11a4e01e6",
+    "t": 1798040728.4719975,
+    "asin": "B0CBS97398",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CBS97398?th=1&tag=offershunte0f-21",
+    "price": 5499.0,
     "list_price": null,
     "disc": 0
    }
@@ -25702,6 +25742,22 @@
    "price": 99.0,
    "t": 1798040455.5727303,
    "asin": "B00UGC39SW"
+  },
+  "B0CBS97398": {
+   "tokens": [
+    "مبرد",
+    "مياه",
+    "كولدير",
+    "كلاسيك",
+    "تحميل",
+    "علوي",
+    "بارد",
+    "فاتر",
+    "اسود"
+   ],
+   "price": 5499.0,
+   "t": 1798040728.4719975,
+   "asin": "B0CBS97398"
   }
  },
  "price_history": {
