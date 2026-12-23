@@ -11887,6 +11887,14 @@
   "B07G88G1WW": {
    "price": 54.0,
    "t": 1798032052.9406757
+  },
+  "B07QX7R5PG": {
+   "price": 1640.0,
+   "t": 1798032939.9331093
+  },
+  "B0FLDJKZ9J": {
+   "price": 17799.0,
+   "t": 1798032954.2404938
   }
  },
  "fps": {
@@ -14347,7 +14355,9 @@
   "2 واقي ومنظف سيارات 3 في 1 من|50.00": 1798031133.4705791,
   "3 اريال 10 كيلو داوني|549.00": 1798031133.4705791,
   "بطانيه للاريكه، من الصوف والبوليستر الناعم، مريحه وخفيفه|400.00": 1798031425.9233527,
-  "مكفيتيز بسكويت دايجستيف اوريجينال 384 جم|54.00": 1798032045.0019865
+  "مكفيتيز بسكويت دايجستيف اوريجينال 384 جم|54.00": 1798032045.0019865,
+  "مضخه مياه طرفيه ذاتيه مستر لايت من توتال،|1640.00": 1798032933.362259,
+  "النسخه ال 5g كما موضح في الصوره علشان|17799.00": 1798032933.362259
  },
  "leads": {
   "posts": {
@@ -14956,7 +14966,9 @@
    "Mego_Reviews/34874": 1798030830.9232574,
    "Deals3alMashy/19557": 1798031425.9233527,
    "EgyDiscounts/14422": 1798031425.9233527,
-   "Deals3alMashy/19558": 1798032045.0019865
+   "Deals3alMashy/19558": 1798032045.0019865,
+   "Deals3alMashy/19560": 1798032933.362259,
+   "EgyDiscounts/14423": 1798032933.362259
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16932,29 +16944,29 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4220,
+    "lead_read.Mego_Reviews": 4240,
     "lead_new.Mego_Reviews": 56,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3569,
-    "lead_new.Deals3alMashy": 55,
+    "lead_read.Deals3alMashy": 3589,
+    "lead_new.Deals3alMashy": 56,
     "direct_split": 43,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3600,
-    "lead_new.EgyDiscounts": 35,
-    "lead_read.AmazonEgyptOffers": 3860,
+    "lead_read.EgyDiscounts": 3620,
+    "lead_new.EgyDiscounts": 36,
+    "lead_read.AmazonEgyptOffers": 3880,
     "lead_new.AmazonEgyptOffers": 122,
-    "direct_image_source": 87,
+    "direct_image_source": 89,
     "lead_published.AmazonEgyptOffers": 25,
-    "direct_single": 90,
-    "fb_skipped_cap": 96,
+    "direct_single": 92,
+    "fb_skipped_cap": 98,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 38,
     "direct_grouped": 9,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 99,
-    "lead_published.Deals3alMashy": 22,
-    "lead_published.EgyDiscounts": 14,
+    "lead_published.Deals3alMashy": 23,
+    "lead_published.EgyDiscounts": 15,
     "skip_on_channel": 39,
     "direct_image_source_split": 6,
     "direct_skip_duplicate_caption": 2,
@@ -16965,14 +16977,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T15:30:36+02:00",
+   "at": "2026-12-23T15:36:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "lead_published.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -20710,6 +20727,14 @@
    "Deals3alMashy/19558": {
     "h": "6ca641e567cd425a",
     "t": 1798032045.0019865
+   },
+   "Deals3alMashy/19560": {
+    "h": "147235f47504a623",
+    "t": 1798032933.362259
+   },
+   "EgyDiscounts/14423": {
+    "h": "f5df926a3c4bfff8",
+    "t": 1798032933.362259
    }
   },
   "done": {
@@ -21933,6 +21958,24 @@
       "price": 54.0
      }
     }
+   },
+   "Deals3alMashy/19560": {
+    "t": 1798032933.362259,
+    "deals": {
+     "B07QX7R5PG": {
+      "seg": "ef017961d739ca1e",
+      "price": 1640.0
+     }
+    }
+   },
+   "EgyDiscounts/14423": {
+    "t": 1798032933.362259,
+    "deals": {
+     "B0FLDJKZ9J": {
+      "seg": "1ab465cbdb94521f",
+      "price": 17799.0
+     }
+    }
    }
   },
   "repairs": {
@@ -22963,6 +23006,28 @@
     "price": 54.0,
     "list_price": 70.0,
     "disc": 22
+   },
+   "3612": {
+    "fp": "مضخه مياه طرفيه ذاتيه مستر لايت من توتال،|1640.00",
+    "hash": "62eefc38e4f9b9d3",
+    "t": 1798032933.362259,
+    "asin": "B07QX7R5PG",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07QX7R5PG?tag=offershunte0f-21",
+    "price": 1640.0,
+    "list_price": 2029.0,
+    "disc": 19
+   },
+   "3613": {
+    "fp": "النسخه ال 5g كما موضح في الصوره علشان|17799.00",
+    "hash": "3ff5ab9589344ea0",
+    "t": 1798032933.362259,
+    "asin": "B0FLDJKZ9J",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FLDJKZ9J?th=1&tag=offershunte0f-21",
+    "price": 17799.0,
+    "list_price": 23850.0,
+    "disc": 25
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -24410,6 +24475,64 @@
    "price": 54.0,
    "t": 1798032045.0019865,
    "asin": "B07G88G1WW"
+  },
+  "B07QX7R5PG": {
+   "tokens": [
+    "مضخه",
+    "مياه",
+    "طرفيه",
+    "ذاتيه",
+    "مستر",
+    "لايت",
+    "من",
+    "توتال",
+    "بقدره",
+    "370",
+    "وات",
+    "حصان",
+    "حمايه",
+    "من",
+    "الماء",
+    "بمعيار",
+    "ipx4",
+    "مع",
+    "محرك",
+    "سلكي",
+    "نحاس",
+    "ودافعه",
+    "هواء",
+    "نحاس",
+    "وحمايه",
+    "حراريه",
+    "موديل",
+    "twp13706",
+    "متعدده",
+    "الالوان"
+   ],
+   "price": 1640.0,
+   "t": 1798032933.362259,
+   "asin": "B07QX7R5PG"
+  },
+  "B0FLDJKZ9J": {
+   "tokens": [
+    "النسخه",
+    "ال",
+    "5g",
+    "كما",
+    "موضح",
+    "في",
+    "الصوره",
+    "علشان",
+    "في",
+    "نسخه",
+    "4g",
+    "من",
+    "نفس",
+    "الفون"
+   ],
+   "price": 17799.0,
+   "t": 1798032933.362259,
+   "asin": "B0FLDJKZ9J"
   }
  },
  "price_history": {
