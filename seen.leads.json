@@ -11787,6 +11787,14 @@
   "B07X4GDD7W": {
    "price": 161.0,
    "t": 1798024848.3960216
+  },
+  "B092TSN465": {
+   "price": 1181.0,
+   "t": 1798025438.6048648
+  },
+  "grp:c0e99e1992aff3c3": {
+   "price": 1.0,
+   "t": 1798025448.97699
   }
  },
  "fps": {
@@ -14219,7 +14227,8 @@
   "موزع مبرد مياه pd002، 3 عروات 109 سم|4568.00": 1798024243.169201,
   "لما تشتري قطعتين بالخصم|1115.00": 1798024243.169201,
   "بن شاهين شرقي ساده وسط 200 جم|200.00": 1798024828.8718739,
-  "3 بانتي للنساء من ديفاكتو مقاس s|161.00": 1798024828.8718739
+  "3 بانتي للنساء من ديفاكتو مقاس s|161.00": 1798024828.8718739,
+  "زيت محرك من شل بلزوجه 15w 50، سعه|1181.00": 1798025432.4717097
  },
  "leads": {
   "posts": {
@@ -14817,7 +14826,10 @@
    "AmazonEgyptOffers/24313": 1798024243.169201,
    "AmazonEgyptOffers/24314": 1798024243.169201,
    "Mego_Reviews/34864": 1798024828.8718739,
-   "Mego_Reviews/34865": 1798024828.8718739
+   "Mego_Reviews/34865": 1798024828.8718739,
+   "Mego_Reviews/34866": 1798025432.4717097,
+   "Mego_Reviews/34867": 1798025432.4717097,
+   "Mego_Reviews/34868": 1798025432.4717097
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16793,30 +16805,30 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 3720,
-    "lead_new.Mego_Reviews": 47,
+    "lead_read.Mego_Reviews": 3740,
+    "lead_new.Mego_Reviews": 50,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3072,
+    "lead_read.Deals3alMashy": 3091,
     "lead_new.Deals3alMashy": 37,
     "direct_split": 28,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3106,
+    "lead_read.EgyDiscounts": 3125,
     "lead_new.EgyDiscounts": 26,
-    "lead_read.AmazonEgyptOffers": 3280,
-    "lead_new.AmazonEgyptOffers": 70,
-    "direct_image_source": 58,
+    "lead_read.AmazonEgyptOffers": 3300,
+    "lead_new.AmazonEgyptOffers": 75,
+    "direct_image_source": 60,
     "lead_published.AmazonEgyptOffers": 14,
-    "direct_single": 62,
-    "fb_skipped_cap": 64,
+    "direct_single": 63,
+    "fb_skipped_cap": 66,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 30,
-    "direct_grouped": 4,
+    "lead_published.Mego_Reviews": 32,
+    "direct_grouped": 5,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 55,
+    "direct_deferred_run_cap": 60,
     "lead_published.Deals3alMashy": 14,
     "lead_published.EgyDiscounts": 8,
-    "skip_on_channel": 21,
+    "skip_on_channel": 22,
     "direct_image_source_split": 2,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 4,
@@ -16825,16 +16837,23 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T13:25:32+02:00",
+   "at": "2026-12-23T13:31:09+02:00",
    "stats": {
-    "lead_read.Mego_Reviews": 40,
-    "lead_new.Mego_Reviews": 0,
+    "lead_read.Mego_Reviews": 20,
+    "lead_new.Mego_Reviews": 3,
+    "skip_on_channel": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 1,
+    "fb_skipped_cap": 2,
+    "direct_grouped": 1,
     "lead_read.Deals3alMashy": 19,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 5,
+    "direct_deferred_run_cap": 5
    }
   },
   "block_log": [
@@ -20398,6 +20417,18 @@
    "Mego_Reviews/34865": {
     "h": "bdeeedda98764f53",
     "t": 1798024828.8718739
+   },
+   "Mego_Reviews/34866": {
+    "h": "06f2801b25491a7b",
+    "t": 1798025432.4717097
+   },
+   "Mego_Reviews/34867": {
+    "h": "ae9429d2c240302f",
+    "t": 1798025432.4717097
+   },
+   "Mego_Reviews/34868": {
+    "h": "80a7e3b5b412f78d",
+    "t": 1798025432.4717097
    }
   },
   "done": {
@@ -21214,6 +21245,33 @@
       "price": 161.0
      }
     }
+   },
+   "Mego_Reviews/34866": {
+    "t": 1798025432.4717097,
+    "deals": {
+     "B0CXQ37R7D": {
+      "seg": "e64f3cac5a3eaf02",
+      "price": 399.0
+     }
+    }
+   },
+   "Mego_Reviews/34867": {
+    "t": 1798025432.4717097,
+    "deals": {
+     "B092TSN465": {
+      "seg": "6b87af044011e3e3",
+      "price": 1181.0
+     }
+    }
+   },
+   "Mego_Reviews/34868": {
+    "t": 1798025432.4717097,
+    "deals": {
+     "grp:c0e99e1992aff3c3": {
+      "seg": "b764a31b1da45c95",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -21879,6 +21937,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B07X4GDD7W?tag=offershunte0f-21",
     "price": 161.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3579": {
+    "fp": "زيت محرك من شل بلزوجه 15w 50، سعه|1181.00",
+    "hash": "a608b21cbd7a61f3",
+    "t": 1798025432.4717097,
+    "asin": "B092TSN465",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B092TSN465?tag=offershunte0f-21",
+    "price": 1181.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3580": {
+    "fp": null,
+    "hash": "866332300ea63947",
+    "t": 1798025432.4717097,
+    "asin": "grp:c0e99e1992aff3c3",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=Disney&i=fashion&rh=n%3A18018165031%2Cp_123%3A186938%2Cp_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&dc=&tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
@@ -22891,6 +22971,24 @@
    "price": 161.0,
    "t": 1798024828.8718739,
    "asin": "B07X4GDD7W"
+  },
+  "B092TSN465": {
+   "tokens": [
+    "زيت",
+    "محرك",
+    "من",
+    "شل",
+    "بلزوجه",
+    "15w",
+    "50",
+    "سعه",
+    "لترات",
+    "عبوه",
+    "واحده"
+   ],
+   "price": 1181.0,
+   "t": 1798025432.4717097,
+   "asin": "B092TSN465"
   }
  },
  "price_history": {
