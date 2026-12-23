@@ -40,7 +40,7 @@
     ],
     "weekly_live": false,
     "timezone": "Africa/Cairo",
-    "max_alerts_per_day": 30,
+    "max_alerts_per_day": 10000,
     "quiet_hours": {
       "start": "02:00",
       "end": "07:00"
@@ -91,7 +91,7 @@
     "standby_stall_hours": 24,
     "lead_blocked_cooldown_minutes": 45,
     "quality": {
-      "enabled": true,
+      "enabled": false,
       "daily_cap": 30,
       "hourly_cap": 2,
       "min_discount": 30,
@@ -102,7 +102,7 @@
       "history_max_above_lowest": 5,
       "history_min_saving": 100,
       "grouped_min_discount": 25,
-      "_note": "Strongest deals only (~20-30/day): price judged vs observed history (median/lowest), list discount is a weak signal; unproven products need 40%+ and 150+ EGP saving (or 30%+ and 1000+). Over-cap/below-gate discarded, never queued."
+      "_note": "Quality gate DISABLED by owner Dec 23 2026: publish source-channel deals like before, no daily/hourly caps. Thresholds kept for possible re-enable."
     }
   },
   "sources": [
