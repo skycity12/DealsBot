@@ -11779,6 +11779,14 @@
   "B0FRN787QX": {
    "price": 4568.0,
    "t": 1798024250.7364724
+  },
+  "B0H3KRMZYT": {
+   "price": 200.0,
+   "t": 1798024836.2375908
+  },
+  "B07X4GDD7W": {
+   "price": 161.0,
+   "t": 1798024848.3960216
   }
  },
  "fps": {
@@ -14209,13 +14217,12 @@
   "دراجه m8 gb للاطفال بعمر 10 سنوات، مقاس|2857.45": 1798023329.181818,
   "شوايه كهرباييه من اي هوم kb 6000 اسود|499.00": 1798023631.4695785,
   "موزع مبرد مياه pd002، 3 عروات 109 سم|4568.00": 1798024243.169201,
-  "لما تشتري قطعتين بالخصم|1115.00": 1798024243.169201
+  "لما تشتري قطعتين بالخصم|1115.00": 1798024243.169201,
+  "بن شاهين شرقي ساده وسط 200 جم|200.00": 1798024828.8718739,
+  "3 بانتي للنساء من ديفاكتو مقاس s|161.00": 1798024828.8718739
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19331": 1797765630.4664016,
-   "Deals3alMashy/19332": 1797765630.4664016,
-   "EgyDiscounts/14345": 1797765630.4664016,
    "Mego_Reviews/34688": 1797765928.29069,
    "Deals3alMashy/19333": 1797765928.29069,
    "Deals3alMashy/19334": 1797765928.29069,
@@ -14811,7 +14818,9 @@
    "Mego_Reviews/34863": 1798024243.169201,
    "AmazonEgyptOffers/24312": 1798024243.169201,
    "AmazonEgyptOffers/24313": 1798024243.169201,
-   "AmazonEgyptOffers/24314": 1798024243.169201
+   "AmazonEgyptOffers/24314": 1798024243.169201,
+   "Mego_Reviews/34864": 1798024828.8718739,
+   "Mego_Reviews/34865": 1798024828.8718739
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16787,24 +16796,24 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 3640,
-    "lead_new.Mego_Reviews": 45,
+    "lead_read.Mego_Reviews": 3680,
+    "lead_new.Mego_Reviews": 47,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3034,
+    "lead_read.Deals3alMashy": 3053,
     "lead_new.Deals3alMashy": 37,
     "direct_split": 28,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3068,
+    "lead_read.EgyDiscounts": 3087,
     "lead_new.EgyDiscounts": 26,
-    "lead_read.AmazonEgyptOffers": 3240,
+    "lead_read.AmazonEgyptOffers": 3260,
     "lead_new.AmazonEgyptOffers": 70,
-    "direct_image_source": 56,
+    "direct_image_source": 58,
     "lead_published.AmazonEgyptOffers": 14,
-    "direct_single": 60,
-    "fb_skipped_cap": 62,
+    "direct_single": 62,
+    "fb_skipped_cap": 64,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 28,
+    "lead_published.Mego_Reviews": 30,
     "direct_grouped": 4,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 55,
@@ -16819,10 +16828,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T13:15:37+02:00",
+   "at": "2026-12-23T13:21:00+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 40,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 19,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -20384,6 +20397,14 @@
    "AmazonEgyptOffers/24314": {
     "h": "a9108053e16873d6",
     "t": 1798024243.169201
+   },
+   "Mego_Reviews/34864": {
+    "h": "365498dfe951860d",
+    "t": 1798024828.8718739
+   },
+   "Mego_Reviews/34865": {
+    "h": "bdeeedda98764f53",
+    "t": 1798024828.8718739
    }
   },
   "done": {
@@ -21182,6 +21203,24 @@
       "price": 499.0
      }
     }
+   },
+   "Mego_Reviews/34864": {
+    "t": 1798024828.8718739,
+    "deals": {
+     "B0H3KRMZYT": {
+      "seg": "d154160cc10b670d",
+      "price": 200.0
+     }
+    }
+   },
+   "Mego_Reviews/34865": {
+    "t": 1798024828.8718739,
+    "deals": {
+     "B07X4GDD7W": {
+      "seg": "59347523cff86b1d",
+      "price": 161.0
+     }
+    }
    }
   },
   "repairs": {
@@ -21825,6 +21864,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FN4BTTP8?tag=offershunte0f-21",
     "price": 1115.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3577": {
+    "fp": "بن شاهين شرقي ساده وسط 200 جم|200.00",
+    "hash": "7124f5e18d043d89",
+    "t": 1798024828.8718739,
+    "asin": "B0H3KRMZYT",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H3KRMZYT?tag=offershunte0f-21",
+    "price": 200.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3578": {
+    "fp": "3 بانتي للنساء من ديفاكتو مقاس s|161.00",
+    "hash": "f9a8f003ea01b940",
+    "t": 1798024828.8718739,
+    "asin": "B07X4GDD7W",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07X4GDD7W?tag=offershunte0f-21",
+    "price": 161.0,
     "list_price": null,
     "disc": 0
    }
@@ -22811,6 +22872,32 @@
    "price": 1115.0,
    "t": 1798024243.169201,
    "asin": "B0FN4BTTP8"
+  },
+  "B0H3KRMZYT": {
+   "tokens": [
+    "بن",
+    "شاهين",
+    "شرقي",
+    "ساده",
+    "وسط",
+    "200",
+    "جم"
+   ],
+   "price": 200.0,
+   "t": 1798024828.8718739,
+   "asin": "B0H3KRMZYT"
+  },
+  "B07X4GDD7W": {
+   "tokens": [
+    "بانتي",
+    "للنساء",
+    "من",
+    "ديفاكتو",
+    "مقاس"
+   ],
+   "price": 161.0,
+   "t": 1798024828.8718739,
+   "asin": "B07X4GDD7W"
   }
  },
  "price_history": {
