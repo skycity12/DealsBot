@@ -12011,6 +12011,14 @@
   "B08X6R21RQ": {
    "price": 42.0,
    "t": 1798044950.0320733
+  },
+  "B0H7PXKWPC": {
+   "price": 107.0,
+   "t": 1798045248.5879693
+  },
+  "B0CZ3MJM66": {
+   "price": 255.0,
+   "t": 1798045262.406347
   }
  },
  "fps": {
@@ -14503,11 +14511,12 @@
   "لعبه حصاله الكترونيه بنمط جهاز صراف الي صغير،|347.00": 1798042231.6544087,
   "برطمان مخلل مختلط من العجيبي، 1 كيلوجرام|38.00": 1798043429.4658275,
   "حلاوه بالشوكولاته قابله للدهن من البوادي 300 جرام|63.00": 1798044930.8255947,
-  "صوص شطه حاره من هاينز، وزن 165 جرام|42.00": 1798044930.8255947
+  "صوص شطه حاره من هاينز، وزن 165 جرام|42.00": 1798044930.8255947,
+  "زيت عباد الشمس المعصور علي البارد من بيوهايا،|107.00": 1798045232.7330887,
+  "بنطلون كاروت مرتفع الخصر برباط للنساء من كوتون|255.00": 1798045232.7330887
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19352": 1797786028.3123524,
    "Deals3alMashy/19353": 1797786334.5909722,
    "Deals3alMashy/19354": 1797786643.449928,
    "AmazonEgyptOffers/24172": 1797786643.449928,
@@ -15126,7 +15135,10 @@
    "Mego_Reviews/34889": 1798043429.4658275,
    "Deals3alMashy/19576": 1798043743.226105,
    "AmazonEgyptOffers/24348": 1798043743.226105,
-   "Mego_Reviews/34890": 1798044042.4318855
+   "Mego_Reviews/34890": 1798044042.4318855,
+   "Mego_Reviews/34891": 1798045232.7330887,
+   "Deals3alMashy/19577": 1798045232.7330887,
+   "Deals3alMashy/19578": 1798045232.7330887
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17102,55 +17114,58 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5060,
-    "lead_new.Mego_Reviews": 74,
+    "lead_read.Mego_Reviews": 5080,
+    "lead_new.Mego_Reviews": 75,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 4409,
-    "lead_new.Deals3alMashy": 83,
-    "direct_split": 58,
+    "lead_read.Deals3alMashy": 4429,
+    "lead_new.Deals3alMashy": 87,
+    "direct_split": 62,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4440,
+    "lead_read.EgyDiscounts": 4460,
     "lead_new.EgyDiscounts": 39,
-    "lead_read.AmazonEgyptOffers": 4700,
-    "lead_new.AmazonEgyptOffers": 142,
-    "direct_image_source": 121,
+    "lead_read.AmazonEgyptOffers": 4720,
+    "lead_new.AmazonEgyptOffers": 146,
+    "direct_image_source": 122,
     "lead_published.AmazonEgyptOffers": 31,
-    "direct_single": 122,
-    "fb_skipped_cap": 130,
+    "direct_single": 124,
+    "fb_skipped_cap": 132,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 50,
     "direct_grouped": 13,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 114,
-    "lead_published.Deals3alMashy": 38,
+    "direct_deferred_run_cap": 120,
+    "lead_published.Deals3alMashy": 40,
     "lead_published.EgyDiscounts": 16,
-    "skip_on_channel": 59,
-    "direct_image_source_split": 9,
+    "skip_on_channel": 62,
+    "direct_image_source_split": 10,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 7,
     "direct_skip_fingerprint": 5,
     "direct_skip_review": 1,
-    "direct_skip_duplicate_product": 3
+    "direct_skip_duplicate_product": 4
    }
   },
   "last_run": {
-   "at": "2026-12-23T18:55:57+02:00",
+   "at": "2026-12-23T19:01:17+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "skip_on_channel": 3,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 4,
     "direct_split": 4,
-    "direct_image_source_split": 2,
+    "direct_skip_duplicate_product": 1,
+    "direct_image_source_split": 1,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1,
+    "direct_image_source": 1,
+    "direct_deferred_run_cap": 6,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 4
    }
   },
   "block_log": [
@@ -21094,6 +21109,18 @@
    "Mego_Reviews/34890": {
     "h": "f4ca763710770f2f",
     "t": 1798044042.4318855
+   },
+   "Mego_Reviews/34891": {
+    "h": "e699b9f46f5fdea6",
+    "t": 1798045232.7330887
+   },
+   "Deals3alMashy/19577": {
+    "h": "1c58d01cfa866838",
+    "t": 1798045232.7330887
+   },
+   "Deals3alMashy/19578": {
+    "h": "07d21b8cf54c72c5",
+    "t": 1798045232.7330887
    }
   },
   "done": {
@@ -22790,15 +22817,41 @@
     }
    },
    "Deals3alMashy/19577": {
-    "t": 1798044930.8255947,
+    "t": 1798045232.7330887,
     "deals": {
      "B0C3YSB1BG": {
-      "seg": "825c788efd7e5805",
+      "seg": "fc63ad8e66c5309d",
       "price": 63.0
      },
      "B08X6R21RQ": {
-      "seg": "67bcf991dbb0396b",
+      "seg": "dd85130b9704e50e",
       "price": 42.0
+     },
+     "B0C3YSFNH4": {
+      "seg": "a4ecfd9dbec36483",
+      "price": 61.0
+     },
+     "B0H7PXKWPC": {
+      "seg": "ef3457ec40d18e51",
+      "price": 107.0
+     }
+    }
+   },
+   "Mego_Reviews/34891": {
+    "t": 1798045232.7330887,
+    "deals": {
+     "B07QJ7SWHN": {
+      "seg": "3ffe9d7f90cdd6d2",
+      "price": 466.65
+     }
+    }
+   },
+   "Deals3alMashy/19578": {
+    "t": 1798045232.7330887,
+    "deals": {
+     "B0CZ3MJM66": {
+      "seg": "3fae0ac67bfca087",
+      "price": 255.0
      }
     }
    }
@@ -24227,6 +24280,28 @@
     "price": 42.0,
     "list_price": 55.0,
     "disc": 23
+   },
+   "3648": {
+    "fp": "زيت عباد الشمس المعصور علي البارد من بيوهايا،|107.00",
+    "hash": "4a383e9bf63318ae",
+    "t": 1798045232.7330887,
+    "asin": "B0H7PXKWPC",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0H7PXKWPC?tag=offershunte0f-21",
+    "price": 107.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3649": {
+    "fp": "بنطلون كاروت مرتفع الخصر برباط للنساء من كوتون|255.00",
+    "hash": "f77ea3b866da3340",
+    "t": 1798045232.7330887,
+    "asin": "B0CZ3MJM66",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CZ3MJM66?tag=offershunte0f-21",
+    "price": 255.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -26256,6 +26331,43 @@
    "price": 42.0,
    "t": 1798044930.8255947,
    "asin": "B08X6R21RQ"
+  },
+  "B0H7PXKWPC": {
+   "tokens": [
+    "زيت",
+    "عباد",
+    "الشمس",
+    "المعصور",
+    "علي",
+    "البارد",
+    "من",
+    "بيوهايا",
+    "250",
+    "غرام",
+    "زيت",
+    "عباد",
+    "الشمس"
+   ],
+   "price": 107.0,
+   "t": 1798045232.7330887,
+   "asin": "B0H7PXKWPC"
+  },
+  "B0CZ3MJM66": {
+   "tokens": [
+    "بنطلون",
+    "كاروت",
+    "مرتفع",
+    "الخصر",
+    "برباط",
+    "للنساء",
+    "من",
+    "كوتون",
+    "قطعه",
+    "واحده"
+   ],
+   "price": 255.0,
+   "t": 1798045232.7330887,
+   "asin": "B0CZ3MJM66"
   }
  },
  "price_history": {
