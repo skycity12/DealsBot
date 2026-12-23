@@ -1369,6 +1369,61 @@ def clean_caption(caption, grouped=False):
     return cleaned, issues
 
 
+def pre_publish_issues(caption, grouped, title, price, list_price, link,
+                       clean_issues=(), source_channels=()):
+    """Final mistake check before anything goes out (owner, Dec 23 2026:
+    publish source deals normally, but review well so no post carries an
+    error). This is NOT a quality gate — it never judges whether a deal is
+    strong enough, only whether the post itself is correct and complete:
+    a readable title, a real price line that matches the parsed price, a
+    discount % that matches the two prices, a buy link, and no leaked
+    source-channel name/link. Returns a list of blocking issue names;
+    empty means publish."""
+    issues = []
+    text = caption or ""
+    clean_t = clean_title(title or "")
+    if len(clean_t) < 8 or clean_t.lower() in ("offer link", "offers link", "link"):
+        issues.append("bad_title")
+    if not link or not str(link).startswith("http"):
+        issues.append("no_link")
+    low = text.lower()
+    if "t.me/" in low:
+        issues.append("source_link_leak")
+    for ch in source_channels or ():
+        name = str(ch).lstrip("@").strip().lower()
+        if name and ("@" + name in low
+                     or re.search(r"(?<![a-z0-9_])" + re.escape(name) + r"(?![a-z0-9_])", low)):
+            issues.append("source_name_leak")
+            break
+    if grouped:
+        if "تشكيلة عروض" not in text:
+            issues.append("grouped_title_missing")
+        return issues
+    if not price or price <= 0:
+        # a source post with no readable price still goes out (established
+        # behaviour; the caption invents no price and points at the link) —
+        # but it must not carry a price/discount line we cannot verify
+        if "✅" in text or "📉" in text:
+            issues.append("unverified_price_line")
+        return issues
+    # the printed price must be the parsed price (Arabic digits normalised)
+    m = re.search(r"✅[^\n]*?([0-9][0-9,]*(?:\.[0-9]+)?)", text.translate(_AR_DIGITS))
+    if not m:
+        issues.append("price_line_missing")
+    elif abs(float(m.group(1).replace(",", "")) - float(price)) > 0.01:
+        issues.append("price_line_mismatch")
+    if list_price and list_price > price:
+        m = re.search(r"📉[^\n]*?(\d{1,3})\s*%", text.translate(_AR_DIGITS))
+        want = min(99, math.floor((1 - price / list_price) * 100))
+        if not m:
+            issues.append("discount_line_missing")
+        elif int(m.group(1)) != want:
+            issues.append("discount_line_mismatch")
+    elif "📉" in text:
+        issues.append("discount_without_list_price")
+    return issues
+
+
 def _caption_fp(caption):
     return hashlib.sha1((caption or "").encode("utf-8", "replace")).hexdigest()[:16]
 
@@ -1816,12 +1871,23 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
                         _record_done(book, pid, asin, seg_hash, price, now)
                         continue
                     link = deal["link"] or _product_link(sc, asin, s, deal.get("url"))
+                    if list_price and price and list_price <= price:
+                        list_price = None   # a "was" price at/below today's is an error, drop it
                     caption = caption_for(sc, s, title, price, list_price,
                                           read_specs(seg_lines, title, price, list_price, condition)
                                           if s.get("direct_specs", True) else None,
                                           read_reference(seg_text) if not grouped else None,
                                           condition, grouped)
                     caption, _issues = clean_caption(caption, grouped)
+                    review = pre_publish_issues(
+                        caption, grouped, title, price, list_price, link,
+                        clean_issues=_issues, source_channels=chans)
+                    if review:
+                        sc.bump(ctx, "direct_skip_review")
+                        print(f"[direct] {pid}: {asin} held by pre-publish review "
+                              f"({', '.join(review)}) -> not published")
+                        _record_done(book, pid, asin, seg_hash, price, now)
+                        continue
                     card = None
                     text_only = pid.split("/")[0].lower() in {
                         str(c).lstrip("@").lower()
