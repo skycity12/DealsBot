@@ -12175,6 +12175,10 @@
   "B07V2WSPBN": {
    "price": 310.0,
    "t": 1798057536.0223885
+  },
+  "B0FWCV42VT": {
+   "price": 77.99,
+   "t": 1798057835.03514
   }
  },
  "fps": {
@@ -14715,12 +14719,11 @@
   "بيكو مفرمه طعام 500 واط سعه 1 1|999.00": 1798056629.0596304,
   "تيشيرت بيسيك للرجال بقصه ضيقه قصه ضيقه مصنوع|292.00": 1798056924.7366447,
   "عطر الورنج او دي تواليت برايحه عطر تدوم|310.00": 1798057530.971518,
-  "ماكينه صنع القهوه قابله للبرمجه بشاشه ال سي|2937.00": 1798057530.971518
+  "ماكينه صنع القهوه قابله للبرمجه بشاشه ال سي|2937.00": 1798057530.971518,
+  "لفه اكياس قمامه من الفتح، 30 قطعه، مقاس|77.99": 1798057826.6260147
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14359": 1797798638.159768,
-   "AmazonEgyptOffers/24188": 1797798638.159768,
    "EgyDiscounts/14361": 1797798930.6605623,
    "Mego_Reviews/34715": 1797799227.4076743,
    "Mego_Reviews/34716": 1797799227.4076743,
@@ -15370,7 +15373,8 @@
    "Deals3alMashy/19607": 1798056629.0596304,
    "Deals3alMashy/19608": 1798056924.7366447,
    "Deals3alMashy/19609": 1798057530.971518,
-   "Deals3alMashy/19610": 1798057530.971518
+   "Deals3alMashy/19610": 1798057530.971518,
+   "AmazonEgyptOffers/24358": 1798057826.6260147
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17346,21 +17350,21 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5900,
+    "lead_read.Mego_Reviews": 5920,
     "lead_new.Mego_Reviews": 98,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 5249,
+    "lead_read.Deals3alMashy": 5269,
     "lead_new.Deals3alMashy": 132,
     "direct_split": 82,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 5280,
+    "lead_read.EgyDiscounts": 5300,
     "lead_new.EgyDiscounts": 60,
-    "lead_read.AmazonEgyptOffers": 5540,
-    "lead_new.AmazonEgyptOffers": 213,
-    "direct_image_source": 164,
-    "lead_published.AmazonEgyptOffers": 37,
-    "direct_single": 170,
-    "fb_skipped_cap": 184,
+    "lead_read.AmazonEgyptOffers": 5560,
+    "lead_new.AmazonEgyptOffers": 214,
+    "direct_image_source": 165,
+    "lead_published.AmazonEgyptOffers": 38,
+    "direct_single": 171,
+    "fb_skipped_cap": 185,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 68,
@@ -17379,20 +17383,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T22:25:53+02:00",
+   "at": "2026-12-23T22:30:42+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -21636,6 +21640,10 @@
    "Deals3alMashy/19610": {
     "h": "e04cf56e78d78376",
     "t": 1798057530.971518
+   },
+   "AmazonEgyptOffers/24358": {
+    "h": "5d36c414e7bbdf51",
+    "t": 1798057826.6260147
    }
   },
   "done": {
@@ -24045,6 +24053,15 @@
       "price": 2937.0
      }
     }
+   },
+   "AmazonEgyptOffers/24358": {
+    "t": 1798057826.6260147,
+    "deals": {
+     "B0FWCV42VT": {
+      "seg": "d062df9ae84385a2",
+      "price": 77.99
+     }
+    }
    }
   },
   "repairs": {
@@ -26076,6 +26093,17 @@
     "price": 2937.0,
     "list_price": 4998.0,
     "disc": 41
+   },
+   "3703": {
+    "fp": "لفه اكياس قمامه من الفتح، 30 قطعه، مقاس|77.99",
+    "hash": "cd60333aa628af03",
+    "t": 1798057826.6260147,
+    "asin": "B0FWCV42VT",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FWCV42VT?tag=offershunte0f-21",
+    "price": 77.99,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -28991,6 +29019,24 @@
    "price": 2937.0,
    "t": 1798057530.971518,
    "asin": "B07TKKDYN3"
+  },
+  "B0FWCV42VT": {
+   "tokens": [
+    "لفه",
+    "اكياس",
+    "قمامه",
+    "من",
+    "الفتح",
+    "30",
+    "قطعه",
+    "مقاس",
+    "40",
+    "60",
+    "سم"
+   ],
+   "price": 77.99,
+   "t": 1798057826.6260147,
+   "asin": "B0FWCV42VT"
   }
  },
  "price_history": {
