@@ -12039,6 +12039,14 @@
   "grp:0682e7f01572a81f": {
    "price": 1.0,
    "t": 1798046137.3027976
+  },
+  "grp:e28ab831b4599324": {
+   "price": 1.0,
+   "t": 1798046436.0487518
+  },
+  "B09F3P5Y72": {
+   "price": 5966.0,
+   "t": 1798046446.4521012
   }
  },
  "fps": {
@@ -14537,11 +14545,11 @@
   "حامل اجهزه الكترونيه متنقله من جويروم بمقاس عالمي|256.00": 1798045528.257142,
   "كورونا ويفر مونشي نباتي|92.00": 1798045854.843588,
   "بسكويت ويفر مونشي بالشوكولاته والبندق من كورونا|89.00": 1798045854.843588,
-  "ويفر كورونا بنكهه الفانيليا|92.00": 1798046131.6206775
+  "ويفر كورونا بنكهه الفانيليا|92.00": 1798046131.6206775,
+  "طقم اواني الطبخ من الدهان، مصنوع من الستانلس|5966.00": 1798046425.954968
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19358": 1797787228.69553,
    "Mego_Reviews/34709": 1797787533.8844874,
    "Deals3alMashy/19359": 1797787533.8844874,
    "AmazonEgyptOffers/24173": 1797787829.5290349,
@@ -15161,7 +15169,10 @@
    "Deals3alMashy/19579": 1798045528.257142,
    "Deals3alMashy/19580": 1798045854.843588,
    "Mego_Reviews/34893": 1798046131.6206775,
-   "Deals3alMashy/19581": 1798046131.6206775
+   "Deals3alMashy/19581": 1798046131.6206775,
+   "Mego_Reviews/34894": 1798046425.954968,
+   "Mego_Reviews/34895": 1798046425.954968,
+   "Deals3alMashy/19582": 1798046425.954968
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17137,30 +17148,30 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5140,
-    "lead_new.Mego_Reviews": 78,
+    "lead_read.Mego_Reviews": 5160,
+    "lead_new.Mego_Reviews": 80,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 4489,
-    "lead_new.Deals3alMashy": 95,
+    "lead_read.Deals3alMashy": 4509,
+    "lead_new.Deals3alMashy": 98,
     "direct_split": 68,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4520,
-    "lead_new.EgyDiscounts": 40,
-    "lead_read.AmazonEgyptOffers": 4780,
-    "lead_new.AmazonEgyptOffers": 168,
-    "direct_image_source": 126,
+    "lead_read.EgyDiscounts": 4540,
+    "lead_new.EgyDiscounts": 41,
+    "lead_read.AmazonEgyptOffers": 4800,
+    "lead_new.AmazonEgyptOffers": 176,
+    "direct_image_source": 128,
     "lead_published.AmazonEgyptOffers": 31,
-    "direct_single": 128,
-    "fb_skipped_cap": 138,
+    "direct_single": 129,
+    "fb_skipped_cap": 140,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 52,
-    "direct_grouped": 15,
+    "lead_published.Mego_Reviews": 53,
+    "direct_grouped": 16,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 148,
-    "lead_published.Deals3alMashy": 44,
+    "direct_deferred_run_cap": 159,
+    "lead_published.Deals3alMashy": 45,
     "lead_published.EgyDiscounts": 16,
-    "skip_on_channel": 65,
+    "skip_on_channel": 66,
     "direct_image_source_split": 13,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 7,
@@ -17170,22 +17181,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T19:16:06+02:00",
+   "at": "2026-12-23T19:21:06+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
+    "lead_new.Mego_Reviews": 2,
+    "skip_on_channel": 1,
+    "direct_image_source": 2,
     "lead_published.Mego_Reviews": 1,
     "direct_grouped": 1,
     "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 4,
-    "direct_split": 3,
-    "skip_on_channel": 2,
-    "direct_image_source_split": 1,
+    "lead_new.Deals3alMashy": 3,
     "lead_published.Deals3alMashy": 1,
     "direct_single": 1,
-    "direct_deferred_run_cap": 12,
+    "direct_deferred_run_cap": 11,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
@@ -21165,6 +21174,18 @@
    "Deals3alMashy/19581": {
     "h": "ab99870b4cfe92ba",
     "t": 1798046131.6206775
+   },
+   "Mego_Reviews/34894": {
+    "h": "3160a48d3583fc34",
+    "t": 1798046425.954968
+   },
+   "Mego_Reviews/34895": {
+    "h": "a0365db45ac66cdc",
+    "t": 1798046425.954968
+   },
+   "Deals3alMashy/19582": {
+    "h": "542a3b7a0d36e13d",
+    "t": 1798046425.954968
    }
   },
   "done": {
@@ -22951,6 +22972,33 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/34894": {
+    "t": 1798046425.954968,
+    "deals": {
+     "B08MVSZ79P": {
+      "seg": "d5f7802e0088d3b1",
+      "price": 429.0
+     }
+    }
+   },
+   "Mego_Reviews/34895": {
+    "t": 1798046425.954968,
+    "deals": {
+     "grp:e28ab831b4599324": {
+      "seg": "f3d80b7d5f3d7e22",
+      "price": null
+     }
+    }
+   },
+   "Deals3alMashy/19582": {
+    "t": 1798046425.954968,
+    "deals": {
+     "B09F3P5Y72": {
+      "seg": "496615aa95ff1fbe",
+      "price": 5966.0
+     }
+    }
    }
   },
   "repairs": {
@@ -24463,6 +24511,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B09WLSYZ8H?th=1&psc=1&tag=offershunte0f-21",
     "price": 92.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3656": {
+    "fp": null,
+    "hash": "9b5802bb5fcc9184",
+    "t": 1798046425.954968,
+    "asin": "grp:e28ab831b4599324",
+    "img": "source",
+    "link": "https://www.amazon.eg/-/en/promotion/psp/A2OFA8GRY72QPX?tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "3657": {
+    "fp": "طقم اواني الطبخ من الدهان، مصنوع من الستانلس|5966.00",
+    "hash": "c9cb21900724f3b8",
+    "t": 1798046425.954968,
+    "asin": "B09F3P5Y72",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09F3P5Y72?th=1&psc=1&tag=offershunte0f-21",
+    "price": 5966.0,
     "list_price": null,
     "disc": 0
    }
@@ -26594,6 +26664,30 @@
    "price": 92.0,
    "t": 1798046131.6206775,
    "asin": "B09WLSYZ8H"
+  },
+  "B09F3P5Y72": {
+   "tokens": [
+    "طقم",
+    "اواني",
+    "الطبخ",
+    "من",
+    "الدهان",
+    "مصنوع",
+    "من",
+    "الستانلس",
+    "ستيل",
+    "باللون",
+    "الفضي",
+    "سهل",
+    "الاستخدام",
+    "يتكون",
+    "من",
+    "16",
+    "قطعه"
+   ],
+   "price": 5966.0,
+   "t": 1798046425.954968,
+   "asin": "B09F3P5Y72"
   }
  },
  "price_history": {
