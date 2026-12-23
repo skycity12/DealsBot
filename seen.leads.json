@@ -7733,8 +7733,8 @@
    "t": 1796925516.5425029
   },
   "B0HMRLKC7S": {
-   "price": 55.0,
-   "t": 1797768648.6344728
+   "price": 549.0,
+   "t": 1798031154.00658
   },
   "B0BPC57YW3": {
    "price": 221.0,
@@ -10790,7 +10790,7 @@
   },
   "B08WJNDTZZ": {
    "price": 50.0,
-   "t": 1797795360.0907407
+   "t": 1798031143.3420885
   },
   "B09LVNXX17": {
    "price": 6.0,
@@ -14335,7 +14335,9 @@
   "5ك رز من ريحانه|169.00": 1798030230.906704,
   "مكيف هواء سمارت ايكو انفرتر 1 5 حصان|19190.00": 1798030230.906704,
   "تيشرت للرجال من astk|166.00": 1798030830.9232574,
-  "1 منظف زجاج من فريدا 600 مل قطعتين|65.00": 1798030830.9232574
+  "1 منظف زجاج من فريدا 600 مل قطعتين|65.00": 1798030830.9232574,
+  "2 واقي ومنظف سيارات 3 في 1 من|50.00": 1798031133.4705791,
+  "3 اريال 10 كيلو داوني|549.00": 1798031133.4705791
  },
  "leads": {
   "posts": {
@@ -16926,31 +16928,31 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4100,
+    "lead_read.Mego_Reviews": 4120,
     "lead_new.Mego_Reviews": 56,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3449,
+    "lead_read.Deals3alMashy": 3469,
     "lead_new.Deals3alMashy": 53,
-    "direct_split": 35,
+    "direct_split": 39,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3480,
-    "lead_new.EgyDiscounts": 33,
-    "lead_read.AmazonEgyptOffers": 3740,
+    "lead_read.EgyDiscounts": 3500,
+    "lead_new.EgyDiscounts": 34,
+    "lead_read.AmazonEgyptOffers": 3760,
     "lead_new.AmazonEgyptOffers": 122,
     "direct_image_source": 85,
     "lead_published.AmazonEgyptOffers": 25,
-    "direct_single": 86,
-    "fb_skipped_cap": 92,
+    "direct_single": 88,
+    "fb_skipped_cap": 94,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 38,
     "direct_grouped": 9,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 98,
+    "direct_deferred_run_cap": 99,
     "lead_published.Deals3alMashy": 20,
-    "lead_published.EgyDiscounts": 12,
-    "skip_on_channel": 34,
-    "direct_image_source_split": 4,
+    "lead_published.EgyDiscounts": 14,
+    "skip_on_channel": 35,
+    "direct_image_source_split": 6,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 5,
     "direct_skip_fingerprint": 4,
@@ -16959,21 +16961,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T15:01:08+02:00",
+   "at": "2026-12-23T15:06:01+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 1,
     "direct_split": 4,
-    "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 1,
+    "skip_on_channel": 1,
+    "direct_image_source_split": 2,
+    "lead_published.EgyDiscounts": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
@@ -21886,11 +21887,19 @@
     }
    },
    "EgyDiscounts/14422": {
-    "t": 1798030830.9232574,
+    "t": 1798031133.4705791,
     "deals": {
      "B0BB2N6J5H": {
-      "seg": "256633e47d2e16e9",
+      "seg": "a7f51d389b55fb5e",
       "price": 65.0
+     },
+     "B08WJNDTZZ": {
+      "seg": "2861720634e934d4",
+      "price": 50.0
+     },
+     "B0HMRLKC7S": {
+      "seg": "c6ae4eeb62d7b423",
+      "price": 549.0
      }
     }
    }
@@ -22877,6 +22886,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0BB2N6J5H?th=1&tag=offershunte0f-21",
     "price": 65.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3608": {
+    "fp": "2 واقي ومنظف سيارات 3 في 1 من|50.00",
+    "hash": "50de3891b2e0a30a",
+    "t": 1798031133.4705791,
+    "asin": "B08WJNDTZZ",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B08WJNDTZZ?th=1&tag=offershunte0f-21",
+    "price": 50.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3609": {
+    "fp": "3 اريال 10 كيلو داوني|549.00",
+    "hash": "affbc146de39628d",
+    "t": 1798031133.4705791,
+    "asin": "B0HMRLKC7S",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0HMRLKC7S?th=1&tag=offershunte0f-21",
+    "price": 549.0,
     "list_price": null,
     "disc": 0
    }
@@ -24255,6 +24286,35 @@
    "price": 65.0,
    "t": 1798030830.9232574,
    "asin": "B0BB2N6J5H"
+  },
+  "B08WJNDTZZ": {
+   "tokens": [
+    "واقي",
+    "ومنظف",
+    "سيارات",
+    "في",
+    "من",
+    "فريدا",
+    "راسبيري",
+    "ايس",
+    "كريم",
+    "300",
+    "مل"
+   ],
+   "price": 50.0,
+   "t": 1798031133.4705791,
+   "asin": "B08WJNDTZZ"
+  },
+  "B0HMRLKC7S": {
+   "tokens": [
+    "اريال",
+    "10",
+    "كيلو",
+    "داوني"
+   ],
+   "price": 549.0,
+   "t": 1798031133.4705791,
+   "asin": "B0HMRLKC7S"
   }
  },
  "price_history": {
