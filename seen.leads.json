@@ -11963,6 +11963,10 @@
   "B0G46DSCC9": {
    "price": 165.0,
    "t": 1798039239.8357837
+  },
+  "B0DYZ3GNCL": {
+   "price": 19.0,
+   "t": 1798040144.308688
   }
  },
  "fps": {
@@ -14445,11 +14449,11 @@
   "بنطلون للرجال c3930ax بقصه مريحه ونسيج محبوك من|390.00": 1798037146.4781952,
   "تيشرت عصري بولو باكمام قصيره للرجال من سوتكس|165.00": 1798038930.5249443,
   "دعامه ركبه طبيه مع دعم السيليكون، شبكيه رماديه|165.00": 1798039230.4597886,
-  "6 منهم aa|139.00": 1798039834.1258278
+  "6 منهم aa|139.00": 1798039834.1258278,
+  "ماكينه حلاقه فلامينجو للنساء من ايليت شفره صلبه|19.00": 1798040131.3197546
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14356": 1797780930.795112,
    "Mego_Reviews/34703": 1797781546.488539,
    "Mego_Reviews/34704": 1797782856.8696346,
    "Mego_Reviews/34705": 1797782856.8696346,
@@ -15061,7 +15065,9 @@
    "Deals3alMashy/19571": 1798038930.5249443,
    "AmazonEgyptOffers/24343": 1798038930.5249443,
    "AmazonEgyptOffers/24344": 1798039230.4597886,
-   "Mego_Reviews/34882": 1798039834.1258278
+   "Mego_Reviews/34882": 1798039834.1258278,
+   "EgyDiscounts/14424": 1798040131.3197546,
+   "AmazonEgyptOffers/24345": 1798040131.3197546
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17037,21 +17043,21 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 4700,
+    "lead_read.Mego_Reviews": 4720,
     "lead_new.Mego_Reviews": 65,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 4049,
+    "lead_read.Deals3alMashy": 4069,
     "lead_new.Deals3alMashy": 76,
     "direct_split": 54,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 4080,
-    "lead_new.EgyDiscounts": 36,
-    "lead_read.AmazonEgyptOffers": 4340,
-    "lead_new.AmazonEgyptOffers": 138,
-    "direct_image_source": 109,
-    "lead_published.AmazonEgyptOffers": 29,
-    "direct_single": 112,
-    "fb_skipped_cap": 117,
+    "lead_read.EgyDiscounts": 4100,
+    "lead_new.EgyDiscounts": 37,
+    "lead_read.AmazonEgyptOffers": 4360,
+    "lead_new.AmazonEgyptOffers": 139,
+    "direct_image_source": 110,
+    "lead_published.AmazonEgyptOffers": 30,
+    "direct_single": 113,
+    "fb_skipped_cap": 118,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 45,
@@ -17060,7 +17066,7 @@
     "direct_deferred_run_cap": 112,
     "lead_published.Deals3alMashy": 32,
     "lead_published.EgyDiscounts": 15,
-    "skip_on_channel": 51,
+    "skip_on_channel": 52,
     "direct_image_source_split": 7,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 6,
@@ -17070,20 +17076,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T17:30:50+02:00",
+   "at": "2026-12-23T17:35:50+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "skip_on_channel": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -20947,6 +20954,14 @@
    "Mego_Reviews/34882": {
     "h": "db1b0bf57b882afe",
     "t": 1798039834.1258278
+   },
+   "EgyDiscounts/14424": {
+    "h": "ee1da1610e00b827",
+    "t": 1798040131.3197546
+   },
+   "AmazonEgyptOffers/24345": {
+    "h": "98b29e8853ea4e6d",
+    "t": 1798040131.3197546
    }
   },
   "done": {
@@ -22470,6 +22485,24 @@
       "price": 139.0
      }
     }
+   },
+   "EgyDiscounts/14424": {
+    "t": 1798040131.3197546,
+    "deals": {
+     "B0BTMJ6S8J": {
+      "seg": "93da6176f2d8785c",
+      "price": 124.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24345": {
+    "t": 1798040131.3197546,
+    "deals": {
+     "B0DYZ3GNCL": {
+      "seg": "00ce565770e7f902",
+      "price": 19.0
+     }
+    }
    }
   },
   "repairs": {
@@ -23740,6 +23773,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FXH9N788?tag=offershunte0f-21",
     "price": 139.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3634": {
+    "fp": "ماكينه حلاقه فلامينجو للنساء من ايليت شفره صلبه|19.00",
+    "hash": "9ff312272f9f37aa",
+    "t": 1798040131.3197546,
+    "asin": "B0DYZ3GNCL",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DYZ3GNCL?tag=offershunte0f-21",
+    "price": 19.0,
     "list_price": null,
     "disc": 0
    }
@@ -25586,6 +25630,24 @@
    "price": 139.0,
    "t": 1798039834.1258278,
    "asin": "B0FXH9N788"
+  },
+  "B0DYZ3GNCL": {
+   "tokens": [
+    "ماكينه",
+    "حلاقه",
+    "فلامينجو",
+    "للنساء",
+    "من",
+    "ايليت",
+    "شفره",
+    "صلبه",
+    "بلاتينيوم",
+    "لازاله",
+    "شعر"
+   ],
+   "price": 19.0,
+   "t": 1798040131.3197546,
+   "asin": "B0DYZ3GNCL"
   }
  },
  "price_history": {
