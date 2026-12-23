@@ -12195,6 +12195,10 @@
   "B0FWCBPXVL": {
    "price": 64.0,
    "t": 1798059642.2740333
+  },
+  "B0H8SM29M8": {
+   "price": 160.0,
+   "t": 1798060556.108036
   }
  },
  "fps": {
@@ -14743,12 +14747,11 @@
   "ايرفراير 2000 واط من لوما بيلا 8 لتر|3254.00": 1798059346.8081636,
   "جل استحمام كلير سكاي من فريدا 650 مل|87.75": 1798059346.8081636,
   "كبد دجاج وجزارد طازج من مفازه، 500 جرام|64.00": 1798059631.3608503,
-  "فريش غساله صحون 60 سم، 13 اعداد، تحكم|16299.00": 1798059631.3608503
+  "فريش غساله صحون 60 سم، 13 اعداد، تحكم|16299.00": 1798059631.3608503,
+  "خصومات ممتازه ب نصف|160.00": 1798060550.5362089
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19377": 1797801040.3338115,
-   "Deals3alMashy/19378": 1797801341.6992817,
    "Deals3alMashy/19379": 1797801632.039038,
    "Deals3alMashy/19380": 1797801928.9340844,
    "EgyDiscounts/14363": 1797801928.9340844,
@@ -15399,7 +15402,8 @@
    "AmazonEgyptOffers/24362": 1798059631.3608503,
    "AmazonEgyptOffers/24363": 1798059631.3608503,
    "AmazonEgyptOffers/24364": 1798059631.3608503,
-   "AmazonEgyptOffers/24365": 1798059930.022351
+   "AmazonEgyptOffers/24365": 1798059930.022351,
+   "EgyDiscounts/14443": 1798060550.5362089
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17375,21 +17379,21 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 6080,
+    "lead_read.Mego_Reviews": 6100,
     "lead_new.Mego_Reviews": 99,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 5429,
+    "lead_read.Deals3alMashy": 5449,
     "lead_new.Deals3alMashy": 133,
-    "direct_split": 84,
+    "direct_split": 90,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 5452,
-    "lead_new.EgyDiscounts": 63,
-    "lead_read.AmazonEgyptOffers": 5720,
+    "lead_read.EgyDiscounts": 5471,
+    "lead_new.EgyDiscounts": 64,
+    "lead_read.AmazonEgyptOffers": 5740,
     "lead_new.AmazonEgyptOffers": 227,
     "direct_image_source": 170,
     "lead_published.AmazonEgyptOffers": 41,
-    "direct_single": 178,
-    "fb_skipped_cap": 192,
+    "direct_single": 179,
+    "fb_skipped_cap": 193,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 69,
@@ -17397,10 +17401,10 @@
     "direct_image_none": 7,
     "direct_deferred_run_cap": 208,
     "lead_published.Deals3alMashy": 63,
-    "lead_published.EgyDiscounts": 25,
+    "lead_published.EgyDiscounts": 26,
     "skip_on_channel": 98,
-    "direct_image_source_split": 24,
-    "direct_skip_duplicate_caption": 2,
+    "direct_image_source_split": 25,
+    "direct_skip_duplicate_caption": 7,
     "direct_edited_reprocess": 9,
     "direct_skip_fingerprint": 5,
     "direct_skip_review": 1,
@@ -17408,14 +17412,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T23:10:32+02:00",
+   "at": "2026-12-23T23:16:04+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 6,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "direct_skip_duplicate_caption": 5,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -21709,6 +21719,10 @@
    "AmazonEgyptOffers/24365": {
     "h": "6df3682f49af191b",
     "t": 1798059930.022351
+   },
+   "EgyDiscounts/14443": {
+    "h": "89a35284a4cecaa2",
+    "t": 1798060550.5362089
    }
   },
   "done": {
@@ -24234,6 +24248,35 @@
       "price": 14669.0
      }
     }
+   },
+   "EgyDiscounts/14443": {
+    "t": 1798060550.5362089,
+    "deals": {
+     "B0H8SM29M8": {
+      "seg": "d2ec7c80a9396562",
+      "price": 160.0
+     },
+     "B0HFB38CVT": {
+      "seg": "27bdc1d8b0c2097a",
+      "price": 160.0
+     },
+     "B0DC5F7P3N": {
+      "seg": "4d8288728c2cefe0",
+      "price": 160.0
+     },
+     "B0B3DRMH8T": {
+      "seg": "966e445579f1354b",
+      "price": 160.0
+     },
+     "B0DC5DYDHL": {
+      "seg": "a7d023e5b4ddfde6",
+      "price": 160.0
+     },
+     "B0B3DPRH8G": {
+      "seg": "efc9e0923dd25884",
+      "price": 160.0
+     }
+    }
    }
   },
   "repairs": {
@@ -26351,6 +26394,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0H9Z17SBP?tag=offershunte0f-21",
     "price": 16299.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3711": {
+    "fp": "خصومات ممتازه ب نصف|160.00",
+    "hash": "4a472295e99194b0",
+    "t": 1798060550.5362089,
+    "asin": "B0H8SM29M8",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0H8SM29M8?tag=offershunte0f-21",
+    "price": 160.0,
     "list_price": null,
     "disc": 0
    }
@@ -29417,6 +29471,16 @@
    "price": 16299.0,
    "t": 1798059631.3608503,
    "asin": "B0H9Z17SBP"
+  },
+  "B0H8SM29M8": {
+   "tokens": [
+    "خصومات",
+    "ممتازه",
+    "نصف"
+   ],
+   "price": 160.0,
+   "t": 1798060550.5362089,
+   "asin": "B0H8SM29M8"
   }
  },
  "price_history": {
