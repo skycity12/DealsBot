@@ -12243,6 +12243,10 @@
   "B09W4FRCG2": {
    "price": 98.0,
    "t": 1798067436.340957
+  },
+  "B09H64Q28X": {
+   "price": 312.0,
+   "t": 1798069537.9286761
   }
  },
  "fps": {
@@ -14804,7 +14808,8 @@
   "خلاط يدوي 3 في 1 من بلاك اند|2549.00": 1798065942.7047372,
   "قطعه لكل حساب|2650.00": 1798066225.9450243,
   "مكواه بخار سمارت 1500 واط من اورايمو موديل|1549.00": 1798066827.323708,
-  "اداه خفق اللبن، اله كهرباييه صغيره محموله|98.00": 1798067430.1593752
+  "اداه خفق اللبن، اله كهرباييه صغيره محموله|98.00": 1798067430.1593752,
+  "مجفف شعر احترافي 4 في 1 pt v5|312.00": 1798069531.341367
  },
  "leads": {
   "posts": {
@@ -15453,7 +15458,8 @@
    "Deals3alMashy/19619": 1798067430.1593752,
    "Deals3alMashy/19620": 1798067743.7179382,
    "AmazonEgyptOffers/24367": 1798068640.4381566,
-   "EgyDiscounts/14447": 1798068937.8827214
+   "EgyDiscounts/14447": 1798068937.8827214,
+   "Deals3alMashy/19621": 1798069531.341367
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17440,34 +17446,38 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 420,
+    "lead_read.Mego_Reviews": 440,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 420,
-    "lead_new.Deals3alMashy": 8,
-    "lead_read.EgyDiscounts": 399,
+    "lead_read.Deals3alMashy": 440,
+    "lead_new.Deals3alMashy": 9,
+    "lead_read.EgyDiscounts": 418,
     "lead_new.EgyDiscounts": 6,
-    "lead_read.AmazonEgyptOffers": 420,
+    "lead_read.AmazonEgyptOffers": 440,
     "lead_new.AmazonEgyptOffers": 1,
     "direct_split": 9,
     "direct_skip_review": 6,
     "direct_image_source_split": 1,
     "lead_published.EgyDiscounts": 3,
-    "direct_single": 10,
-    "fb_skipped_cap": 10,
-    "direct_image_source": 9,
-    "lead_published.Deals3alMashy": 7,
+    "direct_single": 11,
+    "fb_skipped_cap": 11,
+    "direct_image_source": 10,
+    "lead_published.Deals3alMashy": 8,
     "skip_on_channel": 5,
     "direct_edited_reprocess": 2,
     "direct_skip_duplicate_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-24T01:40:33+02:00",
+   "at": "2026-12-24T01:45:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -21835,6 +21845,10 @@
    "EgyDiscounts/14447": {
     "h": "de07268c370d026d",
     "t": 1798068937.8827214
+   },
+   "Deals3alMashy/19621": {
+    "h": "1579c2d9fd6d0c68",
+    "t": 1798069531.341367
    }
   },
   "done": {
@@ -24566,6 +24580,15 @@
       "price": 15199.0
      }
     }
+   },
+   "Deals3alMashy/19621": {
+    "t": 1798069531.341367,
+    "deals": {
+     "B09H64Q28X": {
+      "seg": "67df78e26440baa3",
+      "price": 312.0
+     }
+    }
    }
   },
   "repairs": {
@@ -26826,6 +26849,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B09W4FRCG2?th=1&psc=1&tag=offershunte0f-21",
     "price": 98.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3724": {
+    "fp": "مجفف شعر احترافي 4 في 1 pt v5|312.00",
+    "hash": "19ff774fa9ec4547",
+    "t": 1798069531.341367,
+    "asin": "B09H64Q28X",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09H64Q28X?tag=offershunte0f-21",
+    "price": 312.0,
     "list_price": null,
     "disc": 0
    }
@@ -30129,6 +30163,24 @@
    "price": 98.0,
    "t": 1798067430.1593752,
    "asin": "B09W4FRCG2"
+  },
+  "B09H64Q28X": {
+   "tokens": [
+    "مجفف",
+    "شعر",
+    "احترافي",
+    "في",
+    "pt",
+    "v5",
+    "من",
+    "بوليتون",
+    "اسود",
+    "من",
+    "بولتن"
+   ],
+   "price": 312.0,
+   "t": 1798069531.341367,
+   "asin": "B09H64Q28X"
   }
  },
  "price_history": {
