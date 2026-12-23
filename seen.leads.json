@@ -3749,8 +3749,8 @@
    "t": 1797853548.821891
   },
   "B086HLZSCT": {
-   "price": 116.52,
-   "t": 1797077508.7650228
+   "price": 118.0,
+   "t": 1798059038.9615667
   },
   "B0BW6M4YVL": {
    "price": 689.98,
@@ -14726,7 +14726,8 @@
   "ماكينه صنع القهوه قابله للبرمجه بشاشه ال سي|2937.00": 1798057530.971518,
   "لفه اكياس قمامه من الفتح، 30 قطعه، مقاس|77.99": 1798057826.6260147,
   "1 لعبه مطابقه اشكال والوان البيض للاطفال من|112.00": 1798058128.7815793,
-  "2 انتيكس لعبه كره السله ميجا العايمه القابله|507.00": 1798058128.7815793
+  "2 انتيكس لعبه كره السله ميجا العايمه القابله|507.00": 1798058128.7815793,
+  "اداه لخفق اللبن والبيض كهرباييه محموله قابله لاعاده|118.00": 1798059032.3530076
  },
  "leads": {
   "posts": {
@@ -15378,7 +15379,8 @@
    "Deals3alMashy/19610": 1798057530.971518,
    "AmazonEgyptOffers/24358": 1798057826.6260147,
    "EgyDiscounts/14440": 1798058128.7815793,
-   "EgyDiscounts/14442": 1798058428.3382967
+   "EgyDiscounts/14442": 1798058428.3382967,
+   "Deals3alMashy/19611": 1798059032.3530076
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17354,28 +17356,28 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5980,
+    "lead_read.Mego_Reviews": 6000,
     "lead_new.Mego_Reviews": 98,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 5329,
-    "lead_new.Deals3alMashy": 132,
+    "lead_read.Deals3alMashy": 5349,
+    "lead_new.Deals3alMashy": 133,
     "direct_split": 84,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 5357,
+    "lead_read.EgyDiscounts": 5376,
     "lead_new.EgyDiscounts": 63,
-    "lead_read.AmazonEgyptOffers": 5620,
+    "lead_read.AmazonEgyptOffers": 5640,
     "lead_new.AmazonEgyptOffers": 214,
-    "direct_image_source": 165,
+    "direct_image_source": 166,
     "lead_published.AmazonEgyptOffers": 38,
-    "direct_single": 173,
-    "fb_skipped_cap": 187,
+    "direct_single": 174,
+    "fb_skipped_cap": 188,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 68,
     "direct_grouped": 20,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 203,
-    "lead_published.Deals3alMashy": 62,
+    "lead_published.Deals3alMashy": 63,
     "lead_published.EgyDiscounts": 25,
     "skip_on_channel": 93,
     "direct_image_source_split": 24,
@@ -17387,12 +17389,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T22:45:32+02:00",
+   "at": "2026-12-23T22:50:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -21652,6 +21658,10 @@
    "EgyDiscounts/14442": {
     "h": "914549c2e9a31492",
     "t": 1798058428.3382967
+   },
+   "Deals3alMashy/19611": {
+    "h": "d24790f1ac6a2e96",
+    "t": 1798059032.3530076
    }
   },
   "done": {
@@ -24096,6 +24106,15 @@
       "price": 2300.0
      }
     }
+   },
+   "Deals3alMashy/19611": {
+    "t": 1798059032.3530076,
+    "deals": {
+     "B086HLZSCT": {
+      "seg": "234a47eb2ac71e07",
+      "price": 118.0
+     }
+    }
    }
   },
   "repairs": {
@@ -26160,6 +26179,17 @@
     "price": 507.0,
     "list_price": null,
     "disc": 0
+   },
+   "3706": {
+    "fp": "اداه لخفق اللبن والبيض كهرباييه محموله قابله لاعاده|118.00",
+    "hash": "54a97b56be82dea1",
+    "t": 1798059032.3530076,
+    "asin": "B086HLZSCT",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B086HLZSCT?th=1&tag=offershunte0f-21",
+    "price": 118.0,
+    "list_price": 193.0,
+    "disc": 38
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -29131,6 +29161,36 @@
    "price": 507.0,
    "t": 1798058128.7815793,
    "asin": "B0FPBHXJCS"
+  },
+  "B086HLZSCT": {
+   "tokens": [
+    "اداه",
+    "لخفق",
+    "اللبن",
+    "والبيض",
+    "كهرباييه",
+    "محموله",
+    "قابله",
+    "لاعاده",
+    "الشحن",
+    "بمنفذ",
+    "usb",
+    "براس",
+    "من",
+    "الستانلس",
+    "ستيل",
+    "للقهوه",
+    "وصنع",
+    "الرغوه",
+    "للكابتشينو",
+    "والشوكولاته",
+    "الساخنه",
+    "من",
+    "شدهالتد"
+   ],
+   "price": 118.0,
+   "t": 1798059032.3530076,
+   "asin": "B086HLZSCT"
   }
  },
  "price_history": {
