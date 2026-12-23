@@ -12167,6 +12167,10 @@
   "B0FH6V4WY1": {
    "price": 91.0,
    "t": 1798056334.938006
+  },
+  "B0DGDNJHQL": {
+   "price": 292.0,
+   "t": 1798056929.8314443
   }
  },
  "fps": {
@@ -14704,7 +14708,8 @@
   "توفرت من جديد وبتخلص بسرعه|2300.00": 1798055430.79437,
   "بادي سبلاش برايحه العود من ماء الذهب 100|91.00": 1798056328.7963202,
   "غلايه كهرباييه، 1 7 لتر، 2200 وات، ابيض،|1356.00": 1798056629.0596304,
-  "بيكو مفرمه طعام 500 واط سعه 1 1|999.00": 1798056629.0596304
+  "بيكو مفرمه طعام 500 واط سعه 1 1|999.00": 1798056629.0596304,
+  "تيشيرت بيسيك للرجال بقصه ضيقه قصه ضيقه مصنوع|292.00": 1798056924.7366447
  },
  "leads": {
   "posts": {
@@ -15357,7 +15362,8 @@
    "Mego_Reviews/34911": 1798056328.7963202,
    "Deals3alMashy/19605": 1798056328.7963202,
    "Deals3alMashy/19606": 1798056328.7963202,
-   "Deals3alMashy/19607": 1798056629.0596304
+   "Deals3alMashy/19607": 1798056629.0596304,
+   "Deals3alMashy/19608": 1798056924.7366447
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17333,28 +17339,28 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 5840,
+    "lead_read.Mego_Reviews": 5860,
     "lead_new.Mego_Reviews": 98,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 5189,
-    "lead_new.Deals3alMashy": 129,
+    "lead_read.Deals3alMashy": 5209,
+    "lead_new.Deals3alMashy": 130,
     "direct_split": 82,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 5220,
+    "lead_read.EgyDiscounts": 5240,
     "lead_new.EgyDiscounts": 60,
-    "lead_read.AmazonEgyptOffers": 5480,
+    "lead_read.AmazonEgyptOffers": 5500,
     "lead_new.AmazonEgyptOffers": 213,
-    "direct_image_source": 161,
+    "direct_image_source": 162,
     "lead_published.AmazonEgyptOffers": 37,
-    "direct_single": 167,
-    "fb_skipped_cap": 181,
+    "direct_single": 168,
+    "fb_skipped_cap": 182,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 68,
     "direct_grouped": 20,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 203,
-    "lead_published.Deals3alMashy": 59,
+    "lead_published.Deals3alMashy": 60,
     "lead_published.EgyDiscounts": 23,
     "skip_on_channel": 91,
     "direct_image_source_split": 22,
@@ -17366,17 +17372,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T22:10:56+02:00",
+   "at": "2026-12-23T22:15:40+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "direct_split": 2,
-    "direct_image_source_split": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -21612,6 +21617,10 @@
    "Deals3alMashy/19607": {
     "h": "9cf99fd07ea73db7",
     "t": 1798056629.0596304
+   },
+   "Deals3alMashy/19608": {
+    "h": "5e1b198b158e0913",
+    "t": 1798056924.7366447
    }
   },
   "done": {
@@ -23994,6 +24003,15 @@
       "price": 999.0
      }
     }
+   },
+   "Deals3alMashy/19608": {
+    "t": 1798056924.7366447,
+    "deals": {
+     "B0DGDNJHQL": {
+      "seg": "ded74f539b62326d",
+      "price": 292.0
+     }
+    }
    }
   },
   "repairs": {
@@ -25992,6 +26010,17 @@
     "price": 999.0,
     "list_price": 1299.0,
     "disc": 23
+   },
+   "3700": {
+    "fp": "تيشيرت بيسيك للرجال بقصه ضيقه قصه ضيقه مصنوع|292.00",
+    "hash": "c4df908eb6370cdb",
+    "t": 1798056924.7366447,
+    "asin": "B0DGDNJHQL",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DGDNJHQL?th=1&psc=1&tag=offershunte0f-21",
+    "price": 292.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -28833,6 +28862,31 @@
    "price": 999.0,
    "t": 1798056629.0596304,
    "asin": "B0G2YHPF2P"
+  },
+  "B0DGDNJHQL": {
+   "tokens": [
+    "تيشيرت",
+    "بيسيك",
+    "للرجال",
+    "بقصه",
+    "ضيقه",
+    "قصه",
+    "ضيقه",
+    "مصنوع",
+    "من",
+    "القطن",
+    "بنسبه",
+    "100",
+    "باكمام",
+    "قصيره",
+    "من",
+    "ترنديول",
+    "عبوه",
+    "من"
+   ],
+   "price": 292.0,
+   "t": 1798056924.7366447,
+   "asin": "B0DGDNJHQL"
   }
  },
  "price_history": {
