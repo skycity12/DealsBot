@@ -7573,8 +7573,8 @@
    "t": 1797161229.514891
   },
   "B06XHPMN71": {
-   "price": 176.33,
-   "t": 1796903436.1741877
+   "price": 176.0,
+   "t": 1798017051.731148
   },
   "B0G66MW5CX": {
    "price": 590.31,
@@ -9825,8 +9825,8 @@
    "t": 1797506175.1658952
   },
   "B09L8LNQBB": {
-   "price": 2041.0,
-   "t": 1797506731.1461384
+   "price": 1921.0,
+   "t": 1798017037.1094599
   },
   "B0D9WGSCPM": {
    "price": 259.0,
@@ -14098,11 +14098,12 @@
   "قهوه تركيه تحميص فاتح خليط من ابو عوف،|62.10": 1798013738.919462,
   "الحقي دي|899.00": 1798013738.919462,
   "سيروم hyaltoin flooding smoothie من eqqualberry حجم 30|630.00": 1798015829.038368,
-  "علبتين فول مدمس ساده من هارفست، 400 جم|34.00": 1798016134.078041
+  "علبتين فول مدمس ساده من هارفست، 400 جم|34.00": 1798016134.078041,
+  "مجموعه هدايا كلوب دي نوي من ارماف للنساء|1921.00": 1798017028.917135,
+  "لوشن الشمس بعامل وقايه من الشمس 200 مل|176.00": 1798017028.917135
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24148": 1797757537.6827354,
    "Mego_Reviews/34676": 1797758440.6306484,
    "Mego_Reviews/34677": 1797759033.235273,
    "Mego_Reviews/34678": 1797759330.8341267,
@@ -14688,7 +14689,9 @@
    "AmazonEgyptOffers/24304": 1798013738.919462,
    "Mego_Reviews/34841": 1798014636.9396038,
    "Mego_Reviews/34842": 1798015829.038368,
-   "Mego_Reviews/34843": 1798016134.078041
+   "Mego_Reviews/34843": 1798016134.078041,
+   "Mego_Reviews/34844": 1798017028.917135,
+   "Mego_Reviews/34845": 1798017028.917135
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16664,38 +16667,47 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 2700,
-    "lead_new.Mego_Reviews": 24,
+    "lead_read.Mego_Reviews": 2720,
+    "lead_new.Mego_Reviews": 26,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 2561,
+    "lead_read.Deals3alMashy": 2578,
     "lead_new.Deals3alMashy": 32,
-    "direct_split": 17,
+    "direct_split": 20,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 2555,
+    "lead_read.EgyDiscounts": 2574,
     "lead_new.EgyDiscounts": 17,
-    "lead_read.AmazonEgyptOffers": 2700,
+    "lead_read.AmazonEgyptOffers": 2720,
     "lead_new.AmazonEgyptOffers": 59,
-    "direct_image_source": 29,
+    "direct_image_source": 30,
     "lead_published.AmazonEgyptOffers": 10,
-    "direct_single": 33,
-    "fb_skipped_cap": 34,
+    "direct_single": 35,
+    "fb_skipped_cap": 36,
     "direct_skip_no_product": 3,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 12,
+    "lead_published.Mego_Reviews": 14,
     "direct_grouped": 2,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 55,
     "lead_published.Deals3alMashy": 10,
     "lead_published.EgyDiscounts": 3,
-    "skip_on_channel": 5
+    "skip_on_channel": 5,
+    "direct_image_source_split": 1,
+    "direct_skip_duplicate_caption": 2
    }
   },
   "last_run": {
-   "at": "2026-12-23T11:05:34+02:00",
+   "at": "2026-12-23T11:11:00+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 36,
+    "lead_new.Mego_Reviews": 2,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_split": 3,
+    "direct_image_source_split": 1,
+    "direct_skip_duplicate_caption": 2,
+    "lead_read.Deals3alMashy": 17,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
@@ -20088,6 +20100,14 @@
    "Mego_Reviews/34843": {
     "h": "6f7b220b6464aea7",
     "t": 1798016134.078041
+   },
+   "Mego_Reviews/34844": {
+    "h": "53adbb1cba4f1f81",
+    "t": 1798017028.917135
+   },
+   "Mego_Reviews/34845": {
+    "h": "7c028a38f01b63c2",
+    "t": 1798017028.917135
    }
   },
   "done": {
@@ -20497,6 +20517,32 @@
       "price": 34.0
      }
     }
+   },
+   "Mego_Reviews/34844": {
+    "t": 1798017028.917135,
+    "deals": {
+     "B09L8LNQBB": {
+      "seg": "b4492bd16ccddfdf",
+      "price": 1921.0
+     }
+    }
+   },
+   "Mego_Reviews/34845": {
+    "t": 1798017028.917135,
+    "deals": {
+     "B06XHPMN71": {
+      "seg": "79a18a908da5a547",
+      "price": 176.0
+     },
+     "B08WJJNGWH": {
+      "seg": "333a82e226847600",
+      "price": 176.0
+     },
+     "B07F3QHP22": {
+      "seg": "795d135209c8d7bb",
+      "price": 176.0
+     }
+    }
    }
   },
   "repairs": {
@@ -20821,6 +20867,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B07QJ7SWHN?psc=1&tag=offershunte0f-21",
     "price": 34.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3548": {
+    "fp": "مجموعه هدايا كلوب دي نوي من ارماف للنساء|1921.00",
+    "hash": "91c22f8bf1b666cf",
+    "t": 1798017028.917135,
+    "asin": "B09L8LNQBB",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09L8LNQBB?tag=offershunte0f-21",
+    "price": 1921.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3549": {
+    "fp": "لوشن الشمس بعامل وقايه من الشمس 200 مل|176.00",
+    "hash": "1ea769880f872798",
+    "t": 1798017028.917135,
+    "asin": "B06XHPMN71",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B06XHPMN71?th=1&tag=offershunte0f-21",
+    "price": 176.0,
     "list_price": null,
     "disc": 0
    }
@@ -21361,6 +21429,38 @@
    "price": 34.0,
    "t": 1798016134.078041,
    "asin": "B07QJ7SWHN"
+  },
+  "B09L8LNQBB": {
+   "tokens": [
+    "مجموعه",
+    "هدايا",
+    "كلوب",
+    "دي",
+    "نوي",
+    "من",
+    "ارماف",
+    "للنساء"
+   ],
+   "price": 1921.0,
+   "t": 1798017028.917135,
+   "asin": "B09L8LNQBB"
+  },
+  "B06XHPMN71": {
+   "tokens": [
+    "لوشن",
+    "الشمس",
+    "بعامل",
+    "وقايه",
+    "من",
+    "الشمس",
+    "200",
+    "مل",
+    "من",
+    "كليبسو"
+   ],
+   "price": 176.0,
+   "t": 1798017028.917135,
+   "asin": "B06XHPMN71"
   }
  },
  "price_history": {
