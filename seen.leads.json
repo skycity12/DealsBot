@@ -11823,6 +11823,14 @@
   "B0CSZ3LPGW": {
    "price": 39.99,
    "t": 1798026649.9921408
+  },
+  "B0FQP7V28T": {
+   "price": 108.0,
+   "t": 1798026947.277115
+  },
+  "B09CF3FF8V": {
+   "price": 89.99,
+   "t": 1798026962.7061868
   }
  },
  "fps": {
@@ -14262,7 +14270,9 @@
   "تيشرت من فايروود|137.00": 1798026030.9778233,
   "منظف مراحيض باور بلس برايحه الليمون من هاربيك،|92.00": 1798026329.1500514,
   "سيروم الاظافر من كابيكسي|125.00": 1798026329.1500514,
-  "مربي تين من البوادي، 650 جرام|39.99": 1798026628.4185112
+  "مربي تين من البوادي، 650 جرام|39.99": 1798026628.4185112,
+  "فوط صحيه دريم سوفت نيس طويله 40 فوطه|108.00": 1798026930.3748603,
+  "قهوه تركيه خفيفه التحميص من ابو عوف،عبوه 100|89.99": 1798026930.3748603
  },
  "leads": {
   "posts": {
@@ -14871,7 +14881,14 @@
    "Deals3alMashy/19548": 1798026329.1500514,
    "Deals3alMashy/19549": 1798026628.4185112,
    "Deals3alMashy/19550": 1798026628.4185112,
-   "AmazonEgyptOffers/24316": 1798026628.4185112
+   "AmazonEgyptOffers/24316": 1798026628.4185112,
+   "AmazonEgyptOffers/24317": 1798026930.3748603,
+   "AmazonEgyptOffers/24318": 1798026930.3748603,
+   "AmazonEgyptOffers/24319": 1798026930.3748603,
+   "AmazonEgyptOffers/24320": 1798026930.3748603,
+   "AmazonEgyptOffers/24321": 1798026930.3748603,
+   "AmazonEgyptOffers/24322": 1798026930.3748603,
+   "AmazonEgyptOffers/24323": 1798026930.3748603
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16847,30 +16864,30 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 3820,
+    "lead_read.Mego_Reviews": 3840,
     "lead_new.Mego_Reviews": 52,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 3169,
+    "lead_read.Deals3alMashy": 3189,
     "lead_new.Deals3alMashy": 43,
     "direct_split": 28,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 3201,
+    "lead_read.EgyDiscounts": 3220,
     "lead_new.EgyDiscounts": 27,
-    "lead_read.AmazonEgyptOffers": 3380,
-    "lead_new.AmazonEgyptOffers": 94,
-    "direct_image_source": 68,
-    "lead_published.AmazonEgyptOffers": 16,
-    "direct_single": 69,
-    "fb_skipped_cap": 73,
+    "lead_read.AmazonEgyptOffers": 3400,
+    "lead_new.AmazonEgyptOffers": 104,
+    "direct_image_source": 70,
+    "lead_published.AmazonEgyptOffers": 18,
+    "direct_single": 71,
+    "fb_skipped_cap": 75,
     "direct_skip_no_product": 4,
     "direct_skip_quiet": 4,
     "lead_published.Mego_Reviews": 34,
     "direct_grouped": 7,
     "direct_image_none": 7,
-    "direct_deferred_run_cap": 78,
+    "direct_deferred_run_cap": 81,
     "lead_published.Deals3alMashy": 17,
     "lead_published.EgyDiscounts": 9,
-    "skip_on_channel": 24,
+    "skip_on_channel": 29,
     "direct_image_source_split": 2,
     "direct_skip_duplicate_caption": 2,
     "direct_edited_reprocess": 4,
@@ -16879,24 +16896,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-23T13:51:07+02:00",
+   "at": "2026-12-23T13:56:22+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "skip_on_channel": 1,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
-    "direct_grouped": 1,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 6,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "direct_deferred_run_cap": 5
+    "lead_new.AmazonEgyptOffers": 10,
+    "skip_on_channel": 5,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 3
    }
   },
   "block_log": [
@@ -20512,6 +20527,34 @@
    "AmazonEgyptOffers/24316": {
     "h": "ecfbd9a31752afe6",
     "t": 1798026628.4185112
+   },
+   "AmazonEgyptOffers/24317": {
+    "h": "1732820f763db287",
+    "t": 1798026930.3748603
+   },
+   "AmazonEgyptOffers/24318": {
+    "h": "3fac6b20b9cc456a",
+    "t": 1798026930.3748603
+   },
+   "AmazonEgyptOffers/24319": {
+    "h": "752d3486a20e3419",
+    "t": 1798026930.3748603
+   },
+   "AmazonEgyptOffers/24320": {
+    "h": "13c6609e0d270b4e",
+    "t": 1798026930.3748603
+   },
+   "AmazonEgyptOffers/24321": {
+    "h": "4391691ab6f7590d",
+    "t": 1798026930.3748603
+   },
+   "AmazonEgyptOffers/24322": {
+    "h": "685eb4d771420e71",
+    "t": 1798026930.3748603
+   },
+   "AmazonEgyptOffers/24323": {
+    "h": "ff7e35a25ca19fc2",
+    "t": 1798026930.3748603
    }
   },
   "done": {
@@ -21445,6 +21488,69 @@
       "price": 39.99
      }
     }
+   },
+   "AmazonEgyptOffers/24317": {
+    "t": 1798026930.3748603,
+    "deals": {
+     "B0H3KRMZYT": {
+      "seg": "b5ab3c4342447128",
+      "price": 159.99
+     }
+    }
+   },
+   "AmazonEgyptOffers/24318": {
+    "t": 1798026930.3748603,
+    "deals": {
+     "B00EOTSSNY": {
+      "seg": "f7ef24a346e37fbd",
+      "price": 540.35
+     }
+    }
+   },
+   "AmazonEgyptOffers/24319": {
+    "t": 1798026930.3748603,
+    "deals": {
+     "B00FFE8TDG": {
+      "seg": "d49a2b81173398d1",
+      "price": 35.99
+     }
+    }
+   },
+   "AmazonEgyptOffers/24320": {
+    "t": 1798026930.3748603,
+    "deals": {
+     "B0D2W11LXN": {
+      "seg": "790b10b82f183e75",
+      "price": 137.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24321": {
+    "t": 1798026930.3748603,
+    "deals": {
+     "grp:590787d62df3fc94": {
+      "seg": "c0da3bb7d942c8e1",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24322": {
+    "t": 1798026930.3748603,
+    "deals": {
+     "B0FQP7V28T": {
+      "seg": "36a0dbd266be6a14",
+      "price": 108.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24323": {
+    "t": 1798026930.3748603,
+    "deals": {
+     "B09CF3FF8V": {
+      "seg": "447f86c16743a7c5",
+      "price": 89.99
+     }
+    }
    }
   },
   "repairs": {
@@ -22220,6 +22326,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CSZ3LPGW?tag=offershunte0f-21",
     "price": 39.99,
+    "list_price": null,
+    "disc": 0
+   },
+   "3589": {
+    "fp": "فوط صحيه دريم سوفت نيس طويله 40 فوطه|108.00",
+    "hash": "5804819b850bffaf",
+    "t": 1798026930.3748603,
+    "asin": "B0FQP7V28T",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FQP7V28T?tag=offershunte0f-21",
+    "price": 108.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3590": {
+    "fp": "قهوه تركيه خفيفه التحميص من ابو عوف،عبوه 100|89.99",
+    "hash": "a0aeee8f386b0428",
+    "t": 1798026930.3748603,
+    "asin": "B09CF3FF8V",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09CF3FF8V?tag=offershunte0f-21",
+    "price": 89.99,
     "list_price": null,
     "disc": 0
    }
@@ -23328,6 +23456,39 @@
    "price": 39.99,
    "t": 1798026628.4185112,
    "asin": "B0CSZ3LPGW"
+  },
+  "B0FQP7V28T": {
+   "tokens": [
+    "فوط",
+    "صحيه",
+    "دريم",
+    "سوفت",
+    "نيس",
+    "طويله",
+    "40",
+    "فوطه"
+   ],
+   "price": 108.0,
+   "t": 1798026930.3748603,
+   "asin": "B0FQP7V28T"
+  },
+  "B09CF3FF8V": {
+   "tokens": [
+    "قهوه",
+    "تركيه",
+    "خفيفه",
+    "التحميص",
+    "من",
+    "ابو",
+    "عوف",
+    "عبوه",
+    "100",
+    "جم",
+    "ساده"
+   ],
+   "price": 89.99,
+   "t": 1798026930.3748603,
+   "asin": "B09CF3FF8V"
   }
  },
  "price_history": {
