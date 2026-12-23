@@ -94,15 +94,15 @@
       "enabled": true,
       "daily_cap": 30,
       "hourly_cap": 2,
-      "min_discount": 40,
+      "min_discount": 30,
       "big_saving_egp": 1000,
-      "unproven_min_discount": 50,
-      "unproven_min_saving": 300,
+      "unproven_min_discount": 40,
+      "unproven_min_saving": 150,
       "history_min_drop_vs_median": 10,
       "history_max_above_lowest": 5,
-      "history_min_saving": 200,
+      "history_min_saving": 100,
       "grouped_min_discount": 25,
-      "_note": "Strongest deals only (~20-30/day): price judged vs observed history (median/lowest), list discount is a weak signal; unproven products need 50%+ and 300+ EGP saving (or 40%+ and 1000+). Over-cap/below-gate discarded, never queued."
+      "_note": "Strongest deals only (~20-30/day): price judged vs observed history (median/lowest), list discount is a weak signal; unproven products need 40%+ and 150+ EGP saving (or 30%+ and 1000+). Over-cap/below-gate discarded, never queued."
     }
   },
   "sources": [
