@@ -11703,6 +11703,10 @@
   "grp:190a4b57811d80ee": {
    "price": 1.0,
    "t": 1798018544.7756238
+  },
+  "B0H1HQVJ3Q": {
+   "price": 3228.0,
+   "t": 1798018857.933884
   }
  },
  "fps": {
@@ -14111,7 +14115,8 @@
   "لوشن الشمس بعامل وقايه من الشمس 200 مل|176.00": 1798017028.917135,
   "موزع هب usb c بتصميم محطه عمل مكتبيه|1305.00": 1798017948.004116,
   "كوتشي كلاود فوم من اديداس|1586.00": 1798017948.004116,
-  "مطحنه وماكينه تحضير الاسبريسو من ويننج ستار 15|11454.00": 1798018529.8173409
+  "مطحنه وماكينه تحضير الاسبريسو من ويننج ستار 15|11454.00": 1798018529.8173409,
+  "دراجه جبليه اكس رايدر بفرامل قرصيه مقاس 20|3228.00": 1798018849.4381304
  },
  "leads": {
   "posts": {
@@ -14699,11 +14704,13 @@
    "Mego_Reviews/34842": 1798015829.038368,
    "Mego_Reviews/34843": 1798016134.078041,
    "Mego_Reviews/34844": 1798017028.917135,
-   "Mego_Reviews/34845": 1798017028.917135,
+   "Mego_Reviews/34845": 1798018849.4381304,
    "Mego_Reviews/34846": 1798017948.004116,
    "Mego_Reviews/34847": 1798017948.004116,
    "EgyDiscounts/14412": 1798018529.8173409,
-   "EgyDiscounts/14413": 1798018529.8173409
+   "EgyDiscounts/14413": 1798018849.4381304,
+   "Mego_Reviews/34848": 1798018849.4381304,
+   "EgyDiscounts/14414": 1798018849.4381304
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -16679,48 +16686,53 @@
     "lead_published.Deals3alMashy": 52
    },
    "2026-12-23": {
-    "lead_read.Mego_Reviews": 2840,
-    "lead_new.Mego_Reviews": 28,
+    "lead_read.Mego_Reviews": 2880,
+    "lead_new.Mego_Reviews": 30,
     "direct_skip_quality": 35,
-    "lead_read.Deals3alMashy": 2680,
+    "lead_read.Deals3alMashy": 2697,
     "lead_new.Deals3alMashy": 32,
-    "direct_split": 20,
+    "direct_split": 24,
     "direct_skip_no_title": 4,
-    "lead_read.EgyDiscounts": 2688,
-    "lead_new.EgyDiscounts": 19,
-    "lead_read.AmazonEgyptOffers": 2840,
+    "lead_read.EgyDiscounts": 2707,
+    "lead_new.EgyDiscounts": 21,
+    "lead_read.AmazonEgyptOffers": 2860,
     "lead_new.AmazonEgyptOffers": 59,
-    "direct_image_source": 34,
+    "direct_image_source": 35,
     "lead_published.AmazonEgyptOffers": 10,
-    "direct_single": 38,
-    "fb_skipped_cap": 40,
+    "direct_single": 39,
+    "fb_skipped_cap": 41,
     "direct_skip_no_product": 3,
     "direct_skip_quiet": 4,
-    "lead_published.Mego_Reviews": 16,
+    "lead_published.Mego_Reviews": 17,
     "direct_grouped": 3,
     "direct_image_none": 7,
     "direct_deferred_run_cap": 55,
     "lead_published.Deals3alMashy": 10,
     "lead_published.EgyDiscounts": 5,
-    "skip_on_channel": 5,
+    "skip_on_channel": 8,
     "direct_image_source_split": 1,
-    "direct_skip_duplicate_caption": 2
+    "direct_skip_duplicate_caption": 2,
+    "direct_edited_reprocess": 2,
+    "direct_skip_fingerprint": 3
    }
   },
   "last_run": {
-   "at": "2026-12-23T11:35:51+02:00",
+   "at": "2026-12-23T11:41:09+02:00",
    "stats": {
-    "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "direct_edited_reprocess": 2,
+    "lead_read.Mego_Reviews": 40,
+    "lead_new.Mego_Reviews": 2,
+    "direct_split": 4,
+    "skip_on_channel": 3,
+    "direct_skip_fingerprint": 3,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 17,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 2,
-    "direct_image_source": 2,
-    "lead_published.EgyDiscounts": 2,
-    "direct_single": 1,
-    "fb_skipped_cap": 2,
-    "direct_grouped": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -20116,8 +20128,8 @@
     "t": 1798017028.917135
    },
    "Mego_Reviews/34845": {
-    "h": "7c028a38f01b63c2",
-    "t": 1798017028.917135
+    "h": "47d0f7aabdded2e5",
+    "t": 1798018849.4381304
    },
    "Mego_Reviews/34846": {
     "h": "b921478d579afd02",
@@ -20132,8 +20144,16 @@
     "t": 1798018529.8173409
    },
    "EgyDiscounts/14413": {
-    "h": "99bf4b57022ba420",
-    "t": 1798018529.8173409
+    "h": "76110a1fc9c7adb6",
+    "t": 1798018849.4381304
+   },
+   "Mego_Reviews/34848": {
+    "h": "9b2b1d221bcb2dd7",
+    "t": 1798018849.4381304
+   },
+   "EgyDiscounts/14414": {
+    "h": "ce9573e6182c61f6",
+    "t": 1798018849.4381304
    }
   },
   "done": {
@@ -20554,18 +20574,22 @@
     }
    },
    "Mego_Reviews/34845": {
-    "t": 1798017028.917135,
+    "t": 1798018849.4381304,
     "deals": {
      "B06XHPMN71": {
-      "seg": "79a18a908da5a547",
+      "seg": "8042c4ba5e24cdff",
       "price": 176.0
      },
      "B08WJJNGWH": {
-      "seg": "333a82e226847600",
+      "seg": "4cae63af157a7586",
       "price": 176.0
      },
      "B07F3QHP22": {
-      "seg": "795d135209c8d7bb",
+      "seg": "b83bacde439bf648",
+      "price": 176.0
+     },
+     "B07T2CBVZD": {
+      "seg": "4e2546a5ba38528c",
       "price": 176.0
      }
     }
@@ -20598,11 +20622,29 @@
     }
    },
    "EgyDiscounts/14413": {
-    "t": 1798018529.8173409,
+    "t": 1798018849.4381304,
     "deals": {
      "grp:190a4b57811d80ee": {
-      "seg": "896c1ff3ee1441b7",
+      "seg": "94b12709422e5fd3",
       "price": null
+     }
+    }
+   },
+   "Mego_Reviews/34848": {
+    "t": 1798018849.4381304,
+    "deals": {
+     "B0H1HQVJ3Q": {
+      "seg": "3a378da4178c9545",
+      "price": 3228.0
+     }
+    }
+   },
+   "EgyDiscounts/14414": {
+    "t": 1798018849.4381304,
+    "deals": {
+     "B06XHPMN71": {
+      "seg": "745ea2740efd12bc",
+      "price": 150.0
      }
     }
    }
@@ -20995,6 +21037,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/promotion/psp/AXHB3VLULTLG7?tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "3554": {
+    "fp": "دراجه جبليه اكس رايدر بفرامل قرصيه مقاس 20|3228.00",
+    "hash": "8f44857fb7787fdd",
+    "t": 1798018849.4381304,
+    "asin": "B0H1HQVJ3Q",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H1HQVJ3Q?th=1&tag=offershunte0f-21",
+    "price": 3228.0,
     "list_price": null,
     "disc": 0
    }
@@ -21620,6 +21673,21 @@
    "price": 11454.0,
    "t": 1798018529.8173409,
    "asin": "B0DVZLW22V"
+  },
+  "B0H1HQVJ3Q": {
+   "tokens": [
+    "دراجه",
+    "جبليه",
+    "اكس",
+    "رايدر",
+    "بفرامل",
+    "قرصيه",
+    "مقاس",
+    "20"
+   ],
+   "price": 3228.0,
+   "t": 1798018849.4381304,
+   "asin": "B0H1HQVJ3Q"
   }
  },
  "price_history": {
