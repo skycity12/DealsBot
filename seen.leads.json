@@ -12647,6 +12647,14 @@
   "B0HQ13JGZL": {
    "price": 179.0,
    "t": 1798140946.1234434
+  },
+  "B0FLDJ1W8F": {
+   "price": 100.0,
+   "t": 1798141542.745197
+  },
+  "grp:5eb3080f38d1aba9": {
+   "price": 1.0,
+   "t": 1798141553.0559473
   }
  },
  "fps": {
@@ -15335,14 +15343,11 @@
   "لو مقاسك 42 5|1813.00": 1798140026.4927945,
   "كريم استحمام سينسيز جولد سبيل للعنايه بالبشره من|55.00": 1798140026.4927945,
   "لو مقاسك 44|1844.00": 1798140929.102637,
-  "تيشرت اولاد من ال سي وايكيكي، بيج|179.00": 1798140929.102637
+  "تيشرت اولاد من ال سي وايكيكي، بيج|179.00": 1798140929.102637,
+  "eva skin care senses pearly haze رذاذ عطري|100.00": 1798141535.6788256
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24228": 1797882043.5249257,
-   "AmazonEgyptOffers/24229": 1797882043.5249257,
-   "AmazonEgyptOffers/24230": 1797882043.5249257,
-   "AmazonEgyptOffers/24231": 1797882346.3770635,
    "Deals3alMashy/19444": 1797882631.2204225,
    "Deals3alMashy/19445": 1797882631.2204225,
    "Deals3alMashy/19446": 1797882631.2204225,
@@ -16030,10 +16035,11 @@
    "AmazonEgyptOffers/24423": 1798138832.9564488,
    "Deals3alMashy/19688": 1798139739.031203,
    "Mego_Reviews/34963": 1798140026.4927945,
-   "EgyDiscounts/14478": 1798140338.7127976,
    "Mego_Reviews/34964": 1798140929.102637,
    "Deals3alMashy/19689": 1798140929.102637,
-   "Deals3alMashy/19690": 1798141227.95829
+   "Deals3alMashy/19690": 1798141227.95829,
+   "Deals3alMashy/19691": 1798141535.6788256,
+   "Deals3alMashy/19692": 1798141535.6788256
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18020,24 +18026,24 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 5223,
+    "lead_read.Mego_Reviews": 5242,
     "lead_new.Mego_Reviews": 53,
-    "lead_read.Deals3alMashy": 5280,
-    "lead_new.Deals3alMashy": 110,
-    "lead_read.EgyDiscounts": 5083,
-    "lead_new.EgyDiscounts": 49,
-    "lead_read.AmazonEgyptOffers": 5400,
+    "lead_read.Deals3alMashy": 5300,
+    "lead_new.Deals3alMashy": 112,
+    "lead_read.EgyDiscounts": 5102,
+    "lead_new.EgyDiscounts": 52,
+    "lead_read.AmazonEgyptOffers": 5420,
     "lead_new.AmazonEgyptOffers": 115,
-    "direct_split": 115,
+    "direct_split": 119,
     "direct_skip_review": 19,
     "direct_image_source_split": 26,
     "lead_published.EgyDiscounts": 17,
-    "direct_single": 137,
-    "fb_skipped_cap": 136,
-    "direct_image_source": 114,
-    "lead_published.Deals3alMashy": 66,
+    "direct_single": 138,
+    "fb_skipped_cap": 138,
+    "direct_image_source": 116,
+    "lead_published.Deals3alMashy": 68,
     "skip_on_channel": 78,
-    "direct_edited_reprocess": 11,
+    "direct_edited_reprocess": 12,
     "direct_skip_duplicate_product": 9,
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 29,
@@ -18045,22 +18051,29 @@
     "lead_published.Mego_Reviews": 30,
     "direct_skip_no_product": 5,
     "direct_skip_duplicate_caption": 11,
-    "direct_deferred_run_cap": 102,
+    "direct_deferred_run_cap": 105,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 2,
-    "direct_grouped": 5
+    "direct_grouped": 6
    }
   },
   "last_run": {
-   "at": "2026-12-24T21:40:33+02:00",
+   "at": "2026-12-24T21:46:05+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_skip_review": 1,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 1,
+    "fb_skipped_cap": 2,
+    "direct_grouped": 1,
+    "direct_edited_reprocess": 1,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 3,
+    "direct_split": 4,
+    "direct_deferred_run_cap": 3,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -23226,6 +23239,14 @@
    "Deals3alMashy/19690": {
     "h": "4f4ed09557a42eb7",
     "t": 1798141227.95829
+   },
+   "Deals3alMashy/19691": {
+    "h": "7c472e3a2cd9ff77",
+    "t": 1798141535.6788256
+   },
+   "Deals3alMashy/19692": {
+    "h": "7bdf38f3c0aa56d2",
+    "t": 1798141535.6788256
    }
   },
   "done": {
@@ -27753,6 +27774,24 @@
       "price": 599.0
      }
     }
+   },
+   "Deals3alMashy/19691": {
+    "t": 1798141535.6788256,
+    "deals": {
+     "B0FLDJ1W8F": {
+      "seg": "2ac89f37d8ea5512",
+      "price": 100.0
+     }
+    }
+   },
+   "Deals3alMashy/19692": {
+    "t": 1798141535.6788256,
+    "deals": {
+     "grp:5eb3080f38d1aba9": {
+      "seg": "d434708f07aaadd6",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -31465,6 +31504,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0HQ13JGZL?th=1&psc=1&tag=offershunte0f-21",
     "price": 179.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3856": {
+    "fp": "eva skin care senses pearly haze رذاذ عطري|100.00",
+    "hash": "8996a414b29fef73",
+    "t": 1798141535.6788256,
+    "asin": "B0FLDJ1W8F",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FLDJ1W8F?tag=offershunte0f-21",
+    "price": 100.0,
+    "list_price": 210.0,
+    "disc": 52
+   },
+   "3857": {
+    "fp": null,
+    "hash": "6a4a730201c90bc4",
+    "t": 1798141535.6788256,
+    "asin": "grp:5eb3080f38d1aba9",
+    "img": "source",
+    "link": "https://www.amazon.eg/stores/EvaCosmetics/page/4430FBDE-0F57-4AA7-A050-789F94D0F11B?tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
@@ -37066,6 +37127,24 @@
    "price": 179.0,
    "t": 1798140929.102637,
    "asin": "B0HQ13JGZL"
+  },
+  "B0FLDJ1W8F": {
+   "tokens": [
+    "eva",
+    "skin",
+    "care",
+    "senses",
+    "pearly",
+    "haze",
+    "رذاذ",
+    "عطري",
+    "لامع",
+    "150",
+    "مل"
+   ],
+   "price": 100.0,
+   "t": 1798141535.6788256,
+   "asin": "B0FLDJ1W8F"
   }
  },
  "price_history": {
