@@ -10049,8 +10049,8 @@
    "t": 1797756938.0641248
   },
   "B08VG77R5B": {
-   "price": 99.0,
-   "t": 1797540033.8601747
+   "price": 95.0,
+   "t": 1798114832.4568524
   },
   "B07DVGCTZP": {
    "price": 32.0,
@@ -12375,6 +12375,10 @@
   "B0FN7KXM1V": {
    "price": 829.9,
    "t": 1798114553.6837237
+  },
+  "B0D1N7JFPS": {
+   "price": 56.0,
+   "t": 1798114847.9566646
   }
  },
  "fps": {
@@ -14978,7 +14982,9 @@
   "معجون كاري اصفر 400 جم من جيه ليك|115.00": 1798113330.87287,
   "مقوي اشاره واي فاي 300 ميجابت في الثانيه|650.00": 1798113928.3723676,
   "اورجاكيرا لوشن حمايه من الشمس 200مل|95.00": 1798114529.125619,
-  "مكمل غذايي ميز بتركيبه الاحماض الامينيه بنكهه البطيخ،|829.90": 1798114529.125619
+  "مكمل غذايي ميز بتركيبه الاحماض الامينيه بنكهه البطيخ،|829.90": 1798114529.125619,
+  "حلوي ايكلير ناعمه من ورثرز اورجينال، 100 غرام|95.00": 1798114826.7794023,
+  "مناديل تنظيف المطبخ من سيلينسيو|56.00": 1798114826.7794023
  },
  "leads": {
   "posts": {
@@ -15646,7 +15652,8 @@
    "Mego_Reviews/34943": 1798114529.125619,
    "AmazonEgyptOffers/24375": 1798114529.125619,
    "AmazonEgyptOffers/24376": 1798114529.125619,
-   "AmazonEgyptOffers/24377": 1798114529.125619
+   "AmazonEgyptOffers/24377": 1798114529.125619,
+   "Mego_Reviews/34944": 1798114826.7794023
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17633,55 +17640,56 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3480,
-    "lead_new.Mego_Reviews": 33,
-    "lead_read.Deals3alMashy": 3480,
-    "lead_new.Deals3alMashy": 37,
-    "lead_read.EgyDiscounts": 3310,
+    "lead_read.Mego_Reviews": 3500,
+    "lead_new.Mego_Reviews": 34,
+    "lead_read.Deals3alMashy": 3500,
+    "lead_new.Deals3alMashy": 38,
+    "lead_read.EgyDiscounts": 3330,
     "lead_new.EgyDiscounts": 29,
-    "lead_read.AmazonEgyptOffers": 3480,
-    "lead_new.AmazonEgyptOffers": 13,
-    "direct_split": 49,
+    "lead_read.AmazonEgyptOffers": 3500,
+    "lead_new.AmazonEgyptOffers": 17,
+    "direct_split": 53,
     "direct_skip_review": 11,
-    "direct_image_source_split": 8,
+    "direct_image_source_split": 9,
     "lead_published.EgyDiscounts": 8,
-    "direct_single": 52,
-    "fb_skipped_cap": 50,
-    "direct_image_source": 44,
-    "lead_published.Deals3alMashy": 22,
+    "direct_single": 54,
+    "fb_skipped_cap": 52,
+    "direct_image_source": 45,
+    "lead_published.Deals3alMashy": 23,
     "skip_on_channel": 19,
     "direct_edited_reprocess": 7,
     "direct_skip_duplicate_product": 7,
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 4,
     "direct_skip_quiet": 17,
-    "lead_published.Mego_Reviews": 19,
+    "lead_published.Mego_Reviews": 20,
     "direct_skip_no_product": 3,
     "direct_skip_duplicate_caption": 4,
-    "direct_deferred_run_cap": 16,
+    "direct_deferred_run_cap": 21,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 1,
     "direct_grouped": 1
    }
   },
   "last_run": {
-   "at": "2026-12-24T14:16:08+02:00",
+   "at": "2026-12-24T14:21:06+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
+    "direct_image_source": 1,
     "lead_published.Mego_Reviews": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_split": 4,
+    "direct_image_source_split": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_deferred_run_cap": 5,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 5,
-    "skip_on_channel": 2,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 2
+    "lead_new.AmazonEgyptOffers": 4
    }
   },
   "block_log": [
@@ -22345,6 +22353,10 @@
    "AmazonEgyptOffers/24377": {
     "h": "9a865835c0d0618b",
     "t": 1798114529.125619
+   },
+   "Mego_Reviews/34944": {
+    "h": "ba6fd0277307f463",
+    "t": 1798114826.7794023
    }
   },
   "done": {
@@ -25653,6 +25665,24 @@
       "price": 829.9
      }
     }
+   },
+   "Mego_Reviews/34944": {
+    "t": 1798114826.7794023,
+    "deals": {
+     "B08VG77R5B": {
+      "seg": "e7b5b9a57a77afb1",
+      "price": 95.0
+     }
+    }
+   },
+   "Deals3alMashy/19646": {
+    "t": 1798114826.7794023,
+    "deals": {
+     "B0D1N7JFPS": {
+      "seg": "59acaa034ab7cbfc",
+      "price": 56.0
+     }
+    }
    }
   },
   "repairs": {
@@ -28388,6 +28418,28 @@
     "price": 829.9,
     "list_price": null,
     "disc": 0
+   },
+   "3767": {
+    "fp": "حلوي ايكلير ناعمه من ورثرز اورجينال، 100 غرام|95.00",
+    "hash": "680b4e2f7d44e5b0",
+    "t": 1798114826.7794023,
+    "asin": "B08VG77R5B",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08VG77R5B?tag=offershunte0f-21",
+    "price": 95.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3768": {
+    "fp": "مناديل تنظيف المطبخ من سيلينسيو|56.00",
+    "hash": "24349fc96588eaa8",
+    "t": 1798114826.7794023,
+    "asin": "B0D1N7JFPS",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0D1N7JFPS?tag=offershunte0f-21",
+    "price": 56.0,
+    "list_price": 83.0,
+    "disc": 32
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -32471,6 +32523,33 @@
    "price": 829.9,
    "t": 1798114529.125619,
    "asin": "B0FN7KXM1V"
+  },
+  "B08VG77R5B": {
+   "tokens": [
+    "حلوي",
+    "ايكلير",
+    "ناعمه",
+    "من",
+    "ورثرز",
+    "اورجينال",
+    "100",
+    "غرام"
+   ],
+   "price": 95.0,
+   "t": 1798114826.7794023,
+   "asin": "B08VG77R5B"
+  },
+  "B0D1N7JFPS": {
+   "tokens": [
+    "مناديل",
+    "تنظيف",
+    "المطبخ",
+    "من",
+    "سيلينسيو"
+   ],
+   "price": 56.0,
+   "t": 1798114826.7794023,
+   "asin": "B0D1N7JFPS"
   }
  },
  "price_history": {
