@@ -12783,6 +12783,10 @@
   "B0FNX9RKCM": {
    "price": 269.0,
    "t": 1798152042.6334996
+  },
+  "B08ZT3235D": {
+   "price": 3299.0,
+   "t": 1798152333.118196
   }
  },
  "fps": {
@@ -15505,7 +15509,8 @@
   "زيت عباد الشمس 2 1 لتر من هلا|202.00": 1798151129.084707,
   "لما تشتري 2 باكيدج من دول|252.00": 1798151427.4538076,
   "او اكس اي ال اس لافندر 8 كجم|474.00": 1798151427.4538076,
-  "بخاخ حمايه من الشمس بعامل حمايه من الشمس|269.00": 1798152036.1244018
+  "بخاخ حمايه من الشمس بعامل حمايه من الشمس|269.00": 1798152036.1244018,
+  "مكواه بخار من فيليبس بقاعده ستيم جلايد بلس|3299.00": 1798152327.9918258
  },
  "leads": {
   "posts": {
@@ -16222,7 +16227,8 @@
    "AmazonEgyptOffers/24442": 1798151427.4538076,
    "AmazonEgyptOffers/24443": 1798151427.4538076,
    "Mego_Reviews/34983": 1798151724.390581,
-   "Deals3alMashy/19702": 1798152036.1244018
+   "Deals3alMashy/19702": 1798152036.1244018,
+   "Deals3alMashy/19703": 1798152327.9918258
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18218,28 +18224,28 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 171,
+    "lead_read.Mego_Reviews": 190,
     "lead_new.Mego_Reviews": 6,
-    "lead_read.Deals3alMashy": 180,
-    "lead_new.Deals3alMashy": 1,
-    "lead_read.EgyDiscounts": 171,
+    "lead_read.Deals3alMashy": 200,
+    "lead_new.Deals3alMashy": 2,
+    "lead_read.EgyDiscounts": 190,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 180,
+    "lead_read.AmazonEgyptOffers": 200,
     "lead_new.AmazonEgyptOffers": 8,
     "skip_on_channel": 8,
-    "direct_image_source": 6,
+    "direct_image_source": 7,
     "lead_published.AmazonEgyptOffers": 3,
     "direct_grouped": 2,
-    "fb_skipped_cap": 6,
+    "fb_skipped_cap": 7,
     "lead_published.Mego_Reviews": 2,
-    "direct_single": 4,
+    "direct_single": 5,
     "direct_deferred_run_cap": 1,
     "direct_edited_reprocess": 1,
-    "lead_published.Deals3alMashy": 1
+    "lead_published.Deals3alMashy": 2
    }
   },
   "last_run": {
-   "at": "2026-12-25T00:40:51+02:00",
+   "at": "2026-12-25T00:45:40+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
@@ -23632,6 +23638,10 @@
    "Deals3alMashy/19702": {
     "h": "d721ee1fc0af2fe3",
     "t": 1798152036.1244018
+   },
+   "Deals3alMashy/19703": {
+    "h": "2c5f0e053da1b196",
+    "t": 1798152327.9918258
    }
   },
   "done": {
@@ -28685,6 +28695,15 @@
       "price": 269.0
      }
     }
+   },
+   "Deals3alMashy/19703": {
+    "t": 1798152327.9918258,
+    "deals": {
+     "B08ZT3235D": {
+      "seg": "4db04d7e021ac85e",
+      "price": 3299.0
+     }
+    }
    }
   },
   "repairs": {
@@ -32839,6 +32858,17 @@
     "price": 269.0,
     "list_price": 386.0,
     "disc": 30
+   },
+   "3896": {
+    "fp": "مكواه بخار من فيليبس بقاعده ستيم جلايد بلس|3299.00",
+    "hash": "6d0913368c82a1e2",
+    "t": 1798152327.9918258,
+    "asin": "B08ZT3235D",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08ZT3235D?tag=offershunte0f-21",
+    "price": 3299.0,
+    "list_price": 4289.0,
+    "disc": 23
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -39017,6 +39047,27 @@
    "price": 269.0,
    "t": 1798152036.1244018,
    "asin": "B0FNX9RKCM"
+  },
+  "B08ZT3235D": {
+   "tokens": [
+    "مكواه",
+    "بخار",
+    "من",
+    "فيليبس",
+    "بقاعده",
+    "ستيم",
+    "جلايد",
+    "بلس",
+    "منع",
+    "التنقيط",
+    "بخار",
+    "عمودي",
+    "لون",
+    "اسود"
+   ],
+   "price": 3299.0,
+   "t": 1798152327.9918258,
+   "asin": "B08ZT3235D"
   }
  },
  "price_history": {
