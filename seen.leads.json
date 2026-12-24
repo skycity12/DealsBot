@@ -12531,6 +12531,14 @@
   "B0HS5X1817": {
    "price": 143.0,
    "t": 1798131636.657378
+  },
+  "B0F1FNCWZH": {
+   "price": 53.0,
+   "t": 1798131939.976723
+  },
+  "B0H6CY7HTN": {
+   "price": 27.0,
+   "t": 1798131951.740839
   }
  },
  "fps": {
@@ -15184,11 +15192,12 @@
   "مجموعه مكعبات تعبيه من ستايلز مكونه من 6|106.00": 1798131032.1948647,
   "قميص للرجال مضلع بياقه دايريه من ال سي|399.00": 1798131343.0829575,
   "دواسه باب ناعمه مضاده للانزلاق ومستطيله الشكل من|239.00": 1798131343.0829575,
-  "مجموعه بكره ازاله الوبر شديده الالتصاق، مزيل وبر|143.00": 1798131630.2081203
+  "مجموعه بكره ازاله الوبر شديده الالتصاق، مزيل وبر|143.00": 1798131630.2081203,
+  "قفاز واقي بمقاس وسط بلون متعدد الالوان مصنوع|53.00": 1798131931.194859,
+  "مجموعه ممسحه نوافذ متعدده الاغراض بمقبض مريح للزجاج|27.00": 1798131931.194859
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19438": 1797872748.9855158,
    "Mego_Reviews/34764": 1797873028.9702659,
    "Deals3alMashy/19439": 1797873028.9702659,
    "Deals3alMashy/19440": 1797873329.611767,
@@ -17830,22 +17839,22 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4615,
+    "lead_read.Mego_Reviews": 4634,
     "lead_new.Mego_Reviews": 46,
-    "lead_read.Deals3alMashy": 4640,
-    "lead_new.Deals3alMashy": 91,
-    "lead_read.EgyDiscounts": 4470,
+    "lead_read.Deals3alMashy": 4660,
+    "lead_new.Deals3alMashy": 93,
+    "lead_read.EgyDiscounts": 4490,
     "lead_new.EgyDiscounts": 41,
-    "lead_read.AmazonEgyptOffers": 4640,
+    "lead_read.AmazonEgyptOffers": 4660,
     "lead_new.AmazonEgyptOffers": 70,
-    "direct_split": 99,
+    "direct_split": 102,
     "direct_skip_review": 16,
-    "direct_image_source_split": 20,
+    "direct_image_source_split": 22,
     "lead_published.EgyDiscounts": 12,
-    "direct_single": 102,
-    "fb_skipped_cap": 99,
+    "direct_single": 104,
+    "fb_skipped_cap": 101,
     "direct_image_source": 84,
-    "lead_published.Deals3alMashy": 52,
+    "lead_published.Deals3alMashy": 54,
     "skip_on_channel": 59,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
@@ -17855,27 +17864,29 @@
     "lead_published.Mego_Reviews": 26,
     "direct_skip_no_product": 5,
     "direct_skip_duplicate_caption": 10,
-    "direct_deferred_run_cap": 76,
+    "direct_deferred_run_cap": 78,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 1,
     "direct_grouped": 3
    }
   },
   "last_run": {
-   "at": "2026-12-24T19:01:24+02:00",
+   "at": "2026-12-24T19:06:01+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
+    "lead_new.Deals3alMashy": 2,
+    "direct_split": 3,
+    "direct_image_source_split": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 2,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "skip_on_channel": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -26870,6 +26881,19 @@
       "price": 566.42
      }
     }
+   },
+   "Deals3alMashy/19674": {
+    "t": 1798131931.194859,
+    "deals": {
+     "B0F1FNCWZH": {
+      "seg": "af54f7633059b629",
+      "price": 53.0
+     },
+     "B0H6CY7HTN": {
+      "seg": "4e6117bc04230b29",
+      "price": 27.0
+     }
+    }
    }
   },
   "repairs": {
@@ -30177,6 +30201,28 @@
     "price": 143.0,
     "list_price": 200.0,
     "disc": 28
+   },
+   "3819": {
+    "fp": "قفاز واقي بمقاس وسط بلون متعدد الالوان مصنوع|53.00",
+    "hash": "78589521649e36b7",
+    "t": 1798131931.194859,
+    "asin": "B0F1FNCWZH",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0F1FNCWZH?tag=offershunte0f-21",
+    "price": 53.0,
+    "list_price": 75.0,
+    "disc": 29
+   },
+   "3820": {
+    "fp": "مجموعه ممسحه نوافذ متعدده الاغراض بمقبض مريح للزجاج|27.00",
+    "hash": "900fe86cad67e8f0",
+    "t": 1798131931.194859,
+    "asin": "B0H6CY7HTN",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0H6CY7HTN?tag=offershunte0f-21",
+    "price": 27.0,
+    "list_price": 69.0,
+    "disc": 60
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -35176,6 +35222,46 @@
    "price": 143.0,
    "t": 1798131630.2081203,
    "asin": "B0HS5X1817"
+  },
+  "B0F1FNCWZH": {
+   "tokens": [
+    "قفاز",
+    "واقي",
+    "بمقاس",
+    "وسط",
+    "بلون",
+    "متعدد",
+    "الالوان",
+    "مصنوع",
+    "من",
+    "المطاط"
+   ],
+   "price": 53.0,
+   "t": 1798131931.194859,
+   "asin": "B0F1FNCWZH"
+  },
+  "B0H6CY7HTN": {
+   "tokens": [
+    "مجموعه",
+    "ممسحه",
+    "نوافذ",
+    "متعدده",
+    "الاغراض",
+    "بمقبض",
+    "مريح",
+    "للزجاج",
+    "والدش",
+    "ومراه",
+    "الحمام",
+    "والزجاج",
+    "الامامي",
+    "للسياره",
+    "من",
+    "نوجين"
+   ],
+   "price": 27.0,
+   "t": 1798131931.194859,
+   "asin": "B0H6CY7HTN"
   }
  },
  "price_history": {
