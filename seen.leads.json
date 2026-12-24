@@ -12511,6 +12511,14 @@
   "B0GWXJD44S": {
    "price": 262.0,
    "t": 1798130750.0604157
+  },
+  "B0DFYLZQR3": {
+   "price": 119.0,
+   "t": 1798131040.7653496
+  },
+  "B074KBHHYT": {
+   "price": 106.0,
+   "t": 1798131052.65604
   }
  },
  "fps": {
@@ -15159,13 +15167,12 @@
   "بيركس حله مدوره 3 20 لتر مع الغطاء|918.33": 1798129246.8491833,
   "ساعه دانيال كلاين الاصليه موديل dk 1 13656|2038.00": 1798129832.431844,
   "شامبو وبلسم من ناتافيس مضاد للتجعد 300 مليلتر|197.00": 1798130731.6166747,
-  "مجموعه من واقيات من الشمس بتركيبه جل خفيفه|262.00": 1798130731.6166747
+  "مجموعه من واقيات من الشمس بتركيبه جل خفيفه|262.00": 1798130731.6166747,
+  "لوشن مزيج مهدي للبشره الحساسه من ايفا كزوميتيكس|119.00": 1798131032.1948647,
+  "مجموعه مكعبات تعبيه من ستايلز مكونه من 6|106.00": 1798131032.1948647
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34761": 1797871827.8114498,
-   "Deals3alMashy/19436": 1797871827.8114498,
-   "Deals3alMashy/19437": 1797871827.8114498,
    "Mego_Reviews/34763": 1797872427.8476827,
    "Deals3alMashy/19438": 1797872748.9855158,
    "Mego_Reviews/34764": 1797873028.9702659,
@@ -15816,7 +15823,9 @@
    "AmazonEgyptOffers/24399": 1798129246.8491833,
    "Mego_Reviews/34956": 1798129532.1843588,
    "EgyDiscounts/14471": 1798129832.431844,
-   "Mego_Reviews/34957": 1798130731.6166747
+   "Mego_Reviews/34957": 1798130731.6166747,
+   "Deals3alMashy/19669": 1798131032.1948647,
+   "Deals3alMashy/19670": 1798131032.1948647
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17803,23 +17812,23 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4558,
+    "lead_read.Mego_Reviews": 4577,
     "lead_new.Mego_Reviews": 46,
-    "lead_read.Deals3alMashy": 4580,
-    "lead_new.Deals3alMashy": 84,
-    "lead_read.EgyDiscounts": 4410,
+    "lead_read.Deals3alMashy": 4600,
+    "lead_new.Deals3alMashy": 87,
+    "lead_read.EgyDiscounts": 4430,
     "lead_new.EgyDiscounts": 41,
-    "lead_read.AmazonEgyptOffers": 4580,
+    "lead_read.AmazonEgyptOffers": 4600,
     "lead_new.AmazonEgyptOffers": 69,
-    "direct_split": 96,
+    "direct_split": 99,
     "direct_skip_review": 16,
-    "direct_image_source_split": 19,
+    "direct_image_source_split": 20,
     "lead_published.EgyDiscounts": 12,
-    "direct_single": 97,
-    "fb_skipped_cap": 95,
-    "direct_image_source": 80,
-    "lead_published.Deals3alMashy": 47,
-    "skip_on_channel": 56,
+    "direct_single": 99,
+    "fb_skipped_cap": 97,
+    "direct_image_source": 81,
+    "lead_published.Deals3alMashy": 49,
+    "skip_on_channel": 58,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
     "direct_skip_no_title": 1,
@@ -17828,26 +17837,27 @@
     "lead_published.Mego_Reviews": 26,
     "direct_skip_no_product": 5,
     "direct_skip_duplicate_caption": 10,
-    "direct_deferred_run_cap": 74,
+    "direct_deferred_run_cap": 75,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 1,
     "direct_grouped": 3
    }
   },
   "last_run": {
-   "at": "2026-12-24T18:45:59+02:00",
+   "at": "2026-12-24T18:51:03+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
+    "lead_new.Deals3alMashy": 3,
     "direct_split": 3,
-    "direct_image_source_split": 2,
+    "skip_on_channel": 2,
+    "direct_image_source_split": 1,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 2,
+    "direct_image_source": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -22783,6 +22793,14 @@
    "Mego_Reviews/34957": {
     "h": "48ef038ebd0c30d4",
     "t": 1798130731.6166747
+   },
+   "Deals3alMashy/19669": {
+    "h": "99b1d4f4d3dcbc3b",
+    "t": 1798131032.1948647
+   },
+   "Deals3alMashy/19670": {
+    "h": "2909d408236c743b",
+    "t": 1798131032.1948647
    }
   },
   "done": {
@@ -26762,15 +26780,28 @@
     }
    },
    "Deals3alMashy/19669": {
-    "t": 1798130731.6166747,
+    "t": 1798131032.1948647,
     "deals": {
      "B0F4R77NDJ": {
-      "seg": "c33609578c06b227",
+      "seg": "2bac9c35d51859a2",
       "price": 197.0
      },
      "B0GWXJD44S": {
-      "seg": "5bca299eab5c919c",
+      "seg": "27d0bb6899eac49f",
       "price": 262.0
+     },
+     "B0DFYLZQR3": {
+      "seg": "1a10b96f6042615f",
+      "price": 119.0
+     }
+    }
+   },
+   "Deals3alMashy/19670": {
+    "t": 1798131032.1948647,
+    "deals": {
+     "B074KBHHYT": {
+      "seg": "65578287bec5c448",
+      "price": 106.0
      }
     }
    }
@@ -30025,6 +30056,28 @@
     "price": 262.0,
     "list_price": 350.0,
     "disc": 25
+   },
+   "3814": {
+    "fp": "لوشن مزيج مهدي للبشره الحساسه من ايفا كزوميتيكس|119.00",
+    "hash": "2d0a1c1445d336a6",
+    "t": 1798131032.1948647,
+    "asin": "B0DFYLZQR3",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0DFYLZQR3?tag=offershunte0f-21",
+    "price": 119.0,
+    "list_price": 184.0,
+    "disc": 35
+   },
+   "3815": {
+    "fp": "مجموعه مكعبات تعبيه من ستايلز مكونه من 6|106.00",
+    "hash": "0406ce57daa77b4f",
+    "t": 1798131032.1948647,
+    "asin": "B074KBHHYT",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B074KBHHYT?th=1&tag=offershunte0f-21",
+    "price": 106.0,
+    "list_price": 197.0,
+    "disc": 46
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -34901,6 +34954,60 @@
    "price": 262.0,
    "t": 1798130731.6166747,
    "asin": "B0GWXJD44S"
+  },
+  "B0DFYLZQR3": {
+   "tokens": [
+    "لوشن",
+    "مزيج",
+    "مهدي",
+    "للبشره",
+    "الحساسه",
+    "من",
+    "ايفا",
+    "كزوميتيكس",
+    "اوبتيموم",
+    "كير",
+    "ريسيبي",
+    "برايحه",
+    "الفانيليا",
+    "370",
+    "مل"
+   ],
+   "price": 119.0,
+   "t": 1798131032.1948647,
+   "asin": "B0DFYLZQR3"
+  },
+  "B074KBHHYT": {
+   "tokens": [
+    "مجموعه",
+    "مكعبات",
+    "تعبيه",
+    "من",
+    "ستايلز",
+    "مكونه",
+    "من",
+    "قطع",
+    "شنط",
+    "تخزين",
+    "للسفر",
+    "متعدده",
+    "الوظايف",
+    "لفرز",
+    "الملابس",
+    "مع",
+    "اكياس",
+    "تعبيه",
+    "للسفر",
+    "وكيس",
+    "منظم",
+    "لشنط",
+    "السفر",
+    "وشنط",
+    "احذيه"
+   ],
+   "price": 106.0,
+   "t": 1798131032.1948647,
+   "asin": "B074KBHHYT"
   }
  },
  "price_history": {
