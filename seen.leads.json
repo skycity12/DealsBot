@@ -12403,6 +12403,14 @@
   "B0F2FYCQW8": {
    "price": 100.0,
    "t": 1798116348.2291973
+  },
+  "B0BQT1W8PC": {
+   "price": 41.0,
+   "t": 1798116639.38985
+  },
+  "B0CXSGQ2ZB": {
+   "price": 429.0,
+   "t": 1798116657.7019236
   }
  },
  "fps": {
@@ -15018,11 +15026,12 @@
   "بينجوين مروحه ستاند دواره رايعه 5 شفرات 18|1160.00": 1798116025.7038097,
   "مكمل غذايي من سايتك نوتريشن، عبوه جامبو، فانيليا،|1673.00": 1798116025.7038097,
   "سيروم فيتامين سي من ناتافيس 30 مل بحمض|309.00": 1798116329.334773,
-  "بعد تطبيق الكوبون اسفل المنتج|100.00": 1798116329.334773
+  "بعد تطبيق الكوبون اسفل المنتج|100.00": 1798116329.334773,
+  "ستيكر الكريسماس عيد الميلاد سانتا كلوز 16 قطعه|41.00": 1798116632.4384592,
+  "مسحوق غسيل اوتوماتيك برايحه اللافندر من باهي، 8|429.00": 1798116632.4384592
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19407": 1797857430.7342775,
    "Mego_Reviews/34742": 1797858030.1597886,
    "Deals3alMashy/19408": 1797858030.1597886,
    "Deals3alMashy/19409": 1797858030.1597886,
@@ -15691,7 +15700,12 @@
    "Mego_Reviews/34945": 1798116329.334773,
    "Deals3alMashy/19653": 1798116329.334773,
    "Deals3alMashy/19654": 1798116329.334773,
-   "AmazonEgyptOffers/24382": 1798116329.334773
+   "AmazonEgyptOffers/24382": 1798116329.334773,
+   "Deals3alMashy/19655": 1798116632.4384592,
+   "Deals3alMashy/19656": 1798116632.4384592,
+   "EgyDiscounts/14462": 1798116632.4384592,
+   "AmazonEgyptOffers/24378": 1798116632.4384592,
+   "AmazonEgyptOffers/24379": 1798116632.4384592
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17678,56 +17692,57 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3600,
+    "lead_read.Mego_Reviews": 3620,
     "lead_new.Mego_Reviews": 35,
-    "lead_read.Deals3alMashy": 3600,
-    "lead_new.Deals3alMashy": 67,
-    "lead_read.EgyDiscounts": 3430,
-    "lead_new.EgyDiscounts": 30,
-    "lead_read.AmazonEgyptOffers": 3600,
-    "lead_new.AmazonEgyptOffers": 40,
-    "direct_split": 64,
+    "lead_read.Deals3alMashy": 3620,
+    "lead_new.Deals3alMashy": 69,
+    "lead_read.EgyDiscounts": 3450,
+    "lead_new.EgyDiscounts": 31,
+    "lead_read.AmazonEgyptOffers": 3620,
+    "lead_new.AmazonEgyptOffers": 46,
+    "direct_split": 67,
     "direct_skip_review": 11,
     "direct_image_source_split": 12,
     "lead_published.EgyDiscounts": 8,
-    "direct_single": 64,
-    "fb_skipped_cap": 62,
-    "direct_image_source": 52,
-    "lead_published.Deals3alMashy": 33,
-    "skip_on_channel": 25,
+    "direct_single": 66,
+    "fb_skipped_cap": 64,
+    "direct_image_source": 54,
+    "lead_published.Deals3alMashy": 34,
+    "skip_on_channel": 29,
     "direct_edited_reprocess": 7,
-    "direct_skip_duplicate_product": 7,
+    "direct_skip_duplicate_product": 8,
     "direct_skip_no_title": 1,
-    "lead_published.AmazonEgyptOffers": 4,
+    "lead_published.AmazonEgyptOffers": 5,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 20,
     "direct_skip_no_product": 4,
     "direct_skip_duplicate_caption": 4,
-    "direct_deferred_run_cap": 64,
+    "direct_deferred_run_cap": 68,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 1,
     "direct_grouped": 1
    }
   },
   "last_run": {
-   "at": "2026-12-24T14:46:14+02:00",
+   "at": "2026-12-24T14:51:15+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 2,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
+    "lead_published.Deals3alMashy": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
+    "skip_on_channel": 4,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 1,
     "direct_split": 3,
-    "direct_deferred_run_cap": 7,
+    "direct_skip_duplicate_product": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 7,
-    "direct_skip_no_product": 1
+    "lead_new.AmazonEgyptOffers": 6,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 4
    }
   },
   "block_log": [
@@ -22439,6 +22454,26 @@
    "AmazonEgyptOffers/24382": {
     "h": "14cd587e73e1be41",
     "t": 1798116329.334773
+   },
+   "Deals3alMashy/19655": {
+    "h": "f2f0d15ffd20490e",
+    "t": 1798116632.4384592
+   },
+   "Deals3alMashy/19656": {
+    "h": "1232a2982ee73c65",
+    "t": 1798116632.4384592
+   },
+   "EgyDiscounts/14462": {
+    "h": "79d16395aee30cfb",
+    "t": 1798116632.4384592
+   },
+   "AmazonEgyptOffers/24378": {
+    "h": "974c49845684fc18",
+    "t": 1798116632.4384592
+   },
+   "AmazonEgyptOffers/24379": {
+    "h": "0645c254003a8c81",
+    "t": 1798116632.4384592
    }
   },
   "done": {
@@ -25858,6 +25893,59 @@
       "price": 100.0
      }
     }
+   },
+   "Deals3alMashy/19655": {
+    "t": 1798116632.4384592,
+    "deals": {
+     "B0BQT1W8PC": {
+      "seg": "b032366d7027a1df",
+      "price": 41.0
+     }
+    }
+   },
+   "Deals3alMashy/19656": {
+    "t": 1798116632.4384592,
+    "deals": {
+     "B0CL5M64CR": {
+      "seg": "607f5c9e2b5e53c7",
+      "price": 38.0
+     }
+    }
+   },
+   "EgyDiscounts/14462": {
+    "t": 1798116632.4384592,
+    "deals": {
+     "B0FXH9N788": {
+      "seg": "affb34f64ef89cee",
+      "price": 139.0
+     },
+     "B09SPXJQYY": {
+      "seg": "c7b7f161b490014d",
+      "price": 139.0
+     },
+     "B0FN3N9T14": {
+      "seg": "d6b824531a989cb1",
+      "price": 139.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24378": {
+    "t": 1798116632.4384592,
+    "deals": {
+     "B0H23KXC4N": {
+      "seg": "f3f2e6a0785d6dc7",
+      "price": 95.86
+     }
+    }
+   },
+   "AmazonEgyptOffers/24379": {
+    "t": 1798116632.4384592,
+    "deals": {
+     "B0CXSGQ2ZB": {
+      "seg": "f0b3453990ad6620",
+      "price": 429.0
+     }
+    }
    }
   },
   "repairs": {
@@ -28723,6 +28811,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0F2FYCQW8?tag=offershunte0f-21",
     "price": 100.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3779": {
+    "fp": "ستيكر الكريسماس عيد الميلاد سانتا كلوز 16 قطعه|41.00",
+    "hash": "d0415c0c26e637b0",
+    "t": 1798116632.4384592,
+    "asin": "B0BQT1W8PC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BQT1W8PC?tag=offershunte0f-21",
+    "price": 41.0,
+    "list_price": 72.0,
+    "disc": 43
+   },
+   "3780": {
+    "fp": "مسحوق غسيل اوتوماتيك برايحه اللافندر من باهي، 8|429.00",
+    "hash": "bb7ed5f1a53215c8",
+    "t": 1798116632.4384592,
+    "asin": "B0CXSGQ2ZB",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CXSGQ2ZB?tag=offershunte0f-21",
+    "price": 429.0,
     "list_price": null,
     "disc": 0
    }
@@ -33029,6 +33139,49 @@
    "price": 100.0,
    "t": 1798116329.334773,
    "asin": "B0F2FYCQW8"
+  },
+  "B0BQT1W8PC": {
+   "tokens": [
+    "ستيكر",
+    "الكريسماس",
+    "عيد",
+    "الميلاد",
+    "سانتا",
+    "كلوز",
+    "16",
+    "قطعه",
+    "من",
+    "الستيكرات",
+    "اللاصقه",
+    "للسيارات",
+    "واللابتوب",
+    "والموبايل",
+    "وبلاي",
+    "ستيشن",
+    "والدراجه",
+    "الناريه",
+    "والامتعه",
+    "والجدران"
+   ],
+   "price": 41.0,
+   "t": 1798116632.4384592,
+   "asin": "B0BQT1W8PC"
+  },
+  "B0CXSGQ2ZB": {
+   "tokens": [
+    "مسحوق",
+    "غسيل",
+    "اوتوماتيك",
+    "برايحه",
+    "اللافندر",
+    "من",
+    "باهي",
+    "كجم",
+    "كجم"
+   ],
+   "price": 429.0,
+   "t": 1798116632.4384592,
+   "asin": "B0CXSGQ2ZB"
   }
  },
  "price_history": {
