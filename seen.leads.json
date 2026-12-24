@@ -12675,6 +12675,10 @@
   "B0DKTTVCXF": {
    "price": 75.0,
    "t": 1798143046.0788012
+  },
+  "B0DWTD7YVV": {
+   "price": 152.0,
+   "t": 1798143636.0699043
   }
  },
  "fps": {
@@ -15373,7 +15377,8 @@
   "كبه تورنيدو 400 وات 1 لتر موديل ch|1005.00": 1798143026.9928992,
   "شامبو من ايفا للشعر المتضرر، يقوي الشعر مع|75.00": 1798143026.9928992,
   "طقم اواني تروفال ستانلس ستيل غير لاصق 9|2082.00": 1798143330.622091,
-  "شاي اسود خرز من العروسه 250 جرام|60.50": 1798143330.622091
+  "شاي اسود خرز من العروسه 250 جرام|60.50": 1798143330.622091,
+  "تيشرت من ترنديول|152.00": 1798143628.8722844
  },
  "leads": {
   "posts": {
@@ -16073,7 +16078,9 @@
    "EgyDiscounts/14482": 1798143330.622091,
    "AmazonEgyptOffers/24427": 1798143026.9928992,
    "AmazonEgyptOffers/24428": 1798143330.622091,
-   "AmazonEgyptOffers/24429": 1798143330.622091
+   "AmazonEgyptOffers/24429": 1798143330.622091,
+   "Mego_Reviews/34966": 1798143628.8722844,
+   "Mego_Reviews/34967": 1798143628.8722844
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18060,29 +18067,29 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 5356,
-    "lead_new.Mego_Reviews": 54,
-    "lead_read.Deals3alMashy": 5420,
+    "lead_read.Mego_Reviews": 5375,
+    "lead_new.Mego_Reviews": 56,
+    "lead_read.Deals3alMashy": 5440,
     "lead_new.Deals3alMashy": 113,
-    "lead_read.EgyDiscounts": 5216,
+    "lead_read.EgyDiscounts": 5235,
     "lead_new.EgyDiscounts": 59,
-    "lead_read.AmazonEgyptOffers": 5540,
+    "lead_read.AmazonEgyptOffers": 5560,
     "lead_new.AmazonEgyptOffers": 129,
     "direct_split": 128,
     "direct_skip_review": 22,
     "direct_image_source_split": 28,
     "lead_published.EgyDiscounts": 20,
-    "direct_single": 147,
-    "fb_skipped_cap": 147,
-    "direct_image_source": 123,
+    "direct_single": 148,
+    "fb_skipped_cap": 148,
+    "direct_image_source": 124,
     "lead_published.Deals3alMashy": 69,
-    "skip_on_channel": 86,
+    "skip_on_channel": 87,
     "direct_edited_reprocess": 14,
     "direct_skip_duplicate_product": 9,
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 33,
     "direct_skip_quiet": 17,
-    "lead_published.Mego_Reviews": 31,
+    "lead_published.Mego_Reviews": 32,
     "direct_skip_no_product": 5,
     "direct_skip_duplicate_caption": 11,
     "direct_deferred_run_cap": 113,
@@ -18092,25 +18099,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T22:16:03+02:00",
+   "at": "2026-12-24T22:20:48+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "skip_on_channel": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "direct_edited_reprocess": 1,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 2,
-    "skip_on_channel": 2,
-    "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -23330,6 +23333,14 @@
    "AmazonEgyptOffers/24429": {
     "h": "ecccd7f39c151195",
     "t": 1798143330.622091
+   },
+   "Mego_Reviews/34966": {
+    "h": "e1e54e3dc60d7ecb",
+    "t": 1798143628.8722844
+   },
+   "Mego_Reviews/34967": {
+    "h": "3865779aa0d53c7a",
+    "t": 1798143628.8722844
    }
   },
   "done": {
@@ -27999,6 +28010,24 @@
       "price": 60.5
      }
     }
+   },
+   "Mego_Reviews/34966": {
+    "t": 1798143628.8722844,
+    "deals": {
+     "B0DWTD7YVV": {
+      "seg": "e2eb5e5ecf746d29",
+      "price": 152.0
+     }
+    }
+   },
+   "Mego_Reviews/34967": {
+    "t": 1798143628.8722844,
+    "deals": {
+     "B08Y8XKKPR": {
+      "seg": "ccd408139d02e503",
+      "price": 1005.0
+     }
+    }
    }
   },
   "repairs": {
@@ -31832,6 +31861,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B07FZPPXHQ?tag=offershunte0f-21",
     "price": 60.5,
+    "list_price": null,
+    "disc": 0
+   },
+   "3867": {
+    "fp": "تيشرت من ترنديول|152.00",
+    "hash": "674c16caf943369f",
+    "t": 1798143628.8722844,
+    "asin": "B0DWTD7YVV",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DWTD7YVV?th=1&psc=1&tag=offershunte0f-21",
+    "price": 152.0,
     "list_price": null,
     "disc": 0
    }
@@ -37625,6 +37665,16 @@
    "price": 60.5,
    "t": 1798143330.622091,
    "asin": "B07FZPPXHQ"
+  },
+  "B0DWTD7YVV": {
+   "tokens": [
+    "تيشرت",
+    "من",
+    "ترنديول"
+   ],
+   "price": 152.0,
+   "t": 1798143628.8722844,
+   "asin": "B0DWTD7YVV"
   }
  },
  "price_history": {
