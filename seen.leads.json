@@ -409,8 +409,8 @@
    "t": 1795343624.4015367
   },
   "B0FHKPPJNP": {
-   "price": 811.41,
-   "t": 1795343669.8893855
+   "price": 839.0,
+   "t": 1798137639.1020668
   },
   "B09SHJ69RH": {
    "price": 2706.65,
@@ -12623,6 +12623,10 @@
   "B0DT4VX2Q4": {
    "price": 324.0,
    "t": 1798137373.5457923
+  },
+  "B0FLBDHCYG": {
+   "price": 124.0,
+   "t": 1798137650.7332838
   }
  },
  "fps": {
@@ -15303,7 +15307,9 @@
   "قلايه هواييه رقميه 3000 سلسله xl بنافذه عرض|6199.00": 1798136729.1043832,
   "lc waikiki تيشيرت رياضي رجالي بياقه بولو|478.00": 1798137028.5933619,
   "جيبه جينز بقصه عاديه للنساء، من ال سي|349.00": 1798137350.0408418,
-  "قميص عصري بتصميم رقبه نصف ايطاليه للرجال من|324.00": 1798137350.0408418
+  "قميص عصري بتصميم رقبه نصف ايطاليه للرجال من|324.00": 1798137350.0408418,
+  "سمارت واتش infinix xwatch h4 موديل xw4l|839.00": 1798137632.078566,
+  "طحينه البوادي 125 جم مع عسل اسود 350|124.00": 1798137632.078566
  },
  "leads": {
   "posts": {
@@ -15993,7 +15999,9 @@
    "Deals3alMashy/19683": 1798137028.5933619,
    "Deals3alMashy/19684": 1798137350.0408418,
    "Deals3alMashy/19685": 1798137350.0408418,
-   "AmazonEgyptOffers/24420": 1798137350.0408418
+   "AmazonEgyptOffers/24420": 1798137350.0408418,
+   "EgyDiscounts/14477": 1798137632.078566,
+   "AmazonEgyptOffers/24421": 1798137632.078566
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17980,53 +17988,55 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4976,
+    "lead_read.Mego_Reviews": 4995,
     "lead_new.Mego_Reviews": 49,
-    "lead_read.Deals3alMashy": 5020,
+    "lead_read.Deals3alMashy": 5040,
     "lead_new.Deals3alMashy": 105,
-    "lead_read.EgyDiscounts": 4836,
-    "lead_new.EgyDiscounts": 46,
-    "lead_read.AmazonEgyptOffers": 5080,
-    "lead_new.AmazonEgyptOffers": 111,
-    "direct_split": 113,
+    "lead_read.EgyDiscounts": 4855,
+    "lead_new.EgyDiscounts": 47,
+    "lead_read.AmazonEgyptOffers": 5120,
+    "lead_new.AmazonEgyptOffers": 113,
+    "direct_split": 115,
     "direct_skip_review": 17,
     "direct_image_source_split": 26,
-    "lead_published.EgyDiscounts": 15,
-    "direct_single": 129,
-    "fb_skipped_cap": 128,
-    "direct_image_source": 107,
+    "lead_published.EgyDiscounts": 16,
+    "direct_single": 131,
+    "fb_skipped_cap": 130,
+    "direct_image_source": 108,
     "lead_published.Deals3alMashy": 64,
     "skip_on_channel": 73,
     "direct_edited_reprocess": 10,
-    "direct_skip_duplicate_product": 8,
+    "direct_skip_duplicate_product": 9,
     "direct_skip_no_title": 1,
-    "lead_published.AmazonEgyptOffers": 28,
+    "lead_published.AmazonEgyptOffers": 29,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 27,
     "direct_skip_no_product": 5,
     "direct_skip_duplicate_caption": 11,
-    "direct_deferred_run_cap": 101,
+    "direct_deferred_run_cap": 102,
     "direct_skip_fingerprint": 4,
-    "direct_image_ok": 1,
+    "direct_image_ok": 2,
     "direct_grouped": 5
    }
   },
   "last_run": {
-   "at": "2026-12-24T20:36:22+02:00",
+   "at": "2026-12-24T20:41:00+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 0,
+    "lead_read.EgyDiscounts": 19,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
+    "direct_skip_duplicate_product": 1,
+    "direct_image_ok": 1,
+    "lead_published.EgyDiscounts": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "skip_on_channel": 1,
-    "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 40,
     "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 1,
     "lead_published.AmazonEgyptOffers": 1,
     "direct_deferred_run_cap": 1
    }
@@ -23136,6 +23146,14 @@
    "AmazonEgyptOffers/24420": {
     "h": "43ca2acf25a19d2c",
     "t": 1798137350.0408418
+   },
+   "EgyDiscounts/14477": {
+    "h": "492a0f99b50698cb",
+    "t": 1798137632.078566
+   },
+   "AmazonEgyptOffers/24421": {
+    "h": "08ff0203d549fe31",
+    "t": 1798137632.078566
    }
   },
   "done": {
@@ -27533,6 +27551,28 @@
       "price": 324.0
      }
     }
+   },
+   "EgyDiscounts/14477": {
+    "t": 1798137632.078566,
+    "deals": {
+     "B0FHQR4SB5": {
+      "seg": "d7dc432cfa56c01f",
+      "price": null
+     },
+     "B0FHKPPJNP": {
+      "seg": "e7eb26a6371d2483",
+      "price": 839.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24421": {
+    "t": 1798137632.078566,
+    "deals": {
+     "B0FLBDHCYG": {
+      "seg": "1d4ab2940f60c223",
+      "price": 124.0
+     }
+    }
    }
   },
   "repairs": {
@@ -31157,6 +31197,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DT4VX2Q4?th=1&psc=1&tag=offershunte0f-21",
     "price": 324.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3848": {
+    "fp": "سمارت واتش infinix xwatch h4 موديل xw4l|839.00",
+    "hash": "d2e4376975bc8c46",
+    "t": 1798137632.078566,
+    "asin": "B0FHKPPJNP",
+    "img": "amazon",
+    "link": "https://www.amazon.eg/dp/B0FHKPPJNP?th=1&tag=offershunte0f-21",
+    "price": 839.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3849": {
+    "fp": "طحينه البوادي 125 جم مع عسل اسود 350|124.00",
+    "hash": "1cb395a278bf1b3a",
+    "t": 1798137632.078566,
+    "asin": "B0FLBDHCYG",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FLBDHCYG?th=1&tag=offershunte0f-21",
+    "price": 124.0,
     "list_price": null,
     "disc": 0
    }
@@ -36644,6 +36706,41 @@
    "price": 324.0,
    "t": 1798137350.0408418,
    "asin": "B0DT4VX2Q4"
+  },
+  "B0FHKPPJNP": {
+   "tokens": [
+    "سمارت",
+    "واتش",
+    "infinix",
+    "xwatch",
+    "h4",
+    "موديل",
+    "xw4l"
+   ],
+   "price": 839.0,
+   "t": 1798137632.078566,
+   "asin": "B0FHKPPJNP"
+  },
+  "B0FLBDHCYG": {
+   "tokens": [
+    "طحينه",
+    "البوادي",
+    "125",
+    "جم",
+    "مع",
+    "عسل",
+    "اسود",
+    "350",
+    "جم",
+    "من",
+    "هارفست",
+    "عبوه",
+    "من",
+    "قطعه"
+   ],
+   "price": 124.0,
+   "t": 1798137632.078566,
+   "asin": "B0FLBDHCYG"
   }
  },
  "price_history": {
