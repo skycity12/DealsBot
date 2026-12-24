@@ -12495,6 +12495,10 @@
   "B0BSXT4X3G": {
    "price": 89.0,
    "t": 1798128343.6382089
+  },
+  "B073D5G77H": {
+   "price": 918.33,
+   "t": 1798129254.5513232
   }
  },
  "fps": {
@@ -15139,16 +15143,11 @@
   "مناديل سحب ultra soft عدد 3 عبوات 550|78.00": 1798127140.3221445,
   "طقم مفكات براغي من بلاك اند ديكر a7183|499.00": 1798127428.3246264,
   "قهوه فرنسيه من ابو عوف، 200 جرام|176.00": 1798128047.5716279,
-  "مناديل الوجه من فاميليا عبوه متعدده من البولي|89.00": 1798128330.1667228
+  "مناديل الوجه من فاميليا عبوه متعدده من البولي|89.00": 1798128330.1667228,
+  "بيركس حله مدوره 3 20 لتر مع الغطاء|918.33": 1798129246.8491833
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34753": 1797869761.468075,
-   "Mego_Reviews/34754": 1797869761.468075,
-   "Deals3alMashy/19426": 1797869761.468075,
-   "Mego_Reviews/34755": 1797870034.7040596,
-   "Deals3alMashy/19427": 1797870034.7040596,
-   "Deals3alMashy/19428": 1797870034.7040596,
    "Mego_Reviews/34756": 1797870332.6717482,
    "Deals3alMashy/19429": 1797870332.6717482,
    "Deals3alMashy/19430": 1797870332.6717482,
@@ -15810,7 +15809,8 @@
    "Deals3alMashy/19667": 1798128047.5716279,
    "Deals3alMashy/19668": 1798128047.5716279,
    "AmazonEgyptOffers/24397": 1798128330.1667228,
-   "AmazonEgyptOffers/24398": 1798128330.1667228
+   "AmazonEgyptOffers/24398": 1798128330.1667228,
+   "AmazonEgyptOffers/24399": 1798129246.8491833
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17797,27 +17797,27 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4444,
+    "lead_read.Mego_Reviews": 4463,
     "lead_new.Mego_Reviews": 44,
-    "lead_read.Deals3alMashy": 4460,
+    "lead_read.Deals3alMashy": 4480,
     "lead_new.Deals3alMashy": 82,
-    "lead_read.EgyDiscounts": 4290,
+    "lead_read.EgyDiscounts": 4310,
     "lead_new.EgyDiscounts": 40,
-    "lead_read.AmazonEgyptOffers": 4460,
-    "lead_new.AmazonEgyptOffers": 68,
+    "lead_read.AmazonEgyptOffers": 4480,
+    "lead_new.AmazonEgyptOffers": 69,
     "direct_split": 89,
     "direct_skip_review": 16,
     "direct_image_source_split": 16,
     "lead_published.EgyDiscounts": 11,
-    "direct_single": 93,
-    "fb_skipped_cap": 91,
-    "direct_image_source": 79,
+    "direct_single": 94,
+    "fb_skipped_cap": 92,
+    "direct_image_source": 80,
     "lead_published.Deals3alMashy": 45,
     "skip_on_channel": 54,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
     "direct_skip_no_title": 1,
-    "lead_published.AmazonEgyptOffers": 14,
+    "lead_published.AmazonEgyptOffers": 15,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 26,
     "direct_skip_no_product": 5,
@@ -17829,7 +17829,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T18:15:48+02:00",
+   "at": "2026-12-24T18:21:03+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
@@ -17838,7 +17838,11 @@
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -22754,6 +22758,10 @@
    "AmazonEgyptOffers/24398": {
     "h": "b81cda4aae33ce45",
     "t": 1798128330.1667228
+   },
+   "AmazonEgyptOffers/24399": {
+    "h": "c8795755d1c313a2",
+    "t": 1798129246.8491833
    }
   },
   "done": {
@@ -26683,6 +26691,15 @@
       "price": 89.0
      }
     }
+   },
+   "AmazonEgyptOffers/24399": {
+    "t": 1798129246.8491833,
+    "deals": {
+     "B073D5G77H": {
+      "seg": "214728d540e8570a",
+      "price": 918.33
+     }
+    }
    }
   },
   "repairs": {
@@ -29889,6 +29906,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0BSXT4X3G?tag=offershunte0f-21",
     "price": 89.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3810": {
+    "fp": "بيركس حله مدوره 3 20 لتر مع الغطاء|918.33",
+    "hash": "0a6413c468c4ceca",
+    "t": 1798129246.8491833,
+    "asin": "B073D5G77H",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B073D5G77H?tag=offershunte0f-21",
+    "price": 918.33,
     "list_price": null,
     "disc": 0
    }
@@ -34705,6 +34733,21 @@
    "price": 89.0,
    "t": 1798128330.1667228,
    "asin": "B0BSXT4X3G"
+  },
+  "B073D5G77H": {
+   "tokens": [
+    "بيركس",
+    "حله",
+    "مدوره",
+    "20",
+    "لتر",
+    "مع",
+    "الغطاء",
+    "050302208"
+   ],
+   "price": 918.33,
+   "t": 1798129246.8491833,
+   "asin": "B073D5G77H"
   }
  },
  "price_history": {
