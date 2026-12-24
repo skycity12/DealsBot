@@ -10877,8 +10877,8 @@
    "t": 1797850834.496671
   },
   "B0922YNQLN": {
-   "price": 5249.0,
-   "t": 1797851136.9583924
+   "price": 4724.0,
+   "t": 1798102834.7595863
   },
   "B0DJ7C1GSW": {
    "price": 24.0,
@@ -14821,11 +14821,11 @@
   "man zone fiber gel wax 125 ml extra|110.00": 1798070130.295817,
   "سامسونج جالكسي a08 lte 128gb، ذاكره ram 6gb|11999.00": 1798088730.4989026,
   "برطمان ورق عنب 950 جرام من داريا|50.00": 1798094130.0486083,
-  "في تخفيضات علي احذيه اديداس|1761.00": 1798098651.4812632
+  "في تخفيضات علي احذيه اديداس|1761.00": 1798098651.4812632,
+  "ميزان ليزر ساندوي 12 خط 360 درجه 30|4724.00": 1798102828.7527487
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24193": 1797843640.8621695,
    "Mego_Reviews/34725": 1797843931.7675767,
    "AmazonEgyptOffers/24194": 1797843931.7675767,
    "AmazonEgyptOffers/24195": 1797843931.7675767,
@@ -15487,7 +15487,8 @@
    "Mego_Reviews/34921": 1798088730.4989026,
    "Mego_Reviews/34922": 1798091442.8812847,
    "Mego_Reviews/34923": 1798094130.0486083,
-   "Mego_Reviews/34924": 1798098651.4812632
+   "Mego_Reviews/34924": 1798098651.4812632,
+   "EgyDiscounts/14449": 1798102828.7527487
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17474,21 +17475,21 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 2680,
+    "lead_read.Mego_Reviews": 2700,
     "lead_new.Mego_Reviews": 11,
-    "lead_read.Deals3alMashy": 2680,
+    "lead_read.Deals3alMashy": 2700,
     "lead_new.Deals3alMashy": 19,
-    "lead_read.EgyDiscounts": 2546,
-    "lead_new.EgyDiscounts": 7,
-    "lead_read.AmazonEgyptOffers": 2680,
+    "lead_read.EgyDiscounts": 2565,
+    "lead_new.EgyDiscounts": 8,
+    "lead_read.AmazonEgyptOffers": 2700,
     "lead_new.AmazonEgyptOffers": 4,
     "direct_split": 9,
     "direct_skip_review": 7,
     "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 3,
-    "direct_single": 15,
-    "fb_skipped_cap": 14,
-    "direct_image_source": 14,
+    "lead_published.EgyDiscounts": 4,
+    "direct_single": 16,
+    "fb_skipped_cap": 15,
+    "direct_image_source": 15,
     "lead_published.Deals3alMashy": 8,
     "skip_on_channel": 5,
     "direct_edited_reprocess": 3,
@@ -17501,14 +17502,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T10:55:30+02:00",
+   "at": "2026-12-24T11:00:43+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -21970,6 +21975,10 @@
    "Mego_Reviews/34924": {
     "h": "a63d8400fea593f7",
     "t": 1798098651.4812632
+   },
+   "EgyDiscounts/14449": {
+    "h": "6fdb66eb49a32dc2",
+    "t": 1798102828.7527487
    }
   },
   "done": {
@@ -24764,6 +24773,15 @@
       "price": 1761.0
      }
     }
+   },
+   "EgyDiscounts/14449": {
+    "t": 1798102828.7527487,
+    "deals": {
+     "B0922YNQLN": {
+      "seg": "50e52ad0689a874c",
+      "price": 4724.0
+     }
+    }
    }
   },
   "repairs": {
@@ -27081,6 +27099,17 @@
     "price": 1761.0,
     "list_price": 7999.0,
     "disc": 77
+   },
+   "3729": {
+    "fp": "ميزان ليزر ساندوي 12 خط 360 درجه 30|4724.00",
+    "hash": "62072f0652e97a36",
+    "t": 1798102828.7527487,
+    "asin": "B0922YNQLN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0922YNQLN?tag=offershunte0f-21",
+    "price": 4724.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -30459,6 +30488,25 @@
    "price": 1761.0,
    "t": 1798098651.4812632,
    "asin": "B0D8VC44TJ"
+  },
+  "B0922YNQLN": {
+   "tokens": [
+    "ميزان",
+    "ليزر",
+    "ساندوي",
+    "12",
+    "خط",
+    "360",
+    "درجه",
+    "30",
+    "متر",
+    "موديل",
+    "sw",
+    "383g"
+   ],
+   "price": 4724.0,
+   "t": 1798102828.7527487,
+   "asin": "B0922YNQLN"
   }
  },
  "price_history": {
