@@ -6653,8 +6653,8 @@
    "t": 1796754709.4703045
   },
   "B0B1BWZPFB": {
-   "price": 283.49,
-   "t": 1796755278.8356476
+   "price": 299.0,
+   "t": 1798152634.057423
   },
   "B098TYWKXP": {
    "price": 1099.0,
@@ -7733,8 +7733,8 @@
    "t": 1796925516.5425029
   },
   "B0HMRLKC7S": {
-   "price": 549.0,
-   "t": 1798031154.00658
+   "price": 494.0,
+   "t": 1798152645.5246174
   },
   "B0BPC57YW3": {
    "price": 221.0,
@@ -15510,7 +15510,9 @@
   "لما تشتري 2 باكيدج من دول|252.00": 1798151427.4538076,
   "او اكس اي ال اس لافندر 8 كجم|474.00": 1798151427.4538076,
   "بخاخ حمايه من الشمس بعامل حمايه من الشمس|269.00": 1798152036.1244018,
-  "مكواه بخار من فيليبس بقاعده ستيم جلايد بلس|3299.00": 1798152327.9918258
+  "مكواه بخار من فيليبس بقاعده ستيم جلايد بلس|3299.00": 1798152327.9918258,
+  "برسيل اكتيف يونيفرسال مسحوق الغسيل 5 كجم ،|299.00": 1798152627.3805125,
+  "اريال 10 كيلو داوني|494.00": 1798152627.3805125
  },
  "leads": {
   "posts": {
@@ -16228,7 +16230,9 @@
    "AmazonEgyptOffers/24443": 1798151427.4538076,
    "Mego_Reviews/34983": 1798151724.390581,
    "Deals3alMashy/19702": 1798152036.1244018,
-   "Deals3alMashy/19703": 1798152327.9918258
+   "Deals3alMashy/19703": 1798152327.9918258,
+   "Deals3alMashy/19704": 1798152627.3805125,
+   "EgyDiscounts/14486": 1798152627.3805125
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18224,41 +18228,44 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 190,
+    "lead_read.Mego_Reviews": 209,
     "lead_new.Mego_Reviews": 6,
-    "lead_read.Deals3alMashy": 200,
-    "lead_new.Deals3alMashy": 2,
-    "lead_read.EgyDiscounts": 190,
-    "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 200,
-    "lead_new.AmazonEgyptOffers": 8,
+    "lead_read.Deals3alMashy": 220,
+    "lead_new.Deals3alMashy": 3,
+    "lead_read.EgyDiscounts": 209,
+    "lead_new.EgyDiscounts": 1,
+    "lead_read.AmazonEgyptOffers": 220,
+    "lead_new.AmazonEgyptOffers": 11,
     "skip_on_channel": 8,
-    "direct_image_source": 7,
+    "direct_image_source": 9,
     "lead_published.AmazonEgyptOffers": 3,
     "direct_grouped": 2,
-    "fb_skipped_cap": 7,
+    "fb_skipped_cap": 9,
     "lead_published.Mego_Reviews": 2,
-    "direct_single": 5,
-    "direct_deferred_run_cap": 1,
+    "direct_single": 7,
+    "direct_deferred_run_cap": 4,
     "direct_edited_reprocess": 1,
-    "lead_published.Deals3alMashy": 2
+    "lead_published.Deals3alMashy": 3,
+    "lead_published.EgyDiscounts": 1
    }
   },
   "last_run": {
-   "at": "2026-12-25T00:45:40+02:00",
+   "at": "2026-12-25T00:51:03+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
+    "direct_image_source": 2,
     "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "lead_published.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 3,
+    "direct_deferred_run_cap": 3
    }
   },
   "block_log": [
@@ -23642,6 +23649,14 @@
    "Deals3alMashy/19703": {
     "h": "2c5f0e053da1b196",
     "t": 1798152327.9918258
+   },
+   "Deals3alMashy/19704": {
+    "h": "2cdad937682dcf5c",
+    "t": 1798152627.3805125
+   },
+   "EgyDiscounts/14486": {
+    "h": "0b683036c7b748d3",
+    "t": 1798152627.3805125
    }
   },
   "done": {
@@ -28704,6 +28719,24 @@
       "price": 3299.0
      }
     }
+   },
+   "Deals3alMashy/19704": {
+    "t": 1798152627.3805125,
+    "deals": {
+     "B0B1BWZPFB": {
+      "seg": "ba519447ee208519",
+      "price": 299.0
+     }
+    }
+   },
+   "EgyDiscounts/14486": {
+    "t": 1798152627.3805125,
+    "deals": {
+     "B0HMRLKC7S": {
+      "seg": "857a5ff609b98eb0",
+      "price": 494.0
+     }
+    }
    }
   },
   "repairs": {
@@ -32869,6 +32902,28 @@
     "price": 3299.0,
     "list_price": 4289.0,
     "disc": 23
+   },
+   "3897": {
+    "fp": "برسيل اكتيف يونيفرسال مسحوق الغسيل 5 كجم ،|299.00",
+    "hash": "e0b852978284f069",
+    "t": 1798152627.3805125,
+    "asin": "B0B1BWZPFB",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0B1BWZPFB?tag=offershunte0f-21",
+    "price": 299.0,
+    "list_price": 473.0,
+    "disc": 36
+   },
+   "3898": {
+    "fp": "اريال 10 كيلو داوني|494.00",
+    "hash": "bfcc0e7a86762a13",
+    "t": 1798152627.3805125,
+    "asin": "B0HMRLKC7S",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HMRLKC7S?th=1&tag=offershunte0f-21",
+    "price": 494.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -34271,8 +34326,8 @@
     "كيلو",
     "داوني"
    ],
-   "price": 549.0,
-   "t": 1798031133.4705791,
+   "price": 494.0,
+   "t": 1798152627.3805125,
    "asin": "B0HMRLKC7S"
   },
   "B07S31J528": {
@@ -39068,6 +39123,39 @@
    "price": 3299.0,
    "t": 1798152327.9918258,
    "asin": "B08ZT3235D"
+  },
+  "B0B1BWZPFB": {
+   "tokens": [
+    "برسيل",
+    "اكتيف",
+    "يونيفرسال",
+    "مسحوق",
+    "الغسيل",
+    "كجم",
+    "منظف",
+    "الغسيل",
+    "برسيل",
+    "بتقنيه",
+    "ديب",
+    "كلين",
+    "بلس",
+    "وتاثير",
+    "الانتعاش",
+    "الفعال",
+    "فعال",
+    "في",
+    "درجات",
+    "حراره",
+    "تتراوح",
+    "بين",
+    "20",
+    "ميويه",
+    "95",
+    "ميويه"
+   ],
+   "price": 299.0,
+   "t": 1798152627.3805125,
+   "asin": "B0B1BWZPFB"
   }
  },
  "price_history": {
