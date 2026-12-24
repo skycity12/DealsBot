@@ -12723,6 +12723,14 @@
   "B0HCZY3M4Z": {
    "price": 350.0,
    "t": 1798146064.696318
+  },
+  "B07D68XTBK": {
+   "price": 169.0,
+   "t": 1798146332.5733068
+  },
+  "B0FJ8SYPDC": {
+   "price": 110.0,
+   "t": 1798146347.1176813
   }
  },
  "fps": {
@@ -15433,7 +15441,9 @@
   "احمر شفاه لونا الكريمي غير اللامع رقم 959|107.00": 1798145525.9625962,
   "بخاخ نانو ماسل ريلاكس مع المغنيسيوم واوميغا 3|197.00": 1798145727.7388096,
   "ليب جلوس لونا، رقم 49|99.00": 1798145727.7388096,
-  "علكه اشواغاندا من سويت دوز، 500 ملغ لكل|350.00": 1798146042.805128
+  "علكه اشواغاندا من سويت دوز، 500 ملغ لكل|350.00": 1798146042.805128,
+  "صن سكرين للاطفال بمعامل حمايه 50 بحجم 130|169.00": 1798146325.4355516,
+  "ايفا كريم استحمام للعنايه بالبشره باشن 250 مل|110.00": 1798146325.4355516
  },
  "leads": {
   "posts": {
@@ -16135,7 +16145,9 @@
    "Deals3alMashy/19697": 1798145430.0839503,
    "Deals3alMashy/19698": 1798145727.7388096,
    "Mego_Reviews/34973": 1798146042.805128,
-   "Deals3alMashy/19699": 1798146042.805128
+   "Deals3alMashy/19699": 1798146042.805128,
+   "EgyDiscounts/14485": 1798146325.4355516,
+   "AmazonEgyptOffers/24430": 1798146325.4355516
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18122,56 +18134,57 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 5550,
+    "lead_read.Mego_Reviews": 5570,
     "lead_new.Mego_Reviews": 62,
-    "lead_read.Deals3alMashy": 5620,
+    "lead_read.Deals3alMashy": 5640,
     "lead_new.Deals3alMashy": 119,
-    "lead_read.EgyDiscounts": 5406,
-    "lead_new.EgyDiscounts": 65,
-    "lead_read.AmazonEgyptOffers": 5740,
-    "lead_new.AmazonEgyptOffers": 135,
-    "direct_split": 149,
+    "lead_read.EgyDiscounts": 5425,
+    "lead_new.EgyDiscounts": 66,
+    "lead_read.AmazonEgyptOffers": 5760,
+    "lead_new.AmazonEgyptOffers": 138,
+    "direct_split": 154,
     "direct_skip_review": 22,
-    "direct_image_source_split": 31,
-    "lead_published.EgyDiscounts": 24,
-    "direct_single": 159,
-    "fb_skipped_cap": 160,
-    "direct_image_source": 132,
+    "direct_image_source_split": 32,
+    "lead_published.EgyDiscounts": 25,
+    "direct_single": 161,
+    "fb_skipped_cap": 162,
+    "direct_image_source": 133,
     "lead_published.Deals3alMashy": 74,
-    "skip_on_channel": 98,
+    "skip_on_channel": 102,
     "direct_edited_reprocess": 14,
     "direct_skip_duplicate_product": 10,
     "direct_skip_no_title": 1,
-    "lead_published.AmazonEgyptOffers": 33,
+    "lead_published.AmazonEgyptOffers": 34,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 35,
     "direct_skip_no_product": 5,
     "direct_skip_duplicate_caption": 11,
-    "direct_deferred_run_cap": 123,
+    "direct_deferred_run_cap": 125,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 3,
     "direct_grouped": 7
    }
   },
   "last_run": {
-   "at": "2026-12-24T23:01:20+02:00",
+   "at": "2026-12-24T23:06:01+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_grouped": 1,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 1,
     "direct_split": 5,
-    "direct_deferred_run_cap": 4,
+    "skip_on_channel": 4,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3
+    "lead_new.AmazonEgyptOffers": 3,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -23455,6 +23468,14 @@
    "Deals3alMashy/19699": {
     "h": "d0a38e46e03dc387",
     "t": 1798146042.805128
+   },
+   "EgyDiscounts/14485": {
+    "h": "18086c3058292d0c",
+    "t": 1798146325.4355516
+   },
+   "AmazonEgyptOffers/24430": {
+    "h": "f93501fae3db98b7",
+    "t": 1798146325.4355516
    }
   },
   "done": {
@@ -28251,23 +28272,27 @@
     }
    },
    "EgyDiscounts/14485": {
-    "t": 1798145727.7388096,
+    "t": 1798146325.4355516,
     "deals": {
      "B09CNQ8NZ8": {
-      "seg": "1736a7c2b27b1100",
+      "seg": "41df999b88e757d5",
       "price": 114.0
      },
      "B091CVKV93": {
-      "seg": "47ba4c2ebac9d132",
+      "seg": "68fc93132be7aa66",
       "price": 113.0
      },
      "B0DZ2TVST9": {
-      "seg": "7b973d509c58abba",
+      "seg": "f0efa3fae0a1fe01",
       "price": 107.0
      },
      "B0FG38HCTY": {
-      "seg": "9a6ee107c899f631",
+      "seg": "ab69d77822380142",
       "price": 99.0
+     },
+     "B07D68XTBK": {
+      "seg": "3a80afec3fe91efb",
+      "price": 169.0
      }
     }
    },
@@ -28295,6 +28320,15 @@
      "B0HCZY3M4Z": {
       "seg": "97dcddb8d4baf735",
       "price": 350.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24430": {
+    "t": 1798146325.4355516,
+    "deals": {
+     "B0FJ8SYPDC": {
+      "seg": "3acdb5c53ddaf385",
+      "price": 110.0
      }
     }
    }
@@ -32275,6 +32309,28 @@
     "price": 350.0,
     "list_price": 599.0,
     "disc": 41
+   },
+   "3880": {
+    "fp": "صن سكرين للاطفال بمعامل حمايه 50 بحجم 130|169.00",
+    "hash": "0b1c58b800ab7fb3",
+    "t": 1798146325.4355516,
+    "asin": "B07D68XTBK",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B07D68XTBK?th=1&tag=offershunte0f-21",
+    "price": 169.0,
+    "list_price": 303.0,
+    "disc": 44
+   },
+   "3881": {
+    "fp": "ايفا كريم استحمام للعنايه بالبشره باشن 250 مل|110.00",
+    "hash": "5214049d5d19a613",
+    "t": 1798146325.4355516,
+    "asin": "B0FJ8SYPDC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FJ8SYPDC?tag=offershunte0f-21",
+    "price": 110.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -38264,6 +38320,40 @@
    "price": 350.0,
    "t": 1798146042.805128,
    "asin": "B0HCZY3M4Z"
+  },
+  "B07D68XTBK": {
+   "tokens": [
+    "صن",
+    "سكرين",
+    "للاطفال",
+    "بمعامل",
+    "حمايه",
+    "50",
+    "بحجم",
+    "130",
+    "مل"
+   ],
+   "price": 169.0,
+   "t": 1798146325.4355516,
+   "asin": "B07D68XTBK"
+  },
+  "B0FJ8SYPDC": {
+   "tokens": [
+    "ايفا",
+    "كريم",
+    "استحمام",
+    "للعنايه",
+    "بالبشره",
+    "باشن",
+    "250",
+    "مل",
+    "عبوه",
+    "من",
+    "قطعتين"
+   ],
+   "price": 110.0,
+   "t": 1798146325.4355516,
+   "asin": "B0FJ8SYPDC"
   }
  },
  "price_history": {
