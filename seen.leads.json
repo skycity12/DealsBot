@@ -7573,8 +7573,8 @@
    "t": 1797161229.514891
   },
   "B06XHPMN71": {
-   "price": 176.0,
-   "t": 1798017051.731148
+   "price": 150.0,
+   "t": 1798105252.9692822
   },
   "B0G66MW5CX": {
    "price": 590.31,
@@ -14833,7 +14833,8 @@
   "ميزان ليزر ساندوي 12 خط 360 درجه 30|4724.00": 1798102828.7527487,
   "خلاط سمارت من شاومي|5687.00": 1798103429.5109124,
   "موبايل honor x9d 5g مع honor band 7|19999.00": 1798104328.187906,
-  "2 برفيوم emanuel ungaro diva rouge eau de|4108.00": 1798104328.187906
+  "2 برفيوم emanuel ungaro diva rouge eau de|4108.00": 1798104328.187906,
+  "لوشن الشمس بعامل وقايه من الشمس 200 مل|150.00": 1798105244.6686985
  },
  "leads": {
   "posts": {
@@ -15495,7 +15496,8 @@
    "EgyDiscounts/14449": 1798102828.7527487,
    "Mego_Reviews/34925": 1798103429.5109124,
    "Mego_Reviews/34926": 1798104328.187906,
-   "EgyDiscounts/14450": 1798104628.4525158
+   "EgyDiscounts/14450": 1798104628.4525158,
+   "Mego_Reviews/34927": 1798105244.6686985
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17482,20 +17484,20 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 2840,
-    "lead_new.Mego_Reviews": 13,
-    "lead_read.Deals3alMashy": 2840,
+    "lead_read.Mego_Reviews": 2860,
+    "lead_new.Mego_Reviews": 14,
+    "lead_read.Deals3alMashy": 2860,
     "lead_new.Deals3alMashy": 19,
-    "lead_read.EgyDiscounts": 2698,
+    "lead_read.EgyDiscounts": 2717,
     "lead_new.EgyDiscounts": 10,
-    "lead_read.AmazonEgyptOffers": 2840,
+    "lead_read.AmazonEgyptOffers": 2860,
     "lead_new.AmazonEgyptOffers": 4,
-    "direct_split": 15,
+    "direct_split": 19,
     "direct_skip_review": 9,
-    "direct_image_source_split": 3,
+    "direct_image_source_split": 4,
     "lead_published.EgyDiscounts": 5,
-    "direct_single": 19,
-    "fb_skipped_cap": 18,
+    "direct_single": 20,
+    "fb_skipped_cap": 19,
     "direct_image_source": 16,
     "lead_published.Deals3alMashy": 8,
     "skip_on_channel": 6,
@@ -17504,16 +17506,22 @@
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 1,
     "direct_skip_quiet": 17,
-    "lead_published.Mego_Reviews": 5,
+    "lead_published.Mego_Reviews": 6,
     "direct_skip_no_product": 1,
-    "direct_skip_duplicate_caption": 1
+    "direct_skip_duplicate_caption": 4
    }
   },
   "last_run": {
-   "at": "2026-12-24T11:35:46+02:00",
+   "at": "2026-12-24T11:41:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_split": 4,
+    "direct_image_source_split": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "direct_skip_duplicate_caption": 3,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -21995,6 +22003,10 @@
    "EgyDiscounts/14450": {
     "h": "b9c561bb0dc5e1a8",
     "t": 1798104628.4525158
+   },
+   "Mego_Reviews/34927": {
+    "h": "604014c1587ee58c",
+    "t": 1798105244.6686985
    }
   },
   "done": {
@@ -24833,6 +24845,27 @@
       "price": 4108.0
      }
     }
+   },
+   "Mego_Reviews/34927": {
+    "t": 1798105244.6686985,
+    "deals": {
+     "B06XHPMN71": {
+      "seg": "19ddc1cbdb767df8",
+      "price": 150.0
+     },
+     "B07T2CBVZD": {
+      "seg": "7015cfd83d13ffdc",
+      "price": 150.0
+     },
+     "B08WJJNGWH": {
+      "seg": "85c5e7adb928b0a9",
+      "price": 150.0
+     },
+     "B07F3QHP22": {
+      "seg": "237eaffbeb2bc284",
+      "price": 150.0
+     }
+    }
    }
   },
   "repairs": {
@@ -27194,6 +27227,17 @@
     "price": 4108.0,
     "list_price": null,
     "disc": 0
+   },
+   "3733": {
+    "fp": "لوشن الشمس بعامل وقايه من الشمس 200 مل|150.00",
+    "hash": "8c2f9daa7912a45b",
+    "t": 1798105244.6686985,
+    "asin": "B06XHPMN71",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B06XHPMN71?th=1&tag=offershunte0f-21",
+    "price": 150.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -27761,8 +27805,8 @@
     "من",
     "كليبسو"
    ],
-   "price": 176.0,
-   "t": 1798017028.917135,
+   "price": 150.0,
+   "t": 1798105244.6686985,
    "asin": "B06XHPMN71"
   },
   "B0GLMJKNYG": {
