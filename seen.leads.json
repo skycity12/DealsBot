@@ -12767,6 +12767,14 @@
   "grp:ed8a406ca68b8ba2": {
    "price": 1.0,
    "t": 1798150840.3028595
+  },
+  "B0HFQMBSJW": {
+   "price": 202.0,
+   "t": 1798151133.8940663
+  },
+  "grp:c9283b3a054ba0f2": {
+   "price": 1.0,
+   "t": 1798151157.6049175
   }
  },
  "fps": {
@@ -15485,11 +15493,11 @@
   "جهاز تحكم gamesir tegenaria lite سلكي|742.00": 1798146929.8876967,
   "crown cream shoe polish 50 ml|30.00": 1798147228.3302493,
   "توتال زراديه قطع قطريه tht130606p 160 ملم|100.00": 1798147228.3302493,
-  "مقشر قدم ايفا سكين كير تروبيكال من ايفا،|75.00": 1798148726.7375686
+  "مقشر قدم ايفا سكين كير تروبيكال من ايفا،|75.00": 1798148726.7375686,
+  "زيت عباد الشمس 2 1 لتر من هلا|202.00": 1798151129.084707
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24242": 1797891649.2058613,
    "Mego_Reviews/34777": 1797915640.5609457,
    "Mego_Reviews/34778": 1797915640.5609457,
    "Mego_Reviews/34779": 1797915640.5609457,
@@ -16192,7 +16200,12 @@
    "AmazonEgyptOffers/24433": 1798148726.7375686,
    "Mego_Reviews/34978": 1798149044.967897,
    "Mego_Reviews/34979": 1798149958.7506092,
-   "AmazonEgyptOffers/24434": 1798150830.3866682
+   "AmazonEgyptOffers/24434": 1798150830.3866682,
+   "Mego_Reviews/34980": 1798151129.084707,
+   "AmazonEgyptOffers/24438": 1798151129.084707,
+   "AmazonEgyptOffers/24439": 1798151129.084707,
+   "AmazonEgyptOffers/24440": 1798151129.084707,
+   "AmazonEgyptOffers/24441": 1798151129.084707
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18188,36 +18201,43 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 95,
-    "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 100,
+    "lead_read.Mego_Reviews": 114,
+    "lead_new.Mego_Reviews": 2,
+    "lead_read.Deals3alMashy": 120,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 95,
+    "lead_read.EgyDiscounts": 114,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 100,
-    "lead_new.AmazonEgyptOffers": 1,
-    "skip_on_channel": 1,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_grouped": 1,
-    "fb_skipped_cap": 1
+    "lead_read.AmazonEgyptOffers": 120,
+    "lead_new.AmazonEgyptOffers": 6,
+    "skip_on_channel": 4,
+    "direct_image_source": 3,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_grouped": 2,
+    "fb_skipped_cap": 3,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "direct_deferred_run_cap": 1
    }
   },
   "last_run": {
-   "at": "2026-12-25T00:20:46+02:00",
+   "at": "2026-12-25T00:26:06+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 1,
+    "lead_new.AmazonEgyptOffers": 5,
+    "skip_on_channel": 3,
     "lead_published.AmazonEgyptOffers": 1,
     "direct_grouped": 1,
-    "fb_skipped_cap": 1
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -23553,6 +23573,26 @@
    "AmazonEgyptOffers/24434": {
     "h": "aaf0be4113b833ca",
     "t": 1798150830.3866682
+   },
+   "Mego_Reviews/34980": {
+    "h": "38c1e5b6ad8bfb32",
+    "t": 1798151129.084707
+   },
+   "AmazonEgyptOffers/24438": {
+    "h": "7f8a283fefc34470",
+    "t": 1798151129.084707
+   },
+   "AmazonEgyptOffers/24439": {
+    "h": "0645c254003a8c81",
+    "t": 1798151129.084707
+   },
+   "AmazonEgyptOffers/24440": {
+    "h": "69cda1e447ea1919",
+    "t": 1798151129.084707
+   },
+   "AmazonEgyptOffers/24441": {
+    "h": "62ffde9980af85d8",
+    "t": 1798151129.084707
    }
   },
   "done": {
@@ -28507,6 +28547,51 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/34980": {
+    "t": 1798151129.084707,
+    "deals": {
+     "B0HFQMBSJW": {
+      "seg": "5bf0b867bb86b1fe",
+      "price": 202.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24438": {
+    "t": 1798151129.084707,
+    "deals": {
+     "B0HMRLKC7S": {
+      "seg": "b50290699ccd1b30",
+      "price": 549.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24439": {
+    "t": 1798151129.084707,
+    "deals": {
+     "B0CXSGQ2ZB": {
+      "seg": "f0b3453990ad6620",
+      "price": 429.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24440": {
+    "t": 1798151129.084707,
+    "deals": {
+     "B0HFQMBSJW": {
+      "seg": "358dc319ec80d020",
+      "price": 229.99
+     }
+    }
+   },
+   "AmazonEgyptOffers/24441": {
+    "t": 1798151129.084707,
+    "deals": {
+     "grp:c9283b3a054ba0f2": {
+      "seg": "7e0ee6b8cbd84594",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -32603,6 +32688,28 @@
     "asin": "grp:ed8a406ca68b8ba2",
     "img": "source",
     "link": "https://www.amazon.eg/s?rh=p_6%3AA1ZVRGNO5AYLOV&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "3891": {
+    "fp": "زيت عباد الشمس 2 1 لتر من هلا|202.00",
+    "hash": "bbe2396f0020872f",
+    "t": 1798151129.084707,
+    "asin": "B0HFQMBSJW",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HFQMBSJW?psc=1&tag=offershunte0f-21",
+    "price": 202.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3892": {
+    "fp": null,
+    "hash": "45da23628b425b1e",
+    "t": 1798151129.084707,
+    "asin": "grp:c9283b3a054ba0f2",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=milk&rh=p_6%3AA1ZVRGNO5AYLOV&tag=offershunte0f-21",
     "price": null,
     "list_price": null,
     "disc": 0
@@ -38718,6 +38825,19 @@
    "price": 75.0,
    "t": 1798148726.7375686,
    "asin": "B0FJ8WV2P2"
+  },
+  "B0HFQMBSJW": {
+   "tokens": [
+    "زيت",
+    "عباد",
+    "الشمس",
+    "لتر",
+    "من",
+    "هلا"
+   ],
+   "price": 202.0,
+   "t": 1798151129.084707,
+   "asin": "B0HFQMBSJW"
   }
  },
  "price_history": {
