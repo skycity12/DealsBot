@@ -5274,7 +5274,7 @@
   },
   "B0CFRHXDD3": {
    "price": 90.0,
-   "t": 1796559957.684396
+   "t": 1798135263.981171
   },
   "B09YDD7G8Y": {
    "price": 210.0,
@@ -12591,6 +12591,10 @@
   "B09CPV16J5": {
    "price": 24.0,
    "t": 1798134948.5464878
+  },
+  "B0BS1K37D1": {
+   "price": 255.0,
+   "t": 1798135251.3346014
   }
  },
  "fps": {
@@ -15262,7 +15266,9 @@
   "عبوات حفظ طعام من ذا باك، مصنوعه من|132.00": 1798134629.947609,
   "صابون جلسرين بالورد واللبن من لونا، 100 جم،|74.00": 1798134629.947609,
   "غساله اوتوماتيك 8 كيلو من فريش|18287.00": 1798134928.0541193,
-  "كتاب تلوين مايي مع قلم سحري من بيونتي|24.00": 1798134928.0541193
+  "كتاب تلوين مايي مع قلم سحري من بيونتي|24.00": 1798134928.0541193,
+  "مزيل وبر كهربايي من الملابس من سوكاني sk|255.00": 1798135242.2007546,
+  "كريم من سكينسايد مرطب يومي بحمض الهيالورونيك، مناسب|90.00": 1798135242.2007546
  },
  "leads": {
   "posts": {
@@ -15942,7 +15948,10 @@
    "EgyDiscounts/14475": 1798134928.0541193,
    "AmazonEgyptOffers/24411": 1798134928.0541193,
    "AmazonEgyptOffers/24412": 1798134928.0541193,
-   "AmazonEgyptOffers/24413": 1798134928.0541193
+   "AmazonEgyptOffers/24413": 1798134928.0541193,
+   "AmazonEgyptOffers/24414": 1798135242.2007546,
+   "AmazonEgyptOffers/24415": 1798135242.2007546,
+   "AmazonEgyptOffers/24416": 1798135242.2007546
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17929,27 +17938,27 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4824,
+    "lead_read.Mego_Reviews": 4843,
     "lead_new.Mego_Reviews": 48,
-    "lead_read.Deals3alMashy": 4860,
+    "lead_read.Deals3alMashy": 4880,
     "lead_new.Deals3alMashy": 100,
-    "lead_read.EgyDiscounts": 4684,
+    "lead_read.EgyDiscounts": 4703,
     "lead_new.EgyDiscounts": 46,
-    "lead_read.AmazonEgyptOffers": 4860,
-    "lead_new.AmazonEgyptOffers": 103,
+    "lead_read.AmazonEgyptOffers": 4880,
+    "lead_new.AmazonEgyptOffers": 106,
     "direct_split": 113,
     "direct_skip_review": 17,
     "direct_image_source_split": 26,
     "lead_published.EgyDiscounts": 15,
-    "direct_single": 120,
-    "fb_skipped_cap": 119,
-    "direct_image_source": 98,
+    "direct_single": 122,
+    "fb_skipped_cap": 121,
+    "direct_image_source": 100,
     "lead_published.Deals3alMashy": 61,
-    "skip_on_channel": 69,
+    "skip_on_channel": 70,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
     "direct_skip_no_title": 1,
-    "lead_published.AmazonEgyptOffers": 22,
+    "lead_published.AmazonEgyptOffers": 24,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 27,
     "direct_skip_no_product": 5,
@@ -17961,17 +17970,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T19:55:57+02:00",
+   "at": "2026-12-24T20:01:10+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 1,
-    "skip_on_channel": 2,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 3,
+    "skip_on_channel": 1,
     "direct_image_source": 2,
     "lead_published.AmazonEgyptOffers": 2,
     "direct_single": 2,
@@ -23031,6 +23040,18 @@
    "AmazonEgyptOffers/24413": {
     "h": "cff9b69fe163fdbc",
     "t": 1798134928.0541193
+   },
+   "AmazonEgyptOffers/24414": {
+    "h": "a9bc98449c13b5d3",
+    "t": 1798135242.2007546
+   },
+   "AmazonEgyptOffers/24415": {
+    "h": "faffb304aa0e9988",
+    "t": 1798135242.2007546
+   },
+   "AmazonEgyptOffers/24416": {
+    "h": "b875e4ee080bd3f0",
+    "t": 1798135242.2007546
    }
   },
   "done": {
@@ -27311,6 +27332,33 @@
       "price": 24.0
      }
     }
+   },
+   "AmazonEgyptOffers/24414": {
+    "t": 1798135242.2007546,
+    "deals": {
+     "grp:14f9e79cacfea5e4": {
+      "seg": "7673c65ce6cf3631",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24415": {
+    "t": 1798135242.2007546,
+    "deals": {
+     "B0BS1K37D1": {
+      "seg": "a3aa73086f8e45c0",
+      "price": 255.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24416": {
+    "t": 1798135242.2007546,
+    "deals": {
+     "B0CFRHXDD3": {
+      "seg": "f0e0574dd0e0111d",
+      "price": 90.0
+     }
+    }
    }
   },
   "repairs": {
@@ -30836,6 +30884,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B09CPV16J5?tag=offershunte0f-21",
     "price": 24.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3839": {
+    "fp": "مزيل وبر كهربايي من الملابس من سوكاني sk|255.00",
+    "hash": "3a9777e5265eeb4f",
+    "t": 1798135242.2007546,
+    "asin": "B0BS1K37D1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BS1K37D1?tag=offershunte0f-21",
+    "price": 255.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3840": {
+    "fp": "كريم من سكينسايد مرطب يومي بحمض الهيالورونيك، مناسب|90.00",
+    "hash": "9e913dd4efa57f68",
+    "t": 1798135242.2007546,
+    "asin": "B0CFRHXDD3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CFRHXDD3?tag=offershunte0f-21",
+    "price": 90.0,
     "list_price": null,
     "disc": 0
    }
@@ -36168,6 +36238,42 @@
    "price": 24.0,
    "t": 1798134928.0541193,
    "asin": "B09CPV16J5"
+  },
+  "B0BS1K37D1": {
+   "tokens": [
+    "مزيل",
+    "وبر",
+    "كهربايي",
+    "من",
+    "الملابس",
+    "من",
+    "سوكاني",
+    "sk",
+    "880"
+   ],
+   "price": 255.0,
+   "t": 1798135242.2007546,
+   "asin": "B0BS1K37D1"
+  },
+  "B0CFRHXDD3": {
+   "tokens": [
+    "كريم",
+    "من",
+    "سكينسايد",
+    "مرطب",
+    "يومي",
+    "بحمض",
+    "الهيالورونيك",
+    "مناسب",
+    "لجميع",
+    "انواع",
+    "البشره",
+    "50",
+    "مل"
+   ],
+   "price": 90.0,
+   "t": 1798135242.2007546,
+   "asin": "B0CFRHXDD3"
   }
  },
  "price_history": {
