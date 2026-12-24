@@ -8949,8 +8949,8 @@
    "t": 1798066833.6548889
   },
   "B09DQ1622L": {
-   "price": 1914.0,
-   "t": 1797270342.7193692
+   "price": 1825.0,
+   "t": 1798133137.9038265
   },
   "B0DN28N42K": {
    "price": 1279.0,
@@ -12551,6 +12551,10 @@
   "B0FW4TLB23": {
    "price": 219.0,
    "t": 1798132841.953319
+  },
+  "grp:a51b16e68302daea": {
+   "price": 1.0,
+   "t": 1798133151.29751
   }
  },
  "fps": {
@@ -15210,7 +15214,8 @@
   "مجموعه فرش سلك صغيره للتنظيف بيد بلاستيك من|27.00": 1798132228.0347805,
   "سلسله 4، مكنسه كهرباييه بدون كيس، برو باور،|9800.00": 1798132228.0347805,
   "طقم ملايه سرير من نايس هوم، 3 قطع،|469.00": 1798132532.5758402,
-  "مساحه ارضيات فاخره للباركيه والسيراميك من next store|219.00": 1798132833.6020136
+  "مساحه ارضيات فاخره للباركيه والسيراميك من next store|219.00": 1798132833.6020136,
+  "مكواه بخار للملابس من سوناي، 300 مل، اسود،|1825.00": 1798133130.660729
  },
  "leads": {
   "posts": {
@@ -15871,7 +15876,9 @@
    "Deals3alMashy/19676": 1798132532.5758402,
    "AmazonEgyptOffers/24401": 1798132532.5758402,
    "Deals3alMashy/19677": 1798132833.6020136,
-   "AmazonEgyptOffers/24402": 1798132833.6020136
+   "AmazonEgyptOffers/24402": 1798132833.6020136,
+   "Deals3alMashy/19678": 1798133130.660729,
+   "EgyDiscounts/14472": 1798133130.660729
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17858,22 +17865,22 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4691,
+    "lead_read.Mego_Reviews": 4710,
     "lead_new.Mego_Reviews": 46,
-    "lead_read.Deals3alMashy": 4720,
-    "lead_new.Deals3alMashy": 97,
-    "lead_read.EgyDiscounts": 4550,
-    "lead_new.EgyDiscounts": 41,
-    "lead_read.AmazonEgyptOffers": 4720,
-    "lead_new.AmazonEgyptOffers": 72,
+    "lead_read.Deals3alMashy": 4740,
+    "lead_new.Deals3alMashy": 98,
+    "lead_read.EgyDiscounts": 4570,
+    "lead_new.EgyDiscounts": 42,
+    "lead_read.AmazonEgyptOffers": 4740,
+    "lead_new.AmazonEgyptOffers": 73,
     "direct_split": 107,
     "direct_skip_review": 17,
     "direct_image_source_split": 24,
-    "lead_published.EgyDiscounts": 12,
-    "direct_single": 108,
-    "fb_skipped_cap": 105,
-    "direct_image_source": 86,
-    "lead_published.Deals3alMashy": 58,
+    "lead_published.EgyDiscounts": 13,
+    "direct_single": 109,
+    "fb_skipped_cap": 107,
+    "direct_image_source": 88,
+    "lead_published.Deals3alMashy": 59,
     "skip_on_channel": 62,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
@@ -17883,30 +17890,30 @@
     "lead_published.Mego_Reviews": 26,
     "direct_skip_no_product": 5,
     "direct_skip_duplicate_caption": 11,
-    "direct_deferred_run_cap": 78,
+    "direct_deferred_run_cap": 79,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 1,
-    "direct_grouped": 3
+    "direct_grouped": 4
    }
   },
   "last_run": {
-   "at": "2026-12-24T19:20:50+02:00",
+   "at": "2026-12-24T19:25:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "direct_split": 2,
-    "direct_image_source_split": 1,
+    "direct_image_source": 2,
     "lead_published.Deals3alMashy": 1,
     "direct_single": 1,
-    "fb_skipped_cap": 1,
-    "direct_skip_duplicate_caption": 1,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_grouped": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 1,
-    "skip_on_channel": 1
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -22886,6 +22893,14 @@
    "AmazonEgyptOffers/24402": {
     "h": "83bd2e9e1b3e8bc5",
     "t": 1798132833.6020136
+   },
+   "Deals3alMashy/19678": {
+    "h": "d0bab4e89baebc5d",
+    "t": 1798133130.660729
+   },
+   "EgyDiscounts/14472": {
+    "h": "60db66651a49984c",
+    "t": 1798133130.660729
    }
   },
   "done": {
@@ -26991,6 +27006,24 @@
       "price": 429.0
      }
     }
+   },
+   "Deals3alMashy/19678": {
+    "t": 1798133130.660729,
+    "deals": {
+     "B09DQ1622L": {
+      "seg": "9ec46db19c1f070a",
+      "price": 1825.0
+     }
+    }
+   },
+   "EgyDiscounts/14472": {
+    "t": 1798133130.660729,
+    "deals": {
+     "grp:a51b16e68302daea": {
+      "seg": "08e8a32968b31e6c",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -30364,6 +30397,28 @@
     "price": 219.0,
     "list_price": 300.0,
     "disc": 27
+   },
+   "3825": {
+    "fp": "مكواه بخار للملابس من سوناي، 300 مل، اسود،|1825.00",
+    "hash": "5f41a57a55a5908c",
+    "t": 1798133130.660729,
+    "asin": "B09DQ1622L",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09DQ1622L?tag=offershunte0f-21",
+    "price": 1825.0,
+    "list_price": 2999.0,
+    "disc": 39
+   },
+   "3826": {
+    "fp": null,
+    "hash": "190bc7b7216918de",
+    "t": 1798133130.660729,
+    "asin": "grp:a51b16e68302daea",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?i=audible&rh=n%3A215454597031%2Cp_n_feature_six_browse-bin%3A219336732031%2Cp_n_feature_twelve_browse-bin%3A219336748031&s=review-rank&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -35488,6 +35543,23 @@
    "price": 219.0,
    "t": 1798132833.6020136,
    "asin": "B0FW4TLB23"
+  },
+  "B09DQ1622L": {
+   "tokens": [
+    "مكواه",
+    "بخار",
+    "للملابس",
+    "من",
+    "سوناي",
+    "300",
+    "مل",
+    "اسود",
+    "ma",
+    "8110"
+   ],
+   "price": 1825.0,
+   "t": 1798133130.660729,
+   "asin": "B09DQ1622L"
   }
  },
  "price_history": {
