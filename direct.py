@@ -274,10 +274,18 @@ TITLE_JUNK_RE = re.compile(
     r"العرض ده خلص|ببلاش|ببلااش|خلص|نزلت|نزل له|اتووفر|اتوفر|رجع تاني|وصل تاني)\b", re.I)
 
 
+_LIST_NUMBERING_RE = re.compile(r"^\s*\d{1,2}\s*[.)\-–]\s+")
+_TRAILING_ELLIPSIS_RE = re.compile(r"(?:\.{2,}|…)\s*$")
+
+
 def clean_title(t):
     """Drop the source channel's own branding and calls to action from a product name, so
-    the post reads in our voice. Falls back to the original when nothing is left."""
+    the post reads in our voice. Falls back to the original when nothing is left.
+    Also strips leaked list numbering («2. هيرو بيبي…», posts 3732/3761 Dec 24 2026)
+    and a trailing ellipsis on an otherwise complete name (posts 3716/3736/3744)."""
     c = BRAND_RE.sub(" ", t or "")
+    c = _LIST_NUMBERING_RE.sub("", c.strip())
+    c = _TRAILING_ELLIPSIS_RE.sub("", c)
     c = re.sub(r"[!!؟?]{2,}", "", c)
     c = re.sub(r"\s+", " ", c).strip(" -–|:*•·‏‎,،.")
     return c if len(c) >= 6 else (t or "")
@@ -338,6 +346,11 @@ def read_title(lines):
 SPEC_DROP_RE = re.compile(
     r"للدعم\s+والاستفسارات|جميع\s+كوبونات\s+الخصم|كل\s+كوبونات\s+الخصم|"
     r"^باقي\s+(?:عروض|منتجات)\b|صفحة\s+العروض\s+اليومية|"
+    # Dec 24 2026 remnants in spec lines (posts 3727/3728/3729/3741):
+    # collection marketing, «جمعتلكم», restock of another product, half-price shout
+    r"^(?:خصومات|تخفيضات|عروض)\s+(?:كويسة|كويسه|ممتازة|ممتازه|جيدة|جيده|حلوة|حلوه|قوية|قويه|كبيرة|كبيره)?\s*(?:جدا|جداً)?\s*(?:على|علي|لمنتجات|لمنتج)\b|"
+    r"^جمعتلكم\b|^اتوفر\s+تاني\b|^توفر\s+تاني\b|"
+    r"https?://?\S*(?:…|\.\.\.)|"
     r"اشترك|اشتركوا|تابع|انضم|شارك(?:وا)?\s+القناة|قناتنا|جروب|"
     r"لينك|رابط|للشراء|اطلب|احجز|الحق|سارع|"
     r"شحن|توصيل|بائع|البائع|يباع|مبيعات|مخزون|تقييم|مراجعة|ريفيو|"
@@ -439,6 +452,13 @@ def read_specs(lines, title, price=None, list_price=None, condition=None):
         n = _norm(line)
         core = EMOJI_RE.sub("", n).strip(" -–|:*·")
         core = TITLE_PREFIX_RE.sub("", core).strip(" -–|:*·")
+        # leaked list item from a multi-product source post (3732: «3. عروض
+        # ممتازة… على برفيوم Fogg» under another perfume): a numbered spec
+        # line is another product or its marketing, never this product's spec
+        if _LIST_NUMBERING_RE.match(core):
+            continue
+        if re.search(r"https?\b|http…|http\.\.\.", core):
+            continue                                     # truncated link remnant (3733)
         if name and (core == name or (len(name) >= 12 and name in core)
                      or (len(core) >= 12 and core in name)):
             continue                                     # the product name itself, repeated
@@ -1317,6 +1337,21 @@ def clean_caption(caption, grouped=False):
         if _SOURCE_REMNANT_RE.search(_bare(core)):
             issues.append("source_remnant_removed")
             continue
+        if not line.startswith(("🛍", "🧺", "✅", "❌", "📉", "⏱", "📢", "🎟")) \
+                and SPEC_DROP_RE.search(_bare(core)):
+            issues.append("spec_remnant_removed")   # 3727/3741 collection marketing
+            continue
+        if not line.startswith(("🛍", "🧺", "✅", "❌", "📉", "⏱", "📢", "🎟")) \
+                and _LIST_NUMBERING_RE.match(core):
+            issues.append("numbered_spec_removed")   # 3732 leaked next list item
+            continue
+        if line.startswith("🛍"):
+            fixed = re.sub(r"(🛍\s*<b>)\s*\d{1,2}\s*[.)\-–]\s+", r"\1", line)
+            fixed = re.sub(r"(?:\.{2,}|…)\s*(</b>)?\s*$", r"\1", fixed)
+            if fixed != line:
+                issues.append("title_numbering_or_ellipsis_removed")
+                line = fixed
+                core = EMOJI_RE.sub("", re.sub(r"<[^>]+>", "", line)).strip()
         if core.lower() in ("offer link", "offers link", "link"):
             issues.append("offer_link_title")
             continue
@@ -1424,8 +1459,19 @@ def _title_name_problem(clean_t):
         return "marketing_title"   # «بالكود الس8اعة» (post 3660) names no product
     if re.search(r"كما\s+موضح|نفس\s+الفون|نفس\s+الموبايل", t):
         return "fragment_title"
+    # Dec 24 2026: «قطعة لكل حساب» (3721) names no product; «غني بمركب…»
+    # (3714) is a descriptive fragment; «في تخفيضات على احذية اديداس» (3728)
+    # is collection marketing carrying one product's price
+    if re.search(r"لكل\s+حساب|قطعة\s+واحدة\s+لكل", t):
+        return "fragment_title"
+    if re.match(r"^(?:غني|غنية|يحتوي|يحتوى|مصنوع|مصمم|مناسب)\s+ب", t):
+        return "fragment_title"
+    if re.match(r"^(?:في|فيه)?\s*(?:تخفيضات|خصومات|عروض)\s+(?:على|علي)\b", t):
+        return "marketing_title"
     if words and words[-1] in ("من", "في", "على", "علي", "الى", "إلى", "مع", "موديل"):
         return "truncated_title"
+    if _TRAILING_ELLIPSIS_RE.search(clean_t or "") and len(words) < 5:
+        return "truncated_title"   # ellipsis on a fragment, not a full name
     return None
 
 
@@ -1448,6 +1494,15 @@ def _implausible_price(title, caption, price):
                              r"(?:جم|جرام|غرام|مل|ملليلتر)(?![\u0600-\u06FF])",
                              _norm(title or "")):
             if _num(m.group(1)) == price:
+                return True
+    # Dec 24 2026 post 3741: 850 g mushrooms at exactly 10 EGP slipped past
+    # the under-10 rule. A big pack priced under 1 EGP per 30 g/ml is a
+    # misread, while 950 g vine leaves at 50 EGP (3727) still passes.
+    if price <= 15:
+        for m in re.finditer(r"([0-9][0-9,]*(?:\.[0-9]+)?)\s*"
+                             r"(?:جم|جرام|غرام|مل|ملليلتر)(?![\u0600-\u06FF])",
+                             _norm(title or "")):
+            if _num(m.group(1)) > price * 30:
                 return True
     return False
 
@@ -1474,6 +1529,13 @@ def _extra_price_mismatch(caption, price, list_price):
             val = _num(m.group(1))
             if val and val not in shown:
                 return True
+        # leaked next product «… ب99 http…» (3733): a bare ب<amount> that is
+        # not our price, with no coupon/spend wording to explain it
+        for m in re.finditer(r"(?:^|\s)(?:بـ|ب)\s*(\d[\d,]*(?:\.\d+)?)(?=\s|$|http)",
+                             core):
+            val = _num(m.group(1))
+            if val and val not in shown and len(core.split()) >= 3:
+                return True
     return False
 
 
@@ -1496,9 +1558,14 @@ def pre_publish_issues(caption, grouped, title, price, list_price, link,
     # a grouped collection may carry no product title at all; a single
     # product must name what is being sold
     if not grouped or clean_t.strip() not in ("", "تشكيلة عروض مجمعة", "تشكيلة عروض"):
-        problem = _title_name_problem(clean_t)
-        if problem:
-            issues.append(problem)
+        # a real collection («خصومات كويسة جدا لمنتجات الجمال», 3759) may
+        # carry a marketing title; a single product may not (3728)
+        if not (grouped and "تشكيلة عروض" in text):
+            problem = _title_name_problem(title or clean_t)
+            if problem:
+                issues.append(problem)
+    if _LIST_NUMBERING_RE.match((title or "").strip()):
+        issues.append("title_numbering")   # cleaning normally strips it first
     if _SOURCE_REMNANT_RE.search(_bare(_norm(text))):
         issues.append("source_remnant")
     if not link or not str(link).startswith("http"):

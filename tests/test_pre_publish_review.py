@@ -129,3 +129,49 @@ def test_review_catches_source_leak_and_bad_title():
     assert "bad_title" in issues
     assert "source_link_leak" in issues
     assert "source_name_leak" in issues
+
+
+def test_dec24_errors_cleaned_or_held():
+    # numbering stripped, post publishes clean (3732 title, 3761)
+    assert direct.clean_title("2. هيرو بيبي نيوتراسينس 2 حجم 400 جرام") == \
+        "هيرو بيبي نيوتراسينس 2 حجم 400 جرام"
+    cap = "🛍 <b>2. هيرو بيبي نيوتراسينس 2 حجم 400 جرام</b>\n\n✅ السعر: <b>329 جنيه</b>"
+    cleaned, _ = direct.clean_caption(cap)
+    assert "2." not in cleaned
+    assert _issues(cap, direct.clean_title("2. هيرو بيبي نيوتراسينس 2 حجم 400 جرام"),
+                   329) == []
+    # long truncated title: ellipsis cleaned, meaningful name publishes (3744)
+    cap = ("🛍 <b>رف حمام معلق من لوكسانسا، رف معدني لاصق للتعليق على الحائط، "
+           "رفوف حمام، حامل...</b>\n\n✅ السعر: <b>55 جنيه</b>")
+    cleaned, _ = direct.clean_caption(cap)
+    assert "..." not in cleaned
+    assert _issues(cap, direct.clean_title(
+        "رف حمام معلق من لوكسانسا، رف معدني لاصق، حامل..."), 55) == []
+    # serious Dec 24 posts are held
+    held = [
+        ("🛍 <b>قطعة لكل حساب</b>\n\n✅ السعر: <b>2,650 جنيه</b>",
+         "قطعة لكل حساب", 2650, "fragment_title"),                      # 3721
+        ("🛍 <b>غني بمركب كيرا بانثينول 400 مل</b>\n\n✅ السعر: <b>260 جنيه</b>",
+         "غني بمركب كيرا بانثينول 400 مل", 260, "fragment_title"),      # 3714
+        ("🛍 <b>في تخفيضات على احذية اديداس</b>\n\n❌ كان: <s>7,999 جنيه</s>\n"
+         "✅ بقى: <b>1,761 جنيه</b>\n📉 خصم <b>77%</b>",
+         "في تخفيضات على احذية اديداس", 1761, "marketing_title"),       # 3728
+        ("🛍 <b>مشروم شرائح وقطع من دريا - 850 جم</b>\n\n✅ السعر: <b>10 جنيه</b>",
+         "مشروم شرائح وقطع من دريا - 850 جم", 10, "implausible_price"),  # 3741
+        ("🛍 <b>لوشن الشمس بعامل وقاية 200 مل من كليبسو</b>\n\n"
+         "✅ السعر: <b>150 جنيه</b>\n\nزيت ما قبل النوم للاطفال من جونسون 200 مل ب99 http…",
+         "لوشن الشمس بعامل وقاية 200 مل من كليبسو", 150,
+         "extra_price_mismatch"),                                        # 3733
+    ]
+    for caption, title, price, want in held:
+        was = 7999 if price == 1761 else None
+        assert want in _issues(caption, title, price, was), (want, title)
+    # collection marketing spec lines are stripped, product publishes (3727)
+    cap = ("🛍 <b>برطمان ورق عنب 950 جرام من داريا</b>\n\n✅ السعر: <b>50 جنيه</b>\n\n"
+           "خصومات كويسة جدا لمنتجات دريا\n\nخصومات كويسة جدا لمنتجات ثمار")
+    cleaned, _ = direct.clean_caption(cap)
+    assert "خصومات كويسة" not in cleaned
+    assert _issues(cap, "برطمان ورق عنب 950 جرام من داريا", 50) == []
+    # grouped collection marketing title still publishes (3759)
+    cap = "🧺 <b>تشكيلة عروض مجمعة</b>\n\n🛍 <b>خصومات كويسة جدا لمنتجات الجمال</b>"
+    assert _issues(cap, "خصومات كويسة جدا لمنتجات الجمال", None, grouped=True) == []
