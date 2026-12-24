@@ -12443,6 +12443,10 @@
   "B0DWG3KW1B": {
    "price": 110.0,
    "t": 1798121471.0466883
+  },
+  "B09KCNQCYJ": {
+   "price": 199.0,
+   "t": 1798122060.631948
   }
  },
  "fps": {
@@ -15071,11 +15075,11 @@
   "نشا ذره نقي ايزي كوك من حلو الشام،|22.00": 1798120223.969978,
   "ديدوس كوكيز الفواكه شيكولاته بيضاء 16 قطعه|95.50": 1798120831.2366903,
   "كريم لتقويه والتحكم بتلف الشعر 400 مل من|214.00": 1798121133.6814368,
-  "بلسم جليس اكوا ريفايف المرطب للشعر 360 مل|110.00": 1798121461.236518
+  "بلسم جليس اكوا ريفايف المرطب للشعر 360 مل|110.00": 1798121461.236518,
+  "بستله 30 لتر موف مع ابيض|199.00": 1798122052.5335884
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14388": 1797862832.6783307,
    "AmazonEgyptOffers/24219": 1797863447.720767,
    "EgyDiscounts/14389": 1797863728.2579644,
    "AmazonEgyptOffers/24220": 1797863728.2579644,
@@ -15746,7 +15750,8 @@
    "EgyDiscounts/14465": 1798120831.2366903,
    "AmazonEgyptOffers/24390": 1798120831.2366903,
    "EgyDiscounts/14466": 1798121461.236518,
-   "Mego_Reviews/34948": 1798121461.236518
+   "Mego_Reviews/34948": 1798121461.236518,
+   "Deals3alMashy/19660": 1798122052.5335884
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17733,22 +17738,22 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3960,
+    "lead_read.Mego_Reviews": 3980,
     "lead_new.Mego_Reviews": 38,
-    "lead_read.Deals3alMashy": 3960,
-    "lead_new.Deals3alMashy": 73,
-    "lead_read.EgyDiscounts": 3790,
+    "lead_read.Deals3alMashy": 3980,
+    "lead_new.Deals3alMashy": 74,
+    "lead_read.EgyDiscounts": 3810,
     "lead_new.EgyDiscounts": 37,
-    "lead_read.AmazonEgyptOffers": 3960,
+    "lead_read.AmazonEgyptOffers": 3980,
     "lead_new.AmazonEgyptOffers": 57,
     "direct_split": 79,
     "direct_skip_review": 11,
     "direct_image_source_split": 14,
     "lead_published.EgyDiscounts": 10,
-    "direct_single": 77,
-    "fb_skipped_cap": 74,
-    "direct_image_source": 63,
-    "lead_published.Deals3alMashy": 37,
+    "direct_single": 78,
+    "fb_skipped_cap": 75,
+    "direct_image_source": 64,
+    "lead_published.Deals3alMashy": 38,
     "skip_on_channel": 45,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
@@ -17765,12 +17770,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T16:15:30+02:00",
+   "at": "2026-12-24T16:21:08+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -22586,6 +22595,10 @@
    "Mego_Reviews/34948": {
     "h": "87015c172348a6e7",
     "t": 1798121461.236518
+   },
+   "Deals3alMashy/19660": {
+    "h": "af5377494f3c596b",
+    "t": 1798122052.5335884
    }
   },
   "done": {
@@ -26262,6 +26275,15 @@
       "price": 129.0
      }
     }
+   },
+   "Deals3alMashy/19660": {
+    "t": 1798122052.5335884,
+    "deals": {
+     "B09KCNQCYJ": {
+      "seg": "14e3a8a7b41fbaea",
+      "price": 199.0
+     }
+    }
    }
   },
   "repairs": {
@@ -29270,6 +29292,17 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0DWG3KW1B?tag=offershunte0f-21",
     "price": 110.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3792": {
+    "fp": "بستله 30 لتر موف مع ابيض|199.00",
+    "hash": "670688af70b11b7e",
+    "t": 1798122052.5335884,
+    "asin": "B09KCNQCYJ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09KCNQCYJ?th=1&psc=1&tag=offershunte0f-21",
+    "price": 199.0,
     "list_price": null,
     "disc": 0
    }
@@ -33807,6 +33840,19 @@
    "price": 110.0,
    "t": 1798121461.236518,
    "asin": "B0DWG3KW1B"
+  },
+  "B09KCNQCYJ": {
+   "tokens": [
+    "بستله",
+    "30",
+    "لتر",
+    "موف",
+    "مع",
+    "ابيض"
+   ],
+   "price": 199.0,
+   "t": 1798122052.5335884,
+   "asin": "B09KCNQCYJ"
   }
  },
  "price_history": {
