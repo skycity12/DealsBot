@@ -5193,8 +5193,8 @@
    "t": 1796555185.7218494
   },
   "B0GVKS8F7Q": {
-   "price": 51.99,
-   "t": 1796555209.506266
+   "price": 48.0,
+   "t": 1798115747.5295107
   },
   "B098KW3ZPS": {
    "price": 2660.58,
@@ -6610,7 +6610,7 @@
   },
   "B09X4D56V7": {
    "price": 280.0,
-   "t": 1797939370.2925122
+   "t": 1798115736.1511538
   },
   "B0C4662B2M": {
    "price": 13.55,
@@ -15004,7 +15004,9 @@
   "استونيش منظف ارضيات بزهره اللافندر 1 لتر ،|148.00": 1798115130.5957572,
   "ديفاتول مطهر عالي التركيز 125 مل|30.00": 1798115130.5957572,
   "ملح غسالات اطباق بالليمون من صافي، 1 5|160.00": 1798115434.0629869,
-  "حامل اطباق من جورونهي، ستانلس ستيل، اسود، للاطباق|683.00": 1798115434.0629869
+  "حامل اطباق من جورونهي، ستانلس ستيل، اسود، للاطباق|683.00": 1798115434.0629869,
+  "مسحوق غسيل برسيل يونيفرسال جل 35 غسله ،|280.00": 1798115731.1727357,
+  "حليب كورونا بالشوكولاته بستيفيا، حجم كبير 45 جم|48.00": 1798115731.1727357
  },
  "leads": {
   "posts": {
@@ -15674,7 +15676,9 @@
    "AmazonEgyptOffers/24377": 1798114529.125619,
    "Mego_Reviews/34944": 1798114826.7794023,
    "Deals3alMashy/19646": 1798115434.0629869,
-   "Deals3alMashy/19647": 1798115434.0629869
+   "Deals3alMashy/19647": 1798115434.0629869,
+   "Deals3alMashy/19648": 1798115731.1727357,
+   "Deals3alMashy/19649": 1798115731.1727357
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17661,22 +17665,22 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3540,
+    "lead_read.Mego_Reviews": 3560,
     "lead_new.Mego_Reviews": 34,
-    "lead_read.Deals3alMashy": 3540,
-    "lead_new.Deals3alMashy": 54,
-    "lead_read.EgyDiscounts": 3370,
+    "lead_read.Deals3alMashy": 3560,
+    "lead_new.Deals3alMashy": 60,
+    "lead_read.EgyDiscounts": 3390,
     "lead_new.EgyDiscounts": 29,
-    "lead_read.AmazonEgyptOffers": 3540,
-    "lead_new.AmazonEgyptOffers": 25,
+    "lead_read.AmazonEgyptOffers": 3560,
+    "lead_new.AmazonEgyptOffers": 29,
     "direct_split": 61,
     "direct_skip_review": 11,
     "direct_image_source_split": 12,
     "lead_published.EgyDiscounts": 8,
-    "direct_single": 58,
-    "fb_skipped_cap": 56,
-    "direct_image_source": 46,
-    "lead_published.Deals3alMashy": 27,
+    "direct_single": 60,
+    "fb_skipped_cap": 58,
+    "direct_image_source": 48,
+    "lead_published.Deals3alMashy": 29,
     "skip_on_channel": 23,
     "direct_edited_reprocess": 7,
     "direct_skip_duplicate_product": 7,
@@ -17686,27 +17690,24 @@
     "lead_published.Mego_Reviews": 20,
     "direct_skip_no_product": 3,
     "direct_skip_duplicate_caption": 4,
-    "direct_deferred_run_cap": 43,
+    "direct_deferred_run_cap": 51,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 1,
     "direct_grouped": 1
    }
   },
   "last_run": {
-   "at": "2026-12-24T14:31:19+02:00",
+   "at": "2026-12-24T14:36:07+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 8,
-    "direct_split": 4,
-    "skip_on_channel": 3,
-    "direct_image_source_split": 1,
+    "lead_new.Deals3alMashy": 6,
+    "direct_image_source": 2,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_image_source": 1,
-    "direct_deferred_run_cap": 10,
+    "direct_deferred_run_cap": 8,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -22386,6 +22387,14 @@
    "Deals3alMashy/19647": {
     "h": "ed3d1506544de97e",
     "t": 1798115434.0629869
+   },
+   "Deals3alMashy/19648": {
+    "h": "32ed9ba5ff623144",
+    "t": 1798115731.1727357
+   },
+   "Deals3alMashy/19649": {
+    "h": "b44b890680ef3fd5",
+    "t": 1798115731.1727357
    }
   },
   "done": {
@@ -25733,6 +25742,24 @@
       "price": 683.0
      }
     }
+   },
+   "Deals3alMashy/19648": {
+    "t": 1798115731.1727357,
+    "deals": {
+     "B09X4D56V7": {
+      "seg": "b8c41f94fbdf3a45",
+      "price": 280.0
+     }
+    }
+   },
+   "Deals3alMashy/19649": {
+    "t": 1798115731.1727357,
+    "deals": {
+     "B0GVKS8F7Q": {
+      "seg": "2931817e19f27868",
+      "price": 48.0
+     }
+    }
    }
   },
   "repairs": {
@@ -28534,6 +28561,28 @@
     "price": 683.0,
     "list_price": 1077.0,
     "disc": 36
+   },
+   "3773": {
+    "fp": "مسحوق غسيل برسيل يونيفرسال جل 35 غسله ،|280.00",
+    "hash": "62fe01b5f2340302",
+    "t": 1798115731.1727357,
+    "asin": "B09X4D56V7",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09X4D56V7?tag=offershunte0f-21",
+    "price": 280.0,
+    "list_price": 399.0,
+    "disc": 29
+   },
+   "3774": {
+    "fp": "حليب كورونا بالشوكولاته بستيفيا، حجم كبير 45 جم|48.00",
+    "hash": "35d4649536314369",
+    "t": 1798115731.1727357,
+    "asin": "B0GVKS8F7Q",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GVKS8F7Q?tag=offershunte0f-21",
+    "price": 48.0,
+    "list_price": 63.0,
+    "disc": 23
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -32718,6 +32767,42 @@
    "price": 683.0,
    "t": 1798115434.0629869,
    "asin": "B0BN84Z555"
+  },
+  "B09X4D56V7": {
+   "tokens": [
+    "مسحوق",
+    "غسيل",
+    "برسيل",
+    "يونيفرسال",
+    "جل",
+    "35",
+    "غسله",
+    "منظف",
+    "الغسيل",
+    "السايل",
+    "برسيل",
+    "بتقنيه",
+    "ديب",
+    "كلين"
+   ],
+   "price": 280.0,
+   "t": 1798115731.1727357,
+   "asin": "B09X4D56V7"
+  },
+  "B0GVKS8F7Q": {
+   "tokens": [
+    "حليب",
+    "كورونا",
+    "بالشوكولاته",
+    "بستيفيا",
+    "حجم",
+    "كبير",
+    "45",
+    "جم"
+   ],
+   "price": 48.0,
+   "t": 1798115731.1727357,
+   "asin": "B0GVKS8F7Q"
   }
  },
  "price_history": {
