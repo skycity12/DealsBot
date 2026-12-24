@@ -12359,6 +12359,10 @@
   "B085TN82JG": {
    "price": 973.0,
    "t": 1798112777.0824103
+  },
+  "B0F9VN5D75": {
+   "price": 115.0,
+   "t": 1798113336.382266
   }
  },
  "fps": {
@@ -14958,15 +14962,11 @@
   "ببرونات مع حلمه استجابه طبيعيه من فيليبس افينت|1375.00": 1798111838.192015,
   "شوايه جرانيت 28 سم من كوكين عبود رمادي|859.00": 1798112428.5974288,
   "2 هيرو بيبي نيوتراسينس 2 حجم 400 جرام|329.00": 1798112725.9022377,
-  "ساعه كيو اند vs44j003y بسوار راتنج للرجال انالوج|973.00": 1798112725.9022377
+  "ساعه كيو اند vs44j003y بسوار راتنج للرجال انالوج|973.00": 1798112725.9022377,
+  "معجون كاري اصفر 400 جم من جيه ليك|115.00": 1798113330.87287
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34738": 1797854129.2262306,
-   "Deals3alMashy/19405": 1797854129.2262306,
-   "Deals3alMashy/19406": 1797854129.2262306,
-   "AmazonEgyptOffers/24203": 1797854129.2262306,
-   "AmazonEgyptOffers/24204": 1797854129.2262306,
    "Mego_Reviews/34739": 1797854432.0592582,
    "AmazonEgyptOffers/24205": 1797854432.0592582,
    "EgyDiscounts/14376": 1797854728.9466681,
@@ -15628,7 +15628,8 @@
    "Mego_Reviews/34939": 1798112428.5974288,
    "AmazonEgyptOffers/24372": 1798112428.5974288,
    "EgyDiscounts/14460": 1798112725.9022377,
-   "AmazonEgyptOffers/24374": 1798112725.9022377
+   "AmazonEgyptOffers/24374": 1798112725.9022377,
+   "Mego_Reviews/34940": 1798113330.87287
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17615,21 +17616,21 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3380,
-    "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 3380,
+    "lead_read.Mego_Reviews": 3400,
+    "lead_new.Mego_Reviews": 30,
+    "lead_read.Deals3alMashy": 3400,
     "lead_new.Deals3alMashy": 37,
-    "lead_read.EgyDiscounts": 3211,
+    "lead_read.EgyDiscounts": 3230,
     "lead_new.EgyDiscounts": 28,
-    "lead_read.AmazonEgyptOffers": 3380,
+    "lead_read.AmazonEgyptOffers": 3400,
     "lead_new.AmazonEgyptOffers": 8,
     "direct_split": 43,
     "direct_skip_review": 11,
     "direct_image_source_split": 8,
     "lead_published.EgyDiscounts": 8,
-    "direct_single": 48,
-    "fb_skipped_cap": 46,
-    "direct_image_source": 40,
+    "direct_single": 49,
+    "fb_skipped_cap": 47,
+    "direct_image_source": 41,
     "lead_published.Deals3alMashy": 22,
     "skip_on_channel": 15,
     "direct_edited_reprocess": 7,
@@ -17637,7 +17638,7 @@
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 3,
     "direct_skip_quiet": 17,
-    "lead_published.Mego_Reviews": 16,
+    "lead_published.Mego_Reviews": 17,
     "direct_skip_no_product": 3,
     "direct_skip_duplicate_caption": 4,
     "direct_deferred_run_cap": 14,
@@ -17647,10 +17648,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T13:50:31+02:00",
+   "at": "2026-12-24T13:55:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -22288,6 +22293,10 @@
    "AmazonEgyptOffers/24374": {
     "h": "c3aa1aa7e4496d4e",
     "t": 1798112725.9022377
+   },
+   "Mego_Reviews/34940": {
+    "h": "89d4f5e69f48886e",
+    "t": 1798113330.87287
    }
   },
   "done": {
@@ -25508,6 +25517,15 @@
       "price": 973.0
      }
     }
+   },
+   "Mego_Reviews/34940": {
+    "t": 1798113330.87287,
+    "deals": {
+     "B0F9VN5D75": {
+      "seg": "55bcff214ab98367",
+      "price": 115.0
+     }
+    }
    }
   },
   "repairs": {
@@ -28197,6 +28215,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B085TN82JG?tag=offershunte0f-21",
     "price": 973.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3763": {
+    "fp": "معجون كاري اصفر 400 جم من جيه ليك|115.00",
+    "hash": "2ca8c306e11dd331",
+    "t": 1798113330.87287,
+    "asin": "B0F9VN5D75",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F9VN5D75?tag=offershunte0f-21",
+    "price": 115.0,
     "list_price": null,
     "disc": 0
    }
@@ -32215,6 +32244,21 @@
    "price": 973.0,
    "t": 1798112725.9022377,
    "asin": "B085TN82JG"
+  },
+  "B0F9VN5D75": {
+   "tokens": [
+    "معجون",
+    "كاري",
+    "اصفر",
+    "400",
+    "جم",
+    "من",
+    "جيه",
+    "ليك"
+   ],
+   "price": 115.0,
+   "t": 1798113330.87287,
+   "asin": "B0F9VN5D75"
   }
  },
  "price_history": {
