@@ -12575,6 +12575,14 @@
   "B0FRN6QLRT": {
    "price": 6655.0,
    "t": 1798134346.3730643
+  },
+  "B09HG8QPVN": {
+   "price": 132.0,
+   "t": 1798134636.3511412
+  },
+  "B0FL9TF7KH": {
+   "price": 74.0,
+   "t": 1798134649.0131254
   }
  },
  "fps": {
@@ -15242,7 +15250,9 @@
   "تجفيف سريع لطلاء الاظافر 75 مل|312.00": 1798133727.549818,
   "مرطب شفاه ديب كير|26.00": 1798134051.5317733,
   "سيروم فيتامين اكتيف سي جي من افين|800.00": 1798134051.5317733,
-  "موزع مياه pd001 مع 3 حنفيات وثلاجه مدمجه|6655.00": 1798134326.6039913
+  "موزع مياه pd001 مع 3 حنفيات وثلاجه مدمجه|6655.00": 1798134326.6039913,
+  "عبوات حفظ طعام من ذا باك، مصنوعه من|132.00": 1798134629.947609,
+  "صابون جلسرين بالورد واللبن من لونا، 100 جم،|74.00": 1798134629.947609
  },
  "leads": {
   "posts": {
@@ -15914,7 +15924,11 @@
    "Mego_Reviews/34959": 1798134326.6039913,
    "AmazonEgyptOffers/24404": 1798134326.6039913,
    "AmazonEgyptOffers/24405": 1798134326.6039913,
-   "AmazonEgyptOffers/24406": 1798134326.6039913
+   "AmazonEgyptOffers/24406": 1798134326.6039913,
+   "AmazonEgyptOffers/24407": 1798134629.947609,
+   "AmazonEgyptOffers/24408": 1798134629.947609,
+   "AmazonEgyptOffers/24409": 1798134629.947609,
+   "AmazonEgyptOffers/24410": 1798134629.947609
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17901,55 +17915,54 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4786,
+    "lead_read.Mego_Reviews": 4805,
     "lead_new.Mego_Reviews": 48,
-    "lead_read.Deals3alMashy": 4820,
+    "lead_read.Deals3alMashy": 4840,
     "lead_new.Deals3alMashy": 100,
-    "lead_read.EgyDiscounts": 4646,
+    "lead_read.EgyDiscounts": 4665,
     "lead_new.EgyDiscounts": 45,
-    "lead_read.AmazonEgyptOffers": 4820,
-    "lead_new.AmazonEgyptOffers": 94,
+    "lead_read.AmazonEgyptOffers": 4840,
+    "lead_new.AmazonEgyptOffers": 100,
     "direct_split": 113,
     "direct_skip_review": 17,
     "direct_image_source_split": 26,
     "lead_published.EgyDiscounts": 15,
-    "direct_single": 116,
-    "fb_skipped_cap": 115,
-    "direct_image_source": 94,
+    "direct_single": 118,
+    "fb_skipped_cap": 117,
+    "direct_image_source": 96,
     "lead_published.Deals3alMashy": 61,
-    "skip_on_channel": 65,
+    "skip_on_channel": 67,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
     "direct_skip_no_title": 1,
-    "lead_published.AmazonEgyptOffers": 18,
+    "lead_published.AmazonEgyptOffers": 20,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 27,
     "direct_skip_no_product": 5,
     "direct_skip_duplicate_caption": 11,
-    "direct_deferred_run_cap": 98,
+    "direct_deferred_run_cap": 100,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 1,
     "direct_grouped": 5
    }
   },
   "last_run": {
-   "at": "2026-12-24T19:45:55+02:00",
+   "at": "2026-12-24T19:50:57+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 6,
+    "skip_on_channel": 2,
     "direct_image_source": 2,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_grouped": 1,
+    "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_single": 1,
-    "direct_deferred_run_cap": 3
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -22973,6 +22986,22 @@
    "AmazonEgyptOffers/24406": {
     "h": "89f8d8e42838ab4c",
     "t": 1798134326.6039913
+   },
+   "AmazonEgyptOffers/24407": {
+    "h": "7d1a0f106ca4d4a0",
+    "t": 1798134629.947609
+   },
+   "AmazonEgyptOffers/24408": {
+    "h": "6fa5d38f7b0f6b81",
+    "t": 1798134629.947609
+   },
+   "AmazonEgyptOffers/24409": {
+    "h": "2efda85a74ecd9fc",
+    "t": 1798134629.947609
+   },
+   "AmazonEgyptOffers/24410": {
+    "h": "3d0cfce4a7e5d8e2",
+    "t": 1798134629.947609
    }
   },
   "done": {
@@ -27181,6 +27210,42 @@
       "price": 6655.0
      }
     }
+   },
+   "AmazonEgyptOffers/24407": {
+    "t": 1798134629.947609,
+    "deals": {
+     "B0FSKWMT1X": {
+      "seg": "c90fede4cb3c456d",
+      "price": 13350.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24408": {
+    "t": 1798134629.947609,
+    "deals": {
+     "B07MJM1LVJ": {
+      "seg": "ffa5b94fd77e0e4c",
+      "price": 98.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24409": {
+    "t": 1798134629.947609,
+    "deals": {
+     "B09HG8QPVN": {
+      "seg": "80b00baf98973ef8",
+      "price": 132.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24410": {
+    "t": 1798134629.947609,
+    "deals": {
+     "B0FL9TF7KH": {
+      "seg": "7c36b1e43f859459",
+      "price": 74.0
+     }
+    }
    }
   },
   "repairs": {
@@ -30662,6 +30727,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FRN6QLRT?psc=1&tag=offershunte0f-21",
     "price": 6655.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3835": {
+    "fp": "عبوات حفظ طعام من ذا باك، مصنوعه من|132.00",
+    "hash": "583a883ab48a06df",
+    "t": 1798134629.947609,
+    "asin": "B09HG8QPVN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09HG8QPVN?th=1&tag=offershunte0f-21",
+    "price": 132.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3836": {
+    "fp": "صابون جلسرين بالورد واللبن من لونا، 100 جم،|74.00",
+    "hash": "3759ebca41cceebc",
+    "t": 1798134629.947609,
+    "asin": "B0FL9TF7KH",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FL9TF7KH?tag=offershunte0f-21",
+    "price": 74.0,
     "list_price": null,
     "disc": 0
    }
@@ -35926,6 +36013,47 @@
    "price": 6655.0,
    "t": 1798134326.6039913,
    "asin": "B0FRN6QLRT"
+  },
+  "B09HG8QPVN": {
+   "tokens": [
+    "عبوات",
+    "حفظ",
+    "طعام",
+    "من",
+    "ذا",
+    "باك",
+    "مصنوعه",
+    "من",
+    "البلاستيك",
+    "مجموعه",
+    "من",
+    "10",
+    "قطع",
+    "سعه",
+    "750",
+    "مل"
+   ],
+   "price": 132.0,
+   "t": 1798134629.947609,
+   "asin": "B09HG8QPVN"
+  },
+  "B0FL9TF7KH": {
+   "tokens": [
+    "صابون",
+    "جلسرين",
+    "بالورد",
+    "واللبن",
+    "من",
+    "لونا",
+    "100",
+    "جم",
+    "عبوه",
+    "من",
+    "قطعتين"
+   ],
+   "price": 74.0,
+   "t": 1798134629.947609,
+   "asin": "B0FL9TF7KH"
   }
  },
  "price_history": {
