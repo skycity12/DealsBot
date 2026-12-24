@@ -12679,6 +12679,14 @@
   "B0DWTD7YVV": {
    "price": 152.0,
    "t": 1798143636.0699043
+  },
+  "B0DDY896Z5": {
+   "price": 55.0,
+   "t": 1798144531.4484775
+  },
+  "B0FJ8VQ458": {
+   "price": 110.0,
+   "t": 1798144543.8072593
   }
  },
  "fps": {
@@ -15378,12 +15386,12 @@
   "شامبو من ايفا للشعر المتضرر، يقوي الشعر مع|75.00": 1798143026.9928992,
   "طقم اواني تروفال ستانلس ستيل غير لاصق 9|2082.00": 1798143330.622091,
   "شاي اسود خرز من العروسه 250 جرام|60.50": 1798143330.622091,
-  "تيشرت من ترنديول|152.00": 1798143628.8722844
+  "تيشرت من ترنديول|152.00": 1798143628.8722844,
+  "عطر الجسم ميستيك بلو للرجال من ايفا، 150|55.00": 1798144526.4869158,
+  "سبراي للرجال ميستيك بلو 150 مل قطعتين|110.00": 1798144526.4869158
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24234": 1797885332.2164166,
-   "AmazonEgyptOffers/24235": 1797885332.2164166,
    "AmazonEgyptOffers/24236": 1797885630.4462535,
    "AmazonEgyptOffers/24237": 1797885630.4462535,
    "AmazonEgyptOffers/24238": 1797885939.2966833,
@@ -16080,7 +16088,8 @@
    "Mego_Reviews/34967": 1798143628.8722844,
    "EgyDiscounts/14483": 1798143931.965547,
    "Mego_Reviews/34968": 1798144246.0451722,
-   "Mego_Reviews/34969": 1798144246.0451722
+   "Mego_Reviews/34969": 1798144246.0451722,
+   "Mego_Reviews/34970": 1798144526.4869158
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18067,21 +18076,21 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 5413,
-    "lead_new.Mego_Reviews": 58,
-    "lead_read.Deals3alMashy": 5480,
+    "lead_read.Mego_Reviews": 5432,
+    "lead_new.Mego_Reviews": 59,
+    "lead_read.Deals3alMashy": 5500,
     "lead_new.Deals3alMashy": 113,
-    "lead_read.EgyDiscounts": 5273,
-    "lead_new.EgyDiscounts": 60,
-    "lead_read.AmazonEgyptOffers": 5600,
+    "lead_read.EgyDiscounts": 5292,
+    "lead_new.EgyDiscounts": 61,
+    "lead_read.AmazonEgyptOffers": 5620,
     "lead_new.AmazonEgyptOffers": 129,
-    "direct_split": 128,
+    "direct_split": 130,
     "direct_skip_review": 22,
     "direct_image_source_split": 28,
-    "lead_published.EgyDiscounts": 20,
-    "direct_single": 148,
-    "fb_skipped_cap": 148,
-    "direct_image_source": 124,
+    "lead_published.EgyDiscounts": 21,
+    "direct_single": 150,
+    "fb_skipped_cap": 150,
+    "direct_image_source": 125,
     "lead_published.Deals3alMashy": 69,
     "skip_on_channel": 90,
     "direct_edited_reprocess": 14,
@@ -18089,25 +18098,32 @@
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 33,
     "direct_skip_quiet": 17,
-    "lead_published.Mego_Reviews": 32,
+    "lead_published.Mego_Reviews": 33,
     "direct_skip_no_product": 5,
     "direct_skip_duplicate_caption": 11,
-    "direct_deferred_run_cap": 113,
+    "direct_deferred_run_cap": 114,
     "direct_skip_fingerprint": 4,
-    "direct_image_ok": 2,
+    "direct_image_ok": 3,
     "direct_grouped": 6
    }
   },
   "last_run": {
-   "at": "2026-12-24T22:30:50+02:00",
+   "at": "2026-12-24T22:35:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 2,
-    "skip_on_channel": 2,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
+    "direct_image_ok": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -23349,6 +23365,10 @@
    "Mego_Reviews/34969": {
     "h": "d67a43885f04619e",
     "t": 1798144246.0451722
+   },
+   "Mego_Reviews/34970": {
+    "h": "956b7131c8f5d3da",
+    "t": 1798144526.4869158
    }
   },
   "done": {
@@ -28063,6 +28083,24 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/34970": {
+    "t": 1798144526.4869158,
+    "deals": {
+     "B0DDY896Z5": {
+      "seg": "c693558b56469c6b",
+      "price": 55.0
+     }
+    }
+   },
+   "EgyDiscounts/14484": {
+    "t": 1798144526.4869158,
+    "deals": {
+     "B0FJ8VQ458": {
+      "seg": "585424b2e54a97f1",
+      "price": 110.0
+     }
+    }
    }
   },
   "repairs": {
@@ -31907,6 +31945,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DWTD7YVV?th=1&psc=1&tag=offershunte0f-21",
     "price": 152.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3868": {
+    "fp": "عطر الجسم ميستيك بلو للرجال من ايفا، 150|55.00",
+    "hash": "582275eeafa5054a",
+    "t": 1798144526.4869158,
+    "asin": "B0DDY896Z5",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DDY896Z5?tag=offershunte0f-21",
+    "price": 55.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3869": {
+    "fp": "سبراي للرجال ميستيك بلو 150 مل قطعتين|110.00",
+    "hash": "7c6d4591dbf1412d",
+    "t": 1798144526.4869158,
+    "asin": "B0FJ8VQ458",
+    "img": "amazon",
+    "link": "https://www.amazon.eg/dp/B0FJ8VQ458?th=1&tag=offershunte0f-21",
+    "price": 110.0,
     "list_price": null,
     "disc": 0
    }
@@ -37710,6 +37770,36 @@
    "price": 152.0,
    "t": 1798143628.8722844,
    "asin": "B0DWTD7YVV"
+  },
+  "B0DDY896Z5": {
+   "tokens": [
+    "عطر",
+    "الجسم",
+    "ميستيك",
+    "بلو",
+    "للرجال",
+    "من",
+    "ايفا",
+    "150",
+    "مل"
+   ],
+   "price": 55.0,
+   "t": 1798144526.4869158,
+   "asin": "B0DDY896Z5"
+  },
+  "B0FJ8VQ458": {
+   "tokens": [
+    "سبراي",
+    "للرجال",
+    "ميستيك",
+    "بلو",
+    "150",
+    "مل",
+    "قطعتين"
+   ],
+   "price": 110.0,
+   "t": 1798144526.4869158,
+   "asin": "B0FJ8VQ458"
   }
  },
  "price_history": {
