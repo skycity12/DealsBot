@@ -12543,6 +12543,10 @@
   "B08WLCQV5C": {
    "price": 27.0,
    "t": 1798132237.2073114
+  },
+  "B091Q7SQR7": {
+   "price": 469.0,
+   "t": 1798132540.1973906
   }
  },
  "fps": {
@@ -15200,11 +15204,11 @@
   "قفاز واقي بمقاس وسط بلون متعدد الالوان مصنوع|53.00": 1798131931.194859,
   "مجموعه ممسحه نوافذ متعدده الاغراض بمقبض مريح للزجاج|27.00": 1798131931.194859,
   "مجموعه فرش سلك صغيره للتنظيف بيد بلاستيك من|27.00": 1798132228.0347805,
-  "سلسله 4، مكنسه كهرباييه بدون كيس، برو باور،|9800.00": 1798132228.0347805
+  "سلسله 4، مكنسه كهرباييه بدون كيس، برو باور،|9800.00": 1798132228.0347805,
+  "طقم ملايه سرير من نايس هوم، 3 قطع،|469.00": 1798132532.5758402
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19440": 1797873329.611767,
    "Deals3alMashy/19441": 1797877245.8730202,
    "Deals3alMashy/19442": 1797877245.8730202,
    "Mego_Reviews/34766": 1797878151.1069753,
@@ -15858,7 +15862,9 @@
    "Deals3alMashy/19673": 1798131630.2081203,
    "AmazonEgyptOffers/24400": 1798131630.2081203,
    "Deals3alMashy/19674": 1798132228.0347805,
-   "Deals3alMashy/19675": 1798132228.0347805
+   "Deals3alMashy/19675": 1798132228.0347805,
+   "Deals3alMashy/19676": 1798132532.5758402,
+   "AmazonEgyptOffers/24401": 1798132532.5758402
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17845,22 +17851,22 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4653,
+    "lead_read.Mego_Reviews": 4672,
     "lead_new.Mego_Reviews": 46,
-    "lead_read.Deals3alMashy": 4680,
-    "lead_new.Deals3alMashy": 95,
-    "lead_read.EgyDiscounts": 4510,
+    "lead_read.Deals3alMashy": 4700,
+    "lead_new.Deals3alMashy": 96,
+    "lead_read.EgyDiscounts": 4530,
     "lead_new.EgyDiscounts": 41,
-    "lead_read.AmazonEgyptOffers": 4680,
-    "lead_new.AmazonEgyptOffers": 70,
+    "lead_read.AmazonEgyptOffers": 4700,
+    "lead_new.AmazonEgyptOffers": 71,
     "direct_split": 105,
-    "direct_skip_review": 16,
+    "direct_skip_review": 17,
     "direct_image_source_split": 23,
     "lead_published.EgyDiscounts": 12,
-    "direct_single": 106,
-    "fb_skipped_cap": 103,
-    "direct_image_source": 85,
-    "lead_published.Deals3alMashy": 56,
+    "direct_single": 107,
+    "fb_skipped_cap": 104,
+    "direct_image_source": 86,
+    "lead_published.Deals3alMashy": 57,
     "skip_on_channel": 61,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
@@ -17877,23 +17883,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T19:10:59+02:00",
+   "at": "2026-12-24T19:15:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_split": 3,
-    "skip_on_channel": 2,
-    "direct_image_source_split": 1,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 1,
     "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_skip_review": 1
    }
   },
   "block_log": [
@@ -22857,6 +22861,14 @@
    "Deals3alMashy/19675": {
     "h": "c79acf3f6bb531fd",
     "t": 1798132228.0347805
+   },
+   "Deals3alMashy/19676": {
+    "h": "063b5d47c6f45a9f",
+    "t": 1798132532.5758402
+   },
+   "AmazonEgyptOffers/24401": {
+    "h": "3b71a5035b1770a1",
+    "t": 1798132532.5758402
    }
   },
   "done": {
@@ -26922,6 +26934,24 @@
       "price": 9800.0
      }
     }
+   },
+   "Deals3alMashy/19676": {
+    "t": 1798132532.5758402,
+    "deals": {
+     "B091Q7SQR7": {
+      "seg": "6de527a8866a067d",
+      "price": 469.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24401": {
+    "t": 1798132532.5758402,
+    "deals": {
+     "B0FH6RZSQ7": {
+      "seg": "7d4ee8bb5e82c1d4",
+      "price": 2.0
+     }
+    }
    }
   },
   "repairs": {
@@ -30273,6 +30303,17 @@
     "price": 9800.0,
     "list_price": 12319.0,
     "disc": 20
+   },
+   "3823": {
+    "fp": "طقم ملايه سرير من نايس هوم، 3 قطع،|469.00",
+    "hash": "43692e8c9d97a1f2",
+    "t": 1798132532.5758402,
+    "asin": "B091Q7SQR7",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B091Q7SQR7?th=1&tag=offershunte0f-21",
+    "price": 469.0,
+    "list_price": 973.0,
+    "disc": 51
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -35348,6 +35389,27 @@
    "price": 9800.0,
    "t": 1798132228.0347805,
    "asin": "B0C575QMX5"
+  },
+  "B091Q7SQR7": {
+   "tokens": [
+    "طقم",
+    "ملايه",
+    "سرير",
+    "من",
+    "نايس",
+    "هوم",
+    "قطع",
+    "160",
+    "200",
+    "سم",
+    "ابيض",
+    "قطن",
+    "ساده",
+    "كينج"
+   ],
+   "price": 469.0,
+   "t": 1798132532.5758402,
+   "asin": "B091Q7SQR7"
   }
  },
  "price_history": {
