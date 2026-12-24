@@ -12395,6 +12395,14 @@
   "B0BN84Z555": {
    "price": 683.0,
    "t": 1798115461.9504316
+  },
+  "B0DTQ85XDK": {
+   "price": 309.0,
+   "t": 1798116335.1363049
+  },
+  "B0F2FYCQW8": {
+   "price": 100.0,
+   "t": 1798116348.2291973
   }
  },
  "fps": {
@@ -15008,14 +15016,12 @@
   "مسحوق غسيل برسيل يونيفرسال جل 35 غسله ،|280.00": 1798115731.1727357,
   "حليب كورونا بالشوكولاته بستيفيا، حجم كبير 45 جم|48.00": 1798115731.1727357,
   "بينجوين مروحه ستاند دواره رايعه 5 شفرات 18|1160.00": 1798116025.7038097,
-  "مكمل غذايي من سايتك نوتريشن، عبوه جامبو، فانيليا،|1673.00": 1798116025.7038097
+  "مكمل غذايي من سايتك نوتريشن، عبوه جامبو، فانيليا،|1673.00": 1798116025.7038097,
+  "سيروم فيتامين سي من ناتافيس 30 مل بحمض|309.00": 1798116329.334773,
+  "بعد تطبيق الكوبون اسفل المنتج|100.00": 1798116329.334773
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34740": 1797857128.8450916,
-   "Mego_Reviews/34741": 1797857128.8450916,
-   "AmazonEgyptOffers/24209": 1797857128.8450916,
-   "AmazonEgyptOffers/24210": 1797857128.8450916,
    "Deals3alMashy/19407": 1797857430.7342775,
    "Mego_Reviews/34742": 1797858030.1597886,
    "Deals3alMashy/19408": 1797858030.1597886,
@@ -15681,7 +15687,11 @@
    "Deals3alMashy/19649": 1798115731.1727357,
    "Deals3alMashy/19650": 1798116025.7038097,
    "Deals3alMashy/19651": 1798116025.7038097,
-   "Deals3alMashy/19652": 1798116025.7038097
+   "Deals3alMashy/19652": 1798116025.7038097,
+   "Mego_Reviews/34945": 1798116329.334773,
+   "Deals3alMashy/19653": 1798116329.334773,
+   "Deals3alMashy/19654": 1798116329.334773,
+   "AmazonEgyptOffers/24382": 1798116329.334773
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17668,54 +17678,56 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3580,
-    "lead_new.Mego_Reviews": 34,
-    "lead_read.Deals3alMashy": 3580,
-    "lead_new.Deals3alMashy": 65,
-    "lead_read.EgyDiscounts": 3410,
-    "lead_new.EgyDiscounts": 29,
-    "lead_read.AmazonEgyptOffers": 3580,
-    "lead_new.AmazonEgyptOffers": 33,
-    "direct_split": 61,
+    "lead_read.Mego_Reviews": 3600,
+    "lead_new.Mego_Reviews": 35,
+    "lead_read.Deals3alMashy": 3600,
+    "lead_new.Deals3alMashy": 67,
+    "lead_read.EgyDiscounts": 3430,
+    "lead_new.EgyDiscounts": 30,
+    "lead_read.AmazonEgyptOffers": 3600,
+    "lead_new.AmazonEgyptOffers": 40,
+    "direct_split": 64,
     "direct_skip_review": 11,
     "direct_image_source_split": 12,
     "lead_published.EgyDiscounts": 8,
-    "direct_single": 62,
-    "fb_skipped_cap": 60,
-    "direct_image_source": 50,
-    "lead_published.Deals3alMashy": 31,
-    "skip_on_channel": 24,
+    "direct_single": 64,
+    "fb_skipped_cap": 62,
+    "direct_image_source": 52,
+    "lead_published.Deals3alMashy": 33,
+    "skip_on_channel": 25,
     "direct_edited_reprocess": 7,
     "direct_skip_duplicate_product": 7,
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 4,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 20,
-    "direct_skip_no_product": 3,
+    "direct_skip_no_product": 4,
     "direct_skip_duplicate_caption": 4,
-    "direct_deferred_run_cap": 57,
+    "direct_deferred_run_cap": 64,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 1,
     "direct_grouped": 1
    }
   },
   "last_run": {
-   "at": "2026-12-24T14:40:59+02:00",
+   "at": "2026-12-24T14:46:14+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "skip_on_channel": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 5,
+    "lead_new.Deals3alMashy": 2,
     "direct_image_source": 2,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "skip_on_channel": 1,
-    "direct_deferred_run_cap": 6,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 3,
+    "direct_deferred_run_cap": 7,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4
+    "lead_new.AmazonEgyptOffers": 7,
+    "direct_skip_no_product": 1
    }
   },
   "block_log": [
@@ -22411,6 +22423,22 @@
    "Deals3alMashy/19652": {
     "h": "59575ef94a499324",
     "t": 1798116025.7038097
+   },
+   "Mego_Reviews/34945": {
+    "h": "e7a7f6cfebec974b",
+    "t": 1798116329.334773
+   },
+   "Deals3alMashy/19653": {
+    "h": "fc67797c1ef2ba6e",
+    "t": 1798116329.334773
+   },
+   "Deals3alMashy/19654": {
+    "h": "7ce1cd392837a15b",
+    "t": 1798116329.334773
+   },
+   "AmazonEgyptOffers/24382": {
+    "h": "14cd587e73e1be41",
+    "t": 1798116329.334773
    }
   },
   "done": {
@@ -25803,6 +25831,33 @@
       "price": 1673.0
      }
     }
+   },
+   "Mego_Reviews/34945": {
+    "t": 1798116329.334773,
+    "deals": {
+     "B0HK8D9H83": {
+      "seg": "c5c8d8e9c1d73688",
+      "price": 19999.0
+     }
+    }
+   },
+   "Deals3alMashy/19653": {
+    "t": 1798116329.334773,
+    "deals": {
+     "B0DTQ85XDK": {
+      "seg": "013a2da0c6dc12ca",
+      "price": 309.0
+     }
+    }
+   },
+   "Deals3alMashy/19654": {
+    "t": 1798116329.334773,
+    "deals": {
+     "B0F2FYCQW8": {
+      "seg": "df7a241f586fff78",
+      "price": 100.0
+     }
+    }
    }
   },
   "repairs": {
@@ -28648,6 +28703,28 @@
     "price": 1673.0,
     "list_price": 2055.0,
     "disc": 18
+   },
+   "3777": {
+    "fp": "سيروم فيتامين سي من ناتافيس 30 مل بحمض|309.00",
+    "hash": "ecb83027ce9a3480",
+    "t": 1798116329.334773,
+    "asin": "B0DTQ85XDK",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DTQ85XDK?tag=offershunte0f-21",
+    "price": 309.0,
+    "list_price": 619.0,
+    "disc": 50
+   },
+   "3778": {
+    "fp": "بعد تطبيق الكوبون اسفل المنتج|100.00",
+    "hash": "cf9cd357c2e327a6",
+    "t": 1798116329.334773,
+    "asin": "B0F2FYCQW8",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F2FYCQW8?tag=offershunte0f-21",
+    "price": 100.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -32906,6 +32983,52 @@
    "price": 1673.0,
    "t": 1798116025.7038097,
    "asin": "B09SPXJQYY"
+  },
+  "B0DTQ85XDK": {
+   "tokens": [
+    "سيروم",
+    "فيتامين",
+    "سي",
+    "من",
+    "ناتافيس",
+    "30",
+    "مل",
+    "بحمض",
+    "الفيروليك",
+    "والنياسيناميد",
+    "والالوفيرا",
+    "وحمض",
+    "الهيالورونيك",
+    "يضيء",
+    "البشره",
+    "بقوه",
+    "مضاده",
+    "لعلامات",
+    "الشيخوخه",
+    "لتقويه",
+    "البشره",
+    "وترطيبها",
+    "وتغذيتها",
+    "مع",
+    "حمايه",
+    "مضاده",
+    "للاكسده"
+   ],
+   "price": 309.0,
+   "t": 1798116329.334773,
+   "asin": "B0DTQ85XDK"
+  },
+  "B0F2FYCQW8": {
+   "tokens": [
+    "بعد",
+    "تطبيق",
+    "الكوبون",
+    "اسفل",
+    "المنتج"
+   ],
+   "price": 100.0,
+   "t": 1798116329.334773,
+   "asin": "B0F2FYCQW8"
   }
  },
  "price_history": {
