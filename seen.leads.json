@@ -12435,6 +12435,10 @@
   "B0F6N9VXQT": {
    "price": 95.5,
    "t": 1798120844.219147
+  },
+  "B0F2JB97CD": {
+   "price": 214.0,
+   "t": 1798121141.5494132
   }
  },
  "fps": {
@@ -15061,7 +15065,8 @@
   "راوتر 1200 وات من ورك كرافت|1729.34": 1798117832.9448867,
   "شهد ارجل دجاج كامله طازجه، 1 كجم|137.00": 1798118429.2628174,
   "نشا ذره نقي ايزي كوك من حلو الشام،|22.00": 1798120223.969978,
-  "ديدوس كوكيز الفواكه شيكولاته بيضاء 16 قطعه|95.50": 1798120831.2366903
+  "ديدوس كوكيز الفواكه شيكولاته بيضاء 16 قطعه|95.50": 1798120831.2366903,
+  "كريم لتقويه والتحكم بتلف الشعر 400 مل من|214.00": 1798121133.6814368
  },
  "leads": {
   "posts": {
@@ -15736,7 +15741,8 @@
    "AmazonEgyptOffers/24389": 1798119629.3579261,
    "Deals3alMashy/19659": 1798120223.969978,
    "EgyDiscounts/14465": 1798120831.2366903,
-   "AmazonEgyptOffers/24390": 1798120831.2366903
+   "AmazonEgyptOffers/24390": 1798120831.2366903,
+   "EgyDiscounts/14466": 1798121133.6814368
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17723,21 +17729,21 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3900,
+    "lead_read.Mego_Reviews": 3920,
     "lead_new.Mego_Reviews": 37,
-    "lead_read.Deals3alMashy": 3900,
+    "lead_read.Deals3alMashy": 3920,
     "lead_new.Deals3alMashy": 73,
-    "lead_read.EgyDiscounts": 3730,
-    "lead_new.EgyDiscounts": 34,
-    "lead_read.AmazonEgyptOffers": 3900,
+    "lead_read.EgyDiscounts": 3750,
+    "lead_new.EgyDiscounts": 35,
+    "lead_read.AmazonEgyptOffers": 3920,
     "lead_new.AmazonEgyptOffers": 57,
     "direct_split": 75,
     "direct_skip_review": 11,
     "direct_image_source_split": 13,
-    "lead_published.EgyDiscounts": 8,
-    "direct_single": 75,
-    "fb_skipped_cap": 73,
-    "direct_image_source": 62,
+    "lead_published.EgyDiscounts": 9,
+    "direct_single": 76,
+    "fb_skipped_cap": 74,
+    "direct_image_source": 63,
     "lead_published.Deals3alMashy": 37,
     "skip_on_channel": 41,
     "direct_edited_reprocess": 8,
@@ -17755,7 +17761,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T16:00:53+02:00",
+   "at": "2026-12-24T16:05:50+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -17763,14 +17769,12 @@
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 1,
-    "direct_split": 2,
-    "skip_on_channel": 2,
-    "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
     "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
+    "lead_published.EgyDiscounts": 1,
     "direct_single": 1,
-    "fb_skipped_cap": 1
+    "fb_skipped_cap": 1,
+    "lead_read.AmazonEgyptOffers": 20,
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -22574,6 +22578,10 @@
    "AmazonEgyptOffers/24390": {
     "h": "01cf758e6ef06544",
     "t": 1798120831.2366903
+   },
+   "EgyDiscounts/14466": {
+    "h": "a4a9b82f51f1686d",
+    "t": 1798121133.6814368
    }
   },
   "done": {
@@ -26228,6 +26236,15 @@
       "price": 95.5
      }
     }
+   },
+   "EgyDiscounts/14466": {
+    "t": 1798121133.6814368,
+    "deals": {
+     "B0F2JB97CD": {
+      "seg": "1899bb055d1d4850",
+      "price": 214.0
+     }
+    }
    }
   },
   "repairs": {
@@ -29214,6 +29231,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0F6N9VXQT?tag=offershunte0f-21",
     "price": 95.5,
+    "list_price": null,
+    "disc": 0
+   },
+   "3790": {
+    "fp": "كريم لتقويه والتحكم بتلف الشعر 400 مل من|214.00",
+    "hash": "2b1200859a49fca7",
+    "t": 1798121133.6814368,
+    "asin": "B0F2JB97CD",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F2JB97CD?tag=offershunte0f-21",
+    "price": 214.0,
     "list_price": null,
     "disc": 0
    }
@@ -33720,6 +33748,22 @@
    "price": 95.5,
    "t": 1798120831.2366903,
    "asin": "B0F6N9VXQT"
+  },
+  "B0F2JB97CD": {
+   "tokens": [
+    "كريم",
+    "لتقويه",
+    "والتحكم",
+    "بتلف",
+    "الشعر",
+    "400",
+    "مل",
+    "من",
+    "جليس"
+   ],
+   "price": 214.0,
+   "t": 1798121133.6814368,
+   "asin": "B0F2JB97CD"
   }
  },
  "price_history": {
