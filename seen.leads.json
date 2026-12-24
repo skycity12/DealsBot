@@ -12447,6 +12447,10 @@
   "B09KCNQCYJ": {
    "price": 199.0,
    "t": 1798122060.631948
+  },
+  "B08WJLG1P7": {
+   "price": 32.0,
+   "t": 1798122643.448828
   }
  },
  "fps": {
@@ -15078,11 +15082,11 @@
   "بلسم جليس اكوا ريفايف المرطب للشعر 360 مل|110.00": 1798121461.236518,
   "بستله 30 لتر موف مع ابيض|199.00": 1798122052.5335884,
   "سايل كابيكسي للجنسين للشعر الخفيف 70 مل لتقويه|497.50": 1798122331.3514245,
-  "مسحوق غسيل من فيلفيتا، جل برايحه منعشه، سعه|76.00": 1798122331.3514245
+  "مسحوق غسيل من فيلفيتا، جل برايحه منعشه، سعه|76.00": 1798122331.3514245,
+  "فاصوليا حمراء من دريا 400 جم|32.00": 1798122630.703949
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24219": 1797863447.720767,
    "EgyDiscounts/14389": 1797863728.2579644,
    "AmazonEgyptOffers/24220": 1797863728.2579644,
    "Mego_Reviews/34745": 1797864027.4919884,
@@ -15756,7 +15760,10 @@
    "Deals3alMashy/19660": 1798122052.5335884,
    "Mego_Reviews/34949": 1798122331.3514245,
    "AmazonEgyptOffers/24391": 1798122331.3514245,
-   "AmazonEgyptOffers/24392": 1798122331.3514245
+   "AmazonEgyptOffers/24392": 1798122331.3514245,
+   "EgyDiscounts/14468": 1798122630.703949,
+   "AmazonEgyptOffers/24393": 1798122630.703949,
+   "AmazonEgyptOffers/24394": 1798122630.703949
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17743,27 +17750,27 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4000,
+    "lead_read.Mego_Reviews": 4020,
     "lead_new.Mego_Reviews": 39,
-    "lead_read.Deals3alMashy": 4000,
+    "lead_read.Deals3alMashy": 4020,
     "lead_new.Deals3alMashy": 74,
-    "lead_read.EgyDiscounts": 3830,
-    "lead_new.EgyDiscounts": 37,
-    "lead_read.AmazonEgyptOffers": 4000,
-    "lead_new.AmazonEgyptOffers": 60,
+    "lead_read.EgyDiscounts": 3850,
+    "lead_new.EgyDiscounts": 38,
+    "lead_read.AmazonEgyptOffers": 4020,
+    "lead_new.AmazonEgyptOffers": 62,
     "direct_split": 79,
     "direct_skip_review": 11,
     "direct_image_source_split": 14,
     "lead_published.EgyDiscounts": 10,
-    "direct_single": 80,
-    "fb_skipped_cap": 77,
-    "direct_image_source": 66,
+    "direct_single": 81,
+    "fb_skipped_cap": 78,
+    "direct_image_source": 67,
     "lead_published.Deals3alMashy": 38,
-    "skip_on_channel": 46,
+    "skip_on_channel": 48,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
     "direct_skip_no_title": 1,
-    "lead_published.AmazonEgyptOffers": 11,
+    "lead_published.AmazonEgyptOffers": 12,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 22,
     "direct_skip_no_product": 4,
@@ -17775,22 +17782,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T16:26:07+02:00",
+   "at": "2026-12-24T16:30:52+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "skip_on_channel": 2,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -22618,6 +22624,18 @@
    "AmazonEgyptOffers/24392": {
     "h": "f7412cc7c71680b4",
     "t": 1798122331.3514245
+   },
+   "EgyDiscounts/14468": {
+    "h": "134caed0b51f1e3f",
+    "t": 1798122630.703949
+   },
+   "AmazonEgyptOffers/24393": {
+    "h": "72e7f7538d2a2738",
+    "t": 1798122630.703949
+   },
+   "AmazonEgyptOffers/24394": {
+    "h": "7482e44409daef38",
+    "t": 1798122630.703949
    }
   },
   "done": {
@@ -26330,6 +26348,33 @@
       "price": 76.0
      }
     }
+   },
+   "EgyDiscounts/14468": {
+    "t": 1798122630.703949,
+    "deals": {
+     "B09R4T2K6J": {
+      "seg": "adbd71c1de2d3b37",
+      "price": 114.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24393": {
+    "t": 1798122630.703949,
+    "deals": {
+     "B08MVSZ79P": {
+      "seg": "fe89ac158e270f44",
+      "price": 429.09
+     }
+    }
+   },
+   "AmazonEgyptOffers/24394": {
+    "t": 1798122630.703949,
+    "deals": {
+     "B08WJLG1P7": {
+      "seg": "60f8558b16c7cd03",
+      "price": 32.0
+     }
+    }
    }
   },
   "repairs": {
@@ -29371,6 +29416,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FHQH4PLD?tag=offershunte0f-21",
     "price": 76.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3795": {
+    "fp": "فاصوليا حمراء من دريا 400 جم|32.00",
+    "hash": "b68826c1166c5dd7",
+    "t": 1798122630.703949,
+    "asin": "B08WJLG1P7",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJLG1P7?tag=offershunte0f-21",
+    "price": 32.0,
     "list_price": null,
     "disc": 0
    }
@@ -33963,6 +34019,19 @@
    "price": 76.0,
    "t": 1798122331.3514245,
    "asin": "B0FHQH4PLD"
+  },
+  "B08WJLG1P7": {
+   "tokens": [
+    "فاصوليا",
+    "حمراء",
+    "من",
+    "دريا",
+    "400",
+    "جم"
+   ],
+   "price": 32.0,
+   "t": 1798122630.703949,
+   "asin": "B08WJLG1P7"
   }
  },
  "price_history": {
