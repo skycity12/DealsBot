@@ -12491,6 +12491,10 @@
   "grp:f2549cf41cf8671c": {
    "price": 1.0,
    "t": 1798128055.4362237
+  },
+  "B0BSXT4X3G": {
+   "price": 89.0,
+   "t": 1798128343.6382089
   }
  },
  "fps": {
@@ -15134,13 +15138,11 @@
   "مشابك كابلات ذاتيه اللصق مع لصق قوي، حامل|69.00": 1798126251.6107836,
   "مناديل سحب ultra soft عدد 3 عبوات 550|78.00": 1798127140.3221445,
   "طقم مفكات براغي من بلاك اند ديكر a7183|499.00": 1798127428.3246264,
-  "قهوه فرنسيه من ابو عوف، 200 جرام|176.00": 1798128047.5716279
+  "قهوه فرنسيه من ابو عوف، 200 جرام|176.00": 1798128047.5716279,
+  "مناديل الوجه من فاميليا عبوه متعدده من البولي|89.00": 1798128330.1667228
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34752": 1797869147.999674,
-   "Deals3alMashy/19422": 1797869147.999674,
-   "Deals3alMashy/19423": 1797869147.999674,
    "Deals3alMashy/19424": 1797869428.97562,
    "Deals3alMashy/19425": 1797869428.97562,
    "Mego_Reviews/34753": 1797869761.468075,
@@ -15808,7 +15810,9 @@
    "Deals3alMashy/19666": 1798127428.3246264,
    "Mego_Reviews/34955": 1798127725.2433321,
    "Deals3alMashy/19667": 1798128047.5716279,
-   "Deals3alMashy/19668": 1798128047.5716279
+   "Deals3alMashy/19668": 1798128047.5716279,
+   "AmazonEgyptOffers/24397": 1798128330.1667228,
+   "AmazonEgyptOffers/24398": 1798128330.1667228
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17795,27 +17799,27 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4387,
+    "lead_read.Mego_Reviews": 4406,
     "lead_new.Mego_Reviews": 44,
-    "lead_read.Deals3alMashy": 4400,
+    "lead_read.Deals3alMashy": 4420,
     "lead_new.Deals3alMashy": 82,
-    "lead_read.EgyDiscounts": 4230,
+    "lead_read.EgyDiscounts": 4250,
     "lead_new.EgyDiscounts": 40,
-    "lead_read.AmazonEgyptOffers": 4400,
-    "lead_new.AmazonEgyptOffers": 66,
+    "lead_read.AmazonEgyptOffers": 4420,
+    "lead_new.AmazonEgyptOffers": 68,
     "direct_split": 89,
     "direct_skip_review": 16,
     "direct_image_source_split": 16,
     "lead_published.EgyDiscounts": 11,
-    "direct_single": 92,
-    "fb_skipped_cap": 90,
-    "direct_image_source": 78,
+    "direct_single": 93,
+    "fb_skipped_cap": 91,
+    "direct_image_source": 79,
     "lead_published.Deals3alMashy": 45,
-    "skip_on_channel": 53,
+    "skip_on_channel": 54,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
     "direct_skip_no_title": 1,
-    "lead_published.AmazonEgyptOffers": 13,
+    "lead_published.AmazonEgyptOffers": 14,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 26,
     "direct_skip_no_product": 5,
@@ -17827,22 +17831,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T18:01:27+02:00",
+   "at": "2026-12-24T18:05:53+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_grouped": 1,
-    "fb_skipped_cap": 2,
-    "direct_single": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 2,
-    "direct_deferred_run_cap": 2
+    "skip_on_channel": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -22750,6 +22753,14 @@
    "Deals3alMashy/19668": {
     "h": "e7e15d841e8e89bc",
     "t": 1798128047.5716279
+   },
+   "AmazonEgyptOffers/24397": {
+    "h": "98b29e8853ea4e6d",
+    "t": 1798128330.1667228
+   },
+   "AmazonEgyptOffers/24398": {
+    "h": "b81cda4aae33ce45",
+    "t": 1798128330.1667228
    }
   },
   "done": {
@@ -26661,6 +26672,24 @@
       "price": 176.0
      }
     }
+   },
+   "AmazonEgyptOffers/24397": {
+    "t": 1798128330.1667228,
+    "deals": {
+     "B0DYZ3GNCL": {
+      "seg": "00ce565770e7f902",
+      "price": 19.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24398": {
+    "t": 1798128330.1667228,
+    "deals": {
+     "B0BSXT4X3G": {
+      "seg": "18a58c932d50f3ec",
+      "price": 89.0
+     }
+    }
    }
   },
   "repairs": {
@@ -29858,6 +29887,17 @@
     "price": 176.0,
     "list_price": 330.0,
     "disc": 46
+   },
+   "3809": {
+    "fp": "مناديل الوجه من فاميليا عبوه متعدده من البولي|89.00",
+    "hash": "e2157946ee1c32ed",
+    "t": 1798128330.1667228,
+    "asin": "B0BSXT4X3G",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BSXT4X3G?tag=offershunte0f-21",
+    "price": 89.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -34654,6 +34694,24 @@
    "price": 176.0,
    "t": 1798128047.5716279,
    "asin": "B08HVZB6JH"
+  },
+  "B0BSXT4X3G": {
+   "tokens": [
+    "مناديل",
+    "الوجه",
+    "من",
+    "فاميليا",
+    "عبوه",
+    "متعدده",
+    "من",
+    "البولي",
+    "ايثيلين",
+    "طبقتين",
+    "500"
+   ],
+   "price": 89.0,
+   "t": 1798128330.1667228,
+   "asin": "B0BSXT4X3G"
   }
  },
  "price_history": {
