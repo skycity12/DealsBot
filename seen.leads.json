@@ -12271,6 +12271,14 @@
   "B0D5MKNN6M": {
    "price": 21160.0,
    "t": 1798106153.9986522
+  },
+  "B0BD9J465K": {
+   "price": 81.0,
+   "t": 1798106730.524801
+  },
+  "B0GXBX7X9V": {
+   "price": 199.0,
+   "t": 1798106742.6505964
   }
  },
  "fps": {
@@ -14845,7 +14853,9 @@
   "لوشن الشمس بعامل وقايه من الشمس 200 مل|150.00": 1798105244.6686985,
   "منشر تجفيف من جوهار، معدن، احمر واصفر، للملابس،|849.00": 1798105830.0683455,
   "بادي سبلاش للجسم والشعر فورايفريونج 100مل من ماء|93.00": 1798106137.5045733,
-  "هاير تلفزيون 55 بوصه بنظام تشغيل جوجل qled|21160.00": 1798106137.5045733
+  "هاير تلفزيون 55 بوصه بنظام تشغيل جوجل qled|21160.00": 1798106137.5045733,
+  "كريم مرطب ومغدي للشعر بانثينول من هيبتا 100|81.00": 1798106725.2181017,
+  "defacto تي شيرت اساسي من القطن 100 بقصه|199.00": 1798106725.2181017
  },
  "leads": {
   "posts": {
@@ -15510,8 +15520,10 @@
    "Mego_Reviews/34927": 1798105244.6686985,
    "EgyDiscounts/14451": 1798105531.1261084,
    "Mego_Reviews/34928": 1798105830.0683455,
-   "Mego_Reviews/34929": 1798106137.5045733,
-   "Deals3alMashy/19632": 1798106137.5045733
+   "Mego_Reviews/34929": 1798106725.2181017,
+   "Deals3alMashy/19632": 1798106137.5045733,
+   "Mego_Reviews/34930": 1798106725.2181017,
+   "Deals3alMashy/19633": 1798106725.2181017
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17498,42 +17510,52 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 2940,
-    "lead_new.Mego_Reviews": 16,
-    "lead_read.Deals3alMashy": 2940,
-    "lead_new.Deals3alMashy": 20,
-    "lead_read.EgyDiscounts": 2793,
-    "lead_new.EgyDiscounts": 11,
-    "lead_read.AmazonEgyptOffers": 2940,
+    "lead_read.Mego_Reviews": 2960,
+    "lead_new.Mego_Reviews": 18,
+    "lead_read.Deals3alMashy": 2960,
+    "lead_new.Deals3alMashy": 21,
+    "lead_read.EgyDiscounts": 2812,
+    "lead_new.EgyDiscounts": 12,
+    "lead_read.AmazonEgyptOffers": 2960,
     "lead_new.AmazonEgyptOffers": 4,
-    "direct_split": 19,
+    "direct_split": 22,
     "direct_skip_review": 9,
     "direct_image_source_split": 4,
     "lead_published.EgyDiscounts": 5,
-    "direct_single": 23,
-    "fb_skipped_cap": 21,
-    "direct_image_source": 19,
-    "lead_published.Deals3alMashy": 9,
-    "skip_on_channel": 6,
-    "direct_edited_reprocess": 4,
+    "direct_single": 25,
+    "fb_skipped_cap": 23,
+    "direct_image_source": 21,
+    "lead_published.Deals3alMashy": 10,
+    "skip_on_channel": 7,
+    "direct_edited_reprocess": 5,
     "direct_skip_duplicate_product": 2,
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 1,
     "direct_skip_quiet": 17,
-    "lead_published.Mego_Reviews": 8,
+    "lead_published.Mego_Reviews": 9,
     "direct_skip_no_product": 1,
-    "direct_skip_duplicate_caption": 4
+    "direct_skip_duplicate_caption": 4,
+    "direct_deferred_run_cap": 1
    }
   },
   "last_run": {
-   "at": "2026-12-24T12:00:32+02:00",
+   "at": "2026-12-24T12:05:53+02:00",
    "stats": {
+    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "skip_on_channel": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "lead_published.Deals3alMashy": 1,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 3,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -22025,12 +22047,20 @@
     "t": 1798105830.0683455
    },
    "Mego_Reviews/34929": {
-    "h": "26898a337b8d0e04",
-    "t": 1798106137.5045733
+    "h": "d0ad108a6a3cb816",
+    "t": 1798106725.2181017
    },
    "Deals3alMashy/19632": {
     "h": "c0db96be043be314",
     "t": 1798106137.5045733
+   },
+   "Mego_Reviews/34930": {
+    "h": "8739d7a6d42cccc0",
+    "t": 1798106725.2181017
+   },
+   "Deals3alMashy/19633": {
+    "h": "d5736a842aa2c763",
+    "t": 1798106725.2181017
    }
   },
   "done": {
@@ -24910,10 +24940,10 @@
     }
    },
    "Mego_Reviews/34929": {
-    "t": 1798106137.5045733,
+    "t": 1798106725.2181017,
     "deals": {
      "B0FSSQBZNK": {
-      "seg": "e98c0d526d3e74b7",
+      "seg": "fa2e29543fb58a4a",
       "price": 93.0
      }
     }
@@ -24924,6 +24954,24 @@
      "B0D5MKNN6M": {
       "seg": "997d8516dcf3eb9c",
       "price": 21160.0
+     }
+    }
+   },
+   "Mego_Reviews/34930": {
+    "t": 1798106725.2181017,
+    "deals": {
+     "B0BD9J465K": {
+      "seg": "07580dc07baffc93",
+      "price": 81.0
+     }
+    }
+   },
+   "Deals3alMashy/19633": {
+    "t": 1798106725.2181017,
+    "deals": {
+     "B0GXBX7X9V": {
+      "seg": "64b67c1cab0e936f",
+      "price": 199.0
      }
     }
    }
@@ -27331,6 +27379,28 @@
     "price": 21160.0,
     "list_price": 26499.0,
     "disc": 20
+   },
+   "3737": {
+    "fp": "كريم مرطب ومغدي للشعر بانثينول من هيبتا 100|81.00",
+    "hash": "40eb8c14556dafe7",
+    "t": 1798106725.2181017,
+    "asin": "B0BD9J465K",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BD9J465K?th=1&tag=offershunte0f-21",
+    "price": 81.0,
+    "list_price": 195.0,
+    "disc": 58
+   },
+   "3738": {
+    "fp": "defacto تي شيرت اساسي من القطن 100 بقصه|199.00",
+    "hash": "a8829ef60a333227",
+    "t": 1798106725.2181017,
+    "asin": "B0GXBX7X9V",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GXBX7X9V?th=1&psc=1&tag=offershunte0f-21",
+    "price": 199.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -30848,6 +30918,38 @@
    "price": 21160.0,
    "t": 1798106137.5045733,
    "asin": "B0D5MKNN6M"
+  },
+  "B0BD9J465K": {
+   "tokens": [
+    "كريم",
+    "مرطب",
+    "ومغدي",
+    "للشعر",
+    "بانثينول",
+    "من",
+    "هيبتا",
+    "100",
+    "جرام"
+   ],
+   "price": 81.0,
+   "t": 1798106725.2181017,
+   "asin": "B0BD9J465K"
+  },
+  "B0GXBX7X9V": {
+   "tokens": [
+    "defacto",
+    "تي",
+    "شيرت",
+    "اساسي",
+    "من",
+    "القطن",
+    "100",
+    "بقصه",
+    "عاديه"
+   ],
+   "price": 199.0,
+   "t": 1798106725.2181017,
+   "asin": "B0GXBX7X9V"
   }
  },
  "price_history": {
