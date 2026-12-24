@@ -9689,8 +9689,8 @@
    "t": 1797688251.9861622
   },
   "B08WJJH2RL": {
-   "price": 89.91,
-   "t": 1797779445.5301058
+   "price": 89.0,
+   "t": 1798111532.362229
   },
   "B0923YWDH7": {
    "price": 280.0,
@@ -14937,7 +14937,8 @@
   "مناديل مبلله منعشه برايحه الفاكهه الحمضيه من اكسترا|148.00": 1798110643.7076318,
   "طقم ملاعق شاي ستانلس ستيل ابو حمده من|100.00": 1798110643.7076318,
   "طقم اواني طبخ من تروفال، ستانلس ستيل باللون|2799.00": 1798110943.8812306,
-  "مكواه بخار للملابس برو ستايل كير من تيفال،|5206.00": 1798110943.8812306
+  "مكواه بخار للملابس برو ستايل كير من تيفال،|5206.00": 1798110943.8812306,
+  "حليب رقم 3 لنمو للاطفال من عمر 12|89.00": 1798111526.749217
  },
  "leads": {
   "posts": {
@@ -15606,7 +15607,9 @@
    "Deals3alMashy/19642": 1798110643.7076318,
    "Deals3alMashy/19643": 1798110943.8812306,
    "Deals3alMashy/19644": 1798110943.8812306,
-   "EgyDiscounts/14456": 1798111229.5857034
+   "EgyDiscounts/14456": 1798111229.5857034,
+   "Mego_Reviews/34938": 1798111526.749217,
+   "Deals3alMashy/19645": 1798111526.749217
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17593,21 +17596,21 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3260,
-    "lead_new.Mego_Reviews": 27,
-    "lead_read.Deals3alMashy": 3260,
-    "lead_new.Deals3alMashy": 36,
-    "lead_read.EgyDiscounts": 3097,
+    "lead_read.Mego_Reviews": 3280,
+    "lead_new.Mego_Reviews": 28,
+    "lead_read.Deals3alMashy": 3280,
+    "lead_new.Deals3alMashy": 37,
+    "lead_read.EgyDiscounts": 3116,
     "lead_new.EgyDiscounts": 26,
-    "lead_read.AmazonEgyptOffers": 3260,
+    "lead_read.AmazonEgyptOffers": 3280,
     "lead_new.AmazonEgyptOffers": 4,
     "direct_split": 41,
-    "direct_skip_review": 10,
+    "direct_skip_review": 11,
     "direct_image_source_split": 7,
     "lead_published.EgyDiscounts": 6,
-    "direct_single": 43,
-    "fb_skipped_cap": 41,
-    "direct_image_source": 35,
+    "direct_single": 44,
+    "fb_skipped_cap": 42,
+    "direct_image_source": 36,
     "lead_published.Deals3alMashy": 22,
     "skip_on_channel": 14,
     "direct_edited_reprocess": 7,
@@ -17615,7 +17618,7 @@
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 1,
     "direct_skip_quiet": 17,
-    "lead_published.Mego_Reviews": 14,
+    "lead_published.Mego_Reviews": 15,
     "direct_skip_no_product": 3,
     "direct_skip_duplicate_caption": 4,
     "direct_deferred_run_cap": 13,
@@ -17624,17 +17627,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T13:20:33+02:00",
+   "at": "2026-12-24T13:25:43+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_skip_review": 1,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 2,
-    "skip_on_channel": 1,
-    "direct_skip_duplicate_product": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -22236,6 +22241,14 @@
    "EgyDiscounts/14456": {
     "h": "c4f2790713811abc",
     "t": 1798111229.5857034
+   },
+   "Mego_Reviews/34938": {
+    "h": "d511165717614b97",
+    "t": 1798111526.749217
+   },
+   "Deals3alMashy/19645": {
+    "h": "2a19cd30e23faf30",
+    "t": 1798111526.749217
    }
   },
   "done": {
@@ -25380,6 +25393,24 @@
       "price": 144.0
      }
     }
+   },
+   "Mego_Reviews/34938": {
+    "t": 1798111526.749217,
+    "deals": {
+     "B08WJJH2RL": {
+      "seg": "68c4275214a464d1",
+      "price": 89.0
+     }
+    }
+   },
+   "Deals3alMashy/19645": {
+    "t": 1798111526.749217,
+    "deals": {
+     "grp:66177b10e990ffd5": {
+      "seg": "a0638836f7529f63",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -28003,6 +28034,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B07TD5T5J7?th=1&psc=1&tag=offershunte0f-21",
     "price": 5206.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3757": {
+    "fp": "حليب رقم 3 لنمو للاطفال من عمر 12|89.00",
+    "hash": "a5738cfc83360956",
+    "t": 1798111526.749217,
+    "asin": "B08WJJH2RL",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJJH2RL?tag=offershunte0f-21",
+    "price": 89.0,
     "list_price": null,
     "disc": 0
    }
@@ -31938,6 +31980,26 @@
    "price": 5206.0,
    "t": 1798110943.8812306,
    "asin": "B07TD5T5J7"
+  },
+  "B08WJJH2RL": {
+   "tokens": [
+    "حليب",
+    "رقم",
+    "لنمو",
+    "للاطفال",
+    "من",
+    "عمر",
+    "12",
+    "شهرا",
+    "فصاعدا",
+    "200",
+    "غرام",
+    "من",
+    "نستوجين"
+   ],
+   "price": 89.0,
+   "t": 1798111526.749217,
+   "asin": "B08WJJH2RL"
   }
  },
  "price_history": {
