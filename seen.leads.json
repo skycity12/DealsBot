@@ -12607,6 +12607,10 @@
   "B0HNKK6DXY": {
    "price": 114.35,
    "t": 1798136442.3535683
+  },
+  "B0C8NV1365": {
+   "price": 6199.0,
+   "t": 1798136735.8510692
   }
  },
  "fps": {
@@ -15283,7 +15287,8 @@
   "كريم من سكينسايد مرطب يومي بحمض الهيالورونيك، مناسب|90.00": 1798135242.2007546,
   "حفاضات اطفال من بامبرز، 70 قطعه، مقاس 5|449.00": 1798135527.6171703,
   "قهوه تركيه ساده داكنه من العبد، 100 جرام|69.00": 1798135527.6171703,
-  "بن تركي وسط ساده من نوريكا 100 جرام|114.35": 1798136428.3125272
+  "بن تركي وسط ساده من نوريكا 100 جرام|114.35": 1798136428.3125272,
+  "قلايه هواييه رقميه 3000 سلسله xl بنافذه عرض|6199.00": 1798136729.1043832
  },
  "leads": {
   "posts": {
@@ -15968,7 +15973,9 @@
    "AmazonEgyptOffers/24417": 1798135527.6171703,
    "AmazonEgyptOffers/24418": 1798135527.6171703,
    "Mego_Reviews/34960": 1798135844.9986808,
-   "AmazonEgyptOffers/24419": 1798136428.3125272
+   "AmazonEgyptOffers/24419": 1798136428.3125272,
+   "Deals3alMashy/19681": 1798136729.1043832,
+   "Deals3alMashy/19682": 1798136729.1043832
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17955,23 +17962,23 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4919,
+    "lead_read.Mego_Reviews": 4938,
     "lead_new.Mego_Reviews": 49,
-    "lead_read.Deals3alMashy": 4960,
-    "lead_new.Deals3alMashy": 100,
-    "lead_read.EgyDiscounts": 4779,
+    "lead_read.Deals3alMashy": 4980,
+    "lead_new.Deals3alMashy": 102,
+    "lead_read.EgyDiscounts": 4798,
     "lead_new.EgyDiscounts": 46,
-    "lead_read.AmazonEgyptOffers": 4980,
+    "lead_read.AmazonEgyptOffers": 5020,
     "lead_new.AmazonEgyptOffers": 109,
     "direct_split": 113,
     "direct_skip_review": 17,
     "direct_image_source_split": 26,
     "lead_published.EgyDiscounts": 15,
-    "direct_single": 125,
-    "fb_skipped_cap": 124,
-    "direct_image_source": 103,
-    "lead_published.Deals3alMashy": 61,
-    "skip_on_channel": 71,
+    "direct_single": 126,
+    "fb_skipped_cap": 125,
+    "direct_image_source": 104,
+    "lead_published.Deals3alMashy": 62,
+    "skip_on_channel": 72,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
     "direct_skip_no_title": 1,
@@ -17987,20 +17994,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T20:20:51+02:00",
+   "at": "2026-12-24T20:25:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 40,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -23084,6 +23092,14 @@
    "AmazonEgyptOffers/24419": {
     "h": "59bba758928cfabf",
     "t": 1798136428.3125272
+   },
+   "Deals3alMashy/19681": {
+    "h": "7acc33a03bb530ed",
+    "t": 1798136729.1043832
+   },
+   "Deals3alMashy/19682": {
+    "h": "d10e2c85075a7bfd",
+    "t": 1798136729.1043832
    }
   },
   "done": {
@@ -27427,6 +27443,24 @@
       "price": 114.35
      }
     }
+   },
+   "Deals3alMashy/19681": {
+    "t": 1798136729.1043832,
+    "deals": {
+     "B0C8NV1365": {
+      "seg": "c26bfc86489cf7c7",
+      "price": 6199.0
+     }
+    }
+   },
+   "Deals3alMashy/19682": {
+    "t": 1798136729.1043832,
+    "deals": {
+     "B0976ZF83N": {
+      "seg": "7a402c4c7447445d",
+      "price": 449.0
+     }
+    }
    }
   },
   "repairs": {
@@ -31009,6 +31043,17 @@
     "price": 114.35,
     "list_price": null,
     "disc": 0
+   },
+   "3844": {
+    "fp": "قلايه هواييه رقميه 3000 سلسله xl بنافذه عرض|6199.00",
+    "hash": "b45708252d5eb52e",
+    "t": 1798136729.1043832,
+    "asin": "B0C8NV1365",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0C8NV1365?tag=offershunte0f-21",
+    "price": 6199.0,
+    "list_price": 8521.0,
+    "disc": 27
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -36426,6 +36471,28 @@
    "price": 114.35,
    "t": 1798136428.3125272,
    "asin": "B0HNKK6DXY"
+  },
+  "B0C8NV1365": {
+   "tokens": [
+    "قلايه",
+    "هواييه",
+    "رقميه",
+    "3000",
+    "سلسله",
+    "xl",
+    "بنافذه",
+    "من",
+    "فيليبس",
+    "hd9257",
+    "80",
+    "اسود",
+    "1700",
+    "واط",
+    "كيلوجرام"
+   ],
+   "price": 6199.0,
+   "t": 1798136729.1043832,
+   "asin": "B0C8NV1365"
   }
  },
  "price_history": {
