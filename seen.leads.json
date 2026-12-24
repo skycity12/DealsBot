@@ -12779,6 +12779,10 @@
   "B0FL9QHZ43": {
    "price": 252.0,
    "t": 1798151433.778291
+  },
+  "B0FNX9RKCM": {
+   "price": 269.0,
+   "t": 1798152042.6334996
   }
  },
  "fps": {
@@ -15500,7 +15504,8 @@
   "مقشر قدم ايفا سكين كير تروبيكال من ايفا،|75.00": 1798148726.7375686,
   "زيت عباد الشمس 2 1 لتر من هلا|202.00": 1798151129.084707,
   "لما تشتري 2 باكيدج من دول|252.00": 1798151427.4538076,
-  "او اكس اي ال اس لافندر 8 كجم|474.00": 1798151427.4538076
+  "او اكس اي ال اس لافندر 8 كجم|474.00": 1798151427.4538076,
+  "بخاخ حمايه من الشمس بعامل حمايه من الشمس|269.00": 1798152036.1244018
  },
  "leads": {
   "posts": {
@@ -16216,7 +16221,8 @@
    "Mego_Reviews/34982": 1798151427.4538076,
    "AmazonEgyptOffers/24442": 1798151427.4538076,
    "AmazonEgyptOffers/24443": 1798151427.4538076,
-   "Mego_Reviews/34983": 1798151724.390581
+   "Mego_Reviews/34983": 1798151724.390581,
+   "Deals3alMashy/19702": 1798152036.1244018
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18212,33 +18218,37 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 152,
+    "lead_read.Mego_Reviews": 171,
     "lead_new.Mego_Reviews": 6,
-    "lead_read.Deals3alMashy": 160,
-    "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 152,
+    "lead_read.Deals3alMashy": 180,
+    "lead_new.Deals3alMashy": 1,
+    "lead_read.EgyDiscounts": 171,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 160,
+    "lead_read.AmazonEgyptOffers": 180,
     "lead_new.AmazonEgyptOffers": 8,
     "skip_on_channel": 8,
-    "direct_image_source": 5,
+    "direct_image_source": 6,
     "lead_published.AmazonEgyptOffers": 3,
     "direct_grouped": 2,
-    "fb_skipped_cap": 5,
+    "fb_skipped_cap": 6,
     "lead_published.Mego_Reviews": 2,
-    "direct_single": 3,
+    "direct_single": 4,
     "direct_deferred_run_cap": 1,
-    "direct_edited_reprocess": 1
+    "direct_edited_reprocess": 1,
+    "lead_published.Deals3alMashy": 1
    }
   },
   "last_run": {
-   "at": "2026-12-25T00:35:27+02:00",
+   "at": "2026-12-25T00:40:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -23618,6 +23628,10 @@
    "Mego_Reviews/34983": {
     "h": "8aea8349120ee26a",
     "t": 1798151724.390581
+   },
+   "Deals3alMashy/19702": {
+    "h": "d721ee1fc0af2fe3",
+    "t": 1798152036.1244018
    }
   },
   "done": {
@@ -28662,6 +28676,15 @@
       "price": 66.0
      }
     }
+   },
+   "Deals3alMashy/19702": {
+    "t": 1798152036.1244018,
+    "deals": {
+     "B0FNX9RKCM": {
+      "seg": "dd4ae2fa6f7ba2c8",
+      "price": 269.0
+     }
+    }
    }
   },
   "repairs": {
@@ -32805,6 +32828,17 @@
     "price": 474.0,
     "list_price": null,
     "disc": 0
+   },
+   "3895": {
+    "fp": "بخاخ حمايه من الشمس بعامل حمايه من الشمس|269.00",
+    "hash": "858742a1ba3a705d",
+    "t": 1798152036.1244018,
+    "asin": "B0FNX9RKCM",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FNX9RKCM?th=1&psc=1&tag=offershunte0f-21",
+    "price": 269.0,
+    "list_price": 386.0,
+    "disc": 30
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -38957,6 +38991,32 @@
    "price": 474.0,
    "t": 1798151427.4538076,
    "asin": "B0B4339XBF"
+  },
+  "B0FNX9RKCM": {
+   "tokens": [
+    "بخاخ",
+    "حمايه",
+    "من",
+    "الشمس",
+    "بعامل",
+    "حمايه",
+    "من",
+    "الشمس",
+    "بعامل",
+    "حمايه",
+    "من",
+    "الشمس",
+    "50",
+    "عبوه",
+    "ترويجيه",
+    "200",
+    "مل",
+    "من",
+    "يوليشوس"
+   ],
+   "price": 269.0,
+   "t": 1798152036.1244018,
+   "asin": "B0FNX9RKCM"
   }
  },
  "price_history": {
