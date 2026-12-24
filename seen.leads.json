@@ -12263,6 +12263,14 @@
   "B0HK8D9H83": {
    "price": 19999.0,
    "t": 1798104334.4294894
+  },
+  "B0FSSQBZNK": {
+   "price": 93.0,
+   "t": 1798106141.4517536
+  },
+  "B0D5MKNN6M": {
+   "price": 21160.0,
+   "t": 1798106153.9986522
   }
  },
  "fps": {
@@ -14835,7 +14843,9 @@
   "موبايل honor x9d 5g مع honor band 7|19999.00": 1798104328.187906,
   "2 برفيوم emanuel ungaro diva rouge eau de|4108.00": 1798104328.187906,
   "لوشن الشمس بعامل وقايه من الشمس 200 مل|150.00": 1798105244.6686985,
-  "منشر تجفيف من جوهار، معدن، احمر واصفر، للملابس،|849.00": 1798105830.0683455
+  "منشر تجفيف من جوهار، معدن، احمر واصفر، للملابس،|849.00": 1798105830.0683455,
+  "بادي سبلاش للجسم والشعر فورايفريونج 100مل من ماء|93.00": 1798106137.5045733,
+  "هاير تلفزيون 55 بوصه بنظام تشغيل جوجل qled|21160.00": 1798106137.5045733
  },
  "leads": {
   "posts": {
@@ -15500,7 +15510,9 @@
    "EgyDiscounts/14450": 1798104628.4525158,
    "Mego_Reviews/34927": 1798105244.6686985,
    "EgyDiscounts/14451": 1798105531.1261084,
-   "Mego_Reviews/34928": 1798105830.0683455
+   "Mego_Reviews/34928": 1798105830.0683455,
+   "Mego_Reviews/34929": 1798106137.5045733,
+   "Deals3alMashy/19632": 1798106137.5045733
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17487,43 +17499,45 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 2900,
-    "lead_new.Mego_Reviews": 15,
-    "lead_read.Deals3alMashy": 2900,
-    "lead_new.Deals3alMashy": 19,
-    "lead_read.EgyDiscounts": 2755,
+    "lead_read.Mego_Reviews": 2920,
+    "lead_new.Mego_Reviews": 16,
+    "lead_read.Deals3alMashy": 2920,
+    "lead_new.Deals3alMashy": 20,
+    "lead_read.EgyDiscounts": 2774,
     "lead_new.EgyDiscounts": 11,
-    "lead_read.AmazonEgyptOffers": 2900,
+    "lead_read.AmazonEgyptOffers": 2920,
     "lead_new.AmazonEgyptOffers": 4,
     "direct_split": 19,
     "direct_skip_review": 9,
     "direct_image_source_split": 4,
     "lead_published.EgyDiscounts": 5,
-    "direct_single": 21,
-    "fb_skipped_cap": 19,
-    "direct_image_source": 17,
-    "lead_published.Deals3alMashy": 8,
+    "direct_single": 23,
+    "fb_skipped_cap": 21,
+    "direct_image_source": 19,
+    "lead_published.Deals3alMashy": 9,
     "skip_on_channel": 6,
     "direct_edited_reprocess": 4,
     "direct_skip_duplicate_product": 2,
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 1,
     "direct_skip_quiet": 17,
-    "lead_published.Mego_Reviews": 7,
+    "lead_published.Mego_Reviews": 8,
     "direct_skip_no_product": 1,
     "direct_skip_duplicate_caption": 4
    }
   },
   "last_run": {
-   "at": "2026-12-24T11:51:14+02:00",
+   "at": "2026-12-24T11:56:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
+    "direct_image_source": 2,
     "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "lead_published.Deals3alMashy": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -22015,6 +22029,14 @@
    "Mego_Reviews/34928": {
     "h": "3d4f7c5c751b2883",
     "t": 1798105830.0683455
+   },
+   "Mego_Reviews/34929": {
+    "h": "26898a337b8d0e04",
+    "t": 1798106137.5045733
+   },
+   "Deals3alMashy/19632": {
+    "h": "c0db96be043be314",
+    "t": 1798106137.5045733
    }
   },
   "done": {
@@ -24892,6 +24914,24 @@
       "price": 849.0
      }
     }
+   },
+   "Mego_Reviews/34929": {
+    "t": 1798106137.5045733,
+    "deals": {
+     "B0FSSQBZNK": {
+      "seg": "e98c0d526d3e74b7",
+      "price": 93.0
+     }
+    }
+   },
+   "Deals3alMashy/19632": {
+    "t": 1798106137.5045733,
+    "deals": {
+     "B0D5MKNN6M": {
+      "seg": "997d8516dcf3eb9c",
+      "price": 21160.0
+     }
+    }
    }
   },
   "repairs": {
@@ -27275,6 +27315,28 @@
     "price": 849.0,
     "list_price": null,
     "disc": 0
+   },
+   "3735": {
+    "fp": "بادي سبلاش للجسم والشعر فورايفريونج 100مل من ماء|93.00",
+    "hash": "d8d7a99ac957ff21",
+    "t": 1798106137.5045733,
+    "asin": "B0FSSQBZNK",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FSSQBZNK?tag=offershunte0f-21",
+    "price": 93.0,
+    "list_price": 275.0,
+    "disc": 66
+   },
+   "3736": {
+    "fp": "هاير تلفزيون 55 بوصه بنظام تشغيل جوجل qled|21160.00",
+    "hash": "0c03b7790311b103",
+    "t": 1798106137.5045733,
+    "asin": "B0D5MKNN6M",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D5MKNN6M?th=1&tag=offershunte0f-21",
+    "price": 21160.0,
+    "list_price": 26499.0,
+    "disc": 20
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -30739,6 +30801,59 @@
    "price": 849.0,
    "t": 1798105830.0683455,
    "asin": "B0B6STD6KN"
+  },
+  "B0FSSQBZNK": {
+   "tokens": [
+    "بادي",
+    "سبلاش",
+    "للجسم",
+    "والشعر",
+    "فورايفريونج",
+    "100مل",
+    "من",
+    "ماء",
+    "الذهب"
+   ],
+   "price": 93.0,
+   "t": 1798106137.5045733,
+   "asin": "B0FSSQBZNK"
+  },
+  "B0D5MKNN6M": {
+   "tokens": [
+    "هاير",
+    "تلفزيون",
+    "55",
+    "بوصه",
+    "بنظام",
+    "تشغيل",
+    "جوجل",
+    "qled",
+    "دولبي",
+    "فيجن",
+    "iq",
+    "اتموس",
+    "4k",
+    "hdr10",
+    "العاب",
+    "144hz",
+    "memc",
+    "تحكم",
+    "صوتي",
+    "بدون",
+    "استخدام",
+    "اليدين",
+    "hdmi",
+    "vrr",
+    "allm",
+    "ram",
+    "32gb",
+    "h55s90eu",
+    "موديل",
+    "2024"
+   ],
+   "price": 21160.0,
+   "t": 1798106137.5045733,
+   "asin": "B0D5MKNN6M"
   }
  },
  "price_history": {
