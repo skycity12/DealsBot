@@ -12567,6 +12567,14 @@
   "B0020058GO": {
    "price": 312.0,
    "t": 1798133749.1381454
+  },
+  "grp:4a248ef9ab0f0ebb": {
+   "price": 1.0,
+   "t": 1798134333.474844
+  },
+  "B0FRN6QLRT": {
+   "price": 6655.0,
+   "t": 1798134346.3730643
   }
  },
  "fps": {
@@ -15233,7 +15241,8 @@
   "فرن قلي هوايي وبخار nutricook steami xnc st330k|13350.00": 1798133727.549818,
   "تجفيف سريع لطلاء الاظافر 75 مل|312.00": 1798133727.549818,
   "مرطب شفاه ديب كير|26.00": 1798134051.5317733,
-  "سيروم فيتامين اكتيف سي جي من افين|800.00": 1798134051.5317733
+  "سيروم فيتامين اكتيف سي جي من افين|800.00": 1798134051.5317733,
+  "موزع مياه pd001 مع 3 حنفيات وثلاجه مدمجه|6655.00": 1798134326.6039913
  },
  "leads": {
   "posts": {
@@ -15901,7 +15910,11 @@
    "Deals3alMashy/19680": 1798133457.0100298,
    "Mego_Reviews/34958": 1798133727.549818,
    "EgyDiscounts/14473": 1798134051.5317733,
-   "AmazonEgyptOffers/24403": 1798134051.5317733
+   "AmazonEgyptOffers/24403": 1798134051.5317733,
+   "Mego_Reviews/34959": 1798134326.6039913,
+   "AmazonEgyptOffers/24404": 1798134326.6039913,
+   "AmazonEgyptOffers/24405": 1798134326.6039913,
+   "AmazonEgyptOffers/24406": 1798134326.6039913
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17888,57 +17901,55 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4767,
-    "lead_new.Mego_Reviews": 47,
-    "lead_read.Deals3alMashy": 4800,
+    "lead_read.Mego_Reviews": 4786,
+    "lead_new.Mego_Reviews": 48,
+    "lead_read.Deals3alMashy": 4820,
     "lead_new.Deals3alMashy": 100,
-    "lead_read.EgyDiscounts": 4627,
+    "lead_read.EgyDiscounts": 4646,
     "lead_new.EgyDiscounts": 45,
-    "lead_read.AmazonEgyptOffers": 4800,
-    "lead_new.AmazonEgyptOffers": 88,
+    "lead_read.AmazonEgyptOffers": 4820,
+    "lead_new.AmazonEgyptOffers": 94,
     "direct_split": 113,
     "direct_skip_review": 17,
     "direct_image_source_split": 26,
     "lead_published.EgyDiscounts": 15,
-    "direct_single": 115,
-    "fb_skipped_cap": 113,
-    "direct_image_source": 92,
+    "direct_single": 116,
+    "fb_skipped_cap": 115,
+    "direct_image_source": 94,
     "lead_published.Deals3alMashy": 61,
-    "skip_on_channel": 63,
+    "skip_on_channel": 65,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
     "direct_skip_no_title": 1,
-    "lead_published.AmazonEgyptOffers": 16,
+    "lead_published.AmazonEgyptOffers": 18,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 27,
     "direct_skip_no_product": 5,
     "direct_skip_duplicate_caption": 11,
-    "direct_deferred_run_cap": 95,
+    "direct_deferred_run_cap": 98,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 1,
-    "direct_grouped": 4
+    "direct_grouped": 5
    }
   },
   "last_run": {
-   "at": "2026-12-24T19:41:21+02:00",
+   "at": "2026-12-24T19:45:55+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "skip_on_channel": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 2,
-    "skip_on_channel": 1,
-    "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 7,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 6
+    "lead_new.AmazonEgyptOffers": 6,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 2,
+    "direct_single": 1,
+    "direct_deferred_run_cap": 3
    }
   },
   "block_log": [
@@ -22946,6 +22957,22 @@
    "AmazonEgyptOffers/24403": {
     "h": "382b02079b892109",
     "t": 1798134051.5317733
+   },
+   "Mego_Reviews/34959": {
+    "h": "eea43027bde4c045",
+    "t": 1798134326.6039913
+   },
+   "AmazonEgyptOffers/24404": {
+    "h": "d7e9f1ad29d3a3e2",
+    "t": 1798134326.6039913
+   },
+   "AmazonEgyptOffers/24405": {
+    "h": "a709aea44f5fd589",
+    "t": 1798134326.6039913
+   },
+   "AmazonEgyptOffers/24406": {
+    "h": "89f8d8e42838ab4c",
+    "t": 1798134326.6039913
    }
   },
   "done": {
@@ -27118,6 +27145,42 @@
       "price": 800.0
      }
     }
+   },
+   "Mego_Reviews/34959": {
+    "t": 1798134326.6039913,
+    "deals": {
+     "B0D5MKNN6M": {
+      "seg": "41b4ce705e8a9792",
+      "price": 21160.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24404": {
+    "t": 1798134326.6039913,
+    "deals": {
+     "B0058ORRPO": {
+      "seg": "2422d1faa0ebe21b",
+      "price": 34.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24405": {
+    "t": 1798134326.6039913,
+    "deals": {
+     "grp:4a248ef9ab0f0ebb": {
+      "seg": "55dee6ce6e80b13e",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24406": {
+    "t": 1798134326.6039913,
+    "deals": {
+     "B0FRN6QLRT": {
+      "seg": "b1ab9c52c8b51ae4",
+      "price": 6655.0
+     }
+    }
    }
   },
   "repairs": {
@@ -30577,6 +30640,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CNKJTV1X?psc=1&tag=offershunte0f-21",
     "price": 800.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3833": {
+    "fp": null,
+    "hash": "45da23628b425b1e",
+    "t": 1798134326.6039913,
+    "asin": "grp:4a248ef9ab0f0ebb",
+    "img": "source",
+    "link": "https://www.amazon.eg/-/en/promotion/psp/A3FN85MPLLOCWE?tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "3834": {
+    "fp": "موزع مياه pd001 مع 3 حنفيات وثلاجه مدمجه|6655.00",
+    "hash": "43b010da987b7b3d",
+    "t": 1798134326.6039913,
+    "asin": "B0FRN6QLRT",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FRN6QLRT?psc=1&tag=offershunte0f-21",
+    "price": 6655.0,
     "list_price": null,
     "disc": 0
    }
@@ -35821,6 +35906,26 @@
    "price": 800.0,
    "t": 1798134051.5317733,
    "asin": "B0CNKJTV1X"
+  },
+  "B0FRN6QLRT": {
+   "tokens": [
+    "موزع",
+    "مياه",
+    "pd001",
+    "مع",
+    "حنفيات",
+    "وثلاجه",
+    "مدمجه",
+    "من",
+    "بينجوين",
+    "لون",
+    "فضي",
+    "silver",
+    "chrome"
+   ],
+   "price": 6655.0,
+   "t": 1798134326.6039913,
+   "asin": "B0FRN6QLRT"
   }
  },
  "price_history": {
