@@ -12379,6 +12379,14 @@
   "B0D1N7JFPS": {
    "price": 56.0,
    "t": 1798114847.9566646
+  },
+  "B07S8WJCPS": {
+   "price": 148.0,
+   "t": 1798115138.5020485
+  },
+  "B08WJMTDNX": {
+   "price": 30.0,
+   "t": 1798115149.3231316
   }
  },
  "fps": {
@@ -14984,11 +14992,12 @@
   "اورجاكيرا لوشن حمايه من الشمس 200مل|95.00": 1798114529.125619,
   "مكمل غذايي ميز بتركيبه الاحماض الامينيه بنكهه البطيخ،|829.90": 1798114529.125619,
   "حلوي ايكلير ناعمه من ورثرز اورجينال، 100 غرام|95.00": 1798114826.7794023,
-  "مناديل تنظيف المطبخ من سيلينسيو|56.00": 1798114826.7794023
+  "مناديل تنظيف المطبخ من سيلينسيو|56.00": 1798114826.7794023,
+  "استونيش منظف ارضيات بزهره اللافندر 1 لتر ،|148.00": 1798115130.5957572,
+  "ديفاتول مطهر عالي التركيز 125 مل|30.00": 1798115130.5957572
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14377": 1797855931.9638684,
    "EgyDiscounts/14378": 1797856826.7069106,
    "AmazonEgyptOffers/24208": 1797856826.7069106,
    "Mego_Reviews/34740": 1797857128.8450916,
@@ -17640,23 +17649,23 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3500,
+    "lead_read.Mego_Reviews": 3520,
     "lead_new.Mego_Reviews": 34,
-    "lead_read.Deals3alMashy": 3500,
-    "lead_new.Deals3alMashy": 38,
-    "lead_read.EgyDiscounts": 3330,
+    "lead_read.Deals3alMashy": 3520,
+    "lead_new.Deals3alMashy": 46,
+    "lead_read.EgyDiscounts": 3350,
     "lead_new.EgyDiscounts": 29,
-    "lead_read.AmazonEgyptOffers": 3500,
-    "lead_new.AmazonEgyptOffers": 17,
-    "direct_split": 53,
+    "lead_read.AmazonEgyptOffers": 3520,
+    "lead_new.AmazonEgyptOffers": 21,
+    "direct_split": 57,
     "direct_skip_review": 11,
-    "direct_image_source_split": 9,
+    "direct_image_source_split": 11,
     "lead_published.EgyDiscounts": 8,
-    "direct_single": 54,
-    "fb_skipped_cap": 52,
+    "direct_single": 56,
+    "fb_skipped_cap": 54,
     "direct_image_source": 45,
-    "lead_published.Deals3alMashy": 23,
-    "skip_on_channel": 19,
+    "lead_published.Deals3alMashy": 25,
+    "skip_on_channel": 20,
     "direct_edited_reprocess": 7,
     "direct_skip_duplicate_product": 7,
     "direct_skip_no_title": 1,
@@ -17665,27 +17674,26 @@
     "lead_published.Mego_Reviews": 20,
     "direct_skip_no_product": 3,
     "direct_skip_duplicate_caption": 4,
-    "direct_deferred_run_cap": 21,
+    "direct_deferred_run_cap": 33,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 1,
     "direct_grouped": 1
    }
   },
   "last_run": {
-   "at": "2026-12-24T14:21:06+02:00",
+   "at": "2026-12-24T14:26:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
+    "lead_new.Mego_Reviews": 0,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 8,
+    "direct_split": 4,
+    "skip_on_channel": 1,
+    "direct_image_source_split": 2,
+    "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_split": 4,
-    "direct_image_source_split": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_deferred_run_cap": 5,
+    "direct_deferred_run_cap": 12,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -25676,11 +25684,19 @@
     }
    },
    "Deals3alMashy/19646": {
-    "t": 1798114826.7794023,
+    "t": 1798115130.5957572,
     "deals": {
      "B0D1N7JFPS": {
-      "seg": "59acaa034ab7cbfc",
+      "seg": "2ec9e0afc2cc3500",
       "price": 56.0
+     },
+     "B07S8WJCPS": {
+      "seg": "d07eeb6994de117a",
+      "price": 148.0
+     },
+     "B08WJMTDNX": {
+      "seg": "54edd7dd319d1876",
+      "price": 30.0
      }
     }
    }
@@ -28440,6 +28456,28 @@
     "price": 56.0,
     "list_price": 83.0,
     "disc": 32
+   },
+   "3769": {
+    "fp": "استونيش منظف ارضيات بزهره اللافندر 1 لتر ،|148.00",
+    "hash": "db1b6dc976ca741d",
+    "t": 1798115130.5957572,
+    "asin": "B07S8WJCPS",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B07S8WJCPS?tag=offershunte0f-21",
+    "price": 148.0,
+    "list_price": 217.0,
+    "disc": 31
+   },
+   "3770": {
+    "fp": "ديفاتول مطهر عالي التركيز 125 مل|30.00",
+    "hash": "a59e747c5007962f",
+    "t": 1798115130.5957572,
+    "asin": "B08WJMTDNX",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B08WJMTDNX?tag=offershunte0f-21",
+    "price": 30.0,
+    "list_price": 45.0,
+    "disc": 33
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -32550,6 +32588,37 @@
    "price": 56.0,
    "t": 1798114826.7794023,
    "asin": "B0D1N7JFPS"
+  },
+  "B07S8WJCPS": {
+   "tokens": [
+    "استونيش",
+    "منظف",
+    "ارضيات",
+    "بزهره",
+    "اللافندر",
+    "لتر",
+    "منظف",
+    "ومطهر",
+    "للارضيات",
+    "برايحه",
+    "منعشه"
+   ],
+   "price": 148.0,
+   "t": 1798115130.5957572,
+   "asin": "B07S8WJCPS"
+  },
+  "B08WJMTDNX": {
+   "tokens": [
+    "ديفاتول",
+    "مطهر",
+    "عالي",
+    "التركيز",
+    "125",
+    "مل"
+   ],
+   "price": 30.0,
+   "t": 1798115130.5957572,
+   "asin": "B08WJMTDNX"
   }
  },
  "price_history": {
