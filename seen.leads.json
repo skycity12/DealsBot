@@ -12467,6 +12467,10 @@
   "B0DT1VGD3W": {
    "price": 11.0,
    "t": 1798125347.8036792
+  },
+  "B0H29YX7ZG": {
+   "price": 18580.0,
+   "t": 1798125633.2510104
   }
  },
  "fps": {
@@ -15104,7 +15108,8 @@
   "القصيم شطه 130 جرام|43.86": 1798124130.7752247,
   "عود اسنان 2 في 1 عدد 30 قطعه|16.00": 1798124435.215701,
   "بلوزه مارسيليا مطبوعه من نسيج الجيرسيه للرجال من|179.00": 1798125032.0632477,
-  "30 عود تنظيف الاسنان بالخيط|11.00": 1798125341.182557
+  "30 عود تنظيف الاسنان بالخيط|11.00": 1798125341.182557,
+  "موبايل ذكي هواوي نوفا 15 ماكس يدعم شبكه|18580.00": 1798125627.262476
  },
  "leads": {
   "posts": {
@@ -15779,7 +15784,8 @@
    "EgyDiscounts/14469": 1798124435.215701,
    "Deals3alMashy/19661": 1798124739.4584265,
    "Deals3alMashy/19662": 1798125032.0632477,
-   "Mego_Reviews/34953": 1798125341.182557
+   "Mego_Reviews/34953": 1798125341.182557,
+   "Deals3alMashy/19663": 1798125627.262476
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17766,22 +17772,22 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4197,
+    "lead_read.Mego_Reviews": 4216,
     "lead_new.Mego_Reviews": 42,
-    "lead_read.Deals3alMashy": 4200,
-    "lead_new.Deals3alMashy": 76,
-    "lead_read.EgyDiscounts": 4030,
+    "lead_read.Deals3alMashy": 4220,
+    "lead_new.Deals3alMashy": 77,
+    "lead_read.EgyDiscounts": 4050,
     "lead_new.EgyDiscounts": 39,
-    "lead_read.AmazonEgyptOffers": 4200,
+    "lead_read.AmazonEgyptOffers": 4220,
     "lead_new.AmazonEgyptOffers": 64,
     "direct_split": 86,
     "direct_skip_review": 15,
     "direct_image_source_split": 15,
     "lead_published.EgyDiscounts": 11,
-    "direct_single": 86,
-    "fb_skipped_cap": 83,
-    "direct_image_source": 71,
-    "lead_published.Deals3alMashy": 39,
+    "direct_single": 87,
+    "fb_skipped_cap": 84,
+    "direct_image_source": 72,
+    "lead_published.Deals3alMashy": 40,
     "skip_on_channel": 51,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
@@ -17798,16 +17804,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T17:15:56+02:00",
+   "at": "2026-12-24T17:20:42+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 1,
+    "lead_new.Mego_Reviews": 0,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 1,
     "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
+    "lead_published.Deals3alMashy": 1,
     "direct_single": 1,
     "fb_skipped_cap": 1,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -22683,6 +22689,10 @@
    "Mego_Reviews/34953": {
     "h": "1981113dcad5e725",
     "t": 1798125341.182557
+   },
+   "Deals3alMashy/19663": {
+    "h": "ba390645dca02290",
+    "t": 1798125627.262476
    }
   },
   "done": {
@@ -26505,6 +26515,15 @@
       "price": 11.0
      }
     }
+   },
+   "Deals3alMashy/19663": {
+    "t": 1798125627.262476,
+    "deals": {
+     "B0H29YX7ZG": {
+      "seg": "0c840df71f8a4088",
+      "price": 18580.0
+     }
+    }
    }
   },
   "repairs": {
@@ -29614,6 +29633,17 @@
     "price": 11.0,
     "list_price": null,
     "disc": 0
+   },
+   "3801": {
+    "fp": "موبايل ذكي هواوي نوفا 15 ماكس يدعم شبكه|18580.00",
+    "hash": "5712241c84dad700",
+    "t": 1798125627.262476,
+    "asin": "B0H29YX7ZG",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H29YX7ZG?th=1&tag=offershunte0f-21",
+    "price": 18580.0,
+    "list_price": 21999.0,
+    "disc": 15
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -34287,6 +34317,39 @@
    "price": 11.0,
    "t": 1798125341.182557,
    "asin": "B0DT1VGD3W"
+  },
+  "B0H29YX7ZG": {
+   "tokens": [
+    "موبايل",
+    "ذكي",
+    "هواوي",
+    "نوفا",
+    "15",
+    "ماكس",
+    "يدعم",
+    "شبكه",
+    "الجيل",
+    "الرابع",
+    "4g",
+    "ذاكره",
+    "رام",
+    "جيجابايت",
+    "مساحه",
+    "تخزين",
+    "256",
+    "جيجابايت",
+    "ثنايي",
+    "شرايح",
+    "الاتصال",
+    "نسخه",
+    "الشرق",
+    "الاوسط",
+    "اسود",
+    "ذهبي"
+   ],
+   "price": 18580.0,
+   "t": 1798125627.262476,
+   "asin": "B0H29YX7ZG"
   }
  },
  "price_history": {
