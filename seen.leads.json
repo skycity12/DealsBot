@@ -12615,6 +12615,14 @@
   "B0HFQB47J1": {
    "price": 478.0,
    "t": 1798137033.6914701
+  },
+  "B0FT3CP9TG": {
+   "price": 349.0,
+   "t": 1798137359.0512967
+  },
+  "B0DT4VX2Q4": {
+   "price": 324.0,
+   "t": 1798137373.5457923
   }
  },
  "fps": {
@@ -15293,11 +15301,12 @@
   "قهوه تركيه ساده داكنه من العبد، 100 جرام|69.00": 1798135527.6171703,
   "بن تركي وسط ساده من نوريكا 100 جرام|114.35": 1798136428.3125272,
   "قلايه هواييه رقميه 3000 سلسله xl بنافذه عرض|6199.00": 1798136729.1043832,
-  "lc waikiki تيشيرت رياضي رجالي بياقه بولو|478.00": 1798137028.5933619
+  "lc waikiki تيشيرت رياضي رجالي بياقه بولو|478.00": 1798137028.5933619,
+  "جيبه جينز بقصه عاديه للنساء، من ال سي|349.00": 1798137350.0408418,
+  "قميص عصري بتصميم رقبه نصف ايطاليه للرجال من|324.00": 1798137350.0408418
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34766": 1797878151.1069753,
    "Deals3alMashy/19443": 1797879028.2988293,
    "Mego_Reviews/34767": 1797879339.7974222,
    "Mego_Reviews/34768": 1797879645.5099413,
@@ -15981,7 +15990,10 @@
    "AmazonEgyptOffers/24419": 1798136428.3125272,
    "Deals3alMashy/19681": 1798136729.1043832,
    "Deals3alMashy/19682": 1798136729.1043832,
-   "Deals3alMashy/19683": 1798137028.5933619
+   "Deals3alMashy/19683": 1798137028.5933619,
+   "Deals3alMashy/19684": 1798137350.0408418,
+   "Deals3alMashy/19685": 1798137350.0408418,
+   "AmazonEgyptOffers/24420": 1798137350.0408418
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17968,52 +17980,55 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4957,
+    "lead_read.Mego_Reviews": 4976,
     "lead_new.Mego_Reviews": 49,
-    "lead_read.Deals3alMashy": 5000,
-    "lead_new.Deals3alMashy": 103,
-    "lead_read.EgyDiscounts": 4817,
+    "lead_read.Deals3alMashy": 5020,
+    "lead_new.Deals3alMashy": 105,
+    "lead_read.EgyDiscounts": 4836,
     "lead_new.EgyDiscounts": 46,
-    "lead_read.AmazonEgyptOffers": 5040,
-    "lead_new.AmazonEgyptOffers": 109,
+    "lead_read.AmazonEgyptOffers": 5080,
+    "lead_new.AmazonEgyptOffers": 111,
     "direct_split": 113,
     "direct_skip_review": 17,
     "direct_image_source_split": 26,
     "lead_published.EgyDiscounts": 15,
-    "direct_single": 127,
-    "fb_skipped_cap": 126,
-    "direct_image_source": 105,
-    "lead_published.Deals3alMashy": 63,
-    "skip_on_channel": 72,
+    "direct_single": 129,
+    "fb_skipped_cap": 128,
+    "direct_image_source": 107,
+    "lead_published.Deals3alMashy": 64,
+    "skip_on_channel": 73,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
     "direct_skip_no_title": 1,
-    "lead_published.AmazonEgyptOffers": 27,
+    "lead_published.AmazonEgyptOffers": 28,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 27,
     "direct_skip_no_product": 5,
     "direct_skip_duplicate_caption": 11,
-    "direct_deferred_run_cap": 100,
+    "direct_deferred_run_cap": 101,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 1,
     "direct_grouped": 5
    }
   },
   "last_run": {
-   "at": "2026-12-24T20:30:41+02:00",
+   "at": "2026-12-24T20:36:22+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
     "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_read.AmazonEgyptOffers": 40,
+    "lead_new.AmazonEgyptOffers": 2,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -23109,6 +23124,18 @@
    "Deals3alMashy/19683": {
     "h": "3bddcce7a5eeab07",
     "t": 1798137028.5933619
+   },
+   "Deals3alMashy/19684": {
+    "h": "9dda977983d4158a",
+    "t": 1798137350.0408418
+   },
+   "Deals3alMashy/19685": {
+    "h": "81b10e301e685219",
+    "t": 1798137350.0408418
+   },
+   "AmazonEgyptOffers/24420": {
+    "h": "43ca2acf25a19d2c",
+    "t": 1798137350.0408418
    }
   },
   "done": {
@@ -27479,6 +27506,33 @@
       "price": 478.0
      }
     }
+   },
+   "Deals3alMashy/19684": {
+    "t": 1798137350.0408418,
+    "deals": {
+     "B0FT3CP9TG": {
+      "seg": "a1c536250b83bf89",
+      "price": 349.0
+     }
+    }
+   },
+   "Deals3alMashy/19685": {
+    "t": 1798137350.0408418,
+    "deals": {
+     "B078GWTVV5": {
+      "seg": "f08c8f08c4a4b764",
+      "price": 99.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24420": {
+    "t": 1798137350.0408418,
+    "deals": {
+     "B0DT4VX2Q4": {
+      "seg": "97d510124cac0898",
+      "price": 324.0
+     }
+    }
    }
   },
   "repairs": {
@@ -31083,6 +31137,28 @@
     "price": 478.0,
     "list_price": 659.0,
     "disc": 27
+   },
+   "3846": {
+    "fp": "جيبه جينز بقصه عاديه للنساء، من ال سي|349.00",
+    "hash": "9a07827a71c93f23",
+    "t": 1798137350.0408418,
+    "asin": "B0FT3CP9TG",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FT3CP9TG?tag=offershunte0f-21",
+    "price": 349.0,
+    "list_price": 439.0,
+    "disc": 20
+   },
+   "3847": {
+    "fp": "قميص عصري بتصميم رقبه نصف ايطاليه للرجال من|324.00",
+    "hash": "af2cbb61947d544a",
+    "t": 1798137350.0408418,
+    "asin": "B0DT4VX2Q4",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DT4VX2Q4?th=1&psc=1&tag=offershunte0f-21",
+    "price": 324.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -36536,6 +36612,38 @@
    "price": 478.0,
    "t": 1798137028.5933619,
    "asin": "B0HFQB47J1"
+  },
+  "B0FT3CP9TG": {
+   "tokens": [
+    "جيبه",
+    "جينز",
+    "بقصه",
+    "عاديه",
+    "للنساء",
+    "من",
+    "ال",
+    "سي",
+    "واكيكي"
+   ],
+   "price": 349.0,
+   "t": 1798137350.0408418,
+   "asin": "B0FT3CP9TG"
+  },
+  "B0DT4VX2Q4": {
+   "tokens": [
+    "قميص",
+    "عصري",
+    "بتصميم",
+    "رقبه",
+    "نصف",
+    "ايطاليه",
+    "للرجال",
+    "من",
+    "كوتون"
+   ],
+   "price": 324.0,
+   "t": 1798137350.0408418,
+   "asin": "B0DT4VX2Q4"
   }
  },
  "price_history": {
