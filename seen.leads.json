@@ -5845,8 +5845,8 @@
    "t": 1796597197.6509523
   },
   "B0B74JWMQ6": {
-   "price": 57.0,
-   "t": 1796597781.774693
+   "price": 42.0,
+   "t": 1798138536.0691743
   },
   "B08Y8Y995G": {
    "price": 176.3,
@@ -15309,11 +15309,11 @@
   "جيبه جينز بقصه عاديه للنساء، من ال سي|349.00": 1798137350.0408418,
   "قميص عصري بتصميم رقبه نصف ايطاليه للرجال من|324.00": 1798137350.0408418,
   "سمارت واتش infinix xwatch h4 موديل xw4l|839.00": 1798137632.078566,
-  "طحينه البوادي 125 جم مع عسل اسود 350|124.00": 1798137632.078566
+  "طحينه البوادي 125 جم مع عسل اسود 350|124.00": 1798137632.078566,
+  "كيس قناع الشعر بالصبار من ايفا 250 مل|42.00": 1798138531.5560489
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34767": 1797879339.7974222,
    "Mego_Reviews/34768": 1797879645.5099413,
    "Mego_Reviews/34769": 1797880230.9877253,
    "Mego_Reviews/34770": 1797881730.8973658,
@@ -16002,7 +16002,8 @@
    "EgyDiscounts/14477": 1798137632.078566,
    "AmazonEgyptOffers/24421": 1798137632.078566,
    "Mego_Reviews/34961": 1798137943.6931334,
-   "AmazonEgyptOffers/24422": 1798137943.6931334
+   "AmazonEgyptOffers/24422": 1798137943.6931334,
+   "Mego_Reviews/34962": 1798138531.5560489
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17989,21 +17990,21 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 5033,
-    "lead_new.Mego_Reviews": 50,
-    "lead_read.Deals3alMashy": 5080,
+    "lead_read.Mego_Reviews": 5052,
+    "lead_new.Mego_Reviews": 51,
+    "lead_read.Deals3alMashy": 5100,
     "lead_new.Deals3alMashy": 105,
-    "lead_read.EgyDiscounts": 4893,
+    "lead_read.EgyDiscounts": 4912,
     "lead_new.EgyDiscounts": 47,
-    "lead_read.AmazonEgyptOffers": 5200,
+    "lead_read.AmazonEgyptOffers": 5220,
     "lead_new.AmazonEgyptOffers": 114,
     "direct_split": 115,
     "direct_skip_review": 18,
     "direct_image_source_split": 26,
     "lead_published.EgyDiscounts": 16,
-    "direct_single": 131,
-    "fb_skipped_cap": 130,
-    "direct_image_source": 108,
+    "direct_single": 132,
+    "fb_skipped_cap": 131,
+    "direct_image_source": 109,
     "lead_published.Deals3alMashy": 64,
     "skip_on_channel": 74,
     "direct_edited_reprocess": 10,
@@ -18011,7 +18012,7 @@
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 29,
     "direct_skip_quiet": 17,
-    "lead_published.Mego_Reviews": 27,
+    "lead_published.Mego_Reviews": 28,
     "direct_skip_no_product": 5,
     "direct_skip_duplicate_caption": 11,
     "direct_deferred_run_cap": 102,
@@ -18021,15 +18022,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T20:50:33+02:00",
+   "at": "2026-12-24T20:55:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 40,
+    "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
   },
@@ -23154,6 +23159,10 @@
    "AmazonEgyptOffers/24422": {
     "h": "922f3f389ba9f2d0",
     "t": 1798137943.6931334
+   },
+   "Mego_Reviews/34962": {
+    "h": "cf940b05fe946483",
+    "t": 1798138531.5560489
    }
   },
   "done": {
@@ -27591,6 +27600,15 @@
       "price": 129.0
      }
     }
+   },
+   "Mego_Reviews/34962": {
+    "t": 1798138531.5560489,
+    "deals": {
+     "B0B74JWMQ6": {
+      "seg": "465ce1d0afa77e14",
+      "price": 42.0
+     }
+    }
    }
   },
   "repairs": {
@@ -31237,6 +31255,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FLBDHCYG?th=1&tag=offershunte0f-21",
     "price": 124.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3850": {
+    "fp": "كيس قناع الشعر بالصبار من ايفا 250 مل|42.00",
+    "hash": "698856d0db0353ef",
+    "t": 1798138531.5560489,
+    "asin": "B0B74JWMQ6",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0B74JWMQ6?tag=offershunte0f-21",
+    "price": 42.0,
     "list_price": null,
     "disc": 0
    }
@@ -36759,6 +36788,21 @@
    "price": 124.0,
    "t": 1798137632.078566,
    "asin": "B0FLBDHCYG"
+  },
+  "B0B74JWMQ6": {
+   "tokens": [
+    "كيس",
+    "قناع",
+    "الشعر",
+    "بالصبار",
+    "من",
+    "ايفا",
+    "250",
+    "مل"
+   ],
+   "price": 42.0,
+   "t": 1798138531.5560489,
+   "asin": "B0B74JWMQ6"
   }
  },
  "price_history": {
