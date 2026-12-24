@@ -12503,6 +12503,14 @@
   "B0DNRV49CK": {
    "price": 2038.0,
    "t": 1798129842.5153325
+  },
+  "B0F4R77NDJ": {
+   "price": 197.0,
+   "t": 1798130739.6342669
+  },
+  "B0GWXJD44S": {
+   "price": 262.0,
+   "t": 1798130750.0604157
   }
  },
  "fps": {
@@ -15149,13 +15157,12 @@
   "قهوه فرنسيه من ابو عوف، 200 جرام|176.00": 1798128047.5716279,
   "مناديل الوجه من فاميليا عبوه متعدده من البولي|89.00": 1798128330.1667228,
   "بيركس حله مدوره 3 20 لتر مع الغطاء|918.33": 1798129246.8491833,
-  "ساعه دانيال كلاين الاصليه موديل dk 1 13656|2038.00": 1798129832.431844
+  "ساعه دانيال كلاين الاصليه موديل dk 1 13656|2038.00": 1798129832.431844,
+  "شامبو وبلسم من ناتافيس مضاد للتجعد 300 مليلتر|197.00": 1798130731.6166747,
+  "مجموعه من واقيات من الشمس بتركيبه جل خفيفه|262.00": 1798130731.6166747
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34760": 1797871527.1717381,
-   "Deals3alMashy/19434": 1797871527.1717381,
-   "Deals3alMashy/19435": 1797871527.1717381,
    "Mego_Reviews/34761": 1797871827.8114498,
    "Deals3alMashy/19436": 1797871827.8114498,
    "Deals3alMashy/19437": 1797871827.8114498,
@@ -15808,7 +15815,8 @@
    "AmazonEgyptOffers/24398": 1798128330.1667228,
    "AmazonEgyptOffers/24399": 1798129246.8491833,
    "Mego_Reviews/34956": 1798129532.1843588,
-   "EgyDiscounts/14471": 1798129832.431844
+   "EgyDiscounts/14471": 1798129832.431844,
+   "Mego_Reviews/34957": 1798130731.6166747
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17795,23 +17803,23 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4539,
-    "lead_new.Mego_Reviews": 45,
-    "lead_read.Deals3alMashy": 4560,
-    "lead_new.Deals3alMashy": 82,
-    "lead_read.EgyDiscounts": 4390,
+    "lead_read.Mego_Reviews": 4558,
+    "lead_new.Mego_Reviews": 46,
+    "lead_read.Deals3alMashy": 4580,
+    "lead_new.Deals3alMashy": 84,
+    "lead_read.EgyDiscounts": 4410,
     "lead_new.EgyDiscounts": 41,
-    "lead_read.AmazonEgyptOffers": 4560,
+    "lead_read.AmazonEgyptOffers": 4580,
     "lead_new.AmazonEgyptOffers": 69,
-    "direct_split": 93,
+    "direct_split": 96,
     "direct_skip_review": 16,
-    "direct_image_source_split": 17,
+    "direct_image_source_split": 19,
     "lead_published.EgyDiscounts": 12,
-    "direct_single": 95,
-    "fb_skipped_cap": 93,
+    "direct_single": 97,
+    "fb_skipped_cap": 95,
     "direct_image_source": 80,
-    "lead_published.Deals3alMashy": 45,
-    "skip_on_channel": 55,
+    "lead_published.Deals3alMashy": 47,
+    "skip_on_channel": 56,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
     "direct_skip_no_title": 1,
@@ -17820,19 +17828,26 @@
     "lead_published.Mego_Reviews": 26,
     "direct_skip_no_product": 5,
     "direct_skip_duplicate_caption": 10,
-    "direct_deferred_run_cap": 72,
+    "direct_deferred_run_cap": 74,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 1,
     "direct_grouped": 3
    }
   },
   "last_run": {
-   "at": "2026-12-24T18:40:36+02:00",
+   "at": "2026-12-24T18:45:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "skip_on_channel": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "direct_split": 3,
+    "direct_image_source_split": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 2,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -22764,6 +22779,10 @@
    "EgyDiscounts/14471": {
     "h": "0bfe5bbdbcd5431f",
     "t": 1798129832.431844
+   },
+   "Mego_Reviews/34957": {
+    "h": "48ef038ebd0c30d4",
+    "t": 1798130731.6166747
    }
   },
   "done": {
@@ -26732,6 +26751,28 @@
       "price": 2038.0
      }
     }
+   },
+   "Mego_Reviews/34957": {
+    "t": 1798130731.6166747,
+    "deals": {
+     "B0DYZ3GNCL": {
+      "seg": "04316624e01f33df",
+      "price": 19.0
+     }
+    }
+   },
+   "Deals3alMashy/19669": {
+    "t": 1798130731.6166747,
+    "deals": {
+     "B0F4R77NDJ": {
+      "seg": "c33609578c06b227",
+      "price": 197.0
+     },
+     "B0GWXJD44S": {
+      "seg": "5bca299eab5c919c",
+      "price": 262.0
+     }
+    }
    }
   },
   "repairs": {
@@ -29962,6 +30003,28 @@
     "price": 2038.0,
     "list_price": 4600.0,
     "disc": 55
+   },
+   "3812": {
+    "fp": "شامبو وبلسم من ناتافيس مضاد للتجعد 300 مليلتر|197.00",
+    "hash": "63e6b5f577294e5b",
+    "t": 1798130731.6166747,
+    "asin": "B0F4R77NDJ",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0F4R77NDJ?tag=offershunte0f-21",
+    "price": 197.0,
+    "list_price": 395.0,
+    "disc": 50
+   },
+   "3813": {
+    "fp": "مجموعه من واقيات من الشمس بتركيبه جل خفيفه|262.00",
+    "hash": "e25a2299cdfecd2f",
+    "t": 1798130731.6166747,
+    "asin": "B0GWXJD44S",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0GWXJD44S?tag=offershunte0f-21",
+    "price": 262.0,
+    "list_price": 350.0,
+    "disc": 25
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -34805,6 +34868,39 @@
    "price": 2038.0,
    "t": 1798129832.431844,
    "asin": "B0DNRV49CK"
+  },
+  "B0F4R77NDJ": {
+   "tokens": [
+    "شامبو",
+    "وبلسم",
+    "من",
+    "ناتافيس",
+    "مضاد",
+    "للتجعد",
+    "300",
+    "مليلتر"
+   ],
+   "price": 197.0,
+   "t": 1798130731.6166747,
+   "asin": "B0F4R77NDJ"
+  },
+  "B0GWXJD44S": {
+   "tokens": [
+    "مجموعه",
+    "من",
+    "واقيات",
+    "من",
+    "الشمس",
+    "بتركيبه",
+    "جل",
+    "خفيفه",
+    "ملونه",
+    "من",
+    "بوباي"
+   ],
+   "price": 262.0,
+   "t": 1798130731.6166747,
+   "asin": "B0GWXJD44S"
   }
  },
  "price_history": {
