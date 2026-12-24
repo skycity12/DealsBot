@@ -12475,6 +12475,10 @@
   "B07YFFJ5G5": {
    "price": 69.0,
    "t": 1798126258.1436052
+  },
+  "B091Q7MRVL": {
+   "price": 78.0,
+   "t": 1798127147.0314791
   }
  },
  "fps": {
@@ -15115,7 +15119,8 @@
   "30 عود تنظيف الاسنان بالخيط|11.00": 1798125341.182557,
   "موبايل ذكي هواوي نوفا 15 ماكس يدعم شبكه|18580.00": 1798125627.262476,
   "طقم مفكات من ايه بي تي، 37 قطعه|423.00": 1798125932.4114017,
-  "مشابك كابلات ذاتيه اللصق مع لصق قوي، حامل|69.00": 1798126251.6107836
+  "مشابك كابلات ذاتيه اللصق مع لصق قوي، حامل|69.00": 1798126251.6107836,
+  "مناديل سحب ultra soft عدد 3 عبوات 550|78.00": 1798127140.3221445
  },
  "leads": {
   "posts": {
@@ -15787,7 +15792,9 @@
    "Mego_Reviews/34953": 1798125341.182557,
    "Deals3alMashy/19663": 1798125627.262476,
    "Deals3alMashy/19664": 1798125932.4114017,
-   "Deals3alMashy/19665": 1798126251.6107836
+   "Deals3alMashy/19665": 1798126251.6107836,
+   "Mego_Reviews/34954": 1798127140.3221445,
+   "EgyDiscounts/14470": 1798127140.3221445
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17774,29 +17781,29 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4311,
-    "lead_new.Mego_Reviews": 42,
-    "lead_read.Deals3alMashy": 4320,
+    "lead_read.Mego_Reviews": 4330,
+    "lead_new.Mego_Reviews": 43,
+    "lead_read.Deals3alMashy": 4340,
     "lead_new.Deals3alMashy": 79,
-    "lead_read.EgyDiscounts": 4150,
-    "lead_new.EgyDiscounts": 39,
-    "lead_read.AmazonEgyptOffers": 4320,
+    "lead_read.EgyDiscounts": 4170,
+    "lead_new.EgyDiscounts": 40,
+    "lead_read.AmazonEgyptOffers": 4340,
     "lead_new.AmazonEgyptOffers": 64,
-    "direct_split": 86,
-    "direct_skip_review": 15,
-    "direct_image_source_split": 15,
+    "direct_split": 89,
+    "direct_skip_review": 16,
+    "direct_image_source_split": 16,
     "lead_published.EgyDiscounts": 11,
-    "direct_single": 89,
-    "fb_skipped_cap": 85,
+    "direct_single": 90,
+    "fb_skipped_cap": 86,
     "direct_image_source": 74,
     "lead_published.Deals3alMashy": 42,
-    "skip_on_channel": 51,
+    "skip_on_channel": 53,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 13,
     "direct_skip_quiet": 17,
-    "lead_published.Mego_Reviews": 24,
+    "lead_published.Mego_Reviews": 25,
     "direct_skip_no_product": 5,
     "direct_skip_duplicate_caption": 7,
     "direct_deferred_run_cap": 70,
@@ -17806,14 +17813,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T17:40:32+02:00",
+   "at": "2026-12-24T17:45:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_split": 3,
+    "skip_on_channel": 2,
+    "direct_skip_review": 1,
+    "direct_image_source_split": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -22699,6 +22713,14 @@
    "Deals3alMashy/19665": {
     "h": "91f514f062ce8576",
     "t": 1798126251.6107836
+   },
+   "Mego_Reviews/34954": {
+    "h": "99bd0fd0806c1bdd",
+    "t": 1798127140.3221445
+   },
+   "EgyDiscounts/14470": {
+    "h": "b7b13fe1fce056b8",
+    "t": 1798127140.3221445
    }
   },
   "done": {
@@ -26548,6 +26570,32 @@
       "price": 69.0
      }
     }
+   },
+   "Mego_Reviews/34954": {
+    "t": 1798127140.3221445,
+    "deals": {
+     "B09R4T2K6J": {
+      "seg": "c37ed6e491f8ccaa",
+      "price": null
+     },
+     "B0DC6KN4MP": {
+      "seg": "201ad3f3b4b3a2c3",
+      "price": 3.0
+     },
+     "B091Q7MRVL": {
+      "seg": "c9cdb87189994457",
+      "price": 78.0
+     }
+    }
+   },
+   "EgyDiscounts/14470": {
+    "t": 1798127140.3221445,
+    "deals": {
+     "B0GZCWKQMZ": {
+      "seg": "c0fc7aa306b74499",
+      "price": 204.0
+     }
+    }
    }
   },
   "repairs": {
@@ -29690,6 +29738,17 @@
     "price": 69.0,
     "list_price": 121.0,
     "disc": 42
+   },
+   "3804": {
+    "fp": "مناديل سحب ultra soft عدد 3 عبوات 550|78.00",
+    "hash": "b806850b547d5376",
+    "t": 1798127140.3221445,
+    "asin": "B091Q7MRVL",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B091Q7MRVL?tag=offershunte0f-21",
+    "price": 78.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -34439,6 +34498,23 @@
    "price": 69.0,
    "t": 1798126251.6107836,
    "asin": "B07YFFJ5G5"
+  },
+  "B091Q7MRVL": {
+   "tokens": [
+    "مناديل",
+    "سحب",
+    "ultra",
+    "soft",
+    "عدد",
+    "عبوات",
+    "550",
+    "منديل",
+    "من",
+    "sanita"
+   ],
+   "price": 78.0,
+   "t": 1798127140.3221445,
+   "asin": "B091Q7MRVL"
   }
  },
  "price_history": {
