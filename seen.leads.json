@@ -12255,6 +12255,10 @@
   "B0D8VC44TJ": {
    "price": 1761.0,
    "t": 1798098657.5605588
+  },
+  "B0B82ZY3L3": {
+   "price": 5687.0,
+   "t": 1798103434.7300718
   }
  },
  "fps": {
@@ -14822,15 +14826,11 @@
   "سامسونج جالكسي a08 lte 128gb، ذاكره ram 6gb|11999.00": 1798088730.4989026,
   "برطمان ورق عنب 950 جرام من داريا|50.00": 1798094130.0486083,
   "في تخفيضات علي احذيه اديداس|1761.00": 1798098651.4812632,
-  "ميزان ليزر ساندوي 12 خط 360 درجه 30|4724.00": 1798102828.7527487
+  "ميزان ليزر ساندوي 12 خط 360 درجه 30|4724.00": 1798102828.7527487,
+  "خلاط سمارت من شاومي|5687.00": 1798103429.5109124
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34725": 1797843931.7675767,
-   "AmazonEgyptOffers/24194": 1797843931.7675767,
-   "AmazonEgyptOffers/24195": 1797843931.7675767,
-   "Mego_Reviews/34726": 1797844229.3255534,
-   "AmazonEgyptOffers/24196": 1797844229.3255534,
    "AmazonEgyptOffers/24197": 1797844531.7257817,
    "AmazonEgyptOffers/24198": 1797844531.7257817,
    "EgyDiscounts/14372": 1797847230.791109,
@@ -15488,7 +15488,8 @@
    "Mego_Reviews/34922": 1798091442.8812847,
    "Mego_Reviews/34923": 1798094130.0486083,
    "Mego_Reviews/34924": 1798098651.4812632,
-   "EgyDiscounts/14449": 1798102828.7527487
+   "EgyDiscounts/14449": 1798102828.7527487,
+   "Mego_Reviews/34925": 1798103429.5109124
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17475,21 +17476,21 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 2720,
-    "lead_new.Mego_Reviews": 11,
-    "lead_read.Deals3alMashy": 2720,
+    "lead_read.Mego_Reviews": 2740,
+    "lead_new.Mego_Reviews": 12,
+    "lead_read.Deals3alMashy": 2740,
     "lead_new.Deals3alMashy": 19,
-    "lead_read.EgyDiscounts": 2584,
+    "lead_read.EgyDiscounts": 2603,
     "lead_new.EgyDiscounts": 8,
-    "lead_read.AmazonEgyptOffers": 2720,
+    "lead_read.AmazonEgyptOffers": 2740,
     "lead_new.AmazonEgyptOffers": 4,
     "direct_split": 9,
     "direct_skip_review": 7,
     "direct_image_source_split": 1,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 16,
-    "fb_skipped_cap": 15,
-    "direct_image_source": 15,
+    "direct_single": 17,
+    "fb_skipped_cap": 16,
+    "direct_image_source": 16,
     "lead_published.Deals3alMashy": 8,
     "skip_on_channel": 5,
     "direct_edited_reprocess": 3,
@@ -17497,15 +17498,19 @@
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 1,
     "direct_skip_quiet": 17,
-    "lead_published.Mego_Reviews": 3,
+    "lead_published.Mego_Reviews": 4,
     "direct_skip_no_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-24T11:05:30+02:00",
+   "at": "2026-12-24T11:10:44+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -21975,6 +21980,10 @@
    "EgyDiscounts/14449": {
     "h": "6fdb66eb49a32dc2",
     "t": 1798102828.7527487
+   },
+   "Mego_Reviews/34925": {
+    "h": "22aea38c48cf6616",
+    "t": 1798103429.5109124
    }
   },
   "done": {
@@ -24778,6 +24787,15 @@
       "price": 4724.0
      }
     }
+   },
+   "Mego_Reviews/34925": {
+    "t": 1798103429.5109124,
+    "deals": {
+     "B0B82ZY3L3": {
+      "seg": "20966f80bcd95247",
+      "price": 5687.0
+     }
+    }
    }
   },
   "repairs": {
@@ -27104,6 +27122,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0922YNQLN?tag=offershunte0f-21",
     "price": 4724.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3730": {
+    "fp": "خلاط سمارت من شاومي|5687.00",
+    "hash": "de70f5fa1be03eb4",
+    "t": 1798103429.5109124,
+    "asin": "B0B82ZY3L3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0B82ZY3L3?tag=offershunte0f-21",
+    "price": 5687.0,
     "list_price": null,
     "disc": 0
    }
@@ -30503,6 +30532,17 @@
    "price": 4724.0,
    "t": 1798102828.7527487,
    "asin": "B0922YNQLN"
+  },
+  "B0B82ZY3L3": {
+   "tokens": [
+    "خلاط",
+    "سمارت",
+    "من",
+    "شاومي"
+   ],
+   "price": 5687.0,
+   "t": 1798103429.5109124,
+   "asin": "B0B82ZY3L3"
   }
  },
  "price_history": {
