@@ -9878,7 +9878,7 @@
   },
   "B09R4T2K6J": {
    "price": 148.0,
-   "t": 1797776753.2202437
+   "t": 1798110651.8194833
   },
   "B0HJVW4C3S": {
    "price": 229.0,
@@ -12335,6 +12335,10 @@
   "B084BZH44H": {
    "price": 56.0,
    "t": 1798110362.4784992
+  },
+  "B0HR9MZ9H1": {
+   "price": 100.0,
+   "t": 1798110664.6523442
   }
  },
  "fps": {
@@ -14925,7 +14929,9 @@
   "محول قابس عالمي z4 من بلاستيك ايه بي|99.00": 1798110031.1922107,
   "جهاز بخار محمول باليد فيليبس 1000 من فيليبس|1949.00": 1798110031.1922107,
   "مسحوق شوكولاته من نسكويك|83.00": 1798110342.5299385,
-  "مايونيز بالكاتشب من هاينز، 285 جرام|56.00": 1798110342.5299385
+  "مايونيز بالكاتشب من هاينز، 285 جرام|56.00": 1798110342.5299385,
+  "مناديل مبلله منعشه برايحه الفاكهه الحمضيه من اكسترا|148.00": 1798110643.7076318,
+  "طقم ملاعق شاي ستانلس ستيل ابو حمده من|100.00": 1798110643.7076318
  },
  "leads": {
   "posts": {
@@ -15593,7 +15599,10 @@
    "Deals3alMashy/19638": 1798110031.1922107,
    "Deals3alMashy/19639": 1798110031.1922107,
    "Deals3alMashy/19640": 1798110342.5299385,
-   "EgyDiscounts/14457": 1798110342.5299385
+   "EgyDiscounts/14457": 1798110643.7076318,
+   "Mego_Reviews/34937": 1798110643.7076318,
+   "Deals3alMashy/19641": 1798110643.7076318,
+   "Deals3alMashy/19642": 1798110643.7076318
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17580,51 +17589,53 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3200,
-    "lead_new.Mego_Reviews": 26,
-    "lead_read.Deals3alMashy": 3200,
-    "lead_new.Deals3alMashy": 30,
-    "lead_read.EgyDiscounts": 3040,
-    "lead_new.EgyDiscounts": 22,
-    "lead_read.AmazonEgyptOffers": 3200,
+    "lead_read.Mego_Reviews": 3220,
+    "lead_new.Mego_Reviews": 27,
+    "lead_read.Deals3alMashy": 3220,
+    "lead_new.Deals3alMashy": 34,
+    "lead_read.EgyDiscounts": 3059,
+    "lead_new.EgyDiscounts": 24,
+    "lead_read.AmazonEgyptOffers": 3220,
     "lead_new.AmazonEgyptOffers": 4,
-    "direct_split": 35,
+    "direct_split": 37,
     "direct_skip_review": 10,
     "direct_image_source_split": 7,
     "lead_published.EgyDiscounts": 6,
-    "direct_single": 39,
-    "fb_skipped_cap": 37,
-    "direct_image_source": 31,
-    "lead_published.Deals3alMashy": 18,
-    "skip_on_channel": 12,
-    "direct_edited_reprocess": 6,
+    "direct_single": 41,
+    "fb_skipped_cap": 39,
+    "direct_image_source": 33,
+    "lead_published.Deals3alMashy": 20,
+    "skip_on_channel": 13,
+    "direct_edited_reprocess": 7,
     "direct_skip_duplicate_product": 4,
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 1,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 14,
-    "direct_skip_no_product": 2,
+    "direct_skip_no_product": 3,
     "direct_skip_duplicate_caption": 4,
-    "direct_deferred_run_cap": 9,
+    "direct_deferred_run_cap": 12,
     "direct_skip_fingerprint": 1,
     "direct_image_ok": 1
    }
   },
   "last_run": {
-   "at": "2026-12-24T13:06:12+02:00",
+   "at": "2026-12-24T13:11:13+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "skip_on_channel": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_split": 4,
-    "direct_image_source_split": 2,
+    "lead_new.Deals3alMashy": 4,
+    "direct_image_source": 2,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 2,
+    "direct_deferred_run_cap": 3,
+    "direct_edited_reprocess": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 2,
+    "direct_split": 2,
     "direct_skip_no_product": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
@@ -22201,8 +22212,20 @@
     "t": 1798110342.5299385
    },
    "EgyDiscounts/14457": {
-    "h": "7bb7dd26caf2899b",
-    "t": 1798110342.5299385
+    "h": "ff5cd631c261a9ea",
+    "t": 1798110643.7076318
+   },
+   "Mego_Reviews/34937": {
+    "h": "52939d9ccb16f147",
+    "t": 1798110643.7076318
+   },
+   "Deals3alMashy/19641": {
+    "h": "249591d1b769d2e8",
+    "t": 1798110643.7076318
+   },
+   "Deals3alMashy/19642": {
+    "h": "d7d136f3bb035270",
+    "t": 1798110643.7076318
    }
   },
   "done": {
@@ -25289,6 +25312,33 @@
       "price": 56.0
      }
     }
+   },
+   "Mego_Reviews/34937": {
+    "t": 1798110643.7076318,
+    "deals": {
+     "B0BD9J465K": {
+      "seg": "3269fde189dcb0a8",
+      "price": 81.0
+     }
+    }
+   },
+   "Deals3alMashy/19641": {
+    "t": 1798110643.7076318,
+    "deals": {
+     "B09R4T2K6J": {
+      "seg": "bf39001d48293316",
+      "price": 148.0
+     }
+    }
+   },
+   "Deals3alMashy/19642": {
+    "t": 1798110643.7076318,
+    "deals": {
+     "B0HR9MZ9H1": {
+      "seg": "64e7491cedd0a791",
+      "price": 100.0
+     }
+    }
    }
   },
   "repairs": {
@@ -27870,6 +27920,28 @@
     "price": 56.0,
     "list_price": 74.0,
     "disc": 24
+   },
+   "3753": {
+    "fp": "مناديل مبلله منعشه برايحه الفاكهه الحمضيه من اكسترا|148.00",
+    "hash": "f8e0ca8fe8a1152b",
+    "t": 1798110643.7076318,
+    "asin": "B09R4T2K6J",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09R4T2K6J?th=1&tag=offershunte0f-21",
+    "price": 148.0,
+    "list_price": 237.0,
+    "disc": 37
+   },
+   "3754": {
+    "fp": "طقم ملاعق شاي ستانلس ستيل ابو حمده من|100.00",
+    "hash": "cc1dd763b554827f",
+    "t": 1798110643.7076318,
+    "asin": "B0HR9MZ9H1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HR9MZ9H1?tag=offershunte0f-21",
+    "price": 100.0,
+    "list_price": 140.0,
+    "disc": 28
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -31711,6 +31783,45 @@
    "price": 56.0,
    "t": 1798110342.5299385,
    "asin": "B084BZH44H"
+  },
+  "B09R4T2K6J": {
+   "tokens": [
+    "مناديل",
+    "مبلله",
+    "منعشه",
+    "برايحه",
+    "الفاكهه",
+    "الحمضيه",
+    "من",
+    "اكسترا",
+    "هايجين",
+    "70",
+    "10",
+    "علب"
+   ],
+   "price": 148.0,
+   "t": 1798110643.7076318,
+   "asin": "B09R4T2K6J"
+  },
+  "B0HR9MZ9H1": {
+   "tokens": [
+    "طقم",
+    "ملاعق",
+    "شاي",
+    "ستانلس",
+    "ستيل",
+    "ابو",
+    "حمده",
+    "من",
+    "ايه",
+    "ام",
+    "دبليو",
+    "12",
+    "قطعه"
+   ],
+   "price": 100.0,
+   "t": 1798110643.7076318,
+   "asin": "B0HR9MZ9H1"
   }
  },
  "price_history": {
