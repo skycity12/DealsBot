@@ -12427,6 +12427,10 @@
   "B0DFVS539C": {
    "price": 1729.34,
    "t": 1798117842.69021
+  },
+  "B0FWK85HXN": {
+   "price": 137.0,
+   "t": 1798118439.116174
   }
  },
  "fps": {
@@ -15050,14 +15054,11 @@
   "هيدفون بلوتوث تون من جيه بي ال 770nc|3691.00": 1798117233.0372546,
   "دايس توب كات للاولاد بطباعه مختلفه وشورت بوكسر|120.00": 1798117233.0372546,
   "كشاف somita r3 بروفيشنال لايت الموديل r3|887.00": 1798117532.0217333,
-  "راوتر 1200 وات من ورك كرافت|1729.34": 1798117832.9448867
+  "راوتر 1200 وات من ورك كرافت|1729.34": 1798117832.9448867,
+  "شهد ارجل دجاج كامله طازجه، 1 كجم|137.00": 1798118429.2628174
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34744": 1797858947.3331614,
-   "Deals3alMashy/19410": 1797858947.3331614,
-   "AmazonEgyptOffers/24213": 1797858947.3331614,
-   "AmazonEgyptOffers/24215": 1797858947.3331614,
    "AmazonEgyptOffers/24216": 1797860141.2167969,
    "AmazonEgyptOffers/24217": 1797860431.1771321,
    "AmazonEgyptOffers/24218": 1797860431.1771321,
@@ -15732,7 +15733,8 @@
    "AmazonEgyptOffers/24385": 1798117532.0217333,
    "AmazonEgyptOffers/24386": 1798117532.0217333,
    "AmazonEgyptOffers/24387": 1798117832.9448867,
-   "EgyDiscounts/14464": 1798118127.2771297
+   "EgyDiscounts/14464": 1798118127.2771297,
+   "AmazonEgyptOffers/24388": 1798118429.2628174
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17719,27 +17721,27 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3720,
+    "lead_read.Mego_Reviews": 3740,
     "lead_new.Mego_Reviews": 37,
-    "lead_read.Deals3alMashy": 3720,
+    "lead_read.Deals3alMashy": 3740,
     "lead_new.Deals3alMashy": 72,
-    "lead_read.EgyDiscounts": 3550,
+    "lead_read.EgyDiscounts": 3570,
     "lead_new.EgyDiscounts": 33,
-    "lead_read.AmazonEgyptOffers": 3720,
-    "lead_new.AmazonEgyptOffers": 54,
+    "lead_read.AmazonEgyptOffers": 3740,
+    "lead_new.AmazonEgyptOffers": 55,
     "direct_split": 69,
     "direct_skip_review": 11,
     "direct_image_source_split": 12,
     "lead_published.EgyDiscounts": 8,
-    "direct_single": 72,
-    "fb_skipped_cap": 70,
-    "direct_image_source": 60,
+    "direct_single": 73,
+    "fb_skipped_cap": 71,
+    "direct_image_source": 61,
     "lead_published.Deals3alMashy": 36,
     "skip_on_channel": 38,
     "direct_edited_reprocess": 8,
     "direct_skip_duplicate_product": 8,
     "direct_skip_no_title": 1,
-    "lead_published.AmazonEgyptOffers": 7,
+    "lead_published.AmazonEgyptOffers": 8,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 22,
     "direct_skip_no_product": 4,
@@ -17751,18 +17753,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T15:15:32+02:00",
+   "at": "2026-12-24T15:20:48+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 2,
-    "skip_on_channel": 2,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -22546,6 +22550,10 @@
    "EgyDiscounts/14464": {
     "h": "e17c644ee9208c19",
     "t": 1798118127.2771297
+   },
+   "AmazonEgyptOffers/24388": {
+    "h": "5ad64525b73202bd",
+    "t": 1798118429.2628174
    }
   },
   "done": {
@@ -26139,6 +26147,15 @@
       "price": 1.0
      }
     }
+   },
+   "AmazonEgyptOffers/24388": {
+    "t": 1798118429.2628174,
+    "deals": {
+     "B0FWK85HXN": {
+      "seg": "89d227123147232b",
+      "price": 137.0
+     }
+    }
    }
   },
   "repairs": {
@@ -29092,6 +29109,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DFVS539C?tag=offershunte0f-21",
     "price": 1729.34,
+    "list_price": null,
+    "disc": 0
+   },
+   "3787": {
+    "fp": "شهد ارجل دجاج كامله طازجه، 1 كجم|137.00",
+    "hash": "ea1322adfc936b77",
+    "t": 1798118429.2628174,
+    "asin": "B0FWK85HXN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FWK85HXN?tag=offershunte0f-21",
+    "price": 137.0,
     "list_price": null,
     "disc": 0
    }
@@ -33554,6 +33582,19 @@
    "price": 1729.34,
    "t": 1798117832.9448867,
    "asin": "B0DFVS539C"
+  },
+  "B0FWK85HXN": {
+   "tokens": [
+    "شهد",
+    "ارجل",
+    "دجاج",
+    "كامله",
+    "طازجه",
+    "كجم"
+   ],
+   "price": 137.0,
+   "t": 1798118429.2628174,
+   "asin": "B0FWK85HXN"
   }
  },
  "price_history": {
