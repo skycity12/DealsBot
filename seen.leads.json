@@ -7053,8 +7053,8 @@
    "t": 1796819156.269392
   },
   "B0FSKWMT1X": {
-   "price": 13529.45,
-   "t": 1797078524.0854225
+   "price": 13350.0,
+   "t": 1798133733.3990562
   },
   "B09SPYJDSC": {
    "price": 45.0,
@@ -12563,6 +12563,10 @@
   "B0F4RDL4RL": {
    "price": 2990.0,
    "t": 1798133476.3774922
+  },
+  "B0020058GO": {
+   "price": 312.0,
+   "t": 1798133749.1381454
   }
  },
  "fps": {
@@ -15225,7 +15229,9 @@
   "مساحه ارضيات فاخره للباركيه والسيراميك من next store|219.00": 1798132833.6020136,
   "مكواه بخار للملابس من سوناي، 300 مل، اسود،|1825.00": 1798133130.660729,
   "موزع مياه ساخن وبارد مع خزانه من سوناي،|5318.00": 1798133457.0100298,
-  "فلتر دش philips water مدمج awp1775bk، سعه 50|2990.00": 1798133457.0100298
+  "فلتر دش philips water مدمج awp1775bk، سعه 50|2990.00": 1798133457.0100298,
+  "فرن قلي هوايي وبخار nutricook steami xnc st330k|13350.00": 1798133727.549818,
+  "تجفيف سريع لطلاء الاظافر 75 مل|312.00": 1798133727.549818
  },
  "leads": {
   "posts": {
@@ -15890,7 +15896,8 @@
    "Deals3alMashy/19678": 1798133130.660729,
    "EgyDiscounts/14472": 1798133130.660729,
    "Deals3alMashy/19679": 1798133457.0100298,
-   "Deals3alMashy/19680": 1798133457.0100298
+   "Deals3alMashy/19680": 1798133457.0100298,
+   "Mego_Reviews/34958": 1798133727.549818
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17877,21 +17884,21 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4729,
-    "lead_new.Mego_Reviews": 46,
-    "lead_read.Deals3alMashy": 4760,
+    "lead_read.Mego_Reviews": 4748,
+    "lead_new.Mego_Reviews": 47,
+    "lead_read.Deals3alMashy": 4780,
     "lead_new.Deals3alMashy": 100,
-    "lead_read.EgyDiscounts": 4589,
-    "lead_new.EgyDiscounts": 43,
-    "lead_read.AmazonEgyptOffers": 4760,
-    "lead_new.AmazonEgyptOffers": 76,
-    "direct_split": 109,
+    "lead_read.EgyDiscounts": 4608,
+    "lead_new.EgyDiscounts": 44,
+    "lead_read.AmazonEgyptOffers": 4780,
+    "lead_new.AmazonEgyptOffers": 81,
+    "direct_split": 111,
     "direct_skip_review": 17,
-    "direct_image_source_split": 24,
-    "lead_published.EgyDiscounts": 13,
-    "direct_single": 111,
-    "fb_skipped_cap": 109,
-    "direct_image_source": 90,
+    "direct_image_source_split": 25,
+    "lead_published.EgyDiscounts": 14,
+    "direct_single": 113,
+    "fb_skipped_cap": 111,
+    "direct_image_source": 91,
     "lead_published.Deals3alMashy": 61,
     "skip_on_channel": 62,
     "direct_edited_reprocess": 10,
@@ -17899,32 +17906,34 @@
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 15,
     "direct_skip_quiet": 17,
-    "lead_published.Mego_Reviews": 26,
+    "lead_published.Mego_Reviews": 27,
     "direct_skip_no_product": 5,
     "direct_skip_duplicate_caption": 11,
-    "direct_deferred_run_cap": 83,
+    "direct_deferred_run_cap": 89,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 1,
     "direct_grouped": 4
    }
   },
   "last_run": {
-   "at": "2026-12-24T19:31:26+02:00",
+   "at": "2026-12-24T19:35:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 1,
     "direct_split": 2,
-    "direct_deferred_run_cap": 4,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_deferred_run_cap": 6,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3
+    "lead_new.AmazonEgyptOffers": 5
    }
   },
   "block_log": [
@@ -22920,6 +22929,10 @@
    "Deals3alMashy/19680": {
     "h": "220047fc45c433cd",
     "t": 1798133457.0100298
+   },
+   "Mego_Reviews/34958": {
+    "h": "39a6308e047a1099",
+    "t": 1798133727.549818
    }
   },
   "done": {
@@ -27061,6 +27074,24 @@
       "price": 2990.0
      }
     }
+   },
+   "Mego_Reviews/34958": {
+    "t": 1798133727.549818,
+    "deals": {
+     "B0FSKWMT1X": {
+      "seg": "e20ed01adee6c658",
+      "price": 13350.0
+     }
+    }
+   },
+   "EgyDiscounts/14473": {
+    "t": 1798133727.549818,
+    "deals": {
+     "B0020058GO": {
+      "seg": "15a11dea73195f97",
+      "price": 312.0
+     }
+    }
    }
   },
   "repairs": {
@@ -30478,6 +30509,28 @@
     "price": 2990.0,
     "list_price": 3999.0,
     "disc": 25
+   },
+   "3829": {
+    "fp": "فرن قلي هوايي وبخار nutricook steami xnc st330k|13350.00",
+    "hash": "c9b23830aab00ed9",
+    "t": 1798133727.549818,
+    "asin": "B0FSKWMT1X",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FSKWMT1X?th=1&tag=offershunte0f-21",
+    "price": 13350.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3830": {
+    "fp": "تجفيف سريع لطلاء الاظافر 75 مل|312.00",
+    "hash": "b8bc92fa855c95f9",
+    "t": 1798133727.549818,
+    "asin": "B0020058GO",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0020058GO?tag=offershunte0f-21",
+    "price": 312.0,
+    "list_price": 570.0,
+    "disc": 45
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -35656,6 +35709,45 @@
    "price": 2990.0,
    "t": 1798133457.0100298,
    "asin": "B0F4RDL4RL"
+  },
+  "B0FSKWMT1X": {
+   "tokens": [
+    "فرن",
+    "قلي",
+    "هوايي",
+    "وبخار",
+    "nutricook",
+    "steami",
+    "xnc",
+    "st330k",
+    "من",
+    "nutricook",
+    "بسعه",
+    "24",
+    "لتر",
+    "وقوه",
+    "2200",
+    "واط",
+    "و10",
+    "برامج",
+    "طهي"
+   ],
+   "price": 13350.0,
+   "t": 1798133727.549818,
+   "asin": "B0FSKWMT1X"
+  },
+  "B0020058GO": {
+   "tokens": [
+    "تجفيف",
+    "سريع",
+    "لطلاء",
+    "الاظافر",
+    "75",
+    "مل"
+   ],
+   "price": 312.0,
+   "t": 1798133727.549818,
+   "asin": "B0020058GO"
   }
  },
  "price_history": {
