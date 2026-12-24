@@ -12387,6 +12387,14 @@
   "B08WJMTDNX": {
    "price": 30.0,
    "t": 1798115149.3231316
+  },
+  "B08YY2VFLZ": {
+   "price": 160.0,
+   "t": 1798115448.4367702
+  },
+  "B0BN84Z555": {
+   "price": 683.0,
+   "t": 1798115461.9504316
   }
  },
  "fps": {
@@ -14994,7 +15002,9 @@
   "حلوي ايكلير ناعمه من ورثرز اورجينال، 100 غرام|95.00": 1798114826.7794023,
   "مناديل تنظيف المطبخ من سيلينسيو|56.00": 1798114826.7794023,
   "استونيش منظف ارضيات بزهره اللافندر 1 لتر ،|148.00": 1798115130.5957572,
-  "ديفاتول مطهر عالي التركيز 125 مل|30.00": 1798115130.5957572
+  "ديفاتول مطهر عالي التركيز 125 مل|30.00": 1798115130.5957572,
+  "ملح غسالات اطباق بالليمون من صافي، 1 5|160.00": 1798115434.0629869,
+  "حامل اطباق من جورونهي، ستانلس ستيل، اسود، للاطباق|683.00": 1798115434.0629869
  },
  "leads": {
   "posts": {
@@ -15662,7 +15672,9 @@
    "AmazonEgyptOffers/24375": 1798114529.125619,
    "AmazonEgyptOffers/24376": 1798114529.125619,
    "AmazonEgyptOffers/24377": 1798114529.125619,
-   "Mego_Reviews/34944": 1798114826.7794023
+   "Mego_Reviews/34944": 1798114826.7794023,
+   "Deals3alMashy/19646": 1798115434.0629869,
+   "Deals3alMashy/19647": 1798115434.0629869
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17649,23 +17661,23 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3520,
+    "lead_read.Mego_Reviews": 3540,
     "lead_new.Mego_Reviews": 34,
-    "lead_read.Deals3alMashy": 3520,
-    "lead_new.Deals3alMashy": 46,
-    "lead_read.EgyDiscounts": 3350,
+    "lead_read.Deals3alMashy": 3540,
+    "lead_new.Deals3alMashy": 54,
+    "lead_read.EgyDiscounts": 3370,
     "lead_new.EgyDiscounts": 29,
-    "lead_read.AmazonEgyptOffers": 3520,
-    "lead_new.AmazonEgyptOffers": 21,
-    "direct_split": 57,
+    "lead_read.AmazonEgyptOffers": 3540,
+    "lead_new.AmazonEgyptOffers": 25,
+    "direct_split": 61,
     "direct_skip_review": 11,
-    "direct_image_source_split": 11,
+    "direct_image_source_split": 12,
     "lead_published.EgyDiscounts": 8,
-    "direct_single": 56,
-    "fb_skipped_cap": 54,
-    "direct_image_source": 45,
-    "lead_published.Deals3alMashy": 25,
-    "skip_on_channel": 20,
+    "direct_single": 58,
+    "fb_skipped_cap": 56,
+    "direct_image_source": 46,
+    "lead_published.Deals3alMashy": 27,
+    "skip_on_channel": 23,
     "direct_edited_reprocess": 7,
     "direct_skip_duplicate_product": 7,
     "direct_skip_no_title": 1,
@@ -17674,26 +17686,27 @@
     "lead_published.Mego_Reviews": 20,
     "direct_skip_no_product": 3,
     "direct_skip_duplicate_caption": 4,
-    "direct_deferred_run_cap": 33,
+    "direct_deferred_run_cap": 43,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 1,
     "direct_grouped": 1
    }
   },
   "last_run": {
-   "at": "2026-12-24T14:26:02+02:00",
+   "at": "2026-12-24T14:31:19+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 8,
     "direct_split": 4,
-    "skip_on_channel": 1,
-    "direct_image_source_split": 2,
+    "skip_on_channel": 3,
+    "direct_image_source_split": 1,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 12,
+    "direct_image_source": 1,
+    "direct_deferred_run_cap": 10,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -22365,6 +22378,14 @@
    "Mego_Reviews/34944": {
     "h": "ba6fd0277307f463",
     "t": 1798114826.7794023
+   },
+   "Deals3alMashy/19646": {
+    "h": "96fe786f47744fb7",
+    "t": 1798115434.0629869
+   },
+   "Deals3alMashy/19647": {
+    "h": "ed3d1506544de97e",
+    "t": 1798115434.0629869
    }
   },
   "done": {
@@ -25684,19 +25705,32 @@
     }
    },
    "Deals3alMashy/19646": {
-    "t": 1798115130.5957572,
+    "t": 1798115434.0629869,
     "deals": {
      "B0D1N7JFPS": {
-      "seg": "2ec9e0afc2cc3500",
+      "seg": "4b6635a24100fe3f",
       "price": 56.0
      },
      "B07S8WJCPS": {
-      "seg": "d07eeb6994de117a",
+      "seg": "c5cbdce1836fa465",
       "price": 148.0
      },
      "B08WJMTDNX": {
-      "seg": "54edd7dd319d1876",
+      "seg": "3e0d526e758fe8e7",
       "price": 30.0
+     },
+     "B08YY2VFLZ": {
+      "seg": "6475fefee9ffbc8d",
+      "price": 160.0
+     }
+    }
+   },
+   "Deals3alMashy/19647": {
+    "t": 1798115434.0629869,
+    "deals": {
+     "B0BN84Z555": {
+      "seg": "1d32eeb1ede0ffa3",
+      "price": 683.0
      }
     }
    }
@@ -28478,6 +28512,28 @@
     "price": 30.0,
     "list_price": 45.0,
     "disc": 33
+   },
+   "3771": {
+    "fp": "ملح غسالات اطباق بالليمون من صافي، 1 5|160.00",
+    "hash": "7970672ee8f48874",
+    "t": 1798115434.0629869,
+    "asin": "B08YY2VFLZ",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B08YY2VFLZ?tag=offershunte0f-21",
+    "price": 160.0,
+    "list_price": 259.0,
+    "disc": 38
+   },
+   "3772": {
+    "fp": "حامل اطباق من جورونهي، ستانلس ستيل، اسود، للاطباق|683.00",
+    "hash": "e246b6adc2f1ed12",
+    "t": 1798115434.0629869,
+    "asin": "B0BN84Z555",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BN84Z555?tag=offershunte0f-21",
+    "price": 683.0,
+    "list_price": 1077.0,
+    "disc": 36
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -32619,6 +32675,49 @@
    "price": 30.0,
    "t": 1798115130.5957572,
    "asin": "B08WJMTDNX"
+  },
+  "B08YY2VFLZ": {
+   "tokens": [
+    "ملح",
+    "غسالات",
+    "اطباق",
+    "بالليمون",
+    "من",
+    "صافي",
+    "لتر"
+   ],
+   "price": 160.0,
+   "t": 1798115434.0629869,
+   "asin": "B08YY2VFLZ"
+  },
+  "B0BN84Z555": {
+   "tokens": [
+    "حامل",
+    "اطباق",
+    "من",
+    "جورونهي",
+    "ستانلس",
+    "ستيل",
+    "اسود",
+    "للاطباق",
+    "وادوات",
+    "المايده",
+    "طبقات",
+    "مع",
+    "صواني",
+    "تنقيط",
+    "وحامل",
+    "ادوات",
+    "ولوح",
+    "تقطيع",
+    "قابل",
+    "للفصل",
+    "ومقاوم",
+    "للصدا"
+   ],
+   "price": 683.0,
+   "t": 1798115434.0629869,
+   "asin": "B0BN84Z555"
   }
  },
  "price_history": {
