@@ -12519,6 +12519,14 @@
   "B074KBHHYT": {
    "price": 106.0,
    "t": 1798131052.65604
+  },
+  "B0HJW1TFGP": {
+   "price": 399.0,
+   "t": 1798131350.2283463
+  },
+  "B0CVQVK8V7": {
+   "price": 239.0,
+   "t": 1798131363.9421818
   }
  },
  "fps": {
@@ -15169,7 +15177,9 @@
   "شامبو وبلسم من ناتافيس مضاد للتجعد 300 مليلتر|197.00": 1798130731.6166747,
   "مجموعه من واقيات من الشمس بتركيبه جل خفيفه|262.00": 1798130731.6166747,
   "لوشن مزيج مهدي للبشره الحساسه من ايفا كزوميتيكس|119.00": 1798131032.1948647,
-  "مجموعه مكعبات تعبيه من ستايلز مكونه من 6|106.00": 1798131032.1948647
+  "مجموعه مكعبات تعبيه من ستايلز مكونه من 6|106.00": 1798131032.1948647,
+  "قميص للرجال مضلع بياقه دايريه من ال سي|399.00": 1798131343.0829575,
+  "دواسه باب ناعمه مضاده للانزلاق ومستطيله الشكل من|239.00": 1798131343.0829575
  },
  "leads": {
   "posts": {
@@ -15825,7 +15835,9 @@
    "EgyDiscounts/14471": 1798129832.431844,
    "Mego_Reviews/34957": 1798130731.6166747,
    "Deals3alMashy/19669": 1798131032.1948647,
-   "Deals3alMashy/19670": 1798131032.1948647
+   "Deals3alMashy/19670": 1798131032.1948647,
+   "Deals3alMashy/19671": 1798131343.0829575,
+   "Deals3alMashy/19672": 1798131343.0829575
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17812,22 +17824,22 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4577,
+    "lead_read.Mego_Reviews": 4596,
     "lead_new.Mego_Reviews": 46,
-    "lead_read.Deals3alMashy": 4600,
-    "lead_new.Deals3alMashy": 87,
-    "lead_read.EgyDiscounts": 4430,
+    "lead_read.Deals3alMashy": 4620,
+    "lead_new.Deals3alMashy": 90,
+    "lead_read.EgyDiscounts": 4450,
     "lead_new.EgyDiscounts": 41,
-    "lead_read.AmazonEgyptOffers": 4600,
+    "lead_read.AmazonEgyptOffers": 4620,
     "lead_new.AmazonEgyptOffers": 69,
     "direct_split": 99,
     "direct_skip_review": 16,
     "direct_image_source_split": 20,
     "lead_published.EgyDiscounts": 12,
-    "direct_single": 99,
-    "fb_skipped_cap": 97,
-    "direct_image_source": 81,
-    "lead_published.Deals3alMashy": 49,
+    "direct_single": 101,
+    "fb_skipped_cap": 99,
+    "direct_image_source": 83,
+    "lead_published.Deals3alMashy": 51,
     "skip_on_channel": 58,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
@@ -17837,26 +17849,23 @@
     "lead_published.Mego_Reviews": 26,
     "direct_skip_no_product": 5,
     "direct_skip_duplicate_caption": 10,
-    "direct_deferred_run_cap": 75,
+    "direct_deferred_run_cap": 76,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 1,
     "direct_grouped": 3
    }
   },
   "last_run": {
-   "at": "2026-12-24T18:51:03+02:00",
+   "at": "2026-12-24T18:56:15+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 3,
-    "direct_split": 3,
-    "skip_on_channel": 2,
-    "direct_image_source_split": 1,
+    "direct_image_source": 2,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_image_source": 1,
     "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
@@ -22801,6 +22810,14 @@
    "Deals3alMashy/19670": {
     "h": "2909d408236c743b",
     "t": 1798131032.1948647
+   },
+   "Deals3alMashy/19671": {
+    "h": "c2324ea738ee8a2a",
+    "t": 1798131343.0829575
+   },
+   "Deals3alMashy/19672": {
+    "h": "d0e1fc97d1852d0a",
+    "t": 1798131343.0829575
    }
   },
   "done": {
@@ -26804,6 +26821,24 @@
       "price": 106.0
      }
     }
+   },
+   "Deals3alMashy/19671": {
+    "t": 1798131343.0829575,
+    "deals": {
+     "B0HJW1TFGP": {
+      "seg": "bebb41a4b51aefb4",
+      "price": 399.0
+     }
+    }
+   },
+   "Deals3alMashy/19672": {
+    "t": 1798131343.0829575,
+    "deals": {
+     "B0CVQVK8V7": {
+      "seg": "22bac1efd897b097",
+      "price": 239.0
+     }
+    }
    }
   },
   "repairs": {
@@ -30078,6 +30113,28 @@
     "price": 106.0,
     "list_price": 197.0,
     "disc": 46
+   },
+   "3816": {
+    "fp": "قميص للرجال مضلع بياقه دايريه من ال سي|399.00",
+    "hash": "1ca0c204909244d7",
+    "t": 1798131343.0829575,
+    "asin": "B0HJW1TFGP",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HJW1TFGP?th=1&psc=1&tag=offershunte0f-21",
+    "price": 399.0,
+    "list_price": 598.0,
+    "disc": 33
+   },
+   "3817": {
+    "fp": "دواسه باب ناعمه مضاده للانزلاق ومستطيله الشكل من|239.00",
+    "hash": "3a097e9f2dce7517",
+    "t": 1798131343.0829575,
+    "asin": "B0CVQVK8V7",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CVQVK8V7?tag=offershunte0f-21",
+    "price": 239.0,
+    "list_price": 300.0,
+    "disc": 20
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -35008,6 +35065,47 @@
    "price": 106.0,
    "t": 1798131032.1948647,
    "asin": "B074KBHHYT"
+  },
+  "B0HJW1TFGP": {
+   "tokens": [
+    "قميص",
+    "للرجال",
+    "مضلع",
+    "بياقه",
+    "دايريه",
+    "من",
+    "ال",
+    "سي",
+    "وايكيكي"
+   ],
+   "price": 399.0,
+   "t": 1798131343.0829575,
+   "asin": "B0HJW1TFGP"
+  },
+  "B0CVQVK8V7": {
+   "tokens": [
+    "دواسه",
+    "باب",
+    "ناعمه",
+    "مضاده",
+    "للانزلاق",
+    "ومستطيله",
+    "الشكل",
+    "من",
+    "ليستر",
+    "لون",
+    "رمادي",
+    "وبيبي",
+    "بلو",
+    "مقاس",
+    "50",
+    "80",
+    "سم",
+    "الكشمير"
+   ],
+   "price": 239.0,
+   "t": 1798131343.0829575,
+   "asin": "B0CVQVK8V7"
   }
  },
  "price_history": {
