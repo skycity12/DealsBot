@@ -12423,6 +12423,10 @@
   "B0DL4DRVD9": {
    "price": 120.0,
    "t": 1798117254.0392509
+  },
+  "B0DFVS539C": {
+   "price": 1729.34,
+   "t": 1798117842.69021
   }
  },
  "fps": {
@@ -15045,12 +15049,11 @@
   "خلاط اوايمو باور برو 600 واط بسعه 5|2799.00": 1798116939.9306586,
   "هيدفون بلوتوث تون من جيه بي ال 770nc|3691.00": 1798117233.0372546,
   "دايس توب كات للاولاد بطباعه مختلفه وشورت بوكسر|120.00": 1798117233.0372546,
-  "كشاف somita r3 بروفيشنال لايت الموديل r3|887.00": 1798117532.0217333
+  "كشاف somita r3 بروفيشنال لايت الموديل r3|887.00": 1798117532.0217333,
+  "راوتر 1200 وات من ورك كرافت|1729.34": 1798117832.9448867
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34743": 1797858629.0968335,
-   "EgyDiscounts/14381": 1797858629.0968335,
    "Mego_Reviews/34744": 1797858947.3331614,
    "Deals3alMashy/19410": 1797858947.3331614,
    "AmazonEgyptOffers/24213": 1797858947.3331614,
@@ -15727,7 +15730,8 @@
    "Mego_Reviews/34947": 1798117532.0217333,
    "EgyDiscounts/14463": 1798117532.0217333,
    "AmazonEgyptOffers/24385": 1798117532.0217333,
-   "AmazonEgyptOffers/24386": 1798117532.0217333
+   "AmazonEgyptOffers/24386": 1798117532.0217333,
+   "AmazonEgyptOffers/24387": 1798117832.9448867
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17714,27 +17718,27 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3680,
+    "lead_read.Mego_Reviews": 3700,
     "lead_new.Mego_Reviews": 37,
-    "lead_read.Deals3alMashy": 3680,
+    "lead_read.Deals3alMashy": 3700,
     "lead_new.Deals3alMashy": 72,
-    "lead_read.EgyDiscounts": 3510,
+    "lead_read.EgyDiscounts": 3530,
     "lead_new.EgyDiscounts": 32,
-    "lead_read.AmazonEgyptOffers": 3680,
-    "lead_new.AmazonEgyptOffers": 53,
+    "lead_read.AmazonEgyptOffers": 3700,
+    "lead_new.AmazonEgyptOffers": 54,
     "direct_split": 67,
     "direct_skip_review": 11,
     "direct_image_source_split": 12,
     "lead_published.EgyDiscounts": 8,
-    "direct_single": 71,
-    "fb_skipped_cap": 69,
-    "direct_image_source": 59,
+    "direct_single": 72,
+    "fb_skipped_cap": 70,
+    "direct_image_source": 60,
     "lead_published.Deals3alMashy": 36,
     "skip_on_channel": 36,
     "direct_edited_reprocess": 8,
     "direct_skip_duplicate_product": 8,
     "direct_skip_no_title": 1,
-    "lead_published.AmazonEgyptOffers": 6,
+    "lead_published.AmazonEgyptOffers": 7,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 22,
     "direct_skip_no_product": 4,
@@ -17746,21 +17750,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T15:05:53+02:00",
+   "at": "2026-12-24T15:10:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 1,
-    "skip_on_channel": 3,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -22536,6 +22539,10 @@
    "AmazonEgyptOffers/24386": {
     "h": "d219a288d218bf41",
     "t": 1798117532.0217333
+   },
+   "AmazonEgyptOffers/24387": {
+    "h": "980440de1161321c",
+    "t": 1798117832.9448867
    }
   },
   "done": {
@@ -26107,6 +26114,15 @@
       "price": 887.43
      }
     }
+   },
+   "AmazonEgyptOffers/24387": {
+    "t": 1798117832.9448867,
+    "deals": {
+     "B0DFVS539C": {
+      "seg": "49d9df20b8cb2b6a",
+      "price": 1729.34
+     }
+    }
    }
   },
   "repairs": {
@@ -29049,6 +29065,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DY52K7LS?tag=offershunte0f-21",
     "price": 887.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3786": {
+    "fp": "راوتر 1200 وات من ورك كرافت|1729.34",
+    "hash": "874f7d0e5dc1270b",
+    "t": 1798117832.9448867,
+    "asin": "B0DFVS539C",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DFVS539C?tag=offershunte0f-21",
+    "price": 1729.34,
     "list_price": null,
     "disc": 0
    }
@@ -33498,6 +33525,19 @@
    "price": 887.0,
    "t": 1798117532.0217333,
    "asin": "B0DY52K7LS"
+  },
+  "B0DFVS539C": {
+   "tokens": [
+    "راوتر",
+    "1200",
+    "وات",
+    "من",
+    "ورك",
+    "كرافت"
+   ],
+   "price": 1729.34,
+   "t": 1798117832.9448867,
+   "asin": "B0DFVS539C"
   }
  },
  "price_history": {
