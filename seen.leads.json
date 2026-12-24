@@ -12595,6 +12595,14 @@
   "B0BS1K37D1": {
    "price": 255.0,
    "t": 1798135251.3346014
+  },
+  "B0976ZF83N": {
+   "price": 449.0,
+   "t": 1798135535.2614489
+  },
+  "B0GY9JGSJ1": {
+   "price": 69.0,
+   "t": 1798135546.5657723
   }
  },
  "fps": {
@@ -15268,7 +15276,9 @@
   "غساله اوتوماتيك 8 كيلو من فريش|18287.00": 1798134928.0541193,
   "كتاب تلوين مايي مع قلم سحري من بيونتي|24.00": 1798134928.0541193,
   "مزيل وبر كهربايي من الملابس من سوكاني sk|255.00": 1798135242.2007546,
-  "كريم من سكينسايد مرطب يومي بحمض الهيالورونيك، مناسب|90.00": 1798135242.2007546
+  "كريم من سكينسايد مرطب يومي بحمض الهيالورونيك، مناسب|90.00": 1798135242.2007546,
+  "حفاضات اطفال من بامبرز، 70 قطعه، مقاس 5|449.00": 1798135527.6171703,
+  "قهوه تركيه ساده داكنه من العبد، 100 جرام|69.00": 1798135527.6171703
  },
  "leads": {
   "posts": {
@@ -15951,7 +15961,9 @@
    "AmazonEgyptOffers/24413": 1798134928.0541193,
    "AmazonEgyptOffers/24414": 1798135242.2007546,
    "AmazonEgyptOffers/24415": 1798135242.2007546,
-   "AmazonEgyptOffers/24416": 1798135242.2007546
+   "AmazonEgyptOffers/24416": 1798135242.2007546,
+   "AmazonEgyptOffers/24417": 1798135527.6171703,
+   "AmazonEgyptOffers/24418": 1798135527.6171703
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17938,27 +17950,27 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4843,
+    "lead_read.Mego_Reviews": 4862,
     "lead_new.Mego_Reviews": 48,
-    "lead_read.Deals3alMashy": 4880,
+    "lead_read.Deals3alMashy": 4900,
     "lead_new.Deals3alMashy": 100,
-    "lead_read.EgyDiscounts": 4703,
+    "lead_read.EgyDiscounts": 4722,
     "lead_new.EgyDiscounts": 46,
-    "lead_read.AmazonEgyptOffers": 4880,
-    "lead_new.AmazonEgyptOffers": 106,
+    "lead_read.AmazonEgyptOffers": 4900,
+    "lead_new.AmazonEgyptOffers": 108,
     "direct_split": 113,
     "direct_skip_review": 17,
     "direct_image_source_split": 26,
     "lead_published.EgyDiscounts": 15,
-    "direct_single": 122,
-    "fb_skipped_cap": 121,
-    "direct_image_source": 100,
+    "direct_single": 124,
+    "fb_skipped_cap": 123,
+    "direct_image_source": 102,
     "lead_published.Deals3alMashy": 61,
     "skip_on_channel": 70,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
     "direct_skip_no_title": 1,
-    "lead_published.AmazonEgyptOffers": 24,
+    "lead_published.AmazonEgyptOffers": 26,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 27,
     "direct_skip_no_product": 5,
@@ -17970,7 +17982,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T20:01:10+02:00",
+   "at": "2026-12-24T20:05:53+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
@@ -17979,8 +17991,7 @@
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
-    "skip_on_channel": 1,
+    "lead_new.AmazonEgyptOffers": 2,
     "direct_image_source": 2,
     "lead_published.AmazonEgyptOffers": 2,
     "direct_single": 2,
@@ -23052,6 +23063,14 @@
    "AmazonEgyptOffers/24416": {
     "h": "b875e4ee080bd3f0",
     "t": 1798135242.2007546
+   },
+   "AmazonEgyptOffers/24417": {
+    "h": "ca1badcb5915c49f",
+    "t": 1798135527.6171703
+   },
+   "AmazonEgyptOffers/24418": {
+    "h": "af909308f11d3951",
+    "t": 1798135527.6171703
    }
   },
   "done": {
@@ -27359,6 +27378,24 @@
       "price": 90.0
      }
     }
+   },
+   "AmazonEgyptOffers/24417": {
+    "t": 1798135527.6171703,
+    "deals": {
+     "B0976ZF83N": {
+      "seg": "ef43d9ca01ac92de",
+      "price": 449.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24418": {
+    "t": 1798135527.6171703,
+    "deals": {
+     "B0GY9JGSJ1": {
+      "seg": "e010ead0b413b7ed",
+      "price": 69.0
+     }
+    }
    }
   },
   "repairs": {
@@ -30906,6 +30943,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CFRHXDD3?tag=offershunte0f-21",
     "price": 90.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3841": {
+    "fp": "حفاضات اطفال من بامبرز، 70 قطعه، مقاس 5|449.00",
+    "hash": "f6de32b8f6440b39",
+    "t": 1798135527.6171703,
+    "asin": "B0976ZF83N",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0976ZF83N?th=1&tag=offershunte0f-21",
+    "price": 449.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3842": {
+    "fp": "قهوه تركيه ساده داكنه من العبد، 100 جرام|69.00",
+    "hash": "fa1a54ff98740eca",
+    "t": 1798135527.6171703,
+    "asin": "B0GY9JGSJ1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GY9JGSJ1?tag=offershunte0f-21",
+    "price": 69.0,
     "list_price": null,
     "disc": 0
    }
@@ -36274,6 +36333,42 @@
    "price": 90.0,
    "t": 1798135242.2007546,
    "asin": "B0CFRHXDD3"
+  },
+  "B0976ZF83N": {
+   "tokens": [
+    "حفاضات",
+    "اطفال",
+    "من",
+    "بامبرز",
+    "70",
+    "قطعه",
+    "مقاس",
+    "12",
+    "18",
+    "كجم",
+    "مع",
+    "لوشن",
+    "بزيت",
+    "الزيتون"
+   ],
+   "price": 449.0,
+   "t": 1798135527.6171703,
+   "asin": "B0976ZF83N"
+  },
+  "B0GY9JGSJ1": {
+   "tokens": [
+    "قهوه",
+    "تركيه",
+    "ساده",
+    "داكنه",
+    "من",
+    "العبد",
+    "100",
+    "جرام"
+   ],
+   "price": 69.0,
+   "t": 1798135527.6171703,
+   "asin": "B0GY9JGSJ1"
   }
  },
  "price_history": {
