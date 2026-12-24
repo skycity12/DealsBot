@@ -16032,7 +16032,8 @@
    "Mego_Reviews/34963": 1798140026.4927945,
    "EgyDiscounts/14478": 1798140338.7127976,
    "Mego_Reviews/34964": 1798140929.102637,
-   "Deals3alMashy/19689": 1798140929.102637
+   "Deals3alMashy/19689": 1798140929.102637,
+   "Deals3alMashy/19690": 1798141227.95829
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18019,16 +18020,16 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 5204,
+    "lead_read.Mego_Reviews": 5223,
     "lead_new.Mego_Reviews": 53,
-    "lead_read.Deals3alMashy": 5260,
-    "lead_new.Deals3alMashy": 109,
-    "lead_read.EgyDiscounts": 5064,
+    "lead_read.Deals3alMashy": 5280,
+    "lead_new.Deals3alMashy": 110,
+    "lead_read.EgyDiscounts": 5083,
     "lead_new.EgyDiscounts": 49,
-    "lead_read.AmazonEgyptOffers": 5380,
+    "lead_read.AmazonEgyptOffers": 5400,
     "lead_new.AmazonEgyptOffers": 115,
     "direct_split": 115,
-    "direct_skip_review": 18,
+    "direct_skip_review": 19,
     "direct_image_source_split": 26,
     "lead_published.EgyDiscounts": 17,
     "direct_single": 137,
@@ -18051,17 +18052,13 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T21:35:56+02:00",
+   "at": "2026-12-24T21:40:33+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "lead_published.Deals3alMashy": 1,
+    "direct_skip_review": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -23225,6 +23222,10 @@
    "Deals3alMashy/19689": {
     "h": "c89ccd4131b1a0c1",
     "t": 1798140929.102637
+   },
+   "Deals3alMashy/19690": {
+    "h": "4f4ed09557a42eb7",
+    "t": 1798141227.95829
    }
   },
   "done": {
@@ -27741,6 +27742,15 @@
      "B0HQ13JGZL": {
       "seg": "edd629f06be82478",
       "price": 179.0
+     }
+    }
+   },
+   "Deals3alMashy/19690": {
+    "t": 1798141227.95829,
+    "deals": {
+     "B0CNZYCPQ5": {
+      "seg": "df52123d484c3e97",
+      "price": 599.0
      }
     }
    }
