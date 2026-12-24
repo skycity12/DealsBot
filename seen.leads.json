@@ -12583,6 +12583,14 @@
   "B0FL9TF7KH": {
    "price": 74.0,
    "t": 1798134649.0131254
+  },
+  "B0HJM8QTN9": {
+   "price": 18287.0,
+   "t": 1798134935.4627154
+  },
+  "B09CPV16J5": {
+   "price": 24.0,
+   "t": 1798134948.5464878
   }
  },
  "fps": {
@@ -15252,7 +15260,9 @@
   "سيروم فيتامين اكتيف سي جي من افين|800.00": 1798134051.5317733,
   "موزع مياه pd001 مع 3 حنفيات وثلاجه مدمجه|6655.00": 1798134326.6039913,
   "عبوات حفظ طعام من ذا باك، مصنوعه من|132.00": 1798134629.947609,
-  "صابون جلسرين بالورد واللبن من لونا، 100 جم،|74.00": 1798134629.947609
+  "صابون جلسرين بالورد واللبن من لونا، 100 جم،|74.00": 1798134629.947609,
+  "غساله اوتوماتيك 8 كيلو من فريش|18287.00": 1798134928.0541193,
+  "كتاب تلوين مايي مع قلم سحري من بيونتي|24.00": 1798134928.0541193
  },
  "leads": {
   "posts": {
@@ -15928,7 +15938,11 @@
    "AmazonEgyptOffers/24407": 1798134629.947609,
    "AmazonEgyptOffers/24408": 1798134629.947609,
    "AmazonEgyptOffers/24409": 1798134629.947609,
-   "AmazonEgyptOffers/24410": 1798134629.947609
+   "AmazonEgyptOffers/24410": 1798134629.947609,
+   "EgyDiscounts/14475": 1798134928.0541193,
+   "AmazonEgyptOffers/24411": 1798134928.0541193,
+   "AmazonEgyptOffers/24412": 1798134928.0541193,
+   "AmazonEgyptOffers/24413": 1798134928.0541193
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17915,27 +17929,27 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4805,
+    "lead_read.Mego_Reviews": 4824,
     "lead_new.Mego_Reviews": 48,
-    "lead_read.Deals3alMashy": 4840,
+    "lead_read.Deals3alMashy": 4860,
     "lead_new.Deals3alMashy": 100,
-    "lead_read.EgyDiscounts": 4665,
-    "lead_new.EgyDiscounts": 45,
-    "lead_read.AmazonEgyptOffers": 4840,
-    "lead_new.AmazonEgyptOffers": 100,
+    "lead_read.EgyDiscounts": 4684,
+    "lead_new.EgyDiscounts": 46,
+    "lead_read.AmazonEgyptOffers": 4860,
+    "lead_new.AmazonEgyptOffers": 103,
     "direct_split": 113,
     "direct_skip_review": 17,
     "direct_image_source_split": 26,
     "lead_published.EgyDiscounts": 15,
-    "direct_single": 118,
-    "fb_skipped_cap": 117,
-    "direct_image_source": 96,
+    "direct_single": 120,
+    "fb_skipped_cap": 119,
+    "direct_image_source": 98,
     "lead_published.Deals3alMashy": 61,
-    "skip_on_channel": 67,
+    "skip_on_channel": 69,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
     "direct_skip_no_title": 1,
-    "lead_published.AmazonEgyptOffers": 20,
+    "lead_published.AmazonEgyptOffers": 22,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 27,
     "direct_skip_no_product": 5,
@@ -17947,22 +17961,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T19:50:57+02:00",
+   "at": "2026-12-24T19:55:57+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 6,
+    "lead_new.EgyDiscounts": 1,
     "skip_on_channel": 2,
+    "lead_read.AmazonEgyptOffers": 20,
+    "lead_new.AmazonEgyptOffers": 3,
     "direct_image_source": 2,
     "lead_published.AmazonEgyptOffers": 2,
     "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 2
+    "fb_skipped_cap": 2
    }
   },
   "block_log": [
@@ -23002,6 +23015,22 @@
    "AmazonEgyptOffers/24410": {
     "h": "3d0cfce4a7e5d8e2",
     "t": 1798134629.947609
+   },
+   "EgyDiscounts/14475": {
+    "h": "70b9d768a13ec7eb",
+    "t": 1798134928.0541193
+   },
+   "AmazonEgyptOffers/24411": {
+    "h": "91fac0cd5454f674",
+    "t": 1798134928.0541193
+   },
+   "AmazonEgyptOffers/24412": {
+    "h": "d160a30cb16a4140",
+    "t": 1798134928.0541193
+   },
+   "AmazonEgyptOffers/24413": {
+    "h": "cff9b69fe163fdbc",
+    "t": 1798134928.0541193
    }
   },
   "done": {
@@ -27246,6 +27275,42 @@
       "price": 74.0
      }
     }
+   },
+   "EgyDiscounts/14475": {
+    "t": 1798134928.0541193,
+    "deals": {
+     "B0FSKWMT1X": {
+      "seg": "bbb2dfa63c110f79",
+      "price": 13350.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24411": {
+    "t": 1798134928.0541193,
+    "deals": {
+     "B0D5MKNN6M": {
+      "seg": "8133dd5744085cf0",
+      "price": 21160.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24412": {
+    "t": 1798134928.0541193,
+    "deals": {
+     "B0HJM8QTN9": {
+      "seg": "df33198243ec9c37",
+      "price": 18287.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24413": {
+    "t": 1798134928.0541193,
+    "deals": {
+     "B09CPV16J5": {
+      "seg": "0fe21735fc8cb958",
+      "price": 24.0
+     }
+    }
    }
   },
   "repairs": {
@@ -30749,6 +30814,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FL9TF7KH?tag=offershunte0f-21",
     "price": 74.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3837": {
+    "fp": "غساله اوتوماتيك 8 كيلو من فريش|18287.00",
+    "hash": "85ed117053707086",
+    "t": 1798134928.0541193,
+    "asin": "B0HJM8QTN9",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HJM8QTN9?tag=offershunte0f-21",
+    "price": 18287.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3838": {
+    "fp": "كتاب تلوين مايي مع قلم سحري من بيونتي|24.00",
+    "hash": "c57fa46ce0490627",
+    "t": 1798134928.0541193,
+    "asin": "B09CPV16J5",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09CPV16J5?tag=offershunte0f-21",
+    "price": 24.0,
     "list_price": null,
     "disc": 0
    }
@@ -36054,6 +36141,33 @@
    "price": 74.0,
    "t": 1798134629.947609,
    "asin": "B0FL9TF7KH"
+  },
+  "B0HJM8QTN9": {
+   "tokens": [
+    "غساله",
+    "اوتوماتيك",
+    "كيلو",
+    "من",
+    "فريش"
+   ],
+   "price": 18287.0,
+   "t": 1798134928.0541193,
+   "asin": "B0HJM8QTN9"
+  },
+  "B09CPV16J5": {
+   "tokens": [
+    "كتاب",
+    "تلوين",
+    "مايي",
+    "مع",
+    "قلم",
+    "سحري",
+    "من",
+    "بيونتي"
+   ],
+   "price": 24.0,
+   "t": 1798134928.0541193,
+   "asin": "B09CPV16J5"
   }
  },
  "price_history": {
