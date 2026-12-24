@@ -12459,6 +12459,10 @@
   "B0DYZ4PKWC": {
    "price": 16.0,
    "t": 1798124443.6632838
+  },
+  "B0HJW74YQJ": {
+   "price": 179.0,
+   "t": 1798125039.141992
   }
  },
  "fps": {
@@ -15094,11 +15098,11 @@
   "فاصوليا حمراء من دريا 400 جم|32.00": 1798122630.703949,
   "قلم احمر شفاه ديزاير من سيبيل، لون كرانبيري|113.00": 1798123529.4445095,
   "القصيم شطه 130 جرام|43.86": 1798124130.7752247,
-  "عود اسنان 2 في 1 عدد 30 قطعه|16.00": 1798124435.215701
+  "عود اسنان 2 في 1 عدد 30 قطعه|16.00": 1798124435.215701,
+  "بلوزه مارسيليا مطبوعه من نسيج الجيرسيه للرجال من|179.00": 1798125032.0632477
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34746": 1797865834.661955,
    "Deals3alMashy/19416": 1797866132.0696738,
    "Deals3alMashy/19417": 1797866132.0696738,
    "Deals3alMashy/19418": 1797866731.5865715,
@@ -15770,7 +15774,8 @@
    "AmazonEgyptOffers/24395": 1798124130.7752247,
    "AmazonEgyptOffers/24396": 1798124130.7752247,
    "EgyDiscounts/14469": 1798124435.215701,
-   "Deals3alMashy/19661": 1798124739.4584265
+   "Deals3alMashy/19661": 1798124739.4584265,
+   "Deals3alMashy/19662": 1798125032.0632477
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17757,22 +17762,22 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4159,
+    "lead_read.Mego_Reviews": 4178,
     "lead_new.Mego_Reviews": 41,
-    "lead_read.Deals3alMashy": 4160,
-    "lead_new.Deals3alMashy": 75,
-    "lead_read.EgyDiscounts": 3990,
+    "lead_read.Deals3alMashy": 4180,
+    "lead_new.Deals3alMashy": 76,
+    "lead_read.EgyDiscounts": 4010,
     "lead_new.EgyDiscounts": 39,
-    "lead_read.AmazonEgyptOffers": 4160,
+    "lead_read.AmazonEgyptOffers": 4180,
     "lead_new.AmazonEgyptOffers": 64,
     "direct_split": 86,
     "direct_skip_review": 15,
     "direct_image_source_split": 15,
     "lead_published.EgyDiscounts": 11,
-    "direct_single": 84,
-    "fb_skipped_cap": 81,
-    "direct_image_source": 69,
-    "lead_published.Deals3alMashy": 38,
+    "direct_single": 85,
+    "fb_skipped_cap": 82,
+    "direct_image_source": 70,
+    "lead_published.Deals3alMashy": 39,
     "skip_on_channel": 51,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
@@ -17789,14 +17794,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T17:05:45+02:00",
+   "at": "2026-12-24T17:10:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "direct_split": 3,
-    "direct_skip_review": 3,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -22664,6 +22671,10 @@
    "Deals3alMashy/19661": {
     "h": "9f98b8a7dc9977ae",
     "t": 1798124739.4584265
+   },
+   "Deals3alMashy/19662": {
+    "h": "40862ba954e2b4cc",
+    "t": 1798125032.0632477
    }
   },
   "done": {
@@ -26468,6 +26479,15 @@
       "price": 29.0
      }
     }
+   },
+   "Deals3alMashy/19662": {
+    "t": 1798125032.0632477,
+    "deals": {
+     "B0HJW74YQJ": {
+      "seg": "e18187556b0417eb",
+      "price": 179.0
+     }
+    }
    }
   },
   "repairs": {
@@ -29553,6 +29573,17 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0DYZ4PKWC?tag=offershunte0f-21",
     "price": 16.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3799": {
+    "fp": "بلوزه مارسيليا مطبوعه من نسيج الجيرسيه للرجال من|179.00",
+    "hash": "a7d556d6c1b4e917",
+    "t": 1798125032.0632477,
+    "asin": "B0HJW74YQJ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HJW74YQJ?th=1&psc=1&tag=offershunte0f-21",
+    "price": 179.0,
     "list_price": null,
     "disc": 0
    }
@@ -34198,6 +34229,24 @@
    "price": 16.0,
    "t": 1798124435.215701,
    "asin": "B0DYZ4PKWC"
+  },
+  "B0HJW74YQJ": {
+   "tokens": [
+    "بلوزه",
+    "مارسيليا",
+    "مطبوعه",
+    "من",
+    "نسيج",
+    "الجيرسيه",
+    "للرجال",
+    "من",
+    "ال",
+    "سي",
+    "وايكيكي"
+   ],
+   "price": 179.0,
+   "t": 1798125032.0632477,
+   "asin": "B0HJW74YQJ"
   }
  },
  "price_history": {
