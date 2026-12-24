@@ -12699,6 +12699,14 @@
   "B0F9X56X62": {
    "price": 350.0,
    "t": 1798145151.9962194
+  },
+  "B09CNQ8NZ8": {
+   "price": 114.0,
+   "t": 1798145536.289289
+  },
+  "B0DZ2TVST9": {
+   "price": 107.0,
+   "t": 1798145547.1439016
   }
  },
  "fps": {
@@ -15404,7 +15412,9 @@
   "طقم بيجامه للبنات من جونيور عبوه من قطعه|519.00": 1798144838.7322297,
   "حذاء كابتير بيس للرجال من اديداس|1907.00": 1798145135.90465,
   "ماكينه حلاقه من لورد بخرطوشه 5 شفرات براس|350.00": 1798145135.90465,
-  "تيشرت بقصه ملايمه واكمام قصيره ورقبه دايريه ضيقه|104.00": 1798145430.0839503
+  "تيشرت بقصه ملايمه واكمام قصيره ورقبه دايريه ضيقه|104.00": 1798145430.0839503,
+  "قلم احمر شفاه ديزاير من سيبيل، راسبيري 04|114.00": 1798145525.9625962,
+  "احمر شفاه لونا الكريمي غير اللامع رقم 959|107.00": 1798145525.9625962
  },
  "leads": {
   "posts": {
@@ -18094,23 +18104,23 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 5490,
+    "lead_read.Mego_Reviews": 5510,
     "lead_new.Mego_Reviews": 61,
-    "lead_read.Deals3alMashy": 5560,
+    "lead_read.Deals3alMashy": 5580,
     "lead_new.Deals3alMashy": 117,
-    "lead_read.EgyDiscounts": 5349,
-    "lead_new.EgyDiscounts": 62,
-    "lead_read.AmazonEgyptOffers": 5680,
+    "lead_read.EgyDiscounts": 5368,
+    "lead_new.EgyDiscounts": 63,
+    "lead_read.AmazonEgyptOffers": 5700,
     "lead_new.AmazonEgyptOffers": 129,
-    "direct_split": 134,
+    "direct_split": 139,
     "direct_skip_review": 22,
-    "direct_image_source_split": 28,
-    "lead_published.EgyDiscounts": 21,
-    "direct_single": 154,
-    "fb_skipped_cap": 154,
+    "direct_image_source_split": 30,
+    "lead_published.EgyDiscounts": 23,
+    "direct_single": 156,
+    "fb_skipped_cap": 156,
     "direct_image_source": 129,
     "lead_published.Deals3alMashy": 72,
-    "skip_on_channel": 94,
+    "skip_on_channel": 95,
     "direct_edited_reprocess": 14,
     "direct_skip_duplicate_product": 10,
     "direct_skip_no_title": 1,
@@ -18119,28 +18129,28 @@
     "lead_published.Mego_Reviews": 34,
     "direct_skip_no_product": 5,
     "direct_skip_duplicate_caption": 11,
-    "direct_deferred_run_cap": 114,
+    "direct_deferred_run_cap": 115,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 3,
     "direct_grouped": 6
    }
   },
   "last_run": {
-   "at": "2026-12-24T22:50:49+02:00",
+   "at": "2026-12-24T22:52:34+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_split": 2,
-    "direct_skip_duplicate_product": 1,
-    "skip_on_channel": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 5,
+    "direct_image_source_split": 2,
+    "lead_published.EgyDiscounts": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "skip_on_channel": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -28208,6 +28218,23 @@
       "price": 104.0
      }
     }
+   },
+   "EgyDiscounts/14485": {
+    "t": 1798145525.9625962,
+    "deals": {
+     "B09CNQ8NZ8": {
+      "seg": "8d165126870b79bc",
+      "price": 114.0
+     },
+     "B091CVKV93": {
+      "seg": "2acd18235a1c06cf",
+      "price": 113.0
+     },
+     "B0DZ2TVST9": {
+      "seg": "f6e27c38b422bea1",
+      "price": 107.0
+     }
+    }
    }
   },
   "repairs": {
@@ -32120,6 +32147,28 @@
     "price": 104.0,
     "list_price": 129.0,
     "disc": 19
+   },
+   "3874": {
+    "fp": "قلم احمر شفاه ديزاير من سيبيل، راسبيري 04|114.00",
+    "hash": "20a8d5a9283c0fee",
+    "t": 1798145525.9625962,
+    "asin": "B09CNQ8NZ8",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B09CNQ8NZ8?th=1&tag=offershunte0f-21",
+    "price": 114.0,
+    "list_price": 250.0,
+    "disc": 54
+   },
+   "3875": {
+    "fp": "احمر شفاه لونا الكريمي غير اللامع رقم 959|107.00",
+    "hash": "9dfa3c7153325251",
+    "t": 1798145525.9625962,
+    "asin": "B0DZ2TVST9",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0DZ2TVST9?tag=offershunte0f-21",
+    "price": 107.0,
+    "list_price": 205.0,
+    "disc": 47
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -38028,6 +38077,36 @@
    "price": 104.0,
    "t": 1798145430.0839503,
    "asin": "B07XBFMWQ9"
+  },
+  "B09CNQ8NZ8": {
+   "tokens": [
+    "قلم",
+    "احمر",
+    "شفاه",
+    "ديزاير",
+    "من",
+    "سيبيل",
+    "راسبيري",
+    "04"
+   ],
+   "price": 114.0,
+   "t": 1798145525.9625962,
+   "asin": "B09CNQ8NZ8"
+  },
+  "B0DZ2TVST9": {
+   "tokens": [
+    "احمر",
+    "شفاه",
+    "لونا",
+    "الكريمي",
+    "غير",
+    "اللامع",
+    "رقم",
+    "959"
+   ],
+   "price": 107.0,
+   "t": 1798145525.9625962,
+   "asin": "B0DZ2TVST9"
   }
  },
  "price_history": {
