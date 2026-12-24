@@ -869,8 +869,8 @@
    "t": 1796595099.9021666
   },
   "B0DG2KX5FB": {
-   "price": 32.0,
-   "t": 1795364280.172427
+   "price": 26.0,
+   "t": 1798134059.795938
   },
   "B0CPT5TB7K": {
    "price": 470.0,
@@ -7857,8 +7857,8 @@
    "t": 1796944987.1331422
   },
   "B0CNKJTV1X": {
-   "price": 1171.06,
-   "t": 1796945234.0589833
+   "price": 800.0,
+   "t": 1798134073.9921165
   },
   "B01LSOCSO2": {
    "price": 970.0,
@@ -15231,7 +15231,9 @@
   "موزع مياه ساخن وبارد مع خزانه من سوناي،|5318.00": 1798133457.0100298,
   "فلتر دش philips water مدمج awp1775bk، سعه 50|2990.00": 1798133457.0100298,
   "فرن قلي هوايي وبخار nutricook steami xnc st330k|13350.00": 1798133727.549818,
-  "تجفيف سريع لطلاء الاظافر 75 مل|312.00": 1798133727.549818
+  "تجفيف سريع لطلاء الاظافر 75 مل|312.00": 1798133727.549818,
+  "مرطب شفاه ديب كير|26.00": 1798134051.5317733,
+  "سيروم فيتامين اكتيف سي جي من افين|800.00": 1798134051.5317733
  },
  "leads": {
   "posts": {
@@ -15897,7 +15899,9 @@
    "EgyDiscounts/14472": 1798133130.660729,
    "Deals3alMashy/19679": 1798133457.0100298,
    "Deals3alMashy/19680": 1798133457.0100298,
-   "Mego_Reviews/34958": 1798133727.549818
+   "Mego_Reviews/34958": 1798133727.549818,
+   "EgyDiscounts/14473": 1798134051.5317733,
+   "AmazonEgyptOffers/24403": 1798134051.5317733
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17884,56 +17888,57 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4748,
+    "lead_read.Mego_Reviews": 4767,
     "lead_new.Mego_Reviews": 47,
-    "lead_read.Deals3alMashy": 4780,
+    "lead_read.Deals3alMashy": 4800,
     "lead_new.Deals3alMashy": 100,
-    "lead_read.EgyDiscounts": 4608,
-    "lead_new.EgyDiscounts": 44,
-    "lead_read.AmazonEgyptOffers": 4780,
-    "lead_new.AmazonEgyptOffers": 81,
-    "direct_split": 111,
+    "lead_read.EgyDiscounts": 4627,
+    "lead_new.EgyDiscounts": 45,
+    "lead_read.AmazonEgyptOffers": 4800,
+    "lead_new.AmazonEgyptOffers": 88,
+    "direct_split": 113,
     "direct_skip_review": 17,
-    "direct_image_source_split": 25,
-    "lead_published.EgyDiscounts": 14,
-    "direct_single": 113,
-    "fb_skipped_cap": 111,
-    "direct_image_source": 91,
+    "direct_image_source_split": 26,
+    "lead_published.EgyDiscounts": 15,
+    "direct_single": 115,
+    "fb_skipped_cap": 113,
+    "direct_image_source": 92,
     "lead_published.Deals3alMashy": 61,
-    "skip_on_channel": 62,
+    "skip_on_channel": 63,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
     "direct_skip_no_title": 1,
-    "lead_published.AmazonEgyptOffers": 15,
+    "lead_published.AmazonEgyptOffers": 16,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 27,
     "direct_skip_no_product": 5,
     "direct_skip_duplicate_caption": 11,
-    "direct_deferred_run_cap": 89,
+    "direct_deferred_run_cap": 95,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 1,
     "direct_grouped": 4
    }
   },
   "last_run": {
-   "at": "2026-12-24T19:35:58+02:00",
+   "at": "2026-12-24T19:41:21+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 1,
     "direct_split": 2,
+    "skip_on_channel": 1,
     "direct_image_source_split": 1,
     "lead_published.EgyDiscounts": 1,
-    "direct_deferred_run_cap": 6,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 5
+    "lead_new.AmazonEgyptOffers": 7,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 6
    }
   },
   "block_log": [
@@ -22933,6 +22938,14 @@
    "Mego_Reviews/34958": {
     "h": "39a6308e047a1099",
     "t": 1798133727.549818
+   },
+   "EgyDiscounts/14473": {
+    "h": "e6853b25880b9427",
+    "t": 1798134051.5317733
+   },
+   "AmazonEgyptOffers/24403": {
+    "h": "382b02079b892109",
+    "t": 1798134051.5317733
    }
   },
   "done": {
@@ -27085,11 +27098,24 @@
     }
    },
    "EgyDiscounts/14473": {
-    "t": 1798133727.549818,
+    "t": 1798134051.5317733,
     "deals": {
      "B0020058GO": {
-      "seg": "15a11dea73195f97",
+      "seg": "9b644491a09d83e5",
       "price": 312.0
+     },
+     "B0DG2KX5FB": {
+      "seg": "d292f1adf32dc8b5",
+      "price": 26.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24403": {
+    "t": 1798134051.5317733,
+    "deals": {
+     "B0CNKJTV1X": {
+      "seg": "19ab90c2f2c854fb",
+      "price": 800.0
      }
     }
    }
@@ -30531,6 +30557,28 @@
     "price": 312.0,
     "list_price": 570.0,
     "disc": 45
+   },
+   "3831": {
+    "fp": "مرطب شفاه ديب كير|26.00",
+    "hash": "d2e8206b0cc02569",
+    "t": 1798134051.5317733,
+    "asin": "B0DG2KX5FB",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0DG2KX5FB?tag=offershunte0f-21",
+    "price": 26.0,
+    "list_price": 55.0,
+    "disc": 52
+   },
+   "3832": {
+    "fp": "سيروم فيتامين اكتيف سي جي من افين|800.00",
+    "hash": "e0eb94f7c586fc9c",
+    "t": 1798134051.5317733,
+    "asin": "B0CNKJTV1X",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CNKJTV1X?psc=1&tag=offershunte0f-21",
+    "price": 800.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -35748,6 +35796,31 @@
    "price": 312.0,
    "t": 1798133727.549818,
    "asin": "B0020058GO"
+  },
+  "B0DG2KX5FB": {
+   "tokens": [
+    "مرطب",
+    "شفاه",
+    "ديب",
+    "كير"
+   ],
+   "price": 26.0,
+   "t": 1798134051.5317733,
+   "asin": "B0DG2KX5FB"
+  },
+  "B0CNKJTV1X": {
+   "tokens": [
+    "سيروم",
+    "فيتامين",
+    "اكتيف",
+    "سي",
+    "جي",
+    "من",
+    "افين"
+   ],
+   "price": 800.0,
+   "t": 1798134051.5317733,
+   "asin": "B0CNKJTV1X"
   }
  },
  "price_history": {
