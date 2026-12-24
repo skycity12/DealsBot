@@ -12439,6 +12439,10 @@
   "B0F2JB97CD": {
    "price": 214.0,
    "t": 1798121141.5494132
+  },
+  "B0DWG3KW1B": {
+   "price": 110.0,
+   "t": 1798121471.0466883
   }
  },
  "fps": {
@@ -15066,12 +15070,11 @@
   "شهد ارجل دجاج كامله طازجه، 1 كجم|137.00": 1798118429.2628174,
   "نشا ذره نقي ايزي كوك من حلو الشام،|22.00": 1798120223.969978,
   "ديدوس كوكيز الفواكه شيكولاته بيضاء 16 قطعه|95.50": 1798120831.2366903,
-  "كريم لتقويه والتحكم بتلف الشعر 400 مل من|214.00": 1798121133.6814368
+  "كريم لتقويه والتحكم بتلف الشعر 400 مل من|214.00": 1798121133.6814368,
+  "بلسم جليس اكوا ريفايف المرطب للشعر 360 مل|110.00": 1798121461.236518
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19414": 1797862230.1539094,
-   "Deals3alMashy/19415": 1797862230.1539094,
    "EgyDiscounts/14388": 1797862832.6783307,
    "AmazonEgyptOffers/24219": 1797863447.720767,
    "EgyDiscounts/14389": 1797863728.2579644,
@@ -15736,13 +15739,14 @@
    "AmazonEgyptOffers/24385": 1798117532.0217333,
    "AmazonEgyptOffers/24386": 1798117532.0217333,
    "AmazonEgyptOffers/24387": 1798117832.9448867,
-   "EgyDiscounts/14464": 1798118127.2771297,
+   "EgyDiscounts/14464": 1798121461.236518,
    "AmazonEgyptOffers/24388": 1798118429.2628174,
    "AmazonEgyptOffers/24389": 1798119629.3579261,
    "Deals3alMashy/19659": 1798120223.969978,
    "EgyDiscounts/14465": 1798120831.2366903,
    "AmazonEgyptOffers/24390": 1798120831.2366903,
-   "EgyDiscounts/14466": 1798121133.6814368
+   "EgyDiscounts/14466": 1798121461.236518,
+   "Mego_Reviews/34948": 1798121461.236518
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17729,24 +17733,24 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3920,
-    "lead_new.Mego_Reviews": 37,
-    "lead_read.Deals3alMashy": 3920,
+    "lead_read.Mego_Reviews": 3940,
+    "lead_new.Mego_Reviews": 38,
+    "lead_read.Deals3alMashy": 3940,
     "lead_new.Deals3alMashy": 73,
-    "lead_read.EgyDiscounts": 3750,
-    "lead_new.EgyDiscounts": 35,
-    "lead_read.AmazonEgyptOffers": 3920,
+    "lead_read.EgyDiscounts": 3770,
+    "lead_new.EgyDiscounts": 37,
+    "lead_read.AmazonEgyptOffers": 3940,
     "lead_new.AmazonEgyptOffers": 57,
-    "direct_split": 75,
+    "direct_split": 79,
     "direct_skip_review": 11,
-    "direct_image_source_split": 13,
-    "lead_published.EgyDiscounts": 9,
-    "direct_single": 76,
+    "direct_image_source_split": 14,
+    "lead_published.EgyDiscounts": 10,
+    "direct_single": 77,
     "fb_skipped_cap": 74,
     "direct_image_source": 63,
     "lead_published.Deals3alMashy": 37,
-    "skip_on_channel": 41,
-    "direct_edited_reprocess": 8,
+    "skip_on_channel": 45,
+    "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 9,
@@ -17761,18 +17765,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T16:05:50+02:00",
+   "at": "2026-12-24T16:11:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "skip_on_channel": 4,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
+    "direct_edited_reprocess": 2,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 1,
-    "direct_image_source": 1,
+    "lead_new.EgyDiscounts": 2,
+    "direct_split": 4,
+    "direct_image_source_split": 1,
     "lead_published.EgyDiscounts": 1,
     "direct_single": 1,
-    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -22556,8 +22562,8 @@
     "t": 1798117832.9448867
    },
    "EgyDiscounts/14464": {
-    "h": "e17c644ee9208c19",
-    "t": 1798118127.2771297
+    "h": "d3304701b00dff6c",
+    "t": 1798121461.236518
    },
    "AmazonEgyptOffers/24388": {
     "h": "5ad64525b73202bd",
@@ -22580,8 +22586,12 @@
     "t": 1798120831.2366903
    },
    "EgyDiscounts/14466": {
-    "h": "a4a9b82f51f1686d",
-    "t": 1798121133.6814368
+    "h": "cb11d8ab7bc74f8b",
+    "t": 1798121461.236518
+   },
+   "Mego_Reviews/34948": {
+    "h": "87015c172348a6e7",
+    "t": 1798121461.236518
    }
   },
   "done": {
@@ -26164,14 +26174,14 @@
     }
    },
    "EgyDiscounts/14464": {
-    "t": 1798118127.2771297,
+    "t": 1798121461.236518,
     "deals": {
      "B0H23KXC4N": {
-      "seg": "7700ad44e9fa5512",
+      "seg": "8974ddc312812dc1",
       "price": 1.0
      },
      "B06XHPMN71": {
-      "seg": "4977e260fc992f10",
+      "seg": "9df9cf61d7774c97",
       "price": 1.0
      }
     }
@@ -26238,11 +26248,24 @@
     }
    },
    "EgyDiscounts/14466": {
-    "t": 1798121133.6814368,
+    "t": 1798121461.236518,
     "deals": {
      "B0F2JB97CD": {
-      "seg": "1899bb055d1d4850",
+      "seg": "bf7ece19b05775b3",
       "price": 214.0
+     },
+     "B0DWG3KW1B": {
+      "seg": "db6fac486cec959e",
+      "price": 110.0
+     }
+    }
+   },
+   "Mego_Reviews/34948": {
+    "t": 1798121461.236518,
+    "deals": {
+     "B0GXG44PGS": {
+      "seg": "4d0ff89b543f3e21",
+      "price": 129.0
      }
     }
    }
@@ -29242,6 +29265,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0F2JB97CD?tag=offershunte0f-21",
     "price": 214.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3791": {
+    "fp": "بلسم جليس اكوا ريفايف المرطب للشعر 360 مل|110.00",
+    "hash": "474d71afbe215df2",
+    "t": 1798121461.236518,
+    "asin": "B0DWG3KW1B",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0DWG3KW1B?tag=offershunte0f-21",
+    "price": 110.0,
     "list_price": null,
     "disc": 0
    }
@@ -33764,6 +33798,21 @@
    "price": 214.0,
    "t": 1798121133.6814368,
    "asin": "B0F2JB97CD"
+  },
+  "B0DWG3KW1B": {
+   "tokens": [
+    "بلسم",
+    "جليس",
+    "اكوا",
+    "ريفايف",
+    "المرطب",
+    "للشعر",
+    "360",
+    "مل"
+   ],
+   "price": 110.0,
+   "t": 1798121461.236518,
+   "asin": "B0DWG3KW1B"
   }
  },
  "price_history": {
