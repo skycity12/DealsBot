@@ -6290,7 +6290,7 @@
   },
   "B0C575QMX5": {
    "price": 9800.0,
-   "t": 1796679057.016201
+   "t": 1798132249.0378687
   },
   "B08YY2N5ZV": {
    "price": 102.79,
@@ -12539,6 +12539,10 @@
   "B0H6CY7HTN": {
    "price": 27.0,
    "t": 1798131951.740839
+  },
+  "B08WLCQV5C": {
+   "price": 27.0,
+   "t": 1798132237.2073114
   }
  },
  "fps": {
@@ -15194,12 +15198,12 @@
   "دواسه باب ناعمه مضاده للانزلاق ومستطيله الشكل من|239.00": 1798131343.0829575,
   "مجموعه بكره ازاله الوبر شديده الالتصاق، مزيل وبر|143.00": 1798131630.2081203,
   "قفاز واقي بمقاس وسط بلون متعدد الالوان مصنوع|53.00": 1798131931.194859,
-  "مجموعه ممسحه نوافذ متعدده الاغراض بمقبض مريح للزجاج|27.00": 1798131931.194859
+  "مجموعه ممسحه نوافذ متعدده الاغراض بمقبض مريح للزجاج|27.00": 1798131931.194859,
+  "مجموعه فرش سلك صغيره للتنظيف بيد بلاستيك من|27.00": 1798132228.0347805,
+  "سلسله 4، مكنسه كهرباييه بدون كيس، برو باور،|9800.00": 1798132228.0347805
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34764": 1797873028.9702659,
-   "Deals3alMashy/19439": 1797873028.9702659,
    "Deals3alMashy/19440": 1797873329.611767,
    "Deals3alMashy/19441": 1797877245.8730202,
    "Deals3alMashy/19442": 1797877245.8730202,
@@ -15852,7 +15856,9 @@
    "Deals3alMashy/19671": 1798131343.0829575,
    "Deals3alMashy/19672": 1798131343.0829575,
    "Deals3alMashy/19673": 1798131630.2081203,
-   "AmazonEgyptOffers/24400": 1798131630.2081203
+   "AmazonEgyptOffers/24400": 1798131630.2081203,
+   "Deals3alMashy/19674": 1798132228.0347805,
+   "Deals3alMashy/19675": 1798132228.0347805
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17839,23 +17845,23 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4634,
+    "lead_read.Mego_Reviews": 4653,
     "lead_new.Mego_Reviews": 46,
-    "lead_read.Deals3alMashy": 4660,
-    "lead_new.Deals3alMashy": 93,
-    "lead_read.EgyDiscounts": 4490,
+    "lead_read.Deals3alMashy": 4680,
+    "lead_new.Deals3alMashy": 95,
+    "lead_read.EgyDiscounts": 4510,
     "lead_new.EgyDiscounts": 41,
-    "lead_read.AmazonEgyptOffers": 4660,
+    "lead_read.AmazonEgyptOffers": 4680,
     "lead_new.AmazonEgyptOffers": 70,
-    "direct_split": 102,
+    "direct_split": 105,
     "direct_skip_review": 16,
-    "direct_image_source_split": 22,
+    "direct_image_source_split": 23,
     "lead_published.EgyDiscounts": 12,
-    "direct_single": 104,
-    "fb_skipped_cap": 101,
-    "direct_image_source": 84,
-    "lead_published.Deals3alMashy": 54,
-    "skip_on_channel": 59,
+    "direct_single": 106,
+    "fb_skipped_cap": 103,
+    "direct_image_source": 85,
+    "lead_published.Deals3alMashy": 56,
+    "skip_on_channel": 61,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
     "direct_skip_no_title": 1,
@@ -17871,18 +17877,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T19:06:01+02:00",
+   "at": "2026-12-24T19:10:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 2,
     "direct_split": 3,
-    "direct_image_source_split": 2,
+    "skip_on_channel": 2,
+    "direct_image_source_split": 1,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 2,
+    "direct_image_source": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -22842,6 +22849,14 @@
    "AmazonEgyptOffers/24400": {
     "h": "e0f483df8fbca680",
     "t": 1798131630.2081203
+   },
+   "Deals3alMashy/19674": {
+    "h": "9e9028994557f198",
+    "t": 1798132228.0347805
+   },
+   "Deals3alMashy/19675": {
+    "h": "c79acf3f6bb531fd",
+    "t": 1798132228.0347805
    }
   },
   "done": {
@@ -26883,15 +26898,28 @@
     }
    },
    "Deals3alMashy/19674": {
-    "t": 1798131931.194859,
+    "t": 1798132228.0347805,
     "deals": {
      "B0F1FNCWZH": {
-      "seg": "af54f7633059b629",
+      "seg": "0ca978f4d5599a6f",
       "price": 53.0
      },
      "B0H6CY7HTN": {
-      "seg": "4e6117bc04230b29",
+      "seg": "519610cb0900cc4f",
       "price": 27.0
+     },
+     "B08WLCQV5C": {
+      "seg": "c5e3cc3105fae7b5",
+      "price": 27.0
+     }
+    }
+   },
+   "Deals3alMashy/19675": {
+    "t": 1798132228.0347805,
+    "deals": {
+     "B0C575QMX5": {
+      "seg": "693d297d21d2816b",
+      "price": 9800.0
      }
     }
    }
@@ -30223,6 +30251,28 @@
     "price": 27.0,
     "list_price": 69.0,
     "disc": 60
+   },
+   "3821": {
+    "fp": "مجموعه فرش سلك صغيره للتنظيف بيد بلاستيك من|27.00",
+    "hash": "40dfecb8902a9fd8",
+    "t": 1798132228.0347805,
+    "asin": "B08WLCQV5C",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B08WLCQV5C?tag=offershunte0f-21",
+    "price": 27.0,
+    "list_price": 62.0,
+    "disc": 56
+   },
+   "3822": {
+    "fp": "سلسله 4، مكنسه كهرباييه بدون كيس، برو باور،|9800.00",
+    "hash": "f68dc9030ff0022a",
+    "t": 1798132228.0347805,
+    "asin": "B0C575QMX5",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0C575QMX5?tag=offershunte0f-21",
+    "price": 9800.0,
+    "list_price": 12319.0,
+    "disc": 20
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -35262,6 +35312,42 @@
    "price": 27.0,
    "t": 1798131931.194859,
    "asin": "B0H6CY7HTN"
+  },
+  "B08WLCQV5C": {
+   "tokens": [
+    "مجموعه",
+    "فرش",
+    "سلك",
+    "صغيره",
+    "للتنظيف",
+    "بيد",
+    "بلاستيك",
+    "من",
+    "اجفا",
+    "قطع",
+    "متعدده",
+    "الالوان"
+   ],
+   "price": 27.0,
+   "t": 1798132228.0347805,
+   "asin": "B08WLCQV5C"
+  },
+  "B0C575QMX5": {
+   "tokens": [
+    "سلسله",
+    "مكنسه",
+    "كهرباييه",
+    "بدون",
+    "كيس",
+    "برو",
+    "باور",
+    "اسود",
+    "من",
+    "بوش"
+   ],
+   "price": 9800.0,
+   "t": 1798132228.0347805,
+   "asin": "B0C575QMX5"
   }
  },
  "price_history": {
