@@ -12327,6 +12327,14 @@
   "B0BP87NYYP": {
    "price": 1949.0,
    "t": 1798110050.0296235
+  },
+  "B0FN8H9YJ6": {
+   "price": 83.0,
+   "t": 1798110350.8243434
+  },
+  "B084BZH44H": {
+   "price": 56.0,
+   "t": 1798110362.4784992
   }
  },
  "fps": {
@@ -14915,13 +14923,12 @@
   "كريم مرطب سكين اكتيف، 4 فيتامين سي ونياسيناميد،|155.00": 1798109440.1800854,
   "جارنييه سكين اكتيف، كريم مرطب فريش و بلامب،|135.00": 1798109440.1800854,
   "محول قابس عالمي z4 من بلاستيك ايه بي|99.00": 1798110031.1922107,
-  "جهاز بخار محمول باليد فيليبس 1000 من فيليبس|1949.00": 1798110031.1922107
+  "جهاز بخار محمول باليد فيليبس 1000 من فيليبس|1949.00": 1798110031.1922107,
+  "مسحوق شوكولاته من نسكويك|83.00": 1798110342.5299385,
+  "مايونيز بالكاتشب من هاينز، 285 جرام|56.00": 1798110342.5299385
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34734": 1797851131.318039,
-   "Deals3alMashy/19397": 1797851131.318039,
-   "EgyDiscounts/14375": 1797851131.318039,
    "Mego_Reviews/34735": 1797851727.1077135,
    "Deals3alMashy/19398": 1797851727.1077135,
    "Deals3alMashy/19399": 1797852028.5233328,
@@ -15584,7 +15591,9 @@
    "EgyDiscounts/14454": 1798109440.1800854,
    "EgyDiscounts/14455": 1798109731.0432544,
    "Deals3alMashy/19638": 1798110031.1922107,
-   "Deals3alMashy/19639": 1798110031.1922107
+   "Deals3alMashy/19639": 1798110031.1922107,
+   "Deals3alMashy/19640": 1798110342.5299385,
+   "EgyDiscounts/14457": 1798110342.5299385
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17571,22 +17580,22 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3180,
+    "lead_read.Mego_Reviews": 3200,
     "lead_new.Mego_Reviews": 26,
-    "lead_read.Deals3alMashy": 3180,
-    "lead_new.Deals3alMashy": 28,
-    "lead_read.EgyDiscounts": 3021,
-    "lead_new.EgyDiscounts": 20,
-    "lead_read.AmazonEgyptOffers": 3180,
+    "lead_read.Deals3alMashy": 3200,
+    "lead_new.Deals3alMashy": 30,
+    "lead_read.EgyDiscounts": 3040,
+    "lead_new.EgyDiscounts": 22,
+    "lead_read.AmazonEgyptOffers": 3200,
     "lead_new.AmazonEgyptOffers": 4,
-    "direct_split": 31,
+    "direct_split": 35,
     "direct_skip_review": 10,
-    "direct_image_source_split": 5,
+    "direct_image_source_split": 7,
     "lead_published.EgyDiscounts": 6,
-    "direct_single": 37,
-    "fb_skipped_cap": 35,
+    "direct_single": 39,
+    "fb_skipped_cap": 37,
     "direct_image_source": 31,
-    "lead_published.Deals3alMashy": 16,
+    "lead_published.Deals3alMashy": 18,
     "skip_on_channel": 12,
     "direct_edited_reprocess": 6,
     "direct_skip_duplicate_product": 4,
@@ -17594,26 +17603,29 @@
     "lead_published.AmazonEgyptOffers": 1,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 14,
-    "direct_skip_no_product": 1,
+    "direct_skip_no_product": 2,
     "direct_skip_duplicate_caption": 4,
-    "direct_deferred_run_cap": 7,
+    "direct_deferred_run_cap": 9,
     "direct_skip_fingerprint": 1,
     "direct_image_ok": 1
    }
   },
   "last_run": {
-   "at": "2026-12-24T13:00:59+02:00",
+   "at": "2026-12-24T13:06:12+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
+    "direct_split": 4,
+    "direct_image_source_split": 2,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 2,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 2,
+    "direct_skip_no_product": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -22183,6 +22195,14 @@
    "Deals3alMashy/19639": {
     "h": "9a8218b467f93c87",
     "t": 1798110031.1922107
+   },
+   "Deals3alMashy/19640": {
+    "h": "c096859def9ffd5f",
+    "t": 1798110342.5299385
+   },
+   "EgyDiscounts/14457": {
+    "h": "7bb7dd26caf2899b",
+    "t": 1798110342.5299385
    }
   },
   "done": {
@@ -25256,6 +25276,19 @@
       "price": 1949.0
      }
     }
+   },
+   "Deals3alMashy/19640": {
+    "t": 1798110342.5299385,
+    "deals": {
+     "B0FN8H9YJ6": {
+      "seg": "cb9ee110f4916581",
+      "price": 83.0
+     },
+     "B084BZH44H": {
+      "seg": "9aa2cfff2dc46d3c",
+      "price": 56.0
+     }
+    }
    }
   },
   "repairs": {
@@ -27815,6 +27848,28 @@
     "price": 1949.0,
     "list_price": 2350.0,
     "disc": 17
+   },
+   "3751": {
+    "fp": "مسحوق شوكولاته من نسكويك|83.00",
+    "hash": "80135f7f3198128b",
+    "t": 1798110342.5299385,
+    "asin": "B0FN8H9YJ6",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FN8H9YJ6?psc=1&tag=offershunte0f-21",
+    "price": 83.0,
+    "list_price": 108.0,
+    "disc": 23
+   },
+   "3752": {
+    "fp": "مايونيز بالكاتشب من هاينز، 285 جرام|56.00",
+    "hash": "c8c0a3afe6287190",
+    "t": 1798110342.5299385,
+    "asin": "B084BZH44H",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B084BZH44H?th=1&tag=offershunte0f-21",
+    "price": 56.0,
+    "list_price": 74.0,
+    "disc": 24
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -31632,6 +31687,30 @@
    "price": 1949.0,
    "t": 1798110031.1922107,
    "asin": "B0BP87NYYP"
+  },
+  "B0FN8H9YJ6": {
+   "tokens": [
+    "مسحوق",
+    "شوكولاته",
+    "من",
+    "نسكويك"
+   ],
+   "price": 83.0,
+   "t": 1798110342.5299385,
+   "asin": "B0FN8H9YJ6"
+  },
+  "B084BZH44H": {
+   "tokens": [
+    "مايونيز",
+    "بالكاتشب",
+    "من",
+    "هاينز",
+    "285",
+    "جرام"
+   ],
+   "price": 56.0,
+   "t": 1798110342.5299385,
+   "asin": "B084BZH44H"
   }
  },
  "price_history": {
