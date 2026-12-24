@@ -12347,6 +12347,14 @@
   "B0CKRWFVP3": {
    "price": 1375.0,
    "t": 1798111843.2159173
+  },
+  "grp:c747d3ca1a3699e4": {
+   "price": 1.0,
+   "t": 1798112434.9732718
+  },
+  "B0DRSM8Q7J": {
+   "price": 859.0,
+   "t": 1798112449.938472
   }
  },
  "fps": {
@@ -14943,12 +14951,11 @@
   "طقم اواني طبخ من تروفال، ستانلس ستيل باللون|2799.00": 1798110943.8812306,
   "مكواه بخار للملابس برو ستايل كير من تيفال،|5206.00": 1798110943.8812306,
   "حليب رقم 3 لنمو للاطفال من عمر 12|89.00": 1798111526.749217,
-  "ببرونات مع حلمه استجابه طبيعيه من فيليبس افينت|1375.00": 1798111838.192015
+  "ببرونات مع حلمه استجابه طبيعيه من فيليبس افينت|1375.00": 1798111838.192015,
+  "شوايه جرانيت 28 سم من كوكين عبود رمادي|859.00": 1798112428.5974288
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34736": 1797852947.7537918,
-   "Deals3alMashy/19402": 1797852947.7537918,
    "Mego_Reviews/34737": 1797853531.5672278,
    "Deals3alMashy/19403": 1797853531.5672278,
    "Deals3alMashy/19404": 1797853531.5672278,
@@ -15615,7 +15622,9 @@
    "Mego_Reviews/34938": 1798111526.749217,
    "Deals3alMashy/19645": 1798111526.749217,
    "EgyDiscounts/14459": 1798111838.192015,
-   "AmazonEgyptOffers/24371": 1798111838.192015
+   "AmazonEgyptOffers/24371": 1798111838.192015,
+   "Mego_Reviews/34939": 1798112428.5974288,
+   "AmazonEgyptOffers/24372": 1798112428.5974288
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17602,47 +17611,55 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3320,
-    "lead_new.Mego_Reviews": 28,
-    "lead_read.Deals3alMashy": 3320,
+    "lead_read.Mego_Reviews": 3340,
+    "lead_new.Mego_Reviews": 29,
+    "lead_read.Deals3alMashy": 3340,
     "lead_new.Deals3alMashy": 37,
-    "lead_read.EgyDiscounts": 3154,
+    "lead_read.EgyDiscounts": 3173,
     "lead_new.EgyDiscounts": 27,
-    "lead_read.AmazonEgyptOffers": 3320,
-    "lead_new.AmazonEgyptOffers": 5,
+    "lead_read.AmazonEgyptOffers": 3340,
+    "lead_new.AmazonEgyptOffers": 7,
     "direct_split": 41,
     "direct_skip_review": 11,
     "direct_image_source_split": 7,
     "lead_published.EgyDiscounts": 7,
-    "direct_single": 45,
-    "fb_skipped_cap": 43,
-    "direct_image_source": 37,
+    "direct_single": 46,
+    "fb_skipped_cap": 45,
+    "direct_image_source": 39,
     "lead_published.Deals3alMashy": 22,
     "skip_on_channel": 14,
     "direct_edited_reprocess": 7,
     "direct_skip_duplicate_product": 6,
     "direct_skip_no_title": 1,
-    "lead_published.AmazonEgyptOffers": 1,
+    "lead_published.AmazonEgyptOffers": 2,
     "direct_skip_quiet": 17,
-    "lead_published.Mego_Reviews": 15,
+    "lead_published.Mego_Reviews": 16,
     "direct_skip_no_product": 3,
     "direct_skip_duplicate_caption": 4,
-    "direct_deferred_run_cap": 13,
+    "direct_deferred_run_cap": 14,
     "direct_skip_fingerprint": 1,
-    "direct_image_ok": 1
+    "direct_image_ok": 1,
+    "direct_grouped": 1
    }
   },
   "last_run": {
-   "at": "2026-12-24T13:35:33+02:00",
+   "at": "2026-12-24T13:40:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -22258,6 +22275,14 @@
    "AmazonEgyptOffers/24371": {
     "h": "c56f7a1424510c91",
     "t": 1798111838.192015
+   },
+   "Mego_Reviews/34939": {
+    "h": "efe4782e470d5c34",
+    "t": 1798112428.5974288
+   },
+   "AmazonEgyptOffers/24372": {
+    "h": "dbc5c408ee07ea28",
+    "t": 1798112428.5974288
    }
   },
   "done": {
@@ -25438,6 +25463,24 @@
       "price": 34.99
      }
     }
+   },
+   "Mego_Reviews/34939": {
+    "t": 1798112428.5974288,
+    "deals": {
+     "grp:c747d3ca1a3699e4": {
+      "seg": "fb5053ec486c13e7",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24372": {
+    "t": 1798112428.5974288,
+    "deals": {
+     "B0DRSM8Q7J": {
+      "seg": "088553d40885c27d",
+      "price": 859.0
+     }
+    }
    }
   },
   "repairs": {
@@ -28083,6 +28126,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CKRWFVP3?tag=offershunte0f-21",
     "price": 1375.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3759": {
+    "fp": null,
+    "hash": "4be0f4e4a44e3ada",
+    "t": 1798112428.5974288,
+    "asin": "grp:c747d3ca1a3699e4",
+    "img": "source",
+    "link": "https://www.amazon.eg/-/ar/gp/goldbox?tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "3760": {
+    "fp": "شوايه جرانيت 28 سم من كوكين عبود رمادي|859.00",
+    "hash": "1e444a2507ffe949",
+    "t": 1798112428.5974288,
+    "asin": "B0DRSM8Q7J",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DRSM8Q7J?tag=offershunte0f-21",
+    "price": 859.0,
     "list_price": null,
     "disc": 0
    }
@@ -32056,6 +32121,21 @@
    "price": 1375.0,
    "t": 1798111838.192015,
    "asin": "B0CKRWFVP3"
+  },
+  "B0DRSM8Q7J": {
+   "tokens": [
+    "شوايه",
+    "جرانيت",
+    "28",
+    "سم",
+    "من",
+    "كوكين",
+    "عبود",
+    "رمادي"
+   ],
+   "price": 859.0,
+   "t": 1798112428.5974288,
+   "asin": "B0DRSM8Q7J"
   }
  },
  "price_history": {
