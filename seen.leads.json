@@ -12319,6 +12319,14 @@
   "B0H1CHHY4M": {
    "price": 135.0,
    "t": 1798109460.2696784
+  },
+  "B078GWTVV5": {
+   "price": 99.0,
+   "t": 1798110037.6835423
+  },
+  "B0BP87NYYP": {
+   "price": 1949.0,
+   "t": 1798110050.0296235
   }
  },
  "fps": {
@@ -14905,11 +14913,12 @@
   "لقطه زجاجه مايونيز ترافل توب داون سكويزي من|114.00": 1798108227.9524202,
   "مجموعه لعب عروسات لزوجان الموضه ستار جيرل لافلي|204.00": 1798108531.2703993,
   "كريم مرطب سكين اكتيف، 4 فيتامين سي ونياسيناميد،|155.00": 1798109440.1800854,
-  "جارنييه سكين اكتيف، كريم مرطب فريش و بلامب،|135.00": 1798109440.1800854
+  "جارنييه سكين اكتيف، كريم مرطب فريش و بلامب،|135.00": 1798109440.1800854,
+  "محول قابس عالمي z4 من بلاستيك ايه بي|99.00": 1798110031.1922107,
+  "جهاز بخار محمول باليد فيليبس 1000 من فيليبس|1949.00": 1798110031.1922107
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19396": 1797850827.9662614,
    "Mego_Reviews/34734": 1797851131.318039,
    "Deals3alMashy/19397": 1797851131.318039,
    "EgyDiscounts/14375": 1797851131.318039,
@@ -15573,7 +15582,9 @@
    "Mego_Reviews/34935": 1798109127.8226202,
    "Mego_Reviews/34936": 1798109440.1800854,
    "EgyDiscounts/14454": 1798109440.1800854,
-   "EgyDiscounts/14455": 1798109731.0432544
+   "EgyDiscounts/14455": 1798109731.0432544,
+   "Deals3alMashy/19638": 1798110031.1922107,
+   "Deals3alMashy/19639": 1798110031.1922107
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17560,22 +17571,22 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3160,
+    "lead_read.Mego_Reviews": 3180,
     "lead_new.Mego_Reviews": 26,
-    "lead_read.Deals3alMashy": 3160,
-    "lead_new.Deals3alMashy": 26,
-    "lead_read.EgyDiscounts": 3002,
+    "lead_read.Deals3alMashy": 3180,
+    "lead_new.Deals3alMashy": 28,
+    "lead_read.EgyDiscounts": 3021,
     "lead_new.EgyDiscounts": 20,
-    "lead_read.AmazonEgyptOffers": 3160,
+    "lead_read.AmazonEgyptOffers": 3180,
     "lead_new.AmazonEgyptOffers": 4,
     "direct_split": 31,
     "direct_skip_review": 10,
     "direct_image_source_split": 5,
     "lead_published.EgyDiscounts": 6,
-    "direct_single": 35,
-    "fb_skipped_cap": 33,
-    "direct_image_source": 29,
-    "lead_published.Deals3alMashy": 14,
+    "direct_single": 37,
+    "fb_skipped_cap": 35,
+    "direct_image_source": 31,
+    "lead_published.Deals3alMashy": 16,
     "skip_on_channel": 12,
     "direct_edited_reprocess": 6,
     "direct_skip_duplicate_product": 4,
@@ -17591,16 +17602,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T12:55:35+02:00",
+   "at": "2026-12-24T13:00:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
-    "direct_edited_reprocess": 1,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 1,
-    "skip_on_channel": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -22162,6 +22175,14 @@
    "EgyDiscounts/14455": {
     "h": "37312ddc82522adb",
     "t": 1798109731.0432544
+   },
+   "Deals3alMashy/19638": {
+    "h": "679882f5b7882d1a",
+    "t": 1798110031.1922107
+   },
+   "Deals3alMashy/19639": {
+    "h": "9a8218b467f93c87",
+    "t": 1798110031.1922107
    }
   },
   "done": {
@@ -25217,6 +25238,24 @@
       "price": 135.0
      }
     }
+   },
+   "Deals3alMashy/19638": {
+    "t": 1798110031.1922107,
+    "deals": {
+     "B078GWTVV5": {
+      "seg": "a691c2c215ad734b",
+      "price": 99.0
+     }
+    }
+   },
+   "Deals3alMashy/19639": {
+    "t": 1798110031.1922107,
+    "deals": {
+     "B0BP87NYYP": {
+      "seg": "137bea6e9f32daa1",
+      "price": 1949.0
+     }
+    }
    }
   },
   "repairs": {
@@ -27754,6 +27793,28 @@
     "price": 135.0,
     "list_price": 270.0,
     "disc": 50
+   },
+   "3749": {
+    "fp": "محول قابس عالمي z4 من بلاستيك ايه بي|99.00",
+    "hash": "5a6d1b8ee59547b1",
+    "t": 1798110031.1922107,
+    "asin": "B078GWTVV5",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B078GWTVV5?tag=offershunte0f-21",
+    "price": 99.0,
+    "list_price": 127.0,
+    "disc": 22
+   },
+   "3750": {
+    "fp": "جهاز بخار محمول باليد فيليبس 1000 من فيليبس|1949.00",
+    "hash": "39772441a78f4dcb",
+    "t": 1798110031.1922107,
+    "asin": "B0BP87NYYP",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BP87NYYP?tag=offershunte0f-21",
+    "price": 1949.0,
+    "list_price": 2350.0,
+    "disc": 17
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -31518,6 +31579,59 @@
    "price": 135.0,
    "t": 1798109440.1800854,
    "asin": "B0H1CHHY4M"
+  },
+  "B078GWTVV5": {
+   "tokens": [
+    "محول",
+    "قابس",
+    "عالمي",
+    "z4",
+    "من",
+    "بلاستيك",
+    "ايه",
+    "بي",
+    "اس",
+    "مع",
+    "دبوس",
+    "uk",
+    "eu",
+    "us",
+    "au",
+    "و2",
+    "مقبس",
+    "عالمي",
+    "امبير",
+    "لون",
+    "ابيض",
+    "من",
+    "لدينو"
+   ],
+   "price": 99.0,
+   "t": 1798110031.1922107,
+   "asin": "B078GWTVV5"
+  },
+  "B0BP87NYYP": {
+   "tokens": [
+    "جهاز",
+    "بخار",
+    "محمول",
+    "باليد",
+    "فيليبس",
+    "1000",
+    "من",
+    "فيليبس",
+    "فيه",
+    "sth1000",
+    "16",
+    "لون",
+    "ابيض",
+    "من",
+    "دومستيك",
+    "ابلانس"
+   ],
+   "price": 1949.0,
+   "t": 1798110031.1922107,
+   "asin": "B0BP87NYYP"
   }
  },
  "price_history": {
