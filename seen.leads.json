@@ -5702,7 +5702,7 @@
   },
   "B0BG68W46V": {
    "price": 346.0,
-   "t": 1796584306.7322996
+   "t": 1798154444.8768113
   },
   "B08Y8XKKPR": {
    "price": 1005.0,
@@ -12827,6 +12827,10 @@
   "B08JMC5KWG": {
    "price": 75.0,
    "t": 1798154148.0743225
+  },
+  "B0BVKSFP7V": {
+   "price": 675.0,
+   "t": 1798154461.6795614
   }
  },
  "fps": {
@@ -15559,7 +15563,9 @@
   "بروتين فول الصويا امتنان 250 جم|210.27": 1798153533.1246004,
   "كريم اساس سايل سوبر ستاي من ميبلين نيويورك،|453.00": 1798153829.7267227,
   "احمر شفاه ستاي تيدي تينت نود من مايبيلين|385.00": 1798153829.7267227,
-  "بلسم للشعر بالذهب والارجان من ايفا هير كلينيك|75.00": 1798154127.4122684
+  "بلسم للشعر بالذهب والارجان من ايفا هير كلينيك|75.00": 1798154127.4122684,
+  "طقم ملابس داخليه للرجال مكون من بنطلون وتيشرت|346.00": 1798154438.6533244,
+  "ماكينه صنع السندوتشات kc1159 دي اس بي، 750|675.00": 1798154438.6533244
  },
  "leads": {
   "posts": {
@@ -16291,7 +16297,9 @@
    "EgyDiscounts/14489": 1798153829.7267227,
    "AmazonEgyptOffers/24447": 1798154127.4122684,
    "AmazonEgyptOffers/24448": 1798154127.4122684,
-   "AmazonEgyptOffers/24449": 1798154127.4122684
+   "AmazonEgyptOffers/24449": 1798154127.4122684,
+   "Deals3alMashy/19707": 1798154438.6533244,
+   "AmazonEgyptOffers/24450": 1798154438.6533244
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18287,47 +18295,45 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 304,
+    "lead_read.Mego_Reviews": 323,
     "lead_new.Mego_Reviews": 7,
-    "lead_read.Deals3alMashy": 320,
-    "lead_new.Deals3alMashy": 5,
-    "lead_read.EgyDiscounts": 304,
+    "lead_read.Deals3alMashy": 340,
+    "lead_new.Deals3alMashy": 6,
+    "lead_read.EgyDiscounts": 323,
     "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 320,
-    "lead_new.AmazonEgyptOffers": 31,
+    "lead_read.AmazonEgyptOffers": 340,
+    "lead_new.AmazonEgyptOffers": 32,
     "skip_on_channel": 10,
-    "direct_image_source": 19,
-    "lead_published.AmazonEgyptOffers": 8,
+    "direct_image_source": 21,
+    "lead_published.AmazonEgyptOffers": 9,
     "direct_grouped": 5,
-    "fb_skipped_cap": 19,
+    "fb_skipped_cap": 21,
     "lead_published.Mego_Reviews": 3,
-    "direct_single": 14,
+    "direct_single": 16,
     "direct_deferred_run_cap": 18,
     "direct_edited_reprocess": 1,
-    "lead_published.Deals3alMashy": 4,
+    "lead_published.Deals3alMashy": 5,
     "lead_published.EgyDiscounts": 4,
     "direct_split": 4,
     "direct_skip_duplicate_product": 3
    }
   },
   "last_run": {
-   "at": "2026-12-25T01:15:55+02:00",
+   "at": "2026-12-25T01:21:10+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_grouped": 1,
-    "fb_skipped_cap": 2,
-    "skip_on_channel": 1,
-    "direct_single": 1,
-    "direct_deferred_run_cap": 1
+    "lead_new.AmazonEgyptOffers": 1,
+    "lead_published.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -23767,6 +23773,14 @@
    "AmazonEgyptOffers/24449": {
     "h": "b5f502f9ed5c14f7",
     "t": 1798154127.4122684
+   },
+   "Deals3alMashy/19707": {
+    "h": "1e4ab55fbf583706",
+    "t": 1798154438.6533244
+   },
+   "AmazonEgyptOffers/24450": {
+    "h": "ab0c0cf747963b68",
+    "t": 1798154438.6533244
    }
   },
   "done": {
@@ -28967,6 +28981,24 @@
       "price": 75.0
      }
     }
+   },
+   "Deals3alMashy/19707": {
+    "t": 1798154438.6533244,
+    "deals": {
+     "B0BG68W46V": {
+      "seg": "d0efa232c57f610c",
+      "price": 346.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24450": {
+    "t": 1798154438.6533244,
+    "deals": {
+     "B0BVKSFP7V": {
+      "seg": "1e9a33162af3bcee",
+      "price": 675.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33262,6 +33294,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08JMC5KWG?tag=offershunte0f-21",
     "price": 75.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3909": {
+    "fp": "طقم ملابس داخليه للرجال مكون من بنطلون وتيشرت|346.00",
+    "hash": "310986813d5da9f1",
+    "t": 1798154438.6533244,
+    "asin": "B0BG68W46V",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BG68W46V?th=1&psc=1&tag=offershunte0f-21",
+    "price": 346.0,
+    "list_price": 559.0,
+    "disc": 38
+   },
+   "3910": {
+    "fp": "ماكينه صنع السندوتشات kc1159 دي اس بي، 750|675.00",
+    "hash": "63581ebeef749008",
+    "t": 1798154438.6533244,
+    "asin": "B0BVKSFP7V",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BVKSFP7V?tag=offershunte0f-21",
+    "price": 675.0,
     "list_price": null,
     "disc": 0
    }
@@ -39629,6 +39683,43 @@
    "price": 75.0,
    "t": 1798154127.4122684,
    "asin": "B08JMC5KWG"
+  },
+  "B0BG68W46V": {
+   "tokens": [
+    "طقم",
+    "ملابس",
+    "داخليه",
+    "للرجال",
+    "مكون",
+    "من",
+    "بنطلون",
+    "وتيشرت",
+    "داخلي",
+    "من",
+    "دايس",
+    "قطعتين"
+   ],
+   "price": 346.0,
+   "t": 1798154438.6533244,
+   "asin": "B0BG68W46V"
+  },
+  "B0BVKSFP7V": {
+   "tokens": [
+    "ماكينه",
+    "صنع",
+    "السندوتشات",
+    "kc1159",
+    "دي",
+    "اس",
+    "بي",
+    "750",
+    "وات",
+    "لون",
+    "ابيض"
+   ],
+   "price": 675.0,
+   "t": 1798154438.6533244,
+   "asin": "B0BVKSFP7V"
   }
  },
  "price_history": {
