@@ -2674,7 +2674,7 @@
   },
   "B07FZPPXHQ": {
    "price": 60.5,
-   "t": 1797676285.466849
+   "t": 1798143353.8759189
   },
   "B0FTXHLV8Y": {
    "price": 268.0,
@@ -8926,7 +8926,7 @@
   },
   "B0FPBH8S71": {
    "price": 2082.0,
-   "t": 1797934847.6400156
+   "t": 1798143338.1512733
   },
   "B08MVRZCM4": {
    "price": 200.0,
@@ -15371,7 +15371,9 @@
   "حله ضغط زينوكس 16 فضي|1728.00": 1798142729.3542695,
   "اباجوره مكتب ليد بقدره 10 وات و3 اوضاع|443.00": 1798142729.3542695,
   "كبه تورنيدو 400 وات 1 لتر موديل ch|1005.00": 1798143026.9928992,
-  "شامبو من ايفا للشعر المتضرر، يقوي الشعر مع|75.00": 1798143026.9928992
+  "شامبو من ايفا للشعر المتضرر، يقوي الشعر مع|75.00": 1798143026.9928992,
+  "طقم اواني تروفال ستانلس ستيل غير لاصق 9|2082.00": 1798143330.622091,
+  "شاي اسود خرز من العروسه 250 جرام|60.50": 1798143330.622091
  },
  "leads": {
   "posts": {
@@ -16068,8 +16070,10 @@
    "AmazonEgyptOffers/24426": 1798142426.9538643,
    "Mego_Reviews/34965": 1798142729.3542695,
    "Deals3alMashy/19693": 1798142729.3542695,
-   "EgyDiscounts/14482": 1798143026.9928992,
-   "AmazonEgyptOffers/24427": 1798143026.9928992
+   "EgyDiscounts/14482": 1798143330.622091,
+   "AmazonEgyptOffers/24427": 1798143026.9928992,
+   "AmazonEgyptOffers/24428": 1798143330.622091,
+   "AmazonEgyptOffers/24429": 1798143330.622091
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18056,27 +18060,27 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 5337,
+    "lead_read.Mego_Reviews": 5356,
     "lead_new.Mego_Reviews": 54,
-    "lead_read.Deals3alMashy": 5400,
+    "lead_read.Deals3alMashy": 5420,
     "lead_new.Deals3alMashy": 113,
-    "lead_read.EgyDiscounts": 5197,
-    "lead_new.EgyDiscounts": 58,
-    "lead_read.AmazonEgyptOffers": 5520,
-    "lead_new.AmazonEgyptOffers": 127,
-    "direct_split": 126,
+    "lead_read.EgyDiscounts": 5216,
+    "lead_new.EgyDiscounts": 59,
+    "lead_read.AmazonEgyptOffers": 5540,
+    "lead_new.AmazonEgyptOffers": 129,
+    "direct_split": 128,
     "direct_skip_review": 22,
-    "direct_image_source_split": 27,
-    "lead_published.EgyDiscounts": 19,
-    "direct_single": 145,
-    "fb_skipped_cap": 145,
-    "direct_image_source": 122,
+    "direct_image_source_split": 28,
+    "lead_published.EgyDiscounts": 20,
+    "direct_single": 147,
+    "fb_skipped_cap": 147,
+    "direct_image_source": 123,
     "lead_published.Deals3alMashy": 69,
-    "skip_on_channel": 84,
-    "direct_edited_reprocess": 13,
+    "skip_on_channel": 86,
+    "direct_edited_reprocess": 14,
     "direct_skip_duplicate_product": 9,
     "direct_skip_no_title": 1,
-    "lead_published.AmazonEgyptOffers": 32,
+    "lead_published.AmazonEgyptOffers": 33,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 31,
     "direct_skip_no_product": 5,
@@ -18088,22 +18092,25 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T22:10:56+02:00",
+   "at": "2026-12-24T22:16:03+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
+    "direct_edited_reprocess": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 1,
-    "direct_image_source": 2,
+    "direct_split": 2,
+    "skip_on_channel": 2,
+    "direct_image_source_split": 1,
     "lead_published.EgyDiscounts": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 2
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -23309,12 +23316,20 @@
     "t": 1798142729.3542695
    },
    "EgyDiscounts/14482": {
-    "h": "5f3c9a3dae20b15e",
-    "t": 1798143026.9928992
+    "h": "75c40b61099f2803",
+    "t": 1798143330.622091
    },
    "AmazonEgyptOffers/24427": {
     "h": "77d028421b31dfbc",
     "t": 1798143026.9928992
+   },
+   "AmazonEgyptOffers/24428": {
+    "h": "63469e0daf4db369",
+    "t": 1798143330.622091
+   },
+   "AmazonEgyptOffers/24429": {
+    "h": "ecccd7f39c151195",
+    "t": 1798143330.622091
    }
   },
   "done": {
@@ -27946,11 +27961,15 @@
     }
    },
    "EgyDiscounts/14482": {
-    "t": 1798143026.9928992,
+    "t": 1798143330.622091,
     "deals": {
      "B08Y8XKKPR": {
-      "seg": "5febecf2231431ed",
+      "seg": "44576bd10aebed7d",
       "price": 1005.0
+     },
+     "B0FPBH8S71": {
+      "seg": "6b0df6a7d645ee07",
+      "price": 2082.0
      }
     }
    },
@@ -27960,6 +27979,24 @@
      "B0DKTTVCXF": {
       "seg": "08a8bf8d1fb9606d",
       "price": 75.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24428": {
+    "t": 1798143330.622091,
+    "deals": {
+     "B07P6YN5DG": {
+      "seg": "118e1d588e8a9d88",
+      "price": 90.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24429": {
+    "t": 1798143330.622091,
+    "deals": {
+     "B07FZPPXHQ": {
+      "seg": "2c9c8bdf785a869c",
+      "price": 60.5
      }
     }
    }
@@ -31773,6 +31810,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DKTTVCXF?tag=offershunte0f-21",
     "price": 75.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3865": {
+    "fp": "طقم اواني تروفال ستانلس ستيل غير لاصق 9|2082.00",
+    "hash": "68802fa9f6a33379",
+    "t": 1798143330.622091,
+    "asin": "B0FPBH8S71",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FPBH8S71?tag=offershunte0f-21",
+    "price": 2082.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3866": {
+    "fp": "شاي اسود خرز من العروسه 250 جرام|60.50",
+    "hash": "a496bcbaa5f73780",
+    "t": 1798143330.622091,
+    "asin": "B07FZPPXHQ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07FZPPXHQ?tag=offershunte0f-21",
+    "price": 60.5,
     "list_price": null,
     "disc": 0
    }
@@ -37533,6 +37592,39 @@
    "price": 75.0,
    "t": 1798143026.9928992,
    "asin": "B0DKTTVCXF"
+  },
+  "B0FPBH8S71": {
+   "tokens": [
+    "طقم",
+    "اواني",
+    "تروفال",
+    "ستانلس",
+    "ستيل",
+    "غير",
+    "لاصق",
+    "قطع",
+    "موديل",
+    "tpg",
+    "9pc",
+    "blu"
+   ],
+   "price": 2082.0,
+   "t": 1798143330.622091,
+   "asin": "B0FPBH8S71"
+  },
+  "B07FZPPXHQ": {
+   "tokens": [
+    "شاي",
+    "اسود",
+    "خرز",
+    "من",
+    "العروسه",
+    "250",
+    "جرام"
+   ],
+   "price": 60.5,
+   "t": 1798143330.622091,
+   "asin": "B07FZPPXHQ"
   }
  },
  "price_history": {
