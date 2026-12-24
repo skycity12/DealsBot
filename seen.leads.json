@@ -12659,6 +12659,14 @@
   "B07P6YN5DG": {
    "price": 90.0,
    "t": 1798141849.1774197
+  },
+  "B0DCVYHPD1": {
+   "price": 735.0,
+   "t": 1798142436.6921828
+  },
+  "B0G2HF75P6": {
+   "price": 94.0,
+   "t": 1798142450.9709246
   }
  },
  "fps": {
@@ -15349,12 +15357,12 @@
   "لو مقاسك 44|1844.00": 1798140929.102637,
   "تيشرت اولاد من ال سي وايكيكي، بيج|179.00": 1798140929.102637,
   "eva skin care senses pearly haze رذاذ عطري|100.00": 1798141535.6788256,
-  "ايڤا صن اند سي كريم واقي من الشمس|90.00": 1798141839.2331648
+  "ايڤا صن اند سي كريم واقي من الشمس|90.00": 1798141839.2331648,
+  "حقيبه يد صغيره من كروسلاند للجنسين باللون الاسود|735.00": 1798142426.9538643,
+  "ملمع شفاه شوك اوت من شاو غير لزج،|94.00": 1798142426.9538643
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19450": 1797882944.581598,
-   "Deals3alMashy/19451": 1797882944.581598,
    "Mego_Reviews/34771": 1797883836.291441,
    "AmazonEgyptOffers/24232": 1797884731.4883215,
    "AmazonEgyptOffers/24233": 1797884731.4883215,
@@ -16043,7 +16051,10 @@
    "EgyDiscounts/14478": 1798141839.2331648,
    "EgyDiscounts/14479": 1798142131.5070987,
    "EgyDiscounts/14480": 1798141839.2331648,
-   "EgyDiscounts/14481": 1798141839.2331648
+   "EgyDiscounts/14481": 1798141839.2331648,
+   "AmazonEgyptOffers/24424": 1798142426.9538643,
+   "AmazonEgyptOffers/24425": 1798142426.9538643,
+   "AmazonEgyptOffers/24426": 1798142426.9538643
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18030,52 +18041,54 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 5280,
+    "lead_read.Mego_Reviews": 5299,
     "lead_new.Mego_Reviews": 53,
-    "lead_read.Deals3alMashy": 5340,
+    "lead_read.Deals3alMashy": 5360,
     "lead_new.Deals3alMashy": 112,
-    "lead_read.EgyDiscounts": 5140,
+    "lead_read.EgyDiscounts": 5159,
     "lead_new.EgyDiscounts": 57,
-    "lead_read.AmazonEgyptOffers": 5460,
-    "lead_new.AmazonEgyptOffers": 115,
+    "lead_read.AmazonEgyptOffers": 5480,
+    "lead_new.AmazonEgyptOffers": 121,
     "direct_split": 126,
     "direct_skip_review": 22,
     "direct_image_source_split": 27,
     "lead_published.EgyDiscounts": 18,
-    "direct_single": 139,
-    "fb_skipped_cap": 139,
-    "direct_image_source": 116,
+    "direct_single": 141,
+    "fb_skipped_cap": 141,
+    "direct_image_source": 118,
     "lead_published.Deals3alMashy": 68,
-    "skip_on_channel": 83,
+    "skip_on_channel": 84,
     "direct_edited_reprocess": 13,
     "direct_skip_duplicate_product": 9,
     "direct_skip_no_title": 1,
-    "lead_published.AmazonEgyptOffers": 29,
+    "lead_published.AmazonEgyptOffers": 31,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 30,
     "direct_skip_no_product": 5,
     "direct_skip_duplicate_caption": 11,
-    "direct_deferred_run_cap": 105,
+    "direct_deferred_run_cap": 108,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 2,
     "direct_grouped": 6
    }
   },
   "last_run": {
-   "at": "2026-12-24T21:55:35+02:00",
+   "at": "2026-12-24T22:01:06+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "direct_edited_reprocess": 1,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 3,
-    "skip_on_channel": 2,
-    "direct_skip_review": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 6,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "skip_on_channel": 1,
+    "direct_deferred_run_cap": 3
    }
   },
   "block_log": [
@@ -23259,6 +23272,18 @@
    "EgyDiscounts/14481": {
     "h": "6c600853059f5b97",
     "t": 1798141839.2331648
+   },
+   "AmazonEgyptOffers/24424": {
+    "h": "d4671371e0c0d8f2",
+    "t": 1798142426.9538643
+   },
+   "AmazonEgyptOffers/24425": {
+    "h": "b269f91b907c06a5",
+    "t": 1798142426.9538643
+   },
+   "AmazonEgyptOffers/24426": {
+    "h": "791424ddc095da92",
+    "t": 1798142426.9538643
    }
   },
   "done": {
@@ -27843,6 +27868,33 @@
       "price": 126.0
      }
     }
+   },
+   "AmazonEgyptOffers/24424": {
+    "t": 1798142426.9538643,
+    "deals": {
+     "B0DCVYHPD1": {
+      "seg": "e93ed960dec4e616",
+      "price": 735.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24425": {
+    "t": 1798142426.9538643,
+    "deals": {
+     "B0DDY6Q2YP": {
+      "seg": "37b45a5a533c4660",
+      "price": 55.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24426": {
+    "t": 1798142426.9538643,
+    "deals": {
+     "B0G2HF75P6": {
+      "seg": "60393d4762ea9d53",
+      "price": 94.0
+     }
+    }
    }
   },
   "repairs": {
@@ -31588,6 +31640,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B07P6YN5DG?th=1&tag=offershunte0f-21",
     "price": 90.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3859": {
+    "fp": "حقيبه يد صغيره من كروسلاند للجنسين باللون الاسود|735.00",
+    "hash": "7f0087b7704b88e5",
+    "t": 1798142426.9538643,
+    "asin": "B0DCVYHPD1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DCVYHPD1?tag=offershunte0f-21",
+    "price": 735.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3860": {
+    "fp": "ملمع شفاه شوك اوت من شاو غير لزج،|94.00",
+    "hash": "6213e7777dde2645",
+    "t": 1798142426.9538643,
+    "asin": "B0G2HF75P6",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0G2HF75P6?tag=offershunte0f-21",
+    "price": 94.0,
     "list_price": null,
     "disc": 0
    }
@@ -37228,6 +37302,40 @@
    "price": 90.0,
    "t": 1798141839.2331648,
    "asin": "B07P6YN5DG"
+  },
+  "B0DCVYHPD1": {
+   "tokens": [
+    "حقيبه",
+    "يد",
+    "صغيره",
+    "من",
+    "كروسلاند",
+    "للجنسين",
+    "باللون",
+    "الاسود"
+   ],
+   "price": 735.0,
+   "t": 1798142426.9538643,
+   "asin": "B0DCVYHPD1"
+  },
+  "B0G2HF75P6": {
+   "tokens": [
+    "ملمع",
+    "شفاه",
+    "شوك",
+    "اوت",
+    "من",
+    "شاو",
+    "غير",
+    "لزج",
+    "بلمسه",
+    "نهاييه",
+    "شديده",
+    "اللمعان"
+   ],
+   "price": 94.0,
+   "t": 1798142426.9538643,
+   "asin": "B0G2HF75P6"
   }
  },
  "price_history": {
