@@ -12471,6 +12471,10 @@
   "B0H29YX7ZG": {
    "price": 18580.0,
    "t": 1798125633.2510104
+  },
+  "B07YFFJ5G5": {
+   "price": 69.0,
+   "t": 1798126258.1436052
   }
  },
  "fps": {
@@ -15110,7 +15114,8 @@
   "بلوزه مارسيليا مطبوعه من نسيج الجيرسيه للرجال من|179.00": 1798125032.0632477,
   "30 عود تنظيف الاسنان بالخيط|11.00": 1798125341.182557,
   "موبايل ذكي هواوي نوفا 15 ماكس يدعم شبكه|18580.00": 1798125627.262476,
-  "طقم مفكات من ايه بي تي، 37 قطعه|423.00": 1798125932.4114017
+  "طقم مفكات من ايه بي تي، 37 قطعه|423.00": 1798125932.4114017,
+  "مشابك كابلات ذاتيه اللصق مع لصق قوي، حامل|69.00": 1798126251.6107836
  },
  "leads": {
   "posts": {
@@ -15785,7 +15790,8 @@
    "Deals3alMashy/19662": 1798125032.0632477,
    "Mego_Reviews/34953": 1798125341.182557,
    "Deals3alMashy/19663": 1798125627.262476,
-   "Deals3alMashy/19664": 1798125932.4114017
+   "Deals3alMashy/19664": 1798125932.4114017,
+   "Deals3alMashy/19665": 1798126251.6107836
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17772,22 +17778,22 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4235,
+    "lead_read.Mego_Reviews": 4254,
     "lead_new.Mego_Reviews": 42,
-    "lead_read.Deals3alMashy": 4240,
-    "lead_new.Deals3alMashy": 78,
-    "lead_read.EgyDiscounts": 4070,
+    "lead_read.Deals3alMashy": 4260,
+    "lead_new.Deals3alMashy": 79,
+    "lead_read.EgyDiscounts": 4090,
     "lead_new.EgyDiscounts": 39,
-    "lead_read.AmazonEgyptOffers": 4240,
+    "lead_read.AmazonEgyptOffers": 4260,
     "lead_new.AmazonEgyptOffers": 64,
     "direct_split": 86,
     "direct_skip_review": 15,
     "direct_image_source_split": 15,
     "lead_published.EgyDiscounts": 11,
-    "direct_single": 88,
-    "fb_skipped_cap": 84,
-    "direct_image_source": 73,
-    "lead_published.Deals3alMashy": 41,
+    "direct_single": 89,
+    "fb_skipped_cap": 85,
+    "direct_image_source": 74,
+    "lead_published.Deals3alMashy": 42,
     "skip_on_channel": 51,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
@@ -17804,7 +17810,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T17:26:19+02:00",
+   "at": "2026-12-24T17:31:05+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
@@ -17813,6 +17819,7 @@
     "direct_image_source": 1,
     "lead_published.Deals3alMashy": 1,
     "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -22696,6 +22703,10 @@
    "Deals3alMashy/19664": {
     "h": "f2eee2e7c2e9e417",
     "t": 1798125932.4114017
+   },
+   "Deals3alMashy/19665": {
+    "h": "91f514f062ce8576",
+    "t": 1798126251.6107836
    }
   },
   "done": {
@@ -26536,6 +26547,15 @@
       "price": 423.0
      }
     }
+   },
+   "Deals3alMashy/19665": {
+    "t": 1798126251.6107836,
+    "deals": {
+     "B07YFFJ5G5": {
+      "seg": "41a2c24f72170d2f",
+      "price": 69.0
+     }
+    }
    }
   },
   "repairs": {
@@ -29667,6 +29687,17 @@
     "price": 423.0,
     "list_price": null,
     "disc": 0
+   },
+   "3803": {
+    "fp": "مشابك كابلات ذاتيه اللصق مع لصق قوي، حامل|69.00",
+    "hash": "cef245629734f3ca",
+    "t": 1798126251.6107836,
+    "asin": "B07YFFJ5G5",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07YFFJ5G5?th=1&tag=offershunte0f-21",
+    "price": 69.0,
+    "list_price": 121.0,
+    "disc": 42
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -34391,6 +34422,31 @@
    "price": 423.0,
    "t": 1798125932.4114017,
    "asin": "B0B3Y9G7CB"
+  },
+  "B07YFFJ5G5": {
+   "tokens": [
+    "مشابك",
+    "كابلات",
+    "ذاتيه",
+    "اللصق",
+    "مع",
+    "لصق",
+    "قوي",
+    "حامل",
+    "اسلاك",
+    "من",
+    "زياوكسي",
+    "لتنظيم",
+    "كابلات",
+    "التلفزيون",
+    "والكمبيوتر",
+    "40",
+    "قطعه",
+    "شفاف"
+   ],
+   "price": 69.0,
+   "t": 1798126251.6107836,
+   "asin": "B07YFFJ5G5"
   }
  },
  "price_history": {
