@@ -9414,7 +9414,7 @@
   },
   "B0CP7NV936": {
    "price": 405.0,
-   "t": 1797358834.9362612
+   "t": 1798156539.121772
   },
   "B0GDH1Y584": {
    "price": 546.0,
@@ -15579,7 +15579,8 @@
   "طقم ملابس داخليه للرجال مكون من بنطلون وتيشرت|346.00": 1798154438.6533244,
   "ماكينه صنع السندوتشات kc1159 دي اس بي، 750|675.00": 1798154438.6533244,
   "فرشاه سيليكون لتنظيف زجاجات المياه بمقبض طويل من|14.00": 1798155632.4010487,
-  "ديفاكتو شرابات رياضيه قطنيه للرجال من 3 قطع|99.00": 1798155929.4870467
+  "ديفاكتو شرابات رياضيه قطنيه للرجال من 3 قطع|99.00": 1798155929.4870467,
+  "شاحن من انكر بمنفذ usb متوافق مع ايفون|405.00": 1798156534.0072734
  },
  "leads": {
   "posts": {
@@ -16320,7 +16321,9 @@
    "Deals3alMashy/19711": 1798155347.7141986,
    "Deals3alMashy/19712": 1798155632.4010487,
    "Deals3alMashy/19713": 1798155929.4870467,
-   "Deals3alMashy/19714": 1798156225.01505
+   "Deals3alMashy/19714": 1798156225.01505,
+   "Deals3alMashy/19715": 1798156534.0072734,
+   "Deals3alMashy/19716": 1798156534.0072734
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18316,24 +18319,24 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 437,
+    "lead_read.Mego_Reviews": 456,
     "lead_new.Mego_Reviews": 7,
-    "lead_read.Deals3alMashy": 460,
-    "lead_new.Deals3alMashy": 13,
-    "lead_read.EgyDiscounts": 437,
+    "lead_read.Deals3alMashy": 480,
+    "lead_new.Deals3alMashy": 15,
+    "lead_read.EgyDiscounts": 456,
     "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 460,
+    "lead_read.AmazonEgyptOffers": 480,
     "lead_new.AmazonEgyptOffers": 32,
-    "skip_on_channel": 12,
-    "direct_image_source": 25,
+    "skip_on_channel": 13,
+    "direct_image_source": 26,
     "lead_published.AmazonEgyptOffers": 9,
     "direct_grouped": 7,
-    "fb_skipped_cap": 25,
+    "fb_skipped_cap": 26,
     "lead_published.Mego_Reviews": 3,
-    "direct_single": 18,
+    "direct_single": 19,
     "direct_deferred_run_cap": 18,
     "direct_edited_reprocess": 1,
-    "lead_published.Deals3alMashy": 9,
+    "lead_published.Deals3alMashy": 10,
     "lead_published.EgyDiscounts": 4,
     "direct_split": 9,
     "direct_skip_duplicate_product": 5,
@@ -18341,16 +18344,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T01:50:39+02:00",
+   "at": "2026-12-25T01:55:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 2,
     "direct_image_source": 1,
     "lead_published.Deals3alMashy": 1,
-    "direct_grouped": 1,
+    "direct_single": 1,
     "fb_skipped_cap": 1,
+    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -23830,6 +23834,14 @@
    "Deals3alMashy/19714": {
     "h": "83e2c4f1b8522201",
     "t": 1798156225.01505
+   },
+   "Deals3alMashy/19715": {
+    "h": "d51a7953fea72272",
+    "t": 1798156534.0072734
+   },
+   "Deals3alMashy/19716": {
+    "h": "189e57536e55ffcf",
+    "t": 1798156534.0072734
    }
   },
   "done": {
@@ -29123,6 +29135,24 @@
       "price": null
      }
     }
+   },
+   "Deals3alMashy/19715": {
+    "t": 1798156534.0072734,
+    "deals": {
+     "B0CP7NV936": {
+      "seg": "4547d532c1aebc06",
+      "price": 405.0
+     }
+    }
+   },
+   "Deals3alMashy/19716": {
+    "t": 1798156534.0072734,
+    "deals": {
+     "B0FW4TLB23": {
+      "seg": "6ddfa4096da1d62e",
+      "price": 219.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33486,6 +33516,17 @@
     "price": null,
     "list_price": null,
     "disc": 0
+   },
+   "3915": {
+    "fp": "شاحن من انكر بمنفذ usb متوافق مع ايفون|405.00",
+    "hash": "dea1f9e46169137b",
+    "t": 1798156534.0072734,
+    "asin": "B0CP7NV936",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CP7NV936?tag=offershunte0f-21",
+    "price": 405.0,
+    "list_price": 729.0,
+    "disc": 44
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -39936,6 +39977,37 @@
    "price": 99.0,
    "t": 1798155929.4870467,
    "asin": "B0HL5R3VBD"
+  },
+  "B0CP7NV936": {
+   "tokens": [
+    "شاحن",
+    "من",
+    "انكر",
+    "بمنفذ",
+    "usb",
+    "متوافق",
+    "مع",
+    "ايفون",
+    "15",
+    "و14",
+    "و13",
+    "وسامسونج",
+    "جالاكسي",
+    "s23",
+    "وs22",
+    "بمنفذين",
+    "بقدره",
+    "30",
+    "واط",
+    "مع",
+    "شحن",
+    "سريع",
+    "وحمايه",
+    "متعدده"
+   ],
+   "price": 405.0,
+   "t": 1798156534.0072734,
+   "asin": "B0CP7NV936"
   }
  },
  "price_history": {
