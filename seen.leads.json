@@ -12455,6 +12455,10 @@
   "B09KM6ZL3W": {
    "price": 43.86,
    "t": 1798124143.6961842
+  },
+  "B0DYZ4PKWC": {
+   "price": 16.0,
+   "t": 1798124443.6632838
   }
  },
  "fps": {
@@ -15089,11 +15093,11 @@
   "مسحوق غسيل من فيلفيتا، جل برايحه منعشه، سعه|76.00": 1798122331.3514245,
   "فاصوليا حمراء من دريا 400 جم|32.00": 1798122630.703949,
   "قلم احمر شفاه ديزاير من سيبيل، لون كرانبيري|113.00": 1798123529.4445095,
-  "القصيم شطه 130 جرام|43.86": 1798124130.7752247
+  "القصيم شطه 130 جرام|43.86": 1798124130.7752247,
+  "عود اسنان 2 في 1 عدد 30 قطعه|16.00": 1798124435.215701
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14391": 1797865244.923196,
    "Mego_Reviews/34746": 1797865834.661955,
    "Deals3alMashy/19416": 1797866132.0696738,
    "Deals3alMashy/19417": 1797866132.0696738,
@@ -15764,7 +15768,8 @@
    "Mego_Reviews/34950": 1798123529.4445095,
    "Mego_Reviews/34951": 1798123529.4445095,
    "AmazonEgyptOffers/24395": 1798124130.7752247,
-   "AmazonEgyptOffers/24396": 1798124130.7752247
+   "AmazonEgyptOffers/24396": 1798124130.7752247,
+   "EgyDiscounts/14469": 1798124435.215701
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17751,23 +17756,23 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4120,
+    "lead_read.Mego_Reviews": 4140,
     "lead_new.Mego_Reviews": 41,
-    "lead_read.Deals3alMashy": 4120,
+    "lead_read.Deals3alMashy": 4140,
     "lead_new.Deals3alMashy": 74,
-    "lead_read.EgyDiscounts": 3950,
-    "lead_new.EgyDiscounts": 38,
-    "lead_read.AmazonEgyptOffers": 4120,
+    "lead_read.EgyDiscounts": 3970,
+    "lead_new.EgyDiscounts": 39,
+    "lead_read.AmazonEgyptOffers": 4140,
     "lead_new.AmazonEgyptOffers": 64,
-    "direct_split": 79,
-    "direct_skip_review": 11,
-    "direct_image_source_split": 14,
-    "lead_published.EgyDiscounts": 10,
-    "direct_single": 83,
-    "fb_skipped_cap": 80,
+    "direct_split": 83,
+    "direct_skip_review": 12,
+    "direct_image_source_split": 15,
+    "lead_published.EgyDiscounts": 11,
+    "direct_single": 84,
+    "fb_skipped_cap": 81,
     "direct_image_source": 69,
     "lead_published.Deals3alMashy": 38,
-    "skip_on_channel": 49,
+    "skip_on_channel": 51,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
     "direct_skip_no_title": 1,
@@ -17783,21 +17788,23 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T16:55:51+02:00",
+   "at": "2026-12-24T17:00:50+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 4,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
     "direct_single": 1,
     "fb_skipped_cap": 1,
-    "skip_on_channel": 1
+    "skip_on_channel": 2,
+    "direct_skip_review": 1,
+    "lead_read.AmazonEgyptOffers": 20,
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -22653,6 +22660,10 @@
    "AmazonEgyptOffers/24396": {
     "h": "984bdb9ae734965d",
     "t": 1798124130.7752247
+   },
+   "EgyDiscounts/14469": {
+    "h": "028ef4928bba74c9",
+    "t": 1798124435.215701
    }
   },
   "done": {
@@ -26419,6 +26430,27 @@
       "price": 44.99
      }
     }
+   },
+   "EgyDiscounts/14469": {
+    "t": 1798124435.215701,
+    "deals": {
+     "B0DYZ4PKWC": {
+      "seg": "30b61093cfdbf686",
+      "price": 16.0
+     },
+     "B0HP2581QK": {
+      "seg": "c20f617c4f8f4652",
+      "price": 35.0
+     },
+     "B0BTMJ6S8J": {
+      "seg": "64bee140010d12ac",
+      "price": 130.0
+     },
+     "B0HM75FNV3": {
+      "seg": "76c751421d20f6d7",
+      "price": 5.0
+     }
+    }
    }
   },
   "repairs": {
@@ -29493,6 +29525,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B09KM6ZL3W?tag=offershunte0f-21",
     "price": 43.86,
+    "list_price": null,
+    "disc": 0
+   },
+   "3798": {
+    "fp": "عود اسنان 2 في 1 عدد 30 قطعه|16.00",
+    "hash": "04adafe0889644eb",
+    "t": 1798124435.215701,
+    "asin": "B0DYZ4PKWC",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0DYZ4PKWC?tag=offershunte0f-21",
+    "price": 16.0,
     "list_price": null,
     "disc": 0
    }
@@ -34125,6 +34168,19 @@
    "price": 43.86,
    "t": 1798124130.7752247,
    "asin": "B09KM6ZL3W"
+  },
+  "B0DYZ4PKWC": {
+   "tokens": [
+    "عود",
+    "اسنان",
+    "في",
+    "عدد",
+    "30",
+    "قطعه"
+   ],
+   "price": 16.0,
+   "t": 1798124435.215701,
+   "asin": "B0DYZ4PKWC"
   }
  },
  "price_history": {
