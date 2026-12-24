@@ -10401,8 +10401,8 @@
    "t": 1797682842.8338475
   },
   "B07XBFMWQ9": {
-   "price": 129.0,
-   "t": 1797683741.5715513
+   "price": 104.0,
+   "t": 1798145440.044889
   },
   "B08WJMP7QP": {
    "price": 63.0,
@@ -15403,11 +15403,11 @@
   "سبراي للرجال ميستيك بلو 150 مل قطعتين|110.00": 1798144526.4869158,
   "طقم بيجامه للبنات من جونيور عبوه من قطعه|519.00": 1798144838.7322297,
   "حذاء كابتير بيس للرجال من اديداس|1907.00": 1798145135.90465,
-  "ماكينه حلاقه من لورد بخرطوشه 5 شفرات براس|350.00": 1798145135.90465
+  "ماكينه حلاقه من لورد بخرطوشه 5 شفرات براس|350.00": 1798145135.90465,
+  "تيشرت بقصه ملايمه واكمام قصيره ورقبه دايريه ضيقه|104.00": 1798145430.0839503
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24240": 1797886228.4654105,
    "Deals3alMashy/19452": 1797886526.5329077,
    "Deals3alMashy/19453": 1797886526.5329077,
    "Deals3alMashy/19454": 1797886526.5329077,
@@ -16104,7 +16104,10 @@
    "Deals3alMashy/19694": 1798144838.7322297,
    "EgyDiscounts/14484": 1798144838.7322297,
    "Mego_Reviews/34971": 1798145135.90465,
-   "Deals3alMashy/19695": 1798145135.90465
+   "Deals3alMashy/19695": 1798145135.90465,
+   "Mego_Reviews/34972": 1798145430.0839503,
+   "Deals3alMashy/19696": 1798145430.0839503,
+   "Deals3alMashy/19697": 1798145430.0839503
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18091,25 +18094,25 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 5470,
-    "lead_new.Mego_Reviews": 60,
-    "lead_read.Deals3alMashy": 5540,
-    "lead_new.Deals3alMashy": 115,
-    "lead_read.EgyDiscounts": 5330,
+    "lead_read.Mego_Reviews": 5490,
+    "lead_new.Mego_Reviews": 61,
+    "lead_read.Deals3alMashy": 5560,
+    "lead_new.Deals3alMashy": 117,
+    "lead_read.EgyDiscounts": 5349,
     "lead_new.EgyDiscounts": 62,
-    "lead_read.AmazonEgyptOffers": 5660,
+    "lead_read.AmazonEgyptOffers": 5680,
     "lead_new.AmazonEgyptOffers": 129,
-    "direct_split": 132,
+    "direct_split": 134,
     "direct_skip_review": 22,
     "direct_image_source_split": 28,
     "lead_published.EgyDiscounts": 21,
-    "direct_single": 153,
-    "fb_skipped_cap": 153,
-    "direct_image_source": 128,
-    "lead_published.Deals3alMashy": 71,
-    "skip_on_channel": 92,
+    "direct_single": 154,
+    "fb_skipped_cap": 154,
+    "direct_image_source": 129,
+    "lead_published.Deals3alMashy": 72,
+    "skip_on_channel": 94,
     "direct_edited_reprocess": 14,
-    "direct_skip_duplicate_product": 9,
+    "direct_skip_duplicate_product": 10,
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 33,
     "direct_skip_quiet": 17,
@@ -18123,17 +18126,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T22:46:01+02:00",
+   "at": "2026-12-24T22:50:49+02:00",
    "stats": {
-    "lead_read.Mego_Reviews": 19,
+    "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "direct_split": 2,
+    "direct_skip_duplicate_product": 1,
+    "skip_on_channel": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 1,
     "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -23397,6 +23402,18 @@
    "Deals3alMashy/19695": {
     "h": "582bd3e309a082ab",
     "t": 1798145135.90465
+   },
+   "Mego_Reviews/34972": {
+    "h": "74d845069f1035d6",
+    "t": 1798145430.0839503
+   },
+   "Deals3alMashy/19696": {
+    "h": "de94267c20348c31",
+    "t": 1798145430.0839503
+   },
+   "Deals3alMashy/19697": {
+    "h": "9e0d7f688e935120",
+    "t": 1798145430.0839503
    }
   },
   "done": {
@@ -28160,6 +28177,37 @@
       "price": 350.0
      }
     }
+   },
+   "Mego_Reviews/34972": {
+    "t": 1798145430.0839503,
+    "deals": {
+     "B0F2B8HBN2": {
+      "seg": "50cbbe94f43dd2c2",
+      "price": 1586.0
+     },
+     "B0F2BH7TRZ": {
+      "seg": "ddc6a537f42fdb2b",
+      "price": 1586.0
+     }
+    }
+   },
+   "Deals3alMashy/19696": {
+    "t": 1798145430.0839503,
+    "deals": {
+     "B0DWTD7YVV": {
+      "seg": "f3b4750f7d5a3af5",
+      "price": 152.0
+     }
+    }
+   },
+   "Deals3alMashy/19697": {
+    "t": 1798145430.0839503,
+    "deals": {
+     "B07XBFMWQ9": {
+      "seg": "61c5cd9cd39797b7",
+      "price": 104.0
+     }
+    }
    }
   },
   "repairs": {
@@ -32061,6 +32109,17 @@
     "price": 350.0,
     "list_price": 500.0,
     "disc": 30
+   },
+   "3873": {
+    "fp": "تيشرت بقصه ملايمه واكمام قصيره ورقبه دايريه ضيقه|104.00",
+    "hash": "60cbf3c3de796559",
+    "t": 1798145430.0839503,
+    "asin": "B07XBFMWQ9",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07XBFMWQ9?th=1&psc=1&tag=offershunte0f-21",
+    "price": 104.0,
+    "list_price": 129.0,
+    "disc": 19
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -37947,6 +38006,28 @@
    "price": 350.0,
    "t": 1798145135.90465,
    "asin": "B0F9X56X62"
+  },
+  "B07XBFMWQ9": {
+   "tokens": [
+    "تيشرت",
+    "بقصه",
+    "ملايمه",
+    "واكمام",
+    "قصيره",
+    "ورقبه",
+    "دايريه",
+    "ضيقه",
+    "بمقاس",
+    "فضفاض",
+    "للنساء",
+    "من",
+    "ديفاكتو",
+    "عبوه",
+    "قطعه"
+   ],
+   "price": 104.0,
+   "t": 1798145430.0839503,
+   "asin": "B07XBFMWQ9"
   }
  },
  "price_history": {
