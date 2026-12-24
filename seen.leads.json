@@ -4222,7 +4222,7 @@
   },
   "B0B3Y9G7CB": {
    "price": 423.0,
-   "t": 1797026342.185823
+   "t": 1798125939.480291
   },
   "B0D45R7S4X": {
    "price": 94.0,
@@ -15109,12 +15109,11 @@
   "عود اسنان 2 في 1 عدد 30 قطعه|16.00": 1798124435.215701,
   "بلوزه مارسيليا مطبوعه من نسيج الجيرسيه للرجال من|179.00": 1798125032.0632477,
   "30 عود تنظيف الاسنان بالخيط|11.00": 1798125341.182557,
-  "موبايل ذكي هواوي نوفا 15 ماكس يدعم شبكه|18580.00": 1798125627.262476
+  "موبايل ذكي هواوي نوفا 15 ماكس يدعم شبكه|18580.00": 1798125627.262476,
+  "طقم مفكات من ايه بي تي، 37 قطعه|423.00": 1798125932.4114017
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19418": 1797866731.5865715,
-   "Deals3alMashy/19419": 1797866731.5865715,
    "Mego_Reviews/34747": 1797867328.946458,
    "Deals3alMashy/19420": 1797867328.946458,
    "Deals3alMashy/19421": 1797867628.7923028,
@@ -15785,7 +15784,8 @@
    "Deals3alMashy/19661": 1798124739.4584265,
    "Deals3alMashy/19662": 1798125032.0632477,
    "Mego_Reviews/34953": 1798125341.182557,
-   "Deals3alMashy/19663": 1798125627.262476
+   "Deals3alMashy/19663": 1798125627.262476,
+   "Deals3alMashy/19664": 1798125932.4114017
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17772,22 +17772,22 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4216,
+    "lead_read.Mego_Reviews": 4235,
     "lead_new.Mego_Reviews": 42,
-    "lead_read.Deals3alMashy": 4220,
-    "lead_new.Deals3alMashy": 77,
-    "lead_read.EgyDiscounts": 4050,
+    "lead_read.Deals3alMashy": 4240,
+    "lead_new.Deals3alMashy": 78,
+    "lead_read.EgyDiscounts": 4070,
     "lead_new.EgyDiscounts": 39,
-    "lead_read.AmazonEgyptOffers": 4220,
+    "lead_read.AmazonEgyptOffers": 4240,
     "lead_new.AmazonEgyptOffers": 64,
     "direct_split": 86,
     "direct_skip_review": 15,
     "direct_image_source_split": 15,
     "lead_published.EgyDiscounts": 11,
-    "direct_single": 87,
+    "direct_single": 88,
     "fb_skipped_cap": 84,
-    "direct_image_source": 72,
-    "lead_published.Deals3alMashy": 40,
+    "direct_image_source": 73,
+    "lead_published.Deals3alMashy": 41,
     "skip_on_channel": 51,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
@@ -17804,7 +17804,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T17:20:42+02:00",
+   "at": "2026-12-24T17:26:19+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
@@ -17813,7 +17813,6 @@
     "direct_image_source": 1,
     "lead_published.Deals3alMashy": 1,
     "direct_single": 1,
-    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -22693,6 +22692,10 @@
    "Deals3alMashy/19663": {
     "h": "ba390645dca02290",
     "t": 1798125627.262476
+   },
+   "Deals3alMashy/19664": {
+    "h": "f2eee2e7c2e9e417",
+    "t": 1798125932.4114017
    }
   },
   "done": {
@@ -26524,6 +26527,15 @@
       "price": 18580.0
      }
     }
+   },
+   "Deals3alMashy/19664": {
+    "t": 1798125932.4114017,
+    "deals": {
+     "B0B3Y9G7CB": {
+      "seg": "f4aa099cb8fd29e0",
+      "price": 423.0
+     }
+    }
    }
   },
   "repairs": {
@@ -29644,6 +29656,17 @@
     "price": 18580.0,
     "list_price": 21999.0,
     "disc": 15
+   },
+   "3802": {
+    "fp": "طقم مفكات من ايه بي تي، 37 قطعه|423.00",
+    "hash": "12347e7482d6b4f9",
+    "t": 1798125932.4114017,
+    "asin": "B0B3Y9G7CB",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0B3Y9G7CB?tag=offershunte0f-21",
+    "price": 423.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -34350,6 +34373,24 @@
    "price": 18580.0,
    "t": 1798125627.262476,
    "asin": "B0H29YX7ZG"
+  },
+  "B0B3Y9G7CB": {
+   "tokens": [
+    "طقم",
+    "مفكات",
+    "من",
+    "ايه",
+    "بي",
+    "تي",
+    "37",
+    "قطعه",
+    "حامل",
+    "ah148078",
+    "37"
+   ],
+   "price": 423.0,
+   "t": 1798125932.4114017,
+   "asin": "B0B3Y9G7CB"
   }
  },
  "price_history": {
