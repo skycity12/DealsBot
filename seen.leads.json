@@ -12303,6 +12303,10 @@
   "B099KMT28D": {
    "price": 55.0,
    "t": 1798107968.3215346
+  },
+  "B0CQSM18CT": {
+   "price": 114.0,
+   "t": 1798108234.4141598
   }
  },
  "fps": {
@@ -14885,7 +14889,8 @@
   "مشروم شرايح وقطع من دريا 850 جم|10.00": 1798107630.2936049,
   "مجموعه هدايا للاطفال من فيليبس افينت ناتشورال ريسبونس|87.00": 1798107630.2936049,
   "ممسحه مع دلو تصريف ذاتي من سيواج متعدد|399.00": 1798107952.0447624,
-  "رف حمام معلق من لوكسانسا، رف معدني لاصق|55.00": 1798107952.0447624
+  "رف حمام معلق من لوكسانسا، رف معدني لاصق|55.00": 1798107952.0447624,
+  "لقطه زجاجه مايونيز ترافل توب داون سكويزي من|114.00": 1798108227.9524202
  },
  "leads": {
   "posts": {
@@ -15556,7 +15561,9 @@
    "Mego_Reviews/34933": 1798107630.2936049,
    "Mego_Reviews/34934": 1798107630.2936049,
    "Deals3alMashy/19634": 1798107952.0447624,
-   "Deals3alMashy/19635": 1798107952.0447624
+   "Deals3alMashy/19635": 1798107952.0447624,
+   "Deals3alMashy/19636": 1798108227.9524202,
+   "EgyDiscounts/14453": 1798108227.9524202
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17543,23 +17550,23 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3040,
+    "lead_read.Mego_Reviews": 3060,
     "lead_new.Mego_Reviews": 24,
-    "lead_read.Deals3alMashy": 3040,
-    "lead_new.Deals3alMashy": 24,
-    "lead_read.EgyDiscounts": 2888,
-    "lead_new.EgyDiscounts": 16,
-    "lead_read.AmazonEgyptOffers": 3040,
+    "lead_read.Deals3alMashy": 3060,
+    "lead_new.Deals3alMashy": 25,
+    "lead_read.EgyDiscounts": 2907,
+    "lead_new.EgyDiscounts": 17,
+    "lead_read.AmazonEgyptOffers": 3060,
     "lead_new.AmazonEgyptOffers": 4,
     "direct_split": 31,
     "direct_skip_review": 10,
     "direct_image_source_split": 5,
     "lead_published.EgyDiscounts": 5,
-    "direct_single": 31,
-    "fb_skipped_cap": 29,
-    "direct_image_source": 25,
-    "lead_published.Deals3alMashy": 12,
-    "skip_on_channel": 9,
+    "direct_single": 32,
+    "fb_skipped_cap": 30,
+    "direct_image_source": 26,
+    "lead_published.Deals3alMashy": 13,
+    "skip_on_channel": 10,
     "direct_edited_reprocess": 5,
     "direct_skip_duplicate_product": 3,
     "direct_skip_no_title": 1,
@@ -17574,19 +17581,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T12:26:16+02:00",
+   "at": "2026-12-24T12:30:44+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 1,
-    "direct_deferred_run_cap": 1,
+    "skip_on_channel": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -22120,6 +22127,14 @@
    "Deals3alMashy/19635": {
     "h": "8f3ae7e8dec484ec",
     "t": 1798107952.0447624
+   },
+   "Deals3alMashy/19636": {
+    "h": "bef982182d7144cb",
+    "t": 1798108227.9524202
+   },
+   "EgyDiscounts/14453": {
+    "h": "03600f21ef681b6f",
+    "t": 1798108227.9524202
    }
   },
   "done": {
@@ -25112,6 +25127,24 @@
       "price": 55.0
      }
     }
+   },
+   "Deals3alMashy/19636": {
+    "t": 1798108227.9524202,
+    "deals": {
+     "B0CQSM18CT": {
+      "seg": "0ca7fa02b85531ac",
+      "price": 114.0
+     }
+    }
+   },
+   "EgyDiscounts/14453": {
+    "t": 1798108227.9524202,
+    "deals": {
+     "B0BPD4BL4W": {
+      "seg": "79b24e634da6e448",
+      "price": 3858.0
+     }
+    }
    }
   },
   "repairs": {
@@ -27605,6 +27638,17 @@
     "price": 55.0,
     "list_price": null,
     "disc": 0
+   },
+   "3745": {
+    "fp": "لقطه زجاجه مايونيز ترافل توب داون سكويزي من|114.00",
+    "hash": "981555953fae2272",
+    "t": 1798108227.9524202,
+    "asin": "B0CQSM18CT",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CQSM18CT?tag=offershunte0f-21",
+    "price": 114.0,
+    "list_price": 286.0,
+    "disc": 60
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -31286,6 +31330,24 @@
    "price": 55.0,
    "t": 1798107952.0447624,
    "asin": "B099KMT28D"
+  },
+  "B0CQSM18CT": {
+   "tokens": [
+    "لقطه",
+    "زجاجه",
+    "مايونيز",
+    "ترافل",
+    "توب",
+    "داون",
+    "سكويزي",
+    "من",
+    "هاينز",
+    "225",
+    "مل"
+   ],
+   "price": 114.0,
+   "t": 1798108227.9524202,
+   "asin": "B0CQSM18CT"
   }
  },
  "price_history": {
