@@ -12611,6 +12611,10 @@
   "B0C8NV1365": {
    "price": 6199.0,
    "t": 1798136735.8510692
+  },
+  "B0HFQB47J1": {
+   "price": 478.0,
+   "t": 1798137033.6914701
   }
  },
  "fps": {
@@ -15288,7 +15292,8 @@
   "حفاضات اطفال من بامبرز، 70 قطعه، مقاس 5|449.00": 1798135527.6171703,
   "قهوه تركيه ساده داكنه من العبد، 100 جرام|69.00": 1798135527.6171703,
   "بن تركي وسط ساده من نوريكا 100 جرام|114.35": 1798136428.3125272,
-  "قلايه هواييه رقميه 3000 سلسله xl بنافذه عرض|6199.00": 1798136729.1043832
+  "قلايه هواييه رقميه 3000 سلسله xl بنافذه عرض|6199.00": 1798136729.1043832,
+  "lc waikiki تيشيرت رياضي رجالي بياقه بولو|478.00": 1798137028.5933619
  },
  "leads": {
   "posts": {
@@ -15975,7 +15980,8 @@
    "Mego_Reviews/34960": 1798135844.9986808,
    "AmazonEgyptOffers/24419": 1798136428.3125272,
    "Deals3alMashy/19681": 1798136729.1043832,
-   "Deals3alMashy/19682": 1798136729.1043832
+   "Deals3alMashy/19682": 1798136729.1043832,
+   "Deals3alMashy/19683": 1798137028.5933619
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17962,22 +17968,22 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4938,
+    "lead_read.Mego_Reviews": 4957,
     "lead_new.Mego_Reviews": 49,
-    "lead_read.Deals3alMashy": 4980,
-    "lead_new.Deals3alMashy": 102,
-    "lead_read.EgyDiscounts": 4798,
+    "lead_read.Deals3alMashy": 5000,
+    "lead_new.Deals3alMashy": 103,
+    "lead_read.EgyDiscounts": 4817,
     "lead_new.EgyDiscounts": 46,
-    "lead_read.AmazonEgyptOffers": 5020,
+    "lead_read.AmazonEgyptOffers": 5040,
     "lead_new.AmazonEgyptOffers": 109,
     "direct_split": 113,
     "direct_skip_review": 17,
     "direct_image_source_split": 26,
     "lead_published.EgyDiscounts": 15,
-    "direct_single": 126,
-    "fb_skipped_cap": 125,
-    "direct_image_source": 104,
-    "lead_published.Deals3alMashy": 62,
+    "direct_single": 127,
+    "fb_skipped_cap": 126,
+    "direct_image_source": 105,
+    "lead_published.Deals3alMashy": 63,
     "skip_on_channel": 72,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
@@ -17994,20 +18000,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T20:25:45+02:00",
+   "at": "2026-12-24T20:30:41+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
+    "lead_new.Deals3alMashy": 1,
     "direct_image_source": 1,
     "lead_published.Deals3alMashy": 1,
     "direct_single": 1,
     "fb_skipped_cap": 1,
-    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 40,
+    "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
   },
@@ -23100,6 +23105,10 @@
    "Deals3alMashy/19682": {
     "h": "d10e2c85075a7bfd",
     "t": 1798136729.1043832
+   },
+   "Deals3alMashy/19683": {
+    "h": "3bddcce7a5eeab07",
+    "t": 1798137028.5933619
    }
   },
   "done": {
@@ -27461,6 +27470,15 @@
       "price": 449.0
      }
     }
+   },
+   "Deals3alMashy/19683": {
+    "t": 1798137028.5933619,
+    "deals": {
+     "B0HFQB47J1": {
+      "seg": "0474b9d5196738e3",
+      "price": 478.0
+     }
+    }
    }
   },
   "repairs": {
@@ -31053,6 +31071,17 @@
     "link": "https://www.amazon.eg/dp/B0C8NV1365?tag=offershunte0f-21",
     "price": 6199.0,
     "list_price": 8521.0,
+    "disc": 27
+   },
+   "3845": {
+    "fp": "lc waikiki تيشيرت رياضي رجالي بياقه بولو|478.00",
+    "hash": "af9415d16b1dbdb3",
+    "t": 1798137028.5933619,
+    "asin": "B0HFQB47J1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HFQB47J1?tag=offershunte0f-21",
+    "price": 478.0,
+    "list_price": 659.0,
     "disc": 27
    }
   },
@@ -36493,6 +36522,20 @@
    "price": 6199.0,
    "t": 1798136729.1043832,
    "asin": "B0C8NV1365"
+  },
+  "B0HFQB47J1": {
+   "tokens": [
+    "lc",
+    "waikiki",
+    "تيشيرت",
+    "رياضي",
+    "رجالي",
+    "بياقه",
+    "بولو"
+   ],
+   "price": 478.0,
+   "t": 1798137028.5933619,
+   "asin": "B0HFQB47J1"
   }
  },
  "price_history": {
