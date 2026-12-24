@@ -12707,6 +12707,14 @@
   "B0DZ2TVST9": {
    "price": 107.0,
    "t": 1798145547.1439016
+  },
+  "B0HNW7NBR3": {
+   "price": 197.0,
+   "t": 1798145732.9469295
+  },
+  "B0FG38HCTY": {
+   "price": 99.0,
+   "t": 1798145747.5883582
   }
  },
  "fps": {
@@ -15414,14 +15422,12 @@
   "ماكينه حلاقه من لورد بخرطوشه 5 شفرات براس|350.00": 1798145135.90465,
   "تيشرت بقصه ملايمه واكمام قصيره ورقبه دايريه ضيقه|104.00": 1798145430.0839503,
   "قلم احمر شفاه ديزاير من سيبيل، راسبيري 04|114.00": 1798145525.9625962,
-  "احمر شفاه لونا الكريمي غير اللامع رقم 959|107.00": 1798145525.9625962
+  "احمر شفاه لونا الكريمي غير اللامع رقم 959|107.00": 1798145525.9625962,
+  "بخاخ نانو ماسل ريلاكس مع المغنيسيوم واوميغا 3|197.00": 1798145727.7388096,
+  "ليب جلوس لونا، رقم 49|99.00": 1798145727.7388096
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19452": 1797886526.5329077,
-   "Deals3alMashy/19453": 1797886526.5329077,
-   "Deals3alMashy/19454": 1797886526.5329077,
-   "Deals3alMashy/19455": 1797886526.5329077,
    "Deals3alMashy/19456": 1797887427.8049214,
    "Mego_Reviews/34774": 1797887729.2379074,
    "Mego_Reviews/34775": 1797887729.2379074,
@@ -16117,7 +16123,8 @@
    "Deals3alMashy/19695": 1798145135.90465,
    "Mego_Reviews/34972": 1798145430.0839503,
    "Deals3alMashy/19696": 1798145430.0839503,
-   "Deals3alMashy/19697": 1798145430.0839503
+   "Deals3alMashy/19697": 1798145430.0839503,
+   "Deals3alMashy/19698": 1798145727.7388096
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18104,23 +18111,23 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 5510,
+    "lead_read.Mego_Reviews": 5530,
     "lead_new.Mego_Reviews": 61,
-    "lead_read.Deals3alMashy": 5580,
-    "lead_new.Deals3alMashy": 117,
-    "lead_read.EgyDiscounts": 5368,
-    "lead_new.EgyDiscounts": 63,
-    "lead_read.AmazonEgyptOffers": 5700,
-    "lead_new.AmazonEgyptOffers": 129,
-    "direct_split": 139,
+    "lead_read.Deals3alMashy": 5600,
+    "lead_new.Deals3alMashy": 118,
+    "lead_read.EgyDiscounts": 5387,
+    "lead_new.EgyDiscounts": 64,
+    "lead_read.AmazonEgyptOffers": 5720,
+    "lead_new.AmazonEgyptOffers": 132,
+    "direct_split": 144,
     "direct_skip_review": 22,
-    "direct_image_source_split": 30,
-    "lead_published.EgyDiscounts": 23,
-    "direct_single": 156,
-    "fb_skipped_cap": 156,
-    "direct_image_source": 129,
-    "lead_published.Deals3alMashy": 72,
-    "skip_on_channel": 95,
+    "direct_image_source_split": 31,
+    "lead_published.EgyDiscounts": 24,
+    "direct_single": 158,
+    "fb_skipped_cap": 158,
+    "direct_image_source": 130,
+    "lead_published.Deals3alMashy": 73,
+    "skip_on_channel": 98,
     "direct_edited_reprocess": 14,
     "direct_skip_duplicate_product": 10,
     "direct_skip_no_title": 1,
@@ -18129,30 +18136,32 @@
     "lead_published.Mego_Reviews": 34,
     "direct_skip_no_product": 5,
     "direct_skip_duplicate_caption": 11,
-    "direct_deferred_run_cap": 115,
+    "direct_deferred_run_cap": 119,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 3,
     "direct_grouped": 6
    }
   },
   "last_run": {
-   "at": "2026-12-24T22:52:34+02:00",
+   "at": "2026-12-24T22:56:04+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 1,
     "direct_split": 5,
-    "direct_image_source_split": 2,
-    "lead_published.EgyDiscounts": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "skip_on_channel": 1,
-    "direct_deferred_run_cap": 1,
+    "skip_on_channel": 3,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_deferred_run_cap": 4,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 3
    }
   },
   "block_log": [
@@ -23424,6 +23433,10 @@
    "Deals3alMashy/19697": {
     "h": "9e0d7f688e935120",
     "t": 1798145430.0839503
+   },
+   "Deals3alMashy/19698": {
+    "h": "4a314220a418d06a",
+    "t": 1798145727.7388096
    }
   },
   "done": {
@@ -28220,19 +28233,32 @@
     }
    },
    "EgyDiscounts/14485": {
-    "t": 1798145525.9625962,
+    "t": 1798145727.7388096,
     "deals": {
      "B09CNQ8NZ8": {
-      "seg": "8d165126870b79bc",
+      "seg": "1736a7c2b27b1100",
       "price": 114.0
      },
      "B091CVKV93": {
-      "seg": "2acd18235a1c06cf",
+      "seg": "47ba4c2ebac9d132",
       "price": 113.0
      },
      "B0DZ2TVST9": {
-      "seg": "f6e27c38b422bea1",
+      "seg": "7b973d509c58abba",
       "price": 107.0
+     },
+     "B0FG38HCTY": {
+      "seg": "9a6ee107c899f631",
+      "price": 99.0
+     }
+    }
+   },
+   "Deals3alMashy/19698": {
+    "t": 1798145727.7388096,
+    "deals": {
+     "B0HNW7NBR3": {
+      "seg": "dcd9e9892c8019e7",
+      "price": 197.0
      }
     }
    }
@@ -32169,6 +32195,28 @@
     "price": 107.0,
     "list_price": 205.0,
     "disc": 47
+   },
+   "3876": {
+    "fp": "بخاخ نانو ماسل ريلاكس مع المغنيسيوم واوميغا 3|197.00",
+    "hash": "19558120a194e6c4",
+    "t": 1798145727.7388096,
+    "asin": "B0HNW7NBR3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HNW7NBR3?tag=offershunte0f-21",
+    "price": 197.0,
+    "list_price": 295.0,
+    "disc": 33
+   },
+   "3877": {
+    "fp": "ليب جلوس لونا، رقم 49|99.00",
+    "hash": "4087ee5de18df8b7",
+    "t": 1798145727.7388096,
+    "asin": "B0FG38HCTY",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FG38HCTY?tag=offershunte0f-21",
+    "price": 99.0,
+    "list_price": 255.0,
+    "disc": 61
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -38107,6 +38155,36 @@
    "price": 107.0,
    "t": 1798145525.9625962,
    "asin": "B0DZ2TVST9"
+  },
+  "B0HNW7NBR3": {
+   "tokens": [
+    "بخاخ",
+    "نانو",
+    "ماسل",
+    "ريلاكس",
+    "مع",
+    "المغنيسيوم",
+    "واوميغا",
+    "200",
+    "مل",
+    "امتصاص",
+    "سريع"
+   ],
+   "price": 197.0,
+   "t": 1798145727.7388096,
+   "asin": "B0HNW7NBR3"
+  },
+  "B0FG38HCTY": {
+   "tokens": [
+    "ليب",
+    "جلوس",
+    "لونا",
+    "رقم",
+    "49"
+   ],
+   "price": 99.0,
+   "t": 1798145727.7388096,
+   "asin": "B0FG38HCTY"
   }
  },
  "price_history": {
