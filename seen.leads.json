@@ -12363,6 +12363,10 @@
   "B0F9VN5D75": {
    "price": 115.0,
    "t": 1798113336.382266
+  },
+  "B00AHXXJVW": {
+   "price": 650.0,
+   "t": 1798113933.8514252
   }
  },
  "fps": {
@@ -14963,12 +14967,11 @@
   "شوايه جرانيت 28 سم من كوكين عبود رمادي|859.00": 1798112428.5974288,
   "2 هيرو بيبي نيوتراسينس 2 حجم 400 جرام|329.00": 1798112725.9022377,
   "ساعه كيو اند vs44j003y بسوار راتنج للرجال انالوج|973.00": 1798112725.9022377,
-  "معجون كاري اصفر 400 جم من جيه ليك|115.00": 1798113330.87287
+  "معجون كاري اصفر 400 جم من جيه ليك|115.00": 1798113330.87287,
+  "مقوي اشاره واي فاي 300 ميجابت في الثانيه|650.00": 1798113928.3723676
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14376": 1797854728.9466681,
-   "AmazonEgyptOffers/24206": 1797854728.9466681,
    "AmazonEgyptOffers/24207": 1797855345.6134553,
    "EgyDiscounts/14377": 1797855931.9638684,
    "EgyDiscounts/14378": 1797856826.7069106,
@@ -15628,7 +15631,8 @@
    "EgyDiscounts/14460": 1798112725.9022377,
    "AmazonEgyptOffers/24374": 1798112725.9022377,
    "Mego_Reviews/34940": 1798113330.87287,
-   "EgyDiscounts/14461": 1798113631.3300757
+   "EgyDiscounts/14461": 1798113631.3300757,
+   "Mego_Reviews/34941": 1798113928.3723676
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17615,21 +17619,21 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3420,
-    "lead_new.Mego_Reviews": 30,
-    "lead_read.Deals3alMashy": 3420,
+    "lead_read.Mego_Reviews": 3440,
+    "lead_new.Mego_Reviews": 31,
+    "lead_read.Deals3alMashy": 3440,
     "lead_new.Deals3alMashy": 37,
-    "lead_read.EgyDiscounts": 3250,
+    "lead_read.EgyDiscounts": 3270,
     "lead_new.EgyDiscounts": 29,
-    "lead_read.AmazonEgyptOffers": 3420,
+    "lead_read.AmazonEgyptOffers": 3440,
     "lead_new.AmazonEgyptOffers": 8,
     "direct_split": 45,
     "direct_skip_review": 11,
     "direct_image_source_split": 8,
     "lead_published.EgyDiscounts": 8,
-    "direct_single": 49,
-    "fb_skipped_cap": 47,
-    "direct_image_source": 41,
+    "direct_single": 50,
+    "fb_skipped_cap": 48,
+    "direct_image_source": 42,
     "lead_published.Deals3alMashy": 22,
     "skip_on_channel": 16,
     "direct_edited_reprocess": 7,
@@ -17637,7 +17641,7 @@
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 3,
     "direct_skip_quiet": 17,
-    "lead_published.Mego_Reviews": 17,
+    "lead_published.Mego_Reviews": 18,
     "direct_skip_no_product": 3,
     "direct_skip_duplicate_caption": 4,
     "direct_deferred_run_cap": 14,
@@ -17647,17 +17651,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T14:00:35+02:00",
+   "at": "2026-12-24T14:05:42+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 2,
-    "direct_skip_duplicate_product": 1,
-    "skip_on_channel": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -22299,6 +22304,10 @@
    "EgyDiscounts/14461": {
     "h": "df781e42582d4feb",
     "t": 1798113631.3300757
+   },
+   "Mego_Reviews/34941": {
+    "h": "19ec2f3a752844f4",
+    "t": 1798113928.3723676
    }
   },
   "done": {
@@ -25541,6 +25550,15 @@
       "price": 2799.0
      }
     }
+   },
+   "Mego_Reviews/34941": {
+    "t": 1798113928.3723676,
+    "deals": {
+     "B00AHXXJVW": {
+      "seg": "d1d58b2f942b1768",
+      "price": 650.0
+     }
+    }
    }
   },
   "repairs": {
@@ -28241,6 +28259,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0F9VN5D75?tag=offershunte0f-21",
     "price": 115.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3764": {
+    "fp": "مقوي اشاره واي فاي 300 ميجابت في الثانيه|650.00",
+    "hash": "5af724e9e0708a24",
+    "t": 1798113928.3723676,
+    "asin": "B00AHXXJVW",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B00AHXXJVW?th=1&tag=offershunte0f-21",
+    "price": 650.0,
     "list_price": null,
     "disc": 0
    }
@@ -32274,6 +32303,25 @@
    "price": 115.0,
    "t": 1798113330.87287,
    "asin": "B0F9VN5D75"
+  },
+  "B00AHXXJVW": {
+   "tokens": [
+    "مقوي",
+    "اشاره",
+    "واي",
+    "فاي",
+    "300",
+    "ميجابت",
+    "في",
+    "الثانيه",
+    "من",
+    "تي",
+    "بي",
+    "لينك"
+   ],
+   "price": 650.0,
+   "t": 1798113928.3723676,
+   "asin": "B00AHXXJVW"
   }
  },
  "price_history": {
