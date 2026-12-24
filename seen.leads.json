@@ -12287,6 +12287,14 @@
   "B0CKRV998F": {
    "price": 1330.0,
    "t": 1798107371.580987
+  },
+  "B08WJMP58Q": {
+   "price": 10.0,
+   "t": 1798107635.891057
+  },
+  "B0CH8Q87NR": {
+   "price": 87.0,
+   "t": 1798107647.3026447
   }
  },
  "fps": {
@@ -14865,12 +14873,12 @@
   "كريم مرطب ومغدي للشعر بانثينول من هيبتا 100|81.00": 1798106725.2181017,
   "defacto تي شيرت اساسي من القطن 100 بقصه|199.00": 1798106725.2181017,
   "بذور الكتان من ابو عوف، 450 جرام|70.00": 1798107352.6848671,
-  "طقم ادوات فيليبس ناتشورال ريسبونس مصممه بعنايه لتلبيه|1330.00": 1798107352.6848671
+  "طقم ادوات فيليبس ناتشورال ريسبونس مصممه بعنايه لتلبيه|1330.00": 1798107352.6848671,
+  "مشروم شرايح وقطع من دريا 850 جم|10.00": 1798107630.2936049,
+  "مجموعه هدايا للاطفال من فيليبس افينت ناتشورال ريسبونس|87.00": 1798107630.2936049
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34730": 1797848428.1377027,
-   "AmazonEgyptOffers/24199": 1797848428.1377027,
    "Mego_Reviews/34731": 1797849329.0404937,
    "Mego_Reviews/34732": 1797849329.0404937,
    "AmazonEgyptOffers/24200": 1797849329.0404937,
@@ -15533,7 +15541,10 @@
    "Mego_Reviews/34930": 1798106725.2181017,
    "Deals3alMashy/19633": 1798106725.2181017,
    "EgyDiscounts/14452": 1798107027.4023728,
-   "Mego_Reviews/34931": 1798107352.6848671
+   "Mego_Reviews/34931": 1798107352.6848671,
+   "Mego_Reviews/34932": 1798107630.2936049,
+   "Mego_Reviews/34933": 1798107630.2936049,
+   "Mego_Reviews/34934": 1798107630.2936049
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17520,21 +17531,21 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3000,
-    "lead_new.Mego_Reviews": 21,
-    "lead_read.Deals3alMashy": 3000,
-    "lead_new.Deals3alMashy": 21,
-    "lead_read.EgyDiscounts": 2850,
-    "lead_new.EgyDiscounts": 14,
-    "lead_read.AmazonEgyptOffers": 3000,
+    "lead_read.Mego_Reviews": 3020,
+    "lead_new.Mego_Reviews": 24,
+    "lead_read.Deals3alMashy": 3020,
+    "lead_new.Deals3alMashy": 22,
+    "lead_read.EgyDiscounts": 2869,
+    "lead_new.EgyDiscounts": 15,
+    "lead_read.AmazonEgyptOffers": 3020,
     "lead_new.AmazonEgyptOffers": 4,
-    "direct_split": 29,
-    "direct_skip_review": 9,
+    "direct_split": 31,
+    "direct_skip_review": 10,
     "direct_image_source_split": 5,
     "lead_published.EgyDiscounts": 5,
-    "direct_single": 27,
-    "fb_skipped_cap": 25,
-    "direct_image_source": 21,
+    "direct_single": 29,
+    "fb_skipped_cap": 27,
+    "direct_image_source": 23,
     "lead_published.Deals3alMashy": 10,
     "skip_on_channel": 9,
     "direct_edited_reprocess": 5,
@@ -17542,29 +17553,28 @@
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 1,
     "direct_skip_quiet": 17,
-    "lead_published.Mego_Reviews": 11,
+    "lead_published.Mego_Reviews": 13,
     "direct_skip_no_product": 1,
     "direct_skip_duplicate_caption": 4,
-    "direct_deferred_run_cap": 4,
+    "direct_deferred_run_cap": 6,
     "direct_skip_fingerprint": 1,
     "direct_image_ok": 1
    }
   },
   "last_run": {
-   "at": "2026-12-24T12:16:22+02:00",
+   "at": "2026-12-24T12:20:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 3,
-    "direct_split": 4,
-    "direct_image_source_split": 1,
+    "direct_split": 2,
+    "direct_skip_review": 1,
+    "direct_image_source": 2,
     "lead_published.Mego_Reviews": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_skip_duplicate_product": 1,
-    "direct_image_ok": 1,
-    "direct_deferred_run_cap": 3,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_deferred_run_cap": 2,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
@@ -22080,6 +22090,18 @@
    "Mego_Reviews/34931": {
     "h": "134ef6265cdeb240",
     "t": 1798107352.6848671
+   },
+   "Mego_Reviews/34932": {
+    "h": "ffa0be75db3f7ee4",
+    "t": 1798107630.2936049
+   },
+   "Mego_Reviews/34933": {
+    "h": "e38c9b839f1b73dc",
+    "t": 1798107630.2936049
+   },
+   "Mego_Reviews/34934": {
+    "h": "4bfd419eff968f01",
+    "t": 1798107630.2936049
    }
   },
   "done": {
@@ -25025,11 +25047,33 @@
     }
    },
    "Mego_Reviews/34932": {
-    "t": 1798107352.6848671,
+    "t": 1798107630.2936049,
     "deals": {
      "B0CKRV998F": {
       "seg": "201b9c19d1ef63fa",
       "price": 1330.0
+     },
+     "B0CKRV921D": {
+      "seg": "bb978082cb6879bd",
+      "price": null
+     }
+    }
+   },
+   "Mego_Reviews/34933": {
+    "t": 1798107630.2936049,
+    "deals": {
+     "B08WJMP58Q": {
+      "seg": "8b7b01e7aacb58ac",
+      "price": 10.0
+     }
+    }
+   },
+   "Mego_Reviews/34934": {
+    "t": 1798107630.2936049,
+    "deals": {
+     "B0CH8Q87NR": {
+      "seg": "b13f94354109324a",
+      "price": 87.0
      }
     }
    }
@@ -27479,6 +27523,28 @@
     "img": "amazon",
     "link": "https://www.amazon.eg/dp/B0CKRV998F?tag=offershunte0f-21",
     "price": 1330.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3741": {
+    "fp": "مشروم شرايح وقطع من دريا 850 جم|10.00",
+    "hash": "dc6c104d7bdf1f28",
+    "t": 1798107630.2936049,
+    "asin": "B08WJMP58Q",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJMP58Q?tag=offershunte0f-21",
+    "price": 10.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3742": {
+    "fp": "مجموعه هدايا للاطفال من فيليبس افينت ناتشورال ريسبونس|87.00",
+    "hash": "afc07254fc99594e",
+    "t": 1798107630.2936049,
+    "asin": "B0CH8Q87NR",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CH8Q87NR?tag=offershunte0f-21",
+    "price": 87.0,
     "list_price": null,
     "disc": 0
    }
@@ -31065,6 +31131,55 @@
    "price": 1330.0,
    "t": 1798107352.6848671,
    "asin": "B0CKRV998F"
+  },
+  "B08WJMP58Q": {
+   "tokens": [
+    "مشروم",
+    "شرايح",
+    "وقطع",
+    "من",
+    "دريا",
+    "850",
+    "جم"
+   ],
+   "price": 10.0,
+   "t": 1798107630.2936049,
+   "asin": "B08WJMP58Q"
+  },
+  "B0CH8Q87NR": {
+   "tokens": [
+    "مجموعه",
+    "هدايا",
+    "للاطفال",
+    "من",
+    "فيليبس",
+    "افينت",
+    "ناتشورال",
+    "ريسبونس",
+    "زجاجات",
+    "حلمه",
+    "فايقه",
+    "النعومه",
+    "فرشاه",
+    "زجاجه",
+    "لهايه",
+    "خاليه",
+    "من",
+    "التنقيط",
+    "قبضه",
+    "طبيعيه",
+    "صمام",
+    "مضاد",
+    "للقول",
+    "خاليه",
+    "من",
+    "bpa",
+    "scd838",
+    "11"
+   ],
+   "price": 87.0,
+   "t": 1798107630.2936049,
+   "asin": "B0CH8Q87NR"
   }
  },
  "price_history": {
