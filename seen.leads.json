@@ -12463,6 +12463,10 @@
   "B0HJW74YQJ": {
    "price": 179.0,
    "t": 1798125039.141992
+  },
+  "B0DT1VGD3W": {
+   "price": 11.0,
+   "t": 1798125347.8036792
   }
  },
  "fps": {
@@ -15099,12 +15103,11 @@
   "قلم احمر شفاه ديزاير من سيبيل، لون كرانبيري|113.00": 1798123529.4445095,
   "القصيم شطه 130 جرام|43.86": 1798124130.7752247,
   "عود اسنان 2 في 1 عدد 30 قطعه|16.00": 1798124435.215701,
-  "بلوزه مارسيليا مطبوعه من نسيج الجيرسيه للرجال من|179.00": 1798125032.0632477
+  "بلوزه مارسيليا مطبوعه من نسيج الجيرسيه للرجال من|179.00": 1798125032.0632477,
+  "30 عود تنظيف الاسنان بالخيط|11.00": 1798125341.182557
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19416": 1797866132.0696738,
-   "Deals3alMashy/19417": 1797866132.0696738,
    "Deals3alMashy/19418": 1797866731.5865715,
    "Deals3alMashy/19419": 1797866731.5865715,
    "Mego_Reviews/34747": 1797867328.946458,
@@ -15775,7 +15778,8 @@
    "AmazonEgyptOffers/24396": 1798124130.7752247,
    "EgyDiscounts/14469": 1798124435.215701,
    "Deals3alMashy/19661": 1798124739.4584265,
-   "Deals3alMashy/19662": 1798125032.0632477
+   "Deals3alMashy/19662": 1798125032.0632477,
+   "Mego_Reviews/34953": 1798125341.182557
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17762,21 +17766,21 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4178,
-    "lead_new.Mego_Reviews": 41,
-    "lead_read.Deals3alMashy": 4180,
+    "lead_read.Mego_Reviews": 4197,
+    "lead_new.Mego_Reviews": 42,
+    "lead_read.Deals3alMashy": 4200,
     "lead_new.Deals3alMashy": 76,
-    "lead_read.EgyDiscounts": 4010,
+    "lead_read.EgyDiscounts": 4030,
     "lead_new.EgyDiscounts": 39,
-    "lead_read.AmazonEgyptOffers": 4180,
+    "lead_read.AmazonEgyptOffers": 4200,
     "lead_new.AmazonEgyptOffers": 64,
     "direct_split": 86,
     "direct_skip_review": 15,
     "direct_image_source_split": 15,
     "lead_published.EgyDiscounts": 11,
-    "direct_single": 85,
-    "fb_skipped_cap": 82,
-    "direct_image_source": 70,
+    "direct_single": 86,
+    "fb_skipped_cap": 83,
+    "direct_image_source": 71,
     "lead_published.Deals3alMashy": 39,
     "skip_on_channel": 51,
     "direct_edited_reprocess": 10,
@@ -17784,7 +17788,7 @@
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 13,
     "direct_skip_quiet": 17,
-    "lead_published.Mego_Reviews": 23,
+    "lead_published.Mego_Reviews": 24,
     "direct_skip_no_product": 5,
     "direct_skip_duplicate_caption": 7,
     "direct_deferred_run_cap": 70,
@@ -17794,16 +17798,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T17:10:49+02:00",
+   "at": "2026-12-24T17:15:56+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
+    "lead_new.Mego_Reviews": 1,
     "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
+    "lead_published.Mego_Reviews": 1,
     "direct_single": 1,
     "fb_skipped_cap": 1,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -22675,6 +22679,10 @@
    "Deals3alMashy/19662": {
     "h": "40862ba954e2b4cc",
     "t": 1798125032.0632477
+   },
+   "Mego_Reviews/34953": {
+    "h": "1981113dcad5e725",
+    "t": 1798125341.182557
    }
   },
   "done": {
@@ -26488,6 +26496,15 @@
       "price": 179.0
      }
     }
+   },
+   "Mego_Reviews/34953": {
+    "t": 1798125341.182557,
+    "deals": {
+     "B0DT1VGD3W": {
+      "seg": "07c15aee78660793",
+      "price": 11.0
+     }
+    }
    }
   },
   "repairs": {
@@ -29584,6 +29601,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0HJW74YQJ?th=1&psc=1&tag=offershunte0f-21",
     "price": 179.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3800": {
+    "fp": "30 عود تنظيف الاسنان بالخيط|11.00",
+    "hash": "2efa8e4edb31add6",
+    "t": 1798125341.182557,
+    "asin": "B0DT1VGD3W",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DT1VGD3W?tag=offershunte0f-21",
+    "price": 11.0,
     "list_price": null,
     "disc": 0
    }
@@ -34247,6 +34275,18 @@
    "price": 179.0,
    "t": 1798125032.0632477,
    "asin": "B0HJW74YQJ"
+  },
+  "B0DT1VGD3W": {
+   "tokens": [
+    "30",
+    "عود",
+    "تنظيف",
+    "الاسنان",
+    "بالخيط"
+   ],
+   "price": 11.0,
+   "t": 1798125341.182557,
+   "asin": "B0DT1VGD3W"
   }
  },
  "price_history": {
