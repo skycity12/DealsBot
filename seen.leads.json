@@ -12547,6 +12547,10 @@
   "B091Q7SQR7": {
    "price": 469.0,
    "t": 1798132540.1973906
+  },
+  "B0FW4TLB23": {
+   "price": 219.0,
+   "t": 1798132841.953319
   }
  },
  "fps": {
@@ -15205,7 +15209,8 @@
   "مجموعه ممسحه نوافذ متعدده الاغراض بمقبض مريح للزجاج|27.00": 1798131931.194859,
   "مجموعه فرش سلك صغيره للتنظيف بيد بلاستيك من|27.00": 1798132228.0347805,
   "سلسله 4، مكنسه كهرباييه بدون كيس، برو باور،|9800.00": 1798132228.0347805,
-  "طقم ملايه سرير من نايس هوم، 3 قطع،|469.00": 1798132532.5758402
+  "طقم ملايه سرير من نايس هوم، 3 قطع،|469.00": 1798132532.5758402,
+  "مساحه ارضيات فاخره للباركيه والسيراميك من next store|219.00": 1798132833.6020136
  },
  "leads": {
   "posts": {
@@ -15864,7 +15869,9 @@
    "Deals3alMashy/19674": 1798132228.0347805,
    "Deals3alMashy/19675": 1798132228.0347805,
    "Deals3alMashy/19676": 1798132532.5758402,
-   "AmazonEgyptOffers/24401": 1798132532.5758402
+   "AmazonEgyptOffers/24401": 1798132532.5758402,
+   "Deals3alMashy/19677": 1798132833.6020136,
+   "AmazonEgyptOffers/24402": 1798132833.6020136
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17851,23 +17858,23 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4672,
+    "lead_read.Mego_Reviews": 4691,
     "lead_new.Mego_Reviews": 46,
-    "lead_read.Deals3alMashy": 4700,
-    "lead_new.Deals3alMashy": 96,
-    "lead_read.EgyDiscounts": 4530,
+    "lead_read.Deals3alMashy": 4720,
+    "lead_new.Deals3alMashy": 97,
+    "lead_read.EgyDiscounts": 4550,
     "lead_new.EgyDiscounts": 41,
-    "lead_read.AmazonEgyptOffers": 4700,
-    "lead_new.AmazonEgyptOffers": 71,
-    "direct_split": 105,
+    "lead_read.AmazonEgyptOffers": 4720,
+    "lead_new.AmazonEgyptOffers": 72,
+    "direct_split": 107,
     "direct_skip_review": 17,
-    "direct_image_source_split": 23,
+    "direct_image_source_split": 24,
     "lead_published.EgyDiscounts": 12,
-    "direct_single": 107,
-    "fb_skipped_cap": 104,
+    "direct_single": 108,
+    "fb_skipped_cap": 105,
     "direct_image_source": 86,
-    "lead_published.Deals3alMashy": 57,
-    "skip_on_channel": 61,
+    "lead_published.Deals3alMashy": 58,
+    "skip_on_channel": 62,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
     "direct_skip_no_title": 1,
@@ -17875,7 +17882,7 @@
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 26,
     "direct_skip_no_product": 5,
-    "direct_skip_duplicate_caption": 10,
+    "direct_skip_duplicate_caption": 11,
     "direct_deferred_run_cap": 78,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 1,
@@ -17883,21 +17890,23 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T19:15:49+02:00",
+   "at": "2026-12-24T19:20:50+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
+    "direct_split": 2,
+    "direct_image_source_split": 1,
     "lead_published.Deals3alMashy": 1,
     "direct_single": 1,
     "fb_skipped_cap": 1,
+    "direct_skip_duplicate_caption": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 1,
-    "direct_skip_review": 1
+    "skip_on_channel": 1
    }
   },
   "block_log": [
@@ -22869,6 +22878,14 @@
    "AmazonEgyptOffers/24401": {
     "h": "3b71a5035b1770a1",
     "t": 1798132532.5758402
+   },
+   "Deals3alMashy/19677": {
+    "h": "d852e28ad489912b",
+    "t": 1798132833.6020136
+   },
+   "AmazonEgyptOffers/24402": {
+    "h": "83bd2e9e1b3e8bc5",
+    "t": 1798132833.6020136
    }
   },
   "done": {
@@ -26952,6 +26969,28 @@
       "price": 2.0
      }
     }
+   },
+   "Deals3alMashy/19677": {
+    "t": 1798132833.6020136,
+    "deals": {
+     "B0FW4TLB23": {
+      "seg": "778e06f8b4ee9843",
+      "price": 219.0
+     },
+     "B0H7PN6ZNQ": {
+      "seg": "486cfdb7141b6c60",
+      "price": 219.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24402": {
+    "t": 1798132833.6020136,
+    "deals": {
+     "B0CXSGQ2ZB": {
+      "seg": "e3fd11928abad6aa",
+      "price": 429.0
+     }
+    }
    }
   },
   "repairs": {
@@ -30314,6 +30353,17 @@
     "price": 469.0,
     "list_price": 973.0,
     "disc": 51
+   },
+   "3824": {
+    "fp": "مساحه ارضيات فاخره للباركيه والسيراميك من next store|219.00",
+    "hash": "4b285f8f3179487c",
+    "t": 1798132833.6020136,
+    "asin": "B0FW4TLB23",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FW4TLB23?th=1&tag=offershunte0f-21",
+    "price": 219.0,
+    "list_price": 300.0,
+    "disc": 27
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -35410,6 +35460,34 @@
    "price": 469.0,
    "t": 1798132532.5758402,
    "asin": "B091Q7SQR7"
+  },
+  "B0FW4TLB23": {
+   "tokens": [
+    "مساحه",
+    "ارضيات",
+    "فاخره",
+    "للباركيه",
+    "والسيراميك",
+    "من",
+    "next",
+    "store",
+    "يد",
+    "استانلس",
+    "بمقابض",
+    "اسفنجيه",
+    "مريحه",
+    "وقطعه",
+    "تنظيف",
+    "عاليه",
+    "الامتصاص",
+    "تصميم",
+    "عملي",
+    "وعصري",
+    "اصفر"
+   ],
+   "price": 219.0,
+   "t": 1798132833.6020136,
+   "asin": "B0FW4TLB23"
   }
  },
  "price_history": {
