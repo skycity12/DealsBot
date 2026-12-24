@@ -12627,6 +12627,10 @@
   "B0FLBDHCYG": {
    "price": 124.0,
    "t": 1798137650.7332838
+  },
+  "B0CYT98S53": {
+   "price": 1801.0,
+   "t": 1798138838.6593833
   }
  },
  "fps": {
@@ -15310,11 +15314,11 @@
   "قميص عصري بتصميم رقبه نصف ايطاليه للرجال من|324.00": 1798137350.0408418,
   "سمارت واتش infinix xwatch h4 موديل xw4l|839.00": 1798137632.078566,
   "طحينه البوادي 125 جم مع عسل اسود 350|124.00": 1798137632.078566,
-  "كيس قناع الشعر بالصبار من ايفا 250 مل|42.00": 1798138531.5560489
+  "كيس قناع الشعر بالصبار من ايفا 250 مل|42.00": 1798138531.5560489,
+  "اديداس احذيه ريسبونس للرجال|1801.00": 1798138832.9564488
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34768": 1797879645.5099413,
    "Mego_Reviews/34769": 1797880230.9877253,
    "Mego_Reviews/34770": 1797881730.8973658,
    "AmazonEgyptOffers/24227": 1797881730.8973658,
@@ -16003,7 +16007,10 @@
    "AmazonEgyptOffers/24421": 1798137632.078566,
    "Mego_Reviews/34961": 1798137943.6931334,
    "AmazonEgyptOffers/24422": 1798137943.6931334,
-   "Mego_Reviews/34962": 1798138531.5560489
+   "Mego_Reviews/34962": 1798138531.5560489,
+   "Deals3alMashy/19686": 1798138832.9564488,
+   "Deals3alMashy/19687": 1798138832.9564488,
+   "AmazonEgyptOffers/24423": 1798138832.9564488
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17990,23 +17997,23 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 5052,
+    "lead_read.Mego_Reviews": 5071,
     "lead_new.Mego_Reviews": 51,
-    "lead_read.Deals3alMashy": 5100,
-    "lead_new.Deals3alMashy": 105,
-    "lead_read.EgyDiscounts": 4912,
+    "lead_read.Deals3alMashy": 5120,
+    "lead_new.Deals3alMashy": 107,
+    "lead_read.EgyDiscounts": 4931,
     "lead_new.EgyDiscounts": 47,
-    "lead_read.AmazonEgyptOffers": 5220,
-    "lead_new.AmazonEgyptOffers": 114,
+    "lead_read.AmazonEgyptOffers": 5240,
+    "lead_new.AmazonEgyptOffers": 115,
     "direct_split": 115,
     "direct_skip_review": 18,
     "direct_image_source_split": 26,
     "lead_published.EgyDiscounts": 16,
-    "direct_single": 132,
-    "fb_skipped_cap": 131,
-    "direct_image_source": 109,
-    "lead_published.Deals3alMashy": 64,
-    "skip_on_channel": 74,
+    "direct_single": 133,
+    "fb_skipped_cap": 132,
+    "direct_image_source": 110,
+    "lead_published.Deals3alMashy": 65,
+    "skip_on_channel": 76,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 9,
     "direct_skip_no_title": 1,
@@ -18022,20 +18029,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T20:55:47+02:00",
+   "at": "2026-12-24T21:00:52+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 1,
+    "lead_new.Mego_Reviews": 0,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 2,
     "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
+    "lead_published.Deals3alMashy": 1,
     "direct_single": 1,
     "fb_skipped_cap": 1,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "skip_on_channel": 2,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -23163,6 +23171,18 @@
    "Mego_Reviews/34962": {
     "h": "cf940b05fe946483",
     "t": 1798138531.5560489
+   },
+   "Deals3alMashy/19686": {
+    "h": "bfa2a933d3d1f29a",
+    "t": 1798138832.9564488
+   },
+   "Deals3alMashy/19687": {
+    "h": "7dd80ff5deaa90c3",
+    "t": 1798138832.9564488
+   },
+   "AmazonEgyptOffers/24423": {
+    "h": "6586712759174687",
+    "t": 1798138832.9564488
    }
   },
   "done": {
@@ -27609,6 +27629,33 @@
       "price": 42.0
      }
     }
+   },
+   "Deals3alMashy/19686": {
+    "t": 1798138832.9564488,
+    "deals": {
+     "B0CYT98S53": {
+      "seg": "01805b24af70b7f9",
+      "price": 1801.0
+     }
+    }
+   },
+   "Deals3alMashy/19687": {
+    "t": 1798138832.9564488,
+    "deals": {
+     "B0B74JWMQ6": {
+      "seg": "3a0aaf8389fcebea",
+      "price": 42.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24423": {
+    "t": 1798138832.9564488,
+    "deals": {
+     "B0DDL9XHF3": {
+      "seg": "766f284fb2f4d83a",
+      "price": 54.0
+     }
+    }
    }
   },
   "repairs": {
@@ -31266,6 +31313,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0B74JWMQ6?tag=offershunte0f-21",
     "price": 42.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3851": {
+    "fp": "اديداس احذيه ريسبونس للرجال|1801.00",
+    "hash": "05e74b33cbbd8055",
+    "t": 1798138832.9564488,
+    "asin": "B0CYT98S53",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CYT98S53?tag=offershunte0f-21",
+    "price": 1801.0,
     "list_price": null,
     "disc": 0
    }
@@ -36803,6 +36861,17 @@
    "price": 42.0,
    "t": 1798138531.5560489,
    "asin": "B0B74JWMQ6"
+  },
+  "B0CYT98S53": {
+   "tokens": [
+    "اديداس",
+    "احذيه",
+    "ريسبونس",
+    "للرجال"
+   ],
+   "price": 1801.0,
+   "t": 1798138832.9564488,
+   "asin": "B0CYT98S53"
   }
  },
  "price_history": {
