@@ -12499,6 +12499,10 @@
   "B073D5G77H": {
    "price": 918.33,
    "t": 1798129254.5513232
+  },
+  "B0DNRV49CK": {
+   "price": 2038.0,
+   "t": 1798129842.5153325
   }
  },
  "fps": {
@@ -15144,7 +15148,8 @@
   "طقم مفكات براغي من بلاك اند ديكر a7183|499.00": 1798127428.3246264,
   "قهوه فرنسيه من ابو عوف، 200 جرام|176.00": 1798128047.5716279,
   "مناديل الوجه من فاميليا عبوه متعدده من البولي|89.00": 1798128330.1667228,
-  "بيركس حله مدوره 3 20 لتر مع الغطاء|918.33": 1798129246.8491833
+  "بيركس حله مدوره 3 20 لتر مع الغطاء|918.33": 1798129246.8491833,
+  "ساعه دانيال كلاين الاصليه موديل dk 1 13656|2038.00": 1798129832.431844
  },
  "leads": {
   "posts": {
@@ -15807,7 +15812,8 @@
    "AmazonEgyptOffers/24397": 1798128330.1667228,
    "AmazonEgyptOffers/24398": 1798128330.1667228,
    "AmazonEgyptOffers/24399": 1798129246.8491833,
-   "Mego_Reviews/34956": 1798129532.1843588
+   "Mego_Reviews/34956": 1798129532.1843588,
+   "EgyDiscounts/14471": 1798129832.431844
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17794,20 +17800,20 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4482,
+    "lead_read.Mego_Reviews": 4501,
     "lead_new.Mego_Reviews": 45,
-    "lead_read.Deals3alMashy": 4500,
+    "lead_read.Deals3alMashy": 4520,
     "lead_new.Deals3alMashy": 82,
-    "lead_read.EgyDiscounts": 4330,
-    "lead_new.EgyDiscounts": 40,
-    "lead_read.AmazonEgyptOffers": 4500,
+    "lead_read.EgyDiscounts": 4350,
+    "lead_new.EgyDiscounts": 41,
+    "lead_read.AmazonEgyptOffers": 4520,
     "lead_new.AmazonEgyptOffers": 69,
-    "direct_split": 89,
+    "direct_split": 93,
     "direct_skip_review": 16,
-    "direct_image_source_split": 16,
-    "lead_published.EgyDiscounts": 11,
-    "direct_single": 94,
-    "fb_skipped_cap": 92,
+    "direct_image_source_split": 17,
+    "lead_published.EgyDiscounts": 12,
+    "direct_single": 95,
+    "fb_skipped_cap": 93,
     "direct_image_source": 80,
     "lead_published.Deals3alMashy": 45,
     "skip_on_channel": 55,
@@ -17818,7 +17824,7 @@
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 26,
     "direct_skip_no_product": 5,
-    "direct_skip_duplicate_caption": 7,
+    "direct_skip_duplicate_caption": 10,
     "direct_deferred_run_cap": 72,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 1,
@@ -17826,15 +17832,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T18:25:37+02:00",
+   "at": "2026-12-24T18:30:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 4,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "direct_skip_duplicate_caption": 3,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -22760,6 +22771,10 @@
    "Mego_Reviews/34956": {
     "h": "d0ad108a6a3cb816",
     "t": 1798129532.1843588
+   },
+   "EgyDiscounts/14471": {
+    "h": "0bfe5bbdbcd5431f",
+    "t": 1798129832.431844
    }
   },
   "done": {
@@ -26707,6 +26722,27 @@
       "price": 93.0
      }
     }
+   },
+   "EgyDiscounts/14471": {
+    "t": 1798129832.431844,
+    "deals": {
+     "B0DNRV49CK": {
+      "seg": "8a24da4f109f2fef",
+      "price": 2038.0
+     },
+     "B0CNZHZT1L": {
+      "seg": "ba1493eeb45fc41f",
+      "price": 2038.0
+     },
+     "B0CKRFCSGN": {
+      "seg": "e9e99b9dff338fbc",
+      "price": 2038.0
+     },
+     "B0D1KSHNQF": {
+      "seg": "fae1ce09428dfc43",
+      "price": 2038.0
+     }
+    }
    }
   },
   "repairs": {
@@ -29926,6 +29962,17 @@
     "price": 918.33,
     "list_price": null,
     "disc": 0
+   },
+   "3811": {
+    "fp": "ساعه دانيال كلاين الاصليه موديل dk 1 13656|2038.00",
+    "hash": "62cf91b23cf6940d",
+    "t": 1798129832.431844,
+    "asin": "B0DNRV49CK",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0DNRV49CK?tag=offershunte0f-21",
+    "price": 2038.0,
+    "list_price": 4600.0,
+    "disc": 55
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -34755,6 +34802,20 @@
    "price": 918.33,
    "t": 1798129246.8491833,
    "asin": "B073D5G77H"
+  },
+  "B0DNRV49CK": {
+   "tokens": [
+    "ساعه",
+    "دانيال",
+    "كلاين",
+    "الاصليه",
+    "موديل",
+    "dk",
+    "13656"
+   ],
+   "price": 2038.0,
+   "t": 1798129832.431844,
+   "asin": "B0DNRV49CK"
   }
  },
  "price_history": {
