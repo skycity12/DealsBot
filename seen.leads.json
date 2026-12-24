@@ -6417,8 +6417,8 @@
    "t": 1796727685.9937942
   },
   "B0G4XV84Q4": {
-   "price": 22.18,
-   "t": 1796727712.1684134
+   "price": 22.0,
+   "t": 1798120232.0915954
   },
   "B07V2S29JT": {
    "price": 201.6,
@@ -15055,14 +15055,11 @@
   "دايس توب كات للاولاد بطباعه مختلفه وشورت بوكسر|120.00": 1798117233.0372546,
   "كشاف somita r3 بروفيشنال لايت الموديل r3|887.00": 1798117532.0217333,
   "راوتر 1200 وات من ورك كرافت|1729.34": 1798117832.9448867,
-  "شهد ارجل دجاج كامله طازجه، 1 كجم|137.00": 1798118429.2628174
+  "شهد ارجل دجاج كامله طازجه، 1 كجم|137.00": 1798118429.2628174,
+  "نشا ذره نقي ايزي كوك من حلو الشام،|22.00": 1798120223.969978
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19411": 1797860740.7135317,
-   "EgyDiscounts/14382": 1797860740.7135317,
-   "EgyDiscounts/14383": 1797860740.7135317,
-   "Deals3alMashy/19412": 1797861036.8140955,
    "Deals3alMashy/19413": 1797861636.2461655,
    "Deals3alMashy/19414": 1797862230.1539094,
    "Deals3alMashy/19415": 1797862230.1539094,
@@ -15732,7 +15729,8 @@
    "AmazonEgyptOffers/24387": 1798117832.9448867,
    "EgyDiscounts/14464": 1798118127.2771297,
    "AmazonEgyptOffers/24388": 1798118429.2628174,
-   "AmazonEgyptOffers/24389": 1798119629.3579261
+   "AmazonEgyptOffers/24389": 1798119629.3579261,
+   "Deals3alMashy/19659": 1798120223.969978
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17719,22 +17717,22 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3840,
+    "lead_read.Mego_Reviews": 3860,
     "lead_new.Mego_Reviews": 37,
-    "lead_read.Deals3alMashy": 3840,
-    "lead_new.Deals3alMashy": 72,
-    "lead_read.EgyDiscounts": 3670,
+    "lead_read.Deals3alMashy": 3860,
+    "lead_new.Deals3alMashy": 73,
+    "lead_read.EgyDiscounts": 3690,
     "lead_new.EgyDiscounts": 33,
-    "lead_read.AmazonEgyptOffers": 3840,
+    "lead_read.AmazonEgyptOffers": 3860,
     "lead_new.AmazonEgyptOffers": 56,
-    "direct_split": 69,
+    "direct_split": 73,
     "direct_skip_review": 11,
-    "direct_image_source_split": 12,
+    "direct_image_source_split": 13,
     "lead_published.EgyDiscounts": 8,
-    "direct_single": 73,
-    "fb_skipped_cap": 71,
+    "direct_single": 74,
+    "fb_skipped_cap": 72,
     "direct_image_source": 61,
-    "lead_published.Deals3alMashy": 36,
+    "lead_published.Deals3alMashy": 37,
     "skip_on_channel": 39,
     "direct_edited_reprocess": 8,
     "direct_skip_duplicate_product": 8,
@@ -17743,7 +17741,7 @@
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 22,
     "direct_skip_no_product": 4,
-    "direct_skip_duplicate_caption": 4,
+    "direct_skip_duplicate_caption": 7,
     "direct_deferred_run_cap": 69,
     "direct_skip_fingerprint": 4,
     "direct_image_ok": 1,
@@ -17751,12 +17749,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T15:45:33+02:00",
+   "at": "2026-12-24T15:50:40+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_split": 4,
+    "direct_image_source_split": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "direct_skip_duplicate_caption": 3,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -22552,6 +22556,10 @@
    "AmazonEgyptOffers/24389": {
     "h": "27fbce966104886f",
     "t": 1798119629.3579261
+   },
+   "Deals3alMashy/19659": {
+    "h": "93fa13315dad898c",
+    "t": 1798120223.969978
    }
   },
   "done": {
@@ -26163,6 +26171,27 @@
       "price": 129.0
      }
     }
+   },
+   "Deals3alMashy/19659": {
+    "t": 1798120223.969978,
+    "deals": {
+     "B0G4XV84Q4": {
+      "seg": "d7ecfe9e48f0f699",
+      "price": 22.0
+     },
+     "B0HP2581QK": {
+      "seg": "48466ad57053412a",
+      "price": 22.0
+     },
+     "B08WJMPFLR": {
+      "seg": "901191afbce435e6",
+      "price": 22.0
+     },
+     "B07FZMDL1X": {
+      "seg": "0843170c26f77b27",
+      "price": 22.0
+     }
+    }
    }
   },
   "repairs": {
@@ -29129,6 +29158,17 @@
     "price": 137.0,
     "list_price": null,
     "disc": 0
+   },
+   "3788": {
+    "fp": "نشا ذره نقي ايزي كوك من حلو الشام،|22.00",
+    "hash": "f2fb6912e3370f9e",
+    "t": 1798120223.969978,
+    "asin": "B0G4XV84Q4",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0G4XV84Q4?tag=offershunte0f-21",
+    "price": 22.0,
+    "list_price": 32.0,
+    "disc": 31
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -33602,6 +33642,23 @@
    "price": 137.0,
    "t": 1798118429.2628174,
    "asin": "B0FWK85HXN"
+  },
+  "B0G4XV84Q4": {
+   "tokens": [
+    "نشا",
+    "ذره",
+    "نقي",
+    "ايزي",
+    "كوك",
+    "من",
+    "حلو",
+    "الشام",
+    "240",
+    "جم"
+   ],
+   "price": 22.0,
+   "t": 1798120223.969978,
+   "asin": "B0G4XV84Q4"
   }
  },
  "price_history": {
