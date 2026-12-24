@@ -7789,8 +7789,8 @@
    "t": 1796930108.5349333
   },
   "B09MKDQKCN": {
-   "price": 329.78,
-   "t": 1796930137.1413438
+   "price": 329.0,
+   "t": 1798112735.339926
   },
   "B0CPVQLT7B": {
    "price": 26309.23,
@@ -12355,6 +12355,10 @@
   "B0DRSM8Q7J": {
    "price": 859.0,
    "t": 1798112449.938472
+  },
+  "B085TN82JG": {
+   "price": 973.0,
+   "t": 1798112777.0824103
   }
  },
  "fps": {
@@ -14952,14 +14956,12 @@
   "مكواه بخار للملابس برو ستايل كير من تيفال،|5206.00": 1798110943.8812306,
   "حليب رقم 3 لنمو للاطفال من عمر 12|89.00": 1798111526.749217,
   "ببرونات مع حلمه استجابه طبيعيه من فيليبس افينت|1375.00": 1798111838.192015,
-  "شوايه جرانيت 28 سم من كوكين عبود رمادي|859.00": 1798112428.5974288
+  "شوايه جرانيت 28 سم من كوكين عبود رمادي|859.00": 1798112428.5974288,
+  "2 هيرو بيبي نيوتراسينس 2 حجم 400 جرام|329.00": 1798112725.9022377,
+  "ساعه كيو اند vs44j003y بسوار راتنج للرجال انالوج|973.00": 1798112725.9022377
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34737": 1797853531.5672278,
-   "Deals3alMashy/19403": 1797853531.5672278,
-   "Deals3alMashy/19404": 1797853531.5672278,
-   "AmazonEgyptOffers/24202": 1797853531.5672278,
    "Mego_Reviews/34738": 1797854129.2262306,
    "Deals3alMashy/19405": 1797854129.2262306,
    "Deals3alMashy/19406": 1797854129.2262306,
@@ -15624,7 +15626,9 @@
    "EgyDiscounts/14459": 1798111838.192015,
    "AmazonEgyptOffers/24371": 1798111838.192015,
    "Mego_Reviews/34939": 1798112428.5974288,
-   "AmazonEgyptOffers/24372": 1798112428.5974288
+   "AmazonEgyptOffers/24372": 1798112428.5974288,
+   "EgyDiscounts/14460": 1798112725.9022377,
+   "AmazonEgyptOffers/24374": 1798112725.9022377
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17611,27 +17615,27 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3340,
+    "lead_read.Mego_Reviews": 3360,
     "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 3340,
+    "lead_read.Deals3alMashy": 3360,
     "lead_new.Deals3alMashy": 37,
-    "lead_read.EgyDiscounts": 3173,
-    "lead_new.EgyDiscounts": 27,
-    "lead_read.AmazonEgyptOffers": 3340,
-    "lead_new.AmazonEgyptOffers": 7,
-    "direct_split": 41,
+    "lead_read.EgyDiscounts": 3192,
+    "lead_new.EgyDiscounts": 28,
+    "lead_read.AmazonEgyptOffers": 3360,
+    "lead_new.AmazonEgyptOffers": 8,
+    "direct_split": 43,
     "direct_skip_review": 11,
-    "direct_image_source_split": 7,
-    "lead_published.EgyDiscounts": 7,
-    "direct_single": 46,
-    "fb_skipped_cap": 45,
-    "direct_image_source": 39,
+    "direct_image_source_split": 8,
+    "lead_published.EgyDiscounts": 8,
+    "direct_single": 48,
+    "fb_skipped_cap": 46,
+    "direct_image_source": 40,
     "lead_published.Deals3alMashy": 22,
-    "skip_on_channel": 14,
+    "skip_on_channel": 15,
     "direct_edited_reprocess": 7,
     "direct_skip_duplicate_product": 6,
     "direct_skip_no_title": 1,
-    "lead_published.AmazonEgyptOffers": 2,
+    "lead_published.AmazonEgyptOffers": 3,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 16,
     "direct_skip_no_product": 3,
@@ -17643,23 +17647,24 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T13:40:59+02:00",
+   "at": "2026-12-24T13:46:25+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_grouped": 1,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
+    "skip_on_channel": 1,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 2,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
     "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "direct_deferred_run_cap": 1
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -22283,6 +22288,14 @@
    "AmazonEgyptOffers/24372": {
     "h": "dbc5c408ee07ea28",
     "t": 1798112428.5974288
+   },
+   "EgyDiscounts/14460": {
+    "h": "649671fa9839b16d",
+    "t": 1798112725.9022377
+   },
+   "AmazonEgyptOffers/24374": {
+    "h": "c3aa1aa7e4496d4e",
+    "t": 1798112725.9022377
    }
   },
   "done": {
@@ -25481,6 +25494,28 @@
       "price": 859.0
      }
     }
+   },
+   "EgyDiscounts/14460": {
+    "t": 1798112725.9022377,
+    "deals": {
+     "B08WJJH2RL": {
+      "seg": "f720af463f8d2a7d",
+      "price": 89.0
+     },
+     "B09MKDQKCN": {
+      "seg": "fcfd31ab0c998354",
+      "price": 329.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24374": {
+    "t": 1798112725.9022377,
+    "deals": {
+     "B085TN82JG": {
+      "seg": "74c633932870a3da",
+      "price": 973.0
+     }
+    }
    }
   },
   "repairs": {
@@ -28148,6 +28183,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DRSM8Q7J?tag=offershunte0f-21",
     "price": 859.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3761": {
+    "fp": "2 هيرو بيبي نيوتراسينس 2 حجم 400 جرام|329.00",
+    "hash": "20ee1d37f77db3e3",
+    "t": 1798112725.9022377,
+    "asin": "B09MKDQKCN",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B09MKDQKCN?th=1&tag=offershunte0f-21",
+    "price": 329.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3762": {
+    "fp": "ساعه كيو اند vs44j003y بسوار راتنج للرجال انالوج|973.00",
+    "hash": "21d12394c7482131",
+    "t": 1798112725.9022377,
+    "asin": "B085TN82JG",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B085TN82JG?tag=offershunte0f-21",
+    "price": 973.0,
     "list_price": null,
     "disc": 0
    }
@@ -32136,6 +32193,36 @@
    "price": 859.0,
    "t": 1798112428.5974288,
    "asin": "B0DRSM8Q7J"
+  },
+  "B09MKDQKCN": {
+   "tokens": [
+    "هيرو",
+    "بيبي",
+    "نيوتراسينس",
+    "حجم",
+    "400",
+    "جرام"
+   ],
+   "price": 329.0,
+   "t": 1798112725.9022377,
+   "asin": "B09MKDQKCN"
+  },
+  "B085TN82JG": {
+   "tokens": [
+    "ساعه",
+    "كيو",
+    "اند",
+    "vs44j003y",
+    "بسوار",
+    "راتنج",
+    "للرجال",
+    "انالوج",
+    "بمينا",
+    "اسود"
+   ],
+   "price": 973.0,
+   "t": 1798112725.9022377,
+   "asin": "B085TN82JG"
   }
  },
  "price_history": {
