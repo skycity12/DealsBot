@@ -12835,6 +12835,10 @@
   "B0BR2D7YBS": {
    "price": 14.0,
    "t": 1798155639.4004414
+  },
+  "B0HL5R3VBD": {
+   "price": 99.0,
+   "t": 1798155935.7872598
   }
  },
  "fps": {
@@ -15570,7 +15574,8 @@
   "بلسم للشعر بالذهب والارجان من ايفا هير كلينيك|75.00": 1798154127.4122684,
   "طقم ملابس داخليه للرجال مكون من بنطلون وتيشرت|346.00": 1798154438.6533244,
   "ماكينه صنع السندوتشات kc1159 دي اس بي، 750|675.00": 1798154438.6533244,
-  "فرشاه سيليكون لتنظيف زجاجات المياه بمقبض طويل من|14.00": 1798155632.4010487
+  "فرشاه سيليكون لتنظيف زجاجات المياه بمقبض طويل من|14.00": 1798155632.4010487,
+  "ديفاكتو شرابات رياضيه قطنيه للرجال من 3 قطع|99.00": 1798155929.4870467
  },
  "leads": {
   "posts": {
@@ -16309,7 +16314,8 @@
    "Deals3alMashy/19709": 1798155027.3103201,
    "Deals3alMashy/19710": 1798155027.3103201,
    "Deals3alMashy/19711": 1798155347.7141986,
-   "Deals3alMashy/19712": 1798155632.4010487
+   "Deals3alMashy/19712": 1798155632.4010487,
+   "Deals3alMashy/19713": 1798155929.4870467
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18305,24 +18311,24 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 399,
+    "lead_read.Mego_Reviews": 418,
     "lead_new.Mego_Reviews": 7,
-    "lead_read.Deals3alMashy": 420,
-    "lead_new.Deals3alMashy": 11,
-    "lead_read.EgyDiscounts": 399,
+    "lead_read.Deals3alMashy": 440,
+    "lead_new.Deals3alMashy": 12,
+    "lead_read.EgyDiscounts": 418,
     "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 420,
+    "lead_read.AmazonEgyptOffers": 440,
     "lead_new.AmazonEgyptOffers": 32,
     "skip_on_channel": 12,
-    "direct_image_source": 23,
+    "direct_image_source": 24,
     "lead_published.AmazonEgyptOffers": 9,
     "direct_grouped": 6,
-    "fb_skipped_cap": 23,
+    "fb_skipped_cap": 24,
     "lead_published.Mego_Reviews": 3,
-    "direct_single": 17,
+    "direct_single": 18,
     "direct_deferred_run_cap": 18,
     "direct_edited_reprocess": 1,
-    "lead_published.Deals3alMashy": 7,
+    "lead_published.Deals3alMashy": 8,
     "lead_published.EgyDiscounts": 4,
     "direct_split": 9,
     "direct_skip_duplicate_product": 5,
@@ -18330,7 +18336,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T01:40:49+02:00",
+   "at": "2026-12-25T01:45:43+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
@@ -23811,6 +23817,10 @@
    "Deals3alMashy/19712": {
     "h": "335b701a5686f3e4",
     "t": 1798155632.4010487
+   },
+   "Deals3alMashy/19713": {
+    "h": "234db0fe66dc7be9",
+    "t": 1798155929.4870467
    }
   },
   "done": {
@@ -29086,6 +29096,15 @@
       "price": 14.0
      }
     }
+   },
+   "Deals3alMashy/19713": {
+    "t": 1798155929.4870467,
+    "deals": {
+     "B0HL5R3VBD": {
+      "seg": "e55d8584e3b8c6bb",
+      "price": 99.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33427,6 +33446,17 @@
     "price": 14.0,
     "list_price": 20.0,
     "disc": 30
+   },
+   "3913": {
+    "fp": "ديفاكتو شرابات رياضيه قطنيه للرجال من 3 قطع|99.00",
+    "hash": "f8655d8d04eddbca",
+    "t": 1798155929.4870467,
+    "asin": "B0HL5R3VBD",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HL5R3VBD?th=1&psc=1&tag=offershunte0f-21",
+    "price": 99.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -39863,6 +39893,20 @@
    "price": 14.0,
    "t": 1798155632.4010487,
    "asin": "B0BR2D7YBS"
+  },
+  "B0HL5R3VBD": {
+   "tokens": [
+    "ديفاكتو",
+    "شرابات",
+    "رياضيه",
+    "قطنيه",
+    "للرجال",
+    "من",
+    "قطع"
+   ],
+   "price": 99.0,
+   "t": 1798155929.4870467,
+   "asin": "B0HL5R3VBD"
   }
  },
  "price_history": {
