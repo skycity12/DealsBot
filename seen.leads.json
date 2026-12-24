@@ -12631,6 +12631,14 @@
   "B0CYT98S53": {
    "price": 1801.0,
    "t": 1798138838.6593833
+  },
+  "B0BSFZYPQN": {
+   "price": 1813.0,
+   "t": 1798140031.960241
+  },
+  "B0DDY6Q2YP": {
+   "price": 55.0,
+   "t": 1798140045.6494718
   }
  },
  "fps": {
@@ -15315,7 +15323,9 @@
   "سمارت واتش infinix xwatch h4 موديل xw4l|839.00": 1798137632.078566,
   "طحينه البوادي 125 جم مع عسل اسود 350|124.00": 1798137632.078566,
   "كيس قناع الشعر بالصبار من ايفا 250 مل|42.00": 1798138531.5560489,
-  "اديداس احذيه ريسبونس للرجال|1801.00": 1798138832.9564488
+  "اديداس احذيه ريسبونس للرجال|1801.00": 1798138832.9564488,
+  "لو مقاسك 42 5|1813.00": 1798140026.4927945,
+  "كريم استحمام سينسيز جولد سبيل للعنايه بالبشره من|55.00": 1798140026.4927945
  },
  "leads": {
   "posts": {
@@ -16010,7 +16020,9 @@
    "Deals3alMashy/19686": 1798138832.9564488,
    "Deals3alMashy/19687": 1798138832.9564488,
    "AmazonEgyptOffers/24423": 1798138832.9564488,
-   "Deals3alMashy/19688": 1798139739.031203
+   "Deals3alMashy/19688": 1798139739.031203,
+   "Mego_Reviews/34963": 1798140026.4927945,
+   "EgyDiscounts/14478": 1798140026.4927945
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17997,21 +18009,21 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 5128,
-    "lead_new.Mego_Reviews": 51,
-    "lead_read.Deals3alMashy": 5180,
+    "lead_read.Mego_Reviews": 5147,
+    "lead_new.Mego_Reviews": 52,
+    "lead_read.Deals3alMashy": 5200,
     "lead_new.Deals3alMashy": 108,
-    "lead_read.EgyDiscounts": 4988,
-    "lead_new.EgyDiscounts": 47,
-    "lead_read.AmazonEgyptOffers": 5300,
+    "lead_read.EgyDiscounts": 5007,
+    "lead_new.EgyDiscounts": 48,
+    "lead_read.AmazonEgyptOffers": 5320,
     "lead_new.AmazonEgyptOffers": 115,
     "direct_split": 115,
     "direct_skip_review": 18,
     "direct_image_source_split": 26,
-    "lead_published.EgyDiscounts": 16,
-    "direct_single": 133,
-    "fb_skipped_cap": 132,
-    "direct_image_source": 110,
+    "lead_published.EgyDiscounts": 17,
+    "direct_single": 135,
+    "fb_skipped_cap": 134,
+    "direct_image_source": 112,
     "lead_published.Deals3alMashy": 65,
     "skip_on_channel": 77,
     "direct_edited_reprocess": 10,
@@ -18019,7 +18031,7 @@
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 29,
     "direct_skip_quiet": 17,
-    "lead_published.Mego_Reviews": 28,
+    "lead_published.Mego_Reviews": 29,
     "direct_skip_no_product": 5,
     "direct_skip_duplicate_caption": 11,
     "direct_deferred_run_cap": 102,
@@ -18029,15 +18041,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T21:15:43+02:00",
+   "at": "2026-12-24T21:20:55+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "skip_on_channel": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "lead_published.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -23183,6 +23199,14 @@
    "Deals3alMashy/19688": {
     "h": "fbd95c1ee7cec692",
     "t": 1798139739.031203
+   },
+   "Mego_Reviews/34963": {
+    "h": "51ed0113cd8d2a21",
+    "t": 1798140026.4927945
+   },
+   "EgyDiscounts/14478": {
+    "h": "f04bb407ae924d5a",
+    "t": 1798140026.4927945
    }
   },
   "done": {
@@ -27665,6 +27689,24 @@
       "price": 98.0
      }
     }
+   },
+   "Mego_Reviews/34963": {
+    "t": 1798140026.4927945,
+    "deals": {
+     "B0BSFZYPQN": {
+      "seg": "530362cd46995a4a",
+      "price": 1813.0
+     }
+    }
+   },
+   "EgyDiscounts/14478": {
+    "t": 1798140026.4927945,
+    "deals": {
+     "B0DDY6Q2YP": {
+      "seg": "49410e314e7a9c5d",
+      "price": 55.0
+     }
+    }
    }
   },
   "repairs": {
@@ -31333,6 +31375,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CYT98S53?tag=offershunte0f-21",
     "price": 1801.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3852": {
+    "fp": "لو مقاسك 42 5|1813.00",
+    "hash": "e399cdb7e7496aa1",
+    "t": 1798140026.4927945,
+    "asin": "B0BSFZYPQN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BSFZYPQN?th=1&psc=1&tag=offershunte0f-21",
+    "price": 1813.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3853": {
+    "fp": "كريم استحمام سينسيز جولد سبيل للعنايه بالبشره من|55.00",
+    "hash": "95993a63ee94b145",
+    "t": 1798140026.4927945,
+    "asin": "B0DDY6Q2YP",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DDY6Q2YP?tag=offershunte0f-21",
+    "price": 55.0,
     "list_price": null,
     "disc": 0
    }
@@ -36881,6 +36945,35 @@
    "price": 1801.0,
    "t": 1798138832.9564488,
    "asin": "B0CYT98S53"
+  },
+  "B0BSFZYPQN": {
+   "tokens": [
+    "لو",
+    "مقاسك",
+    "42"
+   ],
+   "price": 1813.0,
+   "t": 1798140026.4927945,
+   "asin": "B0BSFZYPQN"
+  },
+  "B0DDY6Q2YP": {
+   "tokens": [
+    "كريم",
+    "استحمام",
+    "سينسيز",
+    "جولد",
+    "سبيل",
+    "للعنايه",
+    "بالبشره",
+    "من",
+    "ايفا",
+    "كزوميتيكس",
+    "250",
+    "مل"
+   ],
+   "price": 55.0,
+   "t": 1798140026.4927945,
+   "asin": "B0DDY6Q2YP"
   }
  },
  "price_history": {
