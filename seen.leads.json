@@ -15562,7 +15562,8 @@
    "Deals3alMashy/19635": 1798107952.0447624,
    "Deals3alMashy/19636": 1798108227.9524202,
    "EgyDiscounts/14453": 1798108227.9524202,
-   "Deals3alMashy/19637": 1798108531.2703993
+   "Deals3alMashy/19637": 1798108531.2703993,
+   "Mego_Reviews/34935": 1798109127.8226202
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17549,13 +17550,13 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3100,
-    "lead_new.Mego_Reviews": 24,
-    "lead_read.Deals3alMashy": 3100,
+    "lead_read.Mego_Reviews": 3120,
+    "lead_new.Mego_Reviews": 25,
+    "lead_read.Deals3alMashy": 3120,
     "lead_new.Deals3alMashy": 26,
-    "lead_read.EgyDiscounts": 2945,
+    "lead_read.EgyDiscounts": 2964,
     "lead_new.EgyDiscounts": 17,
-    "lead_read.AmazonEgyptOffers": 3100,
+    "lead_read.AmazonEgyptOffers": 3120,
     "lead_new.AmazonEgyptOffers": 4,
     "direct_split": 31,
     "direct_skip_review": 10,
@@ -17567,7 +17568,7 @@
     "lead_published.Deals3alMashy": 14,
     "skip_on_channel": 10,
     "direct_edited_reprocess": 5,
-    "direct_skip_duplicate_product": 3,
+    "direct_skip_duplicate_product": 4,
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 1,
     "direct_skip_quiet": 17,
@@ -17580,10 +17581,11 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T12:40:36+02:00",
+   "at": "2026-12-24T12:45:31+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_skip_duplicate_product": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -22133,6 +22135,10 @@
    "Deals3alMashy/19637": {
     "h": "f35c62ab52d6be5e",
     "t": 1798108531.2703993
+   },
+   "Mego_Reviews/34935": {
+    "h": "214159c71bef8b7d",
+    "t": 1798109127.8226202
    }
   },
   "done": {
@@ -25150,6 +25156,15 @@
      "B0GZCWKQMZ": {
       "seg": "4c56a2c4547536f2",
       "price": 204.0
+     }
+    }
+   },
+   "Mego_Reviews/34935": {
+    "t": 1798109127.8226202,
+    "deals": {
+     "B0H9Z6J84Y": {
+      "seg": "d87e59676ddb08f1",
+      "price": 169.0
      }
     }
    }
