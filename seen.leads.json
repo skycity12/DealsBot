@@ -12731,6 +12731,14 @@
   "B0FJ8SYPDC": {
    "price": 110.0,
    "t": 1798146347.1176813
+  },
+  "B0B2P6N9X2": {
+   "price": 37.5,
+   "t": 1798146641.0081482
+  },
+  "B0HGRXZT3M": {
+   "price": 59.5,
+   "t": 1798146655.878658
   }
  },
  "fps": {
@@ -15443,11 +15451,12 @@
   "ليب جلوس لونا، رقم 49|99.00": 1798145727.7388096,
   "علكه اشواغاندا من سويت دوز، 500 ملغ لكل|350.00": 1798146042.805128,
   "صن سكرين للاطفال بمعامل حمايه 50 بحجم 130|169.00": 1798146325.4355516,
-  "ايفا كريم استحمام للعنايه بالبشره باشن 250 مل|110.00": 1798146325.4355516
+  "ايفا كريم استحمام للعنايه بالبشره باشن 250 مل|110.00": 1798146325.4355516,
+  "مقشر القدمين من ايفا، للجنسين، 60 غرامات|37.50": 1798146630.7449152,
+  "شنطه تنظيم صغيره متعدده الاغراض بسوسته للفوط الصحيه|59.50": 1798146630.7449152
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19456": 1797887427.8049214,
    "Mego_Reviews/34774": 1797887729.2379074,
    "Mego_Reviews/34775": 1797887729.2379074,
    "Deals3alMashy/19457": 1797888045.6560783,
@@ -16147,7 +16156,9 @@
    "Mego_Reviews/34973": 1798146042.805128,
    "Deals3alMashy/19699": 1798146042.805128,
    "EgyDiscounts/14485": 1798146325.4355516,
-   "AmazonEgyptOffers/24430": 1798146325.4355516
+   "AmazonEgyptOffers/24430": 1798146325.4355516,
+   "AmazonEgyptOffers/24431": 1798146630.7449152,
+   "AmazonEgyptOffers/24432": 1798146630.7449152
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18134,27 +18145,27 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 5570,
+    "lead_read.Mego_Reviews": 5590,
     "lead_new.Mego_Reviews": 62,
-    "lead_read.Deals3alMashy": 5640,
+    "lead_read.Deals3alMashy": 5660,
     "lead_new.Deals3alMashy": 119,
-    "lead_read.EgyDiscounts": 5425,
+    "lead_read.EgyDiscounts": 5444,
     "lead_new.EgyDiscounts": 66,
-    "lead_read.AmazonEgyptOffers": 5760,
-    "lead_new.AmazonEgyptOffers": 138,
+    "lead_read.AmazonEgyptOffers": 5780,
+    "lead_new.AmazonEgyptOffers": 140,
     "direct_split": 154,
     "direct_skip_review": 22,
     "direct_image_source_split": 32,
     "lead_published.EgyDiscounts": 25,
-    "direct_single": 161,
-    "fb_skipped_cap": 162,
-    "direct_image_source": 133,
+    "direct_single": 163,
+    "fb_skipped_cap": 164,
+    "direct_image_source": 135,
     "lead_published.Deals3alMashy": 74,
     "skip_on_channel": 102,
     "direct_edited_reprocess": 14,
     "direct_skip_duplicate_product": 10,
     "direct_skip_no_title": 1,
-    "lead_published.AmazonEgyptOffers": 34,
+    "lead_published.AmazonEgyptOffers": 36,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 35,
     "direct_skip_no_product": 5,
@@ -18166,25 +18177,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T23:06:01+02:00",
+   "at": "2026-12-24T23:11:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 5,
-    "skip_on_channel": 4,
-    "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 2
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2
    }
   },
   "block_log": [
@@ -23476,6 +23482,14 @@
    "AmazonEgyptOffers/24430": {
     "h": "f93501fae3db98b7",
     "t": 1798146325.4355516
+   },
+   "AmazonEgyptOffers/24431": {
+    "h": "6f343a6a9823fee8",
+    "t": 1798146630.7449152
+   },
+   "AmazonEgyptOffers/24432": {
+    "h": "038417f53c994d4a",
+    "t": 1798146630.7449152
    }
   },
   "done": {
@@ -28331,6 +28345,24 @@
       "price": 110.0
      }
     }
+   },
+   "AmazonEgyptOffers/24431": {
+    "t": 1798146630.7449152,
+    "deals": {
+     "B0B2P6N9X2": {
+      "seg": "4519a089a5371009",
+      "price": 37.5
+     }
+    }
+   },
+   "AmazonEgyptOffers/24432": {
+    "t": 1798146630.7449152,
+    "deals": {
+     "B0HGRXZT3M": {
+      "seg": "b860a1ae64dfe54e",
+      "price": 59.5
+     }
+    }
    }
   },
   "repairs": {
@@ -32329,6 +32361,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FJ8SYPDC?tag=offershunte0f-21",
     "price": 110.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3882": {
+    "fp": "مقشر القدمين من ايفا، للجنسين، 60 غرامات|37.50",
+    "hash": "6fe945f52220bb2b",
+    "t": 1798146630.7449152,
+    "asin": "B0B2P6N9X2",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0B2P6N9X2?tag=offershunte0f-21",
+    "price": 37.5,
+    "list_price": null,
+    "disc": 0
+   },
+   "3883": {
+    "fp": "شنطه تنظيم صغيره متعدده الاغراض بسوسته للفوط الصحيه|59.50",
+    "hash": "4447ff592491d3ef",
+    "t": 1798146630.7449152,
+    "asin": "B0HGRXZT3M",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HGRXZT3M?tag=offershunte0f-21",
+    "price": 59.5,
     "list_price": null,
     "disc": 0
    }
@@ -38354,6 +38408,37 @@
    "price": 110.0,
    "t": 1798146325.4355516,
    "asin": "B0FJ8SYPDC"
+  },
+  "B0B2P6N9X2": {
+   "tokens": [
+    "مقشر",
+    "القدمين",
+    "من",
+    "ايفا",
+    "للجنسين",
+    "60",
+    "غرامات"
+   ],
+   "price": 37.5,
+   "t": 1798146630.7449152,
+   "asin": "B0B2P6N9X2"
+  },
+  "B0HGRXZT3M": {
+   "tokens": [
+    "شنطه",
+    "تنظيم",
+    "صغيره",
+    "متعدده",
+    "الاغراض",
+    "بسوسته",
+    "للفوط",
+    "الصحيه",
+    "ومستحضرات",
+    "التجميل"
+   ],
+   "price": 59.5,
+   "t": 1798146630.7449152,
+   "asin": "B0HGRXZT3M"
   }
  },
  "price_history": {
