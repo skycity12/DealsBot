@@ -12251,6 +12251,10 @@
   "B0FL9LSDKN": {
    "price": 110.0,
    "t": 1798070139.5689943
+  },
+  "B0D8VC44TJ": {
+   "price": 1761.0,
+   "t": 1798098657.5605588
   }
  },
  "fps": {
@@ -14816,7 +14820,8 @@
   "مجفف شعر احترافي 4 في 1 pt v5|312.00": 1798069531.341367,
   "man zone fiber gel wax 125 ml extra|110.00": 1798070130.295817,
   "سامسونج جالكسي a08 lte 128gb، ذاكره ram 6gb|11999.00": 1798088730.4989026,
-  "برطمان ورق عنب 950 جرام من داريا|50.00": 1798094130.0486083
+  "برطمان ورق عنب 950 جرام من داريا|50.00": 1798094130.0486083,
+  "في تخفيضات علي احذيه اديداس|1761.00": 1798098651.4812632
  },
  "leads": {
   "posts": {
@@ -15482,7 +15487,8 @@
    "Mego_Reviews/34920": 1798088128.4278147,
    "Mego_Reviews/34921": 1798088730.4989026,
    "Mego_Reviews/34922": 1798091442.8812847,
-   "Mego_Reviews/34923": 1798094130.0486083
+   "Mego_Reviews/34923": 1798094130.0486083,
+   "Mego_Reviews/34924": 1798098651.4812632
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17469,21 +17475,21 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 2380,
-    "lead_new.Mego_Reviews": 10,
-    "lead_read.Deals3alMashy": 2380,
+    "lead_read.Mego_Reviews": 2400,
+    "lead_new.Mego_Reviews": 11,
+    "lead_read.Deals3alMashy": 2400,
     "lead_new.Deals3alMashy": 19,
-    "lead_read.EgyDiscounts": 2261,
+    "lead_read.EgyDiscounts": 2280,
     "lead_new.EgyDiscounts": 7,
-    "lead_read.AmazonEgyptOffers": 2380,
+    "lead_read.AmazonEgyptOffers": 2400,
     "lead_new.AmazonEgyptOffers": 4,
     "direct_split": 9,
     "direct_skip_review": 7,
     "direct_image_source_split": 1,
     "lead_published.EgyDiscounts": 3,
-    "direct_single": 14,
+    "direct_single": 15,
     "fb_skipped_cap": 14,
-    "direct_image_source": 13,
+    "direct_image_source": 14,
     "lead_published.Deals3alMashy": 8,
     "skip_on_channel": 5,
     "direct_edited_reprocess": 3,
@@ -17491,15 +17497,18 @@
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 1,
     "direct_skip_quiet": 17,
-    "lead_published.Mego_Reviews": 2,
+    "lead_published.Mego_Reviews": 3,
     "direct_skip_no_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-24T09:45:33+02:00",
+   "at": "2026-12-24T09:51:40+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -21961,6 +21970,10 @@
    "Mego_Reviews/34923": {
     "h": "e2ca4da9aa10df66",
     "t": 1798094130.0486083
+   },
+   "Mego_Reviews/34924": {
+    "h": "a63d8400fea593f7",
+    "t": 1798098651.4812632
    }
   },
   "done": {
@@ -24746,6 +24759,15 @@
       "price": 50.0
      }
     }
+   },
+   "Mego_Reviews/34924": {
+    "t": 1798098651.4812632,
+    "deals": {
+     "B0D8VC44TJ": {
+      "seg": "e6a581167f0e3d02",
+      "price": 1761.0
+     }
+    }
    }
   },
   "repairs": {
@@ -27052,6 +27074,17 @@
     "price": 50.0,
     "list_price": null,
     "disc": 0
+   },
+   "3728": {
+    "fp": "في تخفيضات علي احذيه اديداس|1761.00",
+    "hash": "26de38fc0bd0f11e",
+    "t": 1798098651.4812632,
+    "asin": "B0D8VC44TJ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D8VC44TJ?th=1&psc=1&tag=offershunte0f-21",
+    "price": 1761.0,
+    "list_price": 7999.0,
+    "disc": 77
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -30418,6 +30451,18 @@
    "price": 50.0,
    "t": 1798094130.0486083,
    "asin": "B0DDL39S79"
+  },
+  "B0D8VC44TJ": {
+   "tokens": [
+    "في",
+    "تخفيضات",
+    "علي",
+    "احذيه",
+    "اديداس"
+   ],
+   "price": 1761.0,
+   "t": 1798098651.4812632,
+   "asin": "B0D8VC44TJ"
   }
  },
  "price_history": {
