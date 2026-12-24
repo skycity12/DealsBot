@@ -12687,6 +12687,10 @@
   "B0FJ8VQ458": {
    "price": 110.0,
    "t": 1798144543.8072593
+  },
+  "B0GQZSJ44G": {
+   "price": 519.0,
+   "t": 1798144844.4397597
   }
  },
  "fps": {
@@ -15388,12 +15392,11 @@
   "شاي اسود خرز من العروسه 250 جرام|60.50": 1798143330.622091,
   "تيشرت من ترنديول|152.00": 1798143628.8722844,
   "عطر الجسم ميستيك بلو للرجال من ايفا، 150|55.00": 1798144526.4869158,
-  "سبراي للرجال ميستيك بلو 150 مل قطعتين|110.00": 1798144526.4869158
+  "سبراي للرجال ميستيك بلو 150 مل قطعتين|110.00": 1798144526.4869158,
+  "طقم بيجامه للبنات من جونيور عبوه من قطعه|519.00": 1798144838.7322297
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24236": 1797885630.4462535,
-   "AmazonEgyptOffers/24237": 1797885630.4462535,
    "AmazonEgyptOffers/24238": 1797885939.2966833,
    "AmazonEgyptOffers/24239": 1797885939.2966833,
    "AmazonEgyptOffers/24240": 1797886228.4654105,
@@ -16089,7 +16092,9 @@
    "EgyDiscounts/14483": 1798143931.965547,
    "Mego_Reviews/34968": 1798144246.0451722,
    "Mego_Reviews/34969": 1798144246.0451722,
-   "Mego_Reviews/34970": 1798144526.4869158
+   "Mego_Reviews/34970": 1798144526.4869158,
+   "Deals3alMashy/19694": 1798144838.7322297,
+   "EgyDiscounts/14484": 1798144838.7322297
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18076,23 +18081,23 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 5432,
+    "lead_read.Mego_Reviews": 5451,
     "lead_new.Mego_Reviews": 59,
-    "lead_read.Deals3alMashy": 5500,
-    "lead_new.Deals3alMashy": 113,
-    "lead_read.EgyDiscounts": 5292,
-    "lead_new.EgyDiscounts": 61,
-    "lead_read.AmazonEgyptOffers": 5620,
+    "lead_read.Deals3alMashy": 5520,
+    "lead_new.Deals3alMashy": 114,
+    "lead_read.EgyDiscounts": 5311,
+    "lead_new.EgyDiscounts": 62,
+    "lead_read.AmazonEgyptOffers": 5640,
     "lead_new.AmazonEgyptOffers": 129,
-    "direct_split": 130,
+    "direct_split": 132,
     "direct_skip_review": 22,
     "direct_image_source_split": 28,
     "lead_published.EgyDiscounts": 21,
-    "direct_single": 150,
-    "fb_skipped_cap": 150,
-    "direct_image_source": 125,
-    "lead_published.Deals3alMashy": 69,
-    "skip_on_channel": 90,
+    "direct_single": 151,
+    "fb_skipped_cap": 151,
+    "direct_image_source": 126,
+    "lead_published.Deals3alMashy": 70,
+    "skip_on_channel": 92,
     "direct_edited_reprocess": 14,
     "direct_skip_duplicate_product": 9,
     "direct_skip_no_title": 1,
@@ -18108,22 +18113,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T22:35:51+02:00",
+   "at": "2026-12-24T22:40:53+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 1,
     "direct_split": 2,
-    "direct_image_ok": 1,
-    "lead_published.EgyDiscounts": 1,
-    "direct_deferred_run_cap": 1,
+    "skip_on_channel": 2,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -23369,6 +23372,14 @@
    "Mego_Reviews/34970": {
     "h": "956b7131c8f5d3da",
     "t": 1798144526.4869158
+   },
+   "Deals3alMashy/19694": {
+    "h": "79073bf0b3194d25",
+    "t": 1798144838.7322297
+   },
+   "EgyDiscounts/14484": {
+    "h": "19b31ef749a934c4",
+    "t": 1798144838.7322297
    }
   },
   "done": {
@@ -28094,11 +28105,24 @@
     }
    },
    "EgyDiscounts/14484": {
-    "t": 1798144526.4869158,
+    "t": 1798144838.7322297,
     "deals": {
      "B0FJ8VQ458": {
-      "seg": "585424b2e54a97f1",
+      "seg": "4ff2b2fad4c9c98e",
       "price": 110.0
+     },
+     "B0DDY896Z5": {
+      "seg": "4a08d42f54491f62",
+      "price": 55.0
+     }
+    }
+   },
+   "Deals3alMashy/19694": {
+    "t": 1798144838.7322297,
+    "deals": {
+     "B0GQZSJ44G": {
+      "seg": "46d24ace182ecb3d",
+      "price": 519.0
      }
     }
    }
@@ -31969,6 +31993,17 @@
     "price": 110.0,
     "list_price": null,
     "disc": 0
+   },
+   "3870": {
+    "fp": "طقم بيجامه للبنات من جونيور عبوه من قطعه|519.00",
+    "hash": "bc45f6784f179b27",
+    "t": 1798144838.7322297,
+    "asin": "B0GQZSJ44G",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GQZSJ44G?th=1&psc=1&tag=offershunte0f-21",
+    "price": 519.0,
+    "list_price": 975.0,
+    "disc": 46
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -37800,6 +37835,22 @@
    "price": 110.0,
    "t": 1798144526.4869158,
    "asin": "B0FJ8VQ458"
+  },
+  "B0GQZSJ44G": {
+   "tokens": [
+    "طقم",
+    "بيجامه",
+    "للبنات",
+    "من",
+    "جونيور",
+    "عبوه",
+    "من",
+    "قطعه",
+    "واحده"
+   ],
+   "price": 519.0,
+   "t": 1798144838.7322297,
+   "asin": "B0GQZSJ44G"
   }
  },
  "price_history": {
