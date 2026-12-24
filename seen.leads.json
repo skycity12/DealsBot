@@ -12311,6 +12311,14 @@
   "B0GZCWKQMZ": {
    "price": 204.0,
    "t": 1798108538.38923
+  },
+  "B0H1CVG5N6": {
+   "price": 155.0,
+   "t": 1798109446.852558
+  },
+  "B0H1CHHY4M": {
+   "price": 135.0,
+   "t": 1798109460.2696784
   }
  },
  "fps": {
@@ -14895,13 +14903,12 @@
   "ممسحه مع دلو تصريف ذاتي من سيواج متعدد|399.00": 1798107952.0447624,
   "رف حمام معلق من لوكسانسا، رف معدني لاصق|55.00": 1798107952.0447624,
   "لقطه زجاجه مايونيز ترافل توب داون سكويزي من|114.00": 1798108227.9524202,
-  "مجموعه لعب عروسات لزوجان الموضه ستار جيرل لافلي|204.00": 1798108531.2703993
+  "مجموعه لعب عروسات لزوجان الموضه ستار جيرل لافلي|204.00": 1798108531.2703993,
+  "كريم مرطب سكين اكتيف، 4 فيتامين سي ونياسيناميد،|155.00": 1798109440.1800854,
+  "جارنييه سكين اكتيف، كريم مرطب فريش و بلامب،|135.00": 1798109440.1800854
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34733": 1797849931.2114737,
-   "Deals3alMashy/19395": 1797850227.8551965,
-   "EgyDiscounts/14374": 1797850227.8551965,
    "Deals3alMashy/19396": 1797850827.9662614,
    "Mego_Reviews/34734": 1797851131.318039,
    "Deals3alMashy/19397": 1797851131.318039,
@@ -15563,7 +15570,10 @@
    "Deals3alMashy/19636": 1798108227.9524202,
    "EgyDiscounts/14453": 1798108227.9524202,
    "Deals3alMashy/19637": 1798108531.2703993,
-   "Mego_Reviews/34935": 1798109127.8226202
+   "Mego_Reviews/34935": 1798109127.8226202,
+   "Mego_Reviews/34936": 1798109440.1800854,
+   "EgyDiscounts/14454": 1798109440.1800854,
+   "EgyDiscounts/14455": 1798109440.1800854
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17550,29 +17560,29 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 3120,
-    "lead_new.Mego_Reviews": 25,
-    "lead_read.Deals3alMashy": 3120,
+    "lead_read.Mego_Reviews": 3140,
+    "lead_new.Mego_Reviews": 26,
+    "lead_read.Deals3alMashy": 3140,
     "lead_new.Deals3alMashy": 26,
-    "lead_read.EgyDiscounts": 2964,
-    "lead_new.EgyDiscounts": 17,
-    "lead_read.AmazonEgyptOffers": 3120,
+    "lead_read.EgyDiscounts": 2983,
+    "lead_new.EgyDiscounts": 19,
+    "lead_read.AmazonEgyptOffers": 3140,
     "lead_new.AmazonEgyptOffers": 4,
     "direct_split": 31,
     "direct_skip_review": 10,
     "direct_image_source_split": 5,
-    "lead_published.EgyDiscounts": 5,
-    "direct_single": 33,
-    "fb_skipped_cap": 31,
-    "direct_image_source": 27,
+    "lead_published.EgyDiscounts": 6,
+    "direct_single": 35,
+    "fb_skipped_cap": 33,
+    "direct_image_source": 29,
     "lead_published.Deals3alMashy": 14,
-    "skip_on_channel": 10,
+    "skip_on_channel": 11,
     "direct_edited_reprocess": 5,
     "direct_skip_duplicate_product": 4,
     "direct_skip_no_title": 1,
     "lead_published.AmazonEgyptOffers": 1,
     "direct_skip_quiet": 17,
-    "lead_published.Mego_Reviews": 13,
+    "lead_published.Mego_Reviews": 14,
     "direct_skip_no_product": 1,
     "direct_skip_duplicate_caption": 4,
     "direct_deferred_run_cap": 7,
@@ -17581,15 +17591,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T12:45:31+02:00",
+   "at": "2026-12-24T12:51:09+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "direct_skip_duplicate_product": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 2,
+    "skip_on_channel": 1,
+    "lead_published.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -22139,6 +22154,18 @@
    "Mego_Reviews/34935": {
     "h": "214159c71bef8b7d",
     "t": 1798109127.8226202
+   },
+   "Mego_Reviews/34936": {
+    "h": "0a4b2e33d355932f",
+    "t": 1798109440.1800854
+   },
+   "EgyDiscounts/14454": {
+    "h": "4e49103cedc50a1a",
+    "t": 1798109440.1800854
+   },
+   "EgyDiscounts/14455": {
+    "h": "b7edcf9e0db59ea2",
+    "t": 1798109440.1800854
    }
   },
   "done": {
@@ -25167,6 +25194,33 @@
       "price": 169.0
      }
     }
+   },
+   "Mego_Reviews/34936": {
+    "t": 1798109440.1800854,
+    "deals": {
+     "B0H1CVG5N6": {
+      "seg": "681fbf5efbb7e30d",
+      "price": 155.0
+     }
+    }
+   },
+   "EgyDiscounts/14454": {
+    "t": 1798109440.1800854,
+    "deals": {
+     "B0H1CVG5N6": {
+      "seg": "07784176d1b7d936",
+      "price": 134.0
+     }
+    }
+   },
+   "EgyDiscounts/14455": {
+    "t": 1798109440.1800854,
+    "deals": {
+     "B0H1CHHY4M": {
+      "seg": "59db12249816f494",
+      "price": 135.0
+     }
+    }
    }
   },
   "repairs": {
@@ -27682,6 +27736,28 @@
     "price": 204.0,
     "list_price": 356.0,
     "disc": 42
+   },
+   "3747": {
+    "fp": "كريم مرطب سكين اكتيف، 4 فيتامين سي ونياسيناميد،|155.00",
+    "hash": "7a5ce779762ea0dd",
+    "t": 1798109440.1800854,
+    "asin": "B0H1CVG5N6",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H1CVG5N6?tag=offershunte0f-21",
+    "price": 155.0,
+    "list_price": 270.0,
+    "disc": 42
+   },
+   "3748": {
+    "fp": "جارنييه سكين اكتيف، كريم مرطب فريش و بلامب،|135.00",
+    "hash": "4372a88884c2c09a",
+    "t": 1798109440.1800854,
+    "asin": "B0H1CHHY4M",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H1CHHY4M?tag=offershunte0f-21",
+    "price": 135.0,
+    "list_price": 270.0,
+    "disc": 50
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -31406,6 +31482,46 @@
    "price": 204.0,
    "t": 1798108531.2703993,
    "asin": "B0GZCWKQMZ"
+  },
+  "B0H1CVG5N6": {
+   "tokens": [
+    "كريم",
+    "مرطب",
+    "سكين",
+    "اكتيف",
+    "فيتامين",
+    "سي",
+    "ونياسيناميد",
+    "للبشره",
+    "الباهته",
+    "85",
+    "مل"
+   ],
+   "price": 155.0,
+   "t": 1798109440.1800854,
+   "asin": "B0H1CVG5N6"
+  },
+  "B0H1CHHY4M": {
+   "tokens": [
+    "جارنييه",
+    "سكين",
+    "اكتيف",
+    "كريم",
+    "مرطب",
+    "فريش",
+    "بلامب",
+    "نياسيناميد",
+    "حمض",
+    "الهيالورونيك",
+    "للبشره",
+    "الجافه",
+    "الباهته",
+    "85",
+    "مل"
+   ],
+   "price": 135.0,
+   "t": 1798109440.1800854,
+   "asin": "B0H1CHHY4M"
   }
  },
  "price_history": {
