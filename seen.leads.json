@@ -12451,6 +12451,10 @@
   "B08WJLG1P7": {
    "price": 32.0,
    "t": 1798122643.448828
+  },
+  "B09KM6ZL3W": {
+   "price": 43.86,
+   "t": 1798124143.6961842
   }
  },
  "fps": {
@@ -15084,7 +15088,8 @@
   "سايل كابيكسي للجنسين للشعر الخفيف 70 مل لتقويه|497.50": 1798122331.3514245,
   "مسحوق غسيل من فيلفيتا، جل برايحه منعشه، سعه|76.00": 1798122331.3514245,
   "فاصوليا حمراء من دريا 400 جم|32.00": 1798122630.703949,
-  "قلم احمر شفاه ديزاير من سيبيل، لون كرانبيري|113.00": 1798123529.4445095
+  "قلم احمر شفاه ديزاير من سيبيل، لون كرانبيري|113.00": 1798123529.4445095,
+  "القصيم شطه 130 جرام|43.86": 1798124130.7752247
  },
  "leads": {
   "posts": {
@@ -15757,7 +15762,9 @@
    "AmazonEgyptOffers/24393": 1798122630.703949,
    "AmazonEgyptOffers/24394": 1798122630.703949,
    "Mego_Reviews/34950": 1798123529.4445095,
-   "Mego_Reviews/34951": 1798123529.4445095
+   "Mego_Reviews/34951": 1798123529.4445095,
+   "AmazonEgyptOffers/24395": 1798124130.7752247,
+   "AmazonEgyptOffers/24396": 1798124130.7752247
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -17744,27 +17751,27 @@
     "direct_skip_duplicate_product": 5
    },
    "2026-12-24": {
-    "lead_read.Mego_Reviews": 4100,
+    "lead_read.Mego_Reviews": 4120,
     "lead_new.Mego_Reviews": 41,
-    "lead_read.Deals3alMashy": 4100,
+    "lead_read.Deals3alMashy": 4120,
     "lead_new.Deals3alMashy": 74,
-    "lead_read.EgyDiscounts": 3930,
+    "lead_read.EgyDiscounts": 3950,
     "lead_new.EgyDiscounts": 38,
-    "lead_read.AmazonEgyptOffers": 4100,
-    "lead_new.AmazonEgyptOffers": 62,
+    "lead_read.AmazonEgyptOffers": 4120,
+    "lead_new.AmazonEgyptOffers": 64,
     "direct_split": 79,
     "direct_skip_review": 11,
     "direct_image_source_split": 14,
     "lead_published.EgyDiscounts": 10,
-    "direct_single": 82,
-    "fb_skipped_cap": 79,
-    "direct_image_source": 68,
+    "direct_single": 83,
+    "fb_skipped_cap": 80,
+    "direct_image_source": 69,
     "lead_published.Deals3alMashy": 38,
-    "skip_on_channel": 48,
+    "skip_on_channel": 49,
     "direct_edited_reprocess": 10,
     "direct_skip_duplicate_product": 8,
     "direct_skip_no_title": 1,
-    "lead_published.AmazonEgyptOffers": 12,
+    "lead_published.AmazonEgyptOffers": 13,
     "direct_skip_quiet": 17,
     "lead_published.Mego_Reviews": 23,
     "direct_skip_no_product": 5,
@@ -17776,7 +17783,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-24T16:50:34+02:00",
+   "at": "2026-12-24T16:55:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -17785,7 +17792,12 @@
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "skip_on_channel": 1
    }
   },
   "block_log": [
@@ -22633,6 +22645,14 @@
    "Mego_Reviews/34951": {
     "h": "f8e579a541d567a4",
     "t": 1798123529.4445095
+   },
+   "AmazonEgyptOffers/24395": {
+    "h": "418b970eabf35ea5",
+    "t": 1798124130.7752247
+   },
+   "AmazonEgyptOffers/24396": {
+    "h": "984bdb9ae734965d",
+    "t": 1798124130.7752247
    }
   },
   "done": {
@@ -26381,6 +26401,24 @@
       "price": 113.0
      }
     }
+   },
+   "AmazonEgyptOffers/24395": {
+    "t": 1798124130.7752247,
+    "deals": {
+     "B09KM6ZL3W": {
+      "seg": "e19e45812ec4f895",
+      "price": 43.86
+     }
+    }
+   },
+   "AmazonEgyptOffers/24396": {
+    "t": 1798124130.7752247,
+    "deals": {
+     "B08WJMRLWL": {
+      "seg": "cb0ce494f9d3f477",
+      "price": 44.99
+     }
+    }
    }
   },
   "repairs": {
@@ -29444,6 +29482,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B091CVKV93?th=1&tag=offershunte0f-21",
     "price": 113.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3797": {
+    "fp": "القصيم شطه 130 جرام|43.86",
+    "hash": "d664cbe2e60bcf53",
+    "t": 1798124130.7752247,
+    "asin": "B09KM6ZL3W",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09KM6ZL3W?tag=offershunte0f-21",
+    "price": 43.86,
     "list_price": null,
     "disc": 0
    }
@@ -34065,6 +34114,17 @@
    "price": 113.0,
    "t": 1798123529.4445095,
    "asin": "B091CVKV93"
+  },
+  "B09KM6ZL3W": {
+   "tokens": [
+    "القصيم",
+    "شطه",
+    "130",
+    "جرام"
+   ],
+   "price": 43.86,
+   "t": 1798124130.7752247,
+   "asin": "B09KM6ZL3W"
   }
  },
  "price_history": {
