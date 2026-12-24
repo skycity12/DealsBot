@@ -12819,6 +12819,14 @@
   "B0FDWW3G8V": {
    "price": 385.0,
    "t": 1798153851.1519592
+  },
+  "grp:d78fdab008b67f7d": {
+   "price": 1.0,
+   "t": 1798154135.6486738
+  },
+  "B08JMC5KWG": {
+   "price": 75.0,
+   "t": 1798154148.0743225
   }
  },
  "fps": {
@@ -15550,7 +15558,8 @@
   "جرانولا بالشوكولاته بالبندق من امتنان، 400 جم|261.67": 1798153244.5141559,
   "بروتين فول الصويا امتنان 250 جم|210.27": 1798153533.1246004,
   "كريم اساس سايل سوبر ستاي من ميبلين نيويورك،|453.00": 1798153829.7267227,
-  "احمر شفاه ستاي تيدي تينت نود من مايبيلين|385.00": 1798153829.7267227
+  "احمر شفاه ستاي تيدي تينت نود من مايبيلين|385.00": 1798153829.7267227,
+  "بلسم للشعر بالذهب والارجان من ايفا هير كلينيك|75.00": 1798154127.4122684
  },
  "leads": {
   "posts": {
@@ -16279,7 +16288,10 @@
    "AmazonEgyptOffers/24446": 1798153533.1246004,
    "Deals3alMashy/19706": 1798153829.7267227,
    "EgyDiscounts/14488": 1798153829.7267227,
-   "EgyDiscounts/14489": 1798153829.7267227
+   "EgyDiscounts/14489": 1798153829.7267227,
+   "AmazonEgyptOffers/24447": 1798154127.4122684,
+   "AmazonEgyptOffers/24448": 1798154127.4122684,
+   "AmazonEgyptOffers/24449": 1798154127.4122684
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18275,22 +18287,22 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 285,
+    "lead_read.Mego_Reviews": 304,
     "lead_new.Mego_Reviews": 7,
-    "lead_read.Deals3alMashy": 300,
+    "lead_read.Deals3alMashy": 320,
     "lead_new.Deals3alMashy": 5,
-    "lead_read.EgyDiscounts": 285,
+    "lead_read.EgyDiscounts": 304,
     "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 300,
-    "lead_new.AmazonEgyptOffers": 27,
-    "skip_on_channel": 9,
-    "direct_image_source": 17,
-    "lead_published.AmazonEgyptOffers": 6,
-    "direct_grouped": 4,
-    "fb_skipped_cap": 17,
+    "lead_read.AmazonEgyptOffers": 320,
+    "lead_new.AmazonEgyptOffers": 31,
+    "skip_on_channel": 10,
+    "direct_image_source": 19,
+    "lead_published.AmazonEgyptOffers": 8,
+    "direct_grouped": 5,
+    "fb_skipped_cap": 19,
     "lead_published.Mego_Reviews": 3,
-    "direct_single": 13,
-    "direct_deferred_run_cap": 17,
+    "direct_single": 14,
+    "direct_deferred_run_cap": 18,
     "direct_edited_reprocess": 1,
     "lead_published.Deals3alMashy": 4,
     "lead_published.EgyDiscounts": 4,
@@ -18299,24 +18311,23 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T01:11:09+02:00",
+   "at": "2026-12-25T01:15:55+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_split": 4,
-    "skip_on_channel": 1,
-    "direct_skip_duplicate_product": 3,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 2,
-    "direct_image_source": 2,
-    "lead_published.EgyDiscounts": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 4,
-    "direct_deferred_run_cap": 4
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 2,
+    "skip_on_channel": 1,
+    "direct_single": 1,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -23744,6 +23755,18 @@
    "EgyDiscounts/14489": {
     "h": "463df94934663315",
     "t": 1798153829.7267227
+   },
+   "AmazonEgyptOffers/24447": {
+    "h": "e525fdecf24904e7",
+    "t": 1798154127.4122684
+   },
+   "AmazonEgyptOffers/24448": {
+    "h": "d9433fa42ef82fc2",
+    "t": 1798154127.4122684
+   },
+   "AmazonEgyptOffers/24449": {
+    "h": "b5f502f9ed5c14f7",
+    "t": 1798154127.4122684
    }
   },
   "done": {
@@ -28917,6 +28940,33 @@
       "price": 385.0
      }
     }
+   },
+   "AmazonEgyptOffers/24447": {
+    "t": 1798154127.4122684,
+    "deals": {
+     "grp:d78fdab008b67f7d": {
+      "seg": "7477a37394c9afe9",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24448": {
+    "t": 1798154127.4122684,
+    "deals": {
+     "grp:0ffc13825104e7d1": {
+      "seg": "60eaf28192cd922c",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24449": {
+    "t": 1798154127.4122684,
+    "deals": {
+     "B08JMC5KWG": {
+      "seg": "2ee1a8e904e07b06",
+      "price": 75.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33190,6 +33240,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FDWW3G8V?tag=offershunte0f-21",
     "price": 385.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3907": {
+    "fp": null,
+    "hash": "776ada8abeb2c7b2",
+    "t": 1798154127.4122684,
+    "asin": "grp:d78fdab008b67f7d",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=B0BLLXC7GX%7CB0CLDWVKZY%7CB0CLDWWZ27%7CB0CLDYDY7B%7CB0FLB37HLS%7CB0FLBB4L1X&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&hidden-keywords=B0BLLXC7GX%7CB0CLDWVKZY%7CB0CLDWWZ27%7CB0CLDYDY7B%7CB0FLB37HLS%7CB0FLBB4L1X&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "3908": {
+    "fp": "بلسم للشعر بالذهب والارجان من ايفا هير كلينيك|75.00",
+    "hash": "8c948f8fbd8c48ae",
+    "t": 1798154127.4122684,
+    "asin": "B08JMC5KWG",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08JMC5KWG?tag=offershunte0f-21",
+    "price": 75.0,
     "list_price": null,
     "disc": 0
    }
@@ -39540,6 +39612,23 @@
    "price": 385.0,
    "t": 1798153829.7267227,
    "asin": "B0FDWW3G8V"
+  },
+  "B08JMC5KWG": {
+   "tokens": [
+    "بلسم",
+    "للشعر",
+    "بالذهب",
+    "والارجان",
+    "من",
+    "ايفا",
+    "هير",
+    "كلينيك",
+    "230",
+    "مل"
+   ],
+   "price": 75.0,
+   "t": 1798154127.4122684,
+   "asin": "B08JMC5KWG"
   }
  },
  "price_history": {
