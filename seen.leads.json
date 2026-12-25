@@ -12887,6 +12887,14 @@
   "B08XK4XPWM": {
    "price": 159.0,
    "t": 1798196434.8731356
+  },
+  "B0HH934FF1": {
+   "price": 22.0,
+   "t": 1798198536.300426
+  },
+  "grp:f6a4e9dcb5589a94": {
+   "price": 1.0,
+   "t": 1798198584.0816243
   }
  },
  "fps": {
@@ -15641,13 +15649,11 @@
   "مفرمه 1 5 لتر من فريش، موديل ch|985.00": 1798195528.63941,
   "لو كاريتيه جل استحمام مرطب 500 مل غني|70.00": 1798195824.4104853,
   "قطاعه خضروات احترافيه متعدده الوظايف 16 في 1،|195.00": 1798195824.4104853,
-  "شوكولاته داكنه بطعم الاسبريسو من ايون 90 جم|159.00": 1798196428.5989335
+  "شوكولاته داكنه بطعم الاسبريسو من ايون 90 جم|159.00": 1798196428.5989335,
+  "ديفا ميني غسول اليدين الرغوي، برايحه العلكه الفقاعيه،|22.00": 1798198530.6066186
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19466": 1797939331.883271,
-   "Deals3alMashy/19467": 1797939331.883271,
-   "AmazonEgyptOffers/24248": 1797939331.883271,
    "EgyDiscounts/14402": 1797939627.8524659,
    "AmazonEgyptOffers/24249": 1797940528.2824552,
    "AmazonEgyptOffers/24250": 1797940829.981308,
@@ -16378,7 +16384,11 @@
    "Deals3alMashy/19738": 1798196428.5989335,
    "Deals3alMashy/19739": 1798196428.5989335,
    "AmazonEgyptOffers/24452": 1798197050.4577358,
-   "AmazonEgyptOffers/24453": 1798197050.4577358
+   "AmazonEgyptOffers/24453": 1798197050.4577358,
+   "Deals3alMashy/19740": 1798198530.6066186,
+   "Deals3alMashy/19741": 1798198530.6066186,
+   "AmazonEgyptOffers/24454": 1798198530.6066186,
+   "AmazonEgyptOffers/24455": 1798198530.6066186
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18374,42 +18384,51 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 3120,
+    "lead_read.Mego_Reviews": 3139,
     "lead_new.Mego_Reviews": 26,
-    "lead_read.Deals3alMashy": 3280,
-    "lead_new.Deals3alMashy": 41,
-    "lead_read.EgyDiscounts": 3116,
+    "lead_read.Deals3alMashy": 3300,
+    "lead_new.Deals3alMashy": 43,
+    "lead_read.EgyDiscounts": 3135,
     "lead_new.EgyDiscounts": 6,
-    "lead_read.AmazonEgyptOffers": 3280,
-    "lead_new.AmazonEgyptOffers": 35,
+    "lead_read.AmazonEgyptOffers": 3300,
+    "lead_new.AmazonEgyptOffers": 37,
     "skip_on_channel": 28,
-    "direct_image_source": 47,
-    "lead_published.AmazonEgyptOffers": 9,
-    "direct_grouped": 11,
-    "fb_skipped_cap": 45,
+    "direct_image_source": 49,
+    "lead_published.AmazonEgyptOffers": 10,
+    "direct_grouped": 12,
+    "fb_skipped_cap": 46,
     "lead_published.Mego_Reviews": 12,
-    "direct_single": 36,
+    "direct_single": 37,
     "direct_deferred_run_cap": 22,
     "direct_edited_reprocess": 7,
-    "lead_published.Deals3alMashy": 22,
+    "lead_published.Deals3alMashy": 23,
     "lead_published.EgyDiscounts": 4,
     "direct_split": 17,
     "direct_skip_duplicate_product": 5,
-    "direct_skip_review": 5,
-    "direct_skip_quiet": 11
+    "direct_skip_review": 6,
+    "direct_skip_quiet": 11,
+    "direct_skip_duplicate_caption": 1
    }
   },
   "last_run": {
-   "at": "2026-12-25T13:30:34+02:00",
+   "at": "2026-12-25T13:36:33+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "direct_skip_review": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_skip_duplicate_caption": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -24053,6 +24072,22 @@
    "AmazonEgyptOffers/24453": {
     "h": "9eeccbeeb6e6136b",
     "t": 1798197050.4577358
+   },
+   "Deals3alMashy/19740": {
+    "h": "76e2d23a04e5c203",
+    "t": 1798198530.6066186
+   },
+   "Deals3alMashy/19741": {
+    "h": "a118badbe617227f",
+    "t": 1798198530.6066186
+   },
+   "AmazonEgyptOffers/24454": {
+    "h": "3c47b1c24e52457d",
+    "t": 1798198530.6066186
+   },
+   "AmazonEgyptOffers/24455": {
+    "h": "f6d6c17dea10fc9d",
+    "t": 1798198530.6066186
    }
   },
   "done": {
@@ -29651,6 +29686,42 @@
       "price": 1756.51
      }
     }
+   },
+   "Deals3alMashy/19740": {
+    "t": 1798198530.6066186,
+    "deals": {
+     "B0HH934FF1": {
+      "seg": "bf0843a9ffa46a4f",
+      "price": 22.0
+     }
+    }
+   },
+   "Deals3alMashy/19741": {
+    "t": 1798198530.6066186,
+    "deals": {
+     "B0GLJ61MCG": {
+      "seg": "a1f2918937380dbd",
+      "price": 359.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24454": {
+    "t": 1798198530.6066186,
+    "deals": {
+     "B0HH934FF1": {
+      "seg": "ff90503732049a4b",
+      "price": 22.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24455": {
+    "t": 1798198530.6066186,
+    "deals": {
+     "grp:f6a4e9dcb5589a94": {
+      "seg": "e025d50de9d4cdbc",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -34256,6 +34327,28 @@
     "price": 159.0,
     "list_price": 185.0,
     "disc": 14
+   },
+   "3937": {
+    "fp": "ديفا ميني غسول اليدين الرغوي، برايحه العلكه الفقاعيه،|22.00",
+    "hash": "7cd03644474acdff",
+    "t": 1798198530.6066186,
+    "asin": "B0HH934FF1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HH934FF1?tag=offershunte0f-21",
+    "price": 22.0,
+    "list_price": 35.0,
+    "disc": 37
+   },
+   "3938": {
+    "fp": null,
+    "hash": "45da23628b425b1e",
+    "t": 1798198530.6066186,
+    "asin": "grp:f6a4e9dcb5589a94",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=Imtenan&rh=p_n_deal_type%3A26901035031%2Cp_6%3AA1ZVRGNO5AYLOV&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -41041,6 +41134,23 @@
    "price": 159.0,
    "t": 1798196428.5989335,
    "asin": "B08XK4XPWM"
+  },
+  "B0HH934FF1": {
+   "tokens": [
+    "ديفا",
+    "ميني",
+    "غسول",
+    "اليدين",
+    "الرغوي",
+    "برايحه",
+    "العلكه",
+    "الفقاعيه",
+    "125",
+    "مل"
+   ],
+   "price": 22.0,
+   "t": 1798198530.6066186,
+   "asin": "B0HH934FF1"
   }
  },
  "price_history": {
