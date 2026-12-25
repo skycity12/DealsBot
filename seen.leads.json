@@ -13291,6 +13291,14 @@
   "grp:49f62a94598e12e3": {
    "price": 1.0,
    "t": 1798235755.052489
+  },
+  "B08T7BGSR3": {
+   "price": 3959.0,
+   "t": 1798236034.7130816
+  },
+  "B0C5MV7JG6": {
+   "price": 151.0,
+   "t": 1798236047.3559532
   }
  },
  "fps": {
@@ -16158,7 +16166,9 @@
   "لابتوب اعمال حديث 15 f1mg، معالج انتل كور|26782.66": 1798235134.1821237,
   "فالكيري قلم تحديد ثنايي الراس رفيع وازميل عريض|183.00": 1798235428.8687372,
   "ابل ايفون air 256 جيجابايت ابيض سحابي مع|67116.00": 1798235428.8687372,
-  "شاحن سياره بمنفذ usb متوافق مع ايفون واندرويد،|480.00": 1798235736.9665484
+  "شاحن سياره بمنفذ usb متوافق مع ايفون واندرويد،|480.00": 1798235736.9665484,
+  "عربه اطفال من تيكنوم|3959.00": 1798236029.5719013,
+  "حافظه اجهزه اللاب توب مقاس 15 6 بوصه|151.00": 1798236029.5719013
  },
  "leads": {
   "posts": {
@@ -16938,7 +16948,9 @@
    "Deals3alMashy/19805": 1798235428.8687372,
    "AmazonEgyptOffers/24505": 1798235428.8687372,
    "Deals3alMashy/19806": 1798235736.9665484,
-   "AmazonEgyptOffers/24506": 1798235736.9665484
+   "AmazonEgyptOffers/24506": 1798235736.9665484,
+   "Mego_Reviews/35020": 1798236029.5719013,
+   "Deals3alMashy/19807": 1798236029.5719013
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18779,28 +18791,6 @@
    }
   },
   "stats": {
-   "2026-12-19": {
-    "lead_read.Mego_Reviews": 4640,
-    "lead_new.Mego_Reviews": 48,
-    "lead_read.Deals3alMashy": 4640,
-    "lead_new.Deals3alMashy": 59,
-    "lead_read.EgyDiscounts": 4013,
-    "lead_new.EgyDiscounts": 24,
-    "lead_read.AmazonEgyptOffers": 4640,
-    "lead_new.AmazonEgyptOffers": 47,
-    "direct_image_source": 98,
-    "lead_published.Mego_Reviews": 22,
-    "fb_skipped_cap": 93,
-    "lead_published.Deals3alMashy": 41,
-    "skip_on_channel": 15,
-    "direct_skip_no_product": 23,
-    "lead_published.EgyDiscounts": 6,
-    "skip_multi": 26,
-    "direct_skip_old": 3,
-    "direct_skip_conditional_price": 9,
-    "lead_published.AmazonEgyptOffers": 29,
-    "direct_skip_no_title": 4
-   },
    "2026-12-20": {
     "lead_read.Mego_Reviews": 4420,
     "lead_new.Mego_Reviews": 46,
@@ -18962,25 +18952,40 @@
     "direct_image_source_split": 20,
     "direct_skip_no_title": 2,
     "direct_image_ok": 2
-   }
-  },
-  "last_run": {
-   "at": "2026-12-25T23:56:05+02:00",
-   "stats": {
+   },
+   "2026-12-26": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 2,
     "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_grouped": 1,
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 1
+   }
+  },
+  "last_run": {
+   "at": "2026-12-26T00:01:01+02:00",
+   "stats": {
+    "lead_read.Mego_Reviews": 20,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 1,
+    "lead_published.Deals3alMashy": 1,
+    "lead_read.EgyDiscounts": 16,
+    "lead_new.EgyDiscounts": 0,
+    "lead_read.AmazonEgyptOffers": 20,
+    "lead_new.AmazonEgyptOffers": 1,
     "direct_deferred_run_cap": 1
    }
   },
@@ -25309,6 +25314,14 @@
    "AmazonEgyptOffers/24506": {
     "h": "47bafc8d7600e9eb",
     "t": 1798235736.9665484
+   },
+   "Mego_Reviews/35020": {
+    "h": "bd395e77be1316fb",
+    "t": 1798236029.5719013
+   },
+   "Deals3alMashy/19807": {
+    "h": "67a54b00b4b847a3",
+    "t": 1798236029.5719013
    }
   },
   "done": {
@@ -32534,6 +32547,24 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35020": {
+    "t": 1798236029.5719013,
+    "deals": {
+     "B08T7BGSR3": {
+      "seg": "af101e152d611839",
+      "price": 3959.0
+     }
+    }
+   },
+   "Deals3alMashy/19807": {
+    "t": 1798236029.5719013,
+    "deals": {
+     "B0C5MV7JG6": {
+      "seg": "bd47b1813c3d8560",
+      "price": 151.0
+     }
+    }
    }
   },
   "repairs": {
@@ -32561,28 +32592,6 @@
    }
   },
   "published": {
-   "3567": {
-    "fp": "ضمان سنتين 360 درجه رويه ليليه 12 متر|1399.00",
-    "hash": "212ca4e677cc883b",
-    "t": 1798022427.738996,
-    "asin": "B0DNMWHNM6",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DNMWHNM6?tag=offershunte0f-21",
-    "price": 1399.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3568": {
-    "fp": "ايرفراير بقدره 1400 واط بسعه 8 لتر من|2649.00",
-    "hash": "5ef1760b9cc94872",
-    "t": 1798022725.1316328,
-    "asin": "B0C8NXYT44",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0C8NXYT44?tag=offershunte0f-21",
-    "price": 2649.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3569": {
     "fp": "hfx10b03 lb|2149.00",
     "hash": "cc4cc1b1f711a96d",
@@ -38060,6 +38069,28 @@
     "price": null,
     "list_price": null,
     "disc": 0
+   },
+   "4067": {
+    "fp": "عربه اطفال من تيكنوم|3959.00",
+    "hash": "6c5a4c28e3a5bfa9",
+    "t": 1798236029.5719013,
+    "asin": "B08T7BGSR3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08T7BGSR3?psc=1&tag=offershunte0f-21",
+    "price": 3959.0,
+    "list_price": 6579.0,
+    "disc": 39
+   },
+   "4068": {
+    "fp": "حافظه اجهزه اللاب توب مقاس 15 6 بوصه|151.00",
+    "hash": "ff2120a4dc34435b",
+    "t": 1798236029.5719013,
+    "asin": "B0C5MV7JG6",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0C5MV7JG6?th=1&tag=offershunte0f-21",
+    "price": 151.0,
+    "list_price": 210.0,
+    "disc": 28
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -46789,6 +46820,33 @@
    "price": 480.0,
    "t": 1798235736.9665484,
    "asin": "B0GVBHGSXW"
+  },
+  "B08T7BGSR3": {
+   "tokens": [
+    "عربه",
+    "اطفال",
+    "من",
+    "تيكنوم"
+   ],
+   "price": 3959.0,
+   "t": 1798236029.5719013,
+   "asin": "B08T7BGSR3"
+  },
+  "B0C5MV7JG6": {
+   "tokens": [
+    "حافظه",
+    "اجهزه",
+    "اللاب",
+    "توب",
+    "مقاس",
+    "15",
+    "بوصه",
+    "بلون",
+    "اسود"
+   ],
+   "price": 151.0,
+   "t": 1798236029.5719013,
+   "asin": "B0C5MV7JG6"
   }
  },
  "price_history": {
