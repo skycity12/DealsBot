@@ -12923,6 +12923,14 @@
   "B0D1LC4SHC": {
    "price": 27.0,
    "t": 1798201845.4605665
+  },
+  "B07NP4TVV6": {
+   "price": 120.0,
+   "t": 1798202135.3017154
+  },
+  "B08WJJK68J": {
+   "price": 94.99,
+   "t": 1798202149.34217
   }
  },
  "fps": {
@@ -15687,11 +15695,12 @@
   "ببلاش هوم جيني اكياس قمامه للمطبخ مضاده للجراثيم|11.00": 1798201542.4221027,
   "سخان سيراميك كهربايي بقدره 1500 وات، بترموستات وقاعده|1193.00": 1798201542.4221027,
   "خل تفاح من ثمار 250 مل|27.00": 1798201834.882323,
-  "رقايق الومنيوم متعدده الاغراض من سانيتا بطول 10|86.50": 1798201834.882323
+  "رقايق الومنيوم متعدده الاغراض من سانيتا بطول 10|86.50": 1798201834.882323,
+  "سبراي الجسم كلوب دي نوي انتنس بعطر خشبي|120.00": 1798202128.5355797,
+  "رول نايلون لاصق لتغليف المواد الغذاييه من كوين،|94.99": 1798202128.5355797
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19469": 1797942930.1333578,
    "Mego_Reviews/34808": 1797944126.6529367,
    "Deals3alMashy/19470": 1797944126.6529367,
    "Deals3alMashy/19471": 1797945326.5404532,
@@ -16424,7 +16433,9 @@
    "Deals3alMashy/19743": 1798201542.4221027,
    "EgyDiscounts/14493": 1798201834.882323,
    "AmazonEgyptOffers/24461": 1798201834.882323,
-   "AmazonEgyptOffers/24462": 1798201834.882323
+   "AmazonEgyptOffers/24462": 1798201834.882323,
+   "EgyDiscounts/14494": 1798202128.5355797,
+   "AmazonEgyptOffers/24463": 1798202128.5355797
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18420,25 +18431,25 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 3348,
+    "lead_read.Mego_Reviews": 3367,
     "lead_new.Mego_Reviews": 26,
-    "lead_read.Deals3alMashy": 3520,
+    "lead_read.Deals3alMashy": 3540,
     "lead_new.Deals3alMashy": 45,
-    "lead_read.EgyDiscounts": 3344,
-    "lead_new.EgyDiscounts": 11,
-    "lead_read.AmazonEgyptOffers": 3520,
-    "lead_new.AmazonEgyptOffers": 49,
+    "lead_read.EgyDiscounts": 3364,
+    "lead_new.EgyDiscounts": 12,
+    "lead_read.AmazonEgyptOffers": 3540,
+    "lead_new.AmazonEgyptOffers": 50,
     "skip_on_channel": 33,
-    "direct_image_source": 56,
-    "lead_published.AmazonEgyptOffers": 14,
+    "direct_image_source": 58,
+    "lead_published.AmazonEgyptOffers": 15,
     "direct_grouped": 12,
-    "fb_skipped_cap": 55,
+    "fb_skipped_cap": 57,
     "lead_published.Mego_Reviews": 12,
-    "direct_single": 46,
+    "direct_single": 48,
     "direct_deferred_run_cap": 29,
     "direct_edited_reprocess": 7,
     "lead_published.Deals3alMashy": 25,
-    "lead_published.EgyDiscounts": 7,
+    "lead_published.EgyDiscounts": 8,
     "direct_split": 26,
     "direct_skip_duplicate_product": 6,
     "direct_skip_review": 6,
@@ -18449,25 +18460,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T14:31:08+02:00",
+   "at": "2026-12-25T14:35:56+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 19,
+    "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 1,
-    "direct_split": 2,
-    "skip_on_channel": 2,
-    "direct_image_source_split": 1,
+    "direct_image_source": 2,
     "lead_published.EgyDiscounts": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 1
+    "lead_new.AmazonEgyptOffers": 1,
+    "lead_published.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -24175,6 +24182,14 @@
    "AmazonEgyptOffers/24462": {
     "h": "75f9c49f27956808",
     "t": 1798201834.882323
+   },
+   "EgyDiscounts/14494": {
+    "h": "a00438aeaea3b264",
+    "t": 1798202128.5355797
+   },
+   "AmazonEgyptOffers/24463": {
+    "h": "f560760db5386b55",
+    "t": 1798202128.5355797
    }
   },
   "done": {
@@ -29920,6 +29935,24 @@
       "price": 86.5
      }
     }
+   },
+   "EgyDiscounts/14494": {
+    "t": 1798202128.5355797,
+    "deals": {
+     "B07NP4TVV6": {
+      "seg": "f379e4acf0584254",
+      "price": 120.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24463": {
+    "t": 1798202128.5355797,
+    "deals": {
+     "B08WJJK68J": {
+      "seg": "e10eeae69a88b506",
+      "price": 94.99
+     }
+    }
    }
   },
   "repairs": {
@@ -34644,6 +34677,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08ZNTDX38?tag=offershunte0f-21",
     "price": 86.5,
+    "list_price": null,
+    "disc": 0
+   },
+   "3948": {
+    "fp": "سبراي الجسم كلوب دي نوي انتنس بعطر خشبي|120.00",
+    "hash": "c088061d4a78fdd2",
+    "t": 1798202128.5355797,
+    "asin": "B07NP4TVV6",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07NP4TVV6?tag=offershunte0f-21",
+    "price": 120.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3949": {
+    "fp": "رول نايلون لاصق لتغليف المواد الغذاييه من كوين،|94.99",
+    "hash": "0ec565941b5a6131",
+    "t": 1798202128.5355797,
+    "asin": "B08WJJK68J",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJJK68J?tag=offershunte0f-21",
+    "price": 94.99,
     "list_price": null,
     "disc": 0
    }
@@ -41616,6 +41671,45 @@
    "price": 86.5,
    "t": 1798201834.882323,
    "asin": "B08ZNTDX38"
+  },
+  "B07NP4TVV6": {
+   "tokens": [
+    "سبراي",
+    "الجسم",
+    "كلوب",
+    "دي",
+    "نوي",
+    "انتنس",
+    "بعطر",
+    "خشبي",
+    "حار",
+    "للرجال",
+    "ارماف",
+    "200",
+    "مل"
+   ],
+   "price": 120.0,
+   "t": 1798202128.5355797,
+   "asin": "B07NP4TVV6"
+  },
+  "B08WJJK68J": {
+   "tokens": [
+    "رول",
+    "نايلون",
+    "لاصق",
+    "لتغليف",
+    "المواد",
+    "الغذاييه",
+    "من",
+    "كوين",
+    "30",
+    "سم",
+    "20",
+    "متر"
+   ],
+   "price": 94.99,
+   "t": 1798202128.5355797,
+   "asin": "B08WJJK68J"
   }
  },
  "price_history": {
