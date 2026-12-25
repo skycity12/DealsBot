@@ -13119,6 +13119,14 @@
   "B07NDMVT6J": {
    "price": 299.0,
    "t": 1798221638.4613194
+  },
+  "B0CSYSHH84": {
+   "price": 159.58,
+   "t": 1798222239.2669349
+  },
+  "B0FL9YHBJP": {
+   "price": 230.0,
+   "t": 1798222250.3010442
   }
  },
  "fps": {
@@ -15934,13 +15942,12 @@
   "طقم طاسات هايبرد الومنيوم نقي كلاسيك بمقابض ستانلس|575.00": 1798219527.235258,
   "حلوي ستورك ويرثرز الاصليه 150 جرام|100.00": 1798221026.993949,
   "راس دش من ديمياويكينغ|54.00": 1798221329.0397718,
-  "طقم سكاكين من ايكيا، 3 قطع|299.00": 1798221631.1804354
+  "طقم سكاكين من ايكيا، 3 قطع|299.00": 1798221631.1804354,
+  "قهوه امتنان تركي ساده وسط 200 جم، غير|159.58": 1798222229.2228956,
+  "قهوه فرنساوي من ابو عوف، 100 جرام عبوه|230.00": 1798222229.2228956
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19511": 1797962750.7027004,
-   "Mego_Reviews/34825": 1797963031.399763,
-   "Deals3alMashy/19513": 1797963031.399763,
    "AmazonEgyptOffers/24280": 1797963330.2990994,
    "AmazonEgyptOffers/24281": 1797963631.9718475,
    "Mego_Reviews/34826": 1797963929.7808855,
@@ -16682,7 +16689,9 @@
    "Deals3alMashy/19777": 1798221329.0397718,
    "EgyDiscounts/14525": 1798221329.0397718,
    "Deals3alMashy/19779": 1798221631.1804354,
-   "Deals3alMashy/19780": 1798221631.1804354
+   "Deals3alMashy/19780": 1798221631.1804354,
+   "AmazonEgyptOffers/24485": 1798222229.2228956,
+   "AmazonEgyptOffers/24486": 1798222229.2228956
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18678,21 +18687,21 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4621,
+    "lead_read.Mego_Reviews": 4640,
     "lead_new.Mego_Reviews": 34,
-    "lead_read.Deals3alMashy": 4854,
+    "lead_read.Deals3alMashy": 4872,
     "lead_new.Deals3alMashy": 86,
-    "lead_read.EgyDiscounts": 4544,
+    "lead_read.EgyDiscounts": 4561,
     "lead_new.EgyDiscounts": 47,
-    "lead_read.AmazonEgyptOffers": 4860,
-    "lead_new.AmazonEgyptOffers": 97,
+    "lead_read.AmazonEgyptOffers": 4880,
+    "lead_new.AmazonEgyptOffers": 99,
     "skip_on_channel": 55,
-    "direct_image_source": 107,
-    "lead_published.AmazonEgyptOffers": 29,
+    "direct_image_source": 109,
+    "lead_published.AmazonEgyptOffers": 31,
     "direct_grouped": 23,
-    "fb_skipped_cap": 115,
+    "fb_skipped_cap": 117,
     "lead_published.Mego_Reviews": 18,
-    "direct_single": 98,
+    "direct_single": 100,
     "direct_deferred_run_cap": 68,
     "direct_edited_reprocess": 9,
     "lead_published.Deals3alMashy": 51,
@@ -18709,7 +18718,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T20:05:30+02:00",
+   "at": "2026-12-25T20:10:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
@@ -18718,7 +18727,11 @@
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2
    }
   },
   "block_log": [
@@ -24794,6 +24807,14 @@
    "Deals3alMashy/19780": {
     "h": "b0643ca47e967596",
     "t": 1798221631.1804354
+   },
+   "AmazonEgyptOffers/24485": {
+    "h": "6eb2e71bcc27dcf9",
+    "t": 1798222229.2228956
+   },
+   "AmazonEgyptOffers/24486": {
+    "h": "10e63a70f68acadb",
+    "t": 1798222229.2228956
    }
   },
   "done": {
@@ -31428,6 +31449,24 @@
       "price": 299.0
      }
     }
+   },
+   "AmazonEgyptOffers/24485": {
+    "t": 1798222229.2228956,
+    "deals": {
+     "B0CSYSHH84": {
+      "seg": "8eb28c7d2b5b3b3c",
+      "price": 159.58
+     }
+    }
+   },
+   "AmazonEgyptOffers/24486": {
+    "t": 1798222229.2228956,
+    "deals": {
+     "B0FL9YHBJP": {
+      "seg": "0b88befccefc2912",
+      "price": 230.0
+     }
+    }
    }
   },
   "repairs": {
@@ -31455,16 +31494,6 @@
    }
   },
   "published": {
-   "3509": {
-    "fp": "زجاجه مياه بلاستيك تريتان سعه 800 مل من|129.00",
-    "hash": "bff4f0c878faa6ce",
-    "t": 1797973844.9039013
-   },
-   "3510": {
-    "fp": "تانك مياه بلاستيك تريتان 800 مل من وردي|129.00",
-    "hash": "4c9b1025ee528479",
-    "t": 1797973844.9039013
-   },
    "3511": {
     "fp": "زجاجه مياه ، خاليه من bpa، سعه 900|71.90",
     "hash": "770e1126fbec5a22",
@@ -36842,6 +36871,28 @@
     "price": 299.0,
     "list_price": 926.0,
     "disc": 67
+   },
+   "4011": {
+    "fp": "قهوه امتنان تركي ساده وسط 200 جم، غير|159.58",
+    "hash": "05f49587becd2f6e",
+    "t": 1798222229.2228956,
+    "asin": "B0CSYSHH84",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CSYSHH84?tag=offershunte0f-21",
+    "price": 159.58,
+    "list_price": null,
+    "disc": 0
+   },
+   "4012": {
+    "fp": "قهوه فرنساوي من ابو عوف، 100 جرام عبوه|230.00",
+    "hash": "f2a4518344e5f496",
+    "t": 1798222229.2228956,
+    "asin": "B0FL9YHBJP",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FL9YHBJP?tag=offershunte0f-21",
+    "price": 230.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -44644,6 +44695,41 @@
    "price": 299.0,
    "t": 1798221631.1804354,
    "asin": "B07NDMVT6J"
+  },
+  "B0CSYSHH84": {
+   "tokens": [
+    "قهوه",
+    "امتنان",
+    "تركي",
+    "ساده",
+    "وسط",
+    "200",
+    "جم",
+    "غير",
+    "منكه",
+    "ارض",
+    "صندوق"
+   ],
+   "price": 159.58,
+   "t": 1798222229.2228956,
+   "asin": "B0CSYSHH84"
+  },
+  "B0FL9YHBJP": {
+   "tokens": [
+    "قهوه",
+    "فرنساوي",
+    "من",
+    "ابو",
+    "عوف",
+    "100",
+    "جرام",
+    "عبوه",
+    "من",
+    "قطعتين"
+   ],
+   "price": 230.0,
+   "t": 1798222229.2228956,
+   "asin": "B0FL9YHBJP"
   }
  },
  "price_history": {
