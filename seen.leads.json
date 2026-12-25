@@ -13071,6 +13071,14 @@
   "B0G1Z7JRL7": {
    "price": 85.0,
    "t": 1798216249.2568276
+  },
+  "B0FKKRVV9V": {
+   "price": 809.0,
+   "t": 1798216836.0939822
+  },
+  "B0FKKK4199": {
+   "price": 404.0,
+   "t": 1798216849.0188353
   }
  },
  "fps": {
@@ -15875,11 +15883,12 @@
   "منظف ارضيات ماجيك برايحه جليد الشتاء من ماكسيل|45.00": 1798216231.1495755,
   "زينا مناديل وجه كلاسيكيه كولورز، ورق، عبوه من|85.00": 1798216231.1495755,
   "ماكينه سلق البيض 280 واط من بلاك اند|967.00": 1798216530.6517985,
-  "طقم حلل واواني طهي متكامل 19 قطعه من|3301.00": 1798216530.6517985
+  "طقم حلل واواني طهي متكامل 19 قطعه من|3301.00": 1798216530.6517985,
+  "تايد 8 كجم قطعتين|809.00": 1798216829.5709379,
+  "ال 8 كيلو|404.00": 1798216829.5709379
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34819": 1797957632.9662728,
    "Mego_Reviews/34820": 1797958229.893698,
    "Deals3alMashy/19494": 1797958229.893698,
    "Mego_Reviews/34821": 1797958530.0671968,
@@ -16629,7 +16638,8 @@
    "Deals3alMashy/19768": 1798215645.522092,
    "Deals3alMashy/19769": 1798216231.1495755,
    "EgyDiscounts/14520": 1798216530.6517985,
-   "EgyDiscounts/14521": 1798216530.6517985
+   "EgyDiscounts/14521": 1798216530.6517985,
+   "EgyDiscounts/14522": 1798216829.5709379
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18625,51 +18635,54 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4279,
+    "lead_read.Mego_Reviews": 4298,
     "lead_new.Mego_Reviews": 32,
-    "lead_read.Deals3alMashy": 4500,
+    "lead_read.Deals3alMashy": 4520,
     "lead_new.Deals3alMashy": 77,
-    "lead_read.EgyDiscounts": 4238,
-    "lead_new.EgyDiscounts": 41,
-    "lead_read.AmazonEgyptOffers": 4500,
-    "lead_new.AmazonEgyptOffers": 79,
+    "lead_read.EgyDiscounts": 4255,
+    "lead_new.EgyDiscounts": 42,
+    "lead_read.AmazonEgyptOffers": 4520,
+    "lead_new.AmazonEgyptOffers": 85,
     "skip_on_channel": 47,
     "direct_image_source": 96,
     "lead_published.AmazonEgyptOffers": 24,
     "direct_grouped": 18,
-    "fb_skipped_cap": 100,
+    "fb_skipped_cap": 102,
     "lead_published.Mego_Reviews": 16,
-    "direct_single": 87,
-    "direct_deferred_run_cap": 55,
+    "direct_single": 89,
+    "direct_deferred_run_cap": 61,
     "direct_edited_reprocess": 9,
     "lead_published.Deals3alMashy": 48,
-    "lead_published.EgyDiscounts": 17,
-    "direct_split": 54,
+    "lead_published.EgyDiscounts": 19,
+    "direct_split": 56,
     "direct_skip_duplicate_product": 10,
     "direct_skip_review": 24,
     "direct_skip_quiet": 11,
     "direct_skip_duplicate_caption": 3,
     "direct_skip_no_product": 2,
-    "direct_image_source_split": 9,
-    "direct_skip_no_title": 1
+    "direct_image_source_split": 10,
+    "direct_skip_no_title": 1,
+    "direct_image_ok": 1
    }
   },
   "last_run": {
-   "at": "2026-12-25T18:36:03+02:00",
+   "at": "2026-12-25T18:41:03+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 3,
-    "direct_image_source": 2,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
+    "direct_image_ok": 1,
     "lead_published.EgyDiscounts": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 5,
+    "direct_image_source_split": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4
+    "lead_new.AmazonEgyptOffers": 6,
+    "direct_deferred_run_cap": 6
    }
   },
   "block_log": [
@@ -24657,6 +24670,10 @@
    "EgyDiscounts/14521": {
     "h": "d454691451ba1333",
     "t": 1798216530.6517985
+   },
+   "EgyDiscounts/14522": {
+    "h": "94f74f33d54d8cb0",
+    "t": 1798216829.5709379
    }
   },
   "done": {
@@ -31071,6 +31088,19 @@
       "price": 3301.0
      }
     }
+   },
+   "EgyDiscounts/14522": {
+    "t": 1798216829.5709379,
+    "deals": {
+     "B0FKKRVV9V": {
+      "seg": "311838174cc9c16f",
+      "price": 809.0
+     },
+     "B0FKKK4199": {
+      "seg": "b51d87f76d048e25",
+      "price": 404.0
+     }
+    }
    }
   },
   "repairs": {
@@ -36312,6 +36342,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0BDXM4VP7?th=1&tag=offershunte0f-21",
     "price": 3301.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3995": {
+    "fp": "تايد 8 كجم قطعتين|809.00",
+    "hash": "3491b90a920ae6bc",
+    "t": 1798216829.5709379,
+    "asin": "B0FKKRVV9V",
+    "img": "amazon",
+    "link": "https://www.amazon.eg/dp/B0FKKRVV9V?th=1&tag=offershunte0f-21",
+    "price": 809.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3996": {
+    "fp": "ال 8 كيلو|404.00",
+    "hash": "f19d5affd650b923",
+    "t": 1798216829.5709379,
+    "asin": "B0FKKK4199",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FKKK4199?th=1&tag=offershunte0f-21",
+    "price": 404.0,
     "list_price": null,
     "disc": 0
    }
@@ -43976,6 +44028,25 @@
    "price": 3301.0,
    "t": 1798216530.6517985,
    "asin": "B0BDXM4VP7"
+  },
+  "B0FKKRVV9V": {
+   "tokens": [
+    "تايد",
+    "كجم",
+    "قطعتين"
+   ],
+   "price": 809.0,
+   "t": 1798216829.5709379,
+   "asin": "B0FKKRVV9V"
+  },
+  "B0FKKK4199": {
+   "tokens": [
+    "ال",
+    "كيلو"
+   ],
+   "price": 404.0,
+   "t": 1798216829.5709379,
+   "asin": "B0FKKK4199"
   }
  },
  "price_history": {
