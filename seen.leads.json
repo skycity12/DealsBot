@@ -12959,6 +12959,10 @@
   "B09CLS693J": {
    "price": 132.0,
    "t": 1798205738.817671
+  },
+  "B0HLM36L49": {
+   "price": 122.0,
+   "t": 1798208137.9900496
   }
  },
  "fps": {
@@ -15734,13 +15738,11 @@
   "شنطه ظهر اساسيه للجنسين مع سوسته اماميه، شنطه|330.00": 1798204840.5540524,
   "جل غسيل اوتوماتيك فيلفيتا برايحه العود الشرقي 3|135.00": 1798205128.2914648,
   "اقفال ابواب مغناطيسه من فوكتس رفيعه للغايه من|77.00": 1798205429.4997616,
-  "زيت تشحيم الصدا فلامنجو كاركير 450 مل|132.00": 1798205731.9420774
+  "زيت تشحيم الصدا فلامنجو كاركير 450 مل|132.00": 1798205731.9420774,
+  "اكسترا هايجين مناديل مبلله ماييه للاطفال اكسترا ترطيب|122.00": 1798208130.8063092
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24261": 1797948930.8132432,
-   "AmazonEgyptOffers/24262": 1797948930.8132432,
-   "AmazonEgyptOffers/24263": 1797948930.8132432,
    "Mego_Reviews/34812": 1797949228.5585423,
    "AmazonEgyptOffers/24264": 1797949228.5585423,
    "AmazonEgyptOffers/24265": 1797949228.5585423,
@@ -16472,7 +16474,8 @@
    "Deals3alMashy/19749": 1798206042.1165426,
    "Mego_Reviews/35002": 1798207244.9304922,
    "EgyDiscounts/14500": 1798207244.9304922,
-   "AmazonEgyptOffers/24466": 1798207833.71207
+   "AmazonEgyptOffers/24466": 1798207833.71207,
+   "Deals3alMashy/19750": 1798208130.8063092
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18468,24 +18471,24 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 3728,
+    "lead_read.Mego_Reviews": 3747,
     "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 3920,
-    "lead_new.Deals3alMashy": 52,
-    "lead_read.EgyDiscounts": 3741,
+    "lead_read.Deals3alMashy": 3940,
+    "lead_new.Deals3alMashy": 53,
+    "lead_read.EgyDiscounts": 3760,
     "lead_new.EgyDiscounts": 18,
-    "lead_read.AmazonEgyptOffers": 3920,
+    "lead_read.AmazonEgyptOffers": 3940,
     "lead_new.AmazonEgyptOffers": 53,
     "skip_on_channel": 40,
-    "direct_image_source": 66,
+    "direct_image_source": 67,
     "lead_published.AmazonEgyptOffers": 17,
     "direct_grouped": 13,
-    "fb_skipped_cap": 66,
+    "fb_skipped_cap": 67,
     "lead_published.Mego_Reviews": 14,
-    "direct_single": 57,
+    "direct_single": 58,
     "direct_deferred_run_cap": 29,
     "direct_edited_reprocess": 9,
-    "lead_published.Deals3alMashy": 28,
+    "lead_published.Deals3alMashy": 29,
     "lead_published.EgyDiscounts": 11,
     "direct_split": 39,
     "direct_skip_duplicate_product": 9,
@@ -18498,17 +18501,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T16:10:36+02:00",
+   "at": "2026-12-25T16:15:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "skip_on_channel": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -24292,6 +24298,10 @@
    "AmazonEgyptOffers/24466": {
     "h": "6f0086a2381590a1",
     "t": 1798207833.71207
+   },
+   "Deals3alMashy/19750": {
+    "h": "5a4bba1a1cf13cec",
+    "t": 1798208130.8063092
    }
   },
   "done": {
@@ -30236,6 +30246,15 @@
       "price": null
      }
     }
+   },
+   "Deals3alMashy/19750": {
+    "t": 1798208130.8063092,
+    "deals": {
+     "B0HLM36L49": {
+      "seg": "7868b1369db4d459",
+      "price": 122.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35094,6 +35113,17 @@
     "price": 132.0,
     "list_price": null,
     "disc": 0
+   },
+   "3960": {
+    "fp": "اكسترا هايجين مناديل مبلله ماييه للاطفال اكسترا ترطيب|122.00",
+    "hash": "568e1b0ff853f44f",
+    "t": 1798208130.8063092,
+    "asin": "B0HLM36L49",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HLM36L49?th=1&psc=1&tag=offershunte0f-21",
+    "price": 122.0,
+    "list_price": 159.0,
+    "disc": 23
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -42255,6 +42285,24 @@
    "price": 132.0,
    "t": 1798205731.9420774,
    "asin": "B09CLS693J"
+  },
+  "B0HLM36L49": {
+   "tokens": [
+    "اكسترا",
+    "هايجين",
+    "مناديل",
+    "مبلله",
+    "ماييه",
+    "للاطفال",
+    "اكسترا",
+    "ترطيب",
+    "120",
+    "منديل",
+    "قطع60x2"
+   ],
+   "price": 122.0,
+   "t": 1798208130.8063092,
+   "asin": "B0HLM36L49"
   }
  },
  "price_history": {
