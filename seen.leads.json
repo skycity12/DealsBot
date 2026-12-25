@@ -13115,6 +13115,10 @@
   "B000WVZ5JS": {
    "price": 100.0,
    "t": 1798221051.5441313
+  },
+  "B07NDMVT6J": {
+   "price": 299.0,
+   "t": 1798221638.4613194
   }
  },
  "fps": {
@@ -15929,14 +15933,11 @@
   "مروحه حايط ميديا تك 18 بوصه 75w، 6|1439.00": 1798219229.2495952,
   "طقم طاسات هايبرد الومنيوم نقي كلاسيك بمقابض ستانلس|575.00": 1798219527.235258,
   "حلوي ستورك ويرثرز الاصليه 150 جرام|100.00": 1798221026.993949,
-  "راس دش من ديمياويكينغ|54.00": 1798221329.0397718
+  "راس دش من ديمياويكينغ|54.00": 1798221329.0397718,
+  "طقم سكاكين من ايكيا، 3 قطع|299.00": 1798221631.1804354
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19508": 1797962435.8322823,
-   "Deals3alMashy/19509": 1797962435.8322823,
-   "Deals3alMashy/19510": 1797962435.8322823,
-   "AmazonEgyptOffers/24279": 1797962435.8322823,
    "Deals3alMashy/19511": 1797962750.7027004,
    "Mego_Reviews/34825": 1797963031.399763,
    "Deals3alMashy/19513": 1797963031.399763,
@@ -16679,7 +16680,9 @@
    "Deals3alMashy/19775": 1798221329.0397718,
    "Deals3alMashy/19776": 1798221329.0397718,
    "Deals3alMashy/19777": 1798221329.0397718,
-   "EgyDiscounts/14525": 1798221329.0397718
+   "EgyDiscounts/14525": 1798221329.0397718,
+   "Deals3alMashy/19779": 1798221631.1804354,
+   "Deals3alMashy/19780": 1798221631.1804354
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18675,54 +18678,50 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4583,
+    "lead_read.Mego_Reviews": 4602,
     "lead_new.Mego_Reviews": 34,
-    "lead_read.Deals3alMashy": 4818,
-    "lead_new.Deals3alMashy": 84,
-    "lead_read.EgyDiscounts": 4510,
+    "lead_read.Deals3alMashy": 4836,
+    "lead_new.Deals3alMashy": 86,
+    "lead_read.EgyDiscounts": 4527,
     "lead_new.EgyDiscounts": 47,
-    "lead_read.AmazonEgyptOffers": 4820,
+    "lead_read.AmazonEgyptOffers": 4840,
     "lead_new.AmazonEgyptOffers": 97,
     "skip_on_channel": 55,
-    "direct_image_source": 106,
+    "direct_image_source": 107,
     "lead_published.AmazonEgyptOffers": 29,
     "direct_grouped": 23,
-    "fb_skipped_cap": 114,
+    "fb_skipped_cap": 115,
     "lead_published.Mego_Reviews": 18,
-    "direct_single": 97,
+    "direct_single": 98,
     "direct_deferred_run_cap": 68,
     "direct_edited_reprocess": 9,
-    "lead_published.Deals3alMashy": 50,
+    "lead_published.Deals3alMashy": 51,
     "lead_published.EgyDiscounts": 23,
     "direct_split": 75,
     "direct_skip_duplicate_product": 12,
     "direct_skip_review": 30,
     "direct_skip_quiet": 11,
     "direct_skip_duplicate_caption": 3,
-    "direct_skip_no_product": 3,
+    "direct_skip_no_product": 4,
     "direct_image_source_split": 13,
     "direct_skip_no_title": 1,
     "direct_image_ok": 1
    }
   },
   "last_run": {
-   "at": "2026-12-25T19:55:51+02:00",
+   "at": "2026-12-25T20:00:50+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 19,
-    "lead_new.Deals3alMashy": 4,
-    "skip_on_channel": 4,
-    "direct_split": 7,
-    "direct_skip_review": 2,
-    "direct_skip_duplicate_product": 2,
-    "direct_skip_no_product": 1,
-    "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 1,
-    "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 1,
+    "lead_read.Deals3alMashy": 18,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
     "direct_single": 1,
     "fb_skipped_cap": 1,
+    "direct_skip_no_product": 1,
+    "lead_read.EgyDiscounts": 17,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -24792,6 +24791,14 @@
    "EgyDiscounts/14525": {
     "h": "727045bacb9ab16c",
     "t": 1798221329.0397718
+   },
+   "Deals3alMashy/19779": {
+    "h": "d64618269f8e12e5",
+    "t": 1798221631.1804354
+   },
+   "Deals3alMashy/19780": {
+    "h": "b0643ca47e967596",
+    "t": 1798221631.1804354
    }
   },
   "done": {
@@ -31417,6 +31424,15 @@
       "price": null
      }
     }
+   },
+   "Deals3alMashy/19779": {
+    "t": 1798221631.1804354,
+    "deals": {
+     "B07NDMVT6J": {
+      "seg": "7de72771886c6d47",
+      "price": 299.0
+     }
+    }
    }
   },
   "repairs": {
@@ -31444,11 +31460,6 @@
    }
   },
   "published": {
-   "3508": {
-    "fp": "زجاجه تانك من ماده تريتان بغطاء قلاب، سعه|129.00",
-    "hash": "d174c1b3bf3ff6b6",
-    "t": 1797973844.9039013
-   },
    "3509": {
     "fp": "زجاجه مياه بلاستيك تريتان سعه 800 مل من|129.00",
     "hash": "bff4f0c878faa6ce",
@@ -36825,6 +36836,17 @@
     "price": 54.0,
     "list_price": null,
     "disc": 0
+   },
+   "4010": {
+    "fp": "طقم سكاكين من ايكيا، 3 قطع|299.00",
+    "hash": "fadbbf674e1f8c03",
+    "t": 1798221631.1804354,
+    "asin": "B07NDMVT6J",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07NDMVT6J?tag=offershunte0f-21",
+    "price": 299.0,
+    "list_price": 926.0,
+    "disc": 67
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -44615,6 +44637,18 @@
    "price": 54.0,
    "t": 1798221329.0397718,
    "asin": "B0B9RMCXZC"
+  },
+  "B07NDMVT6J": {
+   "tokens": [
+    "طقم",
+    "سكاكين",
+    "من",
+    "ايكيا",
+    "قطع"
+   ],
+   "price": 299.0,
+   "t": 1798221631.1804354,
+   "asin": "B07NDMVT6J"
   }
  },
  "price_history": {
