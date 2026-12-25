@@ -13255,6 +13255,10 @@
   "B0DCZG9WPN": {
    "price": 54.0,
    "t": 1798234247.2385488
+  },
+  "B08WJPYF9B": {
+   "price": 40.0,
+   "t": 1798234537.9803288
   }
  },
  "fps": {
@@ -16114,7 +16118,8 @@
   "مجموعه لوحه مفاتيح وماوس لاسلكيين تشمل لوحه مفاتيح|699.00": 1798232730.0061002,
   "2 توب حريمي من سيلفي|72.00": 1798233026.0309172,
   "سبراي معطر للجو من ماكسيل، رفاهيه 475 مل|40.00": 1798234226.566442,
-  "معطر للجو والاقمشه برايحه الفانيليا من موشن، 400|54.00": 1798234226.566442
+  "معطر للجو والاقمشه برايحه الفانيليا من موشن، 400|54.00": 1798234226.566442,
+  "معطر جو سبرايز برايحه الرومبا من ماكسيل ماجيك|40.00": 1798234529.4290793
  },
  "leads": {
   "posts": {
@@ -16885,7 +16890,8 @@
    "Deals3alMashy/19801": 1798231529.029184,
    "Mego_Reviews/35017": 1798232730.0061002,
    "AmazonEgyptOffers/24503": 1798232730.0061002,
-   "Mego_Reviews/35018": 1798233026.0309172
+   "Mego_Reviews/35018": 1798233026.0309172,
+   "Deals3alMashy/19802": 1798234529.4290793
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18881,49 +18887,49 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 5405,
+    "lead_read.Mego_Reviews": 5425,
     "lead_new.Mego_Reviews": 47,
-    "lead_read.Deals3alMashy": 5633,
-    "lead_new.Deals3alMashy": 110,
-    "lead_read.EgyDiscounts": 5224,
+    "lead_read.Deals3alMashy": 5653,
+    "lead_new.Deals3alMashy": 111,
+    "lead_read.EgyDiscounts": 5240,
     "lead_new.EgyDiscounts": 53,
-    "lead_read.AmazonEgyptOffers": 5680,
+    "lead_read.AmazonEgyptOffers": 5700,
     "lead_new.AmazonEgyptOffers": 142,
-    "skip_on_channel": 68,
+    "skip_on_channel": 70,
     "direct_image_source": 147,
     "lead_published.AmazonEgyptOffers": 44,
     "direct_grouped": 26,
-    "fb_skipped_cap": 162,
+    "fb_skipped_cap": 163,
     "lead_published.Mego_Reviews": 26,
-    "direct_single": 142,
+    "direct_single": 143,
     "direct_deferred_run_cap": 99,
     "direct_edited_reprocess": 12,
-    "lead_published.Deals3alMashy": 72,
+    "lead_published.Deals3alMashy": 73,
     "lead_published.EgyDiscounts": 26,
-    "direct_split": 88,
+    "direct_split": 91,
     "direct_skip_duplicate_product": 13,
     "direct_skip_review": 33,
     "direct_skip_quiet": 11,
     "direct_skip_duplicate_caption": 3,
     "direct_skip_no_product": 4,
-    "direct_image_source_split": 19,
+    "direct_image_source_split": 20,
     "direct_skip_no_title": 2,
     "direct_image_ok": 2
    }
   },
   "last_run": {
-   "at": "2026-12-25T23:30:54+02:00",
+   "at": "2026-12-25T23:35:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
     "direct_split": 3,
-    "direct_image_source_split": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1,
+    "skip_on_channel": 2,
+    "direct_image_source_split": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -25219,6 +25225,10 @@
    "Mego_Reviews/35018": {
     "h": "e939b317c10b0244",
     "t": 1798233026.0309172
+   },
+   "Deals3alMashy/19802": {
+    "h": "eff28ed6782a462b",
+    "t": 1798234529.4290793
    }
   },
   "done": {
@@ -32357,15 +32367,19 @@
     }
    },
    "Deals3alMashy/19802": {
-    "t": 1798234226.566442,
+    "t": 1798234529.4290793,
     "deals": {
      "B08X65P9S4": {
-      "seg": "14e8794ac5637d78",
+      "seg": "13b93ddf8c9b2d4a",
       "price": 40.0
      },
      "B0DCZG9WPN": {
-      "seg": "7d68986f7669cbd0",
+      "seg": "621c46cc1c366902",
       "price": 54.0
+     },
+     "B08WJPYF9B": {
+      "seg": "fbba28700f14eb06",
+      "price": 40.0
      }
     }
    }
@@ -32395,17 +32409,6 @@
    }
   },
   "published": {
-   "3558": {
-    "fp": "توفرت من جديد|719.00",
-    "hash": "4c7c38ffc4aaeda1",
-    "t": 1798020629.904691,
-    "asin": "B0DTKJTYS1",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DTKJTYS1?th=1&tag=offershunte0f-21",
-    "price": 719.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3559": {
     "fp": "ماكينه صنع الزبادي من سيتي 8 اكواب الكريمي|399.00",
     "hash": "7d89692209277342",
@@ -37894,6 +37897,17 @@
     "price": 54.0,
     "list_price": 69.0,
     "disc": 21
+   },
+   "4058": {
+    "fp": "معطر جو سبرايز برايحه الرومبا من ماكسيل ماجيك|40.00",
+    "hash": "6402380f98e2cbac",
+    "t": 1798234529.4290793,
+    "asin": "B08WJPYF9B",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B08WJPYF9B?tag=offershunte0f-21",
+    "price": 40.0,
+    "list_price": 70.0,
+    "disc": 42
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -46460,6 +46474,23 @@
    "price": 54.0,
    "t": 1798234226.566442,
    "asin": "B0DCZG9WPN"
+  },
+  "B08WJPYF9B": {
+   "tokens": [
+    "معطر",
+    "جو",
+    "سبرايز",
+    "برايحه",
+    "الرومبا",
+    "من",
+    "ماكسيل",
+    "ماجيك",
+    "475",
+    "مل"
+   ],
+   "price": 40.0,
+   "t": 1798234529.4290793,
+   "asin": "B08WJPYF9B"
   }
  },
  "price_history": {
