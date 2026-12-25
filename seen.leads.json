@@ -3425,8 +3425,8 @@
    "t": 1796310007.8384569
   },
   "B0CGFCX8KM": {
-   "price": 234.0,
-   "t": 1797515733.6822753
+   "price": 36.0,
+   "t": 1798203336.0631433
   },
   "B08HZ9Y1T6": {
    "price": 124.0,
@@ -12935,6 +12935,10 @@
   "B0CGF9NHNS": {
    "price": 234.0,
    "t": 1798203035.2556157
+  },
+  "B0HBNLP293": {
+   "price": 956.0,
+   "t": 1798203348.6722627
   }
  },
  "fps": {
@@ -15702,12 +15706,12 @@
   "رقايق الومنيوم متعدده الاغراض من سانيتا بطول 10|86.50": 1798201834.882323,
   "سبراي الجسم كلوب دي نوي انتنس بعطر خشبي|120.00": 1798202128.5355797,
   "رول نايلون لاصق لتغليف المواد الغذاييه من كوين،|94.99": 1798202128.5355797,
-  "شاور جل ديفا 4 لتر|234.00": 1798203028.0214791
+  "شاور جل ديفا 4 لتر|234.00": 1798203028.0214791,
+  "ريلكسيشن|36.00": 1798203328.85658,
+  "ساعه oraimo osw 825n watch 6rn الذكيه، شاشه|956.00": 1798203328.85658
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34808": 1797944126.6529367,
-   "Deals3alMashy/19470": 1797944126.6529367,
    "Deals3alMashy/19471": 1797945326.5404532,
    "Deals3alMashy/19472": 1797945326.5404532,
    "Mego_Reviews/34809": 1797945629.2798736,
@@ -16442,7 +16446,8 @@
    "EgyDiscounts/14494": 1798202128.5355797,
    "AmazonEgyptOffers/24463": 1798202128.5355797,
    "EgyDiscounts/14495": 1798202730.3275836,
-   "EgyDiscounts/14496": 1798203028.0214791
+   "EgyDiscounts/14496": 1798203328.85658,
+   "AmazonEgyptOffers/24464": 1798203328.85658
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18438,51 +18443,55 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 3424,
+    "lead_read.Mego_Reviews": 3443,
     "lead_new.Mego_Reviews": 26,
-    "lead_read.Deals3alMashy": 3600,
+    "lead_read.Deals3alMashy": 3620,
     "lead_new.Deals3alMashy": 45,
-    "lead_read.EgyDiscounts": 3424,
-    "lead_new.EgyDiscounts": 14,
-    "lead_read.AmazonEgyptOffers": 3600,
-    "lead_new.AmazonEgyptOffers": 50,
-    "skip_on_channel": 36,
-    "direct_image_source": 58,
-    "lead_published.AmazonEgyptOffers": 15,
+    "lead_read.EgyDiscounts": 3444,
+    "lead_new.EgyDiscounts": 15,
+    "lead_read.AmazonEgyptOffers": 3620,
+    "lead_new.AmazonEgyptOffers": 51,
+    "skip_on_channel": 37,
+    "direct_image_source": 59,
+    "lead_published.AmazonEgyptOffers": 16,
     "direct_grouped": 12,
-    "fb_skipped_cap": 58,
+    "fb_skipped_cap": 60,
     "lead_published.Mego_Reviews": 12,
-    "direct_single": 49,
+    "direct_single": 51,
     "direct_deferred_run_cap": 29,
-    "direct_edited_reprocess": 7,
+    "direct_edited_reprocess": 8,
     "lead_published.Deals3alMashy": 25,
-    "lead_published.EgyDiscounts": 9,
-    "direct_split": 31,
+    "lead_published.EgyDiscounts": 10,
+    "direct_split": 34,
     "direct_skip_duplicate_product": 6,
-    "direct_skip_review": 7,
+    "direct_skip_review": 8,
     "direct_skip_quiet": 11,
     "direct_skip_duplicate_caption": 1,
     "direct_skip_no_product": 1,
-    "direct_image_source_split": 3
+    "direct_image_source_split": 4
    }
   },
   "last_run": {
-   "at": "2026-12-25T14:50:45+02:00",
+   "at": "2026-12-25T14:55:55+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
+    "direct_edited_reprocess": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 1,
-    "direct_split": 2,
+    "direct_split": 3,
+    "skip_on_channel": 1,
     "direct_image_source_split": 1,
     "lead_published.EgyDiscounts": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "direct_skip_review": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -24204,8 +24213,12 @@
     "t": 1798202730.3275836
    },
    "EgyDiscounts/14496": {
-    "h": "1d6a2a5241087c9e",
-    "t": 1798203028.0214791
+    "h": "bbb602ccd9d0beb5",
+    "t": 1798203328.85658
+   },
+   "AmazonEgyptOffers/24464": {
+    "h": "4fd572f74e821e5a",
+    "t": 1798203328.85658
    }
   },
   "done": {
@@ -29988,15 +30001,28 @@
     }
    },
    "EgyDiscounts/14496": {
-    "t": 1798203028.0214791,
+    "t": 1798203328.85658,
     "deals": {
      "B0CGF9NHNS": {
-      "seg": "810f406063e07cf5",
+      "seg": "066caaddec668f65",
       "price": 234.0
      },
      "B0CGFCX8KM": {
-      "seg": "1e92329c64e72f08",
+      "seg": "eb4c9ffbc597e06a",
+      "price": 36.0
+     },
+     "B08WJN65HC": {
+      "seg": "e7206e1efec5c265",
       "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24464": {
+    "t": 1798203328.85658,
+    "deals": {
+     "B0HBNLP293": {
+      "seg": "6dd42d566e31ce4a",
+      "price": 956.0
      }
     }
    }
@@ -34756,6 +34782,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0CGF9NHNS?th=1&tag=offershunte0f-21",
     "price": 234.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3951": {
+    "fp": "ريلكسيشن|36.00",
+    "hash": "d2d9f88286697d93",
+    "t": 1798203328.85658,
+    "asin": "B0CGFCX8KM",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0CGFCX8KM?th=1&tag=offershunte0f-21",
+    "price": 36.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3952": {
+    "fp": "ساعه oraimo osw 825n watch 6rn الذكيه، شاشه|956.00",
+    "hash": "0d272e65a08561a0",
+    "t": 1798203328.85658,
+    "asin": "B0HBNLP293",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HBNLP293?tag=offershunte0f-21",
+    "price": 956.0,
     "list_price": null,
     "disc": 0
    }
@@ -41778,6 +41826,34 @@
    "price": 234.0,
    "t": 1798203028.0214791,
    "asin": "B0CGF9NHNS"
+  },
+  "B0CGFCX8KM": {
+   "tokens": [
+    "ريلكسيشن"
+   ],
+   "price": 36.0,
+   "t": 1798203328.85658,
+   "asin": "B0CGFCX8KM"
+  },
+  "B0HBNLP293": {
+   "tokens": [
+    "ساعه",
+    "oraimo",
+    "osw",
+    "825n",
+    "watch",
+    "6rn",
+    "الذكيه",
+    "شاشه",
+    "tft",
+    "مقاس",
+    "39",
+    "بوصه",
+    "اتصال"
+   ],
+   "price": 956.0,
+   "t": 1798203328.85658,
+   "asin": "B0HBNLP293"
   }
  },
  "price_history": {
