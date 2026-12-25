@@ -12995,6 +12995,10 @@
   "B0H7XSRR3Z": {
    "price": 365.0,
    "t": 1798210235.3829432
+  },
+  "B0H7SRH9XD": {
+   "price": 845.0,
+   "t": 1798210539.310192
   }
  },
  "fps": {
@@ -15775,7 +15779,8 @@
   "ماكينه تحضير القهوه التركيه بقدره 600 وات وسعه|765.00": 1798208428.2854095,
   "بنص السعر ميكروفون لافالير لاسلكي من كوميكا، نظام|1999.00": 1798208428.2854095,
   "معطر جو رابيدو صن رايز 275 مل|38.50": 1798208734.2205083,
-  "الاهرام طقم فرن الومنيوم كلاسيك 4 قطع 3|365.00": 1798210228.9756222
+  "الاهرام طقم فرن الومنيوم كلاسيك 4 قطع 3|365.00": 1798210228.9756222,
+  "ده متوفر بنصف|845.00": 1798210531.605791
  },
  "leads": {
   "posts": {
@@ -16518,7 +16523,8 @@
    "EgyDiscounts/14512": 1798209928.022812,
    "AmazonEgyptOffers/24474": 1798209928.022812,
    "Deals3alMashy/19756": 1798210228.9756222,
-   "EgyDiscounts/14514": 1798210228.9756222
+   "EgyDiscounts/14514": 1798210228.9756222,
+   "EgyDiscounts/14515": 1798210531.605791
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18514,25 +18520,25 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 3880,
+    "lead_read.Mego_Reviews": 3899,
     "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 4080,
+    "lead_read.Deals3alMashy": 4100,
     "lead_new.Deals3alMashy": 59,
-    "lead_read.EgyDiscounts": 3888,
-    "lead_new.EgyDiscounts": 29,
-    "lead_read.AmazonEgyptOffers": 4080,
+    "lead_read.EgyDiscounts": 3905,
+    "lead_new.EgyDiscounts": 30,
+    "lead_read.AmazonEgyptOffers": 4100,
     "lead_new.AmazonEgyptOffers": 65,
     "skip_on_channel": 44,
-    "direct_image_source": 75,
+    "direct_image_source": 76,
     "lead_published.AmazonEgyptOffers": 21,
     "direct_grouped": 17,
-    "fb_skipped_cap": 76,
+    "fb_skipped_cap": 77,
     "lead_published.Mego_Reviews": 14,
-    "direct_single": 63,
+    "direct_single": 64,
     "direct_deferred_run_cap": 33,
     "direct_edited_reprocess": 9,
     "lead_published.Deals3alMashy": 33,
-    "lead_published.EgyDiscounts": 12,
+    "lead_published.EgyDiscounts": 13,
     "direct_split": 42,
     "direct_skip_duplicate_product": 10,
     "direct_skip_review": 22,
@@ -18544,19 +18550,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T16:50:44+02:00",
+   "at": "2026-12-25T16:55:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 1,
-    "direct_skip_review": 1,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -24446,6 +24451,10 @@
    "EgyDiscounts/14514": {
     "h": "3c8f179390a6fd9f",
     "t": 1798210228.9756222
+   },
+   "EgyDiscounts/14515": {
+    "h": "f0f214359653187c",
+    "t": 1798210531.605791
    }
   },
   "done": {
@@ -30623,6 +30632,15 @@
       "price": null
      }
     }
+   },
+   "EgyDiscounts/14515": {
+    "t": 1798210531.605791,
+    "deals": {
+     "B0H7SRH9XD": {
+      "seg": "69224f0db183b0f1",
+      "price": 845.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35591,6 +35609,17 @@
     "price": 365.0,
     "list_price": 1465.0,
     "disc": 75
+   },
+   "3970": {
+    "fp": "ده متوفر بنصف|845.00",
+    "hash": "faca171dc6c2d1f9",
+    "t": 1798210531.605791,
+    "asin": "B0H7SRH9XD",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H7SRH9XD?tag=offershunte0f-21",
+    "price": 845.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -42875,6 +42904,16 @@
    "price": 365.0,
    "t": 1798210228.9756222,
    "asin": "B0H7XSRR3Z"
+  },
+  "B0H7SRH9XD": {
+   "tokens": [
+    "ده",
+    "متوفر",
+    "بنصف"
+   ],
+   "price": 845.0,
+   "t": 1798210531.605791,
+   "asin": "B0H7SRH9XD"
   }
  },
  "price_history": {
