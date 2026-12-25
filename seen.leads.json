@@ -13243,6 +13243,10 @@
   "B07PVK6KF2": {
    "price": 4199.0,
    "t": 1798231237.2800248
+  },
+  "B0G1YS2Q8B": {
+   "price": 699.0,
+   "t": 1798232739.5428848
   }
  },
  "fps": {
@@ -16098,12 +16102,11 @@
   "بكره اسلاك نحاسيه كهرباييه مجدوله من السويدي، 2|2331.00": 1798229727.9495718,
   "تيشرت كلاسيك للرجال برسومات من ليفايس|382.49": 1798230029.7349856,
   "مكنسه كهرباييه بحاويه من بلاك اند ديكر 1600|4199.00": 1798231229.9225976,
-  "سايل تنظيف لجميع الاغراض من فيبا، 4 كجم،|165.00": 1798231529.029184
+  "سايل تنظيف لجميع الاغراض من فيبا، 4 كجم،|165.00": 1798231529.029184,
+  "مجموعه لوحه مفاتيح وماوس لاسلكيين تشمل لوحه مفاتيح|699.00": 1798232730.0061002
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14406": 1797973535.6008308,
-   "EgyDiscounts/14407": 1797973535.6008308,
    "AmazonEgyptOffers/24288": 1797973844.9039013,
    "AmazonEgyptOffers/24289": 1797973844.9039013,
    "AmazonEgyptOffers/24290": 1797973844.9039013,
@@ -16871,7 +16874,9 @@
    "Mego_Reviews/35016": 1798230640.3015523,
    "Deals3alMashy/19799": 1798231229.9225976,
    "Deals3alMashy/19800": 1798231229.9225976,
-   "Deals3alMashy/19801": 1798231529.029184
+   "Deals3alMashy/19801": 1798231529.029184,
+   "Mego_Reviews/35017": 1798232730.0061002,
+   "AmazonEgyptOffers/24503": 1798232730.0061002
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18867,21 +18872,21 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 5286,
-    "lead_new.Mego_Reviews": 45,
-    "lead_read.Deals3alMashy": 5513,
+    "lead_read.Mego_Reviews": 5305,
+    "lead_new.Mego_Reviews": 46,
+    "lead_read.Deals3alMashy": 5533,
     "lead_new.Deals3alMashy": 109,
-    "lead_read.EgyDiscounts": 5128,
+    "lead_read.EgyDiscounts": 5144,
     "lead_new.EgyDiscounts": 53,
-    "lead_read.AmazonEgyptOffers": 5560,
-    "lead_new.AmazonEgyptOffers": 141,
-    "skip_on_channel": 67,
-    "direct_image_source": 145,
-    "lead_published.AmazonEgyptOffers": 43,
+    "lead_read.AmazonEgyptOffers": 5580,
+    "lead_new.AmazonEgyptOffers": 142,
+    "skip_on_channel": 68,
+    "direct_image_source": 146,
+    "lead_published.AmazonEgyptOffers": 44,
     "direct_grouped": 26,
-    "fb_skipped_cap": 158,
+    "fb_skipped_cap": 159,
     "lead_published.Mego_Reviews": 25,
-    "direct_single": 138,
+    "direct_single": 139,
     "direct_deferred_run_cap": 98,
     "direct_edited_reprocess": 12,
     "lead_published.Deals3alMashy": 70,
@@ -18898,16 +18903,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T23:00:32+02:00",
+   "at": "2026-12-25T23:05:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "skip_on_channel": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -25187,6 +25197,14 @@
    "Deals3alMashy/19801": {
     "h": "20d60882f065e534",
     "t": 1798231529.029184
+   },
+   "Mego_Reviews/35017": {
+    "h": "1034fa699711ced8",
+    "t": 1798232730.0061002
+   },
+   "AmazonEgyptOffers/24503": {
+    "h": "293d3d317b481311",
+    "t": 1798232730.0061002
    }
   },
   "done": {
@@ -32296,6 +32314,24 @@
       "price": 165.0
      }
     }
+   },
+   "Mego_Reviews/35017": {
+    "t": 1798232730.0061002,
+    "deals": {
+     "B08WJJJ8H4": {
+      "seg": "12a468a3cf2c1511",
+      "price": 148.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24503": {
+    "t": 1798232730.0061002,
+    "deals": {
+     "B0G1YS2Q8B": {
+      "seg": "aa66b9e43ef0ab7e",
+      "price": 699.0
+     }
+    }
    }
   },
   "repairs": {
@@ -32323,17 +32359,6 @@
    }
   },
   "published": {
-   "3554": {
-    "fp": "دراجه جبليه اكس رايدر بفرامل قرصيه مقاس 20|3228.00",
-    "hash": "8f44857fb7787fdd",
-    "t": 1798018849.4381304,
-    "asin": "B0H1HQVJ3Q",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H1HQVJ3Q?th=1&tag=offershunte0f-21",
-    "price": 3228.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3555": {
     "fp": "سانتيه جو اون بروتين بار شوكولاته وفانيليا 50|33.00",
     "hash": "282e888db8bf851e",
@@ -37820,6 +37845,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08WJJJ8H4?th=1&tag=offershunte0f-21",
     "price": 165.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4054": {
+    "fp": "مجموعه لوحه مفاتيح وماوس لاسلكيين تشمل لوحه مفاتيح|699.00",
+    "hash": "342c22ebcbcf6ff3",
+    "t": 1798232730.0061002,
+    "asin": "B0G1YS2Q8B",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0G1YS2Q8B?tag=offershunte0f-21",
+    "price": 699.0,
     "list_price": null,
     "disc": 0
    }
@@ -46328,6 +46364,24 @@
    "price": 165.0,
    "t": 1798231529.029184,
    "asin": "B08WJJJ8H4"
+  },
+  "B0G1YS2Q8B": {
+   "tokens": [
+    "مجموعه",
+    "لوحه",
+    "مفاتيح",
+    "وماوس",
+    "لاسلكيين",
+    "تشمل",
+    "لوحه",
+    "مفاتيح",
+    "هاديه",
+    "بمفاتيح",
+    "مقصيه"
+   ],
+   "price": 699.0,
+   "t": 1798232730.0061002,
+   "asin": "B0G1YS2Q8B"
   }
  },
  "price_history": {
