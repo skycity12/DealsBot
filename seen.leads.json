@@ -13315,6 +13315,10 @@
   "grp:f75664dc75a18008": {
    "price": 1.0,
    "t": 1798239635.7772105
+  },
+  "grp:b9e8008d7deeb9de": {
+   "price": 1.0,
+   "t": 1798239944.594817
   }
  },
  "fps": {
@@ -16980,7 +16984,10 @@
    "AmazonEgyptOffers/24509": 1798236631.0466073,
    "EgyDiscounts/14534": 1798239029.2257347,
    "AmazonEgyptOffers/24510": 1798239341.7238936,
-   "AmazonEgyptOffers/24511": 1798239627.3263726
+   "AmazonEgyptOffers/24511": 1798239627.3263726,
+   "EgyDiscounts/14535": 1798239930.65433,
+   "AmazonEgyptOffers/24512": 1798239930.65433,
+   "AmazonEgyptOffers/24513": 1798239930.65433
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18984,38 +18991,42 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 260,
+    "lead_read.Mego_Reviews": 280,
     "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 8,
+    "direct_image_source": 9,
     "lead_published.Mego_Reviews": 1,
     "direct_single": 7,
-    "fb_skipped_cap": 8,
-    "lead_read.Deals3alMashy": 260,
+    "fb_skipped_cap": 9,
+    "lead_read.Deals3alMashy": 280,
     "lead_new.Deals3alMashy": 4,
     "lead_published.Deals3alMashy": 3,
-    "lead_read.EgyDiscounts": 211,
-    "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 260,
-    "lead_new.AmazonEgyptOffers": 8,
+    "lead_read.EgyDiscounts": 228,
+    "lead_new.EgyDiscounts": 2,
+    "lead_read.AmazonEgyptOffers": 280,
+    "lead_new.AmazonEgyptOffers": 10,
     "direct_deferred_run_cap": 3,
-    "lead_published.AmazonEgyptOffers": 3,
-    "direct_skip_duplicate_product": 1,
-    "skip_on_channel": 2,
+    "lead_published.AmazonEgyptOffers": 4,
+    "direct_skip_duplicate_product": 5,
+    "skip_on_channel": 3,
     "lead_published.EgyDiscounts": 1,
-    "direct_grouped": 1
+    "direct_grouped": 2,
+    "direct_split": 4
    }
   },
   "last_run": {
-   "at": "2026-12-26T01:00:45+02:00",
+   "at": "2026-12-26T01:05:54+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 4,
+    "direct_skip_duplicate_product": 4,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
+    "lead_new.AmazonEgyptOffers": 2,
+    "skip_on_channel": 1,
     "direct_image_source": 1,
     "lead_published.AmazonEgyptOffers": 1,
     "direct_grouped": 1,
@@ -25391,6 +25402,18 @@
    "AmazonEgyptOffers/24511": {
     "h": "d58341fb9e2fcb74",
     "t": 1798239627.3263726
+   },
+   "EgyDiscounts/14535": {
+    "h": "bbcdde891a6d407d",
+    "t": 1798239930.65433
+   },
+   "AmazonEgyptOffers/24512": {
+    "h": "4def40f0052a748b",
+    "t": 1798239930.65433
+   },
+   "AmazonEgyptOffers/24513": {
+    "h": "466a5cf2507894c1",
+    "t": 1798239930.65433
    }
   },
   "done": {
@@ -32715,6 +32738,45 @@
       "price": null
      }
     }
+   },
+   "EgyDiscounts/14535": {
+    "t": 1798239930.65433,
+    "deals": {
+     "B0FX59G1WL": {
+      "seg": "f9387b6354017f6c",
+      "price": null
+     },
+     "B0FX59ST21": {
+      "seg": "eba2215d4a0393fb",
+      "price": null
+     },
+     "B0FX595KQ8": {
+      "seg": "b719e13f64dbdf54",
+      "price": null
+     },
+     "B0FX5DN7V7": {
+      "seg": "cb6921966a3e9e05",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24512": {
+    "t": 1798239930.65433,
+    "deals": {
+     "B0DL4DRVD9": {
+      "seg": "765d06c23797a54d",
+      "price": 120.2
+     }
+    }
+   },
+   "AmazonEgyptOffers/24513": {
+    "t": 1798239930.65433,
+    "deals": {
+     "grp:b9e8008d7deeb9de": {
+      "seg": "1596208d87fcf78c",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -32742,17 +32804,6 @@
    }
   },
   "published": {
-   "3575": {
-    "fp": "موزع مبرد مياه pd002، 3 عروات 109 سم|4568.00",
-    "hash": "4ecfb777636681a3",
-    "t": 1798024243.169201,
-    "asin": "B0FRN787QX",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FRN787QX?tag=offershunte0f-21",
-    "price": 4568.0,
-    "list_price": 6200.0,
-    "disc": 26
-   },
    "3576": {
     "fp": "لما تشتري قطعتين بالخصم|1115.00",
     "hash": "46b78af803bf62f7",
@@ -38238,6 +38289,17 @@
     "asin": "grp:f75664dc75a18008",
     "img": "source",
     "link": "https://www.amazon.eg/s?k=luna+body+splash&rh=p_6%3AA1ZVRGNO5AYLOV%2Cp_36%3A6600-7800&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4075": {
+    "fp": null,
+    "hash": "45da23628b425b1e",
+    "t": 1798239930.65433,
+    "asin": "grp:b9e8008d7deeb9de",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=dice&rh=p_6%3AA1ZVRGNO5AYLOV&s=relevanceblender&tag=offershunte0f-21",
     "price": null,
     "list_price": null,
     "disc": 0
