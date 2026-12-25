@@ -13035,6 +13035,10 @@
   "B0DL7CKB9B": {
    "price": 1722.0,
    "t": 1798214140.2571127
+  },
+  "B0FWK7216C": {
+   "price": 122.0,
+   "t": 1798214440.5856757
   }
  },
  "fps": {
@@ -15826,7 +15830,8 @@
   "بلوفر محبوك للرجال من كوتون|304.00": 1798213529.5446556,
   "جل غسيل الملابس الملونه من فيلفيتا، 1 5|100.00": 1798213826.952032,
   "مقاس xxl|303.00": 1798213826.952032,
-  "حذاء بارك st 2 0 للنساء من اديداس|1722.00": 1798214135.1513479
+  "حذاء بارك st 2 0 للنساء من اديداس|1722.00": 1798214135.1513479,
+  "شهد ناجتس علي شكل ديناصور مجمد، 400 جرام|122.00": 1798214431.3498075
  },
  "leads": {
   "posts": {
@@ -16572,7 +16577,8 @@
    "EgyDiscounts/14518": 1798213529.5446556,
    "Deals3alMashy/19763": 1798213826.952032,
    "Deals3alMashy/19764": 1798213826.952032,
-   "Deals3alMashy/19765": 1798214135.1513479
+   "Deals3alMashy/19765": 1798214135.1513479,
+   "AmazonEgyptOffers/24476": 1798214431.3498075
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18568,21 +18574,21 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4127,
+    "lead_read.Mego_Reviews": 4146,
     "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 4340,
+    "lead_read.Deals3alMashy": 4360,
     "lead_new.Deals3alMashy": 70,
-    "lead_read.EgyDiscounts": 4106,
+    "lead_read.EgyDiscounts": 4122,
     "lead_new.EgyDiscounts": 34,
-    "lead_read.AmazonEgyptOffers": 4340,
-    "lead_new.AmazonEgyptOffers": 66,
+    "lead_read.AmazonEgyptOffers": 4360,
+    "lead_new.AmazonEgyptOffers": 67,
     "skip_on_channel": 45,
-    "direct_image_source": 87,
-    "lead_published.AmazonEgyptOffers": 22,
+    "direct_image_source": 88,
+    "lead_published.AmazonEgyptOffers": 23,
     "direct_grouped": 18,
-    "fb_skipped_cap": 87,
+    "fb_skipped_cap": 88,
     "lead_published.Mego_Reviews": 14,
-    "direct_single": 74,
+    "direct_single": 75,
     "direct_deferred_run_cap": 36,
     "direct_edited_reprocess": 9,
     "lead_published.Deals3alMashy": 41,
@@ -18598,20 +18604,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T17:55:49+02:00",
+   "at": "2026-12-25T18:00:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -24555,6 +24561,10 @@
    "Deals3alMashy/19765": {
     "h": "23ab2be826140a07",
     "t": 1798214135.1513479
+   },
+   "AmazonEgyptOffers/24476": {
+    "h": "f2e02fd13b9df034",
+    "t": 1798214431.3498075
    }
   },
   "done": {
@@ -30858,6 +30868,15 @@
       "price": 1722.0
      }
     }
+   },
+   "AmazonEgyptOffers/24476": {
+    "t": 1798214431.3498075,
+    "deals": {
+     "B0FWK7216C": {
+      "seg": "9bd65e25f7345a81",
+      "price": 122.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35958,6 +35977,17 @@
     "price": 1722.0,
     "list_price": 4049.0,
     "disc": 57
+   },
+   "3982": {
+    "fp": "شهد ناجتس علي شكل ديناصور مجمد، 400 جرام|122.00",
+    "hash": "cb59b334783ab041",
+    "t": 1798214431.3498075,
+    "asin": "B0FWK7216C",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FWK7216C?tag=offershunte0f-21",
+    "price": 122.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -43389,6 +43419,21 @@
    "price": 1722.0,
    "t": 1798214135.1513479,
    "asin": "B0DL7CKB9B"
+  },
+  "B0FWK7216C": {
+   "tokens": [
+    "شهد",
+    "ناجتس",
+    "علي",
+    "شكل",
+    "ديناصور",
+    "مجمد",
+    "400",
+    "جرام"
+   ],
+   "price": 122.0,
+   "t": 1798214431.3498075,
+   "asin": "B0FWK7216C"
   }
  },
  "price_history": {
