@@ -10334,7 +10334,7 @@
   },
   "B0H2J1XPYG": {
    "price": 1439.0,
-   "t": 1797676840.307581
+   "t": 1798219236.3070965
   },
   "B0GJWHQRWR": {
    "price": 239.0,
@@ -15909,7 +15909,8 @@
   "غطاء سياره ووتربروف اوبل جراند لاند|674.86": 1798217128.390885,
   "بلوفر برقبه v من اندورا للرجال|240.00": 1798217128.390885,
   "قطعه لصاحب النصيب امازون عماله تنقط العروض واحده|148.00": 1798217430.8685038,
-  "كريم بالجلسرين من ايفا سكين كير، 170 جم|67.50": 1798217740.1626377
+  "كريم بالجلسرين من ايفا سكين كير، 170 جم|67.50": 1798217740.1626377,
+  "مروحه حايط ميديا تك 18 بوصه 75w، 6|1439.00": 1798219229.2495952
  },
  "leads": {
   "posts": {
@@ -16655,7 +16656,9 @@
    "EgyDiscounts/14523": 1798217430.8685038,
    "AmazonEgyptOffers/24481": 1798217430.8685038,
    "AmazonEgyptOffers/24482": 1798217740.1626377,
-   "AmazonEgyptOffers/24483": 1798217740.1626377
+   "AmazonEgyptOffers/24483": 1798217740.1626377,
+   "Mego_Reviews/35006": 1798219229.2495952,
+   "AmazonEgyptOffers/24484": 1798219229.2495952
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18651,21 +18654,21 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4431,
-    "lead_new.Mego_Reviews": 32,
-    "lead_read.Deals3alMashy": 4660,
+    "lead_read.Mego_Reviews": 4450,
+    "lead_new.Mego_Reviews": 33,
+    "lead_read.Deals3alMashy": 4680,
     "lead_new.Deals3alMashy": 77,
-    "lead_read.EgyDiscounts": 4374,
+    "lead_read.EgyDiscounts": 4391,
     "lead_new.EgyDiscounts": 43,
-    "lead_read.AmazonEgyptOffers": 4660,
-    "lead_new.AmazonEgyptOffers": 96,
-    "skip_on_channel": 48,
-    "direct_image_source": 102,
+    "lead_read.AmazonEgyptOffers": 4680,
+    "lead_new.AmazonEgyptOffers": 97,
+    "skip_on_channel": 49,
+    "direct_image_source": 103,
     "lead_published.AmazonEgyptOffers": 29,
     "direct_grouped": 20,
     "fb_skipped_cap": 108,
-    "lead_published.Mego_Reviews": 16,
-    "direct_single": 93,
+    "lead_published.Mego_Reviews": 17,
+    "direct_single": 94,
     "direct_deferred_run_cap": 66,
     "direct_edited_reprocess": 9,
     "lead_published.Deals3alMashy": 48,
@@ -18682,16 +18685,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T19:15:33+02:00",
+   "at": "2026-12-25T19:21:21+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "skip_on_channel": 1
    }
   },
   "block_log": [
@@ -24711,6 +24718,14 @@
    "AmazonEgyptOffers/24483": {
     "h": "162b7c2ac012f993",
     "t": 1798217740.1626377
+   },
+   "Mego_Reviews/35006": {
+    "h": "b229027aa5ce179e",
+    "t": 1798219229.2495952
+   },
+   "AmazonEgyptOffers/24484": {
+    "h": "11394f6353223bbd",
+    "t": 1798219229.2495952
    }
   },
   "done": {
@@ -31201,6 +31216,24 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35006": {
+    "t": 1798219229.2495952,
+    "deals": {
+     "B0H2J1XPYG": {
+      "seg": "a539b40a6801faac",
+      "price": 1439.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24484": {
+    "t": 1798219229.2495952,
+    "deals": {
+     "B0HKZJ1RYQ": {
+      "seg": "6c62fda70f47e6ba",
+      "price": 11999.0
+     }
+    }
    }
   },
   "repairs": {
@@ -36530,6 +36563,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/s?k=force+bag&i=fashion&rh=n%3A18018165031%2Cp_123%3A6465687%2Cp_n_deal_type%3A26901035031&s=price-asc-rank&dc=&tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4003": {
+    "fp": "مروحه حايط ميديا تك 18 بوصه 75w، 6|1439.00",
+    "hash": "d2f804bc7a9053c5",
+    "t": 1798219229.2495952,
+    "asin": "B0H2J1XPYG",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H2J1XPYG?tag=offershunte0f-21",
+    "price": 1439.0,
     "list_price": null,
     "disc": 0
    }
@@ -44254,6 +44298,29 @@
    "price": 148.0,
    "t": 1798217430.8685038,
    "asin": "B0GTHZRVCG"
+  },
+  "B0H2J1XPYG": {
+   "tokens": [
+    "مروحه",
+    "حايط",
+    "ميديا",
+    "تك",
+    "18",
+    "بوصه",
+    "75w",
+    "ريش",
+    "موتور",
+    "نحاسي",
+    "لون",
+    "اسود",
+    "موديل",
+    "mediatech",
+    "mt",
+    "wf55m"
+   ],
+   "price": 1439.0,
+   "t": 1798219229.2495952,
+   "asin": "B0H2J1XPYG"
   }
  },
  "price_history": {
