@@ -15584,9 +15584,6 @@
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34777": 1797915640.5609457,
-   "Mego_Reviews/34778": 1797915640.5609457,
-   "Mego_Reviews/34779": 1797915640.5609457,
    "Mego_Reviews/34780": 1797917424.6595836,
    "Mego_Reviews/34781": 1797924038.212686,
    "Mego_Reviews/34782": 1797924331.7338283,
@@ -16332,7 +16329,8 @@
    "Mego_Reviews/34986": 1798170645.2268906,
    "Mego_Reviews/34987": 1798170645.2268906,
    "Deals3alMashy/19720": 1798171531.028051,
-   "Deals3alMashy/19721": 1798173326.6157534
+   "Deals3alMashy/19721": 1798173326.6157534,
+   "Deals3alMashy/19722": 1798175129.9844887
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18328,15 +18326,15 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 1634,
+    "lead_read.Mego_Reviews": 1653,
     "lead_new.Mego_Reviews": 12,
-    "lead_read.Deals3alMashy": 1720,
-    "lead_new.Deals3alMashy": 20,
-    "lead_read.EgyDiscounts": 1634,
+    "lead_read.Deals3alMashy": 1740,
+    "lead_new.Deals3alMashy": 21,
+    "lead_read.EgyDiscounts": 1653,
     "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 1720,
+    "lead_read.AmazonEgyptOffers": 1740,
     "lead_new.AmazonEgyptOffers": 33,
-    "skip_on_channel": 13,
+    "skip_on_channel": 14,
     "direct_image_source": 26,
     "lead_published.AmazonEgyptOffers": 9,
     "direct_grouped": 7,
@@ -18354,12 +18352,13 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T07:00:31+02:00",
+   "at": "2026-12-25T07:05:33+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -23883,6 +23882,10 @@
    "Deals3alMashy/19721": {
     "h": "220047fc45c433cd",
     "t": 1798173326.6157534
+   },
+   "Deals3alMashy/19722": {
+    "h": "58d9e7fb6c5c3a44",
+    "t": 1798175129.9844887
    }
   },
   "done": {
@@ -29192,6 +29195,15 @@
      "B0FW4TLB23": {
       "seg": "6ddfa4096da1d62e",
       "price": 219.0
+     }
+    }
+   },
+   "Deals3alMashy/19722": {
+    "t": 1798175129.9844887,
+    "deals": {
+     "grp:0cf7bbe367f48bb5": {
+      "seg": "01d89e8341340f27",
+      "price": null
      }
     }
    }
