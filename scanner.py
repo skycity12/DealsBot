@@ -44,7 +44,6 @@ except ImportError:
     leads = None
 import direct
 import promos
-import shortlink
 import splitter
 import weekly
 
@@ -1344,15 +1343,7 @@ def product_link(asin, s, url=None):
     if "+" in asin:      # bundle: the amazon.eg page that lists exactly these ASINs
         key = "|".join(sorted(asin.split("+")))
         link = f"{DOMAIN}/s?k={key}"
-        full = f"{link}&{urlencode(kept)}" if kept else link
-        return shortlink.grouped_short_link(full, s) or full
-    # Owner's own shortener (settings.shortener_base): publish
-    # <worker>/<ASIN> with no visible tag; the Worker redirects to the
-    # tagged amazon.eg link. Empty base = full link below, unchanged.
-    short = shortlink.product_short_link(
-        asin, s, [(k, v) for k, v in kept if k != "tag"])
-    if short:
-        return short
+        return f"{link}&{urlencode(kept)}" if kept else link
     link = f"{DOMAIN}/dp/{asin}"
     return f"{link}?{urlencode(kept)}" if kept else link
 
