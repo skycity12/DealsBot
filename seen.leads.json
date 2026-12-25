@@ -13219,6 +13219,14 @@
   "B08ZYCXGWN": {
    "price": 57.0,
    "t": 1798228850.7878673
+  },
+  "B0CZP1ZG4H": {
+   "price": 382.0,
+   "t": 1798229442.9235885
+  },
+  "B0CMR1MTZS": {
+   "price": 252.0,
+   "t": 1798229457.1604948
   }
  },
  "fps": {
@@ -16067,13 +16075,12 @@
   "بلوزه للنساء من ليفايس|213.00": 1798228526.6133301,
   "قطع تونه من صن شاين سهله الفتح 185|66.00": 1798228526.6133301,
   "بوتاجاز هوفر بلت ان 90 60 5 شعله|15199.00": 1798228830.792368,
-  "شامبو الو ايفا لتقويه الشعر بالصبار وزيت الارجان|57.00": 1798228830.792368
+  "شامبو الو ايفا لتقويه الشعر بالصبار وزيت الارجان|57.00": 1798228830.792368,
+  "تيشرت اديداس للنساء|382.00": 1798229435.2636795,
+  "سيروم جوز الهند والصبار من افريل|252.00": 1798229435.2636795
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19518": 1797970232.8309567,
-   "Deals3alMashy/19519": 1797970232.8309567,
-   "Deals3alMashy/19520": 1797970232.8309567,
    "Deals3alMashy/19522": 1797970828.6315734,
    "EgyDiscounts/14404": 1797971130.6594675,
    "Deals3alMashy/19524": 1797971440.3859315,
@@ -16839,7 +16846,9 @@
    "Mego_Reviews/35012": 1798228526.6133301,
    "Mego_Reviews/35013": 1798229128.114309,
    "EgyDiscounts/14532": 1798228830.792368,
-   "AmazonEgyptOffers/24497": 1798228830.792368
+   "AmazonEgyptOffers/24497": 1798228830.792368,
+   "Mego_Reviews/35014": 1798229435.2636795,
+   "Deals3alMashy/19798": 1798229435.2636795
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18835,24 +18844,24 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 5077,
-    "lead_new.Mego_Reviews": 41,
-    "lead_read.Deals3alMashy": 5293,
-    "lead_new.Deals3alMashy": 105,
-    "lead_read.EgyDiscounts": 4952,
+    "lead_read.Mego_Reviews": 5096,
+    "lead_new.Mego_Reviews": 42,
+    "lead_read.Deals3alMashy": 5313,
+    "lead_new.Deals3alMashy": 106,
+    "lead_read.EgyDiscounts": 4968,
     "lead_new.EgyDiscounts": 53,
-    "lead_read.AmazonEgyptOffers": 5340,
+    "lead_read.AmazonEgyptOffers": 5360,
     "lead_new.AmazonEgyptOffers": 135,
     "skip_on_channel": 65,
-    "direct_image_source": 138,
+    "direct_image_source": 140,
     "lead_published.AmazonEgyptOffers": 40,
     "direct_grouped": 26,
-    "fb_skipped_cap": 151,
-    "lead_published.Mego_Reviews": 24,
-    "direct_single": 131,
+    "fb_skipped_cap": 153,
+    "lead_published.Mego_Reviews": 25,
+    "direct_single": 133,
     "direct_deferred_run_cap": 96,
     "direct_edited_reprocess": 11,
-    "lead_published.Deals3alMashy": 67,
+    "lead_published.Deals3alMashy": 68,
     "lead_published.EgyDiscounts": 26,
     "direct_split": 85,
     "direct_skip_duplicate_product": 12,
@@ -18866,14 +18875,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T22:05:33+02:00",
+   "at": "2026-12-25T22:11:06+02:00",
    "stats": {
-    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
-    "lead_read.Deals3alMashy": 19,
-    "lead_new.Deals3alMashy": 0,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 1,
+    "lead_published.Deals3alMashy": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -25113,6 +25125,14 @@
    "AmazonEgyptOffers/24497": {
     "h": "9660ec8fcbb67e14",
     "t": 1798228830.792368
+   },
+   "Mego_Reviews/35014": {
+    "h": "cd0bb5459ab641c6",
+    "t": 1798229435.2636795
+   },
+   "Deals3alMashy/19798": {
+    "h": "b60bb5b477e671b8",
+    "t": 1798229435.2636795
    }
   },
   "done": {
@@ -32123,6 +32143,24 @@
       "price": 57.0
      }
     }
+   },
+   "Mego_Reviews/35014": {
+    "t": 1798229435.2636795,
+    "deals": {
+     "B0CZP1ZG4H": {
+      "seg": "034102cc4dd0cbf9",
+      "price": 382.0
+     }
+    }
+   },
+   "Deals3alMashy/19798": {
+    "t": 1798229435.2636795,
+    "deals": {
+     "B0CMR1MTZS": {
+      "seg": "1794de0d91761492",
+      "price": 252.0
+     }
+    }
    }
   },
   "repairs": {
@@ -32150,28 +32188,6 @@
    }
   },
   "published": {
-   "3547": {
-    "fp": "علبتين فول مدمس ساده من هارفست، 400 جم|34.00",
-    "hash": "08822a0e1c19c627",
-    "t": 1798016134.078041,
-    "asin": "B07QJ7SWHN",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07QJ7SWHN?psc=1&tag=offershunte0f-21",
-    "price": 34.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3548": {
-    "fp": "مجموعه هدايا كلوب دي نوي من ارماف للنساء|1921.00",
-    "hash": "91c22f8bf1b666cf",
-    "t": 1798017028.917135,
-    "asin": "B09L8LNQBB",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09L8LNQBB?tag=offershunte0f-21",
-    "price": 1921.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3549": {
     "fp": "لوشن الشمس بعامل وقايه من الشمس 200 مل|176.00",
     "hash": "1ea769880f872798",
@@ -37649,6 +37665,28 @@
     "price": 57.0,
     "list_price": null,
     "disc": 0
+   },
+   "4047": {
+    "fp": "تيشرت اديداس للنساء|382.00",
+    "hash": "9e8c4740c87ba58b",
+    "t": 1798229435.2636795,
+    "asin": "B0CZP1ZG4H",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CZP1ZG4H?tag=offershunte0f-21",
+    "price": 382.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4048": {
+    "fp": "سيروم جوز الهند والصبار من افريل|252.00",
+    "hash": "a552c8b62a9871c9",
+    "t": 1798229435.2636795,
+    "asin": "B0CMR1MTZS",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CMR1MTZS?th=1&psc=1&tag=offershunte0f-21",
+    "price": 252.0,
+    "list_price": 395.0,
+    "disc": 36
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -46047,6 +46085,29 @@
    "price": 57.0,
    "t": 1798228830.792368,
    "asin": "B08ZYCXGWN"
+  },
+  "B0CZP1ZG4H": {
+   "tokens": [
+    "تيشرت",
+    "اديداس",
+    "للنساء"
+   ],
+   "price": 382.0,
+   "t": 1798229435.2636795,
+   "asin": "B0CZP1ZG4H"
+  },
+  "B0CMR1MTZS": {
+   "tokens": [
+    "سيروم",
+    "جوز",
+    "الهند",
+    "والصبار",
+    "من",
+    "افريل"
+   ],
+   "price": 252.0,
+   "t": 1798229435.2636795,
+   "asin": "B0CMR1MTZS"
   }
  },
  "price_history": {
