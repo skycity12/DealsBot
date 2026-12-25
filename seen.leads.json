@@ -13159,6 +13159,10 @@
   "B0HL6Q3VB7": {
    "price": 755.0,
    "t": 1798224636.0812492
+  },
+  "B09RB9C46B": {
+   "price": 215.0,
+   "t": 1798225232.9218655
   }
  },
  "fps": {
@@ -15984,7 +15988,8 @@
   "لوح تقطيع من نوجين مصنوع من ستانلس ستيل|273.00": 1798224026.4170403,
   "صينيه تخزين طعام من ويجيتكس، مصنوعه من البلاستيك،|200.00": 1798224346.864129,
   "علبه لتخزين الاعشاب والبقدونس والكزبره والنعناع والهليون والخضروات|145.00": 1798224346.864129,
-  "طقم حلل صحي كلاسيك الومنيوم نقي 8 قطع|755.00": 1798224629.7002163
+  "طقم حلل صحي كلاسيك الومنيوم نقي 8 قطع|755.00": 1798224629.7002163,
+  "تيشيرت بولو للرجال من ترنديول|215.00": 1798225227.8679516
  },
  "leads": {
   "posts": {
@@ -16737,7 +16742,8 @@
    "Deals3alMashy/19785": 1798224346.864129,
    "Deals3alMashy/19786": 1798224346.864129,
    "EgyDiscounts/14528": 1798224929.5353942,
-   "EgyDiscounts/14529": 1798224929.5353942
+   "EgyDiscounts/14529": 1798224929.5353942,
+   "Mego_Reviews/35010": 1798225227.8679516
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18733,21 +18739,21 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4811,
-    "lead_new.Mego_Reviews": 36,
-    "lead_read.Deals3alMashy": 5034,
+    "lead_read.Mego_Reviews": 4830,
+    "lead_new.Mego_Reviews": 37,
+    "lead_read.Deals3alMashy": 5052,
     "lead_new.Deals3alMashy": 92,
-    "lead_read.EgyDiscounts": 4715,
+    "lead_read.EgyDiscounts": 4733,
     "lead_new.EgyDiscounts": 51,
-    "lead_read.AmazonEgyptOffers": 5060,
+    "lead_read.AmazonEgyptOffers": 5080,
     "lead_new.AmazonEgyptOffers": 104,
     "skip_on_channel": 59,
-    "direct_image_source": 119,
+    "direct_image_source": 120,
     "lead_published.AmazonEgyptOffers": 33,
     "direct_grouped": 25,
-    "fb_skipped_cap": 127,
-    "lead_published.Mego_Reviews": 20,
-    "direct_single": 108,
+    "fb_skipped_cap": 128,
+    "lead_published.Mego_Reviews": 21,
+    "direct_single": 109,
     "direct_deferred_run_cap": 70,
     "direct_edited_reprocess": 10,
     "lead_published.Deals3alMashy": 55,
@@ -18764,16 +18770,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T20:55:33+02:00",
+   "at": "2026-12-25T21:00:42+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 18,
     "lead_new.Deals3alMashy": 0,
-    "direct_edited_reprocess": 1,
     "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 2,
-    "skip_on_channel": 2,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -24915,6 +24923,10 @@
    "EgyDiscounts/14529": {
     "h": "f2a67ab086379d9f",
     "t": 1798224929.5353942
+   },
+   "Mego_Reviews/35010": {
+    "h": "9a7be434da4ccc3b",
+    "t": 1798225227.8679516
    }
   },
   "done": {
@@ -31693,6 +31705,15 @@
       "price": 839.0
      }
     }
+   },
+   "Mego_Reviews/35010": {
+    "t": 1798225227.8679516,
+    "deals": {
+     "B09RB9C46B": {
+      "seg": "9b54f285d97059c0",
+      "price": 215.0
+     }
+    }
    }
   },
   "repairs": {
@@ -31720,11 +31741,6 @@
    }
   },
   "published": {
-   "3523": {
-    "fp": null,
-    "hash": "083a53b8049092ed",
-    "t": 1798013129.834644
-   },
    "3524": {
     "fp": "سبوت لايت 1 لمبه اسود، بعدسه متحركه ياتي|323.00",
     "hash": "bc757932ea24cb83",
@@ -37175,6 +37191,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0HL6Q3VB7?th=1&tag=offershunte0f-21",
     "price": 755.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4023": {
+    "fp": "تيشيرت بولو للرجال من ترنديول|215.00",
+    "hash": "c181c831308f2308",
+    "t": 1798225227.8679516,
+    "asin": "B09RB9C46B",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09RB9C46B?tag=offershunte0f-21",
+    "price": 215.0,
     "list_price": null,
     "disc": 0
    }
@@ -45166,6 +45193,18 @@
    "price": 755.0,
    "t": 1798224629.7002163,
    "asin": "B0HL6Q3VB7"
+  },
+  "B09RB9C46B": {
+   "tokens": [
+    "تيشيرت",
+    "بولو",
+    "للرجال",
+    "من",
+    "ترنديول"
+   ],
+   "price": 215.0,
+   "t": 1798225227.8679516,
+   "asin": "B09RB9C46B"
   }
  },
  "price_history": {
