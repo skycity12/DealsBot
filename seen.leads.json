@@ -12907,6 +12907,14 @@
   "B0FMR7H8FT": {
    "price": 948.0,
    "t": 1798199748.8540194
+  },
+  "B0CDQLJR4H": {
+   "price": 52.0,
+   "t": 1798201236.7352202
+  },
+  "B0D1LQF89M": {
+   "price": 31.0,
+   "t": 1798201252.5630643
   }
  },
  "fps": {
@@ -15665,7 +15673,9 @@
   "ديفا ميني غسول اليدين الرغوي، برايحه العلكه الفقاعيه،|22.00": 1798198530.6066186,
   "موبايل samsung galaxy a18 4g مساحه 128 رام|13999.00": 1798199441.0018334,
   "جوال سامسونج جالكسي a27 بشبكه 5g، سعه تخزين|18999.00": 1798199441.0018334,
-  "ساعه ذكيه 6 osw 807 من اورايمو شاشه|948.00": 1798199739.391329
+  "ساعه ذكيه 6 osw 807 من اورايمو شاشه|948.00": 1798199739.391329,
+  "مشروم من ثمار 425 جرام|52.00": 1798201231.0872371,
+  "صويا صوص من ثمار 250 مل|31.00": 1798201231.0872371
  },
  "leads": {
   "posts": {
@@ -16400,7 +16410,8 @@
    "AmazonEgyptOffers/24458": 1798199441.0018334,
    "AmazonEgyptOffers/24459": 1798199739.391329,
    "EgyDiscounts/14491": 1798200633.6496067,
-   "AmazonEgyptOffers/24460": 1798200938.7758431
+   "AmazonEgyptOffers/24460": 1798200938.7758431,
+   "EgyDiscounts/14492": 1798201231.0872371
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18396,45 +18407,52 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 3291,
+    "lead_read.Mego_Reviews": 3310,
     "lead_new.Mego_Reviews": 26,
-    "lead_read.Deals3alMashy": 3460,
+    "lead_read.Deals3alMashy": 3480,
     "lead_new.Deals3alMashy": 43,
-    "lead_read.EgyDiscounts": 3287,
-    "lead_new.EgyDiscounts": 7,
-    "lead_read.AmazonEgyptOffers": 3460,
-    "lead_new.AmazonEgyptOffers": 42,
+    "lead_read.EgyDiscounts": 3306,
+    "lead_new.EgyDiscounts": 9,
+    "lead_read.AmazonEgyptOffers": 3480,
+    "lead_new.AmazonEgyptOffers": 43,
     "skip_on_channel": 31,
-    "direct_image_source": 52,
+    "direct_image_source": 53,
     "lead_published.AmazonEgyptOffers": 13,
     "direct_grouped": 12,
-    "fb_skipped_cap": 49,
+    "fb_skipped_cap": 51,
     "lead_published.Mego_Reviews": 12,
-    "direct_single": 40,
-    "direct_deferred_run_cap": 22,
+    "direct_single": 42,
+    "direct_deferred_run_cap": 24,
     "direct_edited_reprocess": 7,
     "lead_published.Deals3alMashy": 23,
-    "lead_published.EgyDiscounts": 4,
-    "direct_split": 20,
+    "lead_published.EgyDiscounts": 6,
+    "direct_split": 22,
     "direct_skip_duplicate_product": 6,
     "direct_skip_review": 6,
     "direct_skip_quiet": 11,
     "direct_skip_duplicate_caption": 1,
-    "direct_skip_no_product": 1
+    "direct_skip_no_product": 1,
+    "direct_image_source_split": 1
    }
   },
   "last_run": {
-   "at": "2026-12-25T14:15:46+02:00",
+   "at": "2026-12-25T14:21:03+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 2,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_split": 2,
+    "direct_image_source_split": 1,
+    "direct_deferred_run_cap": 2,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_skip_no_product": 1
+    "lead_new.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -24118,6 +24136,10 @@
    "AmazonEgyptOffers/24460": {
     "h": "79b3fa8907b5b8d2",
     "t": 1798200938.7758431
+   },
+   "EgyDiscounts/14492": {
+    "h": "8f2ae27fb954a4dd",
+    "t": 1798201231.0872371
    }
   },
   "done": {
@@ -29805,6 +29827,24 @@
       "price": 135.0
      }
     }
+   },
+   "EgyDiscounts/14492": {
+    "t": 1798201231.0872371,
+    "deals": {
+     "B0CDQLJR4H": {
+      "seg": "a62b5872296a15d6",
+      "price": 52.0
+     }
+    }
+   },
+   "EgyDiscounts/14493": {
+    "t": 1798201231.0872371,
+    "deals": {
+     "B0D1LQF89M": {
+      "seg": "8cfe4c75103c93f6",
+      "price": 31.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34463,6 +34503,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FMR7H8FT?tag=offershunte0f-21",
     "price": 948.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3942": {
+    "fp": "مشروم من ثمار 425 جرام|52.00",
+    "hash": "6b596e0e9df151f7",
+    "t": 1798201231.0872371,
+    "asin": "B0CDQLJR4H",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CDQLJR4H?tag=offershunte0f-21",
+    "price": 52.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3943": {
+    "fp": "صويا صوص من ثمار 250 مل|31.00",
+    "hash": "4084d5c186c10e3e",
+    "t": 1798201231.0872371,
+    "asin": "B0D1LQF89M",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0D1LQF89M?tag=offershunte0f-21",
+    "price": 31.0,
     "list_price": null,
     "disc": 0
    }
@@ -41338,6 +41400,31 @@
    "price": 948.0,
    "t": 1798199739.391329,
    "asin": "B0FMR7H8FT"
+  },
+  "B0CDQLJR4H": {
+   "tokens": [
+    "مشروم",
+    "من",
+    "ثمار",
+    "425",
+    "جرام"
+   ],
+   "price": 52.0,
+   "t": 1798201231.0872371,
+   "asin": "B0CDQLJR4H"
+  },
+  "B0D1LQF89M": {
+   "tokens": [
+    "صويا",
+    "صوص",
+    "من",
+    "ثمار",
+    "250",
+    "مل"
+   ],
+   "price": 31.0,
+   "t": 1798201231.0872371,
+   "asin": "B0D1LQF89M"
   }
  },
  "price_history": {
