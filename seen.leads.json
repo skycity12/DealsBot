@@ -7517,8 +7517,8 @@
    "t": 1796896003.4949434
   },
   "B0BTMJ6S8J": {
-   "price": 129.0,
-   "t": 1798034132.6494699
+   "price": 129.99,
+   "t": 1798236358.1632378
   },
   "B0CRDNJ29B": {
    "price": 336.34,
@@ -13299,6 +13299,10 @@
   "B0C5MV7JG6": {
    "price": 151.0,
    "t": 1798236047.3559532
+  },
+  "B0HSYYWWC1": {
+   "price": 134.0,
+   "t": 1798236341.67863
   }
  },
  "fps": {
@@ -16168,7 +16172,9 @@
   "ابل ايفون air 256 جيجابايت ابيض سحابي مع|67116.00": 1798235428.8687372,
   "شاحن سياره بمنفذ usb متوافق مع ايفون واندرويد،|480.00": 1798235736.9665484,
   "عربه اطفال من تيكنوم|3959.00": 1798236029.5719013,
-  "حافظه اجهزه اللاب توب مقاس 15 6 بوصه|151.00": 1798236029.5719013
+  "حافظه اجهزه اللاب توب مقاس 15 6 بوصه|151.00": 1798236029.5719013,
+  "طقم مفك براغي 24 قطعه|134.00": 1798236334.6993585,
+  "حلاوه طحينيه من الميزان، 900 جرام|129.99": 1798236334.6993585
  },
  "leads": {
   "posts": {
@@ -16950,7 +16956,9 @@
    "Deals3alMashy/19806": 1798235736.9665484,
    "AmazonEgyptOffers/24506": 1798235736.9665484,
    "Mego_Reviews/35020": 1798236029.5719013,
-   "Deals3alMashy/19807": 1798236029.5719013
+   "Deals3alMashy/19807": 1798236029.5719013,
+   "Deals3alMashy/19808": 1798236334.6993585,
+   "AmazonEgyptOffers/24507": 1798236334.6993585
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18954,39 +18962,40 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 20,
+    "lead_read.Mego_Reviews": 40,
     "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
+    "direct_image_source": 4,
     "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "lead_published.Deals3alMashy": 1,
-    "lead_read.EgyDiscounts": 16,
+    "direct_single": 4,
+    "fb_skipped_cap": 4,
+    "lead_read.Deals3alMashy": 40,
+    "lead_new.Deals3alMashy": 2,
+    "lead_published.Deals3alMashy": 2,
+    "lead_read.EgyDiscounts": 32,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 1
+    "lead_read.AmazonEgyptOffers": 40,
+    "lead_new.AmazonEgyptOffers": 4,
+    "direct_deferred_run_cap": 3,
+    "lead_published.AmazonEgyptOffers": 1
    }
   },
   "last_run": {
-   "at": "2026-12-26T00:01:01+02:00",
+   "at": "2026-12-26T00:06:12+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 2,
     "lead_published.Deals3alMashy": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 1
+    "lead_new.AmazonEgyptOffers": 3,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -25322,6 +25331,14 @@
    "Deals3alMashy/19807": {
     "h": "67a54b00b4b847a3",
     "t": 1798236029.5719013
+   },
+   "Deals3alMashy/19808": {
+    "h": "077a79511f4fd173",
+    "t": 1798236334.6993585
+   },
+   "AmazonEgyptOffers/24507": {
+    "h": "cb879e6a03881fdc",
+    "t": 1798236334.6993585
    }
   },
   "done": {
@@ -32565,6 +32582,24 @@
       "price": 151.0
      }
     }
+   },
+   "Deals3alMashy/19808": {
+    "t": 1798236334.6993585,
+    "deals": {
+     "B0HSYYWWC1": {
+      "seg": "e3fd5527f1992757",
+      "price": 134.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24507": {
+    "t": 1798236334.6993585,
+    "deals": {
+     "B0BTMJ6S8J": {
+      "seg": "a443a1d624334630",
+      "price": 129.99
+     }
+    }
    }
   },
   "repairs": {
@@ -32592,28 +32627,6 @@
    }
   },
   "published": {
-   "3569": {
-    "fp": "hfx10b03 lb|2149.00",
-    "hash": "cc4cc1b1f711a96d",
-    "t": 1798022725.1316328,
-    "asin": "B09JCLZB7J",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09JCLZB7J?th=1&psc=1&tag=offershunte0f-21",
-    "price": 2149.0,
-    "list_price": 2599.0,
-    "disc": 17
-   },
-   "3570": {
-    "fp": "ارز مصري من الضحي 1 كجم|35.00",
-    "hash": "a299bba157fd8e54",
-    "t": 1798022725.1316328,
-    "asin": "B00FFE8TDG",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B00FFE8TDG?th=1&tag=offershunte0f-21",
-    "price": 35.0,
-    "list_price": 42.0,
-    "disc": 16
-   },
    "3571": {
     "fp": "بنص سعرها|890.00",
     "hash": "639f646148c6ac2d",
@@ -38091,6 +38104,28 @@
     "price": 151.0,
     "list_price": 210.0,
     "disc": 28
+   },
+   "4069": {
+    "fp": "طقم مفك براغي 24 قطعه|134.00",
+    "hash": "c835e06f0c87a3b0",
+    "t": 1798236334.6993585,
+    "asin": "B0HSYYWWC1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HSYYWWC1?tag=offershunte0f-21",
+    "price": 134.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4070": {
+    "fp": "حلاوه طحينيه من الميزان، 900 جرام|129.99",
+    "hash": "8a06b6b2c53e3b12",
+    "t": 1798236334.6993585,
+    "asin": "B0BTMJ6S8J",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BTMJ6S8J?tag=offershunte0f-21",
+    "price": 129.99,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -39648,8 +39683,8 @@
     "900",
     "جرام"
    ],
-   "price": 129.0,
-   "t": 1798034127.187091,
+   "price": 129.99,
+   "t": 1798236334.6993585,
    "asin": "B0BTMJ6S8J"
   },
   "B0CSZ1SKPV": {
@@ -46847,6 +46882,18 @@
    "price": 151.0,
    "t": 1798236029.5719013,
    "asin": "B0C5MV7JG6"
+  },
+  "B0HSYYWWC1": {
+   "tokens": [
+    "طقم",
+    "مفك",
+    "براغي",
+    "24",
+    "قطعه"
+   ],
+   "price": 134.0,
+   "t": 1798236334.6993585,
+   "asin": "B0HSYYWWC1"
   }
  },
  "price_history": {
