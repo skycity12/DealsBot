@@ -11761,8 +11761,8 @@
    "t": 1798022745.3927226
   },
   "B0CZS3K762": {
-   "price": 890.0,
-   "t": 1798023337.7917302
+   "price": 801.0,
+   "t": 1798210878.0493872
   },
   "B0F1Q6NWZT": {
    "price": 2857.45,
@@ -12999,6 +12999,10 @@
   "B0H7SRH9XD": {
    "price": 845.0,
    "t": 1798210539.310192
+  },
+  "B0D9YK59ZP": {
+   "price": 6477.0,
+   "t": 1798210834.0231555
   }
  },
  "fps": {
@@ -15780,11 +15784,12 @@
   "بنص السعر ميكروفون لافالير لاسلكي من كوميكا، نظام|1999.00": 1798208428.2854095,
   "معطر جو رابيدو صن رايز 275 مل|38.50": 1798208734.2205083,
   "الاهرام طقم فرن الومنيوم كلاسيك 4 قطع 3|365.00": 1798210228.9756222,
-  "ده متوفر بنصف|845.00": 1798210531.605791
+  "ده متوفر بنصف|845.00": 1798210531.605791,
+  "مكواه بخار للملابس من بلاك اند ديكر، 2|6477.00": 1798210827.7809553,
+  "شنطه دفل لينير داف اكس اس للجيم والتدريب|801.00": 1798210827.7809553
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34816": 1797951632.1154583,
    "Deals3alMashy/19485": 1797951952.5031364,
    "Mego_Reviews/34817": 1797952231.651806,
    "Deals3alMashy/19486": 1797952231.651806,
@@ -16524,7 +16529,9 @@
    "AmazonEgyptOffers/24474": 1798209928.022812,
    "Deals3alMashy/19756": 1798210228.9756222,
    "EgyDiscounts/14514": 1798210228.9756222,
-   "EgyDiscounts/14515": 1798210531.605791
+   "EgyDiscounts/14515": 1798210531.605791,
+   "Deals3alMashy/19757": 1798210827.7809553,
+   "Deals3alMashy/19758": 1798210827.7809553
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18520,24 +18527,24 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 3899,
+    "lead_read.Mego_Reviews": 3918,
     "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 4100,
-    "lead_new.Deals3alMashy": 59,
-    "lead_read.EgyDiscounts": 3905,
-    "lead_new.EgyDiscounts": 30,
-    "lead_read.AmazonEgyptOffers": 4100,
+    "lead_read.Deals3alMashy": 4120,
+    "lead_new.Deals3alMashy": 63,
+    "lead_read.EgyDiscounts": 3922,
+    "lead_new.EgyDiscounts": 31,
+    "lead_read.AmazonEgyptOffers": 4120,
     "lead_new.AmazonEgyptOffers": 65,
     "skip_on_channel": 44,
-    "direct_image_source": 76,
+    "direct_image_source": 78,
     "lead_published.AmazonEgyptOffers": 21,
     "direct_grouped": 17,
-    "fb_skipped_cap": 77,
+    "fb_skipped_cap": 78,
     "lead_published.Mego_Reviews": 14,
-    "direct_single": 64,
-    "direct_deferred_run_cap": 33,
+    "direct_single": 66,
+    "direct_deferred_run_cap": 36,
     "direct_edited_reprocess": 9,
-    "lead_published.Deals3alMashy": 33,
+    "lead_published.Deals3alMashy": 35,
     "lead_published.EgyDiscounts": 13,
     "direct_split": 42,
     "direct_skip_duplicate_product": 10,
@@ -18550,18 +18557,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T16:55:49+02:00",
+   "at": "2026-12-25T17:01:30+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 4,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 1,
+    "direct_deferred_run_cap": 3,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 1,
-    "direct_image_source": 1,
-    "lead_published.EgyDiscounts": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -24455,6 +24463,14 @@
    "EgyDiscounts/14515": {
     "h": "f0f214359653187c",
     "t": 1798210531.605791
+   },
+   "Deals3alMashy/19757": {
+    "h": "bf0e2c327b83e3fc",
+    "t": 1798210827.7809553
+   },
+   "Deals3alMashy/19758": {
+    "h": "2d0683b7e63290b8",
+    "t": 1798210827.7809553
    }
   },
   "done": {
@@ -30641,6 +30657,24 @@
       "price": 845.0
      }
     }
+   },
+   "Deals3alMashy/19757": {
+    "t": 1798210827.7809553,
+    "deals": {
+     "B0D9YK59ZP": {
+      "seg": "5e7c79c87aa5f074",
+      "price": 6477.0
+     }
+    }
+   },
+   "Deals3alMashy/19758": {
+    "t": 1798210827.7809553,
+    "deals": {
+     "B0CZS3K762": {
+      "seg": "ee566e197474bf93",
+      "price": 801.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35620,6 +35654,28 @@
     "price": 845.0,
     "list_price": null,
     "disc": 0
+   },
+   "3971": {
+    "fp": "مكواه بخار للملابس من بلاك اند ديكر، 2|6477.00",
+    "hash": "6410ccfaddbf2c14",
+    "t": 1798210827.7809553,
+    "asin": "B0D9YK59ZP",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D9YK59ZP?tag=offershunte0f-21",
+    "price": 6477.0,
+    "list_price": 10999.0,
+    "disc": 41
+   },
+   "3972": {
+    "fp": "شنطه دفل لينير داف اكس اس للجيم والتدريب|801.00",
+    "hash": "93bee818f317bf3a",
+    "t": 1798210827.7809553,
+    "asin": "B0CZS3K762",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CZS3K762?tag=offershunte0f-21",
+    "price": 801.0,
+    "list_price": 1499.0,
+    "disc": 46
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -36532,11 +36588,24 @@
   },
   "B0CZS3K762": {
    "tokens": [
-    "بنص",
-    "سعرها"
+    "شنطه",
+    "دفل",
+    "لينير",
+    "داف",
+    "اكس",
+    "اس",
+    "للجيم",
+    "والتدريب",
+    "للرجال",
+    "والنساء",
+    "من",
+    "اديداس",
+    "مقاس",
+    "ns",
+    "اسود"
    ],
-   "price": 890.0,
-   "t": 1798023329.181818,
+   "price": 801.0,
+   "t": 1798210827.7809553,
    "asin": "B0CZS3K762"
   },
   "B0F1Q6NWZT": {
@@ -42914,6 +42983,28 @@
    "price": 845.0,
    "t": 1798210531.605791,
    "asin": "B0H7SRH9XD"
+  },
+  "B0D9YK59ZP": {
+   "tokens": [
+    "مكواه",
+    "بخار",
+    "للملابس",
+    "من",
+    "بلاك",
+    "اند",
+    "ديكر",
+    "لتر",
+    "2000",
+    "وات",
+    "لون",
+    "ابيض",
+    "موديل",
+    "gstd2075",
+    "b5"
+   ],
+   "price": 6477.0,
+   "t": 1798210827.7809553,
+   "asin": "B0D9YK59ZP"
   }
  },
  "price_history": {
