@@ -13007,6 +13007,10 @@
   "B0H7XWL61B": {
    "price": 445.0,
    "t": 1798211140.5152786
+  },
+  "B07DVGGMCL": {
+   "price": 32.79,
+   "t": 1798211741.3246224
   }
  },
  "fps": {
@@ -15791,7 +15795,8 @@
   "ده متوفر بنصف|845.00": 1798210531.605791,
   "مكواه بخار للملابس من بلاك اند ديكر، 2|6477.00": 1798210827.7809553,
   "شنطه دفل لينير داف اكس اس للجيم والتدريب|801.00": 1798210827.7809553,
-  "الاهرام طقم طواجن فرن مستطيله الومنيوم نقي كلاسيك|445.00": 1798211133.432991
+  "الاهرام طقم طواجن فرن مستطيله الومنيوم نقي كلاسيك|445.00": 1798211133.432991,
+  "ارز مصري من المطبخ 1 كيلو|32.79": 1798211734.3625734
  },
  "leads": {
   "posts": {
@@ -16536,7 +16541,8 @@
    "Deals3alMashy/19758": 1798210827.7809553,
    "Deals3alMashy/19759": 1798211133.432991,
    "Deals3alMashy/19760": 1798211133.432991,
-   "EgyDiscounts/14516": 1798211133.432991
+   "EgyDiscounts/14516": 1798211133.432991,
+   "AmazonEgyptOffers/24475": 1798211734.3625734
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18532,21 +18538,21 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 3956,
+    "lead_read.Mego_Reviews": 3975,
     "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 4160,
+    "lead_read.Deals3alMashy": 4180,
     "lead_new.Deals3alMashy": 65,
-    "lead_read.EgyDiscounts": 3956,
+    "lead_read.EgyDiscounts": 3973,
     "lead_new.EgyDiscounts": 32,
-    "lead_read.AmazonEgyptOffers": 4160,
-    "lead_new.AmazonEgyptOffers": 65,
+    "lead_read.AmazonEgyptOffers": 4180,
+    "lead_new.AmazonEgyptOffers": 66,
     "skip_on_channel": 45,
-    "direct_image_source": 79,
-    "lead_published.AmazonEgyptOffers": 21,
+    "direct_image_source": 80,
+    "lead_published.AmazonEgyptOffers": 22,
     "direct_grouped": 17,
-    "fb_skipped_cap": 79,
+    "fb_skipped_cap": 80,
     "lead_published.Mego_Reviews": 14,
-    "direct_single": 67,
+    "direct_single": 68,
     "direct_deferred_run_cap": 36,
     "direct_edited_reprocess": 9,
     "lead_published.Deals3alMashy": 36,
@@ -18562,7 +18568,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T17:10:37+02:00",
+   "at": "2026-12-25T17:15:50+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
@@ -18571,7 +18577,11 @@
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -24483,6 +24493,10 @@
    "EgyDiscounts/14516": {
     "h": "63b40b5881b52904",
     "t": 1798211133.432991
+   },
+   "AmazonEgyptOffers/24475": {
+    "h": "00eedd5dfa975f98",
+    "t": 1798211734.3625734
    }
   },
   "done": {
@@ -30714,6 +30728,15 @@
       "price": 455.0
      }
     }
+   },
+   "AmazonEgyptOffers/24475": {
+    "t": 1798211734.3625734,
+    "deals": {
+     "B07DVGGMCL": {
+      "seg": "7074fce1f954b525",
+      "price": 32.79
+     }
+    }
    }
   },
   "repairs": {
@@ -35726,6 +35749,17 @@
     "price": 445.0,
     "list_price": 1140.0,
     "disc": 60
+   },
+   "3974": {
+    "fp": "ارز مصري من المطبخ 1 كيلو|32.79",
+    "hash": "03e769f9413c0024",
+    "t": 1798211734.3625734,
+    "asin": "B07DVGGMCL",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07DVGGMCL?th=1&tag=offershunte0f-21",
+    "price": 32.79,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -43076,6 +43110,18 @@
    "price": 445.0,
    "t": 1798211133.432991,
    "asin": "B0H7XWL61B"
+  },
+  "B07DVGGMCL": {
+   "tokens": [
+    "ارز",
+    "مصري",
+    "من",
+    "المطبخ",
+    "كيلو"
+   ],
+   "price": 32.79,
+   "t": 1798211734.3625734,
+   "asin": "B07DVGGMCL"
   }
  },
  "price_history": {
