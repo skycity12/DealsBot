@@ -5101,8 +5101,8 @@
    "t": 1797450332.673605
   },
   "B08WJL9LYJ": {
-   "price": 124.0,
-   "t": 1796850442.8427703
+   "price": 116.0,
+   "t": 1798241134.907504
   },
   "B08WJJ61WM": {
    "price": 136.99,
@@ -16200,7 +16200,8 @@
   "موزع اسود pd002، 3 عروات 109 سم مع|4568.38": 1798239341.7238936,
   "ميكروفون لاسلكي مزدوج من بويا موديل by wm4|2156.00": 1798240543.4447649,
   "يسمح بتسجيل صوت شخصين في نفس الوقت متوافق|2499.00": 1798240543.4447649,
-  "وساده مشي رياضيه انترسايز موديل 6224010771406|9270.00": 1798240827.909336
+  "وساده مشي رياضيه انترسايز موديل 6224010771406|9270.00": 1798240827.909336,
+  "صابون تنظيف فيبا 3 كجم برايحه الليمون|116.00": 1798241128.290153
  },
  "leads": {
   "posts": {
@@ -16996,7 +16997,8 @@
    "AmazonEgyptOffers/24512": 1798239930.65433,
    "AmazonEgyptOffers/24513": 1798239930.65433,
    "EgyDiscounts/14536": 1798240543.4447649,
-   "EgyDiscounts/14537": 1798240827.909336
+   "EgyDiscounts/14537": 1798240827.909336,
+   "EgyDiscounts/14540": 1798241128.290153
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19000,31 +19002,31 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 340,
+    "lead_read.Mego_Reviews": 360,
     "lead_new.Mego_Reviews": 1,
     "direct_image_source": 10,
     "lead_published.Mego_Reviews": 1,
-    "direct_single": 10,
-    "fb_skipped_cap": 12,
-    "lead_read.Deals3alMashy": 340,
+    "direct_single": 11,
+    "fb_skipped_cap": 13,
+    "lead_read.Deals3alMashy": 360,
     "lead_new.Deals3alMashy": 4,
     "lead_published.Deals3alMashy": 3,
-    "lead_read.EgyDiscounts": 279,
-    "lead_new.EgyDiscounts": 5,
-    "lead_read.AmazonEgyptOffers": 340,
+    "lead_read.EgyDiscounts": 296,
+    "lead_new.EgyDiscounts": 6,
+    "lead_read.AmazonEgyptOffers": 360,
     "lead_new.AmazonEgyptOffers": 10,
     "direct_deferred_run_cap": 4,
     "lead_published.AmazonEgyptOffers": 4,
     "direct_skip_duplicate_product": 5,
-    "skip_on_channel": 3,
-    "lead_published.EgyDiscounts": 4,
+    "skip_on_channel": 4,
+    "lead_published.EgyDiscounts": 5,
     "direct_grouped": 2,
-    "direct_split": 6,
-    "direct_image_source_split": 2
+    "direct_split": 8,
+    "direct_image_source_split": 3
    }
   },
   "last_run": {
-   "at": "2026-12-26T01:20:41+02:00",
+   "at": "2026-12-26T01:25:43+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19032,7 +19034,9 @@
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 1,
-    "direct_image_source": 1,
+    "direct_split": 2,
+    "skip_on_channel": 1,
+    "direct_image_source_split": 1,
     "lead_published.EgyDiscounts": 1,
     "direct_single": 1,
     "fb_skipped_cap": 1,
@@ -25429,6 +25433,10 @@
    "EgyDiscounts/14537": {
     "h": "6742b8313ffc6278",
     "t": 1798240827.909336
+   },
+   "EgyDiscounts/14540": {
+    "h": "8a93aa2cd02f7591",
+    "t": 1798241128.290153
    }
   },
   "done": {
@@ -32814,6 +32822,19 @@
       "price": 9270.0
      }
     }
+   },
+   "EgyDiscounts/14540": {
+    "t": 1798241128.290153,
+    "deals": {
+     "B08WJJJ8H4": {
+      "seg": "ba4a8500eb55431a",
+      "price": 148.0
+     },
+     "B08WJL9LYJ": {
+      "seg": "828cdc22c810e7a2",
+      "price": 116.0
+     }
+    }
    }
   },
   "repairs": {
@@ -32841,17 +32862,6 @@
    }
   },
   "published": {
-   "3579": {
-    "fp": "زيت محرك من شل بلزوجه 15w 50، سعه|1181.00",
-    "hash": "a608b21cbd7a61f3",
-    "t": 1798025432.4717097,
-    "asin": "B092TSN465",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B092TSN465?tag=offershunte0f-21",
-    "price": 1181.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3580": {
     "fp": null,
     "hash": "866332300ea63947",
@@ -38338,6 +38348,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DPLDZJCD?psc=1&tag=offershunte0f-21",
     "price": 9270.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4079": {
+    "fp": "صابون تنظيف فيبا 3 كجم برايحه الليمون|116.00",
+    "hash": "7c2451e465798215",
+    "t": 1798241128.290153,
+    "asin": "B08WJL9LYJ",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B08WJL9LYJ?th=1&tag=offershunte0f-21",
+    "price": 116.0,
     "list_price": null,
     "disc": 0
    }
@@ -47194,6 +47215,19 @@
    "price": 9270.0,
    "t": 1798240827.909336,
    "asin": "B0DPLDZJCD"
+  },
+  "B08WJL9LYJ": {
+   "tokens": [
+    "صابون",
+    "تنظيف",
+    "فيبا",
+    "كجم",
+    "برايحه",
+    "الليمون"
+   ],
+   "price": 116.0,
+   "t": 1798241128.290153,
+   "asin": "B08WJL9LYJ"
   }
  },
  "price_history": {
