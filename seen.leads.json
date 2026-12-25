@@ -6710,7 +6710,7 @@
   },
   "B08WJJHJMD": {
    "price": 985.0,
-   "t": 1797086020.3087053
+   "t": 1798195545.3772569
   },
   "B0FVFMQ2GF": {
    "price": 22.5,
@@ -12879,6 +12879,10 @@
   "B0FRN5CFDH": {
    "price": 1530.0,
    "t": 1798191345.161363
+  },
+  "B0CMXS7RJH": {
+   "price": 132.0,
+   "t": 1798195534.274818
   }
  },
  "fps": {
@@ -15628,12 +15632,12 @@
   "جهاز بدالات تمرين صغير بشاشه lcd لتمارين الذراعين|1530.00": 1798191328.5572748,
   "رف ومفرش تجفيف اطباق من وايدوينجز، قابل للطي،|135.00": 1798191626.6040835,
   "مصباح يدوي led 40 واط ابيض 6500 كلفن|175.00": 1798192529.4768102,
-  "مكواه بخار من بلاك اند ديكر، بقوه 1200|1819.00": 1798192529.4768102
+  "مكواه بخار من بلاك اند ديكر، بقوه 1200|1819.00": 1798192529.4768102,
+  "شريط قياس فولاذي توتال tmt126351 متر، مقاس 5|132.00": 1798195528.63941,
+  "مفرمه 1 5 لتر من فريش، موديل ch|985.00": 1798195528.63941
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34797": 1797936271.206617,
-   "Mego_Reviews/34798": 1797936271.206617,
    "Mego_Reviews/34799": 1797936628.143035,
    "EgyDiscounts/14398": 1797936628.143035,
    "Mego_Reviews/34800": 1797937228.8674893,
@@ -16378,7 +16382,9 @@
    "EgyDiscounts/14490": 1798191626.6040835,
    "Mego_Reviews/34997": 1798193129.0299046,
    "Deals3alMashy/19732": 1798192529.4768102,
-   "Deals3alMashy/19733": 1798192529.4768102
+   "Deals3alMashy/19733": 1798192529.4768102,
+   "Deals3alMashy/19734": 1798195528.63941,
+   "Deals3alMashy/19735": 1798195528.63941
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18374,24 +18380,24 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 2930,
+    "lead_read.Mego_Reviews": 2949,
     "lead_new.Mego_Reviews": 26,
-    "lead_read.Deals3alMashy": 3080,
-    "lead_new.Deals3alMashy": 34,
-    "lead_read.EgyDiscounts": 2926,
+    "lead_read.Deals3alMashy": 3100,
+    "lead_new.Deals3alMashy": 37,
+    "lead_read.EgyDiscounts": 2945,
     "lead_new.EgyDiscounts": 6,
-    "lead_read.AmazonEgyptOffers": 3080,
+    "lead_read.AmazonEgyptOffers": 3100,
     "lead_new.AmazonEgyptOffers": 33,
     "skip_on_channel": 25,
-    "direct_image_source": 42,
+    "direct_image_source": 44,
     "lead_published.AmazonEgyptOffers": 9,
     "direct_grouped": 11,
-    "fb_skipped_cap": 40,
+    "fb_skipped_cap": 42,
     "lead_published.Mego_Reviews": 12,
-    "direct_single": 31,
-    "direct_deferred_run_cap": 21,
+    "direct_single": 33,
+    "direct_deferred_run_cap": 22,
     "direct_edited_reprocess": 7,
-    "lead_published.Deals3alMashy": 17,
+    "lead_published.Deals3alMashy": 19,
     "lead_published.EgyDiscounts": 4,
     "direct_split": 17,
     "direct_skip_duplicate_product": 5,
@@ -18400,12 +18406,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T12:40:29+02:00",
+   "at": "2026-12-25T12:45:53+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -24021,6 +24032,14 @@
    "Deals3alMashy/19733": {
     "h": "2c63eb9955f7c13d",
     "t": 1798192529.4768102
+   },
+   "Deals3alMashy/19734": {
+    "h": "913ac00b12bd1a53",
+    "t": 1798195528.63941
+   },
+   "Deals3alMashy/19735": {
+    "h": "5befd30e085ddd96",
+    "t": 1798195528.63941
    }
   },
   "done": {
@@ -29547,6 +29566,24 @@
       "price": 1819.0
      }
     }
+   },
+   "Deals3alMashy/19734": {
+    "t": 1798195528.63941,
+    "deals": {
+     "B0CMXS7RJH": {
+      "seg": "3f537ffec4f94fd1",
+      "price": 132.0
+     }
+    }
+   },
+   "Deals3alMashy/19735": {
+    "t": 1798195528.63941,
+    "deals": {
+     "B08WJJHJMD": {
+      "seg": "4481fbad6e2905ae",
+      "price": 985.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34097,6 +34134,28 @@
     "price": 1819.0,
     "list_price": 4022.0,
     "disc": 54
+   },
+   "3932": {
+    "fp": "شريط قياس فولاذي توتال tmt126351 متر، مقاس 5|132.00",
+    "hash": "e9a81f7fe570877e",
+    "t": 1798195528.63941,
+    "asin": "B0CMXS7RJH",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CMXS7RJH?psc=1&tag=offershunte0f-21",
+    "price": 132.0,
+    "list_price": 174.0,
+    "disc": 24
+   },
+   "3933": {
+    "fp": "مفرمه 1 5 لتر من فريش، موديل ch|985.00",
+    "hash": "c07a4ab524d7f3d2",
+    "t": 1798195528.63941,
+    "asin": "B08WJJHJMD",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJJHJMD?tag=offershunte0f-21",
+    "price": 985.0,
+    "list_price": 1313.0,
+    "disc": 24
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -40805,6 +40864,42 @@
    "price": 1819.0,
    "t": 1798192529.4768102,
    "asin": "B07MWK31LN"
+  },
+  "B0CMXS7RJH": {
+   "tokens": [
+    "شريط",
+    "قياس",
+    "فولاذي",
+    "توتال",
+    "tmt126351",
+    "متر",
+    "مقاس",
+    "امتار",
+    "19",
+    "مم"
+   ],
+   "price": 132.0,
+   "t": 1798195528.63941,
+   "asin": "B0CMXS7RJH"
+  },
+  "B08WJJHJMD": {
+   "tokens": [
+    "مفرمه",
+    "لتر",
+    "من",
+    "فريش",
+    "موديل",
+    "ch",
+    "400",
+    "بقدره",
+    "400",
+    "وات",
+    "لون",
+    "فضي"
+   ],
+   "price": 985.0,
+   "t": 1798195528.63941,
+   "asin": "B08WJJHJMD"
   }
  },
  "price_history": {
