@@ -13063,6 +13063,14 @@
   "B0HF5PPP21": {
    "price": 25.0,
    "t": 1798215951.8610878
+  },
+  "B08WJJ74MK": {
+   "price": 45.0,
+   "t": 1798216239.3791115
+  },
+  "B0G1Z7JRL7": {
+   "price": 85.0,
+   "t": 1798216249.2568276
   }
  },
  "fps": {
@@ -15863,7 +15871,9 @@
   "سيروم شعر بزيت الجوجوبا من بوبانا، 100 مل|108.00": 1798215645.522092,
   "كابتشينو فانيليا من بونجورنو، 12 كيس كل منها|191.00": 1798215645.522092,
   "مناديل للوجه بريستيج بلس من فاين، 4 طبقات،|169.00": 1798215930.102681,
-  "هوم جيني اكياس قمامه للغرف نظافه 15 كيس|25.00": 1798215930.102681
+  "هوم جيني اكياس قمامه للغرف نظافه 15 كيس|25.00": 1798215930.102681,
+  "منظف ارضيات ماجيك برايحه جليد الشتاء من ماكسيل|45.00": 1798216231.1495755,
+  "زينا مناديل وجه كلاسيكيه كولورز، ورق، عبوه من|85.00": 1798216231.1495755
  },
  "leads": {
   "posts": {
@@ -16614,7 +16624,8 @@
    "Deals3alMashy/19766": 1798215030.5520551,
    "AmazonEgyptOffers/24477": 1798215030.5520551,
    "Deals3alMashy/19767": 1798215645.522092,
-   "Deals3alMashy/19768": 1798215645.522092
+   "Deals3alMashy/19768": 1798215645.522092,
+   "Deals3alMashy/19769": 1798216231.1495755
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18610,52 +18621,53 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4241,
+    "lead_read.Mego_Reviews": 4260,
     "lead_new.Mego_Reviews": 32,
-    "lead_read.Deals3alMashy": 4460,
-    "lead_new.Deals3alMashy": 76,
-    "lead_read.EgyDiscounts": 4204,
-    "lead_new.EgyDiscounts": 36,
-    "lead_read.AmazonEgyptOffers": 4460,
-    "lead_new.AmazonEgyptOffers": 71,
-    "skip_on_channel": 45,
+    "lead_read.Deals3alMashy": 4480,
+    "lead_new.Deals3alMashy": 77,
+    "lead_read.EgyDiscounts": 4221,
+    "lead_new.EgyDiscounts": 38,
+    "lead_read.AmazonEgyptOffers": 4480,
+    "lead_new.AmazonEgyptOffers": 75,
+    "skip_on_channel": 47,
     "direct_image_source": 94,
     "lead_published.AmazonEgyptOffers": 24,
     "direct_grouped": 18,
-    "fb_skipped_cap": 96,
+    "fb_skipped_cap": 98,
     "lead_published.Mego_Reviews": 16,
-    "direct_single": 83,
-    "direct_deferred_run_cap": 44,
+    "direct_single": 85,
+    "direct_deferred_run_cap": 50,
     "direct_edited_reprocess": 9,
-    "lead_published.Deals3alMashy": 46,
+    "lead_published.Deals3alMashy": 48,
     "lead_published.EgyDiscounts": 15,
-    "direct_split": 50,
+    "direct_split": 54,
     "direct_skip_duplicate_product": 10,
     "direct_skip_review": 24,
     "direct_skip_quiet": 11,
     "direct_skip_duplicate_caption": 3,
     "direct_skip_no_product": 2,
-    "direct_image_source_split": 7,
+    "direct_image_source_split": 9,
     "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2026-12-25T18:26:01+02:00",
+   "at": "2026-12-25T18:31:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
     "direct_split": 4,
+    "skip_on_channel": 2,
     "direct_image_source_split": 2,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 4,
     "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 1,
+    "lead_new.EgyDiscounts": 2,
+    "direct_deferred_run_cap": 6,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2
+    "lead_new.AmazonEgyptOffers": 4
    }
   },
   "block_log": [
@@ -24631,6 +24643,10 @@
    "Deals3alMashy/19768": {
     "h": "3fe782a7045a995a",
     "t": 1798215645.522092
+   },
+   "Deals3alMashy/19769": {
+    "h": "17a6b0fdd219ead9",
+    "t": 1798216231.1495755
    }
   },
   "done": {
@@ -31008,15 +31024,23 @@
     }
    },
    "Deals3alMashy/19769": {
-    "t": 1798215930.102681,
+    "t": 1798216231.1495755,
     "deals": {
      "B0H7155LVJ": {
-      "seg": "1c665f1118e6a5c5",
+      "seg": "6ee8fc52aa03dce8",
       "price": 169.0
      },
      "B0HF5PPP21": {
-      "seg": "4836ac1c837a26b8",
+      "seg": "2c3594b20cd2747a",
       "price": 25.0
+     },
+     "B08WJJ74MK": {
+      "seg": "99f86456d800702e",
+      "price": 45.0
+     },
+     "B0G1Z7JRL7": {
+      "seg": "ae6a8d280f7d5400",
+      "price": 85.0
      }
     }
    }
@@ -36216,6 +36240,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0HF5PPP21?psc=1&tag=offershunte0f-21",
     "price": 25.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3991": {
+    "fp": "منظف ارضيات ماجيك برايحه جليد الشتاء من ماكسيل|45.00",
+    "hash": "74143ce5cdc1978f",
+    "t": 1798216231.1495755,
+    "asin": "B08WJJ74MK",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B08WJJ74MK?th=1&tag=offershunte0f-21",
+    "price": 45.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3992": {
+    "fp": "زينا مناديل وجه كلاسيكيه كولورز، ورق، عبوه من|85.00",
+    "hash": "1a1d04a08a286665",
+    "t": 1798216231.1495755,
+    "asin": "B0G1Z7JRL7",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0G1Z7JRL7?psc=1&tag=offershunte0f-21",
+    "price": 85.0,
     "list_price": null,
     "disc": 0
    }
@@ -43807,6 +43853,42 @@
    "price": 25.0,
    "t": 1798215930.102681,
    "asin": "B0HF5PPP21"
+  },
+  "B08WJJ74MK": {
+   "tokens": [
+    "منظف",
+    "ارضيات",
+    "ماجيك",
+    "برايحه",
+    "جليد",
+    "الشتاء",
+    "من",
+    "ماكسيل",
+    "عبوه",
+    "سعه",
+    "لتر"
+   ],
+   "price": 45.0,
+   "t": 1798216231.1495755,
+   "asin": "B08WJJ74MK"
+  },
+  "B0G1Z7JRL7": {
+   "tokens": [
+    "زينا",
+    "مناديل",
+    "وجه",
+    "كلاسيكيه",
+    "كولورز",
+    "ورق",
+    "عبوه",
+    "من",
+    "قطع",
+    "480",
+    "ورقه"
+   ],
+   "price": 85.0,
+   "t": 1798216231.1495755,
+   "asin": "B0G1Z7JRL7"
   }
  },
  "price_history": {
