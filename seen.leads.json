@@ -12871,6 +12871,14 @@
   "B008N4JKIS": {
    "price": 1756.0,
    "t": 1798189534.51675
+  },
+  "B08WJKTY8W": {
+   "price": 120.0,
+   "t": 1798191334.1650257
+  },
+  "B0FRN5CFDH": {
+   "price": 1530.0,
+   "t": 1798191345.161363
   }
  },
  "fps": {
@@ -15615,7 +15623,9 @@
   "شاشه 43 بوصه led سمارت موديل h43k75ffx من|10999.00": 1798185928.8236141,
   "اقراص غساله الاطباق لودفيك الكل في واحد ماكس|247.00": 1798187140.00968,
   "فيبا نزلت|67.00": 1798188041.2331963,
-  "خزنه معدنيه كبيره cb 2 مع قفل ولوحه|1756.00": 1798189528.8584535
+  "خزنه معدنيه كبيره cb 2 مع قفل ولوحه|1756.00": 1798189528.8584535,
+  "جل ملابس ملون من فيلفيتا 3 لتر|120.00": 1798191328.5572748,
+  "جهاز بدالات تمرين صغير بشاشه lcd لتمارين الذراعين|1530.00": 1798191328.5572748
  },
  "leads": {
   "posts": {
@@ -16367,7 +16377,9 @@
    "Mego_Reviews/34993": 1798187140.00968,
    "Mego_Reviews/34994": 1798188041.2331963,
    "Mego_Reviews/34995": 1798189528.8584535,
-   "Deals3alMashy/19728": 1798191030.1158266
+   "Deals3alMashy/19728": 1798191030.1158266,
+   "Mego_Reviews/34996": 1798191328.5572748,
+   "Deals3alMashy/19729": 1798191328.5572748
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18363,24 +18375,24 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 2660,
-    "lead_new.Mego_Reviews": 21,
-    "lead_read.Deals3alMashy": 2800,
-    "lead_new.Deals3alMashy": 27,
-    "lead_read.EgyDiscounts": 2660,
-    "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 2800,
+    "lead_read.Mego_Reviews": 2680,
+    "lead_new.Mego_Reviews": 22,
+    "lead_read.Deals3alMashy": 2820,
+    "lead_new.Deals3alMashy": 30,
+    "lead_read.EgyDiscounts": 2679,
+    "lead_new.EgyDiscounts": 5,
+    "lead_read.AmazonEgyptOffers": 2820,
     "lead_new.AmazonEgyptOffers": 33,
     "skip_on_channel": 19,
-    "direct_image_source": 37,
+    "direct_image_source": 39,
     "lead_published.AmazonEgyptOffers": 9,
     "direct_grouped": 11,
-    "fb_skipped_cap": 35,
-    "lead_published.Mego_Reviews": 11,
-    "direct_single": 26,
-    "direct_deferred_run_cap": 18,
+    "fb_skipped_cap": 37,
+    "lead_published.Mego_Reviews": 12,
+    "direct_single": 28,
+    "direct_deferred_run_cap": 21,
     "direct_edited_reprocess": 4,
-    "lead_published.Deals3alMashy": 13,
+    "lead_published.Deals3alMashy": 14,
     "lead_published.EgyDiscounts": 4,
     "direct_split": 11,
     "direct_skip_duplicate_product": 5,
@@ -18389,15 +18401,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T11:30:34+02:00",
+   "at": "2026-12-25T11:35:57+02:00",
    "stats": {
-    "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
+    "lead_read.Mego_Reviews": 20,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "skip_on_channel": 1,
+    "lead_new.Deals3alMashy": 3,
+    "lead_published.Deals3alMashy": 1,
+    "direct_deferred_run_cap": 3,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -23979,6 +23996,14 @@
    "Deals3alMashy/19728": {
     "h": "0fafc327e996f113",
     "t": 1798191030.1158266
+   },
+   "Mego_Reviews/34996": {
+    "h": "bcf72f4f65f00fa9",
+    "t": 1798191328.5572748
+   },
+   "Deals3alMashy/19729": {
+    "h": "34a611f639c2072c",
+    "t": 1798191328.5572748
    }
   },
   "done": {
@@ -29429,6 +29454,24 @@
       "price": 21160.0
      }
     }
+   },
+   "Mego_Reviews/34996": {
+    "t": 1798191328.5572748,
+    "deals": {
+     "B08WJKTY8W": {
+      "seg": "968957f79a54e437",
+      "price": 120.0
+     }
+    }
+   },
+   "Deals3alMashy/19729": {
+    "t": 1798191328.5572748,
+    "deals": {
+     "B0FRN5CFDH": {
+      "seg": "0a3e849d93efaef6",
+      "price": 1530.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33924,6 +33967,28 @@
     "price": 1756.0,
     "list_price": null,
     "disc": 0
+   },
+   "3927": {
+    "fp": "جل ملابس ملون من فيلفيتا 3 لتر|120.00",
+    "hash": "80022470c92a9ffb",
+    "t": 1798191328.5572748,
+    "asin": "B08WJKTY8W",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJKTY8W?th=1&tag=offershunte0f-21",
+    "price": 120.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3928": {
+    "fp": "جهاز بدالات تمرين صغير بشاشه lcd لتمارين الذراعين|1530.00",
+    "hash": "ff4b16ca9c052d3b",
+    "t": 1798191328.5572748,
+    "asin": "B0FRN5CFDH",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FRN5CFDH?tag=offershunte0f-21",
+    "price": 1530.0,
+    "list_price": 2309.0,
+    "disc": 33
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -40524,6 +40589,45 @@
    "price": 1756.0,
    "t": 1798189528.8584535,
    "asin": "B008N4JKIS"
+  },
+  "B08WJKTY8W": {
+   "tokens": [
+    "جل",
+    "ملابس",
+    "ملون",
+    "من",
+    "فيلفيتا",
+    "لتر"
+   ],
+   "price": 120.0,
+   "t": 1798191328.5572748,
+   "asin": "B08WJKTY8W"
+  },
+  "B0FRN5CFDH": {
+   "tokens": [
+    "جهاز",
+    "بدالات",
+    "تمرين",
+    "صغير",
+    "بشاشه",
+    "lcd",
+    "لتمارين",
+    "الذراعين",
+    "والساقين",
+    "وحرق",
+    "السعرات",
+    "قابل",
+    "للحمل",
+    "والتخزين",
+    "مثالي",
+    "للمنزل",
+    "والمكتب",
+    "من",
+    "sportq"
+   ],
+   "price": 1530.0,
+   "t": 1798191328.5572748,
+   "asin": "B0FRN5CFDH"
   }
  },
  "price_history": {
