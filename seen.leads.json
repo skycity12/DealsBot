@@ -11598,7 +11598,7 @@
   },
   "grp:034c77ff5d2f1c10": {
    "price": 1.0,
-   "t": 1798012837.2843182
+   "t": 1798223748.8352194
   },
   "B0BYZVWMPF": {
    "price": 20.0,
@@ -13139,6 +13139,10 @@
   "B0GVNX5KSH": {
    "price": 164.0,
    "t": 1798223433.231469
+  },
+  "B0B1D3D6F3": {
+   "price": 700.0,
+   "t": 1798223759.0736573
   }
  },
  "fps": {
@@ -15959,7 +15963,8 @@
   "قهوه فرنساوي من ابو عوف، 100 جرام عبوه|230.00": 1798222229.2228956,
   "جل زيت مرطب للاطفال برايحه الزهور المنعشه من|188.00": 1798222842.895317,
   "تيشرت للاولاد من اكتيف|164.00": 1798223427.5799768,
-  "حليب كامل الدسم من جهينه، 1 5 لتر|64.00": 1798223427.5799768
+  "حليب كامل الدسم من جهينه، 1 5 لتر|64.00": 1798223427.5799768,
+  "اقراص فينيش باوربول لغسالات الاطباق الكل في واحد|700.00": 1798223744.262781
  },
  "leads": {
   "posts": {
@@ -16705,7 +16710,10 @@
    "Deals3alMashy/19781": 1798222842.895317,
    "EgyDiscounts/14526": 1798223133.9636374,
    "Mego_Reviews/35008": 1798223427.5799768,
-   "AmazonEgyptOffers/24487": 1798223427.5799768
+   "AmazonEgyptOffers/24487": 1798223427.5799768,
+   "Mego_Reviews/35009": 1798223744.262781,
+   "Deals3alMashy/19782": 1798223744.262781,
+   "AmazonEgyptOffers/24488": 1798223744.262781
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18701,22 +18709,22 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4716,
-    "lead_new.Mego_Reviews": 35,
-    "lead_read.Deals3alMashy": 4944,
-    "lead_new.Deals3alMashy": 87,
-    "lead_read.EgyDiscounts": 4629,
+    "lead_read.Mego_Reviews": 4735,
+    "lead_new.Mego_Reviews": 36,
+    "lead_read.Deals3alMashy": 4962,
+    "lead_new.Deals3alMashy": 88,
+    "lead_read.EgyDiscounts": 4646,
     "lead_new.EgyDiscounts": 48,
-    "lead_read.AmazonEgyptOffers": 4960,
-    "lead_new.AmazonEgyptOffers": 101,
-    "skip_on_channel": 55,
-    "direct_image_source": 113,
-    "lead_published.AmazonEgyptOffers": 32,
-    "direct_grouped": 24,
-    "fb_skipped_cap": 121,
-    "lead_published.Mego_Reviews": 19,
-    "direct_single": 103,
-    "direct_deferred_run_cap": 69,
+    "lead_read.AmazonEgyptOffers": 4980,
+    "lead_new.AmazonEgyptOffers": 103,
+    "skip_on_channel": 56,
+    "direct_image_source": 115,
+    "lead_published.AmazonEgyptOffers": 33,
+    "direct_grouped": 25,
+    "fb_skipped_cap": 123,
+    "lead_published.Mego_Reviews": 20,
+    "direct_single": 104,
+    "direct_deferred_run_cap": 70,
     "direct_edited_reprocess": 9,
     "lead_published.Deals3alMashy": 52,
     "lead_published.EgyDiscounts": 24,
@@ -18732,21 +18740,23 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T20:30:53+02:00",
+   "at": "2026-12-25T20:36:08+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 1,
     "direct_image_source": 2,
     "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
+    "direct_grouped": 1,
     "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 18,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 2,
     "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
     "direct_deferred_run_cap": 1
    }
   },
@@ -24847,6 +24857,18 @@
    "AmazonEgyptOffers/24487": {
     "h": "027692a00f178f11",
     "t": 1798223427.5799768
+   },
+   "Mego_Reviews/35009": {
+    "h": "1fba016666f10062",
+    "t": 1798223744.262781
+   },
+   "Deals3alMashy/19782": {
+    "h": "5993a247e0563e9f",
+    "t": 1798223744.262781
+   },
+   "AmazonEgyptOffers/24488": {
+    "h": "3000c674b0bf9675",
+    "t": 1798223744.262781
    }
   },
   "done": {
@@ -31535,6 +31557,33 @@
       "price": 64.0
      }
     }
+   },
+   "Mego_Reviews/35009": {
+    "t": 1798223744.262781,
+    "deals": {
+     "grp:034c77ff5d2f1c10": {
+      "seg": "6a39511a21b4d914",
+      "price": null
+     }
+    }
+   },
+   "Deals3alMashy/19782": {
+    "t": 1798223744.262781,
+    "deals": {
+     "B08WJSC7BB": {
+      "seg": "88dda1222d123930",
+      "price": 64.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24488": {
+    "t": 1798223744.262781,
+    "deals": {
+     "B0B1D3D6F3": {
+      "seg": "e50ce91bc8eec9e1",
+      "price": 700.0
+     }
+    }
    }
   },
   "repairs": {
@@ -31562,16 +31611,6 @@
    }
   },
   "published": {
-   "3517": {
-    "fp": "معطف ديفاكتو|360.00",
-    "hash": "fd9bf7307f07db28",
-    "t": 1798012830.940612
-   },
-   "3518": {
-    "fp": "بدله رياضيه ديفاكتو|454.00",
-    "hash": "903ed468d0d2e799",
-    "t": 1798012830.940612
-   },
    "3519": {
     "fp": "طقم دفايه اولادي من بابليون|185.00",
     "hash": "b029fd78f76926d0",
@@ -36983,6 +37022,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08WJSC7BB?th=1&tag=offershunte0f-21",
     "price": 64.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4017": {
+    "fp": null,
+    "hash": "45da23628b425b1e",
+    "t": 1798223744.262781,
+    "asin": "grp:034c77ff5d2f1c10",
+    "img": "source",
+    "link": "https://www.amazon.eg/gp/goldbox?tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4018": {
+    "fp": "اقراص فينيش باوربول لغسالات الاطباق الكل في واحد|700.00",
+    "hash": "4201a2820d7cff75",
+    "t": 1798223744.262781,
+    "asin": "B0B1D3D6F3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0B1D3D6F3?th=1&tag=offershunte0f-21",
+    "price": 700.0,
     "list_price": null,
     "disc": 0
    }
@@ -44864,6 +44925,25 @@
    "price": 64.0,
    "t": 1798223427.5799768,
    "asin": "B08WJSC7BB"
+  },
+  "B0B1D3D6F3": {
+   "tokens": [
+    "اقراص",
+    "فينيش",
+    "باوربول",
+    "لغسالات",
+    "الاطباق",
+    "الكل",
+    "في",
+    "واحد",
+    "ليمون",
+    "سباركل",
+    "50",
+    "قرص"
+   ],
+   "price": 700.0,
+   "t": 1798223744.262781,
+   "asin": "B0B1D3D6F3"
   }
  },
  "price_history": {
