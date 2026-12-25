@@ -12895,6 +12895,14 @@
   "grp:f6a4e9dcb5589a94": {
    "price": 1.0,
    "t": 1798198584.0816243
+  },
+  "B0HNH46GQH": {
+   "price": 13999.0,
+   "t": 1798199450.1584778
+  },
+  "B0H4LNZP8H": {
+   "price": 18999.0,
+   "t": 1798199464.7659721
   }
  },
  "fps": {
@@ -15650,7 +15658,9 @@
   "لو كاريتيه جل استحمام مرطب 500 مل غني|70.00": 1798195824.4104853,
   "قطاعه خضروات احترافيه متعدده الوظايف 16 في 1،|195.00": 1798195824.4104853,
   "شوكولاته داكنه بطعم الاسبريسو من ايون 90 جم|159.00": 1798196428.5989335,
-  "ديفا ميني غسول اليدين الرغوي، برايحه العلكه الفقاعيه،|22.00": 1798198530.6066186
+  "ديفا ميني غسول اليدين الرغوي، برايحه العلكه الفقاعيه،|22.00": 1798198530.6066186,
+  "موبايل samsung galaxy a18 4g مساحه 128 رام|13999.00": 1798199441.0018334,
+  "جوال سامسونج جالكسي a27 بشبكه 5g، سعه تخزين|18999.00": 1798199441.0018334
  },
  "leads": {
   "posts": {
@@ -16387,7 +16397,10 @@
    "Deals3alMashy/19740": 1798198530.6066186,
    "Deals3alMashy/19741": 1798198530.6066186,
    "AmazonEgyptOffers/24454": 1798198530.6066186,
-   "AmazonEgyptOffers/24455": 1798198530.6066186
+   "AmazonEgyptOffers/24455": 1798198530.6066186,
+   "AmazonEgyptOffers/24456": 1798199441.0018334,
+   "AmazonEgyptOffers/24457": 1798199441.0018334,
+   "AmazonEgyptOffers/24458": 1798199441.0018334
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18383,21 +18396,21 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 3177,
+    "lead_read.Mego_Reviews": 3196,
     "lead_new.Mego_Reviews": 26,
-    "lead_read.Deals3alMashy": 3340,
+    "lead_read.Deals3alMashy": 3360,
     "lead_new.Deals3alMashy": 43,
-    "lead_read.EgyDiscounts": 3173,
+    "lead_read.EgyDiscounts": 3192,
     "lead_new.EgyDiscounts": 6,
-    "lead_read.AmazonEgyptOffers": 3340,
-    "lead_new.AmazonEgyptOffers": 37,
-    "skip_on_channel": 28,
-    "direct_image_source": 49,
-    "lead_published.AmazonEgyptOffers": 10,
+    "lead_read.AmazonEgyptOffers": 3360,
+    "lead_new.AmazonEgyptOffers": 40,
+    "skip_on_channel": 29,
+    "direct_image_source": 51,
+    "lead_published.AmazonEgyptOffers": 12,
     "direct_grouped": 12,
-    "fb_skipped_cap": 46,
+    "fb_skipped_cap": 48,
     "lead_published.Mego_Reviews": 12,
-    "direct_single": 37,
+    "direct_single": 39,
     "direct_deferred_run_cap": 22,
     "direct_edited_reprocess": 7,
     "lead_published.Deals3alMashy": 23,
@@ -18410,7 +18423,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T13:45:32+02:00",
+   "at": "2026-12-25T13:51:11+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
@@ -18419,7 +18432,12 @@
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 3,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "skip_on_channel": 1
    }
   },
   "block_log": [
@@ -24079,6 +24097,18 @@
    "AmazonEgyptOffers/24455": {
     "h": "f6d6c17dea10fc9d",
     "t": 1798198530.6066186
+   },
+   "AmazonEgyptOffers/24456": {
+    "h": "a8263e2ee0c6bbb8",
+    "t": 1798199441.0018334
+   },
+   "AmazonEgyptOffers/24457": {
+    "h": "2a3e8b3179d1dc9b",
+    "t": 1798199441.0018334
+   },
+   "AmazonEgyptOffers/24458": {
+    "h": "1fa73e084b8c7cfa",
+    "t": 1798199441.0018334
    }
   },
   "done": {
@@ -29713,6 +29743,33 @@
       "price": null
      }
     }
+   },
+   "AmazonEgyptOffers/24456": {
+    "t": 1798199441.0018334,
+    "deals": {
+     "B0HNH46GQH": {
+      "seg": "957b4a3ba3ef8ea3",
+      "price": 13999.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24457": {
+    "t": 1798199441.0018334,
+    "deals": {
+     "B0HKZJ1RYQ": {
+      "seg": "ecab84cefef60dec",
+      "price": 11999.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24458": {
+    "t": 1798199441.0018334,
+    "deals": {
+     "B0H4LNZP8H": {
+      "seg": "92d53580461015a2",
+      "price": 18999.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34338,6 +34395,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/s?k=Imtenan&rh=p_n_deal_type%3A26901035031%2Cp_6%3AA1ZVRGNO5AYLOV&tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "3939": {
+    "fp": "موبايل samsung galaxy a18 4g مساحه 128 رام|13999.00",
+    "hash": "c9014bc85a63d91a",
+    "t": 1798199441.0018334,
+    "asin": "B0HNH46GQH",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HNH46GQH?tag=offershunte0f-21",
+    "price": 13999.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3940": {
+    "fp": "جوال سامسونج جالكسي a27 بشبكه 5g، سعه تخزين|18999.00",
+    "hash": "ee1861f06af35535",
+    "t": 1798199441.0018334,
+    "asin": "B0H4LNZP8H",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H4LNZP8H?tag=offershunte0f-21",
+    "price": 18999.0,
     "list_price": null,
     "disc": 0
    }
@@ -41142,6 +41221,40 @@
    "price": 22.0,
    "t": 1798198530.6066186,
    "asin": "B0HH934FF1"
+  },
+  "B0HNH46GQH": {
+   "tokens": [
+    "موبايل",
+    "samsung",
+    "galaxy",
+    "a18",
+    "4g",
+    "مساحه",
+    "128",
+    "رام"
+   ],
+   "price": 13999.0,
+   "t": 1798199441.0018334,
+   "asin": "B0HNH46GQH"
+  },
+  "B0H4LNZP8H": {
+   "tokens": [
+    "جوال",
+    "سامسونج",
+    "جالكسي",
+    "a27",
+    "بشبكه",
+    "5g",
+    "سعه",
+    "تخزين",
+    "128",
+    "جيجا",
+    "ورام",
+    "جيجا"
+   ],
+   "price": 18999.0,
+   "t": 1798199441.0018334,
+   "asin": "B0H4LNZP8H"
   }
  },
  "price_history": {
