@@ -10377,8 +10377,8 @@
    "t": 1797681336.6835043
   },
   "B00XHWTK36": {
-   "price": 179.0,
-   "t": 1797681350.5572608
+   "price": 179.95,
+   "t": 1798242638.4243937
   },
   "B07MX94W2X": {
    "price": 200.0,
@@ -16202,7 +16202,8 @@
   "يسمح بتسجيل صوت شخصين في نفس الوقت متوافق|2499.00": 1798240543.4447649,
   "وساده مشي رياضيه انترسايز موديل 6224010771406|9270.00": 1798240827.909336,
   "صابون تنظيف فيبا 3 كجم برايحه الليمون|116.00": 1798241128.290153,
-  "شاحن ugreen nexode pro 100w gan|1799.00": 1798241437.307659
+  "شاحن ugreen nexode pro 100w gan|1799.00": 1798241437.307659,
+  "ارز مصري من الضحي، 5 كجم عبوه من|179.95": 1798242629.4130616
  },
  "leads": {
   "posts": {
@@ -17001,7 +17002,8 @@
    "EgyDiscounts/14537": 1798240827.909336,
    "EgyDiscounts/14540": 1798241128.290153,
    "EgyDiscounts/14542": 1798241734.091709,
-   "EgyDiscounts/14543": 1798241437.307659
+   "EgyDiscounts/14543": 1798241437.307659,
+   "AmazonEgyptOffers/24514": 1798242629.4130616
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19005,21 +19007,21 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 440,
+    "lead_read.Mego_Reviews": 460,
     "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 11,
+    "direct_image_source": 12,
     "lead_published.Mego_Reviews": 1,
-    "direct_single": 12,
-    "fb_skipped_cap": 14,
-    "lead_read.Deals3alMashy": 440,
+    "direct_single": 13,
+    "fb_skipped_cap": 15,
+    "lead_read.Deals3alMashy": 460,
     "lead_new.Deals3alMashy": 4,
     "lead_published.Deals3alMashy": 3,
-    "lead_read.EgyDiscounts": 361,
+    "lead_read.EgyDiscounts": 377,
     "lead_new.EgyDiscounts": 9,
-    "lead_read.AmazonEgyptOffers": 440,
-    "lead_new.AmazonEgyptOffers": 10,
+    "lead_read.AmazonEgyptOffers": 460,
+    "lead_new.AmazonEgyptOffers": 11,
     "direct_deferred_run_cap": 4,
-    "lead_published.AmazonEgyptOffers": 4,
+    "lead_published.AmazonEgyptOffers": 5,
     "direct_skip_duplicate_product": 5,
     "skip_on_channel": 6,
     "lead_published.EgyDiscounts": 6,
@@ -19030,7 +19032,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T01:45:51+02:00",
+   "at": "2026-12-26T01:50:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19039,7 +19041,11 @@
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -25443,6 +25449,10 @@
    "EgyDiscounts/14543": {
     "h": "af8d00f9fb1b8d3b",
     "t": 1798241437.307659
+   },
+   "AmazonEgyptOffers/24514": {
+    "h": "6ed9625b21bef87a",
+    "t": 1798242629.4130616
    }
   },
   "done": {
@@ -32859,6 +32869,15 @@
       "price": 116.0
      }
     }
+   },
+   "AmazonEgyptOffers/24514": {
+    "t": 1798242629.4130616,
+    "deals": {
+     "B00XHWTK36": {
+      "seg": "31f33b4dc712f801",
+      "price": 179.95
+     }
+    }
    }
   },
   "repairs": {
@@ -32886,17 +32905,6 @@
    }
   },
   "published": {
-   "3581": {
-    "fp": "bugaboo donkey 5|16808.00",
-    "hash": "608057e6488c0e15",
-    "t": 1798025741.941938,
-    "asin": "B0CVGY94HD",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CVGY94HD?th=1&tag=offershunte0f-21",
-    "price": 16808.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3582": {
     "fp": "عبوه قهوه بخلطه محمصه غامقه من ابو عوف|132.99",
     "hash": "4f982fbab1ca4404",
@@ -38383,6 +38391,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CYY61S2V?tag=offershunte0f-21",
     "price": 1799.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4081": {
+    "fp": "ارز مصري من الضحي، 5 كجم عبوه من|179.95",
+    "hash": "7ccd4b8ebc42ed36",
+    "t": 1798242629.4130616,
+    "asin": "B00XHWTK36",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B00XHWTK36?tag=offershunte0f-21",
+    "price": 179.95,
     "list_price": null,
     "disc": 0
    }
@@ -47265,6 +47284,22 @@
    "price": 1799.0,
    "t": 1798241437.307659,
    "asin": "B0CYY61S2V"
+  },
+  "B00XHWTK36": {
+   "tokens": [
+    "ارز",
+    "مصري",
+    "من",
+    "الضحي",
+    "كجم",
+    "عبوه",
+    "من",
+    "قطعه",
+    "واحده"
+   ],
+   "price": 179.95,
+   "t": 1798242629.4130616,
+   "asin": "B00XHWTK36"
   }
  },
  "price_history": {
