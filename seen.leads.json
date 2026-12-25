@@ -1861,8 +1861,8 @@
    "t": 1795909053.7454996
   },
   "B0DMT418T9": {
-   "price": 70.57,
-   "t": 1798013822.9290867
+   "price": 70.0,
+   "t": 1798195830.0567112
   },
   "B07MV12R61": {
    "price": 68.0,
@@ -4753,8 +4753,8 @@
    "t": 1796844573.4098063
   },
   "B0B41NL1JC": {
-   "price": 180.0,
-   "t": 1796479342.087655
+   "price": 195.0,
+   "t": 1798195841.1118882
   },
   "B0FXH3K7CX": {
    "price": 27.0,
@@ -15634,12 +15634,12 @@
   "مصباح يدوي led 40 واط ابيض 6500 كلفن|175.00": 1798192529.4768102,
   "مكواه بخار من بلاك اند ديكر، بقوه 1200|1819.00": 1798192529.4768102,
   "شريط قياس فولاذي توتال tmt126351 متر، مقاس 5|132.00": 1798195528.63941,
-  "مفرمه 1 5 لتر من فريش، موديل ch|985.00": 1798195528.63941
+  "مفرمه 1 5 لتر من فريش، موديل ch|985.00": 1798195528.63941,
+  "لو كاريتيه جل استحمام مرطب 500 مل غني|70.00": 1798195824.4104853,
+  "قطاعه خضروات احترافيه متعدده الوظايف 16 في 1،|195.00": 1798195824.4104853
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34799": 1797936628.143035,
-   "EgyDiscounts/14398": 1797936628.143035,
    "Mego_Reviews/34800": 1797937228.8674893,
    "EgyDiscounts/14399": 1797937228.8674893,
    "Mego_Reviews/34801": 1797937528.7773788,
@@ -16384,7 +16384,9 @@
    "Deals3alMashy/19732": 1798192529.4768102,
    "Deals3alMashy/19733": 1798192529.4768102,
    "Deals3alMashy/19734": 1798195528.63941,
-   "Deals3alMashy/19735": 1798195528.63941
+   "Deals3alMashy/19735": 1798195528.63941,
+   "Deals3alMashy/19736": 1798195824.4104853,
+   "Deals3alMashy/19737": 1798195824.4104853
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18380,24 +18382,24 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 2949,
+    "lead_read.Mego_Reviews": 2968,
     "lead_new.Mego_Reviews": 26,
-    "lead_read.Deals3alMashy": 3100,
-    "lead_new.Deals3alMashy": 37,
-    "lead_read.EgyDiscounts": 2945,
+    "lead_read.Deals3alMashy": 3120,
+    "lead_new.Deals3alMashy": 39,
+    "lead_read.EgyDiscounts": 2964,
     "lead_new.EgyDiscounts": 6,
-    "lead_read.AmazonEgyptOffers": 3100,
+    "lead_read.AmazonEgyptOffers": 3120,
     "lead_new.AmazonEgyptOffers": 33,
     "skip_on_channel": 25,
-    "direct_image_source": 44,
+    "direct_image_source": 46,
     "lead_published.AmazonEgyptOffers": 9,
     "direct_grouped": 11,
-    "fb_skipped_cap": 42,
+    "fb_skipped_cap": 44,
     "lead_published.Mego_Reviews": 12,
-    "direct_single": 33,
+    "direct_single": 35,
     "direct_deferred_run_cap": 22,
     "direct_edited_reprocess": 7,
-    "lead_published.Deals3alMashy": 19,
+    "lead_published.Deals3alMashy": 21,
     "lead_published.EgyDiscounts": 4,
     "direct_split": 17,
     "direct_skip_duplicate_product": 5,
@@ -18406,17 +18408,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T12:45:53+02:00",
+   "at": "2026-12-25T12:50:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
+    "lead_new.Deals3alMashy": 2,
     "direct_image_source": 2,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -24040,6 +24041,14 @@
    "Deals3alMashy/19735": {
     "h": "5befd30e085ddd96",
     "t": 1798195528.63941
+   },
+   "Deals3alMashy/19736": {
+    "h": "14024e0e262f9fc7",
+    "t": 1798195824.4104853
+   },
+   "Deals3alMashy/19737": {
+    "h": "aeea6c7cf9d4442e",
+    "t": 1798195824.4104853
    }
   },
   "done": {
@@ -29584,6 +29593,24 @@
       "price": 985.0
      }
     }
+   },
+   "Deals3alMashy/19736": {
+    "t": 1798195824.4104853,
+    "deals": {
+     "B0DMT418T9": {
+      "seg": "6b5714847df716cf",
+      "price": 70.0
+     }
+    }
+   },
+   "Deals3alMashy/19737": {
+    "t": 1798195824.4104853,
+    "deals": {
+     "B0B41NL1JC": {
+      "seg": "47c20d15fc6dcdc8",
+      "price": 195.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34156,6 +34183,28 @@
     "price": 985.0,
     "list_price": 1313.0,
     "disc": 24
+   },
+   "3934": {
+    "fp": "لو كاريتيه جل استحمام مرطب 500 مل غني|70.00",
+    "hash": "20f3230c737a56e8",
+    "t": 1798195824.4104853,
+    "asin": "B0DMT418T9",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DMT418T9?th=1&psc=1&tag=offershunte0f-21",
+    "price": 70.0,
+    "list_price": 117.0,
+    "disc": 40
+   },
+   "3935": {
+    "fp": "قطاعه خضروات احترافيه متعدده الوظايف 16 في 1،|195.00",
+    "hash": "c2f60def25fe36cf",
+    "t": 1798195824.4104853,
+    "asin": "B0B41NL1JC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0B41NL1JC?tag=offershunte0f-21",
+    "price": 195.0,
+    "list_price": 259.0,
+    "disc": 24
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -34633,8 +34682,8 @@
     "نعومه",
     "فايقه"
    ],
-   "price": 70.57,
-   "t": 1798013738.919462,
+   "price": 70.0,
+   "t": 1798195824.4104853,
    "asin": "B0DMT418T9"
   },
   "B0CCPDF31L": {
@@ -40900,6 +40949,32 @@
    "price": 985.0,
    "t": 1798195528.63941,
    "asin": "B08WJJHJMD"
+  },
+  "B0B41NL1JC": {
+   "tokens": [
+    "قطاعه",
+    "خضروات",
+    "احترافيه",
+    "متعدده",
+    "الوظايف",
+    "16",
+    "في",
+    "قطاعه",
+    "خضروات",
+    "للمطبخ",
+    "مع",
+    "شفرات",
+    "قطاعه",
+    "ثوم",
+    "وجزر",
+    "وبصل",
+    "مع",
+    "حاويه",
+    "رمادي"
+   ],
+   "price": 195.0,
+   "t": 1798195824.4104853,
+   "asin": "B0B41NL1JC"
   }
  },
  "price_history": {
