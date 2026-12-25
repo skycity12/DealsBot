@@ -12859,6 +12859,10 @@
   "grp:c9b48ecb4422f415": {
    "price": 1.0,
    "t": 1798184133.8283207
+  },
+  "B0FVY7SV7K": {
+   "price": 37.0,
+   "t": 1798185649.6184425
   }
  },
  "fps": {
@@ -15598,11 +15602,11 @@
   "ديفاكتو شرابات رياضيه قطنيه للرجال من 3 قطع|99.00": 1798155929.4870467,
   "شاحن من انكر بمنفذ usb متوافق مع ايفون|405.00": 1798156534.0072734,
   "سماعات اذن داخليه طراز p41i بالغاء ضوضاء تكيفي|1965.00": 1798182331.4925776,
-  "اوكسي 8 كجم 1 كجم|449.00": 1798183229.0105617
+  "اوكسي 8 كجم 1 كجم|449.00": 1798183229.0105617,
+  "شوكولاته داكنه بالبندق الفرعوني من ايفري مومنت|37.00": 1798185645.510418
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34786": 1797926431.6490216,
    "Mego_Reviews/34787": 1797927927.8476908,
    "Mego_Reviews/34788": 1797928528.6904578,
    "Mego_Reviews/34789": 1797930042.1280642,
@@ -16349,7 +16353,8 @@
    "Deals3alMashy/19726": 1798182331.4925776,
    "Mego_Reviews/34989": 1798183229.0105617,
    "Deals3alMashy/19727": 1798184127.7679045,
-   "Mego_Reviews/34990": 1798185343.3895204
+   "Mego_Reviews/34990": 1798185343.3895204,
+   "Mego_Reviews/34991": 1798185645.510418
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18345,21 +18350,21 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 2299,
-    "lead_new.Mego_Reviews": 15,
-    "lead_read.Deals3alMashy": 2420,
+    "lead_read.Mego_Reviews": 2318,
+    "lead_new.Mego_Reviews": 16,
+    "lead_read.Deals3alMashy": 2440,
     "lead_new.Deals3alMashy": 26,
-    "lead_read.EgyDiscounts": 2299,
+    "lead_read.EgyDiscounts": 2318,
     "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 2420,
+    "lead_read.AmazonEgyptOffers": 2440,
     "lead_new.AmazonEgyptOffers": 33,
     "skip_on_channel": 18,
-    "direct_image_source": 31,
+    "direct_image_source": 32,
     "lead_published.AmazonEgyptOffers": 9,
     "direct_grouped": 10,
-    "fb_skipped_cap": 30,
-    "lead_published.Mego_Reviews": 5,
-    "direct_single": 21,
+    "fb_skipped_cap": 31,
+    "lead_published.Mego_Reviews": 6,
+    "direct_single": 22,
     "direct_deferred_run_cap": 18,
     "direct_edited_reprocess": 3,
     "lead_published.Deals3alMashy": 13,
@@ -18371,11 +18376,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T09:55:47+02:00",
+   "at": "2026-12-25T10:00:57+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -23937,6 +23945,10 @@
    "Mego_Reviews/34990": {
     "h": "68cb5f423fc82777",
     "t": 1798185343.3895204
+   },
+   "Mego_Reviews/34991": {
+    "h": "184085b0127944ff",
+    "t": 1798185645.510418
    }
   },
   "done": {
@@ -29333,6 +29345,15 @@
       "price": 247.0
      }
     }
+   },
+   "Mego_Reviews/34991": {
+    "t": 1798185645.510418,
+    "deals": {
+     "B0FVY7SV7K": {
+      "seg": "9b6f63545c396b57",
+      "price": 37.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33760,6 +33781,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/s?k=B0GMCLT976%7CB0HCW4FR9T%7CB0F194DNX7%7CB0HCW471LN%7CB0DFYJKVXC%7CB0DFYJTVWY&tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "3921": {
+    "fp": "شوكولاته داكنه بالبندق الفرعوني من ايفري مومنت|37.00",
+    "hash": "133afa0b0614dfe5",
+    "t": 1798185645.510418,
+    "asin": "B0FVY7SV7K",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FVY7SV7K?tag=offershunte0f-21",
+    "price": 37.0,
     "list_price": null,
     "disc": 0
    }
@@ -40295,6 +40327,20 @@
    "price": 449.0,
    "t": 1798183229.0105617,
    "asin": "B0B433G4MV"
+  },
+  "B0FVY7SV7K": {
+   "tokens": [
+    "شوكولاته",
+    "داكنه",
+    "بالبندق",
+    "الفرعوني",
+    "من",
+    "ايفري",
+    "مومنت"
+   ],
+   "price": 37.0,
+   "t": 1798185645.510418,
+   "asin": "B0FVY7SV7K"
   }
  },
  "price_history": {
