@@ -11201,8 +11201,8 @@
    "t": 1797936289.2107012
   },
   "B0F8JGNHST": {
-   "price": 150.0,
-   "t": 1797936633.7575152
+   "price": 135.0,
+   "t": 1798205133.5151224
   },
   "B08WJMM3N2": {
    "price": 135.0,
@@ -15723,7 +15723,8 @@
   "ساعه oraimo osw 825n watch 6rn الذكيه، شاشه|956.00": 1798203328.85658,
   "مطحنه وماكينه تحضير الاسبريسو من ويننج ستار 15|10637.00": 1798204229.5600295,
   "مصابيح ليد للسياره 8 الوان مع موسيقي حساسه|163.00": 1798204840.5540524,
-  "شنطه ظهر اساسيه للجنسين مع سوسته اماميه، شنطه|330.00": 1798204840.5540524
+  "شنطه ظهر اساسيه للجنسين مع سوسته اماميه، شنطه|330.00": 1798204840.5540524,
+  "جل غسيل اوتوماتيك فيلفيتا برايحه العود الشرقي 3|135.00": 1798205128.2914648
  },
  "leads": {
   "posts": {
@@ -16463,7 +16464,9 @@
    "EgyDiscounts/14498": 1798204229.5600295,
    "Deals3alMashy/19744": 1798204840.5540524,
    "Deals3alMashy/19745": 1798204840.5540524,
-   "Deals3alMashy/19746": 1798204840.5540524
+   "Deals3alMashy/19746": 1798204840.5540524,
+   "Mego_Reviews/35001": 1798205128.2914648,
+   "EgyDiscounts/14499": 1798205128.2914648
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18459,21 +18462,21 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 3538,
-    "lead_new.Mego_Reviews": 27,
-    "lead_read.Deals3alMashy": 3720,
+    "lead_read.Mego_Reviews": 3557,
+    "lead_new.Mego_Reviews": 28,
+    "lead_read.Deals3alMashy": 3740,
     "lead_new.Deals3alMashy": 48,
-    "lead_read.EgyDiscounts": 3544,
-    "lead_new.EgyDiscounts": 16,
-    "lead_read.AmazonEgyptOffers": 3720,
+    "lead_read.EgyDiscounts": 3564,
+    "lead_new.EgyDiscounts": 17,
+    "lead_read.AmazonEgyptOffers": 3740,
     "lead_new.AmazonEgyptOffers": 51,
-    "skip_on_channel": 37,
-    "direct_image_source": 63,
+    "skip_on_channel": 38,
+    "direct_image_source": 64,
     "lead_published.AmazonEgyptOffers": 16,
     "direct_grouped": 13,
-    "fb_skipped_cap": 64,
-    "lead_published.Mego_Reviews": 13,
-    "direct_single": 54,
+    "fb_skipped_cap": 65,
+    "lead_published.Mego_Reviews": 14,
+    "direct_single": 55,
     "direct_deferred_run_cap": 29,
     "direct_edited_reprocess": 8,
     "lead_published.Deals3alMashy": 27,
@@ -18489,19 +18492,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T15:21:04+02:00",
+   "at": "2026-12-25T15:25:42+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_skip_no_title": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "skip_on_channel": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -24251,6 +24254,14 @@
    "Deals3alMashy/19746": {
     "h": "8dfebdf83fbf41d6",
     "t": 1798204840.5540524
+   },
+   "Mego_Reviews/35001": {
+    "h": "5f9d52d63335304c",
+    "t": 1798205128.2914648
+   },
+   "EgyDiscounts/14499": {
+    "h": "3655b4220d4f6c40",
+    "t": 1798205128.2914648
    }
   },
   "done": {
@@ -30102,6 +30113,24 @@
       "price": 2206.0
      }
     }
+   },
+   "Mego_Reviews/35001": {
+    "t": 1798205128.2914648,
+    "deals": {
+     "B0F8JGNHST": {
+      "seg": "9588fa5d1e384110",
+      "price": 135.0
+     }
+    }
+   },
+   "EgyDiscounts/14499": {
+    "t": 1798205128.2914648,
+    "deals": {
+     "B0F8JGNHST": {
+      "seg": "8274ff9d11cb87d1",
+      "price": 150.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34927,6 +34956,17 @@
     "price": 330.0,
     "list_price": 499.0,
     "disc": 33
+   },
+   "3957": {
+    "fp": "جل غسيل اوتوماتيك فيلفيتا برايحه العود الشرقي 3|135.00",
+    "hash": "7087a3c7e05bb40b",
+    "t": 1798205128.2914648,
+    "asin": "B0F8JGNHST",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F8JGNHST?tag=offershunte0f-21",
+    "price": 135.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -42029,6 +42069,22 @@
    "price": 330.0,
    "t": 1798204840.5540524,
    "asin": "B0GMXVFYBX"
+  },
+  "B0F8JGNHST": {
+   "tokens": [
+    "جل",
+    "غسيل",
+    "اوتوماتيك",
+    "فيلفيتا",
+    "برايحه",
+    "العود",
+    "الشرقي",
+    "لتر",
+    "كيلو"
+   ],
+   "price": 135.0,
+   "t": 1798205128.2914648,
+   "asin": "B0F8JGNHST"
   }
  },
  "price_history": {
