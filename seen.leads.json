@@ -13127,6 +13127,10 @@
   "B0FL9YHBJP": {
    "price": 230.0,
    "t": 1798222250.3010442
+  },
+  "B09VJ479PB": {
+   "price": 188.0,
+   "t": 1798222849.5911126
   }
  },
  "fps": {
@@ -15944,11 +15948,11 @@
   "راس دش من ديمياويكينغ|54.00": 1798221329.0397718,
   "طقم سكاكين من ايكيا، 3 قطع|299.00": 1798221631.1804354,
   "قهوه امتنان تركي ساده وسط 200 جم، غير|159.58": 1798222229.2228956,
-  "قهوه فرنساوي من ابو عوف، 100 جرام عبوه|230.00": 1798222229.2228956
+  "قهوه فرنساوي من ابو عوف، 100 جرام عبوه|230.00": 1798222229.2228956,
+  "جل زيت مرطب للاطفال برايحه الزهور المنعشه من|188.00": 1798222842.895317
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24281": 1797963631.9718475,
    "Mego_Reviews/34826": 1797963929.7808855,
    "Deals3alMashy/19514": 1797963929.7808855,
    "AmazonEgyptOffers/24282": 1797963929.7808855,
@@ -16690,7 +16694,8 @@
    "Deals3alMashy/19779": 1798221631.1804354,
    "Deals3alMashy/19780": 1798221631.1804354,
    "AmazonEgyptOffers/24485": 1798222229.2228956,
-   "AmazonEgyptOffers/24486": 1798222229.2228956
+   "AmazonEgyptOffers/24486": 1798222229.2228956,
+   "Deals3alMashy/19781": 1798222842.895317
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18686,24 +18691,24 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4659,
+    "lead_read.Mego_Reviews": 4678,
     "lead_new.Mego_Reviews": 34,
-    "lead_read.Deals3alMashy": 4890,
-    "lead_new.Deals3alMashy": 86,
-    "lead_read.EgyDiscounts": 4578,
+    "lead_read.Deals3alMashy": 4908,
+    "lead_new.Deals3alMashy": 87,
+    "lead_read.EgyDiscounts": 4595,
     "lead_new.EgyDiscounts": 47,
-    "lead_read.AmazonEgyptOffers": 4900,
+    "lead_read.AmazonEgyptOffers": 4920,
     "lead_new.AmazonEgyptOffers": 99,
     "skip_on_channel": 55,
-    "direct_image_source": 109,
+    "direct_image_source": 110,
     "lead_published.AmazonEgyptOffers": 31,
     "direct_grouped": 23,
-    "fb_skipped_cap": 117,
+    "fb_skipped_cap": 118,
     "lead_published.Mego_Reviews": 18,
-    "direct_single": 100,
+    "direct_single": 101,
     "direct_deferred_run_cap": 68,
     "direct_edited_reprocess": 9,
-    "lead_published.Deals3alMashy": 51,
+    "lead_published.Deals3alMashy": 52,
     "lead_published.EgyDiscounts": 23,
     "direct_split": 75,
     "direct_skip_duplicate_product": 12,
@@ -18717,12 +18722,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T20:15:34+02:00",
+   "at": "2026-12-25T20:21:00+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 18,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -24810,6 +24819,10 @@
    "AmazonEgyptOffers/24486": {
     "h": "10e63a70f68acadb",
     "t": 1798222229.2228956
+   },
+   "Deals3alMashy/19781": {
+    "h": "99ba4a9c397d1a4e",
+    "t": 1798222842.895317
    }
   },
   "done": {
@@ -31462,6 +31475,15 @@
       "price": 230.0
      }
     }
+   },
+   "Deals3alMashy/19781": {
+    "t": 1798222842.895317,
+    "deals": {
+     "B09VJ479PB": {
+      "seg": "6dc1fa829596e35c",
+      "price": 188.0
+     }
+    }
    }
   },
   "repairs": {
@@ -31489,11 +31511,6 @@
    }
   },
   "published": {
-   "3511": {
-    "fp": "زجاجه مياه ، خاليه من bpa، سعه 900|71.90",
-    "hash": "770e1126fbec5a22",
-    "t": 1797976831.263596
-   },
    "3514": {
     "fp": null,
     "hash": "95773a13c7fcaeb8",
@@ -36888,6 +36905,17 @@
     "price": 230.0,
     "list_price": null,
     "disc": 0
+   },
+   "4013": {
+    "fp": "جل زيت مرطب للاطفال برايحه الزهور المنعشه من|188.00",
+    "hash": "0043f2e49b31b796",
+    "t": 1798222842.895317,
+    "asin": "B09VJ479PB",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09VJ479PB?tag=offershunte0f-21",
+    "price": 188.0,
+    "list_price": 297.0,
+    "disc": 36
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -44725,6 +44753,24 @@
    "price": 230.0,
    "t": 1798222229.2228956,
    "asin": "B0FL9YHBJP"
+  },
+  "B09VJ479PB": {
+   "tokens": [
+    "جل",
+    "زيت",
+    "مرطب",
+    "للاطفال",
+    "برايحه",
+    "الزهور",
+    "المنعشه",
+    "من",
+    "جونسون",
+    "200",
+    "مل"
+   ],
+   "price": 188.0,
+   "t": 1798222842.895317,
+   "asin": "B09VJ479PB"
   }
  },
  "price_history": {
