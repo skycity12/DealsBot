@@ -12903,6 +12903,10 @@
   "B0H4LNZP8H": {
    "price": 18999.0,
    "t": 1798199464.7659721
+  },
+  "B0FMR7H8FT": {
+   "price": 948.0,
+   "t": 1798199748.8540194
   }
  },
  "fps": {
@@ -15660,11 +15664,11 @@
   "شوكولاته داكنه بطعم الاسبريسو من ايون 90 جم|159.00": 1798196428.5989335,
   "ديفا ميني غسول اليدين الرغوي، برايحه العلكه الفقاعيه،|22.00": 1798198530.6066186,
   "موبايل samsung galaxy a18 4g مساحه 128 رام|13999.00": 1798199441.0018334,
-  "جوال سامسونج جالكسي a27 بشبكه 5g، سعه تخزين|18999.00": 1798199441.0018334
+  "جوال سامسونج جالكسي a27 بشبكه 5g، سعه تخزين|18999.00": 1798199441.0018334,
+  "ساعه ذكيه 6 osw 807 من اورايمو شاشه|948.00": 1798199739.391329
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24249": 1797940528.2824552,
    "AmazonEgyptOffers/24250": 1797940829.981308,
    "AmazonEgyptOffers/24251": 1797941146.442158,
    "Mego_Reviews/34804": 1797941449.0260694,
@@ -16400,7 +16404,8 @@
    "AmazonEgyptOffers/24455": 1798198530.6066186,
    "AmazonEgyptOffers/24456": 1798199441.0018334,
    "AmazonEgyptOffers/24457": 1798199441.0018334,
-   "AmazonEgyptOffers/24458": 1798199441.0018334
+   "AmazonEgyptOffers/24458": 1798199441.0018334,
+   "AmazonEgyptOffers/24459": 1798199739.391329
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18396,21 +18401,21 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 3196,
+    "lead_read.Mego_Reviews": 3215,
     "lead_new.Mego_Reviews": 26,
-    "lead_read.Deals3alMashy": 3360,
+    "lead_read.Deals3alMashy": 3380,
     "lead_new.Deals3alMashy": 43,
-    "lead_read.EgyDiscounts": 3192,
+    "lead_read.EgyDiscounts": 3211,
     "lead_new.EgyDiscounts": 6,
-    "lead_read.AmazonEgyptOffers": 3360,
-    "lead_new.AmazonEgyptOffers": 40,
+    "lead_read.AmazonEgyptOffers": 3380,
+    "lead_new.AmazonEgyptOffers": 41,
     "skip_on_channel": 29,
-    "direct_image_source": 51,
-    "lead_published.AmazonEgyptOffers": 12,
+    "direct_image_source": 52,
+    "lead_published.AmazonEgyptOffers": 13,
     "direct_grouped": 12,
-    "fb_skipped_cap": 48,
+    "fb_skipped_cap": 49,
     "lead_published.Mego_Reviews": 12,
-    "direct_single": 39,
+    "direct_single": 40,
     "direct_deferred_run_cap": 22,
     "direct_edited_reprocess": 7,
     "lead_published.Deals3alMashy": 23,
@@ -18423,7 +18428,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T13:51:11+02:00",
+   "at": "2026-12-25T13:55:57+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
@@ -18432,12 +18437,11 @@
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "skip_on_channel": 1
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -24109,6 +24113,10 @@
    "AmazonEgyptOffers/24458": {
     "h": "1fa73e084b8c7cfa",
     "t": 1798199441.0018334
+   },
+   "AmazonEgyptOffers/24459": {
+    "h": "913022ee15b63715",
+    "t": 1798199739.391329
    }
   },
   "done": {
@@ -29770,6 +29778,15 @@
       "price": 18999.0
      }
     }
+   },
+   "AmazonEgyptOffers/24459": {
+    "t": 1798199739.391329,
+    "deals": {
+     "B0FMR7H8FT": {
+      "seg": "7407cdc5280c303c",
+      "price": 948.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34417,6 +34434,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0H4LNZP8H?tag=offershunte0f-21",
     "price": 18999.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3941": {
+    "fp": "ساعه ذكيه 6 osw 807 من اورايمو شاشه|948.00",
+    "hash": "f68209a47bf95823",
+    "t": 1798199739.391329,
+    "asin": "B0FMR7H8FT",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FMR7H8FT?tag=offershunte0f-21",
+    "price": 948.0,
     "list_price": null,
     "disc": 0
    }
@@ -41255,6 +41283,43 @@
    "price": 18999.0,
    "t": 1798199441.0018334,
    "asin": "B0H4LNZP8H"
+  },
+  "B0FMR7H8FT": {
+   "tokens": [
+    "ساعه",
+    "ذكيه",
+    "osw",
+    "807",
+    "من",
+    "اورايمو",
+    "شاشه",
+    "لمس",
+    "كامله",
+    "04",
+    "انش",
+    "مكالمات",
+    "بلوتوث",
+    "معدل",
+    "ضربات",
+    "القلب",
+    "مراقبه",
+    "تشبع",
+    "الاكسجين",
+    "في",
+    "الدم",
+    "والتوتر",
+    "اكثر",
+    "من",
+    "105",
+    "وضع",
+    "رياضي",
+    "تصنيف",
+    "ip68",
+    "اسود"
+   ],
+   "price": 948.0,
+   "t": 1798199739.391329,
+   "asin": "B0FMR7H8FT"
   }
  },
  "price_history": {
