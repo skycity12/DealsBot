@@ -12943,6 +12943,14 @@
   "grp:1481d68cf1e73545": {
    "price": 1.0,
    "t": 1798203636.8078456
+  },
+  "B08YNQZMHC": {
+   "price": 163.0,
+   "t": 1798204845.2687407
+  },
+  "B0GMXVFYBX": {
+   "price": 330.0,
+   "t": 1798204856.8987572
   }
  },
  "fps": {
@@ -15713,12 +15721,12 @@
   "شاور جل ديفا 4 لتر|234.00": 1798203028.0214791,
   "ريلكسيشن|36.00": 1798203328.85658,
   "ساعه oraimo osw 825n watch 6rn الذكيه، شاشه|956.00": 1798203328.85658,
-  "مطحنه وماكينه تحضير الاسبريسو من ويننج ستار 15|10637.00": 1798204229.5600295
+  "مطحنه وماكينه تحضير الاسبريسو من ويننج ستار 15|10637.00": 1798204229.5600295,
+  "مصابيح ليد للسياره 8 الوان مع موسيقي حساسه|163.00": 1798204840.5540524,
+  "شنطه ظهر اساسيه للجنسين مع سوسته اماميه، شنطه|330.00": 1798204840.5540524
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34809": 1797945629.2798736,
-   "Deals3alMashy/19473": 1797945629.2798736,
    "Deals3alMashy/19474": 1797946830.972644,
    "AmazonEgyptOffers/24256": 1797946830.972644,
    "Deals3alMashy/19475": 1797947426.5250137,
@@ -16452,7 +16460,10 @@
    "EgyDiscounts/14496": 1798203328.85658,
    "AmazonEgyptOffers/24464": 1798203328.85658,
    "Mego_Reviews/35000": 1798203630.8970819,
-   "EgyDiscounts/14498": 1798204229.5600295
+   "EgyDiscounts/14498": 1798204229.5600295,
+   "Deals3alMashy/19744": 1798204840.5540524,
+   "Deals3alMashy/19745": 1798204840.5540524,
+   "Deals3alMashy/19746": 1798204840.5540524
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18448,24 +18459,24 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 3519,
+    "lead_read.Mego_Reviews": 3538,
     "lead_new.Mego_Reviews": 27,
-    "lead_read.Deals3alMashy": 3700,
-    "lead_new.Deals3alMashy": 45,
-    "lead_read.EgyDiscounts": 3524,
+    "lead_read.Deals3alMashy": 3720,
+    "lead_new.Deals3alMashy": 48,
+    "lead_read.EgyDiscounts": 3544,
     "lead_new.EgyDiscounts": 16,
-    "lead_read.AmazonEgyptOffers": 3700,
+    "lead_read.AmazonEgyptOffers": 3720,
     "lead_new.AmazonEgyptOffers": 51,
     "skip_on_channel": 37,
-    "direct_image_source": 61,
+    "direct_image_source": 63,
     "lead_published.AmazonEgyptOffers": 16,
     "direct_grouped": 13,
-    "fb_skipped_cap": 62,
+    "fb_skipped_cap": 64,
     "lead_published.Mego_Reviews": 13,
-    "direct_single": 52,
+    "direct_single": 54,
     "direct_deferred_run_cap": 29,
     "direct_edited_reprocess": 8,
-    "lead_published.Deals3alMashy": 25,
+    "lead_published.Deals3alMashy": 27,
     "lead_published.EgyDiscounts": 11,
     "direct_split": 34,
     "direct_skip_duplicate_product": 6,
@@ -18473,16 +18484,22 @@
     "direct_skip_quiet": 11,
     "direct_skip_duplicate_caption": 1,
     "direct_skip_no_product": 1,
-    "direct_image_source_split": 4
+    "direct_image_source_split": 4,
+    "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2026-12-25T15:15:36+02:00",
+   "at": "2026-12-25T15:21:04+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_skip_no_title": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -24222,6 +24239,18 @@
    "EgyDiscounts/14498": {
     "h": "eb3d80e20fe2587b",
     "t": 1798204229.5600295
+   },
+   "Deals3alMashy/19744": {
+    "h": "162a2e97e3da4e29",
+    "t": 1798204840.5540524
+   },
+   "Deals3alMashy/19745": {
+    "h": "bfda503d336faab6",
+    "t": 1798204840.5540524
+   },
+   "Deals3alMashy/19746": {
+    "h": "8dfebdf83fbf41d6",
+    "t": 1798204840.5540524
    }
   },
   "done": {
@@ -30046,6 +30075,33 @@
       "price": 10637.0
      }
     }
+   },
+   "Deals3alMashy/19744": {
+    "t": 1798204840.5540524,
+    "deals": {
+     "B08YNQZMHC": {
+      "seg": "aa107299e7d878d6",
+      "price": 163.0
+     }
+    }
+   },
+   "Deals3alMashy/19745": {
+    "t": 1798204840.5540524,
+    "deals": {
+     "B0GMXVFYBX": {
+      "seg": "912d02a487563d76",
+      "price": 330.0
+     }
+    }
+   },
+   "Deals3alMashy/19746": {
+    "t": 1798204840.5540524,
+    "deals": {
+     "B0BWMYVPLH": {
+      "seg": "0389da7e3933e214",
+      "price": 2206.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34849,6 +34905,28 @@
     "price": 10637.0,
     "list_price": null,
     "disc": 0
+   },
+   "3955": {
+    "fp": "مصابيح ليد للسياره 8 الوان مع موسيقي حساسه|163.00",
+    "hash": "4b5d765fe7786b4d",
+    "t": 1798204840.5540524,
+    "asin": "B08YNQZMHC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08YNQZMHC?tag=offershunte0f-21",
+    "price": 163.0,
+    "list_price": 184.0,
+    "disc": 11
+   },
+   "3956": {
+    "fp": "شنطه ظهر اساسيه للجنسين مع سوسته اماميه، شنطه|330.00",
+    "hash": "4469b3c311c24725",
+    "t": 1798204840.5540524,
+    "asin": "B0GMXVFYBX",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GMXVFYBX?tag=offershunte0f-21",
+    "price": 330.0,
+    "list_price": 499.0,
+    "disc": 33
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -41897,6 +41975,60 @@
    "price": 956.0,
    "t": 1798203328.85658,
    "asin": "B0HBNLP293"
+  },
+  "B08YNQZMHC": {
+   "tokens": [
+    "مصابيح",
+    "ليد",
+    "للسياره",
+    "الوان",
+    "مع",
+    "موسيقي",
+    "حساسه",
+    "وجهاز",
+    "تحكم",
+    "عن",
+    "بعد"
+   ],
+   "price": 163.0,
+   "t": 1798204840.5540524,
+   "asin": "B08YNQZMHC"
+  },
+  "B0GMXVFYBX": {
+   "tokens": [
+    "شنطه",
+    "ظهر",
+    "اساسيه",
+    "للجنسين",
+    "مع",
+    "سوسته",
+    "اماميه",
+    "شنطه",
+    "ظهر",
+    "متينه",
+    "ومقاومه",
+    "للماء",
+    "للمدرسه",
+    "والجيم",
+    "والعمل",
+    "والاستخدام",
+    "اليومي",
+    "من",
+    "فورس",
+    "اسود",
+    "وسوسته",
+    "بلون",
+    "ازرق",
+    "teal",
+    "مقاس",
+    "44",
+    "30",
+    "18",
+    "سم"
+   ],
+   "price": 330.0,
+   "t": 1798204840.5540524,
+   "asin": "B0GMXVFYBX"
   }
  },
  "price_history": {
