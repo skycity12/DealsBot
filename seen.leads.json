@@ -13011,6 +13011,10 @@
   "B07DVGGMCL": {
    "price": 32.79,
    "t": 1798211741.3246224
+  },
+  "B0H9YTKYHH": {
+   "price": 1800.0,
+   "t": 1798212640.22515
   }
  },
  "fps": {
@@ -15796,7 +15800,8 @@
   "مكواه بخار للملابس من بلاك اند ديكر، 2|6477.00": 1798210827.7809553,
   "شنطه دفل لينير داف اكس اس للجيم والتدريب|801.00": 1798210827.7809553,
   "الاهرام طقم طواجن فرن مستطيله الومنيوم نقي كلاسيك|445.00": 1798211133.432991,
-  "ارز مصري من المطبخ 1 كيلو|32.79": 1798211734.3625734
+  "ارز مصري من المطبخ 1 كيلو|32.79": 1798211734.3625734,
+  "والطقم ده|1800.00": 1798212632.1031203
  },
  "leads": {
   "posts": {
@@ -16540,7 +16545,8 @@
    "Deals3alMashy/19759": 1798211133.432991,
    "Deals3alMashy/19760": 1798211133.432991,
    "EgyDiscounts/14516": 1798211133.432991,
-   "AmazonEgyptOffers/24475": 1798211734.3625734
+   "AmazonEgyptOffers/24475": 1798211734.3625734,
+   "EgyDiscounts/14517": 1798212632.1031203
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18536,25 +18542,25 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4013,
+    "lead_read.Mego_Reviews": 4032,
     "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 4220,
+    "lead_read.Deals3alMashy": 4240,
     "lead_new.Deals3alMashy": 65,
-    "lead_read.EgyDiscounts": 4007,
-    "lead_new.EgyDiscounts": 32,
-    "lead_read.AmazonEgyptOffers": 4220,
+    "lead_read.EgyDiscounts": 4024,
+    "lead_new.EgyDiscounts": 33,
+    "lead_read.AmazonEgyptOffers": 4240,
     "lead_new.AmazonEgyptOffers": 66,
     "skip_on_channel": 45,
-    "direct_image_source": 80,
+    "direct_image_source": 81,
     "lead_published.AmazonEgyptOffers": 22,
     "direct_grouped": 17,
-    "fb_skipped_cap": 80,
+    "fb_skipped_cap": 81,
     "lead_published.Mego_Reviews": 14,
-    "direct_single": 68,
+    "direct_single": 69,
     "direct_deferred_run_cap": 36,
     "direct_edited_reprocess": 9,
     "lead_published.Deals3alMashy": 36,
-    "lead_published.EgyDiscounts": 13,
+    "lead_published.EgyDiscounts": 14,
     "direct_split": 42,
     "direct_skip_duplicate_product": 10,
     "direct_skip_review": 23,
@@ -18566,14 +18572,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T17:25:30+02:00",
+   "at": "2026-12-25T17:30:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -24491,6 +24501,10 @@
    "AmazonEgyptOffers/24475": {
     "h": "00eedd5dfa975f98",
     "t": 1798211734.3625734
+   },
+   "EgyDiscounts/14517": {
+    "h": "ad7cea77f59d80f7",
+    "t": 1798212632.1031203
    }
   },
   "done": {
@@ -30731,6 +30745,15 @@
       "price": 32.79
      }
     }
+   },
+   "EgyDiscounts/14517": {
+    "t": 1798212632.1031203,
+    "deals": {
+     "B0H9YTKYHH": {
+      "seg": "0ea9a9be07693b7b",
+      "price": 1800.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35752,6 +35775,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B07DVGGMCL?th=1&tag=offershunte0f-21",
     "price": 32.79,
+    "list_price": null,
+    "disc": 0
+   },
+   "3975": {
+    "fp": "والطقم ده|1800.00",
+    "hash": "454b13d3a158d631",
+    "t": 1798212632.1031203,
+    "asin": "B0H9YTKYHH",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H9YTKYHH?tag=offershunte0f-21",
+    "price": 1800.0,
     "list_price": null,
     "disc": 0
    }
@@ -43116,6 +43150,15 @@
    "price": 32.79,
    "t": 1798211734.3625734,
    "asin": "B07DVGGMCL"
+  },
+  "B0H9YTKYHH": {
+   "tokens": [
+    "والطقم",
+    "ده"
+   ],
+   "price": 1800.0,
+   "t": 1798212632.1031203,
+   "asin": "B0H9YTKYHH"
   }
  },
  "price_history": {
