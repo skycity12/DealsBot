@@ -11658,7 +11658,7 @@
   },
   "B0HDZ3XY2V": {
    "price": 149.0,
-   "t": 1798013462.698682
+   "t": 1798209936.8010662
   },
   "B0FY2YDSQY": {
    "price": 3499.0,
@@ -15380,7 +15380,7 @@
   "ابريق مياه مزود بفلتر مياه ماكسترا|1055.00": 1798013129.834644,
   "اقلام خط بطرف مزدوج من ستادلر، عبوه واحده|385.00": 1798013430.640161,
   "زجاجه هيليوس اليجانس عازله للحراره سعه 0 5|417.00": 1798013430.640161,
-  "نيبولا مزيل عرق رول اون شيلد للرجال، حمايه|149.00": 1798013430.640161,
+  "نيبولا مزيل عرق رول اون شيلد للرجال، حمايه|149.00": 1798209928.022812,
   "فرن مايكرو اوريمو انفيويف لايت بتشغيل منخفض الضوضاء|3499.00": 1798013430.640161,
   "توفرت كميه وبيخلص بسرعه|649.00": 1798013430.640161,
   "شامبو وبلسم 2 في 1 ادفانس تكنيكس ضد|118.00": 1798013430.640161,
@@ -16506,7 +16506,13 @@
    "EgyDiscounts/14506": 1798209636.0809186,
    "EgyDiscounts/14507": 1798209636.0809186,
    "AmazonEgyptOffers/24472": 1798209636.0809186,
-   "AmazonEgyptOffers/24473": 1798209636.0809186
+   "AmazonEgyptOffers/24473": 1798209636.0809186,
+   "Deals3alMashy/19755": 1798209928.022812,
+   "EgyDiscounts/14509": 1798209928.022812,
+   "EgyDiscounts/14510": 1798209928.022812,
+   "EgyDiscounts/14511": 1798209928.022812,
+   "EgyDiscounts/14512": 1798209928.022812,
+   "AmazonEgyptOffers/24474": 1798209928.022812
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18502,54 +18508,54 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 3842,
+    "lead_read.Mego_Reviews": 3861,
     "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 4040,
-    "lead_new.Deals3alMashy": 57,
-    "lead_read.EgyDiscounts": 3854,
-    "lead_new.EgyDiscounts": 24,
-    "lead_read.AmazonEgyptOffers": 4040,
-    "lead_new.AmazonEgyptOffers": 64,
-    "skip_on_channel": 43,
+    "lead_read.Deals3alMashy": 4060,
+    "lead_new.Deals3alMashy": 58,
+    "lead_read.EgyDiscounts": 3871,
+    "lead_new.EgyDiscounts": 28,
+    "lead_read.AmazonEgyptOffers": 4060,
+    "lead_new.AmazonEgyptOffers": 65,
+    "skip_on_channel": 44,
     "direct_image_source": 74,
     "lead_published.AmazonEgyptOffers": 21,
     "direct_grouped": 17,
-    "fb_skipped_cap": 74,
+    "fb_skipped_cap": 75,
     "lead_published.Mego_Reviews": 14,
-    "direct_single": 61,
+    "direct_single": 62,
     "direct_deferred_run_cap": 33,
     "direct_edited_reprocess": 9,
-    "lead_published.Deals3alMashy": 31,
+    "lead_published.Deals3alMashy": 32,
     "lead_published.EgyDiscounts": 12,
-    "direct_split": 39,
+    "direct_split": 42,
     "direct_skip_duplicate_product": 10,
-    "direct_skip_review": 17,
+    "direct_skip_review": 21,
     "direct_skip_quiet": 11,
-    "direct_skip_duplicate_caption": 1,
+    "direct_skip_duplicate_caption": 3,
     "direct_skip_no_product": 2,
-    "direct_image_source_split": 4,
+    "direct_image_source_split": 5,
     "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2026-12-25T16:41:09+02:00",
+   "at": "2026-12-25T16:45:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 2,
-    "direct_image_source": 2,
-    "lead_published.EgyDiscounts": 1,
-    "direct_grouped": 2,
-    "fb_skipped_cap": 2,
-    "direct_skip_review": 1,
+    "lead_new.Deals3alMashy": 1,
+    "direct_split": 3,
+    "direct_image_source_split": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "direct_skip_duplicate_caption": 2,
+    "lead_read.EgyDiscounts": 17,
+    "lead_new.EgyDiscounts": 4,
+    "direct_skip_review": 4,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
-    "skip_on_channel": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 1
+    "lead_new.AmazonEgyptOffers": 1,
+    "skip_on_channel": 1
    }
   },
   "block_log": [
@@ -24405,6 +24411,30 @@
    "AmazonEgyptOffers/24473": {
     "h": "4b3383a8238b6115",
     "t": 1798209636.0809186
+   },
+   "Deals3alMashy/19755": {
+    "h": "c091411b7832bdaf",
+    "t": 1798209928.022812
+   },
+   "EgyDiscounts/14509": {
+    "h": "499950abca330fa4",
+    "t": 1798209928.022812
+   },
+   "EgyDiscounts/14510": {
+    "h": "26c1d5ff2a99f7d8",
+    "t": 1798209928.022812
+   },
+   "EgyDiscounts/14511": {
+    "h": "95d9999f13975b1e",
+    "t": 1798209928.022812
+   },
+   "EgyDiscounts/14512": {
+    "h": "12135f57e415b712",
+    "t": 1798209928.022812
+   },
+   "AmazonEgyptOffers/24474": {
+    "h": "39996ad648674e22",
+    "t": 1798209928.022812
    }
   },
   "done": {
@@ -30502,6 +30532,68 @@
       "price": null
      }
     }
+   },
+   "Deals3alMashy/19755": {
+    "t": 1798209928.022812,
+    "deals": {
+     "B0HDZ3XY2V": {
+      "seg": "86d67190bfaa9493",
+      "price": 149.0
+     },
+     "B0FSDNYJD2": {
+      "seg": "678da4b85a058ab0",
+      "price": 149.0
+     },
+     "B006EHVDWW": {
+      "seg": "eda970fdd2c74495",
+      "price": 149.0
+     }
+    }
+   },
+   "EgyDiscounts/14509": {
+    "t": 1798209928.022812,
+    "deals": {
+     "B0H9TXQZ3P": {
+      "seg": "19654d98e9a966d7",
+      "price": null
+     }
+    }
+   },
+   "EgyDiscounts/14510": {
+    "t": 1798209928.022812,
+    "deals": {
+     "B0H7XSRR3Z": {
+      "seg": "afefd1f55d4f3c14",
+      "price": null
+     }
+    }
+   },
+   "EgyDiscounts/14511": {
+    "t": 1798209928.022812,
+    "deals": {
+     "B0H6CDYD9H": {
+      "seg": "2fa20d3e63ed46e4",
+      "price": null
+     }
+    }
+   },
+   "EgyDiscounts/14512": {
+    "t": 1798209928.022812,
+    "deals": {
+     "B0H9YQKT1Y": {
+      "seg": "3d1bd3c29d1e006f",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24474": {
+    "t": 1798209928.022812,
+    "deals": {
+     "B0FXH9N788": {
+      "seg": "63548f249088a017",
+      "price": 139.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35448,6 +35540,17 @@
     "price": null,
     "list_price": null,
     "disc": 0
+   },
+   "3968": {
+    "fp": "نيبولا مزيل عرق رول اون شيلد للرجال، حمايه|149.00",
+    "hash": "a17412f2424b83fe",
+    "t": 1798209928.022812,
+    "asin": "B0HDZ3XY2V",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0HDZ3XY2V?tag=offershunte0f-21",
+    "price": 149.0,
+    "list_price": 279.0,
+    "disc": 46
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -35734,7 +35837,7 @@
     "مل"
    ],
    "price": 149.0,
-   "t": 1798013430.640161,
+   "t": 1798209928.022812,
    "asin": "B0HDZ3XY2V"
   },
   "B0FY2YDSQY": {
