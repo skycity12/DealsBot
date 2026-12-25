@@ -13275,6 +13275,14 @@
   "B0H2JH8ZRV": {
    "price": 26782.66,
    "t": 1798235156.0171673
+  },
+  "B09Z5YTC7Z": {
+   "price": 183.0,
+   "t": 1798235434.4266005
+  },
+  "B0FQFJJTHG": {
+   "price": 67116.0,
+   "t": 1798235449.5727477
   }
  },
  "fps": {
@@ -16139,7 +16147,9 @@
   "هيرمان كاتشب بارد 340 جرام|48.00": 1798234829.799395,
   "تيشرت بيسيك عصري للرجال من كوتون|190.00": 1798234829.799395,
   "شويبس اناناس، 320 مل|11.00": 1798235134.1821237,
-  "لابتوب اعمال حديث 15 f1mg، معالج انتل كور|26782.66": 1798235134.1821237
+  "لابتوب اعمال حديث 15 f1mg، معالج انتل كور|26782.66": 1798235134.1821237,
+  "فالكيري قلم تحديد ثنايي الراس رفيع وازميل عريض|183.00": 1798235428.8687372,
+  "ابل ايفون air 256 جيجابايت ابيض سحابي مع|67116.00": 1798235428.8687372
  },
  "leads": {
   "posts": {
@@ -16915,7 +16925,9 @@
    "Deals3alMashy/19803": 1798234829.799395,
    "Deals3alMashy/19804": 1798234829.799395,
    "Mego_Reviews/35019": 1798235134.1821237,
-   "AmazonEgyptOffers/24504": 1798235134.1821237
+   "AmazonEgyptOffers/24504": 1798235134.1821237,
+   "Deals3alMashy/19805": 1798235428.8687372,
+   "AmazonEgyptOffers/24505": 1798235428.8687372
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18911,24 +18923,24 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 5465,
+    "lead_read.Mego_Reviews": 5485,
     "lead_new.Mego_Reviews": 48,
-    "lead_read.Deals3alMashy": 5693,
-    "lead_new.Deals3alMashy": 113,
-    "lead_read.EgyDiscounts": 5272,
+    "lead_read.Deals3alMashy": 5713,
+    "lead_new.Deals3alMashy": 114,
+    "lead_read.EgyDiscounts": 5288,
     "lead_new.EgyDiscounts": 53,
-    "lead_read.AmazonEgyptOffers": 5740,
-    "lead_new.AmazonEgyptOffers": 150,
+    "lead_read.AmazonEgyptOffers": 5760,
+    "lead_new.AmazonEgyptOffers": 153,
     "skip_on_channel": 70,
-    "direct_image_source": 151,
-    "lead_published.AmazonEgyptOffers": 45,
+    "direct_image_source": 153,
+    "lead_published.AmazonEgyptOffers": 46,
     "direct_grouped": 26,
-    "fb_skipped_cap": 167,
+    "fb_skipped_cap": 169,
     "lead_published.Mego_Reviews": 27,
-    "direct_single": 147,
-    "direct_deferred_run_cap": 106,
+    "direct_single": 149,
+    "direct_deferred_run_cap": 108,
     "direct_edited_reprocess": 12,
-    "lead_published.Deals3alMashy": 75,
+    "lead_published.Deals3alMashy": 76,
     "lead_published.EgyDiscounts": 26,
     "direct_split": 91,
     "direct_skip_duplicate_product": 13,
@@ -18942,22 +18954,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T23:46:10+02:00",
+   "at": "2026-12-25T23:51:01+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
+    "lead_new.Mego_Reviews": 0,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 1,
     "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
+    "lead_published.Deals3alMashy": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4,
+    "lead_new.AmazonEgyptOffers": 3,
     "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 3
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -25269,6 +25281,14 @@
    "AmazonEgyptOffers/24504": {
     "h": "10587add21ebcf5e",
     "t": 1798235134.1821237
+   },
+   "Deals3alMashy/19805": {
+    "h": "936f5c951bab2540",
+    "t": 1798235428.8687372
+   },
+   "AmazonEgyptOffers/24505": {
+    "h": "0246096800147ffd",
+    "t": 1798235428.8687372
    }
   },
   "done": {
@@ -32458,6 +32478,24 @@
       "price": 26782.66
      }
     }
+   },
+   "Deals3alMashy/19805": {
+    "t": 1798235428.8687372,
+    "deals": {
+     "B09Z5YTC7Z": {
+      "seg": "afbd877ae5722425",
+      "price": 183.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24505": {
+    "t": 1798235428.8687372,
+    "deals": {
+     "B0FQFJJTHG": {
+      "seg": "d92c8bee997d1d27",
+      "price": 67116.0
+     }
+    }
    }
   },
   "repairs": {
@@ -32485,28 +32523,6 @@
    }
   },
   "published": {
-   "3563": {
-    "fp": "اضافات زيت لحمايه المحرك من ليكوي مولي زيت|540.00",
-    "hash": "a92feec266cde19a",
-    "t": 1798021832.444708,
-    "asin": "B00EOTSSNY",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B00EOTSSNY?tag=offershunte0f-21",
-    "price": 540.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3564": {
-    "fp": "عجان ستاند 3 في 1 1200 وات 6|4996.00",
-    "hash": "533db1f097935a52",
-    "t": 1798021832.444708,
-    "asin": "B09FZLP55B",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09FZLP55B?th=1&psc=1&tag=offershunte0f-21",
-    "price": 4996.0,
-    "list_price": 7315.0,
-    "disc": 31
-   },
    "3565": {
     "fp": "ميزان الكتروني محمول يعلق علي الامتعه والسفر بشاشه|155.00",
     "hash": "0f677457ef99bb09",
@@ -37982,6 +37998,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0H2JH8ZRV?tag=offershunte0f-21",
     "price": 26782.66,
+    "list_price": null,
+    "disc": 0
+   },
+   "4063": {
+    "fp": "فالكيري قلم تحديد ثنايي الراس رفيع وازميل عريض|183.00",
+    "hash": "8fb95a997c541cdb",
+    "t": 1798235428.8687372,
+    "asin": "B09Z5YTC7Z",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09Z5YTC7Z?th=1&tag=offershunte0f-21",
+    "price": 183.0,
+    "list_price": 276.0,
+    "disc": 33
+   },
+   "4064": {
+    "fp": "ابل ايفون air 256 جيجابايت ابيض سحابي مع|67116.00",
+    "hash": "ed439bc1640d8577",
+    "t": 1798235428.8687372,
+    "asin": "B0FQFJJTHG",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FQFJJTHG?tag=offershunte0f-21",
+    "price": 67116.0,
     "list_price": null,
     "disc": 0
    }
@@ -46643,6 +46681,49 @@
    "price": 26782.66,
    "t": 1798235134.1821237,
    "asin": "B0H2JH8ZRV"
+  },
+  "B09Z5YTC7Z": {
+   "tokens": [
+    "فالكيري",
+    "قلم",
+    "تحديد",
+    "ثنايي",
+    "الراس",
+    "رفيع",
+    "وازميل",
+    "عريض",
+    "الوان",
+    "متعدده",
+    "عدد",
+    "48"
+   ],
+   "price": 183.0,
+   "t": 1798235428.8687372,
+   "asin": "B09Z5YTC7Z"
+  },
+  "B0FQFJJTHG": {
+   "tokens": [
+    "ابل",
+    "ايفون",
+    "air",
+    "256",
+    "جيجابايت",
+    "ابيض",
+    "سحابي",
+    "مع",
+    "خاصيه",
+    "face",
+    "id",
+    "مدفوع",
+    "الضريبه",
+    "ضمان",
+    "رسمي",
+    "لمده",
+    "سنتين"
+   ],
+   "price": 67116.0,
+   "t": 1798235428.8687372,
+   "asin": "B0FQFJJTHG"
   }
  },
  "price_history": {
