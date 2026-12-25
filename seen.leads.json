@@ -13267,6 +13267,14 @@
   "B0DT6DY8VS": {
    "price": 190.0,
    "t": 1798234846.5182636
+  },
+  "B0H7QD8YCQ": {
+   "price": 11.0,
+   "t": 1798235140.2495565
+  },
+  "B0H2JH8ZRV": {
+   "price": 26782.66,
+   "t": 1798235156.0171673
   }
  },
  "fps": {
@@ -16129,7 +16137,9 @@
   "معطر للجو والاقمشه برايحه الفانيليا من موشن، 400|54.00": 1798234226.566442,
   "معطر جو سبرايز برايحه الرومبا من ماكسيل ماجيك|40.00": 1798234529.4290793,
   "هيرمان كاتشب بارد 340 جرام|48.00": 1798234829.799395,
-  "تيشرت بيسيك عصري للرجال من كوتون|190.00": 1798234829.799395
+  "تيشرت بيسيك عصري للرجال من كوتون|190.00": 1798234829.799395,
+  "شويبس اناناس، 320 مل|11.00": 1798235134.1821237,
+  "لابتوب اعمال حديث 15 f1mg، معالج انتل كور|26782.66": 1798235134.1821237
  },
  "leads": {
   "posts": {
@@ -16903,7 +16913,9 @@
    "Mego_Reviews/35018": 1798233026.0309172,
    "Deals3alMashy/19802": 1798234529.4290793,
    "Deals3alMashy/19803": 1798234829.799395,
-   "Deals3alMashy/19804": 1798234829.799395
+   "Deals3alMashy/19804": 1798234829.799395,
+   "Mego_Reviews/35019": 1798235134.1821237,
+   "AmazonEgyptOffers/24504": 1798235134.1821237
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18899,22 +18911,22 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 5445,
-    "lead_new.Mego_Reviews": 47,
-    "lead_read.Deals3alMashy": 5673,
+    "lead_read.Mego_Reviews": 5465,
+    "lead_new.Mego_Reviews": 48,
+    "lead_read.Deals3alMashy": 5693,
     "lead_new.Deals3alMashy": 113,
-    "lead_read.EgyDiscounts": 5256,
+    "lead_read.EgyDiscounts": 5272,
     "lead_new.EgyDiscounts": 53,
-    "lead_read.AmazonEgyptOffers": 5720,
-    "lead_new.AmazonEgyptOffers": 146,
+    "lead_read.AmazonEgyptOffers": 5740,
+    "lead_new.AmazonEgyptOffers": 150,
     "skip_on_channel": 70,
-    "direct_image_source": 149,
-    "lead_published.AmazonEgyptOffers": 44,
+    "direct_image_source": 151,
+    "lead_published.AmazonEgyptOffers": 45,
     "direct_grouped": 26,
-    "fb_skipped_cap": 165,
-    "lead_published.Mego_Reviews": 26,
-    "direct_single": 145,
-    "direct_deferred_run_cap": 103,
+    "fb_skipped_cap": 167,
+    "lead_published.Mego_Reviews": 27,
+    "direct_single": 147,
+    "direct_deferred_run_cap": 106,
     "direct_edited_reprocess": 12,
     "lead_published.Deals3alMashy": 75,
     "lead_published.EgyDiscounts": 26,
@@ -18930,21 +18942,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T23:41:03+02:00",
+   "at": "2026-12-25T23:46:10+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
+    "lead_new.Mego_Reviews": 1,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
+    "lead_published.Mego_Reviews": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 4,
-    "direct_deferred_run_cap": 4
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 3
    }
   },
   "block_log": [
@@ -25248,6 +25261,14 @@
    "Deals3alMashy/19804": {
     "h": "8ecccb1a0f5bf853",
     "t": 1798234829.799395
+   },
+   "Mego_Reviews/35019": {
+    "h": "fda967f06fe56777",
+    "t": 1798235134.1821237
+   },
+   "AmazonEgyptOffers/24504": {
+    "h": "10587add21ebcf5e",
+    "t": 1798235134.1821237
    }
   },
   "done": {
@@ -32419,6 +32440,24 @@
       "price": 190.0
      }
     }
+   },
+   "Mego_Reviews/35019": {
+    "t": 1798235134.1821237,
+    "deals": {
+     "B0H7QD8YCQ": {
+      "seg": "bb024ef7be0833e8",
+      "price": 11.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24504": {
+    "t": 1798235134.1821237,
+    "deals": {
+     "B0H2JH8ZRV": {
+      "seg": "bd4df2e78c16673e",
+      "price": 26782.66
+     }
+    }
    }
   },
   "repairs": {
@@ -32446,28 +32485,6 @@
    }
   },
   "published": {
-   "3561": {
-    "fp": "مجفف شعر صغير sk 14028 للسفر، تصميم مدمج|280.00",
-    "hash": "4ef3c9faa421e7ab",
-    "t": 1798020929.7255838,
-    "asin": "B0GGSBFQQN",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GGSBFQQN?tag=offershunte0f-21",
-    "price": 280.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3562": {
-    "fp": "زيت موتور 20 وات 50 من كاسترول|781.00",
-    "hash": "c005b33418a0a6b0",
-    "t": 1798021532.0162203,
-    "asin": "B0DMKJ4Q38",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DMKJ4Q38?tag=offershunte0f-21",
-    "price": 781.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3563": {
     "fp": "اضافات زيت لحمايه المحرك من ليكوي مولي زيت|540.00",
     "hash": "a92feec266cde19a",
@@ -37943,6 +37960,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DT6DY8VS?th=1&psc=1&tag=offershunte0f-21",
     "price": 190.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4061": {
+    "fp": "شويبس اناناس، 320 مل|11.00",
+    "hash": "b2630787bbd9c9a7",
+    "t": 1798235134.1821237,
+    "asin": "B0H7QD8YCQ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H7QD8YCQ?tag=offershunte0f-21",
+    "price": 11.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4062": {
+    "fp": "لابتوب اعمال حديث 15 f1mg، معالج انتل كور|26782.66",
+    "hash": "bcc2f6fdf6a8fab4",
+    "t": 1798235134.1821237,
+    "asin": "B0H2JH8ZRV",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H2JH8ZRV?tag=offershunte0f-21",
+    "price": 26782.66,
     "list_price": null,
     "disc": 0
    }
@@ -46553,6 +46592,57 @@
    "price": 190.0,
    "t": 1798234829.799395,
    "asin": "B0DT6DY8VS"
+  },
+  "B0H7QD8YCQ": {
+   "tokens": [
+    "شويبس",
+    "اناناس",
+    "320",
+    "مل"
+   ],
+   "price": 11.0,
+   "t": 1798235134.1821237,
+   "asin": "B0H7QD8YCQ"
+  },
+  "B0H2JH8ZRV": {
+   "tokens": [
+    "لابتوب",
+    "اعمال",
+    "حديث",
+    "15",
+    "f1mg",
+    "معالج",
+    "انتل",
+    "كور",
+    "120u",
+    "شاشه",
+    "15",
+    "بوصه",
+    "fhd",
+    "بتردد",
+    "60",
+    "هرتز",
+    "ذاكره",
+    "وصول",
+    "عشوايي",
+    "جيجابايت",
+    "ddr4",
+    "الذاكره",
+    "المستديمه",
+    "ssd",
+    "سعه",
+    "512",
+    "جيجابايت",
+    "بطاقه",
+    "رسومات",
+    "انتل",
+    "فضي",
+    "urban",
+    "silver"
+   ],
+   "price": 26782.66,
+   "t": 1798235134.1821237,
+   "asin": "B0H2JH8ZRV"
   }
  },
  "price_history": {
