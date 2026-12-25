@@ -16340,7 +16340,8 @@
    "Deals3alMashy/19722": 1798175129.9844887,
    "Deals3alMashy/19723": 1798176948.391681,
    "Deals3alMashy/19724": 1798178743.5841382,
-   "Mego_Reviews/34988": 1798179629.1283793
+   "Mego_Reviews/34988": 1798179629.1283793,
+   "Deals3alMashy/19725": 1798180530.0231526
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18336,15 +18337,15 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 1976,
+    "lead_read.Mego_Reviews": 1995,
     "lead_new.Mego_Reviews": 13,
-    "lead_read.Deals3alMashy": 2080,
-    "lead_new.Deals3alMashy": 23,
-    "lead_read.EgyDiscounts": 1976,
+    "lead_read.Deals3alMashy": 2100,
+    "lead_new.Deals3alMashy": 24,
+    "lead_read.EgyDiscounts": 1995,
     "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 2080,
+    "lead_read.AmazonEgyptOffers": 2100,
     "lead_new.AmazonEgyptOffers": 33,
-    "skip_on_channel": 15,
+    "skip_on_channel": 17,
     "direct_image_source": 28,
     "lead_published.AmazonEgyptOffers": 9,
     "direct_grouped": 9,
@@ -18355,19 +18356,21 @@
     "direct_edited_reprocess": 3,
     "lead_published.Deals3alMashy": 11,
     "lead_published.EgyDiscounts": 4,
-    "direct_split": 9,
+    "direct_split": 11,
     "direct_skip_duplicate_product": 5,
     "direct_skip_review": 2,
     "direct_skip_quiet": 11
    }
   },
   "last_run": {
-   "at": "2026-12-25T08:30:36+02:00",
+   "at": "2026-12-25T08:35:34+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_split": 2,
+    "skip_on_channel": 2,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -23907,6 +23910,10 @@
    "Mego_Reviews/34988": {
     "h": "e2fb2dd4e0370db1",
     "t": 1798179629.1283793
+   },
+   "Deals3alMashy/19725": {
+    "h": "9cf99fd07ea73db7",
+    "t": 1798180530.0231526
    }
   },
   "done": {
@@ -29252,6 +29259,19 @@
      "grp:0a21350e8b8e19be": {
       "seg": "11e8bef119da1a71",
       "price": null
+     }
+    }
+   },
+   "Deals3alMashy/19725": {
+    "t": 1798180530.0231526,
+    "deals": {
+     "B0CKNDK6JQ": {
+      "seg": "2004bbfada499f1c",
+      "price": 1356.0
+     },
+     "B0G2YHPF2P": {
+      "seg": "7dbdb14aaf8cb607",
+      "price": 999.0
      }
     }
    }
