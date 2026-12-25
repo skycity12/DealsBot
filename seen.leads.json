@@ -12867,6 +12867,10 @@
   "grp:5ded6648d61525c8": {
    "price": 1.0,
    "t": 1798187159.7729106
+  },
+  "B008N4JKIS": {
+   "price": 1756.0,
+   "t": 1798189534.51675
   }
  },
  "fps": {
@@ -15610,11 +15614,11 @@
   "شوكولاته داكنه بالبندق الفرعوني من ايفري مومنت|37.00": 1798185645.510418,
   "شاشه 43 بوصه led سمارت موديل h43k75ffx من|10999.00": 1798185928.8236141,
   "اقراص غساله الاطباق لودفيك الكل في واحد ماكس|247.00": 1798187140.00968,
-  "فيبا نزلت|67.00": 1798188041.2331963
+  "فيبا نزلت|67.00": 1798188041.2331963,
+  "خزنه معدنيه كبيره cb 2 مع قفل ولوحه|1756.00": 1798189528.8584535
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34789": 1797930042.1280642,
    "Mego_Reviews/34790": 1797931229.8931072,
    "Mego_Reviews/34791": 1797932446.4285815,
    "EgyDiscounts/14394": 1797933331.937133,
@@ -16362,7 +16366,8 @@
    "Mego_Reviews/34991": 1798185645.510418,
    "Mego_Reviews/34992": 1798185928.8236141,
    "Mego_Reviews/34993": 1798187140.00968,
-   "Mego_Reviews/34994": 1798188041.2331963
+   "Mego_Reviews/34994": 1798188041.2331963,
+   "Mego_Reviews/34995": 1798189528.8584535
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18358,21 +18363,21 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 2546,
-    "lead_new.Mego_Reviews": 20,
-    "lead_read.Deals3alMashy": 2680,
+    "lead_read.Mego_Reviews": 2565,
+    "lead_new.Mego_Reviews": 21,
+    "lead_read.Deals3alMashy": 2700,
     "lead_new.Deals3alMashy": 26,
-    "lead_read.EgyDiscounts": 2546,
+    "lead_read.EgyDiscounts": 2565,
     "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 2680,
+    "lead_read.AmazonEgyptOffers": 2700,
     "lead_new.AmazonEgyptOffers": 33,
     "skip_on_channel": 18,
-    "direct_image_source": 36,
+    "direct_image_source": 37,
     "lead_published.AmazonEgyptOffers": 9,
     "direct_grouped": 11,
-    "fb_skipped_cap": 34,
-    "lead_published.Mego_Reviews": 10,
-    "direct_single": 25,
+    "fb_skipped_cap": 35,
+    "lead_published.Mego_Reviews": 11,
+    "direct_single": 26,
     "direct_deferred_run_cap": 18,
     "direct_edited_reprocess": 4,
     "lead_published.Deals3alMashy": 13,
@@ -18384,10 +18389,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T11:00:35+02:00",
+   "at": "2026-12-25T11:05:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -23965,6 +23974,10 @@
    "Mego_Reviews/34994": {
     "h": "8dc638061913bf6f",
     "t": 1798188041.2331963
+   },
+   "Mego_Reviews/34995": {
+    "h": "0009b42512afd8c5",
+    "t": 1798189528.8584535
    }
   },
   "done": {
@@ -29397,6 +29410,15 @@
       "price": 67.0
      }
     }
+   },
+   "Mego_Reviews/34995": {
+    "t": 1798189528.8584535,
+    "deals": {
+     "B008N4JKIS": {
+      "seg": "53253981a5cfa365",
+      "price": 1756.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33879,6 +33901,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08WJJP9N3?th=1&tag=offershunte0f-21",
     "price": 67.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3926": {
+    "fp": "خزنه معدنيه كبيره cb 2 مع قفل ولوحه|1756.00",
+    "hash": "6418335d8a490a04",
+    "t": 1798189528.8584535,
+    "asin": "B008N4JKIS",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B008N4JKIS?th=1&psc=1&tag=offershunte0f-21",
+    "price": 1756.0,
     "list_price": null,
     "disc": 0
    }
@@ -40454,6 +40487,33 @@
    "price": 67.0,
    "t": 1798188041.2331963,
    "asin": "B08WJJP9N3"
+  },
+  "B008N4JKIS": {
+   "tokens": [
+    "خزنه",
+    "معدنيه",
+    "كبيره",
+    "cb",
+    "مع",
+    "قفل",
+    "ولوحه",
+    "مفاتيح",
+    "وشاشه",
+    "لحمايه",
+    "الاغراض",
+    "الثمينه",
+    "والمستندات",
+    "الهامه",
+    "للاستخدام",
+    "المنزلي",
+    "او",
+    "المكتب",
+    "من",
+    "المعايرجي"
+   ],
+   "price": 1756.0,
+   "t": 1798189528.8584535,
+   "asin": "B008N4JKIS"
   }
  },
  "price_history": {
