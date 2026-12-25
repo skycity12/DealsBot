@@ -13235,6 +13235,10 @@
   "B0CZ4C89X8": {
    "price": 2331.0,
    "t": 1798229751.880255
+  },
+  "B0CYPXBH4M": {
+   "price": 382.49,
+   "t": 1798230040.7867491
   }
  },
  "fps": {
@@ -16087,11 +16091,11 @@
   "تيشرت اديداس للنساء|382.00": 1798229435.2636795,
   "سيروم جوز الهند والصبار من افريل|252.00": 1798229435.2636795,
   "ساعه يد للرجال، لون اسود، طراز 144bk من|594.89": 1798229727.9495718,
-  "بكره اسلاك نحاسيه كهرباييه مجدوله من السويدي، 2|2331.00": 1798229727.9495718
+  "بكره اسلاك نحاسيه كهرباييه مجدوله من السويدي، 2|2331.00": 1798229727.9495718,
+  "تيشرت كلاسيك للرجال برسومات من ليفايس|382.49": 1798230029.7349856
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19522": 1797970828.6315734,
    "EgyDiscounts/14404": 1797971130.6594675,
    "Deals3alMashy/19524": 1797971440.3859315,
    "EgyDiscounts/14405": 1797971755.2310753,
@@ -16859,9 +16863,11 @@
    "AmazonEgyptOffers/24497": 1798228830.792368,
    "Mego_Reviews/35014": 1798229435.2636795,
    "Deals3alMashy/19798": 1798229435.2636795,
-   "Mego_Reviews/35015": 1798229727.9495718,
+   "Mego_Reviews/35015": 1798230029.7349856,
    "AmazonEgyptOffers/24498": 1798229727.9495718,
-   "AmazonEgyptOffers/24499": 1798229727.9495718
+   "AmazonEgyptOffers/24499": 1798229727.9495718,
+   "AmazonEgyptOffers/24500": 1798230029.7349856,
+   "AmazonEgyptOffers/24502": 1798230029.7349856
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18857,28 +18863,28 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 5115,
-    "lead_new.Mego_Reviews": 43,
-    "lead_read.Deals3alMashy": 5333,
+    "lead_read.Mego_Reviews": 5134,
+    "lead_new.Mego_Reviews": 44,
+    "lead_read.Deals3alMashy": 5353,
     "lead_new.Deals3alMashy": 106,
-    "lead_read.EgyDiscounts": 4984,
+    "lead_read.EgyDiscounts": 5000,
     "lead_new.EgyDiscounts": 53,
-    "lead_read.AmazonEgyptOffers": 5380,
-    "lead_new.AmazonEgyptOffers": 139,
-    "skip_on_channel": 65,
-    "direct_image_source": 142,
-    "lead_published.AmazonEgyptOffers": 42,
+    "lead_read.AmazonEgyptOffers": 5400,
+    "lead_new.AmazonEgyptOffers": 141,
+    "skip_on_channel": 66,
+    "direct_image_source": 143,
+    "lead_published.AmazonEgyptOffers": 43,
     "direct_grouped": 26,
-    "fb_skipped_cap": 155,
+    "fb_skipped_cap": 156,
     "lead_published.Mego_Reviews": 25,
-    "direct_single": 135,
+    "direct_single": 136,
     "direct_deferred_run_cap": 98,
-    "direct_edited_reprocess": 11,
+    "direct_edited_reprocess": 12,
     "lead_published.Deals3alMashy": 68,
     "lead_published.EgyDiscounts": 26,
     "direct_split": 85,
     "direct_skip_duplicate_product": 12,
-    "direct_skip_review": 32,
+    "direct_skip_review": 33,
     "direct_skip_quiet": 11,
     "direct_skip_duplicate_caption": 3,
     "direct_skip_no_product": 4,
@@ -18888,8 +18894,9 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T22:16:02+02:00",
+   "at": "2026-12-25T22:20:51+02:00",
    "stats": {
+    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 1,
     "direct_skip_review": 1,
@@ -18898,12 +18905,12 @@
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 2
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "skip_on_channel": 1
    }
   },
   "block_log": [
@@ -25149,8 +25156,8 @@
     "t": 1798229435.2636795
    },
    "Mego_Reviews/35015": {
-    "h": "1f113df0716f56d2",
-    "t": 1798229727.9495718
+    "h": "b92b389867c03e7b",
+    "t": 1798230029.7349856
    },
    "AmazonEgyptOffers/24498": {
     "h": "f1ee2dc71c1560ec",
@@ -25159,6 +25166,14 @@
    "AmazonEgyptOffers/24499": {
     "h": "3835361f8e180654",
     "t": 1798229727.9495718
+   },
+   "AmazonEgyptOffers/24500": {
+    "h": "5193675d9e1c2eaf",
+    "t": 1798230029.7349856
+   },
+   "AmazonEgyptOffers/24502": {
+    "h": "6466312f6af717c6",
+    "t": 1798230029.7349856
    }
   },
   "done": {
@@ -32189,10 +32204,10 @@
     }
    },
    "Mego_Reviews/35015": {
-    "t": 1798229727.9495718,
+    "t": 1798230029.7349856,
     "deals": {
      "B0CYPXBH4M": {
-      "seg": "1fe037d6cbb55029",
+      "seg": "228c96f63d2fe5c4",
       "price": 267.0
      }
     }
@@ -32212,6 +32227,24 @@
      "B0CZ4C89X8": {
       "seg": "853403311519941e",
       "price": 2331.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24500": {
+    "t": 1798230029.7349856,
+    "deals": {
+     "B0CYPXBH4M": {
+      "seg": "5557765e27c71db5",
+      "price": 382.49
+     }
+    }
+   },
+   "AmazonEgyptOffers/24502": {
+    "t": 1798230029.7349856,
+    "deals": {
+     "B07M6HLBG8": {
+      "seg": "6e2ecd0d8f10eb78",
+      "price": 66.59
      }
     }
    }
@@ -32241,17 +32274,6 @@
    }
   },
   "published": {
-   "3551": {
-    "fp": "كوتشي كلاود فوم من اديداس|1586.00",
-    "hash": "7f13b7959cafc27f",
-    "t": 1798017948.004116,
-    "asin": "B0F2BH7TRZ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0F2BH7TRZ?th=1&psc=1&tag=offershunte0f-21",
-    "price": 1586.0,
-    "list_price": 4799.0,
-    "disc": 66
-   },
    "3552": {
     "fp": "مطحنه وماكينه تحضير الاسبريسو من ويننج ستار 15|11454.00",
     "hash": "341daf880a7b4e04",
@@ -37738,6 +37760,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CZ4C89X8?tag=offershunte0f-21",
     "price": 2331.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4051": {
+    "fp": "تيشرت كلاسيك للرجال برسومات من ليفايس|382.49",
+    "hash": "b180aef5b12fa625",
+    "t": 1798230029.7349856,
+    "asin": "B0CYPXBH4M",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CYPXBH4M?tag=offershunte0f-21",
+    "price": 382.49,
     "list_price": null,
     "disc": 0
    }
@@ -46195,6 +46228,19 @@
    "price": 2331.0,
    "t": 1798229727.9495718,
    "asin": "B0CZ4C89X8"
+  },
+  "B0CYPXBH4M": {
+   "tokens": [
+    "تيشرت",
+    "كلاسيك",
+    "للرجال",
+    "برسومات",
+    "من",
+    "ليفايس"
+   ],
+   "price": 382.49,
+   "t": 1798230029.7349856,
+   "asin": "B0CYPXBH4M"
   }
  },
  "price_history": {
