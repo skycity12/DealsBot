@@ -12955,6 +12955,10 @@
   "B07YF5RD8V": {
    "price": 77.0,
    "t": 1798205436.4726605
+  },
+  "B09CLS693J": {
+   "price": 132.0,
+   "t": 1798205738.817671
   }
  },
  "fps": {
@@ -15729,7 +15733,8 @@
   "مصابيح ليد للسياره 8 الوان مع موسيقي حساسه|163.00": 1798204840.5540524,
   "شنطه ظهر اساسيه للجنسين مع سوسته اماميه، شنطه|330.00": 1798204840.5540524,
   "جل غسيل اوتوماتيك فيلفيتا برايحه العود الشرقي 3|135.00": 1798205128.2914648,
-  "اقفال ابواب مغناطيسه من فوكتس رفيعه للغايه من|77.00": 1798205429.4997616
+  "اقفال ابواب مغناطيسه من فوكتس رفيعه للغايه من|77.00": 1798205429.4997616,
+  "زيت تشحيم الصدا فلامنجو كاركير 450 مل|132.00": 1798205731.9420774
  },
  "leads": {
   "posts": {
@@ -16472,7 +16477,9 @@
    "Deals3alMashy/19746": 1798204840.5540524,
    "Mego_Reviews/35001": 1798205128.2914648,
    "EgyDiscounts/14499": 1798205128.2914648,
-   "Deals3alMashy/19747": 1798205429.4997616
+   "Deals3alMashy/19747": 1798205429.4997616,
+   "Deals3alMashy/19748": 1798205731.9420774,
+   "AmazonEgyptOffers/24465": 1798205731.9420774
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18468,27 +18475,27 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 3576,
+    "lead_read.Mego_Reviews": 3595,
     "lead_new.Mego_Reviews": 28,
-    "lead_read.Deals3alMashy": 3760,
-    "lead_new.Deals3alMashy": 49,
-    "lead_read.EgyDiscounts": 3584,
+    "lead_read.Deals3alMashy": 3780,
+    "lead_new.Deals3alMashy": 50,
+    "lead_read.EgyDiscounts": 3604,
     "lead_new.EgyDiscounts": 17,
-    "lead_read.AmazonEgyptOffers": 3760,
-    "lead_new.AmazonEgyptOffers": 51,
+    "lead_read.AmazonEgyptOffers": 3780,
+    "lead_new.AmazonEgyptOffers": 52,
     "skip_on_channel": 38,
-    "direct_image_source": 65,
-    "lead_published.AmazonEgyptOffers": 16,
+    "direct_image_source": 66,
+    "lead_published.AmazonEgyptOffers": 17,
     "direct_grouped": 13,
     "fb_skipped_cap": 66,
     "lead_published.Mego_Reviews": 14,
-    "direct_single": 56,
+    "direct_single": 57,
     "direct_deferred_run_cap": 29,
     "direct_edited_reprocess": 8,
     "lead_published.Deals3alMashy": 28,
     "lead_published.EgyDiscounts": 11,
     "direct_split": 34,
-    "direct_skip_duplicate_product": 6,
+    "direct_skip_duplicate_product": 7,
     "direct_skip_review": 8,
     "direct_skip_quiet": 11,
     "direct_skip_duplicate_caption": 1,
@@ -18498,20 +18505,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T15:30:45+02:00",
+   "at": "2026-12-25T15:36:19+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "direct_skip_duplicate_product": 1,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1
    }
   },
   "block_log": [
@@ -24271,6 +24278,14 @@
    "Deals3alMashy/19747": {
     "h": "4ad1ba9b8e365c7b",
     "t": 1798205429.4997616
+   },
+   "Deals3alMashy/19748": {
+    "h": "0a4f097a97e8013c",
+    "t": 1798205731.9420774
+   },
+   "AmazonEgyptOffers/24465": {
+    "h": "e8adb2b20f8185a3",
+    "t": 1798205731.9420774
    }
   },
   "done": {
@@ -30149,6 +30164,24 @@
       "price": 77.0
      }
     }
+   },
+   "Deals3alMashy/19748": {
+    "t": 1798205731.9420774,
+    "deals": {
+     "B0GZKDHHSW": {
+      "seg": "c4aaf643da0e3674",
+      "price": 230.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24465": {
+    "t": 1798205731.9420774,
+    "deals": {
+     "B09CLS693J": {
+      "seg": "203f570862f72de4",
+      "price": 132.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34996,6 +35029,17 @@
     "price": 77.0,
     "list_price": 108.0,
     "disc": 28
+   },
+   "3959": {
+    "fp": "زيت تشحيم الصدا فلامنجو كاركير 450 مل|132.00",
+    "hash": "7bf1e1decad30bdf",
+    "t": 1798205731.9420774,
+    "asin": "B09CLS693J",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09CLS693J?tag=offershunte0f-21",
+    "price": 132.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -42143,6 +42187,20 @@
    "price": 77.0,
    "t": 1798205429.4997616,
    "asin": "B07YF5RD8V"
+  },
+  "B09CLS693J": {
+   "tokens": [
+    "زيت",
+    "تشحيم",
+    "الصدا",
+    "فلامنجو",
+    "كاركير",
+    "450",
+    "مل"
+   ],
+   "price": 132.0,
+   "t": 1798205731.9420774,
+   "asin": "B09CLS693J"
   }
  },
  "price_history": {
