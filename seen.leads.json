@@ -1645,8 +1645,8 @@
    "t": 1795794281.637666
   },
   "B095HR3T63": {
-   "price": 3990.0,
-   "t": 1797271856.9873903
+   "price": 3918.0,
+   "t": 1798225537.0004296
   },
   "B08YNNJ37J": {
    "price": 76.6,
@@ -15989,11 +15989,11 @@
   "صينيه تخزين طعام من ويجيتكس، مصنوعه من البلاستيك،|200.00": 1798224346.864129,
   "علبه لتخزين الاعشاب والبقدونس والكزبره والنعناع والهليون والخضروات|145.00": 1798224346.864129,
   "طقم حلل صحي كلاسيك الومنيوم نقي 8 قطع|755.00": 1798224629.7002163,
-  "تيشيرت بولو للرجال من ترنديول|215.00": 1798225227.8679516
+  "تيشيرت بولو للرجال من ترنديول|215.00": 1798225227.8679516,
+  "قلايه هواييه كبيره سعه 3 8 لتر1 74|3918.00": 1798225530.017951
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19516": 1797966330.0295775,
    "AmazonEgyptOffers/24285": 1797966632.7917154,
    "AmazonEgyptOffers/24286": 1797966632.7917154,
    "AmazonEgyptOffers/24287": 1797967231.4385266,
@@ -16743,7 +16743,9 @@
    "Deals3alMashy/19786": 1798224346.864129,
    "EgyDiscounts/14528": 1798224929.5353942,
    "EgyDiscounts/14529": 1798224929.5353942,
-   "Mego_Reviews/35010": 1798225227.8679516
+   "Mego_Reviews/35010": 1798225227.8679516,
+   "Deals3alMashy/19787": 1798225530.017951,
+   "EgyDiscounts/14530": 1798225530.017951
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18739,24 +18741,24 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4830,
+    "lead_read.Mego_Reviews": 4849,
     "lead_new.Mego_Reviews": 37,
-    "lead_read.Deals3alMashy": 5052,
-    "lead_new.Deals3alMashy": 92,
-    "lead_read.EgyDiscounts": 4733,
-    "lead_new.EgyDiscounts": 51,
-    "lead_read.AmazonEgyptOffers": 5080,
+    "lead_read.Deals3alMashy": 5070,
+    "lead_new.Deals3alMashy": 93,
+    "lead_read.EgyDiscounts": 4750,
+    "lead_new.EgyDiscounts": 52,
+    "lead_read.AmazonEgyptOffers": 5100,
     "lead_new.AmazonEgyptOffers": 104,
-    "skip_on_channel": 59,
-    "direct_image_source": 120,
+    "skip_on_channel": 60,
+    "direct_image_source": 121,
     "lead_published.AmazonEgyptOffers": 33,
     "direct_grouped": 25,
-    "fb_skipped_cap": 128,
+    "fb_skipped_cap": 129,
     "lead_published.Mego_Reviews": 21,
-    "direct_single": 109,
+    "direct_single": 110,
     "direct_deferred_run_cap": 70,
     "direct_edited_reprocess": 10,
-    "lead_published.Deals3alMashy": 55,
+    "lead_published.Deals3alMashy": 56,
     "lead_published.EgyDiscounts": 25,
     "direct_split": 75,
     "direct_skip_duplicate_product": 12,
@@ -18770,18 +18772,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T21:00:42+02:00",
+   "at": "2026-12-25T21:05:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 1,
+    "lead_new.Mego_Reviews": 0,
+    "lead_read.Deals3alMashy": 18,
+    "lead_new.Deals3alMashy": 1,
     "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
+    "lead_published.Deals3alMashy": 1,
     "direct_single": 1,
     "fb_skipped_cap": 1,
-    "lead_read.Deals3alMashy": 18,
-    "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 0,
+    "lead_read.EgyDiscounts": 17,
+    "lead_new.EgyDiscounts": 1,
+    "skip_on_channel": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -24927,6 +24930,14 @@
    "Mego_Reviews/35010": {
     "h": "9a7be434da4ccc3b",
     "t": 1798225227.8679516
+   },
+   "Deals3alMashy/19787": {
+    "h": "47d3741223504fe4",
+    "t": 1798225530.017951
+   },
+   "EgyDiscounts/14530": {
+    "h": "339accc911ff72b3",
+    "t": 1798225530.017951
    }
   },
   "done": {
@@ -31714,6 +31725,24 @@
       "price": 215.0
      }
     }
+   },
+   "Deals3alMashy/19787": {
+    "t": 1798225530.017951,
+    "deals": {
+     "B095HR3T63": {
+      "seg": "76c1ccc8e6979582",
+      "price": 3918.0
+     }
+    }
+   },
+   "EgyDiscounts/14530": {
+    "t": 1798225530.017951,
+    "deals": {
+     "grp:034c77ff5d2f1c10": {
+      "seg": "1e7c54c5aa3682ae",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -31741,11 +31770,6 @@
    }
   },
   "published": {
-   "3524": {
-    "fp": "سبوت لايت 1 لمبه اسود، بعدسه متحركه ياتي|323.00",
-    "hash": "bc757932ea24cb83",
-    "t": 1798013129.834644
-   },
    "3525": {
     "fp": "وحده اناره من ام سي بي باللون الاسود|270.00",
     "hash": "7a9cf4485044b4ab",
@@ -37204,6 +37228,17 @@
     "price": 215.0,
     "list_price": null,
     "disc": 0
+   },
+   "4024": {
+    "fp": "قلايه هواييه كبيره سعه 3 8 لتر1 74|3918.00",
+    "hash": "6eadce4e6548c1b0",
+    "t": 1798225530.017951,
+    "asin": "B095HR3T63",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B095HR3T63?tag=offershunte0f-21",
+    "price": 3918.0,
+    "list_price": 6499.0,
+    "disc": 39
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -45205,6 +45240,33 @@
    "price": 215.0,
    "t": 1798225227.8679516,
    "asin": "B09RB9C46B"
+  },
+  "B095HR3T63": {
+   "tokens": [
+    "قلايه",
+    "هواييه",
+    "كبيره",
+    "سعه",
+    "لتر1",
+    "74",
+    "كجم",
+    "من",
+    "كينوود",
+    "ابيض",
+    "جهد",
+    "امداد",
+    "220",
+    "فولت",
+    "و50",
+    "هرتز",
+    "hfp30",
+    "000wh",
+    "1500",
+    "واط"
+   ],
+   "price": 3918.0,
+   "t": 1798225530.017951,
+   "asin": "B095HR3T63"
   }
  },
  "price_history": {
