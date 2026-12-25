@@ -12883,6 +12883,10 @@
   "B0CMXS7RJH": {
    "price": 132.0,
    "t": 1798195534.274818
+  },
+  "B08XK4XPWM": {
+   "price": 159.0,
+   "t": 1798196434.8731356
   }
  },
  "fps": {
@@ -15636,12 +15640,11 @@
   "شريط قياس فولاذي توتال tmt126351 متر، مقاس 5|132.00": 1798195528.63941,
   "مفرمه 1 5 لتر من فريش، موديل ch|985.00": 1798195528.63941,
   "لو كاريتيه جل استحمام مرطب 500 مل غني|70.00": 1798195824.4104853,
-  "قطاعه خضروات احترافيه متعدده الوظايف 16 في 1،|195.00": 1798195824.4104853
+  "قطاعه خضروات احترافيه متعدده الوظايف 16 في 1،|195.00": 1798195824.4104853,
+  "شوكولاته داكنه بطعم الاسبريسو من ايون 90 جم|159.00": 1798196428.5989335
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34800": 1797937228.8674893,
-   "EgyDiscounts/14399": 1797937228.8674893,
    "Mego_Reviews/34801": 1797937528.7773788,
    "AmazonEgyptOffers/24243": 1797937528.7773788,
    "AmazonEgyptOffers/24244": 1797937528.7773788,
@@ -16386,7 +16389,9 @@
    "Deals3alMashy/19734": 1798195528.63941,
    "Deals3alMashy/19735": 1798195528.63941,
    "Deals3alMashy/19736": 1798195824.4104853,
-   "Deals3alMashy/19737": 1798195824.4104853
+   "Deals3alMashy/19737": 1798195824.4104853,
+   "Deals3alMashy/19738": 1798196428.5989335,
+   "Deals3alMashy/19739": 1798196428.5989335
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18382,24 +18387,24 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 2987,
+    "lead_read.Mego_Reviews": 3006,
     "lead_new.Mego_Reviews": 26,
-    "lead_read.Deals3alMashy": 3140,
-    "lead_new.Deals3alMashy": 39,
-    "lead_read.EgyDiscounts": 2983,
+    "lead_read.Deals3alMashy": 3160,
+    "lead_new.Deals3alMashy": 41,
+    "lead_read.EgyDiscounts": 3002,
     "lead_new.EgyDiscounts": 6,
-    "lead_read.AmazonEgyptOffers": 3140,
+    "lead_read.AmazonEgyptOffers": 3160,
     "lead_new.AmazonEgyptOffers": 33,
-    "skip_on_channel": 25,
-    "direct_image_source": 46,
+    "skip_on_channel": 26,
+    "direct_image_source": 47,
     "lead_published.AmazonEgyptOffers": 9,
     "direct_grouped": 11,
-    "fb_skipped_cap": 44,
+    "fb_skipped_cap": 45,
     "lead_published.Mego_Reviews": 12,
-    "direct_single": 35,
+    "direct_single": 36,
     "direct_deferred_run_cap": 22,
     "direct_edited_reprocess": 7,
-    "lead_published.Deals3alMashy": 21,
+    "lead_published.Deals3alMashy": 22,
     "lead_published.EgyDiscounts": 4,
     "direct_split": 17,
     "direct_skip_duplicate_product": 5,
@@ -18408,12 +18413,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T12:55:35+02:00",
+   "at": "2026-12-25T13:00:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -24045,6 +24055,14 @@
    "Deals3alMashy/19737": {
     "h": "aeea6c7cf9d4442e",
     "t": 1798195824.4104853
+   },
+   "Deals3alMashy/19738": {
+    "h": "516c2d001a3e3362",
+    "t": 1798196428.5989335
+   },
+   "Deals3alMashy/19739": {
+    "h": "618cc95667b0d1c8",
+    "t": 1798196428.5989335
    }
   },
   "done": {
@@ -29607,6 +29625,24 @@
       "price": 195.0
      }
     }
+   },
+   "Deals3alMashy/19738": {
+    "t": 1798196428.5989335,
+    "deals": {
+     "B08XK4XPWM": {
+      "seg": "d6794ccc2978723c",
+      "price": 159.0
+     }
+    }
+   },
+   "Deals3alMashy/19739": {
+    "t": 1798196428.5989335,
+    "deals": {
+     "B08WJKTY8W": {
+      "seg": "dc8dc7d666e561d8",
+      "price": 150.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34201,6 +34237,17 @@
     "price": 195.0,
     "list_price": 259.0,
     "disc": 24
+   },
+   "3936": {
+    "fp": "شوكولاته داكنه بطعم الاسبريسو من ايون 90 جم|159.00",
+    "hash": "b41ab0e974713058",
+    "t": 1798196428.5989335,
+    "asin": "B08XK4XPWM",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08XK4XPWM?psc=1&tag=offershunte0f-21",
+    "price": 159.0,
+    "list_price": 185.0,
+    "disc": 14
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -40971,6 +41018,21 @@
    "price": 195.0,
    "t": 1798195824.4104853,
    "asin": "B0B41NL1JC"
+  },
+  "B08XK4XPWM": {
+   "tokens": [
+    "شوكولاته",
+    "داكنه",
+    "بطعم",
+    "الاسبريسو",
+    "من",
+    "ايون",
+    "90",
+    "جم"
+   ],
+   "price": 159.0,
+   "t": 1798196428.5989335,
+   "asin": "B08XK4XPWM"
   }
  },
  "price_history": {
