@@ -12971,6 +12971,10 @@
   "B09JLQWS4P": {
    "price": 1999.0,
    "t": 1798208454.24259
+  },
+  "B08X6Q7W3J": {
+   "price": 38.5,
+   "t": 1798208740.6868343
   }
  },
  "fps": {
@@ -15749,12 +15753,11 @@
   "زيت تشحيم الصدا فلامنجو كاركير 450 مل|132.00": 1798205731.9420774,
   "اكسترا هايجين مناديل مبلله ماييه للاطفال اكسترا ترطيب|122.00": 1798208130.8063092,
   "ماكينه تحضير القهوه التركيه بقدره 600 وات وسعه|765.00": 1798208428.2854095,
-  "بنص السعر ميكروفون لافالير لاسلكي من كوميكا، نظام|1999.00": 1798208428.2854095
+  "بنص السعر ميكروفون لافالير لاسلكي من كوميكا، نظام|1999.00": 1798208428.2854095,
+  "معطر جو رابيدو صن رايز 275 مل|38.50": 1798208734.2205083
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24267": 1797949533.5156448,
-   "AmazonEgyptOffers/24268": 1797949533.5156448,
    "Mego_Reviews/34813": 1797949832.466083,
    "Mego_Reviews/34814": 1797949832.466083,
    "Deals3alMashy/19479": 1797949832.466083,
@@ -16484,7 +16487,9 @@
    "Deals3alMashy/19750": 1798208130.8063092,
    "Deals3alMashy/19751": 1798208428.2854095,
    "Deals3alMashy/19752": 1798208428.2854095,
-   "EgyDiscounts/14502": 1798208428.2854095
+   "EgyDiscounts/14502": 1798208428.2854095,
+   "Deals3alMashy/19753": 1798208734.2205083,
+   "AmazonEgyptOffers/24467": 1798208734.2205083
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18480,28 +18485,28 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 3766,
+    "lead_read.Mego_Reviews": 3785,
     "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 3960,
-    "lead_new.Deals3alMashy": 55,
-    "lead_read.EgyDiscounts": 3779,
+    "lead_read.Deals3alMashy": 3980,
+    "lead_new.Deals3alMashy": 56,
+    "lead_read.EgyDiscounts": 3798,
     "lead_new.EgyDiscounts": 19,
-    "lead_read.AmazonEgyptOffers": 3960,
-    "lead_new.AmazonEgyptOffers": 53,
+    "lead_read.AmazonEgyptOffers": 3980,
+    "lead_new.AmazonEgyptOffers": 54,
     "skip_on_channel": 40,
-    "direct_image_source": 69,
-    "lead_published.AmazonEgyptOffers": 17,
+    "direct_image_source": 70,
+    "lead_published.AmazonEgyptOffers": 18,
     "direct_grouped": 13,
-    "fb_skipped_cap": 69,
+    "fb_skipped_cap": 70,
     "lead_published.Mego_Reviews": 14,
-    "direct_single": 60,
+    "direct_single": 61,
     "direct_deferred_run_cap": 29,
     "direct_edited_reprocess": 9,
     "lead_published.Deals3alMashy": 31,
     "lead_published.EgyDiscounts": 11,
     "direct_split": 39,
     "direct_skip_duplicate_product": 9,
-    "direct_skip_review": 12,
+    "direct_skip_review": 13,
     "direct_skip_quiet": 11,
     "direct_skip_duplicate_caption": 1,
     "direct_skip_no_product": 2,
@@ -18510,21 +18515,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T16:21:04+02:00",
+   "at": "2026-12-25T16:25:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 1,
+    "direct_skip_review": 1,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 1,
-    "direct_skip_no_product": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -24324,6 +24329,14 @@
    "EgyDiscounts/14502": {
     "h": "7a66e7775b05b511",
     "t": 1798208428.2854095
+   },
+   "Deals3alMashy/19753": {
+    "h": "ed2f41904454edaf",
+    "t": 1798208734.2205083
+   },
+   "AmazonEgyptOffers/24467": {
+    "h": "c60172f0d4625f0a",
+    "t": 1798208734.2205083
    }
   },
   "done": {
@@ -30295,6 +30308,24 @@
       "price": 1999.0
      }
     }
+   },
+   "Deals3alMashy/19753": {
+    "t": 1798208734.2205083,
+    "deals": {
+     "B0D6RY1XGN": {
+      "seg": "2b9c51abe71fb1f2",
+      "price": 18024.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24467": {
+    "t": 1798208734.2205083,
+    "deals": {
+     "B08X6Q7W3J": {
+      "seg": "0c8b72701446face",
+      "price": 38.5
+     }
+    }
    }
   },
   "repairs": {
@@ -35184,6 +35215,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B09JLQWS4P?th=1&tag=offershunte0f-21",
     "price": 1999.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3963": {
+    "fp": "معطر جو رابيدو صن رايز 275 مل|38.50",
+    "hash": "66821bed1e44dbda",
+    "t": 1798208734.2205083,
+    "asin": "B08X6Q7W3J",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08X6Q7W3J?tag=offershunte0f-21",
+    "price": 38.5,
     "list_price": null,
     "disc": 0
    }
@@ -42435,6 +42477,20 @@
    "price": 1999.0,
    "t": 1798208428.2854095,
    "asin": "B09JLQWS4P"
+  },
+  "B08X6Q7W3J": {
+   "tokens": [
+    "معطر",
+    "جو",
+    "رابيدو",
+    "صن",
+    "رايز",
+    "275",
+    "مل"
+   ],
+   "price": 38.5,
+   "t": 1798208734.2205083,
+   "asin": "B08X6Q7W3J"
   }
  },
  "price_history": {
