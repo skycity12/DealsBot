@@ -13131,6 +13131,10 @@
   "B09VJ479PB": {
    "price": 188.0,
    "t": 1798222849.5911126
+  },
+  "grp:415602e747eabf62": {
+   "price": 1.0,
+   "t": 1798223141.6256058
   }
  },
  "fps": {
@@ -15953,9 +15957,6 @@
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34826": 1797963929.7808855,
-   "Deals3alMashy/19514": 1797963929.7808855,
-   "AmazonEgyptOffers/24282": 1797963929.7808855,
    "Mego_Reviews/34827": 1797964853.661076,
    "AmazonEgyptOffers/24283": 1797964853.661076,
    "AmazonEgyptOffers/24284": 1797964853.661076,
@@ -16695,7 +16696,8 @@
    "Deals3alMashy/19780": 1798221631.1804354,
    "AmazonEgyptOffers/24485": 1798222229.2228956,
    "AmazonEgyptOffers/24486": 1798222229.2228956,
-   "Deals3alMashy/19781": 1798222842.895317
+   "Deals3alMashy/19781": 1798222842.895317,
+   "EgyDiscounts/14526": 1798223133.9636374
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18691,25 +18693,25 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4678,
+    "lead_read.Mego_Reviews": 4697,
     "lead_new.Mego_Reviews": 34,
-    "lead_read.Deals3alMashy": 4908,
+    "lead_read.Deals3alMashy": 4926,
     "lead_new.Deals3alMashy": 87,
-    "lead_read.EgyDiscounts": 4595,
-    "lead_new.EgyDiscounts": 47,
-    "lead_read.AmazonEgyptOffers": 4920,
+    "lead_read.EgyDiscounts": 4612,
+    "lead_new.EgyDiscounts": 48,
+    "lead_read.AmazonEgyptOffers": 4940,
     "lead_new.AmazonEgyptOffers": 99,
     "skip_on_channel": 55,
-    "direct_image_source": 110,
+    "direct_image_source": 111,
     "lead_published.AmazonEgyptOffers": 31,
-    "direct_grouped": 23,
-    "fb_skipped_cap": 118,
+    "direct_grouped": 24,
+    "fb_skipped_cap": 119,
     "lead_published.Mego_Reviews": 18,
     "direct_single": 101,
     "direct_deferred_run_cap": 68,
     "direct_edited_reprocess": 9,
     "lead_published.Deals3alMashy": 52,
-    "lead_published.EgyDiscounts": 23,
+    "lead_published.EgyDiscounts": 24,
     "direct_split": 75,
     "direct_skip_duplicate_product": 12,
     "direct_skip_review": 30,
@@ -18722,18 +18724,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T20:21:00+02:00",
+   "at": "2026-12-25T20:25:48+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 18,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -24823,6 +24825,10 @@
    "Deals3alMashy/19781": {
     "h": "99ba4a9c397d1a4e",
     "t": 1798222842.895317
+   },
+   "EgyDiscounts/14526": {
+    "h": "ba72e323d71ada97",
+    "t": 1798223133.9636374
    }
   },
   "done": {
@@ -31484,6 +31490,15 @@
       "price": 188.0
      }
     }
+   },
+   "EgyDiscounts/14526": {
+    "t": 1798223133.9636374,
+    "deals": {
+     "grp:415602e747eabf62": {
+      "seg": "fcafe91e56c710c9",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -31511,11 +31526,6 @@
    }
   },
   "published": {
-   "3514": {
-    "fp": null,
-    "hash": "95773a13c7fcaeb8",
-    "t": 1798012830.940612
-   },
    "3515": {
     "fp": "مناديل زينه 400|20.00",
     "hash": "377e6a42e0a89842",
@@ -36916,6 +36926,17 @@
     "price": 188.0,
     "list_price": 297.0,
     "disc": 36
+   },
+   "4014": {
+    "fp": null,
+    "hash": "7ae6f0fefde3c251",
+    "t": 1798223133.9636374,
+    "asin": "grp:415602e747eabf62",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=6140130077%7C9779626115%7C9384370312%7C977697256X%7C2075094381%7C9777811543&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
