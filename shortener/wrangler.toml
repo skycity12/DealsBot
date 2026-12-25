@@ -1,0 +1,6 @@
+# Optional: only needed if deploying with Wrangler CLI instead of the
+# Cloudflare dashboard (dashboard steps are in README.md).
+name = "deals"
+main = "worker.js"
+compatibility_date = "2026-12-25"
+workers_dev = true

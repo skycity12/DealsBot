@@ -31,6 +31,7 @@ import requests
 from bs4 import BeautifulSoup
 
 import leads
+import shortlink
 import weekly
 
 _AR_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩٫٬،", "0123456789.,,")
@@ -652,13 +653,22 @@ def _clean_grouped_query(pairs):
     return out
 
 
-def rewrite_grouped_link(url, s):
-    """The same grouped destination, with our affiliate tag instead of the source's."""
+def rewrite_grouped_link(url, s, shorten=True):
+    """The same grouped destination, with our affiliate tag instead of the source's.
+
+    With settings.shortener_base set, the published form is the owner's
+    short <worker>/g/<code> link (no visible tag; the Worker redirects to
+    this destination with the tag forced). shorten=False returns the full
+    destination, e.g. for the dedup key, so enabling the shortener does
+    not change grouped dedup identity."""
     u = urlparse(leads.normalize_url(url))
     pairs = _clean_grouped_query(parse_qsl(u.query, keep_blank_values=True))
     if s.get("affiliate_tag") and not s.get("growth_mode"):
         pairs.append(("tag", s["affiliate_tag"]))
-    return urlunparse(("https", "www.amazon.eg", u.path, "", urlencode(pairs), ""))
+    full = urlunparse(("https", "www.amazon.eg", u.path, "", urlencode(pairs), ""))
+    if shorten:
+        return shortlink.grouped_short_link(full, s) or full
+    return full
 
 
 def _product_link(sc, asin, s, url=None):
@@ -719,7 +729,8 @@ def classify_posts(urls, s, resolver=None):
                  "url": asin_url[a]} for a in asins], reasons
     if grouped_url:
         link = rewrite_grouped_link(grouped_url, s)
-        key = "grp:" + hashlib.sha1(link.split("&tag=")[0].encode()).hexdigest()[:16]
+        canonical = rewrite_grouped_link(grouped_url, s, shorten=False)
+        key = "grp:" + hashlib.sha1(canonical.split("&tag=")[0].encode()).hexdigest()[:16]
         return [{"kind": "grouped", "asins": [], "key": key, "link": link,
                  "url": grouped_url}], reasons
     return [], reasons
