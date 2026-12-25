@@ -13147,6 +13147,14 @@
   "B0GZVSDC58": {
    "price": 273.0,
    "t": 1798224033.4095857
+  },
+  "B0D31545P3": {
+   "price": 200.0,
+   "t": 1798224353.8935316
+  },
+  "B0B51RLTTG": {
+   "price": 145.0,
+   "t": 1798224366.4559941
   }
  },
  "fps": {
@@ -15969,13 +15977,12 @@
   "تيشرت للاولاد من اكتيف|164.00": 1798223427.5799768,
   "حليب كامل الدسم من جهينه، 1 5 لتر|64.00": 1798223427.5799768,
   "اقراص فينيش باوربول لغسالات الاطباق الكل في واحد|700.00": 1798223744.262781,
-  "لوح تقطيع من نوجين مصنوع من ستانلس ستيل|273.00": 1798224026.4170403
+  "لوح تقطيع من نوجين مصنوع من ستانلس ستيل|273.00": 1798224026.4170403,
+  "صينيه تخزين طعام من ويجيتكس، مصنوعه من البلاستيك،|200.00": 1798224346.864129,
+  "علبه لتخزين الاعشاب والبقدونس والكزبره والنعناع والهليون والخضروات|145.00": 1798224346.864129
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34827": 1797964853.661076,
-   "AmazonEgyptOffers/24283": 1797964853.661076,
-   "AmazonEgyptOffers/24284": 1797964853.661076,
    "Deals3alMashy/19516": 1797966330.0295775,
    "AmazonEgyptOffers/24285": 1797966632.7917154,
    "AmazonEgyptOffers/24286": 1797966632.7917154,
@@ -16721,7 +16728,9 @@
    "AmazonEgyptOffers/24488": 1798223744.262781,
    "Deals3alMashy/19783": 1798224026.4170403,
    "Deals3alMashy/19784": 1798224026.4170403,
-   "AmazonEgyptOffers/24489": 1798224026.4170403
+   "AmazonEgyptOffers/24489": 1798224026.4170403,
+   "Deals3alMashy/19785": 1798224346.864129,
+   "Deals3alMashy/19786": 1798224346.864129
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18717,24 +18726,24 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4754,
+    "lead_read.Mego_Reviews": 4773,
     "lead_new.Mego_Reviews": 36,
-    "lead_read.Deals3alMashy": 4980,
-    "lead_new.Deals3alMashy": 90,
-    "lead_read.EgyDiscounts": 4663,
+    "lead_read.Deals3alMashy": 4998,
+    "lead_new.Deals3alMashy": 92,
+    "lead_read.EgyDiscounts": 4680,
     "lead_new.EgyDiscounts": 48,
-    "lead_read.AmazonEgyptOffers": 5000,
+    "lead_read.AmazonEgyptOffers": 5020,
     "lead_new.AmazonEgyptOffers": 104,
     "skip_on_channel": 57,
-    "direct_image_source": 116,
+    "direct_image_source": 118,
     "lead_published.AmazonEgyptOffers": 33,
     "direct_grouped": 25,
-    "fb_skipped_cap": 124,
+    "fb_skipped_cap": 126,
     "lead_published.Mego_Reviews": 20,
-    "direct_single": 105,
+    "direct_single": 107,
     "direct_deferred_run_cap": 70,
     "direct_edited_reprocess": 9,
-    "lead_published.Deals3alMashy": 53,
+    "lead_published.Deals3alMashy": 55,
     "lead_published.EgyDiscounts": 24,
     "direct_split": 75,
     "direct_skip_duplicate_product": 12,
@@ -18748,22 +18757,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T20:40:41+02:00",
+   "at": "2026-12-25T20:46:14+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 18,
     "lead_new.Deals3alMashy": 2,
-    "direct_skip_no_title": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "skip_on_channel": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -24887,6 +24894,14 @@
    "AmazonEgyptOffers/24489": {
     "h": "4981385ad2d93a8f",
     "t": 1798224026.4170403
+   },
+   "Deals3alMashy/19785": {
+    "h": "5e33dde0bb8bf9ac",
+    "t": 1798224346.864129
+   },
+   "Deals3alMashy/19786": {
+    "h": "fd2bb8571633c48b",
+    "t": 1798224346.864129
    }
   },
   "done": {
@@ -31629,6 +31644,24 @@
       "price": 164.0
      }
     }
+   },
+   "Deals3alMashy/19785": {
+    "t": 1798224346.864129,
+    "deals": {
+     "B0D31545P3": {
+      "seg": "efe7bbfa4b761079",
+      "price": 200.0
+     }
+    }
+   },
+   "Deals3alMashy/19786": {
+    "t": 1798224346.864129,
+    "deals": {
+     "B0B51RLTTG": {
+      "seg": "db7b495eb3b6254b",
+      "price": 145.0
+     }
+    }
    }
   },
   "repairs": {
@@ -31656,18 +31689,6 @@
    }
   },
   "published": {
-   "3520": {
-    "fp": "قهوه ساده فاتحه العبد 200 جم|200.00",
-    "hash": "a2582aeb4ccd4cd7",
-    "t": 1798012830.940612,
-    "img": "amazon-repaired"
-   },
-   "3521": {
-    "fp": "عربه اطفال من ارجو|1477.00",
-    "hash": "49d3de7de5f8e8f4",
-    "t": 1798012830.940612,
-    "img": "amazon-repaired"
-   },
    "3522": {
     "fp": "فانله داخليه حريمي من دهب|56.00",
     "hash": "2d716bf559a2f084",
@@ -37097,6 +37118,28 @@
     "price": 273.0,
     "list_price": 400.0,
     "disc": 31
+   },
+   "4020": {
+    "fp": "صينيه تخزين طعام من ويجيتكس، مصنوعه من البلاستيك،|200.00",
+    "hash": "5381d0cebacca4e0",
+    "t": 1798224346.864129,
+    "asin": "B0D31545P3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D31545P3?th=1&tag=offershunte0f-21",
+    "price": 200.0,
+    "list_price": 341.0,
+    "disc": 41
+   },
+   "4021": {
+    "fp": "علبه لتخزين الاعشاب والبقدونس والكزبره والنعناع والهليون والخضروات|145.00",
+    "hash": "3dea0c0f81847df5",
+    "t": 1798224346.864129,
+    "asin": "B0B51RLTTG",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0B51RLTTG?th=1&psc=1&tag=offershunte0f-21",
+    "price": 145.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -45022,6 +45065,49 @@
    "price": 273.0,
    "t": 1798224026.4170403,
    "asin": "B0GZVSDC58"
+  },
+  "B0D31545P3": {
+   "tokens": [
+    "صينيه",
+    "تخزين",
+    "طعام",
+    "من",
+    "ويجيتكس",
+    "مصنوعه",
+    "من",
+    "البلاستيك",
+    "قطعه",
+    "واحده",
+    "مقسمه",
+    "الي",
+    "اقسام"
+   ],
+   "price": 200.0,
+   "t": 1798224346.864129,
+   "asin": "B0D31545P3"
+  },
+  "B0B51RLTTG": {
+   "tokens": [
+    "علبه",
+    "لتخزين",
+    "الاعشاب",
+    "والبقدونس",
+    "والكزبره",
+    "والنعناع",
+    "والهليون",
+    "والخضروات",
+    "والحفاظ",
+    "عليها",
+    "طازجه",
+    "من",
+    "نيكجيبدف",
+    "ابيض",
+    "فانيلا",
+    "مجموعه"
+   ],
+   "price": 145.0,
+   "t": 1798224346.864129,
+   "asin": "B0B51RLTTG"
   }
  },
  "price_history": {
