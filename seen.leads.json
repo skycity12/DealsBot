@@ -12090,7 +12090,7 @@
   },
   "B0GMCLT976": {
    "price": 15199.0,
-   "t": 1798049463.7506382
+   "t": 1798228838.0336132
   },
   "B0F194DNX7": {
    "price": 23279.0,
@@ -13215,6 +13215,10 @@
   "B07M6HLBG8": {
    "price": 66.0,
    "t": 1798228543.941467
+  },
+  "B08ZYCXGWN": {
+   "price": 57.0,
+   "t": 1798228850.7878673
   }
  },
  "fps": {
@@ -16061,11 +16065,12 @@
   "زيت ما قبل النوم للاطفال من جونسون 200|99.00": 1798228243.9559364,
   "عطر ريلمان سينت بيور وود من فوج، 100|255.00": 1798228243.9559364,
   "بلوزه للنساء من ليفايس|213.00": 1798228526.6133301,
-  "قطع تونه من صن شاين سهله الفتح 185|66.00": 1798228526.6133301
+  "قطع تونه من صن شاين سهله الفتح 185|66.00": 1798228526.6133301,
+  "بوتاجاز هوفر بلت ان 90 60 5 شعله|15199.00": 1798228830.792368,
+  "شامبو الو ايفا لتقويه الشعر بالصبار وزيت الارجان|57.00": 1798228830.792368
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19517": 1797969631.7053862,
    "Deals3alMashy/19518": 1797970232.8309567,
    "Deals3alMashy/19519": 1797970232.8309567,
    "Deals3alMashy/19520": 1797970232.8309567,
@@ -16832,7 +16837,9 @@
    "AmazonEgyptOffers/24495": 1798228243.9559364,
    "AmazonEgyptOffers/24496": 1798228243.9559364,
    "Mego_Reviews/35012": 1798228526.6133301,
-   "Mego_Reviews/35013": 1798228526.6133301
+   "Mego_Reviews/35013": 1798228526.6133301,
+   "EgyDiscounts/14532": 1798228830.792368,
+   "AmazonEgyptOffers/24497": 1798228830.792368
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18828,52 +18835,55 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 5039,
+    "lead_read.Mego_Reviews": 5058,
     "lead_new.Mego_Reviews": 40,
-    "lead_read.Deals3alMashy": 5255,
+    "lead_read.Deals3alMashy": 5274,
     "lead_new.Deals3alMashy": 105,
-    "lead_read.EgyDiscounts": 4920,
-    "lead_new.EgyDiscounts": 52,
-    "lead_read.AmazonEgyptOffers": 5300,
-    "lead_new.AmazonEgyptOffers": 134,
+    "lead_read.EgyDiscounts": 4936,
+    "lead_new.EgyDiscounts": 53,
+    "lead_read.AmazonEgyptOffers": 5320,
+    "lead_new.AmazonEgyptOffers": 135,
     "skip_on_channel": 64,
-    "direct_image_source": 137,
-    "lead_published.AmazonEgyptOffers": 39,
+    "direct_image_source": 138,
+    "lead_published.AmazonEgyptOffers": 40,
     "direct_grouped": 26,
-    "fb_skipped_cap": 149,
+    "fb_skipped_cap": 151,
     "lead_published.Mego_Reviews": 24,
-    "direct_single": 129,
+    "direct_single": 131,
     "direct_deferred_run_cap": 96,
     "direct_edited_reprocess": 10,
     "lead_published.Deals3alMashy": 67,
-    "lead_published.EgyDiscounts": 25,
-    "direct_split": 83,
+    "lead_published.EgyDiscounts": 26,
+    "direct_split": 85,
     "direct_skip_duplicate_product": 12,
-    "direct_skip_review": 30,
+    "direct_skip_review": 31,
     "direct_skip_quiet": 11,
     "direct_skip_duplicate_caption": 3,
     "direct_skip_no_product": 4,
-    "direct_image_source_split": 16,
+    "direct_image_source_split": 17,
     "direct_skip_no_title": 2,
     "direct_image_ok": 2
    }
   },
   "last_run": {
-   "at": "2026-12-25T21:55:52+02:00",
+   "at": "2026-12-25T22:00:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 2,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 19,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 0,
+    "lead_read.EgyDiscounts": 16,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
+    "direct_skip_review": 1,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 1
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -25101,6 +25111,14 @@
    "Mego_Reviews/35013": {
     "h": "cd3f60fb332293be",
     "t": 1798228526.6133301
+   },
+   "EgyDiscounts/14532": {
+    "h": "9fb017ee94225c85",
+    "t": 1798228830.792368
+   },
+   "AmazonEgyptOffers/24497": {
+    "h": "9660ec8fcbb67e14",
+    "t": 1798228830.792368
    }
   },
   "done": {
@@ -32089,6 +32107,28 @@
       "price": 66.0
      }
     }
+   },
+   "EgyDiscounts/14532": {
+    "t": 1798228830.792368,
+    "deals": {
+     "B0BWFR3Z1D": {
+      "seg": "d0a75e3ee0fa02ba",
+      "price": 5221.0
+     },
+     "B0GMCLT976": {
+      "seg": "52714ed64f879cbb",
+      "price": 15199.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24497": {
+    "t": 1798228830.792368,
+    "deals": {
+     "B08ZYCXGWN": {
+      "seg": "c525b7cf7fcb605b",
+      "price": 57.0
+     }
+    }
    }
   },
   "repairs": {
@@ -32116,28 +32156,6 @@
    }
   },
   "published": {
-   "3545": {
-    "fp": "الحقي دي|899.00",
-    "hash": "287862442e48fd25",
-    "t": 1798013738.919462,
-    "asin": "B0C81LTWJY",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0C81LTWJY?tag=offershunte0f-21",
-    "price": 899.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3546": {
-    "fp": "سيروم hyaltoin flooding smoothie من eqqualberry حجم 30|630.00",
-    "hash": "5d48321f4840028d",
-    "t": 1798015829.038368,
-    "asin": "B0FGQ27SFL",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FGQ27SFL?psc=1&tag=offershunte0f-21",
-    "price": 630.0,
-    "list_price": 1400.0,
-    "disc": 55
-   },
    "3547": {
     "fp": "علبتين فول مدمس ساده من هارفست، 400 جم|34.00",
     "hash": "08822a0e1c19c627",
@@ -37615,6 +37633,28 @@
     "price": 66.0,
     "list_price": null,
     "disc": 0
+   },
+   "4045": {
+    "fp": "بوتاجاز هوفر بلت ان 90 60 5 شعله|15199.00",
+    "hash": "9748da27fca38dae",
+    "t": 1798228830.792368,
+    "asin": "B0GMCLT976",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0GMCLT976?tag=offershunte0f-21",
+    "price": 15199.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4046": {
+    "fp": "شامبو الو ايفا لتقويه الشعر بالصبار وزيت الارجان|57.00",
+    "hash": "f10f8158de193d5c",
+    "t": 1798228830.792368,
+    "asin": "B08ZYCXGWN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08ZYCXGWN?th=1&tag=offershunte0f-21",
+    "price": 57.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -39994,7 +40034,6 @@
    "tokens": [
     "بوتاجاز",
     "هوفر",
-    "مسطح",
     "بلت",
     "ان",
     "90",
@@ -40002,11 +40041,12 @@
     "شعله",
     "غاز",
     "استانلس",
+    "موديل",
     "hhg94k3x",
     "egy"
    ],
    "price": 15199.0,
-   "t": 1798049441.581826,
+   "t": 1798228830.792368,
    "asin": "B0GMCLT976"
   },
   "B0F194DNX7": {
@@ -45995,6 +46035,24 @@
    "price": 66.0,
    "t": 1798228526.6133301,
    "asin": "B07M6HLBG8"
+  },
+  "B08ZYCXGWN": {
+   "tokens": [
+    "شامبو",
+    "الو",
+    "ايفا",
+    "لتقويه",
+    "الشعر",
+    "بالصبار",
+    "وزيت",
+    "الارجان",
+    "المغربي",
+    "230",
+    "مل"
+   ],
+   "price": 57.0,
+   "t": 1798228830.792368,
+   "asin": "B08ZYCXGWN"
   }
  },
  "price_history": {
