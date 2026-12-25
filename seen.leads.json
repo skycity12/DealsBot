@@ -6685,8 +6685,8 @@
    "t": 1796756868.262207
   },
   "B088QG5FCB": {
-   "price": 141.74,
-   "t": 1796756900.1420043
+   "price": 134.0,
+   "t": 1798226467.573386
   },
   "B0C27YSLX8": {
    "price": 93.4,
@@ -13171,6 +13171,10 @@
   "B0D54N5Z85": {
    "price": 1765.74,
    "t": 1798226139.3944924
+  },
+  "B0BZ8YFFXY": {
+   "price": 85.0,
+   "t": 1798226453.5472293
   }
  },
  "fps": {
@@ -16002,11 +16006,12 @@
   "مكواه شعر كيمي بموشر ضوء كيمي km 531،|264.00": 1798225826.5447948,
   "سلسله مصابيح ستاره 3 5 متر علي شكل|240.00": 1798225826.5447948,
   "حذاء للبالغين من الجنسين من نيو بالانس، 530|1765.74": 1798226130.0141308,
-  "زيت زيتون من داريا، سايل بنكهه الزيتون، غني|700.00": 1798226130.0141308
+  "زيت زيتون من داريا، سايل بنكهه الزيتون، غني|700.00": 1798226130.0141308,
+  "لوح شوكلاته كيتو من لايت بايت بجوز الهند|85.00": 1798226445.1659224,
+  "ابو عوف فستق محمص 90جرام|134.00": 1798226445.1659224
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24287": 1797967231.4385266,
    "Deals3alMashy/19517": 1797969631.7053862,
    "Deals3alMashy/19518": 1797970232.8309567,
    "Deals3alMashy/19519": 1797970232.8309567,
@@ -18755,52 +18760,54 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4887,
+    "lead_read.Mego_Reviews": 4906,
     "lead_new.Mego_Reviews": 37,
-    "lead_read.Deals3alMashy": 5106,
-    "lead_new.Deals3alMashy": 95,
-    "lead_read.EgyDiscounts": 4784,
+    "lead_read.Deals3alMashy": 5124,
+    "lead_new.Deals3alMashy": 96,
+    "lead_read.EgyDiscounts": 4801,
     "lead_new.EgyDiscounts": 52,
-    "lead_read.AmazonEgyptOffers": 5140,
-    "lead_new.AmazonEgyptOffers": 111,
+    "lead_read.AmazonEgyptOffers": 5160,
+    "lead_new.AmazonEgyptOffers": 113,
     "skip_on_channel": 60,
     "direct_image_source": 125,
     "lead_published.AmazonEgyptOffers": 35,
     "direct_grouped": 25,
-    "fb_skipped_cap": 133,
+    "fb_skipped_cap": 135,
     "lead_published.Mego_Reviews": 21,
-    "direct_single": 114,
-    "direct_deferred_run_cap": 75,
+    "direct_single": 116,
+    "direct_deferred_run_cap": 78,
     "direct_edited_reprocess": 10,
-    "lead_published.Deals3alMashy": 58,
+    "lead_published.Deals3alMashy": 60,
     "lead_published.EgyDiscounts": 25,
-    "direct_split": 75,
+    "direct_split": 79,
     "direct_skip_duplicate_product": 12,
     "direct_skip_review": 30,
     "direct_skip_quiet": 11,
     "direct_skip_duplicate_caption": 3,
     "direct_skip_no_product": 4,
-    "direct_image_source_split": 13,
+    "direct_image_source_split": 14,
     "direct_skip_no_title": 2,
-    "direct_image_ok": 1
+    "direct_image_ok": 2
    }
   },
   "last_run": {
-   "at": "2026-12-25T21:16:00+02:00",
+   "at": "2026-12-25T21:21:21+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 18,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_split": 4,
+    "direct_image_ok": 1,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_image_source_split": 1,
+    "direct_deferred_run_cap": 3,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 2
+    "lead_new.AmazonEgyptOffers": 2
    }
   },
   "block_log": [
@@ -31809,6 +31816,19 @@
       "price": 700.0
      }
     }
+   },
+   "Deals3alMashy/19790": {
+    "t": 1798226445.1659224,
+    "deals": {
+     "B0BZ8YFFXY": {
+      "seg": "9e5d8f529c273384",
+      "price": 85.0
+     },
+     "B088QG5FCB": {
+      "seg": "166361853b34d4dd",
+      "price": 134.0
+     }
+    }
    }
   },
   "repairs": {
@@ -31836,22 +31856,6 @@
    }
   },
   "published": {
-   "3529": {
-    "fp": "ابريق مياه مزود بفلتر مياه ماكسترا|1055.00",
-    "hash": "afa5bde9862df410",
-    "t": 1798013129.834644
-   },
-   "3530": {
-    "fp": "اقلام خط بطرف مزدوج من ستادلر، عبوه واحده|385.00",
-    "hash": "6b06ceda656b35f0",
-    "t": 1798013430.640161,
-    "asin": "B077MQC3CR",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B077MQC3CR?th=1&tag=offershunte0f-21",
-    "price": 385.0,
-    "list_price": 699.0,
-    "disc": 44
-   },
    "3531": {
     "fp": "زجاجه هيليوس اليجانس عازله للحراره سعه 0 5|417.00",
     "hash": "186b56b8e1c3eaed",
@@ -37327,6 +37331,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0D1M1Y67T?tag=offershunte0f-21",
     "price": 700.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4029": {
+    "fp": "لوح شوكلاته كيتو من لايت بايت بجوز الهند|85.00",
+    "hash": "d2264f09f5d1030d",
+    "t": 1798226445.1659224,
+    "asin": "B0BZ8YFFXY",
+    "img": "amazon",
+    "link": "https://www.amazon.eg/dp/B0BZ8YFFXY?tag=offershunte0f-21",
+    "price": 85.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4030": {
+    "fp": "ابو عوف فستق محمص 90جرام|134.00",
+    "hash": "b082d175bfb66916",
+    "t": 1798226445.1659224,
+    "asin": "B088QG5FCB",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B088QG5FCB?th=1&tag=offershunte0f-21",
+    "price": 134.0,
     "list_price": null,
     "disc": 0
    }
@@ -45450,6 +45476,35 @@
    "price": 700.0,
    "t": 1798226130.0141308,
    "asin": "B0D1M1Y67T"
+  },
+  "B0BZ8YFFXY": {
+   "tokens": [
+    "لوح",
+    "شوكلاته",
+    "كيتو",
+    "من",
+    "لايت",
+    "بايت",
+    "بجوز",
+    "الهند",
+    "60",
+    "جرام"
+   ],
+   "price": 85.0,
+   "t": 1798226445.1659224,
+   "asin": "B0BZ8YFFXY"
+  },
+  "B088QG5FCB": {
+   "tokens": [
+    "ابو",
+    "عوف",
+    "فستق",
+    "محمص",
+    "90جرام"
+   ],
+   "price": 134.0,
+   "t": 1798226445.1659224,
+   "asin": "B088QG5FCB"
   }
  },
  "price_history": {
