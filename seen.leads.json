@@ -12851,6 +12851,10 @@
   "grp:0a21350e8b8e19be": {
    "price": 1.0,
    "t": 1798179634.1805677
+  },
+  "B0F2B7N2NM": {
+   "price": 1965.0,
+   "t": 1798182340.070749
   }
  },
  "fps": {
@@ -15588,7 +15592,8 @@
   "ماكينه صنع السندوتشات kc1159 دي اس بي، 750|675.00": 1798154438.6533244,
   "فرشاه سيليكون لتنظيف زجاجات المياه بمقبض طويل من|14.00": 1798155632.4010487,
   "ديفاكتو شرابات رياضيه قطنيه للرجال من 3 قطع|99.00": 1798155929.4870467,
-  "شاحن من انكر بمنفذ usb متوافق مع ايفون|405.00": 1798156534.0072734
+  "شاحن من انكر بمنفذ usb متوافق مع ايفون|405.00": 1798156534.0072734,
+  "سماعات اذن داخليه طراز p41i بالغاء ضوضاء تكيفي|1965.00": 1798182331.4925776
  },
  "leads": {
   "posts": {
@@ -16341,7 +16346,8 @@
    "Deals3alMashy/19723": 1798176948.391681,
    "Deals3alMashy/19724": 1798178743.5841382,
    "Mego_Reviews/34988": 1798179629.1283793,
-   "Deals3alMashy/19725": 1798180530.0231526
+   "Deals3alMashy/19725": 1798180530.0231526,
+   "Deals3alMashy/19726": 1798182331.4925776
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18337,24 +18343,24 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 2090,
+    "lead_read.Mego_Reviews": 2109,
     "lead_new.Mego_Reviews": 13,
-    "lead_read.Deals3alMashy": 2200,
-    "lead_new.Deals3alMashy": 24,
-    "lead_read.EgyDiscounts": 2090,
+    "lead_read.Deals3alMashy": 2220,
+    "lead_new.Deals3alMashy": 25,
+    "lead_read.EgyDiscounts": 2109,
     "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 2200,
+    "lead_read.AmazonEgyptOffers": 2220,
     "lead_new.AmazonEgyptOffers": 33,
     "skip_on_channel": 17,
-    "direct_image_source": 28,
+    "direct_image_source": 29,
     "lead_published.AmazonEgyptOffers": 9,
     "direct_grouped": 9,
     "fb_skipped_cap": 28,
     "lead_published.Mego_Reviews": 4,
-    "direct_single": 19,
+    "direct_single": 20,
     "direct_deferred_run_cap": 18,
     "direct_edited_reprocess": 3,
-    "lead_published.Deals3alMashy": 11,
+    "lead_published.Deals3alMashy": 12,
     "lead_published.EgyDiscounts": 4,
     "direct_split": 11,
     "direct_skip_duplicate_product": 5,
@@ -18363,12 +18369,15 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T09:00:33+02:00",
+   "at": "2026-12-25T09:06:14+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -23912,6 +23921,10 @@
    "Deals3alMashy/19725": {
     "h": "9cf99fd07ea73db7",
     "t": 1798180530.0231526
+   },
+   "Deals3alMashy/19726": {
+    "h": "5673df225aa987cf",
+    "t": 1798182331.4925776
    }
   },
   "done": {
@@ -29272,6 +29285,15 @@
       "price": 999.0
      }
     }
+   },
+   "Deals3alMashy/19726": {
+    "t": 1798182331.4925776,
+    "deals": {
+     "B0F2B7N2NM": {
+      "seg": "4c8ce346395a3236",
+      "price": 1965.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33668,6 +33690,17 @@
     "price": null,
     "list_price": null,
     "disc": 0
+   },
+   "3918": {
+    "fp": "سماعات اذن داخليه طراز p41i بالغاء ضوضاء تكيفي|1965.00",
+    "hash": "364d7032bb831b1b",
+    "t": 1798182331.4925776,
+    "asin": "B0F2B7N2NM",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F2B7N2NM?th=1&tag=offershunte0f-21",
+    "price": 1965.0,
+    "list_price": 4399.0,
+    "disc": 55
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -40149,6 +40182,48 @@
    "price": 405.0,
    "t": 1798156534.0072734,
    "asin": "B0CP7NV936"
+  },
+  "B0F2B7N2NM": {
+   "tokens": [
+    "سماعات",
+    "اذن",
+    "داخليه",
+    "طراز",
+    "p41i",
+    "بالغاء",
+    "ضوضاء",
+    "تكيفي",
+    "وشاحن",
+    "باور",
+    "بانك",
+    "كابل",
+    "usb",
+    "نوع",
+    "مدمج",
+    "وتشغيل",
+    "192",
+    "ساعه",
+    "وصوت",
+    "غامر",
+    "ومكالمات",
+    "ايه",
+    "اي",
+    "واضحه",
+    "و6",
+    "ميكروفونات",
+    "وحمايه",
+    "ipx5",
+    "وبلوتوث",
+    "من",
+    "ساوند",
+    "كور",
+    "انكر",
+    "لون",
+    "اسود"
+   ],
+   "price": 1965.0,
+   "t": 1798182331.4925776,
+   "asin": "B0F2B7N2NM"
   }
  },
  "price_history": {
