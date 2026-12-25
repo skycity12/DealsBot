@@ -13055,6 +13055,14 @@
   "B0FY3DFLTF": {
    "price": 191.0,
    "t": 1798215663.8229835
+  },
+  "B0H7155LVJ": {
+   "price": 169.0,
+   "t": 1798215939.8740833
+  },
+  "B0HF5PPP21": {
+   "price": 25.0,
+   "t": 1798215951.8610878
   }
  },
  "fps": {
@@ -15853,7 +15861,9 @@
   "ساعه ذكيه للاطفال مع كاميرا hd مقاومه للماء|900.00": 1798215030.5520551,
   "شهد ناجتس دجاج مجمد 1000 جرام|200.00": 1798215030.5520551,
   "سيروم شعر بزيت الجوجوبا من بوبانا، 100 مل|108.00": 1798215645.522092,
-  "كابتشينو فانيليا من بونجورنو، 12 كيس كل منها|191.00": 1798215645.522092
+  "كابتشينو فانيليا من بونجورنو، 12 كيس كل منها|191.00": 1798215645.522092,
+  "مناديل للوجه بريستيج بلس من فاين، 4 طبقات،|169.00": 1798215930.102681,
+  "هوم جيني اكياس قمامه للغرف نظافه 15 كيس|25.00": 1798215930.102681
  },
  "leads": {
   "posts": {
@@ -18600,52 +18610,52 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4222,
+    "lead_read.Mego_Reviews": 4241,
     "lead_new.Mego_Reviews": 32,
-    "lead_read.Deals3alMashy": 4440,
-    "lead_new.Deals3alMashy": 75,
-    "lead_read.EgyDiscounts": 4187,
-    "lead_new.EgyDiscounts": 35,
-    "lead_read.AmazonEgyptOffers": 4440,
-    "lead_new.AmazonEgyptOffers": 69,
+    "lead_read.Deals3alMashy": 4460,
+    "lead_new.Deals3alMashy": 76,
+    "lead_read.EgyDiscounts": 4204,
+    "lead_new.EgyDiscounts": 36,
+    "lead_read.AmazonEgyptOffers": 4460,
+    "lead_new.AmazonEgyptOffers": 71,
     "skip_on_channel": 45,
     "direct_image_source": 94,
     "lead_published.AmazonEgyptOffers": 24,
     "direct_grouped": 18,
-    "fb_skipped_cap": 94,
+    "fb_skipped_cap": 96,
     "lead_published.Mego_Reviews": 16,
-    "direct_single": 81,
-    "direct_deferred_run_cap": 40,
+    "direct_single": 83,
+    "direct_deferred_run_cap": 44,
     "direct_edited_reprocess": 9,
-    "lead_published.Deals3alMashy": 44,
+    "lead_published.Deals3alMashy": 46,
     "lead_published.EgyDiscounts": 15,
-    "direct_split": 46,
+    "direct_split": 50,
     "direct_skip_duplicate_product": 10,
     "direct_skip_review": 24,
     "direct_skip_quiet": 11,
     "direct_skip_duplicate_caption": 3,
     "direct_skip_no_product": 2,
-    "direct_image_source_split": 5,
+    "direct_image_source_split": 7,
     "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2026-12-25T18:21:16+02:00",
+   "at": "2026-12-25T18:26:01+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
-    "direct_image_source": 2,
+    "lead_new.Deals3alMashy": 1,
+    "direct_split": 4,
+    "direct_image_source_split": 2,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_split": 4,
-    "direct_deferred_run_cap": 2,
+    "direct_deferred_run_cap": 4,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2
    }
   },
   "block_log": [
@@ -30996,6 +31006,19 @@
       "price": 191.0
      }
     }
+   },
+   "Deals3alMashy/19769": {
+    "t": 1798215930.102681,
+    "deals": {
+     "B0H7155LVJ": {
+      "seg": "1c665f1118e6a5c5",
+      "price": 169.0
+     },
+     "B0HF5PPP21": {
+      "seg": "4836ac1c837a26b8",
+      "price": 25.0
+     }
+    }
    }
   },
   "repairs": {
@@ -36173,6 +36196,28 @@
     "price": 191.0,
     "list_price": 240.0,
     "disc": 20
+   },
+   "3989": {
+    "fp": "مناديل للوجه بريستيج بلس من فاين، 4 طبقات،|169.00",
+    "hash": "b40a01d5c4f1ee40",
+    "t": 1798215930.102681,
+    "asin": "B0H7155LVJ",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0H7155LVJ?th=1&psc=1&tag=offershunte0f-21",
+    "price": 169.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3990": {
+    "fp": "هوم جيني اكياس قمامه للغرف نظافه 15 كيس|25.00",
+    "hash": "fe9fa691e2c1a35e",
+    "t": 1798215930.102681,
+    "asin": "B0HF5PPP21",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0HF5PPP21?psc=1&tag=offershunte0f-21",
+    "price": 25.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -43718,6 +43763,50 @@
    "price": 191.0,
    "t": 1798215645.522092,
    "asin": "B0FY3DFLTF"
+  },
+  "B0H7155LVJ": {
+   "tokens": [
+    "مناديل",
+    "للوجه",
+    "بريستيج",
+    "بلس",
+    "من",
+    "فاين",
+    "طبقات",
+    "500",
+    "ورقه",
+    "عبوه",
+    "من",
+    "قطع",
+    "مصنوعه",
+    "من",
+    "النايلون",
+    "فايق",
+    "النعومه",
+    "معقمه",
+    "من",
+    "اجل",
+    "النظافه"
+   ],
+   "price": 169.0,
+   "t": 1798215930.102681,
+   "asin": "B0H7155LVJ"
+  },
+  "B0HF5PPP21": {
+   "tokens": [
+    "هوم",
+    "جيني",
+    "اكياس",
+    "قمامه",
+    "للغرف",
+    "نظافه",
+    "15",
+    "كيس",
+    "55x50سم"
+   ],
+   "price": 25.0,
+   "t": 1798215930.102681,
+   "asin": "B0HF5PPP21"
   }
  },
  "price_history": {
