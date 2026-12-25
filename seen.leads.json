@@ -9734,7 +9734,7 @@
   },
   "B0DPLDZJCD": {
    "price": 9270.0,
-   "t": 1797453345.789345
+   "t": 1798240834.3907697
   },
   "B00F3BFDW6": {
    "price": 417.0,
@@ -16199,7 +16199,8 @@
   "للسيدات فقط ب ربع|107.00": 1798239029.2257347,
   "موزع اسود pd002، 3 عروات 109 سم مع|4568.38": 1798239341.7238936,
   "ميكروفون لاسلكي مزدوج من بويا موديل by wm4|2156.00": 1798240543.4447649,
-  "يسمح بتسجيل صوت شخصين في نفس الوقت متوافق|2499.00": 1798240543.4447649
+  "يسمح بتسجيل صوت شخصين في نفس الوقت متوافق|2499.00": 1798240543.4447649,
+  "وساده مشي رياضيه انترسايز موديل 6224010771406|9270.00": 1798240827.909336
  },
  "leads": {
   "posts": {
@@ -16994,7 +16995,8 @@
    "EgyDiscounts/14535": 1798239930.65433,
    "AmazonEgyptOffers/24512": 1798239930.65433,
    "AmazonEgyptOffers/24513": 1798239930.65433,
-   "EgyDiscounts/14536": 1798240543.4447649
+   "EgyDiscounts/14536": 1798240543.4447649,
+   "EgyDiscounts/14537": 1798240827.909336
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18998,44 +19000,42 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 320,
+    "lead_read.Mego_Reviews": 340,
     "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 9,
+    "direct_image_source": 10,
     "lead_published.Mego_Reviews": 1,
-    "direct_single": 9,
-    "fb_skipped_cap": 11,
-    "lead_read.Deals3alMashy": 320,
+    "direct_single": 10,
+    "fb_skipped_cap": 12,
+    "lead_read.Deals3alMashy": 340,
     "lead_new.Deals3alMashy": 4,
     "lead_published.Deals3alMashy": 3,
-    "lead_read.EgyDiscounts": 262,
-    "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 320,
+    "lead_read.EgyDiscounts": 279,
+    "lead_new.EgyDiscounts": 5,
+    "lead_read.AmazonEgyptOffers": 340,
     "lead_new.AmazonEgyptOffers": 10,
     "direct_deferred_run_cap": 4,
     "lead_published.AmazonEgyptOffers": 4,
     "direct_skip_duplicate_product": 5,
     "skip_on_channel": 3,
-    "lead_published.EgyDiscounts": 3,
+    "lead_published.EgyDiscounts": 4,
     "direct_grouped": 2,
     "direct_split": 6,
     "direct_image_source_split": 2
    }
   },
   "last_run": {
-   "at": "2026-12-26T01:16:11+02:00",
+   "at": "2026-12-26T01:20:41+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 2,
-    "direct_split": 2,
-    "direct_image_source_split": 2,
-    "lead_published.EgyDiscounts": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1,
+    "lead_new.EgyDiscounts": 1,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -25425,6 +25425,10 @@
    "EgyDiscounts/14536": {
     "h": "8d7321e258b3af8b",
     "t": 1798240543.4447649
+   },
+   "EgyDiscounts/14537": {
+    "h": "6742b8313ffc6278",
+    "t": 1798240827.909336
    }
   },
   "done": {
@@ -32801,6 +32805,15 @@
       "price": 2499.0
      }
     }
+   },
+   "EgyDiscounts/14537": {
+    "t": 1798240827.909336,
+    "deals": {
+     "B0DPLDZJCD": {
+      "seg": "7b736fc426093e9e",
+      "price": 9270.0
+     }
+    }
    }
   },
   "repairs": {
@@ -32828,17 +32841,6 @@
    }
   },
   "published": {
-   "3578": {
-    "fp": "3 بانتي للنساء من ديفاكتو مقاس s|161.00",
-    "hash": "f9a8f003ea01b940",
-    "t": 1798024828.8718739,
-    "asin": "B07X4GDD7W",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07X4GDD7W?tag=offershunte0f-21",
-    "price": 161.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3579": {
     "fp": "زيت محرك من شل بلزوجه 15w 50، سعه|1181.00",
     "hash": "a608b21cbd7a61f3",
@@ -38327,6 +38329,17 @@
     "price": 2499.0,
     "list_price": 5500.0,
     "disc": 54
+   },
+   "4078": {
+    "fp": "وساده مشي رياضيه انترسايز موديل 6224010771406|9270.00",
+    "hash": "94778d68265eb316",
+    "t": 1798240827.909336,
+    "asin": "B0DPLDZJCD",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DPLDZJCD?psc=1&tag=offershunte0f-21",
+    "price": 9270.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -47168,6 +47181,19 @@
    "price": 2499.0,
    "t": 1798240543.4447649,
    "asin": "B0BQMMWQYB"
+  },
+  "B0DPLDZJCD": {
+   "tokens": [
+    "وساده",
+    "مشي",
+    "رياضيه",
+    "انترسايز",
+    "موديل",
+    "6224010771406"
+   ],
+   "price": 9270.0,
+   "t": 1798240827.909336,
+   "asin": "B0DPLDZJCD"
   }
  },
  "price_history": {
