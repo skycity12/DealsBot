@@ -13019,6 +13019,14 @@
   "B0CSXGDM5W": {
    "price": 283.0,
    "t": 1798213234.3837023
+  },
+  "B0DTB4MCC6": {
+   "price": 304.0,
+   "t": 1798213535.6905782
+  },
+  "grp:6d2e3ec908fc7e42": {
+   "price": 1.0,
+   "t": 1798213550.2543442
   }
  },
  "fps": {
@@ -15806,13 +15814,11 @@
   "الاهرام طقم طواجن فرن مستطيله الومنيوم نقي كلاسيك|445.00": 1798211133.432991,
   "ارز مصري من المطبخ 1 كيلو|32.79": 1798211734.3625734,
   "والطقم ده|1800.00": 1798212632.1031203,
-  "سويت شيرت للنساء من كوتون|283.00": 1798213229.0851269
+  "سويت شيرت للنساء من كوتون|283.00": 1798213229.0851269,
+  "بلوفر محبوك للرجال من كوتون|304.00": 1798213529.5446556
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19489": 1797954329.3046374,
-   "Deals3alMashy/19490": 1797954329.3046374,
-   "AmazonEgyptOffers/24273": 1797954329.3046374,
    "Mego_Reviews/34818": 1797954631.986815,
    "Deals3alMashy/19491": 1797955531.7012656,
    "Deals3alMashy/19492": 1797955531.7012656,
@@ -16551,7 +16557,9 @@
    "EgyDiscounts/14516": 1798211133.432991,
    "AmazonEgyptOffers/24475": 1798211734.3625734,
    "EgyDiscounts/14517": 1798212632.1031203,
-   "Deals3alMashy/19761": 1798213229.0851269
+   "Deals3alMashy/19761": 1798213229.0851269,
+   "Deals3alMashy/19762": 1798213529.5446556,
+   "EgyDiscounts/14518": 1798213529.5446556
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18547,25 +18555,25 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4070,
+    "lead_read.Mego_Reviews": 4089,
     "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 4280,
-    "lead_new.Deals3alMashy": 66,
-    "lead_read.EgyDiscounts": 4058,
-    "lead_new.EgyDiscounts": 33,
-    "lead_read.AmazonEgyptOffers": 4280,
+    "lead_read.Deals3alMashy": 4300,
+    "lead_new.Deals3alMashy": 67,
+    "lead_read.EgyDiscounts": 4074,
+    "lead_new.EgyDiscounts": 34,
+    "lead_read.AmazonEgyptOffers": 4300,
     "lead_new.AmazonEgyptOffers": 66,
     "skip_on_channel": 45,
-    "direct_image_source": 82,
+    "direct_image_source": 84,
     "lead_published.AmazonEgyptOffers": 22,
-    "direct_grouped": 17,
-    "fb_skipped_cap": 82,
+    "direct_grouped": 18,
+    "fb_skipped_cap": 84,
     "lead_published.Mego_Reviews": 14,
-    "direct_single": 70,
+    "direct_single": 71,
     "direct_deferred_run_cap": 36,
     "direct_edited_reprocess": 9,
-    "lead_published.Deals3alMashy": 37,
-    "lead_published.EgyDiscounts": 14,
+    "lead_published.Deals3alMashy": 38,
+    "lead_published.EgyDiscounts": 15,
     "direct_split": 42,
     "direct_skip_duplicate_product": 10,
     "direct_skip_review": 23,
@@ -18577,18 +18585,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T17:40:42+02:00",
+   "at": "2026-12-25T17:45:57+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
+    "direct_image_source": 2,
     "lead_published.Deals3alMashy": 1,
     "direct_single": 1,
-    "fb_skipped_cap": 1,
-    "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 0,
+    "fb_skipped_cap": 2,
+    "lead_read.EgyDiscounts": 16,
+    "lead_new.EgyDiscounts": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_grouped": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -24514,6 +24524,14 @@
    "Deals3alMashy/19761": {
     "h": "a1667d6b1af8b73c",
     "t": 1798213229.0851269
+   },
+   "Deals3alMashy/19762": {
+    "h": "57794a3535e29666",
+    "t": 1798213529.5446556
+   },
+   "EgyDiscounts/14518": {
+    "h": "70111c6275eabd62",
+    "t": 1798213529.5446556
    }
   },
   "done": {
@@ -30772,6 +30790,24 @@
       "price": 283.0
      }
     }
+   },
+   "Deals3alMashy/19762": {
+    "t": 1798213529.5446556,
+    "deals": {
+     "B0DTB4MCC6": {
+      "seg": "465547c4dc0b10fb",
+      "price": 304.0
+     }
+    }
+   },
+   "EgyDiscounts/14518": {
+    "t": 1798213529.5446556,
+    "deals": {
+     "grp:6d2e3ec908fc7e42": {
+      "seg": "474628e42bd20aab",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -35815,6 +35851,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CSXGDM5W?tag=offershunte0f-21",
     "price": 283.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3977": {
+    "fp": "بلوفر محبوك للرجال من كوتون|304.00",
+    "hash": "3ca36a4c78adaa77",
+    "t": 1798213529.5446556,
+    "asin": "B0DTB4MCC6",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DTB4MCC6?th=1&psc=1&tag=offershunte0f-21",
+    "price": 304.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3978": {
+    "fp": null,
+    "hash": "c2221d4fe44ec0b4",
+    "t": 1798213529.5446556,
+    "asin": "grp:6d2e3ec908fc7e42",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=B0GMRP56HQ%7CB0H9SGRFGS%7CB0GPX7FKV7%7CB0GPXTRHSD%7CB0GPXRVL8D%7CB0GQ2PPN2B%7CB0F1YQRTH1%7CB0H9SR2T9V%7CB0F1YV2ZBG%7CB0HJZS78HW%7CB0F1YPVCKN%7CB0FMS4GPM2%7CB0HKW21HCZ%7CB0H9HWFB3J%7CB0HMS3B13G&hidden-keywords=B0GMRP56HQ%7CB0H9SGRFGS%7CB0GPX7FKV7%7CB0GPXTRHSD%7CB0GPXRVL8D%7CB0GQ2PPN2B%7CB0F1YQRTH1%7CB0H9SR2T9V%7CB0F1YV2ZBG%7CB0HJZS78HW%7CB0F1YPVCKN%7CB0FMS4GPM2%7CB0HKW21HCZ%7CB0H9HWFB3J%7CB0HMS3B13G&tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
@@ -43200,6 +43258,18 @@
    "price": 283.0,
    "t": 1798213229.0851269,
    "asin": "B0CSXGDM5W"
+  },
+  "B0DTB4MCC6": {
+   "tokens": [
+    "بلوفر",
+    "محبوك",
+    "للرجال",
+    "من",
+    "كوتون"
+   ],
+   "price": 304.0,
+   "t": 1798213529.5446556,
+   "asin": "B0DTB4MCC6"
   }
  },
  "price_history": {
