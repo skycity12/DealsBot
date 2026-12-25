@@ -13207,6 +13207,14 @@
   "B08WJN33RF": {
    "price": 4475.0,
    "t": 1798227942.3059087
+  },
+  "B0DBGB4CT7": {
+   "price": 213.0,
+   "t": 1798228531.6721637
+  },
+  "B07M6HLBG8": {
+   "price": 66.0,
+   "t": 1798228543.941467
   }
  },
  "fps": {
@@ -16051,7 +16059,9 @@
   "مسحوق غسيل اوتوماتيك 9 كيلو من باهي|321.00": 1798227633.2427816,
   "ايكوماتيك شفاط فرن بحامل يثبت علي الحايط 90|4475.00": 1798227926.3635464,
   "زيت ما قبل النوم للاطفال من جونسون 200|99.00": 1798228243.9559364,
-  "عطر ريلمان سينت بيور وود من فوج، 100|255.00": 1798228243.9559364
+  "عطر ريلمان سينت بيور وود من فوج، 100|255.00": 1798228243.9559364,
+  "بلوزه للنساء من ليفايس|213.00": 1798228526.6133301,
+  "قطع تونه من صن شاين سهله الفتح 185|66.00": 1798228526.6133301
  },
  "leads": {
   "posts": {
@@ -16820,7 +16830,9 @@
    "Mego_Reviews/35011": 1798227926.3635464,
    "Deals3alMashy/19797": 1798227926.3635464,
    "AmazonEgyptOffers/24495": 1798228243.9559364,
-   "AmazonEgyptOffers/24496": 1798228243.9559364
+   "AmazonEgyptOffers/24496": 1798228243.9559364,
+   "Mego_Reviews/35012": 1798228526.6133301,
+   "Mego_Reviews/35013": 1798228526.6133301
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18816,22 +18828,22 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 5020,
-    "lead_new.Mego_Reviews": 38,
-    "lead_read.Deals3alMashy": 5236,
+    "lead_read.Mego_Reviews": 5039,
+    "lead_new.Mego_Reviews": 40,
+    "lead_read.Deals3alMashy": 5255,
     "lead_new.Deals3alMashy": 105,
-    "lead_read.EgyDiscounts": 4903,
+    "lead_read.EgyDiscounts": 4920,
     "lead_new.EgyDiscounts": 52,
-    "lead_read.AmazonEgyptOffers": 5280,
-    "lead_new.AmazonEgyptOffers": 133,
+    "lead_read.AmazonEgyptOffers": 5300,
+    "lead_new.AmazonEgyptOffers": 134,
     "skip_on_channel": 64,
-    "direct_image_source": 135,
+    "direct_image_source": 137,
     "lead_published.AmazonEgyptOffers": 39,
     "direct_grouped": 26,
-    "fb_skipped_cap": 147,
-    "lead_published.Mego_Reviews": 22,
-    "direct_single": 127,
-    "direct_deferred_run_cap": 95,
+    "fb_skipped_cap": 149,
+    "lead_published.Mego_Reviews": 24,
+    "direct_single": 129,
+    "direct_deferred_run_cap": 96,
     "direct_edited_reprocess": 10,
     "lead_published.Deals3alMashy": 67,
     "lead_published.EgyDiscounts": 25,
@@ -18847,20 +18859,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T21:51:13+02:00",
+   "at": "2026-12-25T21:55:52+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 19,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.AmazonEgyptOffers": 1,
     "direct_deferred_run_cap": 1
    }
   },
@@ -25081,6 +25093,14 @@
    "AmazonEgyptOffers/24496": {
     "h": "6cf6fe0b8052b0bf",
     "t": 1798228243.9559364
+   },
+   "Mego_Reviews/35012": {
+    "h": "3493478d995b0d97",
+    "t": 1798228526.6133301
+   },
+   "Mego_Reviews/35013": {
+    "h": "cd3f60fb332293be",
+    "t": 1798228526.6133301
    }
   },
   "done": {
@@ -32051,6 +32071,24 @@
       "price": 255.0
      }
     }
+   },
+   "Mego_Reviews/35012": {
+    "t": 1798228526.6133301,
+    "deals": {
+     "B0DBGB4CT7": {
+      "seg": "6c0e8989bf56a653",
+      "price": 213.0
+     }
+    }
+   },
+   "Mego_Reviews/35013": {
+    "t": 1798228526.6133301,
+    "deals": {
+     "B07M6HLBG8": {
+      "seg": "25738e8ee40bbf6e",
+      "price": 66.0
+     }
+    }
    }
   },
   "repairs": {
@@ -32078,28 +32116,6 @@
    }
   },
   "published": {
-   "3543": {
-    "fp": "لو كاريتيه جل استحمام مرطب 500 مل غني|70.57",
-    "hash": "2e68d774fee200d9",
-    "t": 1798013738.919462,
-    "asin": "B0DMT418T9",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DMT418T9?tag=offershunte0f-21",
-    "price": 70.57,
-    "list_price": null,
-    "disc": 0
-   },
-   "3544": {
-    "fp": "قهوه تركيه تحميص فاتح خليط من ابو عوف،|62.10",
-    "hash": "549925ca14c06233",
-    "t": 1798013738.919462,
-    "asin": "B0CCPDF31L",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CCPDF31L?tag=offershunte0f-21",
-    "price": 62.1,
-    "list_price": null,
-    "disc": 0
-   },
    "3545": {
     "fp": "الحقي دي|899.00",
     "hash": "287862442e48fd25",
@@ -37575,6 +37591,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0B6RRP6Z8?th=1&tag=offershunte0f-21",
     "price": 255.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4043": {
+    "fp": "بلوزه للنساء من ليفايس|213.00",
+    "hash": "aed965897e29c88b",
+    "t": 1798228526.6133301,
+    "asin": "B0DBGB4CT7",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DBGB4CT7?tag=offershunte0f-21",
+    "price": 213.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4044": {
+    "fp": "قطع تونه من صن شاين سهله الفتح 185|66.00",
+    "hash": "ddfd043dbb5aae15",
+    "t": 1798228526.6133301,
+    "asin": "B07M6HLBG8",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07M6HLBG8?th=1&tag=offershunte0f-21",
+    "price": 66.0,
     "list_price": null,
     "disc": 0
    }
@@ -45930,6 +45968,33 @@
    "price": 255.0,
    "t": 1798228243.9559364,
    "asin": "B0B6RRP6Z8"
+  },
+  "B0DBGB4CT7": {
+   "tokens": [
+    "بلوزه",
+    "للنساء",
+    "من",
+    "ليفايس"
+   ],
+   "price": 213.0,
+   "t": 1798228526.6133301,
+   "asin": "B0DBGB4CT7"
+  },
+  "B07M6HLBG8": {
+   "tokens": [
+    "قطع",
+    "تونه",
+    "من",
+    "صن",
+    "شاين",
+    "سهله",
+    "الفتح",
+    "185",
+    "جرام"
+   ],
+   "price": 66.0,
+   "t": 1798228526.6133301,
+   "asin": "B07M6HLBG8"
   }
  },
  "price_history": {
