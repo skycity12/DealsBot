@@ -6989,8 +6989,8 @@
    "t": 1796811097.8939645
   },
   "B08X65P9S4": {
-   "price": 38.0,
-   "t": 1796811906.6495593
+   "price": 40.0,
+   "t": 1798234234.513948
   },
   "B0CVW9DPCB": {
    "price": 284.95,
@@ -13251,6 +13251,10 @@
   "B08BWWGZPT": {
    "price": 72.0,
    "t": 1798233031.4208782
+  },
+  "B0DCZG9WPN": {
+   "price": 54.0,
+   "t": 1798234247.2385488
   }
  },
  "fps": {
@@ -16108,7 +16112,9 @@
   "مكنسه كهرباييه بحاويه من بلاك اند ديكر 1600|4199.00": 1798231229.9225976,
   "سايل تنظيف لجميع الاغراض من فيبا، 4 كجم،|165.00": 1798231529.029184,
   "مجموعه لوحه مفاتيح وماوس لاسلكيين تشمل لوحه مفاتيح|699.00": 1798232730.0061002,
-  "2 توب حريمي من سيلفي|72.00": 1798233026.0309172
+  "2 توب حريمي من سيلفي|72.00": 1798233026.0309172,
+  "سبراي معطر للجو من ماكسيل، رفاهيه 475 مل|40.00": 1798234226.566442,
+  "معطر للجو والاقمشه برايحه الفانيليا من موشن، 400|54.00": 1798234226.566442
  },
  "leads": {
   "posts": {
@@ -18875,43 +18881,49 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 5385,
+    "lead_read.Mego_Reviews": 5405,
     "lead_new.Mego_Reviews": 47,
-    "lead_read.Deals3alMashy": 5613,
-    "lead_new.Deals3alMashy": 109,
-    "lead_read.EgyDiscounts": 5208,
+    "lead_read.Deals3alMashy": 5633,
+    "lead_new.Deals3alMashy": 110,
+    "lead_read.EgyDiscounts": 5224,
     "lead_new.EgyDiscounts": 53,
-    "lead_read.AmazonEgyptOffers": 5660,
+    "lead_read.AmazonEgyptOffers": 5680,
     "lead_new.AmazonEgyptOffers": 142,
     "skip_on_channel": 68,
     "direct_image_source": 147,
     "lead_published.AmazonEgyptOffers": 44,
     "direct_grouped": 26,
-    "fb_skipped_cap": 160,
+    "fb_skipped_cap": 162,
     "lead_published.Mego_Reviews": 26,
-    "direct_single": 140,
-    "direct_deferred_run_cap": 98,
+    "direct_single": 142,
+    "direct_deferred_run_cap": 99,
     "direct_edited_reprocess": 12,
-    "lead_published.Deals3alMashy": 70,
+    "lead_published.Deals3alMashy": 72,
     "lead_published.EgyDiscounts": 26,
-    "direct_split": 85,
+    "direct_split": 88,
     "direct_skip_duplicate_product": 13,
     "direct_skip_review": 33,
     "direct_skip_quiet": 11,
     "direct_skip_duplicate_caption": 3,
     "direct_skip_no_product": 4,
-    "direct_image_source_split": 17,
+    "direct_image_source_split": 19,
     "direct_skip_no_title": 2,
     "direct_image_ok": 2
    }
   },
   "last_run": {
-   "at": "2026-12-25T23:25:31+02:00",
+   "at": "2026-12-25T23:30:54+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_split": 3,
+    "direct_image_source_split": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -32343,6 +32355,19 @@
       "price": 72.0
      }
     }
+   },
+   "Deals3alMashy/19802": {
+    "t": 1798234226.566442,
+    "deals": {
+     "B08X65P9S4": {
+      "seg": "14e8794ac5637d78",
+      "price": 40.0
+     },
+     "B0DCZG9WPN": {
+      "seg": "7d68986f7669cbd0",
+      "price": 54.0
+     }
+    }
    }
   },
   "repairs": {
@@ -32370,28 +32395,6 @@
    }
   },
   "published": {
-   "3556": {
-    "fp": "مشترك الاماكن الضيقه بمنفذين شوكو ومنفذ universal مع|129.00",
-    "hash": "2e355b4af9e79fbd",
-    "t": 1798020028.0814183,
-    "asin": "B0GXG44PGS",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GXG44PGS?th=1&tag=offershunte0f-21",
-    "price": 129.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3557": {
-    "fp": "اير فراير بلاك اند ديكر 5 6 لتر|4445.00",
-    "hash": "041c051ba68ea3f6",
-    "t": 1798020629.904691,
-    "asin": "B0BB2Q9DQR",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BB2Q9DQR?tag=offershunte0f-21",
-    "price": 4445.0,
-    "list_price": 7800.0,
-    "disc": 43
-   },
    "3558": {
     "fp": "توفرت من جديد|719.00",
     "hash": "4c7c38ffc4aaeda1",
@@ -37869,6 +37872,28 @@
     "price": 72.0,
     "list_price": null,
     "disc": 0
+   },
+   "4056": {
+    "fp": "سبراي معطر للجو من ماكسيل، رفاهيه 475 مل|40.00",
+    "hash": "7ab541798845c31a",
+    "t": 1798234226.566442,
+    "asin": "B08X65P9S4",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B08X65P9S4?tag=offershunte0f-21",
+    "price": 40.0,
+    "list_price": 70.0,
+    "disc": 42
+   },
+   "4057": {
+    "fp": "معطر للجو والاقمشه برايحه الفانيليا من موشن، 400|54.00",
+    "hash": "cdb4443ba38dc69c",
+    "t": 1798234226.566442,
+    "asin": "B0DCZG9WPN",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0DCZG9WPN?th=1&tag=offershunte0f-21",
+    "price": 54.0,
+    "list_price": 69.0,
+    "disc": 21
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -46404,6 +46429,37 @@
    "price": 72.0,
    "t": 1798233026.0309172,
    "asin": "B08BWWGZPT"
+  },
+  "B08X65P9S4": {
+   "tokens": [
+    "سبراي",
+    "معطر",
+    "للجو",
+    "من",
+    "ماكسيل",
+    "رفاهيه",
+    "475",
+    "مل"
+   ],
+   "price": 40.0,
+   "t": 1798234226.566442,
+   "asin": "B08X65P9S4"
+  },
+  "B0DCZG9WPN": {
+   "tokens": [
+    "معطر",
+    "للجو",
+    "والاقمشه",
+    "برايحه",
+    "الفانيليا",
+    "من",
+    "موشن",
+    "400",
+    "مل"
+   ],
+   "price": 54.0,
+   "t": 1798234226.566442,
+   "asin": "B0DCZG9WPN"
   }
  },
  "price_history": {
