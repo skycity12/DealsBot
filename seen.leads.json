@@ -4849,8 +4849,8 @@
    "t": 1797670249.3396714
   },
   "B0DVZLW22V": {
-   "price": 11454.0,
-   "t": 1798018535.60377
+   "price": 10637.0,
+   "t": 1798204236.2496836
   },
   "B0BNNGLKX6": {
    "price": 3154.08,
@@ -15712,7 +15712,8 @@
   "رول نايلون لاصق لتغليف المواد الغذاييه من كوين،|94.99": 1798202128.5355797,
   "شاور جل ديفا 4 لتر|234.00": 1798203028.0214791,
   "ريلكسيشن|36.00": 1798203328.85658,
-  "ساعه oraimo osw 825n watch 6rn الذكيه، شاشه|956.00": 1798203328.85658
+  "ساعه oraimo osw 825n watch 6rn الذكيه، شاشه|956.00": 1798203328.85658,
+  "مطحنه وماكينه تحضير الاسبريسو من ويننج ستار 15|10637.00": 1798204229.5600295
  },
  "leads": {
   "posts": {
@@ -16452,7 +16453,8 @@
    "EgyDiscounts/14495": 1798202730.3275836,
    "EgyDiscounts/14496": 1798203328.85658,
    "AmazonEgyptOffers/24464": 1798203328.85658,
-   "Mego_Reviews/35000": 1798203630.8970819
+   "Mego_Reviews/35000": 1798203630.8970819,
+   "EgyDiscounts/14498": 1798204229.5600295
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18448,25 +18450,25 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 3481,
+    "lead_read.Mego_Reviews": 3500,
     "lead_new.Mego_Reviews": 27,
-    "lead_read.Deals3alMashy": 3660,
+    "lead_read.Deals3alMashy": 3680,
     "lead_new.Deals3alMashy": 45,
-    "lead_read.EgyDiscounts": 3484,
-    "lead_new.EgyDiscounts": 15,
-    "lead_read.AmazonEgyptOffers": 3660,
+    "lead_read.EgyDiscounts": 3504,
+    "lead_new.EgyDiscounts": 16,
+    "lead_read.AmazonEgyptOffers": 3680,
     "lead_new.AmazonEgyptOffers": 51,
     "skip_on_channel": 37,
-    "direct_image_source": 60,
+    "direct_image_source": 61,
     "lead_published.AmazonEgyptOffers": 16,
     "direct_grouped": 13,
-    "fb_skipped_cap": 61,
+    "fb_skipped_cap": 62,
     "lead_published.Mego_Reviews": 13,
-    "direct_single": 51,
+    "direct_single": 52,
     "direct_deferred_run_cap": 29,
     "direct_edited_reprocess": 8,
     "lead_published.Deals3alMashy": 25,
-    "lead_published.EgyDiscounts": 10,
+    "lead_published.EgyDiscounts": 11,
     "direct_split": 34,
     "direct_skip_duplicate_product": 6,
     "direct_skip_review": 8,
@@ -18477,14 +18479,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T15:05:31+02:00",
+   "at": "2026-12-25T15:10:43+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -24218,6 +24224,10 @@
    "Mego_Reviews/35000": {
     "h": "52e66f626e0c9fdb",
     "t": 1798203630.8970819
+   },
+   "EgyDiscounts/14498": {
+    "h": "eb3d80e20fe2587b",
+    "t": 1798204229.5600295
    }
   },
   "done": {
@@ -30033,6 +30043,15 @@
       "price": null
      }
     }
+   },
+   "EgyDiscounts/14498": {
+    "t": 1798204229.5600295,
+    "deals": {
+     "B0DVZLW22V": {
+      "seg": "f84f975f2bd6ff43",
+      "price": 10637.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34825,6 +34844,17 @@
     "price": null,
     "list_price": null,
     "disc": 0
+   },
+   "3954": {
+    "fp": "مطحنه وماكينه تحضير الاسبريسو من ويننج ستار 15|10637.00",
+    "hash": "0f55c9728637c0bd",
+    "t": 1798204229.5600295,
+    "asin": "B0DVZLW22V",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DVZLW22V?tag=offershunte0f-21",
+    "price": 10637.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -35446,8 +35476,8 @@
     "ضمان",
     "سنتين"
    ],
-   "price": 11454.0,
-   "t": 1798018529.8173409,
+   "price": 10637.0,
+   "t": 1798204229.5600295,
    "asin": "B0DVZLW22V"
   },
   "B0H1HQVJ3Q": {
