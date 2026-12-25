@@ -9722,7 +9722,7 @@
   },
   "B01KXFLJM4": {
    "price": 9500.0,
-   "t": 1797452130.284939
+   "t": 1798227350.6496894
   },
   "B0CW2233SB": {
    "price": 399.0,
@@ -13191,6 +13191,10 @@
   "B0CGF9ZR53": {
    "price": 234.0,
    "t": 1798227060.4223535
+  },
+  "B0DY68K43T": {
+   "price": 13030.0,
+   "t": 1798227337.1017146
   }
  },
  "fps": {
@@ -16028,7 +16032,9 @@
   "شوكولاته نوجا بالحليب ولوز البرالين|54.00": 1798226728.1185496,
   "سمسم محمص 450 جرام بجوده ممتازه، محمص بعنايه|195.00": 1798226728.1185496,
   "مروحه عموديه محموله هاديه بدون شفرات لتكييف الهواء|780.00": 1798227039.1904218,
-  "جل استحمام نيتشر من ديفا، 4 لتر|234.00": 1798227039.1904218
+  "جل استحمام نيتشر من ديفا، 4 لتر|234.00": 1798227039.1904218,
+  "فرن غاز مدمج 60 سم مع شوايه غاز|13030.00": 1798227330.083646,
+  "موقد مسطح ستانلس ستيل بلت ان من فريش|9500.00": 1798227330.083646
  },
  "leads": {
   "posts": {
@@ -16788,7 +16794,9 @@
    "Deals3alMashy/19790": 1798226728.1185496,
    "Deals3alMashy/19791": 1798227039.1904218,
    "Deals3alMashy/19792": 1798227039.1904218,
-   "AmazonEgyptOffers/24493": 1798227039.1904218
+   "AmazonEgyptOffers/24493": 1798227039.1904218,
+   "Deals3alMashy/19793": 1798227330.083646,
+   "Deals3alMashy/19794": 1798227330.083646
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18784,24 +18792,24 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4944,
+    "lead_read.Mego_Reviews": 4963,
     "lead_new.Mego_Reviews": 37,
-    "lead_read.Deals3alMashy": 5160,
-    "lead_new.Deals3alMashy": 100,
-    "lead_read.EgyDiscounts": 4835,
+    "lead_read.Deals3alMashy": 5179,
+    "lead_new.Deals3alMashy": 102,
+    "lead_read.EgyDiscounts": 4852,
     "lead_new.EgyDiscounts": 52,
-    "lead_read.AmazonEgyptOffers": 5200,
-    "lead_new.AmazonEgyptOffers": 120,
+    "lead_read.AmazonEgyptOffers": 5220,
+    "lead_new.AmazonEgyptOffers": 123,
     "skip_on_channel": 63,
-    "direct_image_source": 127,
+    "direct_image_source": 129,
     "lead_published.AmazonEgyptOffers": 36,
     "direct_grouped": 25,
-    "fb_skipped_cap": 139,
+    "fb_skipped_cap": 141,
     "lead_published.Mego_Reviews": 21,
-    "direct_single": 120,
-    "direct_deferred_run_cap": 85,
+    "direct_single": 122,
+    "direct_deferred_run_cap": 88,
     "direct_edited_reprocess": 10,
-    "lead_published.Deals3alMashy": 63,
+    "lead_published.Deals3alMashy": 65,
     "lead_published.EgyDiscounts": 25,
     "direct_split": 83,
     "direct_skip_duplicate_product": 12,
@@ -18815,22 +18823,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T21:31:10+02:00",
+   "at": "2026-12-25T21:36:03+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 18,
+    "lead_read.Deals3alMashy": 19,
     "lead_new.Deals3alMashy": 2,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
+    "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4,
-    "lead_published.AmazonEgyptOffers": 1,
+    "lead_new.AmazonEgyptOffers": 3,
     "direct_deferred_run_cap": 3
    }
   },
@@ -25015,6 +25021,14 @@
    "AmazonEgyptOffers/24493": {
     "h": "f97efa19c37e5c87",
     "t": 1798227039.1904218
+   },
+   "Deals3alMashy/19793": {
+    "h": "899f65e8f6b6b480",
+    "t": 1798227330.083646
+   },
+   "Deals3alMashy/19794": {
+    "h": "15f9ba92fc8a96f2",
+    "t": 1798227330.083646
    }
   },
   "done": {
@@ -31904,6 +31918,24 @@
       "price": 234.0
      }
     }
+   },
+   "Deals3alMashy/19793": {
+    "t": 1798227330.083646,
+    "deals": {
+     "B0DY68K43T": {
+      "seg": "dec9ce9d6b9fd2bc",
+      "price": 13030.0
+     }
+    }
+   },
+   "Deals3alMashy/19794": {
+    "t": 1798227330.083646,
+    "deals": {
+     "B01KXFLJM4": {
+      "seg": "b8cfbe6d34b8d328",
+      "price": 9500.0
+     }
+    }
    }
   },
   "repairs": {
@@ -31931,28 +31963,6 @@
    }
   },
   "published": {
-   "3535": {
-    "fp": null,
-    "hash": "7c8e6d1e79dbd4ef",
-    "t": 1798013430.640161,
-    "asin": "B0HM1XWT9V",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HM1XWT9V?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
-   "3536": {
-    "fp": "شامبو وبلسم 2 في 1 ادفانس تكنيكس ضد|118.00",
-    "hash": "1f3235786c553576",
-    "t": 1798013430.640161,
-    "asin": "B0FGJ2KXH5",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FGJ2KXH5?tag=offershunte0f-21",
-    "price": 118.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3537": {
     "fp": "اورايمو سماعات داخل الاذن لاسلكيه من سلسله لايت|579.50",
     "hash": "24c26b67247123ed",
@@ -37430,6 +37440,28 @@
     "price": 234.0,
     "list_price": null,
     "disc": 0
+   },
+   "4035": {
+    "fp": "فرن غاز مدمج 60 سم مع شوايه غاز|13030.00",
+    "hash": "8618d2553c2210f4",
+    "t": 1798227330.083646,
+    "asin": "B0DY68K43T",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DY68K43T?th=1&psc=1&tag=offershunte0f-21",
+    "price": 13030.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4036": {
+    "fp": "موقد مسطح ستانلس ستيل بلت ان من فريش|9500.00",
+    "hash": "dc583e64925b3924",
+    "t": 1798227330.083646,
+    "asin": "B01KXFLJM4",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B01KXFLJM4?th=1&psc=1&tag=offershunte0f-21",
+    "price": 9500.0,
+    "list_price": 11880.0,
+    "disc": 20
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -45658,6 +45690,53 @@
    "price": 234.0,
    "t": 1798227039.1904218,
    "asin": "B0CGF9ZR53"
+  },
+  "B0DY68K43T": {
+   "tokens": [
+    "فرن",
+    "غاز",
+    "مدمج",
+    "60",
+    "سم",
+    "مع",
+    "شوايه",
+    "غاز",
+    "من",
+    "الفولاذ",
+    "المقاوم",
+    "للصدا",
+    "من",
+    "ايكو",
+    "ماتيك",
+    "g6404t"
+   ],
+   "price": 13030.0,
+   "t": 1798227330.083646,
+   "asin": "B0DY68K43T"
+  },
+  "B01KXFLJM4": {
+   "tokens": [
+    "موقد",
+    "مسطح",
+    "ستانلس",
+    "ستيل",
+    "بلت",
+    "ان",
+    "من",
+    "فريش",
+    "hafr90cmbc1",
+    "br",
+    "شعلات",
+    "غاز",
+    "60",
+    "90",
+    "سم",
+    "اسود",
+    "وذهبي"
+   ],
+   "price": 9500.0,
+   "t": 1798227330.083646,
+   "asin": "B01KXFLJM4"
   }
  },
  "price_history": {
