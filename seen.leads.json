@@ -13199,6 +13199,14 @@
   "B07X7RK9GD": {
    "price": 238.0,
    "t": 1798227640.5004401
+  },
+  "grp:fd68a0f49dbc8f5e": {
+   "price": 1.0,
+   "t": 1798227931.620117
+  },
+  "B08WJN33RF": {
+   "price": 4475.0,
+   "t": 1798227942.3059087
   }
  },
  "fps": {
@@ -16040,7 +16048,8 @@
   "فرن غاز مدمج 60 سم مع شوايه غاز|13030.00": 1798227330.083646,
   "موقد مسطح ستانلس ستيل بلت ان من فريش|9500.00": 1798227330.083646,
   "بلوزه كاجوال انيقه علويه من نسيج محبوك بقصه|238.00": 1798227633.2427816,
-  "مسحوق غسيل اوتوماتيك 9 كيلو من باهي|321.00": 1798227633.2427816
+  "مسحوق غسيل اوتوماتيك 9 كيلو من باهي|321.00": 1798227633.2427816,
+  "ايكوماتيك شفاط فرن بحامل يثبت علي الحايط 90|4475.00": 1798227926.3635464
  },
  "leads": {
   "posts": {
@@ -16805,7 +16814,9 @@
    "Deals3alMashy/19794": 1798227330.083646,
    "Deals3alMashy/19795": 1798227633.2427816,
    "Deals3alMashy/19796": 1798227633.2427816,
-   "AmazonEgyptOffers/24494": 1798227633.2427816
+   "AmazonEgyptOffers/24494": 1798227633.2427816,
+   "Mego_Reviews/35011": 1798227926.3635464,
+   "Deals3alMashy/19797": 1798227926.3635464
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18801,24 +18812,24 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4982,
-    "lead_new.Mego_Reviews": 37,
-    "lead_read.Deals3alMashy": 5198,
-    "lead_new.Deals3alMashy": 104,
-    "lead_read.EgyDiscounts": 4869,
+    "lead_read.Mego_Reviews": 5001,
+    "lead_new.Mego_Reviews": 38,
+    "lead_read.Deals3alMashy": 5217,
+    "lead_new.Deals3alMashy": 105,
+    "lead_read.EgyDiscounts": 4886,
     "lead_new.EgyDiscounts": 52,
-    "lead_read.AmazonEgyptOffers": 5240,
-    "lead_new.AmazonEgyptOffers": 127,
+    "lead_read.AmazonEgyptOffers": 5260,
+    "lead_new.AmazonEgyptOffers": 130,
     "skip_on_channel": 64,
-    "direct_image_source": 131,
+    "direct_image_source": 133,
     "lead_published.AmazonEgyptOffers": 37,
-    "direct_grouped": 25,
-    "fb_skipped_cap": 143,
-    "lead_published.Mego_Reviews": 21,
-    "direct_single": 124,
-    "direct_deferred_run_cap": 91,
+    "direct_grouped": 26,
+    "fb_skipped_cap": 145,
+    "lead_published.Mego_Reviews": 22,
+    "direct_single": 125,
+    "direct_deferred_run_cap": 94,
     "direct_edited_reprocess": 10,
-    "lead_published.Deals3alMashy": 66,
+    "lead_published.Deals3alMashy": 67,
     "lead_published.EgyDiscounts": 25,
     "direct_split": 83,
     "direct_skip_duplicate_product": 12,
@@ -18832,22 +18843,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T21:41:01+02:00",
+   "at": "2026-12-25T21:45:50+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 19,
-    "lead_new.Deals3alMashy": 2,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 1,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_grouped": 1,
     "fb_skipped_cap": 2,
+    "lead_read.Deals3alMashy": 19,
+    "lead_new.Deals3alMashy": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4,
-    "lead_published.AmazonEgyptOffers": 1,
+    "lead_new.AmazonEgyptOffers": 3,
     "direct_deferred_run_cap": 3
    }
   },
@@ -25052,6 +25063,14 @@
    "AmazonEgyptOffers/24494": {
     "h": "d26993ac506af0a5",
     "t": 1798227633.2427816
+   },
+   "Mego_Reviews/35011": {
+    "h": "60111e7576fe5766",
+    "t": 1798227926.3635464
+   },
+   "Deals3alMashy/19797": {
+    "h": "82f7a8f1eb7376ef",
+    "t": 1798227926.3635464
    }
   },
   "done": {
@@ -31986,6 +32005,24 @@
       "price": 321.0
      }
     }
+   },
+   "Mego_Reviews/35011": {
+    "t": 1798227926.3635464,
+    "deals": {
+     "grp:fd68a0f49dbc8f5e": {
+      "seg": "438ddefbdb6b0264",
+      "price": null
+     }
+    }
+   },
+   "Deals3alMashy/19797": {
+    "t": 1798227926.3635464,
+    "deals": {
+     "B08WJN33RF": {
+      "seg": "f6f72a6d63aea8e8",
+      "price": 4475.0
+     }
+    }
    }
   },
   "repairs": {
@@ -32013,28 +32050,6 @@
    }
   },
   "published": {
-   "3539": {
-    "fp": "كريم تصفيف الشعر بخلاصه المنك، زيوت فاتيكا ناتشورالز|37.00",
-    "hash": "1dde2c03baf8c718",
-    "t": 1798013738.919462,
-    "asin": "B0BM7WZND1",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BM7WZND1?tag=offershunte0f-21",
-    "price": 37.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3540": {
-    "fp": "بوليرو محبوك للبنات الصغار من جونيور عبوه من|351.95",
-    "hash": "8a5cbbf0af3f71ed",
-    "t": 1798013738.919462,
-    "asin": "B0GX6J8TJB",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GX6J8TJB?tag=offershunte0f-21",
-    "price": 351.95,
-    "list_price": null,
-    "disc": 0
-   },
    "3541": {
     "fp": "شاحن من جوي روم، حامل لاسلكي مغناطيسي للسياره،|650.00",
     "hash": "decb2dd3ced63853",
@@ -37510,6 +37525,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CXSGQ2ZB?tag=offershunte0f-21",
     "price": 321.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4039": {
+    "fp": null,
+    "hash": "45da23628b425b1e",
+    "t": 1798227926.3635464,
+    "asin": "grp:fd68a0f49dbc8f5e",
+    "img": "source",
+    "link": "https://www.amazon.eg/-/en/promotion/psp/A2CSY44V03GSZ6?tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4040": {
+    "fp": "ايكوماتيك شفاط فرن بحامل يثبت علي الحايط 90|4475.00",
+    "hash": "80d445f76ad4f61d",
+    "t": 1798227926.3635464,
+    "asin": "B08WJN33RF",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJN33RF?th=1&psc=1&tag=offershunte0f-21",
+    "price": 4475.0,
     "list_price": null,
     "disc": 0
    }
@@ -45814,6 +45851,25 @@
    "price": 238.0,
    "t": 1798227633.2427816,
    "asin": "B07X7RK9GD"
+  },
+  "B08WJN33RF": {
+   "tokens": [
+    "ايكوماتيك",
+    "شفاط",
+    "فرن",
+    "بحامل",
+    "يثبت",
+    "علي",
+    "الحايط",
+    "90",
+    "سم",
+    "اتش",
+    "96",
+    "بي"
+   ],
+   "price": 4475.0,
+   "t": 1798227926.3635464,
+   "asin": "B08WJN33RF"
   }
  },
  "price_history": {
