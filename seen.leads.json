@@ -13183,6 +13183,14 @@
   "B0G6Y87KSV": {
    "price": 195.0,
    "t": 1798226746.6585634
+  },
+  "B092MHBYBN": {
+   "price": 780.0,
+   "t": 1798227045.6268568
+  },
+  "B0CGF9ZR53": {
+   "price": 234.0,
+   "t": 1798227060.4223535
   }
  },
  "fps": {
@@ -16018,7 +16026,9 @@
   "لوح شوكلاته كيتو من لايت بايت بجوز الهند|85.00": 1798226445.1659224,
   "ابو عوف فستق محمص 90جرام|134.00": 1798226445.1659224,
   "شوكولاته نوجا بالحليب ولوز البرالين|54.00": 1798226728.1185496,
-  "سمسم محمص 450 جرام بجوده ممتازه، محمص بعنايه|195.00": 1798226728.1185496
+  "سمسم محمص 450 جرام بجوده ممتازه، محمص بعنايه|195.00": 1798226728.1185496,
+  "مروحه عموديه محموله هاديه بدون شفرات لتكييف الهواء|780.00": 1798227039.1904218,
+  "جل استحمام نيتشر من ديفا، 4 لتر|234.00": 1798227039.1904218
  },
  "leads": {
   "posts": {
@@ -16775,7 +16785,10 @@
    "Deals3alMashy/19789": 1798225826.5447948,
    "AmazonEgyptOffers/24490": 1798226130.0141308,
    "AmazonEgyptOffers/24491": 1798226130.0141308,
-   "Deals3alMashy/19790": 1798226728.1185496
+   "Deals3alMashy/19790": 1798226728.1185496,
+   "Deals3alMashy/19791": 1798227039.1904218,
+   "Deals3alMashy/19792": 1798227039.1904218,
+   "AmazonEgyptOffers/24493": 1798227039.1904218
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18771,24 +18784,24 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4925,
+    "lead_read.Mego_Reviews": 4944,
     "lead_new.Mego_Reviews": 37,
-    "lead_read.Deals3alMashy": 5142,
-    "lead_new.Deals3alMashy": 98,
-    "lead_read.EgyDiscounts": 4818,
+    "lead_read.Deals3alMashy": 5160,
+    "lead_new.Deals3alMashy": 100,
+    "lead_read.EgyDiscounts": 4835,
     "lead_new.EgyDiscounts": 52,
-    "lead_read.AmazonEgyptOffers": 5180,
-    "lead_new.AmazonEgyptOffers": 116,
-    "skip_on_channel": 62,
-    "direct_image_source": 125,
-    "lead_published.AmazonEgyptOffers": 35,
+    "lead_read.AmazonEgyptOffers": 5200,
+    "lead_new.AmazonEgyptOffers": 120,
+    "skip_on_channel": 63,
+    "direct_image_source": 127,
+    "lead_published.AmazonEgyptOffers": 36,
     "direct_grouped": 25,
-    "fb_skipped_cap": 137,
+    "fb_skipped_cap": 139,
     "lead_published.Mego_Reviews": 21,
-    "direct_single": 118,
-    "direct_deferred_run_cap": 82,
+    "direct_single": 120,
+    "direct_deferred_run_cap": 85,
     "direct_edited_reprocess": 10,
-    "lead_published.Deals3alMashy": 62,
+    "lead_published.Deals3alMashy": 63,
     "lead_published.EgyDiscounts": 25,
     "direct_split": 83,
     "direct_skip_duplicate_product": 12,
@@ -18802,23 +18815,23 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T21:26:00+02:00",
+   "at": "2026-12-25T21:31:10+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 18,
     "lead_new.Deals3alMashy": 2,
-    "direct_split": 4,
-    "skip_on_channel": 2,
-    "direct_image_source_split": 2,
-    "lead_published.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 4,
+    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3
+    "lead_new.AmazonEgyptOffers": 4,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 3
    }
   },
   "block_log": [
@@ -24990,6 +25003,18 @@
    "Deals3alMashy/19790": {
     "h": "722bcb969a3e7a42",
     "t": 1798226728.1185496
+   },
+   "Deals3alMashy/19791": {
+    "h": "9d78e2a4d97ca0a6",
+    "t": 1798227039.1904218
+   },
+   "Deals3alMashy/19792": {
+    "h": "f12f41492d032dc7",
+    "t": 1798227039.1904218
+   },
+   "AmazonEgyptOffers/24493": {
+    "h": "f97efa19c37e5c87",
+    "t": 1798227039.1904218
    }
   },
   "done": {
@@ -31852,6 +31877,33 @@
       "price": 195.0
      }
     }
+   },
+   "Deals3alMashy/19791": {
+    "t": 1798227039.1904218,
+    "deals": {
+     "B092MHBYBN": {
+      "seg": "8851924336a2a263",
+      "price": 780.0
+     }
+    }
+   },
+   "Deals3alMashy/19792": {
+    "t": 1798227039.1904218,
+    "deals": {
+     "B0DYKZF2PJ": {
+      "seg": "5870beda8df5a73b",
+      "price": 1549.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24493": {
+    "t": 1798227039.1904218,
+    "deals": {
+     "B0CGF9ZR53": {
+      "seg": "9a6973268f2cdb6f",
+      "price": 234.0
+     }
+    }
    }
   },
   "repairs": {
@@ -31879,28 +31931,6 @@
    }
   },
   "published": {
-   "3533": {
-    "fp": "فرن مايكرو اوريمو انفيويف لايت بتشغيل منخفض الضوضاء|3499.00",
-    "hash": "10d64ce86cb458e0",
-    "t": 1798013430.640161,
-    "asin": "B0FY2YDSQY",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FY2YDSQY?tag=offershunte0f-21",
-    "price": 3499.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3534": {
-    "fp": "توفرت كميه وبيخلص بسرعه|649.00",
-    "hash": "be679130668ea745",
-    "t": 1798013430.640161,
-    "asin": "B0BJ7BKF8F",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BJ7BKF8F?tag=offershunte0f-21",
-    "price": 649.0,
-    "list_price": 1000.0,
-    "disc": 35
-   },
    "3535": {
     "fp": null,
     "hash": "7c8e6d1e79dbd4ef",
@@ -37376,6 +37406,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0G6Y87KSV?tag=offershunte0f-21",
     "price": 195.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4033": {
+    "fp": "مروحه عموديه محموله هاديه بدون شفرات لتكييف الهواء|780.00",
+    "hash": "e50f0eff50eece45",
+    "t": 1798227039.1904218,
+    "asin": "B092MHBYBN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B092MHBYBN?th=1&psc=1&tag=offershunte0f-21",
+    "price": 780.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4034": {
+    "fp": "جل استحمام نيتشر من ديفا، 4 لتر|234.00",
+    "hash": "71dacf8f5a865169",
+    "t": 1798227039.1904218,
+    "asin": "B0CGF9ZR53",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CGF9ZR53?tag=offershunte0f-21",
+    "price": 234.0,
     "list_price": null,
     "disc": 0
    }
@@ -45565,6 +45617,47 @@
    "price": 195.0,
    "t": 1798226728.1185496,
    "asin": "B0G6Y87KSV"
+  },
+  "B092MHBYBN": {
+   "tokens": [
+    "مروحه",
+    "عموديه",
+    "محموله",
+    "هاديه",
+    "بدون",
+    "شفرات",
+    "لتكييف",
+    "الهواء",
+    "بسرعتين",
+    "تعمل",
+    "بمنفذ",
+    "usb",
+    "لغرفه",
+    "النوم",
+    "الداخليه",
+    "والمكتب",
+    "والمنزل",
+    "من",
+    "لايف",
+    "كاجوال",
+    "اسود"
+   ],
+   "price": 780.0,
+   "t": 1798227039.1904218,
+   "asin": "B092MHBYBN"
+  },
+  "B0CGF9ZR53": {
+   "tokens": [
+    "جل",
+    "استحمام",
+    "نيتشر",
+    "من",
+    "ديفا",
+    "لتر"
+   ],
+   "price": 234.0,
+   "t": 1798227039.1904218,
+   "asin": "B0CGF9ZR53"
   }
  },
  "price_history": {
