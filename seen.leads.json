@@ -10594,7 +10594,7 @@
   },
   "B08MVSFDMY": {
    "price": 317.0,
-   "t": 1797761732.806294
+   "t": 1798214731.4430323
   },
   "B0HJ3PBN56": {
    "price": 10.0,
@@ -11382,7 +11382,7 @@
   },
   "B08MVSZ79P": {
    "price": 429.0,
-   "t": 1797951638.742426
+   "t": 1798214743.1666338
   },
   "B0BX444D32": {
    "price": 2879.0,
@@ -15831,12 +15831,12 @@
   "جل غسيل الملابس الملونه من فيلفيتا، 1 5|100.00": 1798213826.952032,
   "مقاس xxl|303.00": 1798213826.952032,
   "حذاء بارك st 2 0 للنساء من اديداس|1722.00": 1798214135.1513479,
-  "شهد ناجتس علي شكل ديناصور مجمد، 400 جرام|122.00": 1798214431.3498075
+  "شهد ناجتس علي شكل ديناصور مجمد، 400 جرام|122.00": 1798214431.3498075,
+  "نفس عرض كارفور 317ج|317.00": 1798214725.748768,
+  "كبسولات غسيل اطباق دايموند لغساله الاطباق من اسبيروكس|429.00": 1798214725.748768
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19491": 1797955531.7012656,
-   "Deals3alMashy/19492": 1797955531.7012656,
    "Deals3alMashy/19493": 1797956131.8785112,
    "Mego_Reviews/34819": 1797957632.9662728,
    "Mego_Reviews/34820": 1797958229.893698,
@@ -16578,7 +16578,10 @@
    "Deals3alMashy/19763": 1798213826.952032,
    "Deals3alMashy/19764": 1798213826.952032,
    "Deals3alMashy/19765": 1798214135.1513479,
-   "AmazonEgyptOffers/24476": 1798214431.3498075
+   "AmazonEgyptOffers/24476": 1798214431.3498075,
+   "Mego_Reviews/35003": 1798214725.748768,
+   "Mego_Reviews/35004": 1798214725.748768,
+   "Mego_Reviews/35005": 1798214725.748768
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18574,28 +18577,28 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4146,
-    "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 4360,
-    "lead_new.Deals3alMashy": 70,
-    "lead_read.EgyDiscounts": 4122,
+    "lead_read.Mego_Reviews": 4165,
+    "lead_new.Mego_Reviews": 32,
+    "lead_read.Deals3alMashy": 4380,
+    "lead_new.Deals3alMashy": 71,
+    "lead_read.EgyDiscounts": 4138,
     "lead_new.EgyDiscounts": 34,
-    "lead_read.AmazonEgyptOffers": 4360,
-    "lead_new.AmazonEgyptOffers": 67,
+    "lead_read.AmazonEgyptOffers": 4380,
+    "lead_new.AmazonEgyptOffers": 68,
     "skip_on_channel": 45,
-    "direct_image_source": 88,
+    "direct_image_source": 90,
     "lead_published.AmazonEgyptOffers": 23,
     "direct_grouped": 18,
-    "fb_skipped_cap": 88,
-    "lead_published.Mego_Reviews": 14,
-    "direct_single": 75,
-    "direct_deferred_run_cap": 36,
+    "fb_skipped_cap": 90,
+    "lead_published.Mego_Reviews": 16,
+    "direct_single": 77,
+    "direct_deferred_run_cap": 38,
     "direct_edited_reprocess": 9,
     "lead_published.Deals3alMashy": 41,
     "lead_published.EgyDiscounts": 15,
     "direct_split": 42,
     "direct_skip_duplicate_product": 10,
-    "direct_skip_review": 23,
+    "direct_skip_review": 24,
     "direct_skip_quiet": 11,
     "direct_skip_duplicate_caption": 3,
     "direct_skip_no_product": 2,
@@ -18604,20 +18607,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T18:00:46+02:00",
+   "at": "2026-12-25T18:05:56+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 3,
+    "direct_skip_review": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_deferred_run_cap": 2,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1
+    "lead_new.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -24565,6 +24570,18 @@
    "AmazonEgyptOffers/24476": {
     "h": "f2e02fd13b9df034",
     "t": 1798214431.3498075
+   },
+   "Mego_Reviews/35003": {
+    "h": "27ac8363853b0ec2",
+    "t": 1798214725.748768
+   },
+   "Mego_Reviews/35004": {
+    "h": "d818c2200ab0f66b",
+    "t": 1798214725.748768
+   },
+   "Mego_Reviews/35005": {
+    "h": "60721e0187173993",
+    "t": 1798214725.748768
    }
   },
   "done": {
@@ -30877,6 +30894,33 @@
       "price": 122.0
      }
     }
+   },
+   "Mego_Reviews/35003": {
+    "t": 1798214725.748768,
+    "deals": {
+     "B08MVQBRYK": {
+      "seg": "f8eff94f4450d436",
+      "price": 274.99
+     }
+    }
+   },
+   "Mego_Reviews/35004": {
+    "t": 1798214725.748768,
+    "deals": {
+     "B08MVSFDMY": {
+      "seg": "42f074028c63a31c",
+      "price": 317.0
+     }
+    }
+   },
+   "Mego_Reviews/35005": {
+    "t": 1798214725.748768,
+    "deals": {
+     "B08MVSZ79P": {
+      "seg": "bf918537f6d03be3",
+      "price": 429.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35986,6 +36030,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FWK7216C?tag=offershunte0f-21",
     "price": 122.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "3983": {
+    "fp": "نفس عرض كارفور 317ج|317.00",
+    "hash": "e80800bcc8b84a18",
+    "t": 1798214725.748768,
+    "asin": "B08MVSFDMY",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08MVSFDMY?tag=offershunte0f-21",
+    "price": 317.0,
+    "list_price": 528.0,
+    "disc": 39
+   },
+   "3984": {
+    "fp": "كبسولات غسيل اطباق دايموند لغساله الاطباق من اسبيروكس|429.00",
+    "hash": "0dfcc76291e0be34",
+    "t": 1798214725.748768,
+    "asin": "B08MVSZ79P",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08MVSZ79P?tag=offershunte0f-21",
+    "price": 429.0,
     "list_price": null,
     "disc": 0
    }
@@ -43434,6 +43500,35 @@
    "price": 122.0,
    "t": 1798214431.3498075,
    "asin": "B0FWK7216C"
+  },
+  "B08MVSFDMY": {
+   "tokens": [
+    "نفس",
+    "كارفور",
+    "317ج"
+   ],
+   "price": 317.0,
+   "t": 1798214725.748768,
+   "asin": "B08MVSFDMY"
+  },
+  "B08MVSZ79P": {
+   "tokens": [
+    "كبسولات",
+    "غسيل",
+    "اطباق",
+    "دايموند",
+    "لغساله",
+    "الاطباق",
+    "من",
+    "اسبيروكس",
+    "سباركس",
+    "عبوات",
+    "50",
+    "كبسوله"
+   ],
+   "price": 429.0,
+   "t": 1798214725.748768,
+   "asin": "B08MVSZ79P"
   }
  },
  "price_history": {
