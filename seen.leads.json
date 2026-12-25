@@ -13047,6 +13047,14 @@
   "B0FWK68KPR": {
    "price": 200.0,
    "t": 1798215053.1091645
+  },
+  "B0114C7JQU": {
+   "price": 108.0,
+   "t": 1798215651.1416965
+  },
+  "B0FY3DFLTF": {
+   "price": 191.0,
+   "t": 1798215663.8229835
   }
  },
  "fps": {
@@ -15843,7 +15851,9 @@
   "نفس عرض كارفور 317ج|317.00": 1798214725.748768,
   "كبسولات غسيل اطباق دايموند لغساله الاطباق من اسبيروكس|429.00": 1798214725.748768,
   "ساعه ذكيه للاطفال مع كاميرا hd مقاومه للماء|900.00": 1798215030.5520551,
-  "شهد ناجتس دجاج مجمد 1000 جرام|200.00": 1798215030.5520551
+  "شهد ناجتس دجاج مجمد 1000 جرام|200.00": 1798215030.5520551,
+  "سيروم شعر بزيت الجوجوبا من بوبانا، 100 مل|108.00": 1798215645.522092,
+  "كابتشينو فانيليا من بونجورنو، 12 كيس كل منها|191.00": 1798215645.522092
  },
  "leads": {
   "posts": {
@@ -16592,7 +16602,9 @@
    "Mego_Reviews/35004": 1798214725.748768,
    "Mego_Reviews/35005": 1798214725.748768,
    "Deals3alMashy/19766": 1798215030.5520551,
-   "AmazonEgyptOffers/24477": 1798215030.5520551
+   "AmazonEgyptOffers/24477": 1798215030.5520551,
+   "Deals3alMashy/19767": 1798215645.522092,
+   "Deals3alMashy/19768": 1798215645.522092
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18588,26 +18600,26 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4203,
+    "lead_read.Mego_Reviews": 4222,
     "lead_new.Mego_Reviews": 32,
-    "lead_read.Deals3alMashy": 4420,
-    "lead_new.Deals3alMashy": 72,
-    "lead_read.EgyDiscounts": 4170,
-    "lead_new.EgyDiscounts": 34,
-    "lead_read.AmazonEgyptOffers": 4420,
+    "lead_read.Deals3alMashy": 4440,
+    "lead_new.Deals3alMashy": 75,
+    "lead_read.EgyDiscounts": 4187,
+    "lead_new.EgyDiscounts": 35,
+    "lead_read.AmazonEgyptOffers": 4440,
     "lead_new.AmazonEgyptOffers": 69,
     "skip_on_channel": 45,
-    "direct_image_source": 92,
+    "direct_image_source": 94,
     "lead_published.AmazonEgyptOffers": 24,
     "direct_grouped": 18,
-    "fb_skipped_cap": 92,
+    "fb_skipped_cap": 94,
     "lead_published.Mego_Reviews": 16,
-    "direct_single": 79,
-    "direct_deferred_run_cap": 38,
+    "direct_single": 81,
+    "direct_deferred_run_cap": 40,
     "direct_edited_reprocess": 9,
-    "lead_published.Deals3alMashy": 42,
+    "lead_published.Deals3alMashy": 44,
     "lead_published.EgyDiscounts": 15,
-    "direct_split": 42,
+    "direct_split": 46,
     "direct_skip_duplicate_product": 10,
     "direct_skip_review": 24,
     "direct_skip_quiet": 11,
@@ -18618,14 +18630,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T18:15:40+02:00",
+   "at": "2026-12-25T18:21:16+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_split": 4,
+    "direct_deferred_run_cap": 2,
+    "lead_read.EgyDiscounts": 17,
+    "lead_new.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -24595,6 +24613,14 @@
    "AmazonEgyptOffers/24477": {
     "h": "47123e6a4727875c",
     "t": 1798215030.5520551
+   },
+   "Deals3alMashy/19767": {
+    "h": "0ee2775d4c4d44c2",
+    "t": 1798215645.522092
+   },
+   "Deals3alMashy/19768": {
+    "h": "3fe782a7045a995a",
+    "t": 1798215645.522092
    }
   },
   "done": {
@@ -30952,6 +30978,24 @@
       "price": 200.0
      }
     }
+   },
+   "Deals3alMashy/19767": {
+    "t": 1798215645.522092,
+    "deals": {
+     "B0114C7JQU": {
+      "seg": "77cc6bd184395de3",
+      "price": 108.0
+     }
+    }
+   },
+   "Deals3alMashy/19768": {
+    "t": 1798215645.522092,
+    "deals": {
+     "B0FY3DFLTF": {
+      "seg": "a990196250259a78",
+      "price": 191.0
+     }
+    }
    }
   },
   "repairs": {
@@ -36107,6 +36151,28 @@
     "price": 200.0,
     "list_price": null,
     "disc": 0
+   },
+   "3987": {
+    "fp": "سيروم شعر بزيت الجوجوبا من بوبانا، 100 مل|108.00",
+    "hash": "2ec40178832d9f68",
+    "t": 1798215645.522092,
+    "asin": "B0114C7JQU",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0114C7JQU?tag=offershunte0f-21",
+    "price": 108.0,
+    "list_price": 234.0,
+    "disc": 53
+   },
+   "3988": {
+    "fp": "كابتشينو فانيليا من بونجورنو، 12 كيس كل منها|191.00",
+    "hash": "ea80126924a9a341",
+    "t": 1798215645.522092,
+    "asin": "B0FY3DFLTF",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FY3DFLTF?tag=offershunte0f-21",
+    "price": 191.0,
+    "list_price": 240.0,
+    "disc": 20
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -43618,6 +43684,40 @@
    "price": 200.0,
    "t": 1798215030.5520551,
    "asin": "B0FWK68KPR"
+  },
+  "B0114C7JQU": {
+   "tokens": [
+    "سيروم",
+    "شعر",
+    "بزيت",
+    "الجوجوبا",
+    "من",
+    "بوبانا",
+    "100",
+    "مل",
+    "00"
+   ],
+   "price": 108.0,
+   "t": 1798215645.522092,
+   "asin": "B0114C7JQU"
+  },
+  "B0FY3DFLTF": {
+   "tokens": [
+    "كابتشينو",
+    "فانيليا",
+    "من",
+    "بونجورنو",
+    "12",
+    "كيس",
+    "كل",
+    "منها",
+    "14",
+    "جم",
+    "عبوتان"
+   ],
+   "price": 191.0,
+   "t": 1798215645.522092,
+   "asin": "B0FY3DFLTF"
   }
  },
  "price_history": {
