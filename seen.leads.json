@@ -13307,6 +13307,10 @@
   "B0HJ6Q1HVW": {
    "price": 198.0,
    "t": 1798236637.8661532
+  },
+  "B0FX5FCR2H": {
+   "price": 107.0,
+   "t": 1798239035.8823106
   }
  },
  "fps": {
@@ -16179,7 +16183,8 @@
   "حافظه اجهزه اللاب توب مقاس 15 6 بوصه|151.00": 1798236029.5719013,
   "طقم مفك براغي 24 قطعه|134.00": 1798236334.6993585,
   "حلاوه طحينيه من الميزان، 900 جرام|129.99": 1798236334.6993585,
-  "زجاجه مياه معزوله بالتفريغ من الفولاذ المقاوم للصدا|198.00": 1798236631.0466073
+  "زجاجه مياه معزوله بالتفريغ من الفولاذ المقاوم للصدا|198.00": 1798236631.0466073,
+  "للسيدات فقط ب ربع|107.00": 1798239029.2257347
  },
  "leads": {
   "posts": {
@@ -16967,7 +16972,8 @@
    "Deals3alMashy/19809": 1798236631.0466073,
    "Deals3alMashy/19810": 1798236631.0466073,
    "AmazonEgyptOffers/24508": 1798236631.0466073,
-   "AmazonEgyptOffers/24509": 1798236631.0466073
+   "AmazonEgyptOffers/24509": 1798236631.0466073,
+   "EgyDiscounts/14534": 1798239029.2257347
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18971,34 +18977,39 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 200,
+    "lead_read.Mego_Reviews": 220,
     "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 5,
+    "direct_image_source": 6,
     "lead_published.Mego_Reviews": 1,
-    "direct_single": 5,
-    "fb_skipped_cap": 5,
-    "lead_read.Deals3alMashy": 200,
+    "direct_single": 6,
+    "fb_skipped_cap": 6,
+    "lead_read.Deals3alMashy": 220,
     "lead_new.Deals3alMashy": 4,
     "lead_published.Deals3alMashy": 3,
-    "lead_read.EgyDiscounts": 160,
-    "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 200,
+    "lead_read.EgyDiscounts": 177,
+    "lead_new.EgyDiscounts": 1,
+    "lead_read.AmazonEgyptOffers": 220,
     "lead_new.AmazonEgyptOffers": 6,
     "direct_deferred_run_cap": 3,
     "lead_published.AmazonEgyptOffers": 1,
     "direct_skip_duplicate_product": 1,
-    "skip_on_channel": 2
+    "skip_on_channel": 2,
+    "lead_published.EgyDiscounts": 1
    }
   },
   "last_run": {
-   "at": "2026-12-26T00:45:30+02:00",
+   "at": "2026-12-26T00:50:44+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 0,
+    "lead_read.EgyDiscounts": 17,
+    "lead_new.EgyDiscounts": 1,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -25360,6 +25371,10 @@
    "AmazonEgyptOffers/24509": {
     "h": "4d4dd78a3f01d63f",
     "t": 1798236631.0466073
+   },
+   "EgyDiscounts/14534": {
+    "h": "c864dafaf8100309",
+    "t": 1798239029.2257347
    }
   },
   "done": {
@@ -32657,6 +32672,15 @@
       "price": 11.42
      }
     }
+   },
+   "EgyDiscounts/14534": {
+    "t": 1798239029.2257347,
+    "deals": {
+     "B0FX5FCR2H": {
+      "seg": "ad9bfa6c7039e478",
+      "price": 107.0
+     }
+    }
    }
   },
   "repairs": {
@@ -32684,17 +32708,6 @@
    }
   },
   "published": {
-   "3572": {
-    "fp": "دراجه m8 gb للاطفال بعمر 10 سنوات، مقاس|2857.45",
-    "hash": "57a342db708d669d",
-    "t": 1798023329.181818,
-    "asin": "B0F1Q6NWZT",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0F1Q6NWZT?tag=offershunte0f-21",
-    "price": 2857.45,
-    "list_price": null,
-    "disc": 0
-   },
    "3573": {
     "fp": "شوايه كهرباييه من اي هوم kb 6000 اسود|499.00",
     "hash": "25ac7ba140800d9a",
@@ -38183,6 +38196,17 @@
     "price": 198.0,
     "list_price": 350.0,
     "disc": 43
+   },
+   "4072": {
+    "fp": "للسيدات فقط ب ربع|107.00",
+    "hash": "9cdb535985d1bc98",
+    "t": 1798239029.2257347,
+    "asin": "B0FX5FCR2H",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FX5FCR2H?th=1&psc=1&tag=offershunte0f-21",
+    "price": 107.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -46970,6 +46994,16 @@
    "price": 198.0,
    "t": 1798236631.0466073,
    "asin": "B0HJ6Q1HVW"
+  },
+  "B0FX5FCR2H": {
+   "tokens": [
+    "للسيدات",
+    "فقط",
+    "ربع"
+   ],
+   "price": 107.0,
+   "t": 1798239029.2257347,
+   "asin": "B0FX5FCR2H"
   }
  },
  "price_history": {
