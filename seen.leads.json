@@ -13175,6 +13175,14 @@
   "B0BZ8YFFXY": {
    "price": 85.0,
    "t": 1798226453.5472293
+  },
+  "B0DPV6BXBD": {
+   "price": 54.0,
+   "t": 1798226735.5382679
+  },
+  "B0G6Y87KSV": {
+   "price": 195.0,
+   "t": 1798226746.6585634
   }
  },
  "fps": {
@@ -16008,7 +16016,9 @@
   "حذاء للبالغين من الجنسين من نيو بالانس، 530|1765.74": 1798226130.0141308,
   "زيت زيتون من داريا، سايل بنكهه الزيتون، غني|700.00": 1798226130.0141308,
   "لوح شوكلاته كيتو من لايت بايت بجوز الهند|85.00": 1798226445.1659224,
-  "ابو عوف فستق محمص 90جرام|134.00": 1798226445.1659224
+  "ابو عوف فستق محمص 90جرام|134.00": 1798226445.1659224,
+  "شوكولاته نوجا بالحليب ولوز البرالين|54.00": 1798226728.1185496,
+  "سمسم محمص 450 جرام بجوده ممتازه، محمص بعنايه|195.00": 1798226728.1185496
  },
  "leads": {
   "posts": {
@@ -16764,7 +16774,8 @@
    "Deals3alMashy/19788": 1798225826.5447948,
    "Deals3alMashy/19789": 1798225826.5447948,
    "AmazonEgyptOffers/24490": 1798226130.0141308,
-   "AmazonEgyptOffers/24491": 1798226130.0141308
+   "AmazonEgyptOffers/24491": 1798226130.0141308,
+   "Deals3alMashy/19790": 1798226728.1185496
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18760,54 +18771,54 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4906,
+    "lead_read.Mego_Reviews": 4925,
     "lead_new.Mego_Reviews": 37,
-    "lead_read.Deals3alMashy": 5124,
-    "lead_new.Deals3alMashy": 96,
-    "lead_read.EgyDiscounts": 4801,
+    "lead_read.Deals3alMashy": 5142,
+    "lead_new.Deals3alMashy": 98,
+    "lead_read.EgyDiscounts": 4818,
     "lead_new.EgyDiscounts": 52,
-    "lead_read.AmazonEgyptOffers": 5160,
-    "lead_new.AmazonEgyptOffers": 113,
-    "skip_on_channel": 60,
+    "lead_read.AmazonEgyptOffers": 5180,
+    "lead_new.AmazonEgyptOffers": 116,
+    "skip_on_channel": 62,
     "direct_image_source": 125,
     "lead_published.AmazonEgyptOffers": 35,
     "direct_grouped": 25,
-    "fb_skipped_cap": 135,
+    "fb_skipped_cap": 137,
     "lead_published.Mego_Reviews": 21,
-    "direct_single": 116,
-    "direct_deferred_run_cap": 78,
+    "direct_single": 118,
+    "direct_deferred_run_cap": 82,
     "direct_edited_reprocess": 10,
-    "lead_published.Deals3alMashy": 60,
+    "lead_published.Deals3alMashy": 62,
     "lead_published.EgyDiscounts": 25,
-    "direct_split": 79,
+    "direct_split": 83,
     "direct_skip_duplicate_product": 12,
     "direct_skip_review": 30,
     "direct_skip_quiet": 11,
     "direct_skip_duplicate_caption": 3,
     "direct_skip_no_product": 4,
-    "direct_image_source_split": 14,
+    "direct_image_source_split": 16,
     "direct_skip_no_title": 2,
     "direct_image_ok": 2
    }
   },
   "last_run": {
-   "at": "2026-12-25T21:21:21+02:00",
+   "at": "2026-12-25T21:26:00+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 18,
-    "lead_new.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 2,
     "direct_split": 4,
-    "direct_image_ok": 1,
+    "skip_on_channel": 2,
+    "direct_image_source_split": 2,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_image_source_split": 1,
-    "direct_deferred_run_cap": 3,
+    "direct_deferred_run_cap": 4,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2
+    "lead_new.AmazonEgyptOffers": 3
    }
   },
   "block_log": [
@@ -24975,6 +24986,10 @@
    "AmazonEgyptOffers/24491": {
     "h": "d8d3930e0f5ad1f0",
     "t": 1798226130.0141308
+   },
+   "Deals3alMashy/19790": {
+    "h": "722bcb969a3e7a42",
+    "t": 1798226728.1185496
    }
   },
   "done": {
@@ -31818,15 +31833,23 @@
     }
    },
    "Deals3alMashy/19790": {
-    "t": 1798226445.1659224,
+    "t": 1798226728.1185496,
     "deals": {
      "B0BZ8YFFXY": {
-      "seg": "9e5d8f529c273384",
+      "seg": "8146b3b83b86a31c",
       "price": 85.0
      },
      "B088QG5FCB": {
-      "seg": "166361853b34d4dd",
+      "seg": "f5206a73899dc7df",
       "price": 134.0
+     },
+     "B0DPV6BXBD": {
+      "seg": "79fef9f2c16f3411",
+      "price": 54.0
+     },
+     "B0G6Y87KSV": {
+      "seg": "7f17e3b5b67515f0",
+      "price": 195.0
      }
     }
    }
@@ -31856,28 +31879,6 @@
    }
   },
   "published": {
-   "3531": {
-    "fp": "زجاجه هيليوس اليجانس عازله للحراره سعه 0 5|417.00",
-    "hash": "186b56b8e1c3eaed",
-    "t": 1798013430.640161,
-    "asin": "B00F3BFDW6",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B00F3BFDW6?th=1&tag=offershunte0f-21",
-    "price": 417.0,
-    "list_price": 578.0,
-    "disc": 27
-   },
-   "3532": {
-    "fp": "نيبولا مزيل عرق رول اون شيلد للرجال، حمايه|149.00",
-    "hash": "e626dc95f67db63e",
-    "t": 1798013430.640161,
-    "asin": "B0HDZ3XY2V",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HDZ3XY2V?tag=offershunte0f-21",
-    "price": 149.0,
-    "list_price": 279.0,
-    "disc": 46
-   },
    "3533": {
     "fp": "فرن مايكرو اوريمو انفيويف لايت بتشغيل منخفض الضوضاء|3499.00",
     "hash": "10d64ce86cb458e0",
@@ -37353,6 +37354,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B088QG5FCB?th=1&tag=offershunte0f-21",
     "price": 134.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4031": {
+    "fp": "شوكولاته نوجا بالحليب ولوز البرالين|54.00",
+    "hash": "bf3d4d37e690196d",
+    "t": 1798226728.1185496,
+    "asin": "B0DPV6BXBD",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0DPV6BXBD?tag=offershunte0f-21",
+    "price": 54.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4032": {
+    "fp": "سمسم محمص 450 جرام بجوده ممتازه، محمص بعنايه|195.00",
+    "hash": "3b9ab2b9a384f8e3",
+    "t": 1798226728.1185496,
+    "asin": "B0G6Y87KSV",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0G6Y87KSV?tag=offershunte0f-21",
+    "price": 195.0,
     "list_price": null,
     "disc": 0
    }
@@ -45505,6 +45528,43 @@
    "price": 134.0,
    "t": 1798226445.1659224,
    "asin": "B088QG5FCB"
+  },
+  "B0DPV6BXBD": {
+   "tokens": [
+    "شوكولاته",
+    "نوجا",
+    "بالحليب",
+    "ولوز",
+    "البرالين"
+   ],
+   "price": 54.0,
+   "t": 1798226728.1185496,
+   "asin": "B0DPV6BXBD"
+  },
+  "B0G6Y87KSV": {
+   "tokens": [
+    "سمسم",
+    "محمص",
+    "450",
+    "جرام",
+    "بجوده",
+    "ممتازه",
+    "محمص",
+    "بعنايه",
+    "للحصول",
+    "علي",
+    "نكهه",
+    "قويه",
+    "وقوام",
+    "مقرمش",
+    "مناسب",
+    "للخبز",
+    "والحلويات",
+    "والطهي"
+   ],
+   "price": 195.0,
+   "t": 1798226728.1185496,
+   "asin": "B0G6Y87KSV"
   }
  },
  "price_history": {
