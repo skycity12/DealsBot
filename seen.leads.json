@@ -11126,7 +11126,7 @@
   },
   "B0B433G4MV": {
    "price": 449.0,
-   "t": 1797925542.2638423
+   "t": 1798183235.0137243
   },
   "B01N7HPTHR": {
    "price": 43.0,
@@ -15593,11 +15593,11 @@
   "فرشاه سيليكون لتنظيف زجاجات المياه بمقبض طويل من|14.00": 1798155632.4010487,
   "ديفاكتو شرابات رياضيه قطنيه للرجال من 3 قطع|99.00": 1798155929.4870467,
   "شاحن من انكر بمنفذ usb متوافق مع ايفون|405.00": 1798156534.0072734,
-  "سماعات اذن داخليه طراز p41i بالغاء ضوضاء تكيفي|1965.00": 1798182331.4925776
+  "سماعات اذن داخليه طراز p41i بالغاء ضوضاء تكيفي|1965.00": 1798182331.4925776,
+  "اوكسي 8 كجم 1 كجم|449.00": 1798183229.0105617
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34781": 1797924038.212686,
    "Mego_Reviews/34782": 1797924331.7338283,
    "Mego_Reviews/34783": 1797924936.5170996,
    "Mego_Reviews/34784": 1797925536.4694788,
@@ -16347,7 +16347,8 @@
    "Deals3alMashy/19724": 1798178743.5841382,
    "Mego_Reviews/34988": 1798179629.1283793,
    "Deals3alMashy/19725": 1798180530.0231526,
-   "Deals3alMashy/19726": 1798182331.4925776
+   "Deals3alMashy/19726": 1798182331.4925776,
+   "Mego_Reviews/34989": 1798183229.0105617
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18343,21 +18344,21 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 2147,
-    "lead_new.Mego_Reviews": 13,
-    "lead_read.Deals3alMashy": 2260,
+    "lead_read.Mego_Reviews": 2166,
+    "lead_new.Mego_Reviews": 14,
+    "lead_read.Deals3alMashy": 2280,
     "lead_new.Deals3alMashy": 25,
-    "lead_read.EgyDiscounts": 2147,
+    "lead_read.EgyDiscounts": 2166,
     "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 2260,
+    "lead_read.AmazonEgyptOffers": 2280,
     "lead_new.AmazonEgyptOffers": 33,
     "skip_on_channel": 17,
-    "direct_image_source": 29,
+    "direct_image_source": 30,
     "lead_published.AmazonEgyptOffers": 9,
     "direct_grouped": 9,
-    "fb_skipped_cap": 28,
-    "lead_published.Mego_Reviews": 4,
-    "direct_single": 20,
+    "fb_skipped_cap": 29,
+    "lead_published.Mego_Reviews": 5,
+    "direct_single": 21,
     "direct_deferred_run_cap": 18,
     "direct_edited_reprocess": 3,
     "lead_published.Deals3alMashy": 12,
@@ -18369,10 +18370,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T09:15:32+02:00",
+   "at": "2026-12-25T09:20:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -23922,6 +23927,10 @@
    "Deals3alMashy/19726": {
     "h": "5673df225aa987cf",
     "t": 1798182331.4925776
+   },
+   "Mego_Reviews/34989": {
+    "h": "88afac3cb9d50959",
+    "t": 1798183229.0105617
    }
   },
   "done": {
@@ -29291,6 +29300,15 @@
       "price": 1965.0
      }
     }
+   },
+   "Mego_Reviews/34989": {
+    "t": 1798183229.0105617,
+    "deals": {
+     "B0B433G4MV": {
+      "seg": "57b4d35fb517bb71",
+      "price": 449.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33698,6 +33716,17 @@
     "price": 1965.0,
     "list_price": 4399.0,
     "disc": 55
+   },
+   "3919": {
+    "fp": "اوكسي 8 كجم 1 كجم|449.00",
+    "hash": "b62558edbd77acb5",
+    "t": 1798183229.0105617,
+    "asin": "B0B433G4MV",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0B433G4MV?tag=offershunte0f-21",
+    "price": 449.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -40221,6 +40250,16 @@
    "price": 1965.0,
    "t": 1798182331.4925776,
    "asin": "B0F2B7N2NM"
+  },
+  "B0B433G4MV": {
+   "tokens": [
+    "اوكسي",
+    "كجم",
+    "كجم"
+   ],
+   "price": 449.0,
+   "t": 1798183229.0105617,
+   "asin": "B0B433G4MV"
   }
  },
  "price_history": {
