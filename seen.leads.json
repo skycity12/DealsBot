@@ -4358,7 +4358,7 @@
   },
   "B09LXHKM85": {
    "price": 264.0,
-   "t": 1796402194.411536
+   "t": 1798225832.6190004
   },
   "B0BN8WGH15": {
    "price": 28.0,
@@ -13163,6 +13163,10 @@
   "B09RB9C46B": {
    "price": 215.0,
    "t": 1798225232.9218655
+  },
+  "B0CGXP77GW": {
+   "price": 240.0,
+   "t": 1798225844.427161
   }
  },
  "fps": {
@@ -15990,12 +15994,12 @@
   "علبه لتخزين الاعشاب والبقدونس والكزبره والنعناع والهليون والخضروات|145.00": 1798224346.864129,
   "طقم حلل صحي كلاسيك الومنيوم نقي 8 قطع|755.00": 1798224629.7002163,
   "تيشيرت بولو للرجال من ترنديول|215.00": 1798225227.8679516,
-  "قلايه هواييه كبيره سعه 3 8 لتر1 74|3918.00": 1798225530.017951
+  "قلايه هواييه كبيره سعه 3 8 لتر1 74|3918.00": 1798225530.017951,
+  "مكواه شعر كيمي بموشر ضوء كيمي km 531،|264.00": 1798225826.5447948,
+  "سلسله مصابيح ستاره 3 5 متر علي شكل|240.00": 1798225826.5447948
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24285": 1797966632.7917154,
-   "AmazonEgyptOffers/24286": 1797966632.7917154,
    "AmazonEgyptOffers/24287": 1797967231.4385266,
    "Deals3alMashy/19517": 1797969631.7053862,
    "Deals3alMashy/19518": 1797970232.8309567,
@@ -16745,7 +16749,9 @@
    "EgyDiscounts/14529": 1798224929.5353942,
    "Mego_Reviews/35010": 1798225227.8679516,
    "Deals3alMashy/19787": 1798225530.017951,
-   "EgyDiscounts/14530": 1798225530.017951
+   "EgyDiscounts/14530": 1798225530.017951,
+   "Deals3alMashy/19788": 1798225826.5447948,
+   "Deals3alMashy/19789": 1798225826.5447948
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18741,24 +18747,24 @@
     "direct_grouped": 9
    },
    "2026-12-25": {
-    "lead_read.Mego_Reviews": 4849,
+    "lead_read.Mego_Reviews": 4868,
     "lead_new.Mego_Reviews": 37,
-    "lead_read.Deals3alMashy": 5070,
-    "lead_new.Deals3alMashy": 93,
-    "lead_read.EgyDiscounts": 4750,
+    "lead_read.Deals3alMashy": 5088,
+    "lead_new.Deals3alMashy": 95,
+    "lead_read.EgyDiscounts": 4767,
     "lead_new.EgyDiscounts": 52,
-    "lead_read.AmazonEgyptOffers": 5100,
-    "lead_new.AmazonEgyptOffers": 104,
+    "lead_read.AmazonEgyptOffers": 5120,
+    "lead_new.AmazonEgyptOffers": 107,
     "skip_on_channel": 60,
-    "direct_image_source": 121,
+    "direct_image_source": 123,
     "lead_published.AmazonEgyptOffers": 33,
     "direct_grouped": 25,
-    "fb_skipped_cap": 129,
+    "fb_skipped_cap": 131,
     "lead_published.Mego_Reviews": 21,
-    "direct_single": 110,
-    "direct_deferred_run_cap": 70,
+    "direct_single": 112,
+    "direct_deferred_run_cap": 73,
     "direct_edited_reprocess": 10,
-    "lead_published.Deals3alMashy": 56,
+    "lead_published.Deals3alMashy": 58,
     "lead_published.EgyDiscounts": 25,
     "direct_split": 75,
     "direct_skip_duplicate_product": 12,
@@ -18772,21 +18778,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-25T21:05:47+02:00",
+   "at": "2026-12-25T21:10:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 18,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 1,
-    "skip_on_channel": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 3,
+    "direct_deferred_run_cap": 3
    }
   },
   "block_log": [
@@ -24938,6 +24944,14 @@
    "EgyDiscounts/14530": {
     "h": "339accc911ff72b3",
     "t": 1798225530.017951
+   },
+   "Deals3alMashy/19788": {
+    "h": "2788b437e76956fb",
+    "t": 1798225826.5447948
+   },
+   "Deals3alMashy/19789": {
+    "h": "38cd4ec3ea43179d",
+    "t": 1798225826.5447948
    }
   },
   "done": {
@@ -31743,6 +31757,24 @@
       "price": null
      }
     }
+   },
+   "Deals3alMashy/19788": {
+    "t": 1798225826.5447948,
+    "deals": {
+     "B09LXHKM85": {
+      "seg": "214ba7e87865eff9",
+      "price": 264.0
+     }
+    }
+   },
+   "Deals3alMashy/19789": {
+    "t": 1798225826.5447948,
+    "deals": {
+     "B0CGXP77GW": {
+      "seg": "94f242a667e92bfa",
+      "price": 240.0
+     }
+    }
    }
   },
   "repairs": {
@@ -31770,16 +31802,6 @@
    }
   },
   "published": {
-   "3525": {
-    "fp": "وحده اناره من ام سي بي باللون الاسود|270.00",
-    "hash": "7a9cf4485044b4ab",
-    "t": 1798013129.834644
-   },
-   "3526": {
-    "fp": "اي اوتستاندينغ 3m10g r قلاده عصريه 3 مصابيح|362.00",
-    "hash": "ea60df67fe1ccdb6",
-    "t": 1798013129.834644
-   },
    "3527": {
     "fp": "حبوب ذره جافه من مستر فود، 500 جرام|43.00",
     "hash": "1c606612bdab5ca2",
@@ -37239,6 +37261,28 @@
     "price": 3918.0,
     "list_price": 6499.0,
     "disc": 39
+   },
+   "4025": {
+    "fp": "مكواه شعر كيمي بموشر ضوء كيمي km 531،|264.00",
+    "hash": "09fe5da9b07123cb",
+    "t": 1798225826.5447948,
+    "asin": "B09LXHKM85",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09LXHKM85?tag=offershunte0f-21",
+    "price": 264.0,
+    "list_price": 350.0,
+    "disc": 24
+   },
+   "4026": {
+    "fp": "سلسله مصابيح ستاره 3 5 متر علي شكل|240.00",
+    "hash": "b530574128974e45",
+    "t": 1798225826.5447948,
+    "asin": "B0CGXP77GW",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CGXP77GW?tag=offershunte0f-21",
+    "price": 240.0,
+    "list_price": 372.0,
+    "disc": 35
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -45267,6 +45311,59 @@
    "price": 3918.0,
    "t": 1798225530.017951,
    "asin": "B095HR3T63"
+  },
+  "B09LXHKM85": {
+   "tokens": [
+    "مكواه",
+    "شعر",
+    "كيمي",
+    "بموشر",
+    "ضوء",
+    "كيمي",
+    "km",
+    "531",
+    "سيراميك",
+    "متعدد",
+    "الالوان"
+   ],
+   "price": 264.0,
+   "t": 1798225826.5447948,
+   "asin": "B09LXHKM85"
+  },
+  "B0CGXP77GW": {
+   "tokens": [
+    "سلسله",
+    "مصابيح",
+    "ستاره",
+    "متر",
+    "علي",
+    "شكل",
+    "نجمه",
+    "وقمر",
+    "من",
+    "دياه",
+    "led",
+    "خياليه",
+    "للكريسماس",
+    "مقاومه",
+    "للماء",
+    "للنافذه",
+    "المعلقه",
+    "في",
+    "رمضان",
+    "والكريسماس",
+    "والزفاف",
+    "والحفلات",
+    "والمنزل",
+    "والشرفه",
+    "والعشب",
+    "ابيض",
+    "دافي",
+    "عدد"
+   ],
+   "price": 240.0,
+   "t": 1798225826.5447948,
+   "asin": "B0CGXP77GW"
   }
  },
  "price_history": {
