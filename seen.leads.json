@@ -17013,7 +17013,8 @@
    "AmazonEgyptOffers/24519": 1798252229.8093886,
    "AmazonEgyptOffers/24520": 1798252529.962784,
    "AmazonEgyptOffers/24521": 1798252529.962784,
-   "AmazonEgyptOffers/24522": 1798255829.177242
+   "AmazonEgyptOffers/24522": 1798255829.177242,
+   "AmazonEgyptOffers/24523": 1798256443.776673
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19017,19 +19018,19 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 1380,
+    "lead_read.Mego_Reviews": 1400,
     "lead_new.Mego_Reviews": 2,
     "direct_image_source": 12,
     "lead_published.Mego_Reviews": 1,
     "direct_single": 13,
     "fb_skipped_cap": 15,
-    "lead_read.Deals3alMashy": 1380,
+    "lead_read.Deals3alMashy": 1400,
     "lead_new.Deals3alMashy": 4,
     "lead_published.Deals3alMashy": 3,
-    "lead_read.EgyDiscounts": 1113,
+    "lead_read.EgyDiscounts": 1129,
     "lead_new.EgyDiscounts": 16,
-    "lead_read.AmazonEgyptOffers": 1380,
-    "lead_new.AmazonEgyptOffers": 19,
+    "lead_read.AmazonEgyptOffers": 1400,
+    "lead_new.AmazonEgyptOffers": 20,
     "direct_deferred_run_cap": 4,
     "lead_published.AmazonEgyptOffers": 5,
     "direct_skip_duplicate_product": 5,
@@ -19039,11 +19040,11 @@
     "direct_split": 8,
     "direct_image_source_split": 3,
     "direct_edited_reprocess": 3,
-    "direct_skip_quiet": 16
+    "direct_skip_quiet": 17
    }
   },
   "last_run": {
-   "at": "2026-12-26T05:35:32+02:00",
+   "at": "2026-12-26T05:40:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19052,7 +19053,8 @@
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_skip_quiet": 1
    }
   },
   "block_log": [
@@ -25516,6 +25518,10 @@
    "AmazonEgyptOffers/24522": {
     "h": "fc9ae9152d2dfebb",
     "t": 1798255829.177242
+   },
+   "AmazonEgyptOffers/24523": {
+    "h": "03818759f1b52063",
+    "t": 1798256443.776673
    }
   },
   "done": {
