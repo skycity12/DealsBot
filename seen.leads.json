@@ -3594,7 +3594,7 @@
   },
   "B0DRDPYXM4": {
    "price": 99.0,
-   "t": 1797362444.830488
+   "t": 1798308632.653909
   },
   "B0FJ6BQHN6": {
    "price": 6239.22,
@@ -13583,6 +13583,10 @@
   "B07BXZSCRL": {
    "price": 246.0,
    "t": 1798308350.6266623
+  },
+  "B0BDXS9G7L": {
+   "price": 272.0,
+   "t": 1798308645.5777469
   }
  },
  "fps": {
@@ -16549,11 +16553,12 @@
   "حذاء جري علي الطرق للجنسين نايت رانر v3|1807.00": 1798307728.336092,
   "مبيض اصلي من كلوريل، 1 كجم مع غسول|60.00": 1798308034.3927548,
   "لعبه للاطفال بخامات محترمه وعربيه معنديه|208.00": 1798308329.347536,
-  "منظف الوجه المايي ومزيل المكياج اليومي ميسيلار من|246.00": 1798308329.347536
+  "منظف الوجه المايي ومزيل المكياج اليومي ميسيلار من|246.00": 1798308329.347536,
+  "20 بطاريه كاميليون aa|99.00": 1798308625.9889235,
+  "سنتروم سيلفر، 30 قرص|272.00": 1798308625.9889235
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34901": 1798049441.581826,
    "Mego_Reviews/34902": 1798049746.4142163,
    "Deals3alMashy/19586": 1798049746.4142163,
    "EgyDiscounts/14430": 1798049746.4142163,
@@ -17273,8 +17278,11 @@
    "AmazonEgyptOffers/24557": 1798307728.336092,
    "AmazonEgyptOffers/24558": 1798307728.336092,
    "AmazonEgyptOffers/24559": 1798308034.3927548,
-   "Mego_Reviews/35047": 1798308329.347536,
-   "AmazonEgyptOffers/24560": 1798308329.347536
+   "Mego_Reviews/35047": 1798308625.9889235,
+   "AmazonEgyptOffers/24560": 1798308329.347536,
+   "Mego_Reviews/35049": 1798308625.9889235,
+   "EgyDiscounts/14570": 1798308625.9889235,
+   "AmazonEgyptOffers/24561": 1798308625.9889235
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19278,39 +19286,41 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 4900,
-    "lead_new.Mego_Reviews": 30,
-    "direct_image_source": 87,
-    "lead_published.Mego_Reviews": 23,
-    "direct_single": 99,
-    "fb_skipped_cap": 98,
-    "lead_read.Deals3alMashy": 4900,
+    "lead_read.Mego_Reviews": 4920,
+    "lead_new.Mego_Reviews": 32,
+    "direct_image_source": 89,
+    "lead_published.Mego_Reviews": 24,
+    "direct_single": 101,
+    "fb_skipped_cap": 100,
+    "lead_read.Deals3alMashy": 4920,
     "lead_new.Deals3alMashy": 47,
     "lead_published.Deals3alMashy": 31,
-    "lead_read.EgyDiscounts": 4075,
-    "lead_new.EgyDiscounts": 38,
-    "lead_read.AmazonEgyptOffers": 4900,
-    "lead_new.AmazonEgyptOffers": 78,
-    "direct_deferred_run_cap": 32,
-    "lead_published.AmazonEgyptOffers": 30,
+    "lead_read.EgyDiscounts": 4093,
+    "lead_new.EgyDiscounts": 39,
+    "lead_read.AmazonEgyptOffers": 4920,
+    "lead_new.AmazonEgyptOffers": 81,
+    "direct_deferred_run_cap": 34,
+    "lead_published.AmazonEgyptOffers": 31,
     "direct_skip_duplicate_product": 12,
-    "skip_on_channel": 49,
+    "skip_on_channel": 51,
     "lead_published.EgyDiscounts": 20,
     "direct_grouped": 5,
-    "direct_split": 62,
+    "direct_split": 65,
     "direct_image_source_split": 16,
-    "direct_edited_reprocess": 5,
+    "direct_edited_reprocess": 6,
     "direct_skip_quiet": 17,
-    "direct_skip_review": 14,
+    "direct_skip_review": 16,
     "direct_skip_fingerprint": 3,
     "direct_image_ok": 1
    }
   },
   "last_run": {
-   "at": "2026-12-26T20:05:58+02:00",
+   "at": "2026-12-26T20:10:53+02:00",
    "stats": {
+    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
+    "lead_new.Mego_Reviews": 2,
+    "skip_on_channel": 2,
     "direct_image_source": 2,
     "lead_published.Mego_Reviews": 1,
     "direct_single": 2,
@@ -19318,11 +19328,13 @@
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 3,
+    "direct_skip_review": 2,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
+    "lead_new.AmazonEgyptOffers": 3,
     "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 1
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -26268,12 +26280,24 @@
     "t": 1798308034.3927548
    },
    "Mego_Reviews/35047": {
-    "h": "a49653d950cf1bb3",
-    "t": 1798308329.347536
+    "h": "1675015f2aa1b72b",
+    "t": 1798308625.9889235
    },
    "AmazonEgyptOffers/24560": {
     "h": "93240c37c93c0556",
     "t": 1798308329.347536
+   },
+   "Mego_Reviews/35049": {
+    "h": "66ab1d0672db7252",
+    "t": 1798308625.9889235
+   },
+   "EgyDiscounts/14570": {
+    "h": "0b9b177ac88775c2",
+    "t": 1798308625.9889235
+   },
+   "AmazonEgyptOffers/24561": {
+    "h": "2a4a76962782118e",
+    "t": 1798308625.9889235
    }
   },
   "done": {
@@ -34884,10 +34908,10 @@
     }
    },
    "Mego_Reviews/35047": {
-    "t": 1798308329.347536,
+    "t": 1798308625.9889235,
     "deals": {
      "B09YV7YHGV": {
-      "seg": "001dd5f09b5b5377",
+      "seg": "bdb142da05ca09b3",
       "price": 208.0
      }
     }
@@ -34898,6 +34922,41 @@
      "B07BXZSCRL": {
       "seg": "aa89d8fb6a88e9fa",
       "price": 246.0
+     }
+    }
+   },
+   "Mego_Reviews/35049": {
+    "t": 1798308625.9889235,
+    "deals": {
+     "B0DRDPYXM4": {
+      "seg": "731eb9668073fa6e",
+      "price": 99.0
+     }
+    }
+   },
+   "EgyDiscounts/14570": {
+    "t": 1798308625.9889235,
+    "deals": {
+     "B0DRDPYXM4": {
+      "seg": "77ba39bd8c699a1e",
+      "price": 99.0
+     },
+     "B0FXH9N788": {
+      "seg": "951b5f756d0f8f40",
+      "price": 99.0
+     },
+     "B0BJ7BKF8F": {
+      "seg": "5fd7743a639f954f",
+      "price": 99.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24561": {
+    "t": 1798308625.9889235,
+    "deals": {
+     "B0BDXS9G7L": {
+      "seg": "fb3245a1717258b4",
+      "price": 272.0
      }
     }
    }
@@ -34927,28 +34986,6 @@
    }
   },
   "published": {
-   "3671": {
-    "fp": "تكييف 5 حصان بارد ساخن انفرتر ديجيتال موديل|61467.00",
-    "hash": "d6deaac5e49f64da",
-    "t": 1798049129.6848426,
-    "asin": "B0H9Z8ZGZH",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H9Z8ZGZH?tag=offershunte0f-21",
-    "price": 61467.0,
-    "list_price": 85645.0,
-    "disc": 28
-   },
-   "3672": {
-    "fp": "شارب تلفزيون سمارت 4k بدون اطار 65 بوصه|23299.00",
-    "hash": "34b9462d5e0246f3",
-    "t": 1798049441.581826,
-    "asin": "B0F4RKN8RK",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0F4RKN8RK?th=1&tag=offershunte0f-21",
-    "price": 23299.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3673": {
     "fp": "بوتاجاز هوفر مسطح بلت ان 90 60 5|15199.00",
     "hash": "80284b7b0b7e3274",
@@ -40424,6 +40461,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B07BXZSCRL?th=1&tag=offershunte0f-21",
     "price": 246.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4171": {
+    "fp": "20 بطاريه كاميليون aa|99.00",
+    "hash": "fa6a9207f9a4112e",
+    "t": 1798308625.9889235,
+    "asin": "B0DRDPYXM4",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DRDPYXM4?tag=offershunte0f-21",
+    "price": 99.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4172": {
+    "fp": "سنتروم سيلفر، 30 قرص|272.00",
+    "hash": "f2b36817a9381752",
+    "t": 1798308625.9889235,
+    "asin": "B0BDXS9G7L",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BDXS9G7L?tag=offershunte0f-21",
+    "price": 272.0,
     "list_price": null,
     "disc": 0
    }
@@ -50644,6 +50703,28 @@
    "price": 246.0,
    "t": 1798308329.347536,
    "asin": "B07BXZSCRL"
+  },
+  "B0DRDPYXM4": {
+   "tokens": [
+    "20",
+    "بطاريه",
+    "كاميليون",
+    "aa"
+   ],
+   "price": 99.0,
+   "t": 1798308625.9889235,
+   "asin": "B0DRDPYXM4"
+  },
+  "B0BDXS9G7L": {
+   "tokens": [
+    "سنتروم",
+    "سيلفر",
+    "30",
+    "قرص"
+   ],
+   "price": 272.0,
+   "t": 1798308625.9889235,
+   "asin": "B0BDXS9G7L"
   }
  },
  "price_history": {
