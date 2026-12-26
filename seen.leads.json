@@ -13631,6 +13631,14 @@
   "B0HK8N5NJD": {
    "price": 31.5,
    "t": 1798315571.3538773
+  },
+  "B0FWK5Y284": {
+   "price": 87.0,
+   "t": 1798315836.7437766
+  },
+  "grp:791f93f063ce5e8b": {
+   "price": 1.0,
+   "t": 1798315858.9035964
   }
  },
  "fps": {
@@ -16615,12 +16623,12 @@
   "امازون ناو|230.00": 1798315254.1354167,
   "ناجتس دجاج من اطياب، 1 كجم، مصر|226.00": 1798315254.1354167,
   "شهد صينيه دجاج مجمده، 20 قطعه|186.00": 1798315543.7319665,
-  "خبز بانيني بالقمح الكامل من ريتش بيك|31.50": 1798315543.7319665
+  "خبز بانيني بالقمح الكامل من ريتش بيك|31.50": 1798315543.7319665,
+  "شهد ناجتس دجاج مجمد 400 جرام|87.00": 1798315826.9598777
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14439": 1798058128.7815793,
-   "Deals3alMashy/19607": 1798056629.0596304,
    "Deals3alMashy/19608": 1798056924.7366447,
    "Deals3alMashy/19609": 1798057530.971518,
    "Deals3alMashy/19610": 1798057530.971518,
@@ -17327,7 +17335,10 @@
    "AmazonEgyptOffers/24570": 1798314927.7198865,
    "AmazonEgyptOffers/24571": 1798314927.7198865,
    "AmazonEgyptOffers/24572": 1798314927.7198865,
-   "AmazonEgyptOffers/24573": 1798315543.7319665
+   "AmazonEgyptOffers/24573": 1798315543.7319665,
+   "AmazonEgyptOffers/24574": 1798315826.9598777,
+   "AmazonEgyptOffers/24575": 1798315826.9598777,
+   "AmazonEgyptOffers/24576": 1798315826.9598777
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19331,25 +19342,25 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 5400,
+    "lead_read.Mego_Reviews": 5420,
     "lead_new.Mego_Reviews": 37,
-    "direct_image_source": 101,
+    "direct_image_source": 103,
     "lead_published.Mego_Reviews": 26,
-    "direct_single": 117,
-    "fb_skipped_cap": 116,
-    "lead_read.Deals3alMashy": 5400,
+    "direct_single": 118,
+    "fb_skipped_cap": 118,
+    "lead_read.Deals3alMashy": 5420,
     "lead_new.Deals3alMashy": 57,
     "lead_published.Deals3alMashy": 37,
-    "lead_read.EgyDiscounts": 4525,
+    "lead_read.EgyDiscounts": 4543,
     "lead_new.EgyDiscounts": 40,
-    "lead_read.AmazonEgyptOffers": 5400,
-    "lead_new.AmazonEgyptOffers": 98,
+    "lead_read.AmazonEgyptOffers": 5420,
+    "lead_new.AmazonEgyptOffers": 101,
     "direct_deferred_run_cap": 42,
-    "lead_published.AmazonEgyptOffers": 39,
-    "direct_skip_duplicate_product": 12,
+    "lead_published.AmazonEgyptOffers": 41,
+    "direct_skip_duplicate_product": 13,
     "skip_on_channel": 63,
     "lead_published.EgyDiscounts": 20,
-    "direct_grouped": 5,
+    "direct_grouped": 6,
     "direct_split": 76,
     "direct_image_source_split": 20,
     "direct_edited_reprocess": 7,
@@ -19360,7 +19371,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T22:06:21+02:00",
+   "at": "2026-12-26T22:11:05+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19370,12 +19381,12 @@
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 3,
-    "direct_split": 4,
-    "direct_image_source_split": 2,
+    "direct_image_source": 2,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
+    "direct_single": 1,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 2
+    "direct_skip_duplicate_product": 1,
+    "direct_grouped": 1
    }
   },
   "block_log": [
@@ -26435,6 +26446,18 @@
    "AmazonEgyptOffers/24573": {
     "h": "1d921e560bd2e572",
     "t": 1798315543.7319665
+   },
+   "AmazonEgyptOffers/24574": {
+    "h": "6c42f259e58883e5",
+    "t": 1798315826.9598777
+   },
+   "AmazonEgyptOffers/24575": {
+    "h": "af5ab2610ef955c6",
+    "t": 1798315826.9598777
+   },
+   "AmazonEgyptOffers/24576": {
+    "h": "3c5afda714bb73a1",
+    "t": 1798315826.9598777
    }
   },
   "done": {
@@ -35324,6 +35347,33 @@
       "price": 31.5
      }
     }
+   },
+   "AmazonEgyptOffers/24574": {
+    "t": 1798315826.9598777,
+    "deals": {
+     "B0FWK5Y284": {
+      "seg": "d7ce8b1451e913e4",
+      "price": 87.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24575": {
+    "t": 1798315826.9598777,
+    "deals": {
+     "B0BG678JST": {
+      "seg": "32ac512afdc14628",
+      "price": 325.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24576": {
+    "t": 1798315826.9598777,
+    "deals": {
+     "grp:791f93f063ce5e8b": {
+      "seg": "074c9f1b03ade761",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -35351,28 +35401,6 @@
    }
   },
   "published": {
-   "3689": {
-    "fp": "كوتشي الشمواه من lcw|499.00",
-    "hash": "f9959804d6f244eb",
-    "t": 1798054548.382053,
-    "asin": "B0GYZ2GNCJ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GYZ2GNCJ?th=1&psc=1&tag=offershunte0f-21",
-    "price": 499.0,
-    "list_price": 1099.0,
-    "disc": 54
-   },
-   "3690": {
-    "fp": "علبه كيت كات مكونه من اصبعين17 7 جرام|54.00",
-    "hash": "0099411535755f2f",
-    "t": 1798054548.382053,
-    "asin": "B0DDL9XHF3",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0DDL9XHF3?th=1&tag=offershunte0f-21",
-    "price": 54.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3691": {
     "fp": "ساندويتش بسكويت كاكاو بكريمه الكاكاو من كوكو لافرز،|74.00",
     "hash": "9a481a2ba96c2f7e",
@@ -40848,6 +40876,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0HK8N5NJD?tag=offershunte0f-21",
     "price": 31.5,
+    "list_price": null,
+    "disc": 0
+   },
+   "4189": {
+    "fp": "شهد ناجتس دجاج مجمد 400 جرام|87.00",
+    "hash": "8796bf2f5cfb3302",
+    "t": 1798315826.9598777,
+    "asin": "B0FWK5Y284",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FWK5Y284?tag=offershunte0f-21",
+    "price": 87.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4190": {
+    "fp": null,
+    "hash": "5d1b49848607a0f7",
+    "t": 1798315826.9598777,
+    "asin": "grp:791f93f063ce5e8b",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=B0BZRXKDPC%7CB087TTC9SN%7CB08MVQBRYK%7CB0B9LRN5Z6%7CB0F3XMB9XF%7CB08WJMRLWL%7CB0D914LQBH%7CB08WJKRXCM%7CB0CKXX66CF%7CB08MVSFDMY%7CB0DMPB4QJJ%7CB0B49Y92DB%7CB0CL4Q9GMY%7CB08WJMBH3C%7CB09R4V4LQT%7CB097DYY5T2%7CB09KM6ZL3W%7CB0DKFPJF5N%7CB07G85HNQT%7CB0FHQH4PLD%7CB01N7HPTHR%7CB0D6TDNZMT%7CB0D967CXLX%7CB0GL9CLHRL%7CB08WJNCX3Y%7CB0C11491W6%7CB0CGFC1JNF%7CB08WJNMWX5%7CB0BQHD1CYG%7CB0HM75FNV3%7CB07G88G1WW%7CB0BHZND6JK%7CB08WJS8BD1%7CB0H71LRVPR%7CB0CD61BQ8M%7CB08ZNTDX38%7CB07G8KWL8G%7CB0D1M1Y67T%7CB08WJKLS2D%7CB08WJJK68J%7CB0GTQP2MML%7CB0BH4QCVGP%7CB07CF4MH9V%7CB07BZ265BB%7CB07CBHXPJY%7CB07BYTSCY8%7CB07FZMDL1X%7CB07BZ448QJ%7CB07NF59M2J%7CB07G8946S4%7CB0GNZJ7B38%7CB09R4SWV5F%7CB0GH2GN43N%7CB0CF1Z9JLM%7CB0FM8FZ3LD%7CB08YY124PT%7CB0B9LQ6Z3K%7CB0B9LRCM74%7CB0B9LQ344D%7CB0B9LRN5Z6%7CB08WJL8QKW%7CB08WJL9CPW%7CB0DZVWN6Z1%7CB0DZXNH71G%7CB0DZVWTN7N%7CB0DKFPJF5N&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&hidden-keywords=B0BZRXKDPC%7CB087TTC9SN%7CB08MVQBRYK%7CB0B9LRN5Z6%7CB0F3XMB9XF%7CB08WJMRLWL%7CB0D914LQBH%7CB08WJKRXCM%7CB0CKXX66CF%7CB08MVSFDMY%7CB0DMPB4QJJ%7CB0B49Y92DB%7CB0CL4Q9GMY%7CB08WJMBH3C%7CB09R4V4LQT%7CB097DYY5T2%7CB09KM6ZL3W%7CB0DKFPJF5N%7CB07G85HNQT%7CB0FHQH4PLD%7CB01N7HPTHR%7CB0D6TDNZMT%7CB0D967CXLX%7CB0GL9CLHRL%7CB08WJNCX3Y%7CB0C11491W6%7CB0CGFC1JNF%7CB08WJNMWX5%7CB0BQHD1CYG%7CB0HM75FNV3%7CB07G88G1WW%7CB0BHZND6JK%7CB08WJS8BD1%7CB0H71LRVPR%7CB0CD61BQ8M%7CB08ZNTDX38%7CB07G8KWL8G%7CB0D1M1Y67T%7CB08WJKLS2D%7CB08WJJK68J%7CB0GTQP2MML%7CB0BH4QCVGP%7CB07CF4MH9V%7CB07BZ265BB%7CB07CBHXPJY%7CB07BYTSCY8%7CB07FZMDL1X%7CB07BZ448QJ%7CB07NF59M2J%7CB07G8946S4%7CB0GNZJ7B38%7CB09R4SWV5F%7CB0GH2GN43N%7CB0CF1Z9JLM%7CB0FM8FZ3LD%7CB08YY124PT%7CB0B9LQ6Z3K%7CB0B9LRCM74%7CB0B9LQ344D%7CB0B9LRN5Z6%7CB08WJL8QKW%7CB08WJL9CPW%7CB0DZVWN6Z1%7CB0DZXNH71G%7CB0DZVWTN7N%7CB0DKFPJF5N&tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
@@ -51285,6 +51335,19 @@
    "price": 31.5,
    "t": 1798315543.7319665,
    "asin": "B0HK8N5NJD"
+  },
+  "B0FWK5Y284": {
+   "tokens": [
+    "شهد",
+    "ناجتس",
+    "دجاج",
+    "مجمد",
+    "400",
+    "جرام"
+   ],
+   "price": 87.0,
+   "t": 1798315826.9598777,
+   "asin": "B0FWK5Y284"
   }
  },
  "price_history": {
