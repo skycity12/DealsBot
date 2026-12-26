@@ -4986,7 +4986,7 @@
   },
   "B07CF4CKSH": {
    "price": 21.0,
-   "t": 1798027543.799486
+   "t": 1798307736.487534
   },
   "B0DBLYMRMP": {
    "price": 47.0,
@@ -13571,6 +13571,10 @@
   "B0CNZHZT1L": {
    "price": 942.0,
    "t": 1798306544.6918619
+  },
+  "B0CKJB7RX1": {
+   "price": 1807.0,
+   "t": 1798307748.9724371
   }
  },
  "fps": {
@@ -16532,7 +16536,9 @@
   "مسحوق غسيل برايت 2 في 1 برايحه اللافندر|700.00": 1798306228.6621263,
   "ساعه naviforce الاصليه موديل nf9187 s rg|1173.00": 1798306527.4285548,
   "البايع امازون|942.00": 1798306527.4285548,
-  "صينيه فرن من مارينكس بسعه 5 لتر مصنوعه|399.00": 1798307443.442637
+  "صينيه فرن من مارينكس بسعه 5 لتر مصنوعه|399.00": 1798307443.442637,
+  "مكرونه سباجيتي من الضحي 400 جرام|21.00": 1798307728.336092,
+  "حذاء جري علي الطرق للجنسين نايت رانر v3|1807.00": 1798307728.336092
  },
  "leads": {
   "posts": {
@@ -17255,7 +17261,9 @@
    "AmazonEgyptOffers/24554": 1798305928.289645,
    "AmazonEgyptOffers/24555": 1798306228.6621263,
    "EgyDiscounts/14569": 1798306527.4285548,
-   "AmazonEgyptOffers/24556": 1798307443.442637
+   "AmazonEgyptOffers/24556": 1798307443.442637,
+   "AmazonEgyptOffers/24557": 1798307728.336092,
+   "AmazonEgyptOffers/24558": 1798307728.336092
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19259,21 +19267,21 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 4840,
+    "lead_read.Mego_Reviews": 4860,
     "lead_new.Mego_Reviews": 29,
-    "direct_image_source": 82,
+    "direct_image_source": 84,
     "lead_published.Mego_Reviews": 22,
-    "direct_single": 94,
-    "fb_skipped_cap": 93,
-    "lead_read.Deals3alMashy": 4840,
+    "direct_single": 96,
+    "fb_skipped_cap": 95,
+    "lead_read.Deals3alMashy": 4860,
     "lead_new.Deals3alMashy": 47,
     "lead_published.Deals3alMashy": 31,
-    "lead_read.EgyDiscounts": 4021,
+    "lead_read.EgyDiscounts": 4039,
     "lead_new.EgyDiscounts": 38,
-    "lead_read.AmazonEgyptOffers": 4840,
-    "lead_new.AmazonEgyptOffers": 73,
+    "lead_read.AmazonEgyptOffers": 4860,
+    "lead_new.AmazonEgyptOffers": 75,
     "direct_deferred_run_cap": 31,
-    "lead_published.AmazonEgyptOffers": 26,
+    "lead_published.AmazonEgyptOffers": 28,
     "direct_skip_duplicate_product": 12,
     "skip_on_channel": 49,
     "lead_published.EgyDiscounts": 20,
@@ -19288,7 +19296,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T19:51:32+02:00",
+   "at": "2026-12-26T19:55:56+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19297,10 +19305,11 @@
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2
    }
   },
   "block_log": [
@@ -26232,6 +26241,14 @@
    "AmazonEgyptOffers/24556": {
     "h": "4142c71b4c802dc1",
     "t": 1798307443.442637
+   },
+   "AmazonEgyptOffers/24557": {
+    "h": "ea2e24af895f4387",
+    "t": 1798307728.336092
+   },
+   "AmazonEgyptOffers/24558": {
+    "h": "0654d511e5280fde",
+    "t": 1798307728.336092
    }
   },
   "done": {
@@ -34813,6 +34830,24 @@
       "price": 399.0
      }
     }
+   },
+   "AmazonEgyptOffers/24557": {
+    "t": 1798307728.336092,
+    "deals": {
+     "B07CF4CKSH": {
+      "seg": "73aeed3832001b08",
+      "price": 21.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24558": {
+    "t": 1798307728.336092,
+    "deals": {
+     "B0CKJB7RX1": {
+      "seg": "36a355220ba8c433",
+      "price": 1807.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34840,28 +34875,6 @@
    }
   },
   "published": {
-   "3666": {
-    "fp": "مسحوق كرياتين مونوهيدرات ميكروني من ليمتلس الفا، يكفي|829.00",
-    "hash": "38c28a2bbdee8bec",
-    "t": 1798047929.0009625,
-    "asin": "B0CLP9CH2K",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CLP9CH2K?psc=1&tag=offershunte0f-21",
-    "price": 829.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3667": {
-    "fp": "برطمانات تخزين من ماكس بلاست، مصنوعه من البلاستيك،|74.00",
-    "hash": "adbf203895111b20",
-    "t": 1798047929.0009625,
-    "asin": "B0CY4TJ2SL",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CY4TJ2SL?tag=offershunte0f-21",
-    "price": 74.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3668": {
     "fp": "جوارب كاحل كاجوال للنساء، مريحه للارتداء اليومي، عبوه|87.00",
     "hash": "1c672b54dc32bcad",
@@ -40339,6 +40352,28 @@
     "price": 399.0,
     "list_price": null,
     "disc": 0
+   },
+   "4166": {
+    "fp": "مكرونه سباجيتي من الضحي 400 جرام|21.00",
+    "hash": "eb0227d68a5e1b65",
+    "t": 1798307728.336092,
+    "asin": "B07CF4CKSH",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07CF4CKSH?th=1&tag=offershunte0f-21",
+    "price": 21.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4167": {
+    "fp": "حذاء جري علي الطرق للجنسين نايت رانر v3|1807.00",
+    "hash": "70ff36d4a81a39dd",
+    "t": 1798307728.336092,
+    "asin": "B0CKJB7RX1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CKJB7RX1?th=1&psc=1&tag=offershunte0f-21",
+    "price": 1807.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -41514,7 +41549,7 @@
     "جرام"
    ],
    "price": 21.0,
-   "t": 1798027531.767725,
+   "t": 1798307728.336092,
    "asin": "B07CF4CKSH"
   },
   "B07P67QBWZ": {
@@ -50494,6 +50529,23 @@
    "price": 399.0,
    "t": 1798307443.442637,
    "asin": "B07YCWG4V3"
+  },
+  "B0CKJB7RX1": {
+   "tokens": [
+    "حذاء",
+    "جري",
+    "علي",
+    "الطرق",
+    "للجنسين",
+    "نايت",
+    "رانر",
+    "v3",
+    "من",
+    "بوما"
+   ],
+   "price": 1807.0,
+   "t": 1798307728.336092,
+   "asin": "B0CKJB7RX1"
   }
  },
  "price_history": {
