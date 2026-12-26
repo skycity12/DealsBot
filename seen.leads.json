@@ -13519,6 +13519,10 @@
   "B09YRQJ9ZK": {
    "price": 190.0,
    "t": 1798302337.0317624
+  },
+  "grp:8254b6ead3c868fd": {
+   "price": 1.0,
+   "t": 1798303233.3805969
   }
  },
  "fps": {
@@ -16469,9 +16473,6 @@
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34888": 1798043743.226105,
-   "Deals3alMashy/19576": 1798043743.226105,
-   "AmazonEgyptOffers/24348": 1798043743.226105,
    "Mego_Reviews/34890": 1798044042.4318855,
    "Mego_Reviews/34891": 1798045232.7330887,
    "Deals3alMashy/19577": 1798045232.7330887,
@@ -17197,7 +17198,9 @@
    "AmazonEgyptOffers/24547": 1798301131.7466137,
    "Mego_Reviews/35042": 1798301429.1939301,
    "Mego_Reviews/35043": 1798301429.1939301,
-   "AmazonEgyptOffers/24548": 1798302327.965635
+   "AmazonEgyptOffers/24548": 1798302327.965635,
+   "Mego_Reviews/35044": 1798303228.03548,
+   "AmazonEgyptOffers/24549": 1798303228.03548
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19201,25 +19204,25 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 4540,
-    "lead_new.Mego_Reviews": 26,
-    "direct_image_source": 71,
-    "lead_published.Mego_Reviews": 20,
+    "lead_read.Mego_Reviews": 4560,
+    "lead_new.Mego_Reviews": 27,
+    "direct_image_source": 72,
+    "lead_published.Mego_Reviews": 21,
     "direct_single": 79,
-    "fb_skipped_cap": 78,
-    "lead_read.Deals3alMashy": 4540,
+    "fb_skipped_cap": 79,
+    "lead_read.Deals3alMashy": 4560,
     "lead_new.Deals3alMashy": 38,
     "lead_published.Deals3alMashy": 26,
-    "lead_read.EgyDiscounts": 3751,
+    "lead_read.EgyDiscounts": 3769,
     "lead_new.EgyDiscounts": 33,
-    "lead_read.AmazonEgyptOffers": 4540,
-    "lead_new.AmazonEgyptOffers": 51,
+    "lead_read.AmazonEgyptOffers": 4560,
+    "lead_new.AmazonEgyptOffers": 52,
     "direct_deferred_run_cap": 14,
     "lead_published.AmazonEgyptOffers": 22,
     "direct_skip_duplicate_product": 9,
-    "skip_on_channel": 40,
+    "skip_on_channel": 41,
     "lead_published.EgyDiscounts": 15,
-    "direct_grouped": 4,
+    "direct_grouped": 5,
     "direct_split": 49,
     "direct_image_source_split": 12,
     "direct_edited_reprocess": 5,
@@ -19229,16 +19232,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T18:35:40+02:00",
+   "at": "2026-12-26T18:40:41+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "skip_on_channel": 1
    }
   },
   "block_log": [
@@ -26082,6 +26090,14 @@
    "AmazonEgyptOffers/24548": {
     "h": "d53a3cabb8f6e6f7",
     "t": 1798302327.965635
+   },
+   "Mego_Reviews/35044": {
+    "h": "3ea69fea5b69fb88",
+    "t": 1798303228.03548
+   },
+   "AmazonEgyptOffers/24549": {
+    "h": "15a14abbb5af6f4e",
+    "t": 1798303228.03548
    }
   },
   "done": {
@@ -34445,6 +34461,24 @@
       "price": 190.0
      }
     }
+   },
+   "Mego_Reviews/35044": {
+    "t": 1798303228.03548,
+    "deals": {
+     "grp:8254b6ead3c868fd": {
+      "seg": "189ef813399bb45c",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24549": {
+    "t": 1798303228.03548,
+    "deals": {
+     "B0HM1XWT9V": {
+      "seg": "995ba9e248f3f13a",
+      "price": 274.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34472,17 +34506,6 @@
    }
   },
   "published": {
-   "3650": {
-    "fp": null,
-    "hash": "971c091cf8c20803",
-    "t": 1798045528.257142,
-    "asin": "grp:2cf558d455044cc1",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=B0FN4BBB4K%7CB0BTMJBX8S%7CB0FN7R8Q5D%7CB0FN4BLZDH%7CB09SPXJQYY%7CB0FN7KXM1V%7CB0BTMFFQDC%7CB0FN4BX9JK%7CB0DXV8YW8L&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&hidden-keywords=B0FN4BBB4K%7CB0BTMJBX8S%7CB0FN7R8Q5D%7CB0FN4BLZDH%7CB09SPXJQYY%7CB0FN7KXM1V%7CB0BTMFFQDC%7CB0FN4BX9JK%7CB0DXV8YW8L&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3651": {
     "fp": "حامل اجهزه الكترونيه متنقله من جويروم بمقاس عالمي|256.00",
     "hash": "c54c1208f4fcb94d",
@@ -39969,6 +39992,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B09YRQJ9ZK?tag=offershunte0f-21",
     "price": 190.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4150": {
+    "fp": null,
+    "hash": "45da23628b425b1e",
+    "t": 1798303228.03548,
+    "asin": "grp:8254b6ead3c868fd",
+    "img": "source",
+    "link": "https://www.amazon.eg/-/en/promotion/psp/A2KCNKM8H4ZMRK?tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
