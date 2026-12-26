@@ -13507,6 +13507,14 @@
   "B085Z6C2XF": {
    "price": 966.0,
    "t": 1798300847.496504
+  },
+  "B0CHQJD6NL": {
+   "price": 28.0,
+   "t": 1798301143.9054236
+  },
+  "B08WJJJ9GT": {
+   "price": 54.0,
+   "t": 1798301156.1039133
   }
  },
  "fps": {
@@ -16449,11 +16457,12 @@
   "قميص كاجوال عصري منسوج بقصه عاديه ورقبه قميص|240.00": 1798299930.479408,
   "بسكويت بيسكو مصر سوبر لوكس بالطعم الساده، 12|44.00": 1798300533.6725488,
   "شامبو هيد اند شولدرز smooth silky، 1000 مل|349.00": 1798300827.0407953,
-  "قاري بطاقات متعدد البطاقات 3 في 1 بواجهه|966.00": 1798300827.0407953
+  "قاري بطاقات متعدد البطاقات 3 في 1 بواجهه|966.00": 1798300827.0407953,
+  "سايل منظف النوافذ والزجاج من بيوركس، 550 مل|28.00": 1798301131.7466137,
+  "حليب التمر من سيريلاك، 125 جرام|54.00": 1798301131.7466137
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19573": 1798041932.7281857,
    "Mego_Reviews/34886": 1798042231.6544087,
    "Deals3alMashy/19574": 1798042231.6544087,
    "Deals3alMashy/19575": 1798042829.4085352,
@@ -17179,7 +17188,12 @@
    "Deals3alMashy/19843": 1798299930.479408,
    "Mego_Reviews/35041": 1798300533.6725488,
    "Deals3alMashy/19844": 1798300827.0407953,
-   "AmazonEgyptOffers/24543": 1798300827.0407953
+   "AmazonEgyptOffers/24543": 1798300827.0407953,
+   "EgyDiscounts/14566": 1798301131.7466137,
+   "AmazonEgyptOffers/24544": 1798301131.7466137,
+   "AmazonEgyptOffers/24545": 1798301131.7466137,
+   "AmazonEgyptOffers/24546": 1798301131.7466137,
+   "AmazonEgyptOffers/24547": 1798301131.7466137
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19183,50 +19197,50 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 4400,
+    "lead_read.Mego_Reviews": 4420,
     "lead_new.Mego_Reviews": 24,
-    "direct_image_source": 67,
+    "direct_image_source": 69,
     "lead_published.Mego_Reviews": 19,
-    "direct_single": 75,
-    "fb_skipped_cap": 74,
-    "lead_read.Deals3alMashy": 4400,
+    "direct_single": 77,
+    "fb_skipped_cap": 76,
+    "lead_read.Deals3alMashy": 4420,
     "lead_new.Deals3alMashy": 38,
     "lead_published.Deals3alMashy": 26,
-    "lead_read.EgyDiscounts": 3625,
-    "lead_new.EgyDiscounts": 32,
-    "lead_read.AmazonEgyptOffers": 4400,
-    "lead_new.AmazonEgyptOffers": 46,
+    "lead_read.EgyDiscounts": 3643,
+    "lead_new.EgyDiscounts": 33,
+    "lead_read.AmazonEgyptOffers": 4420,
+    "lead_new.AmazonEgyptOffers": 50,
     "direct_deferred_run_cap": 14,
-    "lead_published.AmazonEgyptOffers": 19,
+    "lead_published.AmazonEgyptOffers": 21,
     "direct_skip_duplicate_product": 9,
-    "skip_on_channel": 37,
+    "skip_on_channel": 39,
     "lead_published.EgyDiscounts": 15,
     "direct_grouped": 4,
     "direct_split": 47,
     "direct_image_source_split": 12,
     "direct_edited_reprocess": 5,
     "direct_skip_quiet": 17,
-    "direct_skip_review": 12,
+    "direct_skip_review": 13,
     "direct_skip_fingerprint": 3
    }
   },
   "last_run": {
-   "at": "2026-12-26T18:00:57+02:00",
+   "at": "2026-12-26T18:06:05+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_skip_review": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 1
+    "lead_new.AmazonEgyptOffers": 4,
+    "skip_on_channel": 2,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2
    }
   },
   "block_log": [
@@ -26038,6 +26052,26 @@
    "AmazonEgyptOffers/24543": {
     "h": "504b7163aeffd9b4",
     "t": 1798300827.0407953
+   },
+   "EgyDiscounts/14566": {
+    "h": "4750492beda8302a",
+    "t": 1798301131.7466137
+   },
+   "AmazonEgyptOffers/24544": {
+    "h": "984bdb9ae734965d",
+    "t": 1798301131.7466137
+   },
+   "AmazonEgyptOffers/24545": {
+    "h": "845e2a2a8a0335c8",
+    "t": 1798301131.7466137
+   },
+   "AmazonEgyptOffers/24546": {
+    "h": "38be9d2195e2ad52",
+    "t": 1798301131.7466137
+   },
+   "AmazonEgyptOffers/24547": {
+    "h": "c527f429af602b17",
+    "t": 1798301131.7466137
    }
   },
   "done": {
@@ -34325,6 +34359,51 @@
       "price": 966.0
      }
     }
+   },
+   "EgyDiscounts/14566": {
+    "t": 1798301131.7466137,
+    "deals": {
+     "B0778RMVHT": {
+      "seg": "1868de69eb72d919",
+      "price": 16818.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24544": {
+    "t": 1798301131.7466137,
+    "deals": {
+     "B08WJMRLWL": {
+      "seg": "cb0ce494f9d3f477",
+      "price": 44.99
+     }
+    }
+   },
+   "AmazonEgyptOffers/24545": {
+    "t": 1798301131.7466137,
+    "deals": {
+     "B0CHQJD6NL": {
+      "seg": "8bc058770f0520fc",
+      "price": 28.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24546": {
+    "t": 1798301131.7466137,
+    "deals": {
+     "B08KZNVB88": {
+      "seg": "987853fd286f9b77",
+      "price": 92.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24547": {
+    "t": 1798301131.7466137,
+    "deals": {
+     "B08WJJJ9GT": {
+      "seg": "2f21b33e67d4b206",
+      "price": 54.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34352,28 +34431,6 @@
    }
   },
   "published": {
-   "3646": {
-    "fp": "حلاوه بالشوكولاته قابله للدهن من البوادي 300 جرام|63.00",
-    "hash": "3e1099e0c683c739",
-    "t": 1798044930.8255947,
-    "asin": "B0C3YSB1BG",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0C3YSB1BG?th=1&tag=offershunte0f-21",
-    "price": 63.0,
-    "list_price": 76.0,
-    "disc": 17
-   },
-   "3647": {
-    "fp": "صوص شطه حاره من هاينز، وزن 165 جرام|42.00",
-    "hash": "acd9f64e55691de4",
-    "t": 1798044930.8255947,
-    "asin": "B08X6R21RQ",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B08X6R21RQ?th=1&tag=offershunte0f-21",
-    "price": 42.0,
-    "list_price": 55.0,
-    "disc": 23
-   },
    "3648": {
     "fp": "زيت عباد الشمس المعصور علي البارد من بيوهايا،|107.00",
     "hash": "4a383e9bf63318ae",
@@ -39849,6 +39906,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B085Z6C2XF?tag=offershunte0f-21",
     "price": 966.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4146": {
+    "fp": "سايل منظف النوافذ والزجاج من بيوركس، 550 مل|28.00",
+    "hash": "d2538951091e5fb1",
+    "t": 1798301131.7466137,
+    "asin": "B0CHQJD6NL",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CHQJD6NL?tag=offershunte0f-21",
+    "price": 28.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4147": {
+    "fp": "حليب التمر من سيريلاك، 125 جرام|54.00",
+    "hash": "b9edc4a165124b9c",
+    "t": 1798301131.7466137,
+    "asin": "B08WJJJ9GT",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJJJ9GT?tag=offershunte0f-21",
+    "price": 54.0,
     "list_price": null,
     "disc": 0
    }
@@ -49713,6 +49792,34 @@
    "price": 966.0,
    "t": 1798300827.0407953,
    "asin": "B085Z6C2XF"
+  },
+  "B0CHQJD6NL": {
+   "tokens": [
+    "سايل",
+    "منظف",
+    "النوافذ",
+    "والزجاج",
+    "من",
+    "بيوركس",
+    "550",
+    "مل"
+   ],
+   "price": 28.0,
+   "t": 1798301131.7466137,
+   "asin": "B0CHQJD6NL"
+  },
+  "B08WJJJ9GT": {
+   "tokens": [
+    "حليب",
+    "التمر",
+    "من",
+    "سيريلاك",
+    "125",
+    "جرام"
+   ],
+   "price": 54.0,
+   "t": 1798301131.7466137,
+   "asin": "B08WJJJ9GT"
   }
  },
  "price_history": {
