@@ -13363,6 +13363,14 @@
   "B0H9YVYCC3": {
    "price": 237.0,
    "t": 1798283749.1769562
+  },
+  "B0GY91NC94": {
+   "price": 90.0,
+   "t": 1798284631.6787784
+  },
+  "grp:934c637b14f2ac36": {
+   "price": 1.0,
+   "t": 1798284644.580348
   }
  },
  "fps": {
@@ -16262,13 +16270,11 @@
   "ثلاجه صغيره من بيكو موديل ts190210s، سعه 87|10499.00": 1798283127.5658154,
   "بسكويت كريمه موز عبوه من 12 قطعه|90.00": 1798283426.3592982,
   "طقم ملابس داخليه حراريه انترلوك زغب داخلي للرجال|384.00": 1798283730.4615893,
-  "تونر مقشر بحمض الجليكوليك 200 مل مقشر يومي|237.00": 1798283730.4615893
+  "تونر مقشر بحمض الجليكوليك 200 مل مقشر يومي|237.00": 1798283730.4615893,
+  "قهوه العبد محوجه داكنه، 100 غرام|90.00": 1798284627.0577366
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34866": 1798025432.4717097,
-   "Mego_Reviews/34867": 1798025432.4717097,
-   "Mego_Reviews/34868": 1798025432.4717097,
    "EgyDiscounts/14419": 1798025741.941938,
    "AmazonEgyptOffers/24315": 1798025741.941938,
    "Mego_Reviews/34869": 1798026030.9778233,
@@ -17012,7 +17018,9 @@
    "Deals3alMashy/19815": 1798283127.5658154,
    "Deals3alMashy/19816": 1798283426.3592982,
    "Deals3alMashy/19817": 1798283730.4615893,
-   "Deals3alMashy/19818": 1798283730.4615893
+   "Deals3alMashy/19818": 1798283730.4615893,
+   "Mego_Reviews/35031": 1798284627.0577366,
+   "EgyDiscounts/14557": 1798284627.0577366
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19016,25 +19024,25 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 3280,
-    "lead_new.Mego_Reviews": 12,
-    "direct_image_source": 24,
-    "lead_published.Mego_Reviews": 10,
-    "direct_single": 32,
-    "fb_skipped_cap": 32,
-    "lead_read.Deals3alMashy": 3280,
+    "lead_read.Mego_Reviews": 3300,
+    "lead_new.Mego_Reviews": 13,
+    "direct_image_source": 26,
+    "lead_published.Mego_Reviews": 11,
+    "direct_single": 33,
+    "fb_skipped_cap": 34,
+    "lead_read.Deals3alMashy": 3300,
     "lead_new.Deals3alMashy": 11,
     "lead_published.Deals3alMashy": 9,
-    "lead_read.EgyDiscounts": 2651,
-    "lead_new.EgyDiscounts": 23,
-    "lead_read.AmazonEgyptOffers": 3280,
+    "lead_read.EgyDiscounts": 2668,
+    "lead_new.EgyDiscounts": 24,
+    "lead_read.AmazonEgyptOffers": 3300,
     "lead_new.AmazonEgyptOffers": 20,
     "direct_deferred_run_cap": 6,
     "lead_published.AmazonEgyptOffers": 5,
     "direct_skip_duplicate_product": 8,
     "skip_on_channel": 16,
-    "lead_published.EgyDiscounts": 10,
-    "direct_grouped": 2,
+    "lead_published.EgyDiscounts": 11,
+    "direct_grouped": 3,
     "direct_split": 28,
     "direct_image_source_split": 10,
     "direct_edited_reprocess": 4,
@@ -19043,14 +19051,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T13:25:43+02:00",
+   "at": "2026-12-26T13:30:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_grouped": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -25604,6 +25618,14 @@
    "Deals3alMashy/19818": {
     "h": "94715be840f52176",
     "t": 1798283730.4615893
+   },
+   "Mego_Reviews/35031": {
+    "h": "75dd507555aef4f4",
+    "t": 1798284627.0577366
+   },
+   "EgyDiscounts/14557": {
+    "h": "1eb5de2a54b1bca8",
+    "t": 1798284627.0577366
    }
   },
   "done": {
@@ -33258,6 +33280,24 @@
       "price": 237.0
      }
     }
+   },
+   "Mego_Reviews/35031": {
+    "t": 1798284627.0577366,
+    "deals": {
+     "B0GY91NC94": {
+      "seg": "f5ce527175a245fa",
+      "price": 90.0
+     }
+    }
+   },
+   "EgyDiscounts/14557": {
+    "t": 1798284627.0577366,
+    "deals": {
+     "grp:934c637b14f2ac36": {
+      "seg": "7bdc31dbdbfafc3a",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -33285,28 +33325,6 @@
    }
   },
   "published": {
-   "3601": {
-    "fp": "موبايل redmi note 17 4g نسخه ال256 جيجا|15999.00",
-    "hash": "9bfd64efe49895e8",
-    "t": 1798029941.0402834,
-    "asin": "B0HLXXYXFM",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HLXXYXFM?th=1&tag=offershunte0f-21",
-    "price": 15999.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3602": {
-    "fp": "محول محور من النوع c 5 في 1|355.00",
-    "hash": "c97d1973b141fce5",
-    "t": 1798029941.0402834,
-    "asin": "B09GNM5B3C",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09GNM5B3C?th=1&psc=1&tag=offershunte0f-21",
-    "price": 355.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3603": {
     "fp": "5ك رز من ريحانه|169.00",
     "hash": "c26ece49d5f971e7",
@@ -38784,6 +38802,28 @@
     "price": 237.0,
     "list_price": 475.0,
     "disc": 50
+   },
+   "4101": {
+    "fp": "قهوه العبد محوجه داكنه، 100 غرام|90.00",
+    "hash": "7384b3e1237c7077",
+    "t": 1798284627.0577366,
+    "asin": "B0GY91NC94",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GY91NC94?tag=offershunte0f-21",
+    "price": 90.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4102": {
+    "fp": null,
+    "hash": "4880bdd4ca8d6d63",
+    "t": 1798284627.0577366,
+    "asin": "grp:934c637b14f2ac36",
+    "img": "source",
+    "link": "https://www.amazon.eg/-/ar/promotion/psp/A36MMNWILEI6RH?tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -47949,6 +47989,19 @@
    "price": 237.0,
    "t": 1798283730.4615893,
    "asin": "B0H9YVYCC3"
+  },
+  "B0GY91NC94": {
+   "tokens": [
+    "قهوه",
+    "العبد",
+    "محوجه",
+    "داكنه",
+    "100",
+    "غرام"
+   ],
+   "price": 90.0,
+   "t": 1798284627.0577366,
+   "asin": "B0GY91NC94"
   }
  },
  "price_history": {
