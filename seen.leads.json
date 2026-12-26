@@ -13559,6 +13559,10 @@
   "B0DWS97FYL": {
    "price": 270.0,
    "t": 1798305034.255312
+  },
+  "B087X721L7": {
+   "price": 700.0,
+   "t": 1798306236.9980414
   }
  },
  "fps": {
@@ -16516,14 +16520,11 @@
   "مناديل مبلله طبيعيه لتنظيف الاحذيه 80 منديل|29.00": 1798304425.5602813,
   "منتج سايل للعنايه بلون الغسيل للتحميل الامامي من|88.00": 1798304740.666758,
   "عطر ريل مان فريش اكتيف بخاخ 150 مل|79.00": 1798304740.666758,
-  "تونيك باكمام طويله وقصه فضفاضه تقليديه وياقه قميص|270.00": 1798305026.2174115
+  "تونيك باكمام طويله وقصه فضفاضه تقليديه وياقه قميص|270.00": 1798305026.2174115,
+  "مسحوق غسيل برايت 2 في 1 برايحه اللافندر|700.00": 1798306228.6621263
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34896": 1798046734.9065287,
-   "Deals3alMashy/19583": 1798046734.9065287,
-   "Mego_Reviews/34897": 1798047031.0780509,
-   "Deals3alMashy/19584": 1798047031.0780509,
    "EgyDiscounts/14427": 1798047349.3334627,
    "AmazonEgyptOffers/24349": 1798047349.3334627,
    "AmazonEgyptOffers/24350": 1798047658.5425925,
@@ -17252,7 +17253,8 @@
    "AmazonEgyptOffers/24552": 1798305026.2174115,
    "AmazonEgyptOffers/24553": 1798305026.2174115,
    "Deals3alMashy/19852": 1798305928.289645,
-   "AmazonEgyptOffers/24554": 1798305928.289645
+   "AmazonEgyptOffers/24554": 1798305928.289645,
+   "AmazonEgyptOffers/24555": 1798306228.6621263
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19256,21 +19258,21 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 4740,
+    "lead_read.Mego_Reviews": 4760,
     "lead_new.Mego_Reviews": 29,
-    "direct_image_source": 80,
+    "direct_image_source": 81,
     "lead_published.Mego_Reviews": 22,
-    "direct_single": 90,
-    "fb_skipped_cap": 90,
-    "lead_read.Deals3alMashy": 4740,
+    "direct_single": 91,
+    "fb_skipped_cap": 91,
+    "lead_read.Deals3alMashy": 4760,
     "lead_new.Deals3alMashy": 47,
     "lead_published.Deals3alMashy": 31,
-    "lead_read.EgyDiscounts": 3931,
+    "lead_read.EgyDiscounts": 3949,
     "lead_new.EgyDiscounts": 37,
-    "lead_read.AmazonEgyptOffers": 4740,
-    "lead_new.AmazonEgyptOffers": 71,
+    "lead_read.AmazonEgyptOffers": 4760,
+    "lead_new.AmazonEgyptOffers": 72,
     "direct_deferred_run_cap": 31,
-    "lead_published.AmazonEgyptOffers": 24,
+    "lead_published.AmazonEgyptOffers": 25,
     "direct_skip_duplicate_product": 12,
     "skip_on_channel": 49,
     "lead_published.EgyDiscounts": 18,
@@ -19285,17 +19287,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T19:25:31+02:00",
+   "at": "2026-12-26T19:30:43+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "skip_on_channel": 2,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -26215,6 +26220,10 @@
    "AmazonEgyptOffers/24554": {
     "h": "391b2d31bd8a872f",
     "t": 1798305928.289645
+   },
+   "AmazonEgyptOffers/24555": {
+    "h": "aaeb5874a6e2c004",
+    "t": 1798306228.6621263
    }
   },
   "done": {
@@ -34765,6 +34774,15 @@
       "price": 69.0
      }
     }
+   },
+   "AmazonEgyptOffers/24555": {
+    "t": 1798306228.6621263,
+    "deals": {
+     "B087X721L7": {
+      "seg": "91a5f987f601a92b",
+      "price": 700.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34792,17 +34810,6 @@
    }
   },
   "published": {
-   "3662": {
-    "fp": null,
-    "hash": "45da23628b425b1e",
-    "t": 1798047349.3334627,
-    "asin": "grp:a0128a3d9c7910a2",
-    "img": "source",
-    "link": "https://www.amazon.eg/promotion/psp/A31LQ9MT4VNR9H?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3663": {
     "fp": null,
     "hash": "9812487f1b1afc19",
@@ -40289,6 +40296,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DWS97FYL?th=1&psc=1&tag=offershunte0f-21",
     "price": 270.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4162": {
+    "fp": "مسحوق غسيل برايت 2 في 1 برايحه اللافندر|700.00",
+    "hash": "031be70533210b88",
+    "t": 1798306228.6621263,
+    "asin": "B087X721L7",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B087X721L7?th=1&tag=offershunte0f-21",
+    "price": 700.0,
     "list_price": null,
     "disc": 0
    }
@@ -50390,6 +50408,22 @@
    "price": 270.0,
    "t": 1798305026.2174115,
    "asin": "B0DWS97FYL"
+  },
+  "B087X721L7": {
+   "tokens": [
+    "مسحوق",
+    "غسيل",
+    "برايت",
+    "في",
+    "برايحه",
+    "اللافندر",
+    "من",
+    "اوكسي",
+    "كيلو"
+   ],
+   "price": 700.0,
+   "t": 1798306228.6621263,
+   "asin": "B087X721L7"
   }
  },
  "price_history": {
