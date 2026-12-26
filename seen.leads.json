@@ -13371,6 +13371,10 @@
   "grp:934c637b14f2ac36": {
    "price": 1.0,
    "t": 1798284644.580348
+  },
+  "B0D8LB2W7T": {
+   "price": 268.0,
+   "t": 1798285232.3720548
   }
  },
  "fps": {
@@ -16271,14 +16275,11 @@
   "بسكويت كريمه موز عبوه من 12 قطعه|90.00": 1798283426.3592982,
   "طقم ملابس داخليه حراريه انترلوك زغب داخلي للرجال|384.00": 1798283730.4615893,
   "تونر مقشر بحمض الجليكوليك 200 مل مقشر يومي|237.00": 1798283730.4615893,
-  "قهوه العبد محوجه داكنه، 100 غرام|90.00": 1798284627.0577366
+  "قهوه العبد محوجه داكنه، 100 غرام|90.00": 1798284627.0577366,
+  "شاشه حمايه من الزجاج المقوي من نيو سي،|268.00": 1798285226.7212408
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14419": 1798025741.941938,
-   "AmazonEgyptOffers/24315": 1798025741.941938,
-   "Mego_Reviews/34869": 1798026030.9778233,
-   "Mego_Reviews/34870": 1798026030.9778233,
    "Deals3alMashy/19546": 1798026329.1500514,
    "Deals3alMashy/19547": 1798026329.1500514,
    "Deals3alMashy/19548": 1798026329.1500514,
@@ -17020,7 +17021,8 @@
    "Deals3alMashy/19817": 1798283730.4615893,
    "Deals3alMashy/19818": 1798283730.4615893,
    "Mego_Reviews/35031": 1798284627.0577366,
-   "EgyDiscounts/14557": 1798284627.0577366
+   "EgyDiscounts/14557": 1798284627.0577366,
+   "Deals3alMashy/19819": 1798285226.7212408
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19024,18 +19026,18 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 3320,
+    "lead_read.Mego_Reviews": 3340,
     "lead_new.Mego_Reviews": 13,
-    "direct_image_source": 26,
+    "direct_image_source": 27,
     "lead_published.Mego_Reviews": 11,
-    "direct_single": 33,
-    "fb_skipped_cap": 34,
-    "lead_read.Deals3alMashy": 3320,
-    "lead_new.Deals3alMashy": 11,
-    "lead_published.Deals3alMashy": 9,
-    "lead_read.EgyDiscounts": 2685,
+    "direct_single": 34,
+    "fb_skipped_cap": 35,
+    "lead_read.Deals3alMashy": 3340,
+    "lead_new.Deals3alMashy": 12,
+    "lead_published.Deals3alMashy": 10,
+    "lead_read.EgyDiscounts": 2702,
     "lead_new.EgyDiscounts": 24,
-    "lead_read.AmazonEgyptOffers": 3320,
+    "lead_read.AmazonEgyptOffers": 3340,
     "lead_new.AmazonEgyptOffers": 20,
     "direct_deferred_run_cap": 6,
     "lead_published.AmazonEgyptOffers": 5,
@@ -19051,12 +19053,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T13:35:38+02:00",
+   "at": "2026-12-26T13:40:42+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -25620,6 +25626,10 @@
    "EgyDiscounts/14557": {
     "h": "1eb5de2a54b1bca8",
     "t": 1798284627.0577366
+   },
+   "Deals3alMashy/19819": {
+    "h": "40a5897f8257fb21",
+    "t": 1798285226.7212408
    }
   },
   "done": {
@@ -33292,6 +33302,15 @@
       "price": null
      }
     }
+   },
+   "Deals3alMashy/19819": {
+    "t": 1798285226.7212408,
+    "deals": {
+     "B0D8LB2W7T": {
+      "seg": "36a6d16a8fb7ab3d",
+      "price": 268.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33319,17 +33338,6 @@
    }
   },
   "published": {
-   "3603": {
-    "fp": "5ك رز من ريحانه|169.00",
-    "hash": "c26ece49d5f971e7",
-    "t": 1798030230.906704,
-    "asin": "B07RRQY8F5",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07RRQY8F5?th=1&tag=offershunte0f-21",
-    "price": 169.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3604": {
     "fp": "مكيف هواء سمارت ايكو انفرتر 1 5 حصان|19190.00",
     "hash": "d91ed4342a495dac",
@@ -38818,6 +38826,17 @@
     "price": null,
     "list_price": null,
     "disc": 0
+   },
+   "4103": {
+    "fp": "شاشه حمايه من الزجاج المقوي من نيو سي،|268.00",
+    "hash": "750a188e7a811de4",
+    "t": 1798285226.7212408,
+    "asin": "B0D8LB2W7T",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D8LB2W7T?th=1&tag=offershunte0f-21",
+    "price": 268.0,
+    "list_price": 950.0,
+    "disc": 71
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -47996,6 +48015,42 @@
    "price": 90.0,
    "t": 1798284627.0577366,
    "asin": "B0GY91NC94"
+  },
+  "B0D8LB2W7T": {
+   "tokens": [
+    "شاشه",
+    "حمايه",
+    "من",
+    "الزجاج",
+    "المقوي",
+    "من",
+    "نيو",
+    "سي",
+    "لجهاز",
+    "اي",
+    "باد",
+    "اير",
+    "11",
+    "بوصه",
+    "m2",
+    "2024",
+    "موديل",
+    "a2902",
+    "a2903",
+    "a2904",
+    "طبقه",
+    "واقيه",
+    "مقاومه",
+    "زجاج",
+    "بدرجه",
+    "صلابه",
+    "عبوه",
+    "من",
+    "قطعتين"
+   ],
+   "price": 268.0,
+   "t": 1798285226.7212408,
+   "asin": "B0D8LB2W7T"
   }
  },
  "price_history": {
