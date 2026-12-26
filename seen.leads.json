@@ -17008,7 +17008,7 @@
    "AmazonEgyptOffers/24515": 1798244443.8718967,
    "AmazonEgyptOffers/24516": 1798244443.8718967,
    "Mego_Reviews/35021": 1798244996.4902492,
-   "EgyDiscounts/14547": 1798244996.4902492,
+   "EgyDiscounts/14547": 1798245040.0457182,
    "AmazonEgyptOffers/24517": 1798244996.4902492
   },
   "asins": {
@@ -19013,18 +19013,18 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 620,
+    "lead_read.Mego_Reviews": 640,
     "lead_new.Mego_Reviews": 2,
     "direct_image_source": 12,
     "lead_published.Mego_Reviews": 1,
     "direct_single": 13,
     "fb_skipped_cap": 15,
-    "lead_read.Deals3alMashy": 620,
+    "lead_read.Deals3alMashy": 640,
     "lead_new.Deals3alMashy": 4,
     "lead_published.Deals3alMashy": 3,
-    "lead_read.EgyDiscounts": 505,
-    "lead_new.EgyDiscounts": 13,
-    "lead_read.AmazonEgyptOffers": 620,
+    "lead_read.EgyDiscounts": 521,
+    "lead_new.EgyDiscounts": 14,
+    "lead_read.AmazonEgyptOffers": 640,
     "lead_new.AmazonEgyptOffers": 14,
     "direct_deferred_run_cap": 4,
     "lead_published.AmazonEgyptOffers": 5,
@@ -19034,22 +19034,23 @@
     "direct_grouped": 2,
     "direct_split": 8,
     "direct_image_source_split": 3,
-    "direct_edited_reprocess": 2,
-    "direct_skip_quiet": 8
+    "direct_edited_reprocess": 3,
+    "direct_skip_quiet": 9
    }
   },
   "last_run": {
-   "at": "2026-12-26T02:29:59+02:00",
+   "at": "2026-12-26T02:30:43+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_skip_quiet": 3,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
+    "direct_edited_reprocess": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 1,
+    "direct_skip_quiet": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -25479,8 +25480,8 @@
     "t": 1798244996.4902492
    },
    "EgyDiscounts/14547": {
-    "h": "0996ab60a143b4eb",
-    "t": 1798244996.4902492
+    "h": "612ec48007d75f5a",
+    "t": 1798245040.0457182
    },
    "AmazonEgyptOffers/24517": {
     "h": "7db2c71706c152fd",
