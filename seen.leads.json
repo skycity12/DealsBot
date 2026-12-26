@@ -13599,6 +13599,10 @@
   "B0922YP24F": {
    "price": 50.0,
    "t": 1798311041.7739005
+  },
+  "B09SFGV51J": {
+   "price": 29.0,
+   "t": 1798313134.3064518
   }
  },
  "fps": {
@@ -16572,7 +16576,8 @@
   "جهاز قياس ضغط الدم من جرانزيا|568.00": 1798309847.175195,
   "لطافه عطر جيف مي جورماند فانيلا فريك او|1367.00": 1798310429.1074505,
   "مجموعه من 10 شموع لهب غير معطره، مقاس|50.00": 1798311030.3535087,
-  "مبرد مياه كولدير كلاسيك|5499.00": 1798312225.109495
+  "مبرد مياه كولدير كلاسيك|5499.00": 1798312225.109495,
+  "كيس مكرونه اسباجيتي من لمتنا، 1 كجم|29.00": 1798313128.3688002
  },
  "leads": {
   "posts": {
@@ -17282,7 +17287,8 @@
    "Mego_Reviews/35052": 1798311030.3535087,
    "AmazonEgyptOffers/24565": 1798311030.3535087,
    "AmazonEgyptOffers/24566": 1798311328.6522362,
-   "Mego_Reviews/35053": 1798312225.109495
+   "Mego_Reviews/35053": 1798312225.109495,
+   "Deals3alMashy/19854": 1798313128.3688002
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19286,18 +19292,18 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 5220,
+    "lead_read.Mego_Reviews": 5240,
     "lead_new.Mego_Reviews": 36,
-    "direct_image_source": 94,
+    "direct_image_source": 95,
     "lead_published.Mego_Reviews": 26,
-    "direct_single": 106,
-    "fb_skipped_cap": 105,
-    "lead_read.Deals3alMashy": 5220,
-    "lead_new.Deals3alMashy": 48,
-    "lead_published.Deals3alMashy": 32,
-    "lead_read.EgyDiscounts": 4363,
+    "direct_single": 107,
+    "fb_skipped_cap": 106,
+    "lead_read.Deals3alMashy": 5240,
+    "lead_new.Deals3alMashy": 49,
+    "lead_published.Deals3alMashy": 33,
+    "lead_read.EgyDiscounts": 4381,
     "lead_new.EgyDiscounts": 40,
-    "lead_read.AmazonEgyptOffers": 5220,
+    "lead_read.AmazonEgyptOffers": 5240,
     "lead_new.AmazonEgyptOffers": 86,
     "direct_deferred_run_cap": 34,
     "lead_published.AmazonEgyptOffers": 33,
@@ -19315,12 +19321,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T21:20:33+02:00",
+   "at": "2026-12-26T21:25:43+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -26328,6 +26338,10 @@
    "Mego_Reviews/35053": {
     "h": "23718021e870c28a",
     "t": 1798312225.109495
+   },
+   "Deals3alMashy/19854": {
+    "h": "a9af4a2b49a3969a",
+    "t": 1798313128.3688002
    }
   },
   "done": {
@@ -35079,6 +35093,15 @@
       "price": 5499.0
      }
     }
+   },
+   "Deals3alMashy/19854": {
+    "t": 1798313128.3688002,
+    "deals": {
+     "B09SFGV51J": {
+      "seg": "aca6cf3d1e79e15b",
+      "price": 29.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35106,17 +35129,6 @@
    }
   },
   "published": {
-   "3678": {
-    "fp": "ديب فريزر فريش 130 لتر 5 ادراج ورفين|18449.00",
-    "hash": "e3fac65b82092def",
-    "t": 1798050928.332805,
-    "asin": "B0DJPNPFWY",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DJPNPFWY?tag=offershunte0f-21",
-    "price": 18449.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3679": {
     "fp": null,
     "hash": "c8c25bde51c361c4",
@@ -40605,6 +40617,17 @@
     "price": 5499.0,
     "list_price": null,
     "disc": 0
+   },
+   "4178": {
+    "fp": "كيس مكرونه اسباجيتي من لمتنا، 1 كجم|29.00",
+    "hash": "f031877d75402c7e",
+    "t": 1798313128.3688002,
+    "asin": "B09SFGV51J",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09SFGV51J?th=1&tag=offershunte0f-21",
+    "price": 29.0,
+    "list_price": 42.0,
+    "disc": 30
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -50905,6 +50928,19 @@
    "price": 50.0,
    "t": 1798311030.3535087,
    "asin": "B0922YP24F"
+  },
+  "B09SFGV51J": {
+   "tokens": [
+    "كيس",
+    "مكرونه",
+    "اسباجيتي",
+    "من",
+    "لمتنا",
+    "كجم"
+   ],
+   "price": 29.0,
+   "t": 1798313128.3688002,
+   "asin": "B09SFGV51J"
   }
  },
  "price_history": {
