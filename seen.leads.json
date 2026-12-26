@@ -13607,6 +13607,14 @@
   "B089GX2J3L": {
    "price": 129.28,
    "t": 1798313438.3028247
+  },
+  "B0DKD3917T": {
+   "price": 71.0,
+   "t": 1798314042.6342723
+  },
+  "B08X5Y3NS7": {
+   "price": 36.0,
+   "t": 1798314054.5286262
   }
  },
  "fps": {
@@ -16583,12 +16591,12 @@
   "مبرد مياه كولدير كلاسيك|5499.00": 1798312225.109495,
   "كيس مكرونه اسباجيتي من لمتنا، 1 كجم|29.00": 1798313128.3688002,
   "سايل تنظيف الاطباق وفير 4 لتر|129.28": 1798313425.7981007,
-  "منظف ارضيات ماجيك من ماكسيل 1 8 وينتر|70.00": 1798313425.7981007
+  "منظف ارضيات ماجيك من ماكسيل 1 8 وينتر|70.00": 1798313425.7981007,
+  "بكرات مطبخ وايت ماجيك 6 لفافات، طبقتان قويه|71.00": 1798314037.8467374,
+  "حلاوه سبريد بالشوكولاته من الرشيدي الميزان 150 جم|36.00": 1798314037.8467374
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34909": 1798054548.382053,
-   "Mego_Reviews/34910": 1798054831.7923367,
    "Deals3alMashy/19599": 1798055141.697786,
    "Deals3alMashy/19600": 1798055141.697786,
    "Deals3alMashy/19601": 1798055430.79437,
@@ -17296,7 +17304,9 @@
    "Deals3alMashy/19854": 1798313128.3688002,
    "AmazonEgyptOffers/24567": 1798313425.7981007,
    "AmazonEgyptOffers/24568": 1798313425.7981007,
-   "AmazonEgyptOffers/24569": 1798313425.7981007
+   "AmazonEgyptOffers/24569": 1798313425.7981007,
+   "Deals3alMashy/19855": 1798314037.8467374,
+   "Deals3alMashy/19856": 1798314037.8467374
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19300,20 +19310,20 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 5280,
+    "lead_read.Mego_Reviews": 5300,
     "lead_new.Mego_Reviews": 36,
-    "direct_image_source": 97,
+    "direct_image_source": 99,
     "lead_published.Mego_Reviews": 26,
-    "direct_single": 109,
-    "fb_skipped_cap": 108,
-    "lead_read.Deals3alMashy": 5280,
-    "lead_new.Deals3alMashy": 49,
-    "lead_published.Deals3alMashy": 33,
-    "lead_read.EgyDiscounts": 4417,
+    "direct_single": 111,
+    "fb_skipped_cap": 110,
+    "lead_read.Deals3alMashy": 5300,
+    "lead_new.Deals3alMashy": 54,
+    "lead_published.Deals3alMashy": 35,
+    "lead_read.EgyDiscounts": 4435,
     "lead_new.EgyDiscounts": 40,
-    "lead_read.AmazonEgyptOffers": 5280,
+    "lead_read.AmazonEgyptOffers": 5300,
     "lead_new.AmazonEgyptOffers": 89,
-    "direct_deferred_run_cap": 34,
+    "direct_deferred_run_cap": 37,
     "lead_published.AmazonEgyptOffers": 35,
     "direct_skip_duplicate_product": 12,
     "skip_on_channel": 58,
@@ -19329,12 +19339,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T21:35:33+02:00",
+   "at": "2026-12-26T21:41:04+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 5,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 3,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -26358,6 +26373,14 @@
    "AmazonEgyptOffers/24569": {
     "h": "078b837dfcf5bb06",
     "t": 1798313425.7981007
+   },
+   "Deals3alMashy/19855": {
+    "h": "f469517c6212fd4b",
+    "t": 1798314037.8467374
+   },
+   "Deals3alMashy/19856": {
+    "h": "9c7e2ccf8de9e35d",
+    "t": 1798314037.8467374
    }
   },
   "done": {
@@ -35145,6 +35168,24 @@
       "price": 70.0
      }
     }
+   },
+   "Deals3alMashy/19855": {
+    "t": 1798314037.8467374,
+    "deals": {
+     "B0DKD3917T": {
+      "seg": "1c9b0dd1b9ba5629",
+      "price": 71.0
+     }
+    }
+   },
+   "Deals3alMashy/19856": {
+    "t": 1798314037.8467374,
+    "deals": {
+     "B08X5Y3NS7": {
+      "seg": "4d6cf4a65a565792",
+      "price": 36.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35172,28 +35213,6 @@
    }
   },
   "published": {
-   "3681": {
-    "fp": "ل subaru impreza subaru forester subaru legacy subaru|853.00",
-    "hash": "1fb4edf804a3741c",
-    "t": 1798051533.2116609,
-    "asin": "B083B5P2X7",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B083B5P2X7?tag=offershunte0f-21",
-    "price": 853.0,
-    "list_price": 1670.0,
-    "disc": 48
-   },
-   "3682": {
-    "fp": "احمد تي شاي ايرل جراي 250جم|161.00",
-    "hash": "898eb26841dca379",
-    "t": 1798052132.124894,
-    "asin": "B01JOBZXIO",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B01JOBZXIO?th=1&tag=offershunte0f-21",
-    "price": 161.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3683": {
     "fp": "حفاضات اطفال من بامبرز، 56 قطعه، مقاس 4|495.00",
     "hash": "56191e5852890a0d",
@@ -40671,6 +40690,28 @@
     "price": 70.0,
     "list_price": null,
     "disc": 0
+   },
+   "4181": {
+    "fp": "بكرات مطبخ وايت ماجيك 6 لفافات، طبقتان قويه|71.00",
+    "hash": "4da313c5e961f9d2",
+    "t": 1798314037.8467374,
+    "asin": "B0DKD3917T",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DKD3917T?psc=1&tag=offershunte0f-21",
+    "price": 71.0,
+    "list_price": 91.0,
+    "disc": 21
+   },
+   "4182": {
+    "fp": "حلاوه سبريد بالشوكولاته من الرشيدي الميزان 150 جم|36.00",
+    "hash": "7d25cb89ffaf344c",
+    "t": 1798314037.8467374,
+    "asin": "B08X5Y3NS7",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08X5Y3NS7?th=1&psc=1&tag=offershunte0f-21",
+    "price": 36.0,
+    "list_price": 46.0,
+    "disc": 21
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -51010,6 +51051,39 @@
    "price": 70.0,
    "t": 1798313425.7981007,
    "asin": "B091NYFVWK"
+  },
+  "B0DKD3917T": {
+   "tokens": [
+    "بكرات",
+    "مطبخ",
+    "وايت",
+    "ماجيك",
+    "لفافات",
+    "طبقتان",
+    "قويه",
+    "وماصه",
+    "وجاهزه",
+    "لاي",
+    "فوضي"
+   ],
+   "price": 71.0,
+   "t": 1798314037.8467374,
+   "asin": "B0DKD3917T"
+  },
+  "B08X5Y3NS7": {
+   "tokens": [
+    "حلاوه",
+    "سبريد",
+    "بالشوكولاته",
+    "من",
+    "الرشيدي",
+    "الميزان",
+    "150",
+    "جم"
+   ],
+   "price": 36.0,
+   "t": 1798314037.8467374,
+   "asin": "B08X5Y3NS7"
   }
  },
  "price_history": {
