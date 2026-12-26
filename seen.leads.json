@@ -13639,6 +13639,14 @@
   "grp:791f93f063ce5e8b": {
    "price": 1.0,
    "t": 1798315858.9035964
+  },
+  "B0GHSMWQ3S": {
+   "price": 21303.0,
+   "t": 1798317362.1488702
+  },
+  "B0FD8V8CM2": {
+   "price": 223.0,
+   "t": 1798317374.7289371
   }
  },
  "fps": {
@@ -16624,12 +16632,12 @@
   "ناجتس دجاج من اطياب، 1 كجم، مصر|226.00": 1798315254.1354167,
   "شهد صينيه دجاج مجمده، 20 قطعه|186.00": 1798315543.7319665,
   "خبز بانيني بالقمح الكامل من ريتش بيك|31.50": 1798315543.7319665,
-  "شهد ناجتس دجاج مجمد 400 جرام|87.00": 1798315826.9598777
+  "شهد ناجتس دجاج مجمد 400 جرام|87.00": 1798315826.9598777,
+  "تكييف فريش سمارت سبليت انفرتر بارد وساخن قوه|21303.00": 1798317355.7572248,
+  "قميص للرجال من astk|223.00": 1798317355.7572248
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14439": 1798058128.7815793,
-   "EgyDiscounts/14440": 1798058128.7815793,
    "EgyDiscounts/14442": 1798058428.3382967,
    "Deals3alMashy/19611": 1798059032.3530076,
    "Mego_Reviews/34912": 1798059346.8081636,
@@ -17334,7 +17342,9 @@
    "AmazonEgyptOffers/24573": 1798315543.7319665,
    "AmazonEgyptOffers/24574": 1798315826.9598777,
    "AmazonEgyptOffers/24575": 1798315826.9598777,
-   "AmazonEgyptOffers/24576": 1798315826.9598777
+   "AmazonEgyptOffers/24576": 1798315826.9598777,
+   "Mego_Reviews/35055": 1798317355.7572248,
+   "Mego_Reviews/35056": 1798317355.7572248
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19338,18 +19348,18 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 5500,
-    "lead_new.Mego_Reviews": 37,
-    "direct_image_source": 103,
-    "lead_published.Mego_Reviews": 26,
-    "direct_single": 118,
-    "fb_skipped_cap": 118,
-    "lead_read.Deals3alMashy": 5500,
+    "lead_read.Mego_Reviews": 5520,
+    "lead_new.Mego_Reviews": 39,
+    "direct_image_source": 105,
+    "lead_published.Mego_Reviews": 28,
+    "direct_single": 120,
+    "fb_skipped_cap": 120,
+    "lead_read.Deals3alMashy": 5520,
     "lead_new.Deals3alMashy": 57,
     "lead_published.Deals3alMashy": 37,
-    "lead_read.EgyDiscounts": 4615,
+    "lead_read.EgyDiscounts": 4633,
     "lead_new.EgyDiscounts": 40,
-    "lead_read.AmazonEgyptOffers": 5500,
+    "lead_read.AmazonEgyptOffers": 5520,
     "lead_new.AmazonEgyptOffers": 101,
     "direct_deferred_run_cap": 42,
     "lead_published.AmazonEgyptOffers": 41,
@@ -19367,10 +19377,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T22:30:28+02:00",
+   "at": "2026-12-26T22:36:23+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
@@ -26448,6 +26462,14 @@
    "AmazonEgyptOffers/24576": {
     "h": "3c5afda714bb73a1",
     "t": 1798315826.9598777
+   },
+   "Mego_Reviews/35055": {
+    "h": "f1fad0484323213c",
+    "t": 1798317355.7572248
+   },
+   "Mego_Reviews/35056": {
+    "h": "c33dceb2deab137a",
+    "t": 1798317355.7572248
    }
   },
   "done": {
@@ -35364,6 +35386,24 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35055": {
+    "t": 1798317355.7572248,
+    "deals": {
+     "B0GHSMWQ3S": {
+      "seg": "c7d4bcbf4896a71c",
+      "price": 21303.0
+     }
+    }
+   },
+   "Mego_Reviews/35056": {
+    "t": 1798317355.7572248,
+    "deals": {
+     "B0FD8V8CM2": {
+      "seg": "8e89f8a9d5b6740e",
+      "price": 223.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35391,28 +35431,6 @@
    }
   },
   "published": {
-   "3691": {
-    "fp": "ساندويتش بسكويت كاكاو بكريمه الكاكاو من كوكو لافرز،|74.00",
-    "hash": "9a481a2ba96c2f7e",
-    "t": 1798054831.7923367,
-    "asin": "B08WJMPFLR",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B08WJMPFLR?tag=offershunte0f-21",
-    "price": 74.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3692": {
-    "fp": "ام اند امز شوكولاته بالحليب مع قشره ملونه،|96.00",
-    "hash": "b3518701b654d3ef",
-    "t": 1798054831.7923367,
-    "asin": "B0BWC4MV6V",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0BWC4MV6V?tag=offershunte0f-21",
-    "price": 96.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3693": {
     "fp": "ايكيا اطباق اوفتاست باللون الابيض، 25 سم ،|480.00",
     "hash": "fc23000d7e15e058",
@@ -40888,6 +40906,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/s?k=B0BZRXKDPC%7CB087TTC9SN%7CB08MVQBRYK%7CB0B9LRN5Z6%7CB0F3XMB9XF%7CB08WJMRLWL%7CB0D914LQBH%7CB08WJKRXCM%7CB0CKXX66CF%7CB08MVSFDMY%7CB0DMPB4QJJ%7CB0B49Y92DB%7CB0CL4Q9GMY%7CB08WJMBH3C%7CB09R4V4LQT%7CB097DYY5T2%7CB09KM6ZL3W%7CB0DKFPJF5N%7CB07G85HNQT%7CB0FHQH4PLD%7CB01N7HPTHR%7CB0D6TDNZMT%7CB0D967CXLX%7CB0GL9CLHRL%7CB08WJNCX3Y%7CB0C11491W6%7CB0CGFC1JNF%7CB08WJNMWX5%7CB0BQHD1CYG%7CB0HM75FNV3%7CB07G88G1WW%7CB0BHZND6JK%7CB08WJS8BD1%7CB0H71LRVPR%7CB0CD61BQ8M%7CB08ZNTDX38%7CB07G8KWL8G%7CB0D1M1Y67T%7CB08WJKLS2D%7CB08WJJK68J%7CB0GTQP2MML%7CB0BH4QCVGP%7CB07CF4MH9V%7CB07BZ265BB%7CB07CBHXPJY%7CB07BYTSCY8%7CB07FZMDL1X%7CB07BZ448QJ%7CB07NF59M2J%7CB07G8946S4%7CB0GNZJ7B38%7CB09R4SWV5F%7CB0GH2GN43N%7CB0CF1Z9JLM%7CB0FM8FZ3LD%7CB08YY124PT%7CB0B9LQ6Z3K%7CB0B9LRCM74%7CB0B9LQ344D%7CB0B9LRN5Z6%7CB08WJL8QKW%7CB08WJL9CPW%7CB0DZVWN6Z1%7CB0DZXNH71G%7CB0DZVWTN7N%7CB0DKFPJF5N&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&hidden-keywords=B0BZRXKDPC%7CB087TTC9SN%7CB08MVQBRYK%7CB0B9LRN5Z6%7CB0F3XMB9XF%7CB08WJMRLWL%7CB0D914LQBH%7CB08WJKRXCM%7CB0CKXX66CF%7CB08MVSFDMY%7CB0DMPB4QJJ%7CB0B49Y92DB%7CB0CL4Q9GMY%7CB08WJMBH3C%7CB09R4V4LQT%7CB097DYY5T2%7CB09KM6ZL3W%7CB0DKFPJF5N%7CB07G85HNQT%7CB0FHQH4PLD%7CB01N7HPTHR%7CB0D6TDNZMT%7CB0D967CXLX%7CB0GL9CLHRL%7CB08WJNCX3Y%7CB0C11491W6%7CB0CGFC1JNF%7CB08WJNMWX5%7CB0BQHD1CYG%7CB0HM75FNV3%7CB07G88G1WW%7CB0BHZND6JK%7CB08WJS8BD1%7CB0H71LRVPR%7CB0CD61BQ8M%7CB08ZNTDX38%7CB07G8KWL8G%7CB0D1M1Y67T%7CB08WJKLS2D%7CB08WJJK68J%7CB0GTQP2MML%7CB0BH4QCVGP%7CB07CF4MH9V%7CB07BZ265BB%7CB07CBHXPJY%7CB07BYTSCY8%7CB07FZMDL1X%7CB07BZ448QJ%7CB07NF59M2J%7CB07G8946S4%7CB0GNZJ7B38%7CB09R4SWV5F%7CB0GH2GN43N%7CB0CF1Z9JLM%7CB0FM8FZ3LD%7CB08YY124PT%7CB0B9LQ6Z3K%7CB0B9LRCM74%7CB0B9LQ344D%7CB0B9LRN5Z6%7CB08WJL8QKW%7CB08WJL9CPW%7CB0DZVWN6Z1%7CB0DZXNH71G%7CB0DZVWTN7N%7CB0DKFPJF5N&tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4191": {
+    "fp": "تكييف فريش سمارت سبليت انفرتر بارد وساخن قوه|21303.00",
+    "hash": "3e5fc7b898c94e3d",
+    "t": 1798317355.7572248,
+    "asin": "B0GHSMWQ3S",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GHSMWQ3S?tag=offershunte0f-21",
+    "price": 21303.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4192": {
+    "fp": "قميص للرجال من astk|223.00",
+    "hash": "88bd5fff0000af5e",
+    "t": 1798317355.7572248,
+    "asin": "B0FD8V8CM2",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FD8V8CM2?th=1&psc=1&tag=offershunte0f-21",
+    "price": 223.0,
     "list_price": null,
     "disc": 0
    }
@@ -51338,6 +51378,36 @@
    "price": 87.0,
    "t": 1798315826.9598777,
    "asin": "B0FWK5Y284"
+  },
+  "B0GHSMWQ3S": {
+   "tokens": [
+    "تكييف",
+    "فريش",
+    "سمارت",
+    "سبليت",
+    "انفرتر",
+    "بارد",
+    "وساخن",
+    "قوه",
+    "حصان",
+    "sifw13hip",
+    "ag",
+    "r32"
+   ],
+   "price": 21303.0,
+   "t": 1798317355.7572248,
+   "asin": "B0GHSMWQ3S"
+  },
+  "B0FD8V8CM2": {
+   "tokens": [
+    "قميص",
+    "للرجال",
+    "من",
+    "astk"
+   ],
+   "price": 223.0,
+   "t": 1798317355.7572248,
+   "asin": "B0FD8V8CM2"
   }
  },
  "price_history": {
