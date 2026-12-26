@@ -13403,6 +13403,10 @@
   "B0DD3DZ5MB": {
    "price": 73.0,
    "t": 1798290666.9083295
+  },
+  "B0FV33G4BX": {
+   "price": 225.0,
+   "t": 1798291838.073092
   }
  },
  "fps": {
@@ -16315,7 +16319,8 @@
   "مقلاه هواييه رويال اسينشال من سيلفر كريست، af|2753.00": 1798290043.1564612,
   "محدد عيون جل طراز rb 0922، مقاوم للماء|99.00": 1798290043.1564612,
   "الوطنيه برايم دولاب ميني ايليت 5 دور ابيض|1969.00": 1798290646.128235,
-  "ب اقل من ثلث|73.00": 1798290646.128235
+  "ب اقل من ثلث|73.00": 1798290646.128235,
+  "bobs bake سكيني بار بروتين شوكولاته بالحليب 6|225.00": 1798291833.5459604
  },
  "leads": {
   "posts": {
@@ -17046,7 +17051,8 @@
    "Deals3alMashy/19830": 1798290932.0355973,
    "Mego_Reviews/35036": 1798291229.3310483,
    "Deals3alMashy/19831": 1798291229.3310483,
-   "EgyDiscounts/14562": 1798291229.3310483
+   "EgyDiscounts/14562": 1798291229.3310483,
+   "Deals3alMashy/19832": 1798291833.5459604
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19050,18 +19056,18 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 3760,
+    "lead_read.Mego_Reviews": 3780,
     "lead_new.Mego_Reviews": 18,
-    "direct_image_source": 36,
+    "direct_image_source": 37,
     "lead_published.Mego_Reviews": 14,
-    "direct_single": 45,
-    "fb_skipped_cap": 45,
-    "lead_read.Deals3alMashy": 3760,
-    "lead_new.Deals3alMashy": 25,
-    "lead_published.Deals3alMashy": 16,
-    "lead_read.EgyDiscounts": 3049,
+    "direct_single": 46,
+    "fb_skipped_cap": 46,
+    "lead_read.Deals3alMashy": 3780,
+    "lead_new.Deals3alMashy": 26,
+    "lead_published.Deals3alMashy": 17,
+    "lead_read.EgyDiscounts": 3067,
     "lead_new.EgyDiscounts": 28,
-    "lead_read.AmazonEgyptOffers": 3760,
+    "lead_read.AmazonEgyptOffers": 3780,
     "lead_new.AmazonEgyptOffers": 20,
     "direct_deferred_run_cap": 7,
     "lead_published.AmazonEgyptOffers": 5,
@@ -19078,12 +19084,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T15:25:34+02:00",
+   "at": "2026-12-26T15:30:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -25735,6 +25745,10 @@
    "EgyDiscounts/14562": {
     "h": "437d2d43f21db846",
     "t": 1798291229.3310483
+   },
+   "Deals3alMashy/19832": {
+    "h": "c2f7ea093c7c8ade",
+    "t": 1798291833.5459604
    }
   },
   "done": {
@@ -33629,6 +33643,15 @@
       "price": 65.0
      }
     }
+   },
+   "Deals3alMashy/19832": {
+    "t": 1798291833.5459604,
+    "deals": {
+     "B0FV33G4BX": {
+      "seg": "53e7e9546a8adbbc",
+      "price": 225.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33656,17 +33679,6 @@
    }
   },
   "published": {
-   "3615": {
-    "fp": "بلسم لوريال باريس الفيف كولاجن ليفتر 360 مل|144.00",
-    "hash": "355fb9bca9cb12d7",
-    "t": 1798033829.8230407,
-    "asin": "B0H9Z27N7R",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H9Z27N7R?tag=offershunte0f-21",
-    "price": 144.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3616": {
     "fp": "حلاوه طحينيه من الميزان، 900 جرام|129.00",
     "hash": "236adb9d05f8a0f6",
@@ -39155,6 +39167,17 @@
     "price": 73.0,
     "list_price": 225.0,
     "disc": 67
+   },
+   "4115": {
+    "fp": "bobs bake سكيني بار بروتين شوكولاته بالحليب 6|225.00",
+    "hash": "5a95d9902a32872a",
+    "t": 1798291833.5459604,
+    "asin": "B0FV33G4BX",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FV33G4BX?psc=1&tag=offershunte0f-21",
+    "price": 225.0,
+    "list_price": 336.0,
+    "disc": 33
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -48546,6 +48569,24 @@
    "price": 73.0,
    "t": 1798290646.128235,
    "asin": "B0DD3DZ5MB"
+  },
+  "B0FV33G4BX": {
+   "tokens": [
+    "bobs",
+    "bake",
+    "سكيني",
+    "بار",
+    "بروتين",
+    "شوكولاته",
+    "بالحليب",
+    "42",
+    "جم",
+    "محلي",
+    "بالاريثريتول"
+   ],
+   "price": 225.0,
+   "t": 1798291833.5459604,
+   "asin": "B0FV33G4BX"
   }
  },
  "price_history": {
