@@ -10021,8 +10021,8 @@
    "t": 1797536729.7265155
   },
   "B0DZCNB596": {
-   "price": 32433.0,
-   "t": 1797537034.021278
+   "price": 31935.0,
+   "t": 1798275939.4055834
   },
   "B0FBKDQT1C": {
    "price": 240.0,
@@ -16208,7 +16208,8 @@
   "صابون تنظيف فيبا 3 كجم برايحه الليمون|116.00": 1798241128.290153,
   "شاحن ugreen nexode pro 100w gan|1799.00": 1798241437.307659,
   "ارز مصري من الضحي، 5 كجم عبوه من|179.95": 1798242629.4130616,
-  "اوكسي جل 2 5 لتر|174.00": 1798272329.1040857
+  "اوكسي جل 2 5 لتر|174.00": 1798272329.1040857,
+  "موبايل nothing phone 3a pro 256 12gb|31935.00": 1798275934.8851786
  },
  "leads": {
   "posts": {
@@ -16983,7 +16984,8 @@
    "AmazonEgyptOffers/24522": 1798255829.177242,
    "AmazonEgyptOffers/24523": 1798256443.776673,
    "Mego_Reviews/35022": 1798269027.7039819,
-   "Mego_Reviews/35023": 1798272329.1040857
+   "Mego_Reviews/35023": 1798272329.1040857,
+   "Mego_Reviews/35024": 1798275934.8851786
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18987,18 +18989,18 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 2700,
-    "lead_new.Mego_Reviews": 4,
-    "direct_image_source": 13,
-    "lead_published.Mego_Reviews": 2,
-    "direct_single": 14,
-    "fb_skipped_cap": 15,
-    "lead_read.Deals3alMashy": 2700,
+    "lead_read.Mego_Reviews": 2720,
+    "lead_new.Mego_Reviews": 5,
+    "direct_image_source": 14,
+    "lead_published.Mego_Reviews": 3,
+    "direct_single": 15,
+    "fb_skipped_cap": 16,
+    "lead_read.Deals3alMashy": 2720,
     "lead_new.Deals3alMashy": 4,
     "lead_published.Deals3alMashy": 3,
-    "lead_read.EgyDiscounts": 2169,
+    "lead_read.EgyDiscounts": 2185,
     "lead_new.EgyDiscounts": 16,
-    "lead_read.AmazonEgyptOffers": 2700,
+    "lead_read.AmazonEgyptOffers": 2720,
     "lead_new.AmazonEgyptOffers": 20,
     "direct_deferred_run_cap": 4,
     "lead_published.AmazonEgyptOffers": 5,
@@ -19014,10 +19016,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T11:00:37+02:00",
+   "at": "2026-12-26T11:05:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
@@ -25499,6 +25505,10 @@
    "Mego_Reviews/35023": {
     "h": "29354a29bb0e5f48",
     "t": 1798272329.1040857
+   },
+   "Mego_Reviews/35024": {
+    "h": "a721bae3006d5dd1",
+    "t": 1798275934.8851786
    }
   },
   "done": {
@@ -32942,6 +32952,15 @@
       "price": 174.0
      }
     }
+   },
+   "Mego_Reviews/35024": {
+    "t": 1798275934.8851786,
+    "deals": {
+     "B0DZCNB596": {
+      "seg": "f5abd6f5b270f2d0",
+      "price": 31935.0
+     }
+    }
    }
   },
   "repairs": {
@@ -32969,17 +32988,6 @@
    }
   },
   "published": {
-   "3583": {
-    "fp": null,
-    "hash": "45da23628b425b1e",
-    "t": 1798026030.9778233,
-    "asin": "grp:590787d62df3fc94",
-    "img": "source",
-    "link": "https://www.amazon.eg/-/ar/promotion/psp/A2EMES7OKKPI28?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3584": {
     "fp": "تيشرت من فايروود|137.00",
     "hash": "d6696883ec5cdf24",
@@ -38466,6 +38474,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B07F5VJQJ4?tag=offershunte0f-21",
     "price": 174.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4083": {
+    "fp": "موبايل nothing phone 3a pro 256 12gb|31935.00",
+    "hash": "d0170b83bf889646",
+    "t": 1798275934.8851786,
+    "asin": "B0DZCNB596",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DZCNB596?th=1&psc=1&tag=offershunte0f-21",
+    "price": 31935.0,
     "list_price": null,
     "disc": 0
    }
@@ -47374,6 +47393,20 @@
    "price": 174.0,
    "t": 1798272329.1040857,
    "asin": "B07F5VJQJ4"
+  },
+  "B0DZCNB596": {
+   "tokens": [
+    "موبايل",
+    "nothing",
+    "phone",
+    "3a",
+    "pro",
+    "256",
+    "12gb"
+   ],
+   "price": 31935.0,
+   "t": 1798275934.8851786,
+   "asin": "B0DZCNB596"
   }
  },
  "price_history": {
