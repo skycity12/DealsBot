@@ -13667,6 +13667,10 @@
   "B0CJ29Y5YM": {
    "price": 2947.0,
    "t": 1798321851.5044734
+  },
+  "B0H5DRB4XN": {
+   "price": 290.0,
+   "t": 1798322739.3206496
   }
  },
  "fps": {
@@ -16661,11 +16665,11 @@
   "مجموعه العنايه بالطفل من 13 قطعه ملحقات الرعايه|239.00": 1798319129.0613694,
   "شمع تصفيف الشعر فاتيكا ناتشورالز 140 جم ملمع|68.50": 1798320331.439608,
   "زيت زيتون من شانا 250 مليلتر|134.00": 1798321833.7446084,
-  "مبرد مايي redragon ccw 3014 360mm|2947.00": 1798321833.7446084
+  "مبرد مايي redragon ccw 3014 360mm|2947.00": 1798321833.7446084,
+  "شامبو جراند كلير المضاد للقشره|290.00": 1798322729.8597856
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14444": 1798063531.6580281,
    "Deals3alMashy/19613": 1798063829.3516097,
    "Deals3alMashy/19614": 1798064131.9603825,
    "Deals3alMashy/19615": 1798064430.4129982,
@@ -17372,7 +17376,8 @@
    "Deals3alMashy/19867": 1798320929.114036,
    "Deals3alMashy/19868": 1798320929.114036,
    "Mego_Reviews/35057": 1798321833.7446084,
-   "EgyDiscounts/14572": 1798321833.7446084
+   "EgyDiscounts/14572": 1798321833.7446084,
+   "AmazonEgyptOffers/24580": 1798322729.8597856
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19382,27 +19387,35 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 20,
+    "lead_read.Mego_Reviews": 40,
     "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
+    "lead_read.Deals3alMashy": 40,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 17,
+    "lead_read.EgyDiscounts": 31,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_read.AmazonEgyptOffers": 40,
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "last_run": {
-   "at": "2026-12-27T00:00:31+02:00",
+   "at": "2026-12-27T00:05:48+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 17,
+    "lead_read.EgyDiscounts": 14,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -26542,6 +26555,10 @@
    "EgyDiscounts/14572": {
     "h": "e586d03f6743e9e3",
     "t": 1798321833.7446084
+   },
+   "AmazonEgyptOffers/24580": {
+    "h": "2c6a47a35eacd850",
+    "t": 1798322729.8597856
    }
   },
   "done": {
@@ -35606,6 +35623,15 @@
       "price": 2947.0
      }
     }
+   },
+   "AmazonEgyptOffers/24580": {
+    "t": 1798322729.8597856,
+    "deals": {
+     "B0H5DRB4XN": {
+      "seg": "3985ef9fc5ff1f1e",
+      "price": 290.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35633,17 +35659,6 @@
    }
   },
   "published": {
-   "3705": {
-    "fp": "2 انتيكس لعبه كره السله ميجا العايمه القابله|507.00",
-    "hash": "47ae6dce37d32cc4",
-    "t": 1798058128.7815793,
-    "asin": "B0FPBHXJCS",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0FPBHXJCS?tag=offershunte0f-21",
-    "price": 507.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3706": {
     "fp": "اداه لخفق اللبن والبيض كهرباييه محموله قابله لاعاده|118.00",
     "hash": "54a97b56be82dea1",
@@ -41132,6 +41147,17 @@
     "price": 2947.0,
     "list_price": 3810.0,
     "disc": 22
+   },
+   "4205": {
+    "fp": "شامبو جراند كلير المضاد للقشره|290.00",
+    "hash": "fa8a630a7d0c72f1",
+    "t": 1798322729.8597856,
+    "asin": "B0H5DRB4XN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H5DRB4XN?tag=offershunte0f-21",
+    "price": 290.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -51741,6 +51767,18 @@
    "price": 2947.0,
    "t": 1798321833.7446084,
    "asin": "B0CJ29Y5YM"
+  },
+  "B0H5DRB4XN": {
+   "tokens": [
+    "شامبو",
+    "جراند",
+    "كلير",
+    "المضاد",
+    "للقشره"
+   ],
+   "price": 290.0,
+   "t": 1798322729.8597856,
+   "asin": "B0H5DRB4XN"
   }
  },
  "price_history": {
