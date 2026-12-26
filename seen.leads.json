@@ -11197,8 +11197,8 @@
    "t": 1797936276.5787814
   },
   "B08WJMZB2C": {
-   "price": 54.0,
-   "t": 1797936289.2107012
+   "price": 60.0,
+   "t": 1798308043.2122803
   },
   "B0F8JGNHST": {
    "price": 135.0,
@@ -16538,7 +16538,8 @@
   "البايع امازون|942.00": 1798306527.4285548,
   "صينيه فرن من مارينكس بسعه 5 لتر مصنوعه|399.00": 1798307443.442637,
   "مكرونه سباجيتي من الضحي 400 جرام|21.00": 1798307728.336092,
-  "حذاء جري علي الطرق للجنسين نايت رانر v3|1807.00": 1798307728.336092
+  "حذاء جري علي الطرق للجنسين نايت رانر v3|1807.00": 1798307728.336092,
+  "مبيض اصلي من كلوريل، 1 كجم مع غسول|60.00": 1798308034.3927548
  },
  "leads": {
   "posts": {
@@ -17263,7 +17264,8 @@
    "EgyDiscounts/14569": 1798306527.4285548,
    "AmazonEgyptOffers/24556": 1798307443.442637,
    "AmazonEgyptOffers/24557": 1798307728.336092,
-   "AmazonEgyptOffers/24558": 1798307728.336092
+   "AmazonEgyptOffers/24558": 1798307728.336092,
+   "AmazonEgyptOffers/24559": 1798308034.3927548
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19267,21 +19269,21 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 4860,
+    "lead_read.Mego_Reviews": 4880,
     "lead_new.Mego_Reviews": 29,
-    "direct_image_source": 84,
+    "direct_image_source": 85,
     "lead_published.Mego_Reviews": 22,
-    "direct_single": 96,
-    "fb_skipped_cap": 95,
-    "lead_read.Deals3alMashy": 4860,
+    "direct_single": 97,
+    "fb_skipped_cap": 96,
+    "lead_read.Deals3alMashy": 4880,
     "lead_new.Deals3alMashy": 47,
     "lead_published.Deals3alMashy": 31,
-    "lead_read.EgyDiscounts": 4039,
+    "lead_read.EgyDiscounts": 4057,
     "lead_new.EgyDiscounts": 38,
-    "lead_read.AmazonEgyptOffers": 4860,
-    "lead_new.AmazonEgyptOffers": 75,
+    "lead_read.AmazonEgyptOffers": 4880,
+    "lead_new.AmazonEgyptOffers": 76,
     "direct_deferred_run_cap": 31,
-    "lead_published.AmazonEgyptOffers": 28,
+    "lead_published.AmazonEgyptOffers": 29,
     "direct_skip_duplicate_product": 12,
     "skip_on_channel": 49,
     "lead_published.EgyDiscounts": 20,
@@ -19296,7 +19298,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T19:55:56+02:00",
+   "at": "2026-12-26T20:00:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19305,11 +19307,11 @@
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -26249,6 +26251,10 @@
    "AmazonEgyptOffers/24558": {
     "h": "0654d511e5280fde",
     "t": 1798307728.336092
+   },
+   "AmazonEgyptOffers/24559": {
+    "h": "0663309b0e5afea8",
+    "t": 1798308034.3927548
    }
   },
   "done": {
@@ -34848,6 +34854,15 @@
       "price": 1807.0
      }
     }
+   },
+   "AmazonEgyptOffers/24559": {
+    "t": 1798308034.3927548,
+    "deals": {
+     "B08WJMZB2C": {
+      "seg": "c946dc8d1d6a4192",
+      "price": 60.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34875,17 +34890,6 @@
    }
   },
   "published": {
-   "3668": {
-    "fp": "جوارب كاحل كاجوال للنساء، مريحه للارتداء اليومي، عبوه|87.00",
-    "hash": "1c672b54dc32bcad",
-    "t": 1798048248.8992581,
-    "asin": "B0F6CYBZ9W",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0F6CYBZ9W?tag=offershunte0f-21",
-    "price": 87.0,
-    "list_price": 115.0,
-    "disc": 24
-   },
    "3669": {
     "fp": null,
     "hash": "45da23628b425b1e",
@@ -40372,6 +40376,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CKJB7RX1?th=1&psc=1&tag=offershunte0f-21",
     "price": 1807.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4168": {
+    "fp": "مبيض اصلي من كلوريل، 1 كجم مع غسول|60.00",
+    "hash": "56129825e4b1a5ee",
+    "t": 1798308034.3927548,
+    "asin": "B08WJMZB2C",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJMZB2C?tag=offershunte0f-21",
+    "price": 60.0,
     "list_price": null,
     "disc": 0
    }
@@ -50546,6 +50561,21 @@
    "price": 1807.0,
    "t": 1798307728.336092,
    "asin": "B0CKJB7RX1"
+  },
+  "B08WJMZB2C": {
+   "tokens": [
+    "مبيض",
+    "من",
+    "كلوريل",
+    "كجم",
+    "مع",
+    "غسول",
+    "كلوريل",
+    "كجم"
+   ],
+   "price": 60.0,
+   "t": 1798308034.3927548,
+   "asin": "B08WJMZB2C"
   }
  },
  "price_history": {
