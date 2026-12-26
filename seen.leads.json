@@ -9430,7 +9430,7 @@
   },
   "B0CBS97398": {
    "price": 5499.0,
-   "t": 1798040736.8773763
+   "t": 1798312231.3920555
   },
   "B0FN4BTTP8": {
    "price": 1115.0,
@@ -16571,12 +16571,11 @@
   "مسحوق غسيل غساله الاطباق برايحه الليمون من فينيش،|388.00": 1798309227.3160584,
   "جهاز قياس ضغط الدم من جرانزيا|568.00": 1798309847.175195,
   "لطافه عطر جيف مي جورماند فانيلا فريك او|1367.00": 1798310429.1074505,
-  "مجموعه من 10 شموع لهب غير معطره، مقاس|50.00": 1798311030.3535087
+  "مجموعه من 10 شموع لهب غير معطره، مقاس|50.00": 1798311030.3535087,
+  "مبرد مياه كولدير كلاسيك|5499.00": 1798312225.109495
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34908": 1798052746.7248642,
-   "Deals3alMashy/19594": 1798052746.7248642,
    "Deals3alMashy/19595": 1798053344.9705198,
    "Deals3alMashy/19596": 1798053344.9705198,
    "Deals3alMashy/19597": 1798053344.9705198,
@@ -17286,7 +17285,8 @@
    "AmazonEgyptOffers/24564": 1798310429.1074505,
    "Mego_Reviews/35052": 1798311030.3535087,
    "AmazonEgyptOffers/24565": 1798311030.3535087,
-   "AmazonEgyptOffers/24566": 1798311328.6522362
+   "AmazonEgyptOffers/24566": 1798311328.6522362,
+   "Mego_Reviews/35053": 1798312225.109495
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19290,18 +19290,18 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 5160,
-    "lead_new.Mego_Reviews": 35,
-    "direct_image_source": 93,
-    "lead_published.Mego_Reviews": 25,
-    "direct_single": 105,
-    "fb_skipped_cap": 104,
-    "lead_read.Deals3alMashy": 5160,
+    "lead_read.Mego_Reviews": 5180,
+    "lead_new.Mego_Reviews": 36,
+    "direct_image_source": 94,
+    "lead_published.Mego_Reviews": 26,
+    "direct_single": 106,
+    "fb_skipped_cap": 105,
+    "lead_read.Deals3alMashy": 5180,
     "lead_new.Deals3alMashy": 48,
     "lead_published.Deals3alMashy": 32,
-    "lead_read.EgyDiscounts": 4309,
+    "lead_read.EgyDiscounts": 4327,
     "lead_new.EgyDiscounts": 40,
-    "lead_read.AmazonEgyptOffers": 5160,
+    "lead_read.AmazonEgyptOffers": 5180,
     "lead_new.AmazonEgyptOffers": 86,
     "direct_deferred_run_cap": 34,
     "lead_published.AmazonEgyptOffers": 33,
@@ -19319,10 +19319,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T21:05:45+02:00",
+   "at": "2026-12-26T21:10:40+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
@@ -26328,6 +26332,10 @@
    "AmazonEgyptOffers/24566": {
     "h": "7a77769948404ff9",
     "t": 1798311328.6522362
+   },
+   "Mego_Reviews/35053": {
+    "h": "23718021e870c28a",
+    "t": 1798312225.109495
    }
   },
   "done": {
@@ -35070,6 +35078,15 @@
       "price": 64.99
      }
     }
+   },
+   "Mego_Reviews/35053": {
+    "t": 1798312225.109495,
+    "deals": {
+     "B0CBS97398": {
+      "seg": "ef3ee39fe5f8eb65",
+      "price": 5499.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35097,17 +35114,6 @@
    }
   },
   "published": {
-   "3677": {
-    "fp": "فرن بلت ان فريش استانلس ستيل 90 سم|19171.00",
-    "hash": "faafafe47142d470",
-    "t": 1798050330.8657024,
-    "asin": "B0D9WB2JHB",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D9WB2JHB?tag=offershunte0f-21",
-    "price": 19171.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3678": {
     "fp": "ديب فريزر فريش 130 لتر 5 ادراج ورفين|18449.00",
     "hash": "e3fac65b82092def",
@@ -40596,6 +40602,17 @@
     "price": 50.0,
     "list_price": null,
     "disc": 0
+   },
+   "4177": {
+    "fp": "مبرد مياه كولدير كلاسيك|5499.00",
+    "hash": "74a7bfcf5fb8d933",
+    "t": 1798312225.109495,
+    "asin": "B0CBS97398",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CBS97398?th=1&tag=offershunte0f-21",
+    "price": 5499.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -42479,15 +42496,10 @@
     "مبرد",
     "مياه",
     "كولدير",
-    "كلاسيك",
-    "تحميل",
-    "علوي",
-    "بارد",
-    "فاتر",
-    "اسود"
+    "كلاسيك"
    ],
    "price": 5499.0,
-   "t": 1798040728.4719975,
+   "t": 1798312225.109495,
    "asin": "B0CBS97398"
   },
   "B0BV39X1CD": {
