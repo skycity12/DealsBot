@@ -13595,6 +13595,10 @@
   "B0FPZTT6JL": {
    "price": 1367.0,
    "t": 1798310439.7614799
+  },
+  "B0922YP24F": {
+   "price": 50.0,
+   "t": 1798311041.7739005
   }
  },
  "fps": {
@@ -16566,11 +16570,11 @@
   "سنتروم سيلفر، 30 قرص|272.00": 1798308625.9889235,
   "مسحوق غسيل غساله الاطباق برايحه الليمون من فينيش،|388.00": 1798309227.3160584,
   "جهاز قياس ضغط الدم من جرانزيا|568.00": 1798309847.175195,
-  "لطافه عطر جيف مي جورماند فانيلا فريك او|1367.00": 1798310429.1074505
+  "لطافه عطر جيف مي جورماند فانيلا فريك او|1367.00": 1798310429.1074505,
+  "مجموعه من 10 شموع لهب غير معطره، مقاس|50.00": 1798311030.3535087
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14435": 1798051533.2116609,
    "Mego_Reviews/34906": 1798052132.124894,
    "Mego_Reviews/34907": 1798052132.124894,
    "Deals3alMashy/19591": 1798052132.124894,
@@ -17285,7 +17289,9 @@
    "AmazonEgyptOffers/24563": 1798308926.1194544,
    "Deals3alMashy/19853": 1798309227.3160584,
    "Mego_Reviews/35051": 1798309847.175195,
-   "AmazonEgyptOffers/24564": 1798310429.1074505
+   "AmazonEgyptOffers/24564": 1798310429.1074505,
+   "Mego_Reviews/35052": 1798311030.3535087,
+   "AmazonEgyptOffers/24565": 1798311030.3535087
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19289,23 +19295,23 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 5080,
-    "lead_new.Mego_Reviews": 34,
-    "direct_image_source": 92,
+    "lead_read.Mego_Reviews": 5100,
+    "lead_new.Mego_Reviews": 35,
+    "direct_image_source": 93,
     "lead_published.Mego_Reviews": 25,
-    "direct_single": 104,
-    "fb_skipped_cap": 103,
-    "lead_read.Deals3alMashy": 5080,
+    "direct_single": 105,
+    "fb_skipped_cap": 104,
+    "lead_read.Deals3alMashy": 5100,
     "lead_new.Deals3alMashy": 48,
     "lead_published.Deals3alMashy": 32,
-    "lead_read.EgyDiscounts": 4237,
+    "lead_read.EgyDiscounts": 4255,
     "lead_new.EgyDiscounts": 40,
-    "lead_read.AmazonEgyptOffers": 5080,
-    "lead_new.AmazonEgyptOffers": 84,
+    "lead_read.AmazonEgyptOffers": 5100,
+    "lead_new.AmazonEgyptOffers": 85,
     "direct_deferred_run_cap": 34,
-    "lead_published.AmazonEgyptOffers": 32,
+    "lead_published.AmazonEgyptOffers": 33,
     "direct_skip_duplicate_product": 12,
-    "skip_on_channel": 55,
+    "skip_on_channel": 56,
     "lead_published.EgyDiscounts": 20,
     "direct_grouped": 5,
     "direct_split": 68,
@@ -19318,16 +19324,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T20:45:33+02:00",
+   "at": "2026-12-26T20:50:50+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "skip_on_channel": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -26315,6 +26326,14 @@
    "AmazonEgyptOffers/24564": {
     "h": "c3e0994a92f5767e",
     "t": 1798310429.1074505
+   },
+   "Mego_Reviews/35052": {
+    "h": "e99658e4c045a88d",
+    "t": 1798311030.3535087
+   },
+   "AmazonEgyptOffers/24565": {
+    "h": "004fa3400eac395c",
+    "t": 1798311030.3535087
    }
   },
   "done": {
@@ -35030,6 +35049,24 @@
       "price": 1367.0
      }
     }
+   },
+   "Mego_Reviews/35052": {
+    "t": 1798311030.3535087,
+    "deals": {
+     "B08WJSC7BB": {
+      "seg": "0df60994446115b0",
+      "price": 65.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24565": {
+    "t": 1798311030.3535087,
+    "deals": {
+     "B0922YP24F": {
+      "seg": "e2886037301d79d6",
+      "price": 50.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35057,17 +35094,6 @@
    }
   },
   "published": {
-   "3676": {
-    "fp": "شفاط مطبخ مقاس 90 سم موديل hd9psxma1leg مصنوع|10304.00",
-    "hash": "02686abcc05260c9",
-    "t": 1798050030.247898,
-    "asin": "B0HCW4FR9T",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HCW4FR9T?tag=offershunte0f-21",
-    "price": 10304.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3677": {
     "fp": "فرن بلت ان فريش استانلس ستيل 90 سم|19171.00",
     "hash": "faafafe47142d470",
@@ -40554,6 +40580,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FPZTT6JL?tag=offershunte0f-21",
     "price": 1367.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4176": {
+    "fp": "مجموعه من 10 شموع لهب غير معطره، مقاس|50.00",
+    "hash": "36270ee09d78c9d8",
+    "t": 1798311030.3535087,
+    "asin": "B0922YP24F",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0922YP24F?tag=offershunte0f-21",
+    "price": 50.0,
     "list_price": null,
     "disc": 0
    }
@@ -50845,6 +50882,22 @@
    "price": 1367.0,
    "t": 1798310429.1074505,
    "asin": "B0FPZTT6JL"
+  },
+  "B0922YP24F": {
+   "tokens": [
+    "مجموعه",
+    "من",
+    "10",
+    "شموع",
+    "لهب",
+    "غير",
+    "معطره",
+    "مقاس",
+    "واحد"
+   ],
+   "price": 50.0,
+   "t": 1798311030.3535087,
+   "asin": "B0922YP24F"
   }
  },
  "price_history": {
