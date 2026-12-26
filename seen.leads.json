@@ -6633,8 +6633,8 @@
    "t": 1797493532.5948145
   },
   "B0FN3N9T14": {
-   "price": 510.6,
-   "t": 1797864074.8692696
+   "price": 623.0,
+   "t": 1798278341.8622036
   },
   "B00HKF8UQY": {
    "price": 349.0,
@@ -16221,7 +16221,8 @@
   "الكيلو واقف بحوالي 49 جنيه وفر في اكبر|49.00": 1798276241.9617393,
   "طقم دفايه للبنات من قطونيل|267.00": 1798276546.3601577,
   "جل تنظيف الوجه وازاله المكياج من ريف دي|422.00": 1798278024.3847952,
-  "مكمل غذايي premium v bulk للضخامه العضليه بنكهه|1660.00": 1798278024.3847952
+  "مكمل غذايي premium v bulk للضخامه العضليه بنكهه|1660.00": 1798278024.3847952,
+  "مكمل بروتين الشوفان بكريمه الفراوله 900 جم من|623.00": 1798278332.1273506
  },
  "leads": {
   "posts": {
@@ -16993,7 +16994,8 @@
    "Mego_Reviews/35025": 1798276241.9617393,
    "Mego_Reviews/35026": 1798276546.3601577,
    "EgyDiscounts/14550": 1798277726.1371682,
-   "Mego_Reviews/35027": 1798278024.3847952
+   "Mego_Reviews/35027": 1798278024.3847952,
+   "EgyDiscounts/14552": 1798278332.1273506
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18997,49 +18999,47 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 2860,
+    "lead_read.Mego_Reviews": 2880,
     "lead_new.Mego_Reviews": 8,
     "direct_image_source": 17,
     "lead_published.Mego_Reviews": 6,
-    "direct_single": 19,
-    "fb_skipped_cap": 19,
-    "lead_read.Deals3alMashy": 2860,
+    "direct_single": 20,
+    "fb_skipped_cap": 20,
+    "lead_read.Deals3alMashy": 2880,
     "lead_new.Deals3alMashy": 4,
     "lead_published.Deals3alMashy": 3,
-    "lead_read.EgyDiscounts": 2297,
-    "lead_new.EgyDiscounts": 19,
-    "lead_read.AmazonEgyptOffers": 2860,
+    "lead_read.EgyDiscounts": 2313,
+    "lead_new.EgyDiscounts": 20,
+    "lead_read.AmazonEgyptOffers": 2880,
     "lead_new.AmazonEgyptOffers": 20,
     "direct_deferred_run_cap": 5,
     "lead_published.AmazonEgyptOffers": 5,
     "direct_skip_duplicate_product": 5,
-    "skip_on_channel": 8,
-    "lead_published.EgyDiscounts": 7,
+    "skip_on_channel": 10,
+    "lead_published.EgyDiscounts": 8,
     "direct_grouped": 2,
-    "direct_split": 11,
-    "direct_image_source_split": 4,
+    "direct_split": 14,
+    "direct_image_source_split": 5,
     "direct_edited_reprocess": 4,
     "direct_skip_quiet": 17,
     "direct_skip_review": 1
    }
   },
   "last_run": {
-   "at": "2026-12-26T11:41:17+02:00",
+   "at": "2026-12-26T11:45:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 1,
     "direct_split": 3,
+    "skip_on_channel": 2,
     "direct_image_source_split": 1,
     "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
     "fb_skipped_cap": 1,
-    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -25537,6 +25537,10 @@
    "Mego_Reviews/35027": {
     "h": "071ada96e0a7a46e",
     "t": 1798278024.3847952
+   },
+   "EgyDiscounts/14552": {
+    "h": "3a7ba8f9ad47c22a",
+    "t": 1798278332.1273506
    }
   },
   "done": {
@@ -33027,11 +33031,19 @@
     }
    },
    "EgyDiscounts/14552": {
-    "t": 1798278024.3847952,
+    "t": 1798278332.1273506,
     "deals": {
      "B0DKTRQM7K": {
-      "seg": "4e77267703632800",
+      "seg": "1061ff942e647640",
       "price": 1660.0
+     },
+     "B09SPXJQYY": {
+      "seg": "08d9a088f1135fac",
+      "price": 1523.0
+     },
+     "B0FN3N9T14": {
+      "seg": "28ce74d9ce08f4d3",
+      "price": 623.0
      }
     }
    }
@@ -33061,17 +33073,6 @@
    }
   },
   "published": {
-   "3588": {
-    "fp": "مربي تين من البوادي، 650 جرام|39.99",
-    "hash": "bdc56e73826bf87d",
-    "t": 1798026628.4185112,
-    "asin": "B0CSZ3LPGW",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CSZ3LPGW?tag=offershunte0f-21",
-    "price": 39.99,
-    "list_price": null,
-    "disc": 0
-   },
    "3589": {
     "fp": "فوط صحيه دريم سوفت نيس طويله 40 فوطه|108.00",
     "hash": "5804819b850bffaf",
@@ -38560,6 +38561,17 @@
     "price": 1660.0,
     "list_price": 2730.0,
     "disc": 39
+   },
+   "4088": {
+    "fp": "مكمل بروتين الشوفان بكريمه الفراوله 900 جم من|623.00",
+    "hash": "d06403c7c55c6300",
+    "t": 1798278332.1273506,
+    "asin": "B0FN3N9T14",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FN3N9T14?tag=offershunte0f-21",
+    "price": 623.0,
+    "list_price": 1350.0,
+    "disc": 53
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -47537,6 +47549,23 @@
    "price": 1660.0,
    "t": 1798278024.3847952,
    "asin": "B0DKTRQM7K"
+  },
+  "B0FN3N9T14": {
+   "tokens": [
+    "مكمل",
+    "بروتين",
+    "الشوفان",
+    "بكريمه",
+    "الفراوله",
+    "900",
+    "جم",
+    "من",
+    "ريد",
+    "ريكس"
+   ],
+   "price": 623.0,
+   "t": 1798278332.1273506,
+   "asin": "B0FN3N9T14"
   }
  },
  "price_history": {
