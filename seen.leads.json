@@ -13475,6 +13475,10 @@
   "B008CN7K46": {
    "price": 106.0,
    "t": 1798296945.6922739
+  },
+  "B0114D5VW8": {
+   "price": 44.0,
+   "t": 1798298748.5924363
   }
  },
  "fps": {
@@ -16406,7 +16410,8 @@
   "غسول لليدين من دوش، 450 مل، وردي|39.00": 1798296028.2748697,
   "جهاز طبخ الارز 2 8 لتر، 1100 واط|2869.00": 1798296326.879601,
   "قهوه من نسكافيه بودره كلاسيك سريعه التحضير 1|104.00": 1798296642.121084,
-  "شرايط شمع بارد لازاله شعر الوجه من فيت|106.00": 1798296937.389305
+  "شرايط شمع بارد لازاله شعر الوجه من فيت|106.00": 1798296937.389305,
+  "مقشر ذهبي من بوبانا، 300 جرام|44.00": 1798298739.6864989
  },
  "leads": {
   "posts": {
@@ -17135,7 +17140,8 @@
    "AmazonEgyptOffers/24535": 1798296642.121084,
    "AmazonEgyptOffers/24536": 1798296642.121084,
    "AmazonEgyptOffers/24537": 1798296937.389305,
-   "EgyDiscounts/14565": 1798297229.703427
+   "EgyDiscounts/14565": 1798297229.703427,
+   "AmazonEgyptOffers/24538": 1798298739.6864989
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19139,21 +19145,21 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 4240,
+    "lead_read.Mego_Reviews": 4260,
     "lead_new.Mego_Reviews": 22,
-    "direct_image_source": 56,
+    "direct_image_source": 57,
     "lead_published.Mego_Reviews": 17,
-    "direct_single": 64,
-    "fb_skipped_cap": 64,
-    "lead_read.Deals3alMashy": 4240,
+    "direct_single": 65,
+    "fb_skipped_cap": 65,
+    "lead_read.Deals3alMashy": 4260,
     "lead_new.Deals3alMashy": 34,
     "lead_published.Deals3alMashy": 23,
-    "lead_read.EgyDiscounts": 3481,
+    "lead_read.EgyDiscounts": 3499,
     "lead_new.EgyDiscounts": 32,
-    "lead_read.AmazonEgyptOffers": 4240,
-    "lead_new.AmazonEgyptOffers": 38,
+    "lead_read.AmazonEgyptOffers": 4260,
+    "lead_new.AmazonEgyptOffers": 39,
     "direct_deferred_run_cap": 12,
-    "lead_published.AmazonEgyptOffers": 13,
+    "lead_published.AmazonEgyptOffers": 14,
     "direct_skip_duplicate_product": 9,
     "skip_on_channel": 36,
     "lead_published.EgyDiscounts": 15,
@@ -19167,7 +19173,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T17:20:31+02:00",
+   "at": "2026-12-26T17:25:56+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19176,7 +19182,11 @@
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -25940,6 +25950,10 @@
    "EgyDiscounts/14565": {
     "h": "5cc5d737dbb05c58",
     "t": 1798297229.703427
+   },
+   "AmazonEgyptOffers/24538": {
+    "h": "2c7c225f1e5696fe",
+    "t": 1798298739.6864989
    }
   },
   "done": {
@@ -34119,6 +34133,15 @@
       "price": 145.0
      }
     }
+   },
+   "AmazonEgyptOffers/24538": {
+    "t": 1798298739.6864989,
+    "deals": {
+     "B0114D5VW8": {
+      "seg": "72212323491100c7",
+      "price": 44.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34146,17 +34169,6 @@
    }
   },
   "published": {
-   "3635": {
-    "fp": "قهوه بالهيل اليمني بوزن 200 جرام فاتح|99.00",
-    "hash": "a84145d13f71e954",
-    "t": 1798040455.5727303,
-    "asin": "B00UGC39SW",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B00UGC39SW?tag=offershunte0f-21",
-    "price": 99.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3636": {
     "fp": "مبرد مياه كولدير كلاسيك تحميل علوي بارد فاتر|5499.00",
     "hash": "1054a8d11a4e01e6",
@@ -39643,6 +39655,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B008CN7K46?th=1&tag=offershunte0f-21",
     "price": 106.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4135": {
+    "fp": "مقشر ذهبي من بوبانا، 300 جرام|44.00",
+    "hash": "388acc4d28afe0e2",
+    "t": 1798298739.6864989,
+    "asin": "B0114D5VW8",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0114D5VW8?tag=offershunte0f-21",
+    "price": 44.0,
     "list_price": null,
     "disc": 0
    }
@@ -49345,6 +49368,19 @@
    "price": 106.0,
    "t": 1798296937.389305,
    "asin": "B008CN7K46"
+  },
+  "B0114D5VW8": {
+   "tokens": [
+    "مقشر",
+    "ذهبي",
+    "من",
+    "بوبانا",
+    "300",
+    "جرام"
+   ],
+   "price": 44.0,
+   "t": 1798298739.6864989,
+   "asin": "B0114D5VW8"
   }
  },
  "price_history": {
