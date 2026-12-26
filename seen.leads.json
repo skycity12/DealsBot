@@ -13655,6 +13655,10 @@
   "B0DV5J4ZRS": {
    "price": 840.0,
    "t": 1798317672.7219296
+  },
+  "B0C439VNJ3": {
+   "price": 68.5,
+   "t": 1798320342.7086005
   }
  },
  "fps": {
@@ -16646,12 +16650,11 @@
   "زجاجه مياه اكريليك مع علامات توقيت مبتكره مانعه|80.00": 1798317641.6312559,
   "الماس او دي بارفان مسك مارشميلو للنساء 100|840.00": 1798317641.6312559,
   "ولاعه قوس كهرباييه، ولاعه بلازما بدون لهب ومقاومه|73.00": 1798319129.0613694,
-  "مجموعه العنايه بالطفل من 13 قطعه ملحقات الرعايه|239.00": 1798319129.0613694
+  "مجموعه العنايه بالطفل من 13 قطعه ملحقات الرعايه|239.00": 1798319129.0613694,
+  "شمع تصفيف الشعر فاتيكا ناتشورالز 140 جم ملمع|68.50": 1798320331.439608
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24365": 1798061129.4768054,
-   "AmazonEgyptOffers/24366": 1798061129.4768054,
    "Deals3alMashy/19612": 1798062333.2616067,
    "Mego_Reviews/34913": 1798062626.452738,
    "EgyDiscounts/14444": 1798063531.6580281,
@@ -17356,7 +17359,8 @@
    "Deals3alMashy/19863": 1798319427.5229006,
    "Deals3alMashy/19864": 1798320029.6030464,
    "Deals3alMashy/19865": 1798320029.6030464,
-   "Deals3alMashy/19866": 1798320029.6030464
+   "Deals3alMashy/19866": 1798320029.6030464,
+   "AmazonEgyptOffers/24579": 1798320331.439608
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19360,21 +19364,21 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 5700,
+    "lead_read.Mego_Reviews": 5720,
     "lead_new.Mego_Reviews": 39,
-    "direct_image_source": 112,
+    "direct_image_source": 113,
     "lead_published.Mego_Reviews": 28,
-    "direct_single": 127,
-    "fb_skipped_cap": 127,
-    "lead_read.Deals3alMashy": 5700,
+    "direct_single": 128,
+    "fb_skipped_cap": 128,
+    "lead_read.Deals3alMashy": 5720,
     "lead_new.Deals3alMashy": 65,
     "lead_published.Deals3alMashy": 42,
-    "lead_read.EgyDiscounts": 4795,
+    "lead_read.EgyDiscounts": 4813,
     "lead_new.EgyDiscounts": 41,
-    "lead_read.AmazonEgyptOffers": 5700,
-    "lead_new.AmazonEgyptOffers": 104,
+    "lead_read.AmazonEgyptOffers": 5720,
+    "lead_new.AmazonEgyptOffers": 105,
     "direct_deferred_run_cap": 44,
-    "lead_published.AmazonEgyptOffers": 43,
+    "lead_published.AmazonEgyptOffers": 44,
     "direct_skip_duplicate_product": 14,
     "skip_on_channel": 65,
     "lead_published.EgyDiscounts": 20,
@@ -19390,22 +19394,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T23:21:01+02:00",
+   "at": "2026-12-26T23:25:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
-    "skip_on_channel": 1,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 1
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -26525,6 +26527,10 @@
    "Deals3alMashy/19866": {
     "h": "a8a248044006c6f9",
     "t": 1798320029.6030464
+   },
+   "AmazonEgyptOffers/24579": {
+    "h": "05c68cf0df2a5673",
+    "t": 1798320331.439608
    }
   },
   "done": {
@@ -35544,6 +35550,15 @@
       "price": 355.0
      }
     }
+   },
+   "AmazonEgyptOffers/24579": {
+    "t": 1798320331.439608,
+    "deals": {
+     "B0C439VNJ3": {
+      "seg": "83276ccaa8e0c8b6",
+      "price": 68.5
+     }
+    }
    }
   },
   "repairs": {
@@ -35571,17 +35586,6 @@
    }
   },
   "published": {
-   "3700": {
-    "fp": "تيشيرت بيسيك للرجال بقصه ضيقه قصه ضيقه مصنوع|292.00",
-    "hash": "c4df908eb6370cdb",
-    "t": 1798056924.7366447,
-    "asin": "B0DGDNJHQL",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DGDNJHQL?th=1&psc=1&tag=offershunte0f-21",
-    "price": 292.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3701": {
     "fp": "عطر الورنج او دي تواليت برايحه عطر تدوم|310.00",
     "hash": "d6d94e79fa1c3780",
@@ -41068,6 +41072,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B09GNM5B3C?th=1&psc=1&tag=offershunte0f-21",
     "price": 355.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4200": {
+    "fp": "شمع تصفيف الشعر فاتيكا ناتشورالز 140 جم ملمع|68.50",
+    "hash": "67a5a794bc761437",
+    "t": 1798320331.439608,
+    "asin": "B0C439VNJ3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0C439VNJ3?tag=offershunte0f-21",
+    "price": 68.5,
     "list_price": null,
     "disc": 0
    }
@@ -51635,6 +51650,24 @@
    "price": 239.0,
    "t": 1798319129.0613694,
    "asin": "B07JNHWV1F"
+  },
+  "B0C439VNJ3": {
+   "tokens": [
+    "شمع",
+    "تصفيف",
+    "الشعر",
+    "فاتيكا",
+    "ناتشورالز",
+    "140",
+    "جم",
+    "ملمع",
+    "ومثبت",
+    "بزيت",
+    "الافوكادو"
+   ],
+   "price": 68.5,
+   "t": 1798320331.439608,
+   "asin": "B0C439VNJ3"
   }
  },
  "price_history": {
