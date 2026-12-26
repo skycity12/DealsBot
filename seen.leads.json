@@ -13383,6 +13383,10 @@
   "B0GS9TP3MD": {
    "price": 246.0,
    "t": 1798286132.385566
+  },
+  "B0D1YJZ2N3": {
+   "price": 18.0,
+   "t": 1798286735.5114324
   }
  },
  "fps": {
@@ -16287,14 +16291,11 @@
   "شاشه حمايه من الزجاج المقوي من نيو سي،|268.00": 1798285226.7212408,
   "حفاضات اطفال بانتس من بامبرز 64 قطعه مقاس|405.00": 1798285525.827026,
   "طقم بيجامه تي شيرت باكمام قصيره ورقبه دايريه|246.00": 1798286126.753447,
-  "شاحن من جي باور بتقنيه usb، متوافق مع|199.00": 1798286126.753447
+  "شاحن من جي باور بتقنيه usb، متوافق مع|199.00": 1798286126.753447,
+  "قهوه من نسكافيه سايله بعلبه قهوه فوريه بالتحميص|18.00": 1798286729.101642
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14420": 1798027531.767725,
-   "AmazonEgyptOffers/24324": 1798027236.2223256,
-   "AmazonEgyptOffers/24325": 1798027236.2223256,
-   "AmazonEgyptOffers/24326": 1798027531.767725,
    "AmazonEgyptOffers/24327": 1798027831.539469,
    "AmazonEgyptOffers/24328": 1798027831.539469,
    "AmazonEgyptOffers/24329": 1798028128.0674667,
@@ -17024,7 +17025,8 @@
    "Mego_Reviews/35032": 1798285525.827026,
    "Deals3alMashy/19820": 1798286126.753447,
    "Deals3alMashy/19821": 1798286126.753447,
-   "Deals3alMashy/19822": 1798286126.753447
+   "Deals3alMashy/19822": 1798286126.753447,
+   "Mego_Reviews/35033": 1798286729.101642
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19028,18 +19030,18 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 3420,
-    "lead_new.Mego_Reviews": 14,
-    "direct_image_source": 30,
-    "lead_published.Mego_Reviews": 12,
-    "direct_single": 37,
-    "fb_skipped_cap": 37,
-    "lead_read.Deals3alMashy": 3420,
+    "lead_read.Mego_Reviews": 3440,
+    "lead_new.Mego_Reviews": 15,
+    "direct_image_source": 31,
+    "lead_published.Mego_Reviews": 13,
+    "direct_single": 38,
+    "fb_skipped_cap": 38,
+    "lead_read.Deals3alMashy": 3440,
     "lead_new.Deals3alMashy": 15,
     "lead_published.Deals3alMashy": 12,
-    "lead_read.EgyDiscounts": 2770,
+    "lead_read.EgyDiscounts": 2787,
     "lead_new.EgyDiscounts": 24,
-    "lead_read.AmazonEgyptOffers": 3420,
+    "lead_read.AmazonEgyptOffers": 3440,
     "lead_new.AmazonEgyptOffers": 20,
     "direct_deferred_run_cap": 6,
     "lead_published.AmazonEgyptOffers": 5,
@@ -19055,10 +19057,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T14:00:30+02:00",
+   "at": "2026-12-26T14:05:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
@@ -25644,6 +25650,10 @@
    "Deals3alMashy/19822": {
     "h": "ef02c88d4dfdc20e",
     "t": 1798286126.753447
+   },
+   "Mego_Reviews/35033": {
+    "h": "d65862c85db64af7",
+    "t": 1798286729.101642
    }
   },
   "done": {
@@ -33361,6 +33371,15 @@
       "price": 199.0
      }
     }
+   },
+   "Mego_Reviews/35033": {
+    "t": 1798286729.101642,
+    "deals": {
+     "B0D1YJZ2N3": {
+      "seg": "f179f0a7cc93f5e4",
+      "price": 18.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33388,17 +33407,6 @@
    }
   },
   "published": {
-   "3607": {
-    "fp": "1 منظف زجاج من فريدا 600 مل قطعتين|65.00",
-    "hash": "d66d02e7005168a2",
-    "t": 1798030830.9232574,
-    "asin": "B0BB2N6J5H",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0BB2N6J5H?th=1&tag=offershunte0f-21",
-    "price": 65.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3608": {
     "fp": "2 واقي ومنظف سيارات 3 في 1 من|50.00",
     "hash": "50de3891b2e0a30a",
@@ -38887,6 +38895,17 @@
     "price": 199.0,
     "list_price": 416.0,
     "disc": 52
+   },
+   "4107": {
+    "fp": "قهوه من نسكافيه سايله بعلبه قهوه فوريه بالتحميص|18.00",
+    "hash": "1ba82553a5f95e71",
+    "t": 1798286729.101642,
+    "asin": "B0D1YJZ2N3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D1YJZ2N3?tag=offershunte0f-21",
+    "price": 18.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -48162,6 +48181,26 @@
    "price": 199.0,
    "t": 1798286126.753447,
    "asin": "B0D9HM1BGS"
+  },
+  "B0D1YJZ2N3": {
+   "tokens": [
+    "قهوه",
+    "من",
+    "نسكافيه",
+    "سايله",
+    "بعلبه",
+    "قهوه",
+    "فوريه",
+    "بالتحميص",
+    "المتوسط",
+    "بحجم",
+    "220",
+    "مليلتر",
+    "عدد"
+   ],
+   "price": 18.0,
+   "t": 1798286729.101642,
+   "asin": "B0D1YJZ2N3"
   }
  },
  "price_history": {
