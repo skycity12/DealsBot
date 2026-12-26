@@ -13447,6 +13447,14 @@
   "B0F4R3RDC7": {
    "price": 700.0,
    "t": 1798295158.7995634
+  },
+  "B0F7GDVVFP": {
+   "price": 88.0,
+   "t": 1798295441.424066
+  },
+  "grp:9315810092aa9931": {
+   "price": 1.0,
+   "t": 1798295456.437206
   }
  },
  "fps": {
@@ -16372,15 +16380,11 @@
   "تيشرت مخطط بتصميم حديث للرجال من كوتون|234.00": 1798294228.159414,
   "ريحانه ارز مصري ابيض 5 kg|169.99": 1798294228.159414,
   "مكواه شعر سوكاني موديل sk 955|409.00": 1798295133.4159958,
-  "سايل من ناتافيس للشعر التالف 300 مل|700.00": 1798295133.4159958
+  "سايل من ناتافيس للشعر التالف 300 مل|700.00": 1798295133.4159958,
+  "كريم استحمام منعش اوبتيموم كير ريسيبي للبشره الجافه|88.00": 1798295430.2443287
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19569": 1798036228.3275857,
-   "AmazonEgyptOffers/24335": 1798036228.3275857,
-   "AmazonEgyptOffers/24336": 1798036228.3275857,
-   "AmazonEgyptOffers/24337": 1798036228.3275857,
-   "AmazonEgyptOffers/24338": 1798036228.3275857,
    "Mego_Reviews/34881": 1798036542.9321263,
    "Deals3alMashy/19570": 1798037146.4781952,
    "AmazonEgyptOffers/24339": 1798038029.5718575,
@@ -17104,7 +17108,9 @@
    "AmazonEgyptOffers/24527": 1798294829.2007725,
    "AmazonEgyptOffers/24528": 1798294829.2007725,
    "Mego_Reviews/35038": 1798295133.4159958,
-   "AmazonEgyptOffers/24529": 1798295133.4159958
+   "AmazonEgyptOffers/24529": 1798295133.4159958,
+   "AmazonEgyptOffers/24530": 1798295430.2443287,
+   "AmazonEgyptOffers/24531": 1798295430.2443287
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19108,25 +19114,25 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 4020,
+    "lead_read.Mego_Reviews": 4040,
     "lead_new.Mego_Reviews": 21,
-    "direct_image_source": 49,
+    "direct_image_source": 51,
     "lead_published.Mego_Reviews": 16,
-    "direct_single": 58,
-    "fb_skipped_cap": 57,
-    "lead_read.Deals3alMashy": 4020,
+    "direct_single": 59,
+    "fb_skipped_cap": 59,
+    "lead_read.Deals3alMashy": 4040,
     "lead_new.Deals3alMashy": 34,
     "lead_published.Deals3alMashy": 23,
-    "lead_read.EgyDiscounts": 3283,
+    "lead_read.EgyDiscounts": 3301,
     "lead_new.EgyDiscounts": 31,
-    "lead_read.AmazonEgyptOffers": 4020,
-    "lead_new.AmazonEgyptOffers": 29,
+    "lead_read.AmazonEgyptOffers": 4040,
+    "lead_new.AmazonEgyptOffers": 31,
     "direct_deferred_run_cap": 11,
-    "lead_published.AmazonEgyptOffers": 7,
+    "lead_published.AmazonEgyptOffers": 9,
     "direct_skip_duplicate_product": 9,
     "skip_on_channel": 33,
     "lead_published.EgyDiscounts": 15,
-    "direct_grouped": 3,
+    "direct_grouped": 4,
     "direct_split": 40,
     "direct_image_source_split": 12,
     "direct_edited_reprocess": 5,
@@ -19136,22 +19142,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T16:26:08+02:00",
+   "at": "2026-12-26T16:31:05+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 2,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 1
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 1,
+    "fb_skipped_cap": 2,
+    "direct_grouped": 1
    }
   },
   "block_log": [
@@ -25875,6 +25880,14 @@
    "AmazonEgyptOffers/24529": {
     "h": "3ac2be46e4bc396b",
     "t": 1798295133.4159958
+   },
+   "AmazonEgyptOffers/24530": {
+    "h": "d31ba9046249a501",
+    "t": 1798295430.2443287
+   },
+   "AmazonEgyptOffers/24531": {
+    "h": "1cefe33ca3505900",
+    "t": 1798295430.2443287
    }
   },
   "done": {
@@ -33940,6 +33953,24 @@
       "price": 700.0
      }
     }
+   },
+   "AmazonEgyptOffers/24530": {
+    "t": 1798295430.2443287,
+    "deals": {
+     "B0F7GDVVFP": {
+      "seg": "301db7a61f9c4ed0",
+      "price": 88.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24531": {
+    "t": 1798295430.2443287,
+    "deals": {
+     "grp:9315810092aa9931": {
+      "seg": "217484ca5c36ff79",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -33967,28 +33998,6 @@
    }
   },
   "published": {
-   "3628": {
-    "fp": "برطمان زجاج مربي الفراوله والفواكه من حلواني اخوان|34.99",
-    "hash": "69db2ec90c763003",
-    "t": 1798036228.3275857,
-    "asin": "B0058ORRPO",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0058ORRPO?tag=offershunte0f-21",
-    "price": 34.99,
-    "list_price": null,
-    "disc": 0
-   },
-   "3629": {
-    "fp": "شامبو هيد اند شولدرز smooth silky، 1000 مل|349.99",
-    "hash": "fff32159528776a8",
-    "t": 1798036228.3275857,
-    "asin": "B07BPLFNM8",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07BPLFNM8?tag=offershunte0f-21",
-    "price": 349.99,
-    "list_price": null,
-    "disc": 0
-   },
    "3630": {
     "fp": "بنطلون للرجال c3930ax بقصه مريحه ونسيج محبوك من|390.00",
     "hash": "4232082aae6053cc",
@@ -39464,6 +39473,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0F4R3RDC7?tag=offershunte0f-21",
     "price": 700.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4128": {
+    "fp": "كريم استحمام منعش اوبتيموم كير ريسيبي للبشره الجافه|88.00",
+    "hash": "5fe929ed3a5dd438",
+    "t": 1798295430.2443287,
+    "asin": "B0F7GDVVFP",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F7GDVVFP?tag=offershunte0f-21",
+    "price": 88.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4129": {
+    "fp": null,
+    "hash": "45da23628b425b1e",
+    "t": 1798295430.2443287,
+    "asin": "grp:9315810092aa9931",
+    "img": "source",
+    "link": "https://www.amazon.eg/promotion/psp/ADQCR56OCD6GC?tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
@@ -49065,6 +49096,28 @@
    "price": 700.0,
    "t": 1798295133.4159958,
    "asin": "B0F4R3RDC7"
+  },
+  "B0F7GDVVFP": {
+   "tokens": [
+    "كريم",
+    "استحمام",
+    "منعش",
+    "اوبتيموم",
+    "كير",
+    "ريسيبي",
+    "للبشره",
+    "الجافه",
+    "برايحه",
+    "الخوخ",
+    "من",
+    "ايفا",
+    "سعه",
+    "370",
+    "مل"
+   ],
+   "price": 88.0,
+   "t": 1798295430.2443287,
+   "asin": "B0F7GDVVFP"
   }
  },
  "price_history": {
