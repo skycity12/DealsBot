@@ -13615,6 +13615,14 @@
   "B08X5Y3NS7": {
    "price": 36.0,
    "t": 1798314054.5286262
+  },
+  "B0FWK752WG": {
+   "price": 230.0,
+   "t": 1798315275.9028523
+  },
+  "B0G1YMRKB4": {
+   "price": 226.0,
+   "t": 1798315289.1714604
   }
  },
  "fps": {
@@ -16595,13 +16603,13 @@
   "بكرات مطبخ وايت ماجيك 6 لفافات، طبقتان قويه|71.00": 1798314037.8467374,
   "حلاوه سبريد بالشوكولاته من الرشيدي الميزان 150 جم|36.00": 1798314037.8467374,
   "بيكو مفرمه طعام 500 واط سعه 1 1|990.00": 1798314352.8085754,
-  "قلايه هواييه ذكيه 5 5 لتر من شاومي|5979.00": 1798314352.8085754
+  "قلايه هواييه ذكيه 5 5 لتر من شاومي|5979.00": 1798314352.8085754,
+  "امازون ناو|230.00": 1798315254.1354167,
+  "ناجتس دجاج من اطياب، 1 كجم، مصر|226.00": 1798315254.1354167
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14439": 1798058128.7815793,
-   "Deals3alMashy/19603": 1798056032.775266,
-   "Deals3alMashy/19604": 1798056032.775266,
    "Mego_Reviews/34911": 1798056328.7963202,
    "Deals3alMashy/19605": 1798056328.7963202,
    "Deals3alMashy/19606": 1798056328.7963202,
@@ -19315,27 +19323,27 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 5360,
+    "lead_read.Mego_Reviews": 5380,
     "lead_new.Mego_Reviews": 37,
     "direct_image_source": 101,
     "lead_published.Mego_Reviews": 26,
-    "direct_single": 113,
-    "fb_skipped_cap": 112,
-    "lead_read.Deals3alMashy": 5360,
+    "direct_single": 115,
+    "fb_skipped_cap": 114,
+    "lead_read.Deals3alMashy": 5380,
     "lead_new.Deals3alMashy": 57,
     "lead_published.Deals3alMashy": 37,
-    "lead_read.EgyDiscounts": 4489,
+    "lead_read.EgyDiscounts": 4507,
     "lead_new.EgyDiscounts": 40,
-    "lead_read.AmazonEgyptOffers": 5360,
-    "lead_new.AmazonEgyptOffers": 92,
-    "direct_deferred_run_cap": 37,
-    "lead_published.AmazonEgyptOffers": 35,
+    "lead_read.AmazonEgyptOffers": 5380,
+    "lead_new.AmazonEgyptOffers": 95,
+    "direct_deferred_run_cap": 40,
+    "lead_published.AmazonEgyptOffers": 37,
     "direct_skip_duplicate_product": 12,
     "skip_on_channel": 63,
     "lead_published.EgyDiscounts": 20,
     "direct_grouped": 5,
-    "direct_split": 68,
-    "direct_image_source_split": 16,
+    "direct_split": 72,
+    "direct_image_source_split": 18,
     "direct_edited_reprocess": 7,
     "direct_skip_quiet": 17,
     "direct_skip_review": 18,
@@ -19344,7 +19352,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T21:55:39+02:00",
+   "at": "2026-12-26T22:01:40+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19354,7 +19362,12 @@
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 3,
-    "skip_on_channel": 3
+    "direct_split": 4,
+    "direct_image_source_split": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 3
    }
   },
   "block_log": [
@@ -35278,6 +35291,19 @@
       "price": 1005.0
      }
     }
+   },
+   "AmazonEgyptOffers/24573": {
+    "t": 1798315254.1354167,
+    "deals": {
+     "B0FWK752WG": {
+      "seg": "0b9a5745cdf8ee2c",
+      "price": 230.0
+     },
+     "B0G1YMRKB4": {
+      "seg": "f32ea4e480b97612",
+      "price": 226.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35305,28 +35331,6 @@
    }
   },
   "published": {
-   "3685": {
-    "fp": "كريم اساس سيروم راديانت 355 جرام كراميل فاتح|163.00",
-    "hash": "425a3ee85c3afef0",
-    "t": 1798052746.7248642,
-    "asin": "B0CVL7483Y",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CVL7483Y?th=1&tag=offershunte0f-21",
-    "price": 163.0,
-    "list_price": 690.0,
-    "disc": 76
-   },
-   "3686": {
-    "fp": "شطه قرون وفري 75 جم|45.00",
-    "hash": "f3b4583ce5a3176c",
-    "t": 1798052746.7248642,
-    "asin": "B0BTM97X6L",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BTM97X6L?th=1&psc=1&tag=offershunte0f-21",
-    "price": 45.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3687": {
     "fp": "بنطلون باراشوت برباط للنساء من كوتون، مقاس 36|298.00",
     "hash": "cb574d4d8afe7a5a",
@@ -40804,6 +40808,28 @@
     "price": 5979.0,
     "list_price": 9367.0,
     "disc": 36
+   },
+   "4185": {
+    "fp": "امازون ناو|230.00",
+    "hash": "d22f100cd28292e3",
+    "t": 1798315254.1354167,
+    "asin": "B0FWK752WG",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FWK752WG?tag=offershunte0f-21",
+    "price": 230.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4186": {
+    "fp": "ناجتس دجاج من اطياب، 1 كجم، مصر|226.00",
+    "hash": "a94f4885bcd3f4e6",
+    "t": 1798315254.1354167,
+    "asin": "B0G1YMRKB4",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0G1YMRKB4?tag=offershunte0f-21",
+    "price": 226.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -51190,6 +51216,28 @@
    "price": 5979.0,
    "t": 1798314352.8085754,
    "asin": "B0D8WKC1HW"
+  },
+  "B0FWK752WG": {
+   "tokens": [
+    "امازون",
+    "ناو"
+   ],
+   "price": 230.0,
+   "t": 1798315254.1354167,
+   "asin": "B0FWK752WG"
+  },
+  "B0G1YMRKB4": {
+   "tokens": [
+    "ناجتس",
+    "دجاج",
+    "من",
+    "اطياب",
+    "كجم",
+    "مصر"
+   ],
+   "price": 226.0,
+   "t": 1798315254.1354167,
+   "asin": "B0G1YMRKB4"
   }
  },
  "price_history": {
