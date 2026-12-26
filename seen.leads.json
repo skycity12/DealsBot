@@ -13463,6 +13463,10 @@
   "B0CXSH6DJK": {
    "price": 39.0,
    "t": 1798296046.420388
+  },
+  "B098TXLKX3": {
+   "price": 2869.0,
+   "t": 1798296333.9141505
   }
  },
  "fps": {
@@ -16391,7 +16395,8 @@
   "سايل من ناتافيس للشعر التالف 300 مل|700.00": 1798295133.4159958,
   "كريم استحمام منعش اوبتيموم كير ريسيبي للبشره الجافه|88.00": 1798295430.2443287,
   "شورت جينز للنساء من ليفايس|202.00": 1798296028.2748697,
-  "غسول لليدين من دوش، 450 مل، وردي|39.00": 1798296028.2748697
+  "غسول لليدين من دوش، 450 مل، وردي|39.00": 1798296028.2748697,
+  "جهاز طبخ الارز 2 8 لتر، 1100 واط|2869.00": 1798296326.879601
  },
  "leads": {
   "posts": {
@@ -17122,7 +17127,8 @@
    "AmazonEgyptOffers/24531": 1798295430.2443287,
    "AmazonEgyptOffers/24532": 1798295735.5536923,
    "Mego_Reviews/35039": 1798296028.2748697,
-   "AmazonEgyptOffers/24533": 1798296028.2748697
+   "AmazonEgyptOffers/24533": 1798296028.2748697,
+   "AmazonEgyptOffers/24534": 1798296326.879601
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19126,21 +19132,21 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 4080,
+    "lead_read.Mego_Reviews": 4100,
     "lead_new.Mego_Reviews": 22,
-    "direct_image_source": 53,
+    "direct_image_source": 54,
     "lead_published.Mego_Reviews": 17,
-    "direct_single": 61,
-    "fb_skipped_cap": 61,
-    "lead_read.Deals3alMashy": 4080,
+    "direct_single": 62,
+    "fb_skipped_cap": 62,
+    "lead_read.Deals3alMashy": 4100,
     "lead_new.Deals3alMashy": 34,
     "lead_published.Deals3alMashy": 23,
-    "lead_read.EgyDiscounts": 3337,
+    "lead_read.EgyDiscounts": 3355,
     "lead_new.EgyDiscounts": 31,
-    "lead_read.AmazonEgyptOffers": 4080,
-    "lead_new.AmazonEgyptOffers": 34,
+    "lead_read.AmazonEgyptOffers": 4100,
+    "lead_new.AmazonEgyptOffers": 35,
     "direct_deferred_run_cap": 12,
-    "lead_published.AmazonEgyptOffers": 10,
+    "lead_published.AmazonEgyptOffers": 11,
     "direct_skip_duplicate_product": 9,
     "skip_on_channel": 34,
     "lead_published.EgyDiscounts": 15,
@@ -19154,22 +19160,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T16:40:54+02:00",
+   "at": "2026-12-26T16:45:40+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
     "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 1
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -25913,6 +25917,10 @@
    "AmazonEgyptOffers/24533": {
     "h": "6ba8bd3afbfaddc3",
     "t": 1798296028.2748697
+   },
+   "AmazonEgyptOffers/24534": {
+    "h": "aedb64d4a5ce67c3",
+    "t": 1798296326.879601
    }
   },
   "done": {
@@ -34023,6 +34031,15 @@
       "price": 39.0
      }
     }
+   },
+   "AmazonEgyptOffers/24534": {
+    "t": 1798296326.879601,
+    "deals": {
+     "B098TXLKX3": {
+      "seg": "17d5190a1547cc8d",
+      "price": 2869.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34050,17 +34067,6 @@
    }
   },
   "published": {
-   "3632": {
-    "fp": "دعامه ركبه طبيه مع دعم السيليكون، شبكيه رماديه|165.00",
-    "hash": "64c66aed8535fb35",
-    "t": 1798039230.4597886,
-    "asin": "B0G46DSCC9",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0G46DSCC9?th=1&tag=offershunte0f-21",
-    "price": 165.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3633": {
     "fp": "6 منهم aa|139.00",
     "hash": "31aad6d162208839",
@@ -39547,6 +39553,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CXSH6DJK?tag=offershunte0f-21",
     "price": 39.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4132": {
+    "fp": "جهاز طبخ الارز 2 8 لتر، 1100 واط|2869.00",
+    "hash": "877cb57e4be9eaf7",
+    "t": 1798296326.879601,
+    "asin": "B098TXLKX3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B098TXLKX3?tag=offershunte0f-21",
+    "price": 2869.0,
     "list_price": null,
     "disc": 0
    }
@@ -49196,6 +49213,23 @@
    "price": 39.0,
    "t": 1798296028.2748697,
    "asin": "B0CXSH6DJK"
+  },
+  "B098TXLKX3": {
+   "tokens": [
+    "جهاز",
+    "طبخ",
+    "الارز",
+    "لتر",
+    "1100",
+    "واط",
+    "من",
+    "بلاك",
+    "اند",
+    "ديكر"
+   ],
+   "price": 2869.0,
+   "t": 1798296326.879601,
+   "asin": "B098TXLKX3"
   }
  },
  "price_history": {
