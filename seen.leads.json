@@ -13327,6 +13327,10 @@
   "B07F5VJQJ4": {
    "price": 174.0,
    "t": 1798272337.2692935
+  },
+  "B0DFG9437H": {
+   "price": 267.0,
+   "t": 1798276552.1435816
   }
  },
  "fps": {
@@ -16210,7 +16214,8 @@
   "ارز مصري من الضحي، 5 كجم عبوه من|179.95": 1798242629.4130616,
   "اوكسي جل 2 5 لتر|174.00": 1798272329.1040857,
   "موبايل nothing phone 3a pro 256 12gb|31935.00": 1798275934.8851786,
-  "الكيلو واقف بحوالي 49 جنيه وفر في اكبر|49.00": 1798276241.9617393
+  "الكيلو واقف بحوالي 49 جنيه وفر في اكبر|49.00": 1798276241.9617393,
+  "طقم دفايه للبنات من قطونيل|267.00": 1798276546.3601577
  },
  "leads": {
   "posts": {
@@ -16986,7 +16991,8 @@
    "Mego_Reviews/35022": 1798269027.7039819,
    "Mego_Reviews/35023": 1798272329.1040857,
    "Mego_Reviews/35024": 1798275934.8851786,
-   "Mego_Reviews/35025": 1798276241.9617393
+   "Mego_Reviews/35025": 1798276241.9617393,
+   "Mego_Reviews/35026": 1798276546.3601577
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18990,18 +18996,18 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 2740,
-    "lead_new.Mego_Reviews": 6,
-    "direct_image_source": 15,
-    "lead_published.Mego_Reviews": 4,
-    "direct_single": 16,
-    "fb_skipped_cap": 17,
-    "lead_read.Deals3alMashy": 2740,
+    "lead_read.Mego_Reviews": 2760,
+    "lead_new.Mego_Reviews": 7,
+    "direct_image_source": 16,
+    "lead_published.Mego_Reviews": 5,
+    "direct_single": 17,
+    "fb_skipped_cap": 18,
+    "lead_read.Deals3alMashy": 2760,
     "lead_new.Deals3alMashy": 4,
     "lead_published.Deals3alMashy": 3,
-    "lead_read.EgyDiscounts": 2201,
+    "lead_read.EgyDiscounts": 2217,
     "lead_new.EgyDiscounts": 16,
-    "lead_read.AmazonEgyptOffers": 2740,
+    "lead_read.AmazonEgyptOffers": 2760,
     "lead_new.AmazonEgyptOffers": 20,
     "direct_deferred_run_cap": 4,
     "lead_published.AmazonEgyptOffers": 5,
@@ -19017,7 +19023,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T11:10:58+02:00",
+   "at": "2026-12-26T11:16:03+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
@@ -25514,6 +25520,10 @@
    "Mego_Reviews/35025": {
     "h": "e7c5c80e3cb88030",
     "t": 1798276241.9617393
+   },
+   "Mego_Reviews/35026": {
+    "h": "06858adad0b7fbf0",
+    "t": 1798276546.3601577
    }
   },
   "done": {
@@ -32975,6 +32985,15 @@
       "price": 49.0
      }
     }
+   },
+   "Mego_Reviews/35026": {
+    "t": 1798276546.3601577,
+    "deals": {
+     "B0DFG9437H": {
+      "seg": "f03fbf633887a55a",
+      "price": 267.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33002,17 +33021,6 @@
    }
   },
   "published": {
-   "3585": {
-    "fp": "منظف مراحيض باور بلس برايحه الليمون من هاربيك،|92.00",
-    "hash": "ee8e83c7efb1d64c",
-    "t": 1798026329.1500514,
-    "asin": "B0GPKJQ634",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GPKJQ634?tag=offershunte0f-21",
-    "price": 92.0,
-    "list_price": 126.0,
-    "disc": 26
-   },
    "3586": {
     "fp": "سيروم الاظافر من كابيكسي|125.00",
     "hash": "49512d1eafa5f3a3",
@@ -38499,6 +38507,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0HMRLKC7S?th=1&tag=offershunte0f-21",
     "price": 49.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4085": {
+    "fp": "طقم دفايه للبنات من قطونيل|267.00",
+    "hash": "2afeb6f2056ccafd",
+    "t": 1798276546.3601577,
+    "asin": "B0DFG9437H",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DFG9437H?th=1&psc=1&tag=offershunte0f-21",
+    "price": 267.0,
     "list_price": null,
     "disc": 0
    }
@@ -47427,6 +47446,18 @@
    "price": 31935.0,
    "t": 1798275934.8851786,
    "asin": "B0DZCNB596"
+  },
+  "B0DFG9437H": {
+   "tokens": [
+    "طقم",
+    "دفايه",
+    "للبنات",
+    "من",
+    "قطونيل"
+   ],
+   "price": 267.0,
+   "t": 1798276546.3601577,
+   "asin": "B0DFG9437H"
   }
  },
  "price_history": {
