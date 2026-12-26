@@ -13479,6 +13479,14 @@
   "B0114D5VW8": {
    "price": 44.0,
    "t": 1798298748.5924363
+  },
+  "B0G34JTS94": {
+   "price": 29.0,
+   "t": 1798299057.0686612
+  },
+  "B0HS1G4RL9": {
+   "price": 10.0,
+   "t": 1798299068.7579043
   }
  },
  "fps": {
@@ -16411,11 +16419,12 @@
   "جهاز طبخ الارز 2 8 لتر، 1100 واط|2869.00": 1798296326.879601,
   "قهوه من نسكافيه بودره كلاسيك سريعه التحضير 1|104.00": 1798296642.121084,
   "شرايط شمع بارد لازاله شعر الوجه من فيت|106.00": 1798296937.389305,
-  "مقشر ذهبي من بوبانا، 300 جرام|44.00": 1798298739.6864989
+  "مقشر ذهبي من بوبانا، 300 جرام|44.00": 1798298739.6864989,
+  "قاطع يدوي متعدد الاستخدامات من بلاستيك abs بدون|29.00": 1798299049.2255964,
+  "كوكيز تويست من العبد|10.00": 1798299049.2255964
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34882": 1798039834.1258278,
    "EgyDiscounts/14424": 1798040131.3197546,
    "AmazonEgyptOffers/24345": 1798040131.3197546,
    "Mego_Reviews/34883": 1798040455.5727303,
@@ -17141,7 +17150,9 @@
    "AmazonEgyptOffers/24536": 1798296642.121084,
    "AmazonEgyptOffers/24537": 1798296937.389305,
    "EgyDiscounts/14565": 1798297229.703427,
-   "AmazonEgyptOffers/24538": 1798298739.6864989
+   "AmazonEgyptOffers/24538": 1798298739.6864989,
+   "AmazonEgyptOffers/24539": 1798299049.2255964,
+   "AmazonEgyptOffers/24540": 1798299049.2255964
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19145,21 +19156,21 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 4260,
+    "lead_read.Mego_Reviews": 4280,
     "lead_new.Mego_Reviews": 22,
-    "direct_image_source": 57,
+    "direct_image_source": 59,
     "lead_published.Mego_Reviews": 17,
-    "direct_single": 65,
-    "fb_skipped_cap": 65,
-    "lead_read.Deals3alMashy": 4260,
+    "direct_single": 67,
+    "fb_skipped_cap": 67,
+    "lead_read.Deals3alMashy": 4280,
     "lead_new.Deals3alMashy": 34,
     "lead_published.Deals3alMashy": 23,
-    "lead_read.EgyDiscounts": 3499,
+    "lead_read.EgyDiscounts": 3517,
     "lead_new.EgyDiscounts": 32,
-    "lead_read.AmazonEgyptOffers": 4260,
-    "lead_new.AmazonEgyptOffers": 39,
-    "direct_deferred_run_cap": 12,
-    "lead_published.AmazonEgyptOffers": 14,
+    "lead_read.AmazonEgyptOffers": 4280,
+    "lead_new.AmazonEgyptOffers": 42,
+    "direct_deferred_run_cap": 13,
+    "lead_published.AmazonEgyptOffers": 16,
     "direct_skip_duplicate_product": 9,
     "skip_on_channel": 36,
     "lead_published.EgyDiscounts": 15,
@@ -19173,7 +19184,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T17:25:56+02:00",
+   "at": "2026-12-26T17:31:16+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19182,11 +19193,12 @@
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1
+    "lead_new.AmazonEgyptOffers": 3,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -25954,6 +25966,14 @@
    "AmazonEgyptOffers/24538": {
     "h": "2c7c225f1e5696fe",
     "t": 1798298739.6864989
+   },
+   "AmazonEgyptOffers/24539": {
+    "h": "84524c2c9cb77de6",
+    "t": 1798299049.2255964
+   },
+   "AmazonEgyptOffers/24540": {
+    "h": "21258ef6f1eea6f4",
+    "t": 1798299049.2255964
    }
   },
   "done": {
@@ -34142,6 +34162,24 @@
       "price": 44.0
      }
     }
+   },
+   "AmazonEgyptOffers/24539": {
+    "t": 1798299049.2255964,
+    "deals": {
+     "B0G34JTS94": {
+      "seg": "0e8afbdd2b0d52ec",
+      "price": 29.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24540": {
+    "t": 1798299049.2255964,
+    "deals": {
+     "B0HS1G4RL9": {
+      "seg": "1ff8b6e8c29879ad",
+      "price": 10.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34169,28 +34207,6 @@
    }
   },
   "published": {
-   "3636": {
-    "fp": "مبرد مياه كولدير كلاسيك تحميل علوي بارد فاتر|5499.00",
-    "hash": "1054a8d11a4e01e6",
-    "t": 1798040728.4719975,
-    "asin": "B0CBS97398",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CBS97398?th=1&tag=offershunte0f-21",
-    "price": 5499.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3637": {
-    "fp": null,
-    "hash": "3affae29844af482",
-    "t": 1798041034.0177305,
-    "asin": "grp:78e224f78ad4bc9a",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=Infinix+SMART+20&rh=p_6%3AA1ZVRGNO5AYLOV&dc=&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3638": {
     "fp": "مزيل الوبر الالكتروني من سوكاني sk 880|229.00",
     "hash": "cf691ebc9f512643",
@@ -39666,6 +39682,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0114D5VW8?tag=offershunte0f-21",
     "price": 44.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4136": {
+    "fp": "قاطع يدوي متعدد الاستخدامات من بلاستيك abs بدون|29.00",
+    "hash": "ee952d8d242980db",
+    "t": 1798299049.2255964,
+    "asin": "B0G34JTS94",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0G34JTS94?tag=offershunte0f-21",
+    "price": 29.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4137": {
+    "fp": "كوكيز تويست من العبد|10.00",
+    "hash": "79964d7c86cdbbe8",
+    "t": 1798299049.2255964,
+    "asin": "B0HS1G4RL9",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HS1G4RL9?tag=offershunte0f-21",
+    "price": 10.0,
     "list_price": null,
     "disc": 0
    }
@@ -49381,6 +49419,41 @@
    "price": 44.0,
    "t": 1798298739.6864989,
    "asin": "B0114D5VW8"
+  },
+  "B0G34JTS94": {
+   "tokens": [
+    "قاطع",
+    "يدوي",
+    "متعدد",
+    "الاستخدامات",
+    "من",
+    "بلاستيك",
+    "abs",
+    "بدون",
+    "شفره",
+    "من",
+    "ايه",
+    "بي",
+    "تي",
+    "18",
+    "ملم",
+    "70",
+    "جم"
+   ],
+   "price": 29.0,
+   "t": 1798299049.2255964,
+   "asin": "B0G34JTS94"
+  },
+  "B0HS1G4RL9": {
+   "tokens": [
+    "كوكيز",
+    "تويست",
+    "من",
+    "العبد"
+   ],
+   "price": 10.0,
+   "t": 1798299049.2255964,
+   "asin": "B0HS1G4RL9"
   }
  },
  "price_history": {
