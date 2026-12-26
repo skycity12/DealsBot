@@ -13439,6 +13439,14 @@
   "B0DT5HGZJQ": {
    "price": 234.0,
    "t": 1798294234.5317383
+  },
+  "B0BGF28KS1": {
+   "price": 409.0,
+   "t": 1798295142.1879842
+  },
+  "B0F4R3RDC7": {
+   "price": 700.0,
+   "t": 1798295158.7995634
   }
  },
  "fps": {
@@ -16362,15 +16370,12 @@
   "مطحنه توابل خشبيه 16 5 سم بيج|151.00": 1798293928.5988262,
   "مكمل غذايي ماجبليند خليط مغنيسيوم 5 في 1|175.00": 1798293928.5988262,
   "تيشرت مخطط بتصميم حديث للرجال من كوتون|234.00": 1798294228.159414,
-  "ريحانه ارز مصري ابيض 5 kg|169.99": 1798294228.159414
+  "ريحانه ارز مصري ابيض 5 kg|169.99": 1798294228.159414,
+  "مكواه شعر سوكاني موديل sk 955|409.00": 1798295133.4159958,
+  "سايل من ناتافيس للشعر التالف 300 مل|700.00": 1798295133.4159958
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19566": 1798035634.939532,
-   "Deals3alMashy/19567": 1798035634.939532,
-   "AmazonEgyptOffers/24333": 1798035634.939532,
-   "Deals3alMashy/19568": 1798035932.5684338,
-   "AmazonEgyptOffers/24334": 1798035932.5684338,
    "Deals3alMashy/19569": 1798036228.3275857,
    "AmazonEgyptOffers/24335": 1798036228.3275857,
    "AmazonEgyptOffers/24336": 1798036228.3275857,
@@ -17097,7 +17102,9 @@
    "AmazonEgyptOffers/24525": 1798294228.159414,
    "AmazonEgyptOffers/24526": 1798294529.3614273,
    "AmazonEgyptOffers/24527": 1798294829.2007725,
-   "AmazonEgyptOffers/24528": 1798294829.2007725
+   "AmazonEgyptOffers/24528": 1798294829.2007725,
+   "Mego_Reviews/35038": 1798295133.4159958,
+   "AmazonEgyptOffers/24529": 1798295133.4159958
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19101,21 +19108,21 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 4000,
-    "lead_new.Mego_Reviews": 20,
-    "direct_image_source": 47,
-    "lead_published.Mego_Reviews": 15,
-    "direct_single": 56,
-    "fb_skipped_cap": 55,
-    "lead_read.Deals3alMashy": 4000,
+    "lead_read.Mego_Reviews": 4020,
+    "lead_new.Mego_Reviews": 21,
+    "direct_image_source": 49,
+    "lead_published.Mego_Reviews": 16,
+    "direct_single": 58,
+    "fb_skipped_cap": 57,
+    "lead_read.Deals3alMashy": 4020,
     "lead_new.Deals3alMashy": 34,
     "lead_published.Deals3alMashy": 23,
-    "lead_read.EgyDiscounts": 3265,
+    "lead_read.EgyDiscounts": 3283,
     "lead_new.EgyDiscounts": 31,
-    "lead_read.AmazonEgyptOffers": 4000,
-    "lead_new.AmazonEgyptOffers": 27,
-    "direct_deferred_run_cap": 10,
-    "lead_published.AmazonEgyptOffers": 6,
+    "lead_read.AmazonEgyptOffers": 4020,
+    "lead_new.AmazonEgyptOffers": 29,
+    "direct_deferred_run_cap": 11,
+    "lead_published.AmazonEgyptOffers": 7,
     "direct_skip_duplicate_product": 9,
     "skip_on_channel": 33,
     "lead_published.EgyDiscounts": 15,
@@ -19129,17 +19136,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T16:20:34+02:00",
+   "at": "2026-12-26T16:26:08+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 2,
-    "skip_on_channel": 2
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -25855,6 +25867,14 @@
    "AmazonEgyptOffers/24528": {
     "h": "316343768b092286",
     "t": 1798294829.2007725
+   },
+   "Mego_Reviews/35038": {
+    "h": "36bd98e388132db3",
+    "t": 1798295133.4159958
+   },
+   "AmazonEgyptOffers/24529": {
+    "h": "3ac2be46e4bc396b",
+    "t": 1798295133.4159958
    }
   },
   "done": {
@@ -33902,6 +33922,24 @@
       "price": 809.0
      }
     }
+   },
+   "Mego_Reviews/35038": {
+    "t": 1798295133.4159958,
+    "deals": {
+     "B0BGF28KS1": {
+      "seg": "39508352fa97f14f",
+      "price": 409.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24529": {
+    "t": 1798295133.4159958,
+    "deals": {
+     "B0F4R3RDC7": {
+      "seg": "33f633cee3eacb34",
+      "price": 700.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33929,28 +33967,6 @@
    }
   },
   "published": {
-   "3626": {
-    "fp": "مشط تدليك كهربايي بوساده هواييه، يفك التشابك ويحد|154.00",
-    "hash": "acd8303d0c334b23",
-    "t": 1798035932.5684338,
-    "asin": "B0HG446LM7",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HG446LM7?tag=offershunte0f-21",
-    "price": 154.0,
-    "list_price": 241.0,
-    "disc": 36
-   },
-   "3627": {
-    "fp": "كريم بالجلسرين من ايفا سكين كير، 170 جم|63.00",
-    "hash": "8dbb371be07276fd",
-    "t": 1798035932.5684338,
-    "asin": "B00GKRTM38",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B00GKRTM38?tag=offershunte0f-21",
-    "price": 63.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3628": {
     "fp": "برطمان زجاج مربي الفراوله والفواكه من حلواني اخوان|34.99",
     "hash": "69db2ec90c763003",
@@ -39426,6 +39442,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B07RRQY8F5?tag=offershunte0f-21",
     "price": 169.99,
+    "list_price": null,
+    "disc": 0
+   },
+   "4126": {
+    "fp": "مكواه شعر سوكاني موديل sk 955|409.00",
+    "hash": "2b9e272e7460b36e",
+    "t": 1798295133.4159958,
+    "asin": "B0BGF28KS1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BGF28KS1?tag=offershunte0f-21",
+    "price": 409.0,
+    "list_price": 554.0,
+    "disc": 26
+   },
+   "4127": {
+    "fp": "سايل من ناتافيس للشعر التالف 300 مل|700.00",
+    "hash": "db27b6e014b65f89",
+    "t": 1798295133.4159958,
+    "asin": "B0F4R3RDC7",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F4R3RDC7?tag=offershunte0f-21",
+    "price": 700.0,
     "list_price": null,
     "disc": 0
    }
@@ -49000,6 +49038,33 @@
    "price": 234.0,
    "t": 1798294228.159414,
    "asin": "B0DT5HGZJQ"
+  },
+  "B0BGF28KS1": {
+   "tokens": [
+    "مكواه",
+    "شعر",
+    "سوكاني",
+    "موديل",
+    "sk",
+    "955"
+   ],
+   "price": 409.0,
+   "t": 1798295133.4159958,
+   "asin": "B0BGF28KS1"
+  },
+  "B0F4R3RDC7": {
+   "tokens": [
+    "سايل",
+    "من",
+    "ناتافيس",
+    "للشعر",
+    "التالف",
+    "300",
+    "مل"
+   ],
+   "price": 700.0,
+   "t": 1798295133.4159958,
+   "asin": "B0F4R3RDC7"
   }
  },
  "price_history": {
