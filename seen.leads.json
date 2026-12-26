@@ -13419,6 +13419,14 @@
   "B08WJNNS2Q": {
    "price": 189.0,
    "t": 1798293033.1138384
+  },
+  "B0BFN1VKXM": {
+   "price": 1651.0,
+   "t": 1798293636.9185221
+  },
+  "B0HL5BS5R5": {
+   "price": 99.0,
+   "t": 1798293646.7342548
   }
  },
  "fps": {
@@ -16336,13 +16344,12 @@
   "ميني بليندر كوب عصير المنزليه المحموله خلاط لاسلكي|450.00": 1798292132.2219212,
   "جيلي كريم بالكولاجين والنياسيناميد لمكافحه الشيخوخه من ميديكيوب|799.00": 1798292132.2219212,
   "لب بذور اليقطين من ابو عوف، 450 جرام|189.00": 1798293027.7991998,
-  "ال سي وايكيكي بوكسر قطن بقصه منتظمه للرجال،|299.00": 1798293339.3487027
+  "ال سي وايكيكي بوكسر قطن بقصه منتظمه للرجال،|299.00": 1798293339.3487027,
+  "ساعه يد للنساء من دانيال كلاين بعرض انالوج|1651.00": 1798293631.2331343,
+  "شرابات قصيره للرجال ديفاكتو فيت من القطن، طقم|99.00": 1798293631.2331343
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34877": 1798034429.0080423,
-   "Mego_Reviews/34878": 1798034429.0080423,
-   "Deals3alMashy/19561": 1798034429.0080423,
    "Deals3alMashy/19562": 1798034729.937678,
    "Deals3alMashy/19563": 1798034729.937678,
    "Mego_Reviews/34879": 1798035028.7861435,
@@ -17067,9 +17074,12 @@
    "Deals3alMashy/19832": 1798291833.5459604,
    "Deals3alMashy/19833": 1798292132.2219212,
    "EgyDiscounts/14563": 1798292132.2219212,
-   "Mego_Reviews/35037": 1798293027.7991998,
+   "Mego_Reviews/35037": 1798293631.2331343,
    "Deals3alMashy/19834": 1798293027.7991998,
-   "Deals3alMashy/19835": 1798293339.3487027
+   "Deals3alMashy/19835": 1798293339.3487027,
+   "Deals3alMashy/19836": 1798293631.2331343,
+   "Deals3alMashy/19837": 1798293631.2331343,
+   "Deals3alMashy/19838": 1798293631.2331343
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19073,46 +19083,49 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 3900,
-    "lead_new.Mego_Reviews": 19,
-    "direct_image_source": 41,
+    "lead_read.Mego_Reviews": 3920,
+    "lead_new.Mego_Reviews": 20,
+    "direct_image_source": 43,
     "lead_published.Mego_Reviews": 15,
-    "direct_single": 50,
-    "fb_skipped_cap": 50,
-    "lead_read.Deals3alMashy": 3900,
-    "lead_new.Deals3alMashy": 29,
-    "lead_published.Deals3alMashy": 19,
-    "lead_read.EgyDiscounts": 3175,
-    "lead_new.EgyDiscounts": 29,
-    "lead_read.AmazonEgyptOffers": 3900,
+    "direct_single": 52,
+    "fb_skipped_cap": 52,
+    "lead_read.Deals3alMashy": 3920,
+    "lead_new.Deals3alMashy": 32,
+    "lead_published.Deals3alMashy": 21,
+    "lead_read.EgyDiscounts": 3193,
+    "lead_new.EgyDiscounts": 30,
+    "lead_read.AmazonEgyptOffers": 3920,
     "lead_new.AmazonEgyptOffers": 20,
-    "direct_deferred_run_cap": 7,
+    "direct_deferred_run_cap": 8,
     "lead_published.AmazonEgyptOffers": 5,
     "direct_skip_duplicate_product": 9,
-    "skip_on_channel": 27,
+    "skip_on_channel": 29,
     "lead_published.EgyDiscounts": 14,
     "direct_grouped": 3,
     "direct_split": 40,
     "direct_image_source_split": 12,
-    "direct_edited_reprocess": 4,
+    "direct_edited_reprocess": 5,
     "direct_skip_quiet": 17,
     "direct_skip_review": 6,
     "direct_skip_fingerprint": 3
    }
   },
   "last_run": {
-   "at": "2026-12-26T15:55:53+02:00",
+   "at": "2026-12-26T16:00:58+02:00",
    "stats": {
+    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "skip_on_channel": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -25776,8 +25789,8 @@
     "t": 1798292132.2219212
    },
    "Mego_Reviews/35037": {
-    "h": "c77b57914cb31d9d",
-    "t": 1798293027.7991998
+    "h": "429564a01ed73958",
+    "t": 1798293631.2331343
    },
    "Deals3alMashy/19834": {
     "h": "7b9d3bec17e949af",
@@ -25786,6 +25799,18 @@
    "Deals3alMashy/19835": {
     "h": "610eef9701ec0b05",
     "t": 1798293339.3487027
+   },
+   "Deals3alMashy/19836": {
+    "h": "00a9492c78fbc3bb",
+    "t": 1798293631.2331343
+   },
+   "Deals3alMashy/19837": {
+    "h": "ecbe28f9882dc662",
+    "t": 1798293631.2331343
+   },
+   "Deals3alMashy/19838": {
+    "h": "ba2d9c1d62debecd",
+    "t": 1798293631.2331343
    }
   },
   "done": {
@@ -33709,10 +33734,10 @@
     }
    },
    "Mego_Reviews/35037": {
-    "t": 1798293027.7991998,
+    "t": 1798293631.2331343,
     "deals": {
      "B08WJNNS2Q": {
-      "seg": "9f83f4cb9106c2d9",
+      "seg": "0fec1eb474389e50",
       "price": 189.0
      }
     }
@@ -33732,6 +33757,33 @@
      "B0HJWJKP3B": {
       "seg": "bc56ba0f72ccb96b",
       "price": 299.0
+     }
+    }
+   },
+   "Deals3alMashy/19836": {
+    "t": 1798293631.2331343,
+    "deals": {
+     "B0G6Y87KSV": {
+      "seg": "636775e4bb39eee9",
+      "price": 195.0
+     }
+    }
+   },
+   "Deals3alMashy/19837": {
+    "t": 1798293631.2331343,
+    "deals": {
+     "B0BFN1VKXM": {
+      "seg": "49ea1ea333698138",
+      "price": 1651.0
+     }
+    }
+   },
+   "Deals3alMashy/19838": {
+    "t": 1798293631.2331343,
+    "deals": {
+     "B0HL5BS5R5": {
+      "seg": "689eb8ed5f53084e",
+      "price": 99.0
      }
     }
    }
@@ -33761,28 +33813,6 @@
    }
   },
   "published": {
-   "3620": {
-    "fp": "بلوزه جيرسي مطبوعه برقبه دايريه للرجال من ال|179.00",
-    "hash": "47beb278ca7ef5d1",
-    "t": 1798034729.937678,
-    "asin": "B0HJWD6TQQ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HJWD6TQQ?th=1&psc=1&tag=offershunte0f-21",
-    "price": 179.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3621": {
-    "fp": "3 كيلوا مسحوق فنش كلاسيك لغساله الاطباق 2|779.00",
-    "hash": "7d7db73aa40f67b3",
-    "t": 1798035028.7861435,
-    "asin": "B08WJQ2LM6",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJQ2LM6?th=1&tag=offershunte0f-21",
-    "price": 779.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3622": {
     "fp": "حليب بودره جولد المرحله الثالثه من اس 26،|566.00",
     "hash": "cf710c43247e0a3a",
@@ -39258,6 +39288,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0HJWJKP3B?th=1&psc=1&tag=offershunte0f-21",
     "price": 299.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4120": {
+    "fp": "ساعه يد للنساء من دانيال كلاين بعرض انالوج|1651.00",
+    "hash": "5ce8fa33362a290c",
+    "t": 1798293631.2331343,
+    "asin": "B0BFN1VKXM",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BFN1VKXM?th=1&psc=1&tag=offershunte0f-21",
+    "price": 1651.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4121": {
+    "fp": "شرابات قصيره للرجال ديفاكتو فيت من القطن، طقم|99.00",
+    "hash": "cf1b4b98da556d72",
+    "t": 1798293631.2331343,
+    "asin": "B0HL5BS5R5",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HL5BS5R5?th=1&psc=1&tag=offershunte0f-21",
+    "price": 99.0,
     "list_price": null,
     "disc": 0
    }
@@ -48742,6 +48794,49 @@
    "price": 299.0,
    "t": 1798293339.3487027,
    "asin": "B0HJWJKP3B"
+  },
+  "B0BFN1VKXM": {
+   "tokens": [
+    "ساعه",
+    "يد",
+    "للنساء",
+    "من",
+    "دانيال",
+    "كلاين",
+    "بعرض",
+    "انالوج",
+    "ومينا",
+    "بلون",
+    "اسود",
+    "وسوار",
+    "بلون",
+    "فضي",
+    "موديل",
+    "dk",
+    "13227"
+   ],
+   "price": 1651.0,
+   "t": 1798293631.2331343,
+   "asin": "B0BFN1VKXM"
+  },
+  "B0HL5BS5R5": {
+   "tokens": [
+    "شرابات",
+    "قصيره",
+    "للرجال",
+    "ديفاكتو",
+    "فيت",
+    "من",
+    "القطن",
+    "طقم",
+    "من",
+    "قطع",
+    "من",
+    "ديفاكتو"
+   ],
+   "price": 99.0,
+   "t": 1798293631.2331343,
+   "asin": "B0HL5BS5R5"
   }
  },
  "price_history": {
