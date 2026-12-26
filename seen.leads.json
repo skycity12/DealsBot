@@ -13355,6 +13355,14 @@
   "B0FL912YZN": {
    "price": 90.0,
    "t": 1798283432.1760652
+  },
+  "B0FXC75SJC": {
+   "price": 384.0,
+   "t": 1798283735.9835064
+  },
+  "B0H9YVYCC3": {
+   "price": 237.0,
+   "t": 1798283749.1769562
   }
  },
  "fps": {
@@ -16252,15 +16260,12 @@
   "جل استحمام بخلاصه زيت الافوكادو والاذريون من دوف|209.00": 1798281928.0469947,
   "تيشيرت عصري برقبه دايريه واكمام طويله للنساء من|306.00": 1798283127.5658154,
   "ثلاجه صغيره من بيكو موديل ts190210s، سعه 87|10499.00": 1798283127.5658154,
-  "بسكويت كريمه موز عبوه من 12 قطعه|90.00": 1798283426.3592982
+  "بسكويت كريمه موز عبوه من 12 قطعه|90.00": 1798283426.3592982,
+  "طقم ملابس داخليه حراريه انترلوك زغب داخلي للرجال|384.00": 1798283730.4615893,
+  "تونر مقشر بحمض الجليكوليك 200 مل مقشر يومي|237.00": 1798283730.4615893
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34862": 1798024243.169201,
-   "Mego_Reviews/34863": 1798024243.169201,
-   "AmazonEgyptOffers/24312": 1798024243.169201,
-   "AmazonEgyptOffers/24313": 1798024243.169201,
-   "AmazonEgyptOffers/24314": 1798024243.169201,
    "Mego_Reviews/34864": 1798024828.8718739,
    "Mego_Reviews/34865": 1798024828.8718739,
    "Mego_Reviews/34866": 1798025432.4717097,
@@ -17007,7 +17012,9 @@
    "EgyDiscounts/14556": 1798282540.6207829,
    "Deals3alMashy/19814": 1798283127.5658154,
    "Deals3alMashy/19815": 1798283127.5658154,
-   "Deals3alMashy/19816": 1798283426.3592982
+   "Deals3alMashy/19816": 1798283426.3592982,
+   "Deals3alMashy/19817": 1798283730.4615893,
+   "Deals3alMashy/19818": 1798283730.4615893
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19011,18 +19018,18 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 3220,
+    "lead_read.Mego_Reviews": 3240,
     "lead_new.Mego_Reviews": 12,
-    "direct_image_source": 22,
+    "direct_image_source": 24,
     "lead_published.Mego_Reviews": 10,
-    "direct_single": 30,
-    "fb_skipped_cap": 30,
-    "lead_read.Deals3alMashy": 3220,
-    "lead_new.Deals3alMashy": 9,
-    "lead_published.Deals3alMashy": 7,
-    "lead_read.EgyDiscounts": 2600,
+    "direct_single": 32,
+    "fb_skipped_cap": 32,
+    "lead_read.Deals3alMashy": 3240,
+    "lead_new.Deals3alMashy": 11,
+    "lead_published.Deals3alMashy": 9,
+    "lead_read.EgyDiscounts": 2617,
     "lead_new.EgyDiscounts": 23,
-    "lead_read.AmazonEgyptOffers": 3220,
+    "lead_read.AmazonEgyptOffers": 3240,
     "lead_new.AmazonEgyptOffers": 20,
     "direct_deferred_run_cap": 6,
     "lead_published.AmazonEgyptOffers": 5,
@@ -19038,16 +19045,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T13:10:39+02:00",
+   "at": "2026-12-26T13:15:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -25595,6 +25602,14 @@
    "Deals3alMashy/19816": {
     "h": "59a492ee58f575c7",
     "t": 1798283426.3592982
+   },
+   "Deals3alMashy/19817": {
+    "h": "cd0b6270221dd220",
+    "t": 1798283730.4615893
+   },
+   "Deals3alMashy/19818": {
+    "h": "94715be840f52176",
+    "t": 1798283730.4615893
    }
   },
   "done": {
@@ -33231,6 +33246,24 @@
       "price": 90.0
      }
     }
+   },
+   "Deals3alMashy/19817": {
+    "t": 1798283730.4615893,
+    "deals": {
+     "B0FXC75SJC": {
+      "seg": "f3e65050c53b408d",
+      "price": 384.0
+     }
+    }
+   },
+   "Deals3alMashy/19818": {
+    "t": 1798283730.4615893,
+    "deals": {
+     "B0H9YVYCC3": {
+      "seg": "ef61be3e1cf07cec",
+      "price": 237.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33258,28 +33291,6 @@
    }
   },
   "published": {
-   "3599": {
-    "fp": "فستان من جونيور|197.00",
-    "hash": "7d051f5abbcd2895",
-    "t": 1798029628.8987522,
-    "asin": "B0GQZKCZL2",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GQZKCZL2?th=1&psc=1&tag=offershunte0f-21",
-    "price": 197.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3600": {
-    "fp": "طقم اطباق عميقه من 3 قطع، بوله سلطه|230.00",
-    "hash": "2d6a02fb93833643",
-    "t": 1798029628.8987522,
-    "asin": "B0CZJTJ8PJ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CZJTJ8PJ?psc=1&tag=offershunte0f-21",
-    "price": 230.0,
-    "list_price": 408.0,
-    "disc": 43
-   },
    "3601": {
     "fp": "موبايل redmi note 17 4g نسخه ال256 جيجا|15999.00",
     "hash": "9bfd64efe49895e8",
@@ -38757,6 +38768,28 @@
     "price": 90.0,
     "list_price": null,
     "disc": 0
+   },
+   "4099": {
+    "fp": "طقم ملابس داخليه حراريه انترلوك زغب داخلي للرجال|384.00",
+    "hash": "fdb749e9decd93d4",
+    "t": 1798283730.4615893,
+    "asin": "B0FXC75SJC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FXC75SJC?th=1&psc=1&tag=offershunte0f-21",
+    "price": 384.0,
+    "list_price": 618.0,
+    "disc": 37
+   },
+   "4100": {
+    "fp": "تونر مقشر بحمض الجليكوليك 200 مل مقشر يومي|237.00",
+    "hash": "b96fbed7affe6a08",
+    "t": 1798283730.4615893,
+    "asin": "B0H9YVYCC3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H9YVYCC3?tag=offershunte0f-21",
+    "price": 237.0,
+    "list_price": 475.0,
+    "disc": 50
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -47869,6 +47902,59 @@
    "price": 90.0,
    "t": 1798283426.3592982,
    "asin": "B0FL912YZN"
+  },
+  "B0FXC75SJC": {
+   "tokens": [
+    "طقم",
+    "ملابس",
+    "داخليه",
+    "حراريه",
+    "انترلوك",
+    "زغب",
+    "داخلي",
+    "للرجال",
+    "من",
+    "قطونيل",
+    "عبوه",
+    "من",
+    "قطعتين"
+   ],
+   "price": 384.0,
+   "t": 1798283730.4615893,
+   "asin": "B0FXC75SJC"
+  },
+  "B0H9YVYCC3": {
+   "tokens": [
+    "تونر",
+    "مقشر",
+    "بحمض",
+    "الجليكوليك",
+    "200",
+    "مل",
+    "مقشر",
+    "يومي",
+    "للوجه",
+    "بدرجه",
+    "حموضه",
+    "ph",
+    "يفتح",
+    "ويوحد",
+    "لون",
+    "البشره",
+    "وينعم",
+    "ملمسها",
+    "ويعزز",
+    "اشراقتها",
+    "مناسب",
+    "لجميع",
+    "انواع",
+    "البشره",
+    "من",
+    "ناتافيس"
+   ],
+   "price": 237.0,
+   "t": 1798283730.4615893,
+   "asin": "B0H9YVYCC3"
   }
  },
  "price_history": {
