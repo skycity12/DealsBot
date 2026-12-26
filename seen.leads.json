@@ -17043,7 +17043,8 @@
    "Deals3alMashy/19828": 1798290334.5534403,
    "EgyDiscounts/14560": 1798290334.5534403,
    "Deals3alMashy/19829": 1798290646.128235,
-   "EgyDiscounts/14561": 1798290646.128235
+   "EgyDiscounts/14561": 1798290646.128235,
+   "Deals3alMashy/19830": 1798290932.0355973
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19047,22 +19048,22 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 3700,
+    "lead_read.Mego_Reviews": 3720,
     "lead_new.Mego_Reviews": 17,
     "direct_image_source": 36,
     "lead_published.Mego_Reviews": 14,
     "direct_single": 45,
     "fb_skipped_cap": 45,
-    "lead_read.Deals3alMashy": 3700,
-    "lead_new.Deals3alMashy": 23,
+    "lead_read.Deals3alMashy": 3720,
+    "lead_new.Deals3alMashy": 24,
     "lead_published.Deals3alMashy": 16,
-    "lead_read.EgyDiscounts": 2996,
+    "lead_read.EgyDiscounts": 3013,
     "lead_new.EgyDiscounts": 27,
-    "lead_read.AmazonEgyptOffers": 3700,
+    "lead_read.AmazonEgyptOffers": 3720,
     "lead_new.AmazonEgyptOffers": 20,
     "direct_deferred_run_cap": 7,
     "lead_published.AmazonEgyptOffers": 5,
-    "direct_skip_duplicate_product": 8,
+    "direct_skip_duplicate_product": 9,
     "skip_on_channel": 23,
     "lead_published.EgyDiscounts": 13,
     "direct_grouped": 3,
@@ -19075,19 +19076,15 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T15:11:16+02:00",
+   "at": "2026-12-26T15:15:35+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "direct_skip_duplicate_product": 1,
     "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 1,
-    "lead_published.EgyDiscounts": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -25721,6 +25718,10 @@
    "EgyDiscounts/14561": {
     "h": "a5a2220da97df893",
     "t": 1798290646.128235
+   },
+   "Deals3alMashy/19830": {
+    "h": "6fe17b597188acf8",
+    "t": 1798290932.0355973
    }
   },
   "done": {
@@ -33577,6 +33578,15 @@
      "B0DD3DZ5MB": {
       "seg": "8a0ec2f540d3c213",
       "price": 73.0
+     }
+    }
+   },
+   "Deals3alMashy/19830": {
+    "t": 1798290932.0355973,
+    "deals": {
+     "B08Y8Z8BGG": {
+      "seg": "ff74ba7cc412deda",
+      "price": 110.0
      }
     }
    }
