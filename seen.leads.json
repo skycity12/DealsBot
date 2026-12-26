@@ -11865,8 +11865,8 @@
    "t": 1798029962.318202
   },
   "B07RRQY8F5": {
-   "price": 169.0,
-   "t": 1798030237.355216
+   "price": 169.99,
+   "t": 1798294249.436824
   },
   "B0DFCMFD8J": {
    "price": 19190.0,
@@ -13435,6 +13435,10 @@
   "B0GCX1KPYW": {
    "price": 175.0,
    "t": 1798293980.5137424
+  },
+  "B0DT5HGZJQ": {
+   "price": 234.0,
+   "t": 1798294234.5317383
   }
  },
  "fps": {
@@ -16356,12 +16360,12 @@
   "ساعه يد للنساء من دانيال كلاين بعرض انالوج|1651.00": 1798293631.2331343,
   "شرابات قصيره للرجال ديفاكتو فيت من القطن، طقم|99.00": 1798293631.2331343,
   "مطحنه توابل خشبيه 16 5 سم بيج|151.00": 1798293928.5988262,
-  "مكمل غذايي ماجبليند خليط مغنيسيوم 5 في 1|175.00": 1798293928.5988262
+  "مكمل غذايي ماجبليند خليط مغنيسيوم 5 في 1|175.00": 1798293928.5988262,
+  "تيشرت مخطط بتصميم حديث للرجال من كوتون|234.00": 1798294228.159414,
+  "ريحانه ارز مصري ابيض 5 kg|169.99": 1798294228.159414
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34879": 1798035028.7861435,
-   "Mego_Reviews/34880": 1798035028.7861435,
    "Deals3alMashy/19564": 1798035334.3012164,
    "Deals3alMashy/19565": 1798035334.3012164,
    "Deals3alMashy/19566": 1798035634.939532,
@@ -17089,7 +17093,10 @@
    "Deals3alMashy/19837": 1798293631.2331343,
    "Deals3alMashy/19838": 1798293631.2331343,
    "Deals3alMashy/19839": 1798293928.5988262,
-   "EgyDiscounts/14564": 1798293928.5988262
+   "EgyDiscounts/14564": 1798293928.5988262,
+   "Deals3alMashy/19840": 1798294228.159414,
+   "AmazonEgyptOffers/24524": 1798294228.159414,
+   "AmazonEgyptOffers/24525": 1798294228.159414
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19093,23 +19100,23 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 3940,
+    "lead_read.Mego_Reviews": 3960,
     "lead_new.Mego_Reviews": 20,
-    "direct_image_source": 45,
+    "direct_image_source": 47,
     "lead_published.Mego_Reviews": 15,
-    "direct_single": 54,
-    "fb_skipped_cap": 53,
-    "lead_read.Deals3alMashy": 3940,
-    "lead_new.Deals3alMashy": 33,
-    "lead_published.Deals3alMashy": 22,
-    "lead_read.EgyDiscounts": 3211,
+    "direct_single": 56,
+    "fb_skipped_cap": 55,
+    "lead_read.Deals3alMashy": 3960,
+    "lead_new.Deals3alMashy": 34,
+    "lead_published.Deals3alMashy": 23,
+    "lead_read.EgyDiscounts": 3229,
     "lead_new.EgyDiscounts": 31,
-    "lead_read.AmazonEgyptOffers": 3940,
-    "lead_new.AmazonEgyptOffers": 22,
+    "lead_read.AmazonEgyptOffers": 3960,
+    "lead_new.AmazonEgyptOffers": 24,
     "direct_deferred_run_cap": 10,
-    "lead_published.AmazonEgyptOffers": 5,
+    "lead_published.AmazonEgyptOffers": 6,
     "direct_skip_duplicate_product": 9,
-    "skip_on_channel": 29,
+    "skip_on_channel": 30,
     "lead_published.EgyDiscounts": 15,
     "direct_grouped": 3,
     "direct_split": 40,
@@ -19121,7 +19128,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T16:06:35+02:00",
+   "at": "2026-12-26T16:10:57+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19130,13 +19137,13 @@
     "direct_image_source": 2,
     "lead_published.Deals3alMashy": 1,
     "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 1,
-    "lead_published.EgyDiscounts": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 2,
-    "direct_deferred_run_cap": 2
+    "skip_on_channel": 1,
+    "lead_published.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -25828,6 +25835,18 @@
    "EgyDiscounts/14564": {
     "h": "a488f9788c45c7aa",
     "t": 1798293928.5988262
+   },
+   "Deals3alMashy/19840": {
+    "h": "319ecdf5191702d6",
+    "t": 1798294228.159414
+   },
+   "AmazonEgyptOffers/24524": {
+    "h": "cab4467b942c87a4",
+    "t": 1798294228.159414
+   },
+   "AmazonEgyptOffers/24525": {
+    "h": "a8599a6f8be6e120",
+    "t": 1798294228.159414
    }
   },
   "done": {
@@ -33821,6 +33840,33 @@
       "price": 175.0
      }
     }
+   },
+   "Deals3alMashy/19840": {
+    "t": 1798294228.159414,
+    "deals": {
+     "B0DT5HGZJQ": {
+      "seg": "211b2cee78fb5bdb",
+      "price": 234.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24524": {
+    "t": 1798294228.159414,
+    "deals": {
+     "B08WJNNS2Q": {
+      "seg": "bff09a2e8974f4df",
+      "price": 189.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24525": {
+    "t": 1798294228.159414,
+    "deals": {
+     "B07RRQY8F5": {
+      "seg": "f6262a4b3107fe6d",
+      "price": 169.99
+     }
+    }
    }
   },
   "repairs": {
@@ -33848,28 +33894,6 @@
    }
   },
   "published": {
-   "3624": {
-    "fp": "عبوات شفرات حلاقه حورس من 5 شفرات مع|300.00",
-    "hash": "639b0f6d38c94bb7",
-    "t": 1798035334.3012164,
-    "asin": "B0F9X58Y9Z",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0F9X58Y9Z?psc=1&tag=offershunte0f-21",
-    "price": 300.0,
-    "list_price": 500.0,
-    "disc": 40
-   },
-   "3625": {
-    "fp": "ديفاكتو بنطلون تشينو كاجوال بقصه ضيقه للرجال b2089ax|535.00",
-    "hash": "8d6638bfbcae0160",
-    "t": 1798035634.939532,
-    "asin": "B07XBZWM45",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07XBZWM45?tag=offershunte0f-21",
-    "price": 535.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3626": {
     "fp": "مشط تدليك كهربايي بوساده هواييه، يفك التشابك ويحد|154.00",
     "hash": "acd8303d0c334b23",
@@ -39347,6 +39371,28 @@
     "price": 175.0,
     "list_price": 250.0,
     "disc": 30
+   },
+   "4124": {
+    "fp": "تيشرت مخطط بتصميم حديث للرجال من كوتون|234.00",
+    "hash": "5f94f024266ed729",
+    "t": 1798294228.159414,
+    "asin": "B0DT5HGZJQ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DT5HGZJQ?th=1&psc=1&tag=offershunte0f-21",
+    "price": 234.0,
+    "list_price": 382.0,
+    "disc": 38
+   },
+   "4125": {
+    "fp": "ريحانه ارز مصري ابيض 5 kg|169.99",
+    "hash": "a054c5b111eba6bd",
+    "t": 1798294228.159414,
+    "asin": "B07RRQY8F5",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07RRQY8F5?tag=offershunte0f-21",
+    "price": 169.99,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -40670,13 +40716,14 @@
   },
   "B07RRQY8F5": {
    "tokens": [
-    "5ك",
-    "رز",
-    "من",
-    "ريحانه"
+    "ريحانه",
+    "ارز",
+    "مصري",
+    "ابيض",
+    "kg"
    ],
-   "price": 169.0,
-   "t": 1798030230.906704,
+   "price": 169.99,
+   "t": 1798294228.159414,
    "asin": "B07RRQY8F5"
   },
   "B0DFCMFD8J": {
@@ -48904,6 +48951,20 @@
    "price": 175.0,
    "t": 1798293928.5988262,
    "asin": "B0GCX1KPYW"
+  },
+  "B0DT5HGZJQ": {
+   "tokens": [
+    "تيشرت",
+    "مخطط",
+    "بتصميم",
+    "حديث",
+    "للرجال",
+    "من",
+    "كوتون"
+   ],
+   "price": 234.0,
+   "t": 1798294228.159414,
+   "asin": "B0DT5HGZJQ"
   }
  },
  "price_history": {
