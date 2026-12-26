@@ -13671,6 +13671,10 @@
   "B0H5DRB4XN": {
    "price": 290.0,
    "t": 1798322739.3206496
+  },
+  "B0DFMDWBSZ": {
+   "price": 9689.0,
+   "t": 1798325152.971204
   }
  },
  "fps": {
@@ -16668,12 +16672,12 @@
   "مبرد مايي redragon ccw 3014 360mm|2947.00": 1798321833.7446084,
   "شامبو جراند كلير المضاد للقشره|290.00": 1798322729.8597856,
   "مسحوق غسيل جل فيلفيتا 1 5 كجم|65.00": 1798323031.5962448,
-  "موبايل شاومي ريدمي 17، رام 4gb تخزين 256gb،|10999.00": 1798324543.0502572
+  "موبايل شاومي ريدمي 17، رام 4gb تخزين 256gb،|10999.00": 1798324543.0502572,
+  "جهاز مشي محمول 3 في 1 للاستخدام تحت|9689.00": 1798325146.4616866
  },
  "leads": {
   "posts": {
    "Mego_Reviews/34914": 1798076728.9128919,
-   "Deals3alMashy/19618": 1798065942.7047372,
    "EgyDiscounts/14445": 1798066530.2183352,
    "EgyDiscounts/14446": 1798067132.5220113,
    "Deals3alMashy/19619": 1798067430.1593752,
@@ -17379,7 +17383,8 @@
    "EgyDiscounts/14579": 1798323628.9103806,
    "Mego_Reviews/35058": 1798324543.0502572,
    "Deals3alMashy/19869": 1798324543.0502572,
-   "Mego_Reviews/35059": 1798324829.601539
+   "Mego_Reviews/35059": 1798324829.601539,
+   "Deals3alMashy/19870": 1798325146.4616866
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19389,33 +19394,36 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 200,
+    "lead_read.Mego_Reviews": 220,
     "lead_new.Mego_Reviews": 2,
-    "lead_read.Deals3alMashy": 200,
-    "lead_new.Deals3alMashy": 1,
-    "lead_read.EgyDiscounts": 135,
+    "lead_read.Deals3alMashy": 220,
+    "lead_new.Deals3alMashy": 2,
+    "lead_read.EgyDiscounts": 147,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 200,
+    "lead_read.AmazonEgyptOffers": 220,
     "lead_new.AmazonEgyptOffers": 2,
-    "direct_image_source": 4,
+    "direct_image_source": 5,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 4,
-    "fb_skipped_cap": 4,
+    "direct_single": 5,
+    "fb_skipped_cap": 5,
     "direct_split": 2,
     "skip_on_channel": 2,
     "direct_skip_review": 1,
     "lead_published.Mego_Reviews": 1,
-    "lead_published.Deals3alMashy": 1
+    "lead_published.Deals3alMashy": 2
    }
   },
   "last_run": {
-   "at": "2026-12-27T00:40:32+02:00",
+   "at": "2026-12-27T00:46:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 12,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -26583,6 +26591,10 @@
    "Mego_Reviews/35059": {
     "h": "8aea8349120ee26a",
     "t": 1798324829.601539
+   },
+   "Deals3alMashy/19870": {
+    "h": "14c5641800c82b50",
+    "t": 1798325146.4616866
    }
   },
   "done": {
@@ -35705,6 +35717,15 @@
       "price": 66.0
      }
     }
+   },
+   "Deals3alMashy/19870": {
+    "t": 1798325146.4616866,
+    "deals": {
+     "B0DFMDWBSZ": {
+      "seg": "72ff6ba9a77a5a3b",
+      "price": 9689.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35732,17 +35753,6 @@
    }
   },
   "published": {
-   "3709": {
-    "fp": "كبد دجاج وجزارد طازج من مفازه، 500 جرام|64.00",
-    "hash": "80e7817e6bf88993",
-    "t": 1798059631.3608503,
-    "asin": "B0FWCBPXVL",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FWCBPXVL?tag=offershunte0f-21",
-    "price": 64.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3710": {
     "fp": "فريش غساله صحون 60 سم، 13 اعداد، تحكم|16299.00",
     "hash": "d624ca917031f850",
@@ -41231,6 +41241,17 @@
     "price": 10999.0,
     "list_price": 13299.0,
     "disc": 17
+   },
+   "4209": {
+    "fp": "جهاز مشي محمول 3 في 1 للاستخدام تحت|9689.00",
+    "hash": "73225d09595bc9ee",
+    "t": 1798325146.4616866,
+    "asin": "B0DFMDWBSZ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DFMDWBSZ?th=1&psc=1&tag=offershunte0f-21",
+    "price": 9689.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -51884,6 +51905,26 @@
    "price": 10999.0,
    "t": 1798324543.0502572,
    "asin": "B0HGBDCK6M"
+  },
+  "B0DFMDWBSZ": {
+   "tokens": [
+    "جهاز",
+    "مشي",
+    "محمول",
+    "في",
+    "للاستخدام",
+    "تحت",
+    "المكتب",
+    "والمنزل",
+    "من",
+    "سبيراكس",
+    "سعه",
+    "140",
+    "كيلوجرام"
+   ],
+   "price": 9689.0,
+   "t": 1798325146.4616866,
+   "asin": "B0DFMDWBSZ"
   }
  },
  "price_history": {
