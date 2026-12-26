@@ -4277,8 +4277,8 @@
    "t": 1796801146.7139575
   },
   "B08WJMRLWL": {
-   "price": 47.0,
-   "t": 1797964874.1684773
+   "price": 44.0,
+   "t": 1798300539.7695885
   },
   "B093K1ZM1J": {
    "price": 182.0,
@@ -16442,13 +16442,11 @@
   "دباسه من حايط خشب سيمبا اسود موديل ts13h|284.00": 1798299331.3787465,
   "3 ماكينات حلاقه فلامينجو للنساء من ايليت|19.00": 1798299650.1479902,
   "لمبه فانوس خلفي ذكيه للحمايه والسلامه للدراجه الجبليه|92.00": 1798299650.1479902,
-  "قميص كاجوال عصري منسوج بقصه عاديه ورقبه قميص|240.00": 1798299930.479408
+  "قميص كاجوال عصري منسوج بقصه عاديه ورقبه قميص|240.00": 1798299930.479408,
+  "بسكويت بيسكو مصر سوبر لوكس بالطعم الساده، 12|44.00": 1798300533.6725488
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14426": 1798041034.0177305,
-   "Mego_Reviews/34884": 1798041330.5229428,
-   "Deals3alMashy/19572": 1798041330.5229428,
    "Mego_Reviews/34885": 1798041637.683386,
    "Deals3alMashy/19573": 1798041932.7281857,
    "Mego_Reviews/34886": 1798042231.6544087,
@@ -17173,7 +17171,8 @@
    "Mego_Reviews/35040": 1798299650.1479902,
    "Deals3alMashy/19841": 1798299650.1479902,
    "Deals3alMashy/19842": 1798299930.479408,
-   "Deals3alMashy/19843": 1798299930.479408
+   "Deals3alMashy/19843": 1798299930.479408,
+   "Mego_Reviews/35041": 1798300533.6725488
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19177,18 +19176,18 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 4360,
-    "lead_new.Mego_Reviews": 23,
-    "direct_image_source": 64,
-    "lead_published.Mego_Reviews": 18,
-    "direct_single": 72,
+    "lead_read.Mego_Reviews": 4380,
+    "lead_new.Mego_Reviews": 24,
+    "direct_image_source": 65,
+    "lead_published.Mego_Reviews": 19,
+    "direct_single": 73,
     "fb_skipped_cap": 72,
-    "lead_read.Deals3alMashy": 4360,
+    "lead_read.Deals3alMashy": 4380,
     "lead_new.Deals3alMashy": 37,
     "lead_published.Deals3alMashy": 25,
-    "lead_read.EgyDiscounts": 3589,
+    "lead_read.EgyDiscounts": 3607,
     "lead_new.EgyDiscounts": 32,
-    "lead_read.AmazonEgyptOffers": 4360,
+    "lead_read.AmazonEgyptOffers": 4380,
     "lead_new.AmazonEgyptOffers": 44,
     "direct_deferred_run_cap": 13,
     "lead_published.AmazonEgyptOffers": 18,
@@ -19205,10 +19204,13 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T17:50:30+02:00",
+   "at": "2026-12-26T17:56:19+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
@@ -26014,6 +26016,10 @@
    "Deals3alMashy/19843": {
     "h": "90c2bd7f5a30869b",
     "t": 1798299930.479408
+   },
+   "Mego_Reviews/35041": {
+    "h": "f3c8b4669b937bbf",
+    "t": 1798300533.6725488
    }
   },
   "done": {
@@ -34274,6 +34280,15 @@
       "price": 240.0
      }
     }
+   },
+   "Mego_Reviews/35041": {
+    "t": 1798300533.6725488,
+    "deals": {
+     "B08WJMRLWL": {
+      "seg": "5244ecebb6ce1463",
+      "price": 44.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34301,17 +34316,6 @@
    }
   },
   "published": {
-   "3643": {
-    "fp": null,
-    "hash": "1c4a907fec59cc25",
-    "t": 1798043429.4658275,
-    "asin": "grp:284da8b4bed53efe",
-    "img": "source",
-    "link": "https://www.amazon.eg/-/en/promotion/psp/A1NTTAV9A772FV?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3644": {
     "fp": "برطمان مخلل مختلط من العجيبي، 1 كيلوجرام|38.00",
     "hash": "f0620dbfdc0879fe",
@@ -39798,6 +39802,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FKHFNP7F?tag=offershunte0f-21",
     "price": 240.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4143": {
+    "fp": "بسكويت بيسكو مصر سوبر لوكس بالطعم الساده، 12|44.00",
+    "hash": "17d17f21cfa19896",
+    "t": 1798300533.6725488,
+    "asin": "B08WJMRLWL",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJMRLWL?tag=offershunte0f-21",
+    "price": 44.0,
     "list_price": null,
     "disc": 0
    }
@@ -49629,6 +49644,22 @@
    "price": 240.0,
    "t": 1798299930.479408,
    "asin": "B0FKHFNP7F"
+  },
+  "B08WJMRLWL": {
+   "tokens": [
+    "بسكويت",
+    "بيسكو",
+    "مصر",
+    "سوبر",
+    "لوكس",
+    "بالطعم",
+    "الساده",
+    "12",
+    "قطعه"
+   ],
+   "price": 44.0,
+   "t": 1798300533.6725488,
+   "asin": "B08WJMRLWL"
   }
  },
  "price_history": {
