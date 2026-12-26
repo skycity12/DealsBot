@@ -13515,6 +13515,10 @@
   "B08WJJJ9GT": {
    "price": 54.0,
    "t": 1798301156.1039133
+  },
+  "B09YRQJ9ZK": {
+   "price": 190.0,
+   "t": 1798302337.0317624
   }
  },
  "fps": {
@@ -16460,11 +16464,11 @@
   "قاري بطاقات متعدد البطاقات 3 في 1 بواجهه|966.00": 1798300827.0407953,
   "سايل منظف النوافذ والزجاج من بيوركس، 550 مل|28.00": 1798301131.7466137,
   "حليب التمر من سيريلاك، 125 جرام|54.00": 1798301131.7466137,
-  "اوكسي 8 كجم 1 كجم|404.00": 1798301429.1939301
+  "اوكسي 8 كجم 1 كجم|404.00": 1798301429.1939301,
+  "قلم تحديد الشفاه مات كومفورت 8 ساعات 02|190.00": 1798302327.965635
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34887": 1798043130.2980626,
    "Mego_Reviews/34888": 1798043743.226105,
    "Mego_Reviews/34889": 1798043429.4658275,
    "Deals3alMashy/19576": 1798043743.226105,
@@ -17193,7 +17197,8 @@
    "AmazonEgyptOffers/24546": 1798301131.7466137,
    "AmazonEgyptOffers/24547": 1798301131.7466137,
    "Mego_Reviews/35042": 1798301429.1939301,
-   "Mego_Reviews/35043": 1798301429.1939301
+   "Mego_Reviews/35043": 1798301429.1939301,
+   "AmazonEgyptOffers/24548": 1798302327.965635
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19197,21 +19202,21 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 4480,
+    "lead_read.Mego_Reviews": 4500,
     "lead_new.Mego_Reviews": 26,
-    "direct_image_source": 70,
+    "direct_image_source": 71,
     "lead_published.Mego_Reviews": 20,
-    "direct_single": 78,
-    "fb_skipped_cap": 77,
-    "lead_read.Deals3alMashy": 4480,
+    "direct_single": 79,
+    "fb_skipped_cap": 78,
+    "lead_read.Deals3alMashy": 4500,
     "lead_new.Deals3alMashy": 38,
     "lead_published.Deals3alMashy": 26,
-    "lead_read.EgyDiscounts": 3697,
+    "lead_read.EgyDiscounts": 3715,
     "lead_new.EgyDiscounts": 33,
-    "lead_read.AmazonEgyptOffers": 4480,
-    "lead_new.AmazonEgyptOffers": 50,
+    "lead_read.AmazonEgyptOffers": 4500,
+    "lead_new.AmazonEgyptOffers": 51,
     "direct_deferred_run_cap": 14,
-    "lead_published.AmazonEgyptOffers": 21,
+    "lead_published.AmazonEgyptOffers": 22,
     "direct_skip_duplicate_product": 9,
     "skip_on_channel": 40,
     "lead_published.EgyDiscounts": 15,
@@ -19225,7 +19230,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T18:20:31+02:00",
+   "at": "2026-12-26T18:25:43+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19234,7 +19239,11 @@
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -26074,6 +26083,10 @@
    "Mego_Reviews/35043": {
     "h": "731b90b54c3360d1",
     "t": 1798301429.1939301
+   },
+   "AmazonEgyptOffers/24548": {
+    "h": "d53a3cabb8f6e6f7",
+    "t": 1798302327.965635
    }
   },
   "done": {
@@ -34428,6 +34441,15 @@
       "price": 404.0
      }
     }
+   },
+   "AmazonEgyptOffers/24548": {
+    "t": 1798302327.965635,
+    "deals": {
+     "B09YRQJ9ZK": {
+      "seg": "b4890e1684b19044",
+      "price": 190.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34455,17 +34477,6 @@
    }
   },
   "published": {
-   "3649": {
-    "fp": "بنطلون كاروت مرتفع الخصر برباط للنساء من كوتون|255.00",
-    "hash": "f77ea3b866da3340",
-    "t": 1798045232.7330887,
-    "asin": "B0CZ3MJM66",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CZ3MJM66?tag=offershunte0f-21",
-    "price": 255.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3650": {
     "fp": null,
     "hash": "971c091cf8c20803",
@@ -39952,6 +39963,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0B433G4MV?tag=offershunte0f-21",
     "price": 404.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4149": {
+    "fp": "قلم تحديد الشفاه مات كومفورت 8 ساعات 02|190.00",
+    "hash": "30b352282b791332",
+    "t": 1798302327.965635,
+    "asin": "B09YRQJ9ZK",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09YRQJ9ZK?tag=offershunte0f-21",
+    "price": 190.0,
     "list_price": null,
     "disc": 0
    }
@@ -49844,6 +49866,23 @@
    "price": 54.0,
    "t": 1798301131.7466137,
    "asin": "B08WJJJ9GT"
+  },
+  "B09YRQJ9ZK": {
+   "tokens": [
+    "قلم",
+    "تحديد",
+    "الشفاه",
+    "مات",
+    "كومفورت",
+    "ساعات",
+    "02",
+    "سموث",
+    "جلايد",
+    "الملمس"
+   ],
+   "price": 190.0,
+   "t": 1798302327.965635,
+   "asin": "B09YRQJ9ZK"
   }
  },
  "price_history": {
