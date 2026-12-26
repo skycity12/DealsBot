@@ -13499,6 +13499,10 @@
   "B08KZNVB88": {
    "price": 92.0,
    "t": 1798299672.672628
+  },
+  "B0FKHFNP7F": {
+   "price": 240.0,
+   "t": 1798299936.4020193
   }
  },
  "fps": {
@@ -16437,12 +16441,11 @@
   "غطاء مقعد تواليت للسفر للاستعمال مره واحده مقاوم|83.00": 1798299331.3787465,
   "دباسه من حايط خشب سيمبا اسود موديل ts13h|284.00": 1798299331.3787465,
   "3 ماكينات حلاقه فلامينجو للنساء من ايليت|19.00": 1798299650.1479902,
-  "لمبه فانوس خلفي ذكيه للحمايه والسلامه للدراجه الجبليه|92.00": 1798299650.1479902
+  "لمبه فانوس خلفي ذكيه للحمايه والسلامه للدراجه الجبليه|92.00": 1798299650.1479902,
+  "قميص كاجوال عصري منسوج بقصه عاديه ورقبه قميص|240.00": 1798299930.479408
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24346": 1798040728.4719975,
-   "AmazonEgyptOffers/24347": 1798040728.4719975,
    "EgyDiscounts/14426": 1798041034.0177305,
    "Mego_Reviews/34884": 1798041330.5229428,
    "Deals3alMashy/19572": 1798041330.5229428,
@@ -17168,7 +17171,9 @@
    "AmazonEgyptOffers/24541": 1798299331.3787465,
    "AmazonEgyptOffers/24542": 1798299331.3787465,
    "Mego_Reviews/35040": 1798299650.1479902,
-   "Deals3alMashy/19841": 1798299650.1479902
+   "Deals3alMashy/19841": 1798299650.1479902,
+   "Deals3alMashy/19842": 1798299930.479408,
+   "Deals3alMashy/19843": 1798299930.479408
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19172,23 +19177,23 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 4320,
+    "lead_read.Mego_Reviews": 4340,
     "lead_new.Mego_Reviews": 23,
-    "direct_image_source": 63,
+    "direct_image_source": 64,
     "lead_published.Mego_Reviews": 18,
-    "direct_single": 71,
-    "fb_skipped_cap": 71,
-    "lead_read.Deals3alMashy": 4320,
-    "lead_new.Deals3alMashy": 35,
-    "lead_published.Deals3alMashy": 24,
-    "lead_read.EgyDiscounts": 3553,
+    "direct_single": 72,
+    "fb_skipped_cap": 72,
+    "lead_read.Deals3alMashy": 4340,
+    "lead_new.Deals3alMashy": 37,
+    "lead_published.Deals3alMashy": 25,
+    "lead_read.EgyDiscounts": 3571,
     "lead_new.EgyDiscounts": 32,
-    "lead_read.AmazonEgyptOffers": 4320,
+    "lead_read.AmazonEgyptOffers": 4340,
     "lead_new.AmazonEgyptOffers": 44,
     "direct_deferred_run_cap": 13,
     "lead_published.AmazonEgyptOffers": 18,
     "direct_skip_duplicate_product": 9,
-    "skip_on_channel": 36,
+    "skip_on_channel": 37,
     "lead_published.EgyDiscounts": 15,
     "direct_grouped": 4,
     "direct_split": 47,
@@ -19200,17 +19205,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T17:41:22+02:00",
+   "at": "2026-12-26T17:45:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 2,
+    "skip_on_channel": 1,
+    "direct_image_source": 1,
     "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -26006,6 +26011,14 @@
    "Deals3alMashy/19841": {
     "h": "13ee06d2e944fe63",
     "t": 1798299650.1479902
+   },
+   "Deals3alMashy/19842": {
+    "h": "c8495cb3d3187d48",
+    "t": 1798299930.479408
+   },
+   "Deals3alMashy/19843": {
+    "h": "90c2bd7f5a30869b",
+    "t": 1798299930.479408
    }
   },
   "done": {
@@ -34248,6 +34261,24 @@
       "price": 92.0
      }
     }
+   },
+   "Deals3alMashy/19842": {
+    "t": 1798299930.479408,
+    "deals": {
+     "B0BGF28KS1": {
+      "seg": "c8d4a5a901738256",
+      "price": 409.0
+     }
+    }
+   },
+   "Deals3alMashy/19843": {
+    "t": 1798299930.479408,
+    "deals": {
+     "B0FKHFNP7F": {
+      "seg": "aed7d0497ac52f5f",
+      "price": 240.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34275,17 +34306,6 @@
    }
   },
   "published": {
-   "3642": {
-    "fp": null,
-    "hash": "45da23628b425b1e",
-    "t": 1798042829.4085352,
-    "asin": "grp:f6e9f8a36f679225",
-    "img": "source",
-    "link": "https://www.amazon.eg/promotion/psp/A1NTTAV9A772FV?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3643": {
     "fp": null,
     "hash": "1c4a907fec59cc25",
@@ -39774,6 +39794,17 @@
     "price": 92.0,
     "list_price": 295.0,
     "disc": 68
+   },
+   "4142": {
+    "fp": "قميص كاجوال عصري منسوج بقصه عاديه ورقبه قميص|240.00",
+    "hash": "21d71d34e25281df",
+    "t": 1798299930.479408,
+    "asin": "B0FKHFNP7F",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FKHFNP7F?tag=offershunte0f-21",
+    "price": 240.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -49582,6 +49613,27 @@
    "price": 92.0,
    "t": 1798299650.1479902,
    "asin": "B08KZNVB88"
+  },
+  "B0FKHFNP7F": {
+   "tokens": [
+    "قميص",
+    "كاجوال",
+    "عصري",
+    "منسوج",
+    "بقصه",
+    "عاديه",
+    "ورقبه",
+    "قميص",
+    "واكمام",
+    "قصيره",
+    "للنساء",
+    "f1659ax",
+    "من",
+    "ديفاكتو"
+   ],
+   "price": 240.0,
+   "t": 1798299930.479408,
+   "asin": "B0FKHFNP7F"
   }
  },
  "price_history": {
