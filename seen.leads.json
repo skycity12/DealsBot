@@ -17110,7 +17110,8 @@
    "Mego_Reviews/35038": 1798295133.4159958,
    "AmazonEgyptOffers/24529": 1798295133.4159958,
    "AmazonEgyptOffers/24530": 1798295430.2443287,
-   "AmazonEgyptOffers/24531": 1798295430.2443287
+   "AmazonEgyptOffers/24531": 1798295430.2443287,
+   "AmazonEgyptOffers/24532": 1798295735.5536923
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19114,23 +19115,23 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 4040,
+    "lead_read.Mego_Reviews": 4060,
     "lead_new.Mego_Reviews": 21,
     "direct_image_source": 51,
     "lead_published.Mego_Reviews": 16,
     "direct_single": 59,
     "fb_skipped_cap": 59,
-    "lead_read.Deals3alMashy": 4040,
+    "lead_read.Deals3alMashy": 4060,
     "lead_new.Deals3alMashy": 34,
     "lead_published.Deals3alMashy": 23,
-    "lead_read.EgyDiscounts": 3301,
+    "lead_read.EgyDiscounts": 3319,
     "lead_new.EgyDiscounts": 31,
-    "lead_read.AmazonEgyptOffers": 4040,
-    "lead_new.AmazonEgyptOffers": 31,
+    "lead_read.AmazonEgyptOffers": 4060,
+    "lead_new.AmazonEgyptOffers": 32,
     "direct_deferred_run_cap": 11,
     "lead_published.AmazonEgyptOffers": 9,
     "direct_skip_duplicate_product": 9,
-    "skip_on_channel": 33,
+    "skip_on_channel": 34,
     "lead_published.EgyDiscounts": 15,
     "direct_grouped": 4,
     "direct_split": 40,
@@ -19142,7 +19143,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T16:31:05+02:00",
+   "at": "2026-12-26T16:35:39+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19151,12 +19152,8 @@
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 1,
-    "fb_skipped_cap": 2,
-    "direct_grouped": 1
+    "lead_new.AmazonEgyptOffers": 1,
+    "skip_on_channel": 1
    }
   },
   "block_log": [
@@ -25888,6 +25885,10 @@
    "AmazonEgyptOffers/24531": {
     "h": "1cefe33ca3505900",
     "t": 1798295430.2443287
+   },
+   "AmazonEgyptOffers/24532": {
+    "h": "f8aa705f4ddcda3a",
+    "t": 1798295735.5536923
    }
   },
   "done": {
@@ -33969,6 +33970,15 @@
      "grp:9315810092aa9931": {
       "seg": "217484ca5c36ff79",
       "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24532": {
+    "t": 1798295735.5536923,
+    "deals": {
+     "B0BGF28KS1": {
+      "seg": "489bc90e28e1a9c2",
+      "price": 409.0
      }
     }
    }
