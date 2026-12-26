@@ -13547,6 +13547,14 @@
   "B0BMZCZTYK": {
    "price": 29.0,
    "t": 1798304443.995787
+  },
+  "B08WJN4W3F": {
+   "price": 88.0,
+   "t": 1798304746.264269
+  },
+  "B0CR57SMSG": {
+   "price": 79.0,
+   "t": 1798304757.931232
   }
  },
  "fps": {
@@ -16501,12 +16509,12 @@
   "سكين مطبخ بشفره من الفولاذ المقاوم للصدا ومقبض|273.00": 1798304130.801325,
   "حذاء لاكوست موديل l003 2k24 مقاس 41 eu|4870.00": 1798304130.801325,
   "خليط حلوي توفيكس الناعمه توداي من الفان، 650|114.00": 1798304425.5602813,
-  "مناديل مبلله طبيعيه لتنظيف الاحذيه 80 منديل|29.00": 1798304425.5602813
+  "مناديل مبلله طبيعيه لتنظيف الاحذيه 80 منديل|29.00": 1798304425.5602813,
+  "منتج سايل للعنايه بلون الغسيل للتحميل الامامي من|88.00": 1798304740.666758,
+  "عطر ريل مان فريش اكتيف بخاخ 150 مل|79.00": 1798304740.666758
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34892": 1798045528.257142,
-   "Deals3alMashy/19579": 1798045528.257142,
    "Deals3alMashy/19580": 1798045854.843588,
    "Mego_Reviews/34893": 1798046131.6206775,
    "Deals3alMashy/19581": 1798046131.6206775,
@@ -17238,7 +17246,9 @@
    "EgyDiscounts/14568": 1798304130.801325,
    "Deals3alMashy/19848": 1798304425.5602813,
    "AmazonEgyptOffers/24550": 1798304425.5602813,
-   "AmazonEgyptOffers/24551": 1798304425.5602813
+   "AmazonEgyptOffers/24551": 1798304425.5602813,
+   "Deals3alMashy/19849": 1798304740.666758,
+   "Deals3alMashy/19850": 1798304740.666758
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19242,20 +19252,20 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 4640,
+    "lead_read.Mego_Reviews": 4660,
     "lead_new.Mego_Reviews": 29,
-    "direct_image_source": 77,
+    "direct_image_source": 79,
     "lead_published.Mego_Reviews": 22,
-    "direct_single": 87,
-    "fb_skipped_cap": 87,
-    "lead_read.Deals3alMashy": 4640,
-    "lead_new.Deals3alMashy": 42,
-    "lead_published.Deals3alMashy": 29,
-    "lead_read.EgyDiscounts": 3841,
+    "direct_single": 89,
+    "fb_skipped_cap": 89,
+    "lead_read.Deals3alMashy": 4660,
+    "lead_new.Deals3alMashy": 45,
+    "lead_published.Deals3alMashy": 31,
+    "lead_read.EgyDiscounts": 3859,
     "lead_new.EgyDiscounts": 37,
-    "lead_read.AmazonEgyptOffers": 4640,
-    "lead_new.AmazonEgyptOffers": 66,
-    "direct_deferred_run_cap": 28,
+    "lead_read.AmazonEgyptOffers": 4660,
+    "lead_new.AmazonEgyptOffers": 68,
+    "direct_deferred_run_cap": 31,
     "lead_published.AmazonEgyptOffers": 23,
     "direct_skip_duplicate_product": 12,
     "skip_on_channel": 45,
@@ -19271,23 +19281,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T19:00:53+02:00",
+   "at": "2026-12-26T19:06:07+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 3,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
+    "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 3,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4,
-    "skip_on_channel": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 2
+    "lead_new.AmazonEgyptOffers": 2
    }
   },
   "block_log": [
@@ -26179,6 +26187,14 @@
    "AmazonEgyptOffers/24551": {
     "h": "be7ba75d0f2f042c",
     "t": 1798304425.5602813
+   },
+   "Deals3alMashy/19849": {
+    "h": "33b8f197da5c5860",
+    "t": 1798304740.666758
+   },
+   "Deals3alMashy/19850": {
+    "h": "33fc186e9d788bc4",
+    "t": 1798304740.666758
    }
   },
   "done": {
@@ -34666,6 +34682,24 @@
       "price": 29.0
      }
     }
+   },
+   "Deals3alMashy/19849": {
+    "t": 1798304740.666758,
+    "deals": {
+     "B08WJN4W3F": {
+      "seg": "4e4311b90e09b31f",
+      "price": 88.0
+     }
+    }
+   },
+   "Deals3alMashy/19850": {
+    "t": 1798304740.666758,
+    "deals": {
+     "B0CR57SMSG": {
+      "seg": "0c7e0f529d28fa51",
+      "price": 79.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34693,28 +34727,6 @@
    }
   },
   "published": {
-   "3659": {
-    "fp": "علبه تخزين البقوليات من لمسه بلاست متعدد الالوان|41.00",
-    "hash": "fc762622337fb691",
-    "t": 1798046734.9065287,
-    "asin": "B08WT1FTT2",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WT1FTT2?tag=offershunte0f-21",
-    "price": 41.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3660": {
-    "fp": "بالكود الس8اعه|64.00",
-    "hash": "d4cfb3e78a4f367e",
-    "t": 1798047031.0780509,
-    "asin": "B08WJNMWX5",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJNMWX5?tag=offershunte0f-21",
-    "price": 64.0,
-    "list_price": 78.0,
-    "disc": 17
-   },
    "3661": {
     "fp": "شنطه سفر رياضيه كبيره من القماش محموله قماش|360.00",
     "hash": "36dc87a9dc1976f6",
@@ -40192,6 +40204,28 @@
     "price": 29.0,
     "list_price": null,
     "disc": 0
+   },
+   "4159": {
+    "fp": "منتج سايل للعنايه بلون الغسيل للتحميل الامامي من|88.00",
+    "hash": "8a7475295dfbbd9b",
+    "t": 1798304740.666758,
+    "asin": "B08WJN4W3F",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJN4W3F?th=1&tag=offershunte0f-21",
+    "price": 88.0,
+    "list_price": 114.0,
+    "disc": 22
+   },
+   "4160": {
+    "fp": "عطر ريل مان فريش اكتيف بخاخ 150 مل|79.00",
+    "hash": "34306c49a57af128",
+    "t": 1798304740.666758,
+    "asin": "B0CR57SMSG",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CR57SMSG?tag=offershunte0f-21",
+    "price": 79.0,
+    "list_price": 100.0,
+    "disc": 20
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -50236,6 +50270,39 @@
    "price": 29.0,
    "t": 1798304425.5602813,
    "asin": "B0BMZCZTYK"
+  },
+  "B08WJN4W3F": {
+   "tokens": [
+    "منتج",
+    "سايل",
+    "للعنايه",
+    "بلون",
+    "الغسيل",
+    "للتحميل",
+    "الامامي",
+    "من",
+    "كلوريل",
+    "كغم",
+    "احمر"
+   ],
+   "price": 88.0,
+   "t": 1798304740.666758,
+   "asin": "B08WJN4W3F"
+  },
+  "B0CR57SMSG": {
+   "tokens": [
+    "عطر",
+    "ريل",
+    "مان",
+    "فريش",
+    "اكتيف",
+    "بخاخ",
+    "150",
+    "مل"
+   ],
+   "price": 79.0,
+   "t": 1798304740.666758,
+   "asin": "B0CR57SMSG"
   }
  },
  "price_history": {
