@@ -13623,6 +13623,14 @@
   "B0G1YMRKB4": {
    "price": 226.0,
    "t": 1798315289.1714604
+  },
+  "B0FWK3DLHP": {
+   "price": 186.0,
+   "t": 1798315558.8339162
+  },
+  "B0HK8N5NJD": {
+   "price": 31.5,
+   "t": 1798315571.3538773
   }
  },
  "fps": {
@@ -16605,14 +16613,13 @@
   "بيكو مفرمه طعام 500 واط سعه 1 1|990.00": 1798314352.8085754,
   "قلايه هواييه ذكيه 5 5 لتر من شاومي|5979.00": 1798314352.8085754,
   "امازون ناو|230.00": 1798315254.1354167,
-  "ناجتس دجاج من اطياب، 1 كجم، مصر|226.00": 1798315254.1354167
+  "ناجتس دجاج من اطياب، 1 كجم، مصر|226.00": 1798315254.1354167,
+  "شهد صينيه دجاج مجمده، 20 قطعه|186.00": 1798315543.7319665,
+  "خبز بانيني بالقمح الكامل من ريتش بيك|31.50": 1798315543.7319665
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14439": 1798058128.7815793,
-   "Mego_Reviews/34911": 1798056328.7963202,
-   "Deals3alMashy/19605": 1798056328.7963202,
-   "Deals3alMashy/19606": 1798056328.7963202,
    "Deals3alMashy/19607": 1798056629.0596304,
    "Deals3alMashy/19608": 1798056924.7366447,
    "Deals3alMashy/19609": 1798057530.971518,
@@ -17319,7 +17326,8 @@
    "Mego_Reviews/35054": 1798314626.2536192,
    "AmazonEgyptOffers/24570": 1798314927.7198865,
    "AmazonEgyptOffers/24571": 1798314927.7198865,
-   "AmazonEgyptOffers/24572": 1798314927.7198865
+   "AmazonEgyptOffers/24572": 1798314927.7198865,
+   "AmazonEgyptOffers/24573": 1798315543.7319665
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19323,27 +19331,27 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 5380,
+    "lead_read.Mego_Reviews": 5400,
     "lead_new.Mego_Reviews": 37,
     "direct_image_source": 101,
     "lead_published.Mego_Reviews": 26,
-    "direct_single": 115,
-    "fb_skipped_cap": 114,
-    "lead_read.Deals3alMashy": 5380,
+    "direct_single": 117,
+    "fb_skipped_cap": 116,
+    "lead_read.Deals3alMashy": 5400,
     "lead_new.Deals3alMashy": 57,
     "lead_published.Deals3alMashy": 37,
-    "lead_read.EgyDiscounts": 4507,
+    "lead_read.EgyDiscounts": 4525,
     "lead_new.EgyDiscounts": 40,
-    "lead_read.AmazonEgyptOffers": 5380,
-    "lead_new.AmazonEgyptOffers": 95,
-    "direct_deferred_run_cap": 40,
-    "lead_published.AmazonEgyptOffers": 37,
+    "lead_read.AmazonEgyptOffers": 5400,
+    "lead_new.AmazonEgyptOffers": 98,
+    "direct_deferred_run_cap": 42,
+    "lead_published.AmazonEgyptOffers": 39,
     "direct_skip_duplicate_product": 12,
     "skip_on_channel": 63,
     "lead_published.EgyDiscounts": 20,
     "direct_grouped": 5,
-    "direct_split": 72,
-    "direct_image_source_split": 18,
+    "direct_split": 76,
+    "direct_image_source_split": 20,
     "direct_edited_reprocess": 7,
     "direct_skip_quiet": 17,
     "direct_skip_review": 18,
@@ -19352,7 +19360,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T22:01:40+02:00",
+   "at": "2026-12-26T22:06:21+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19367,7 +19375,7 @@
     "lead_published.AmazonEgyptOffers": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 3
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -26423,6 +26431,10 @@
    "AmazonEgyptOffers/24572": {
     "h": "ccfab596722ce32d",
     "t": 1798314927.7198865
+   },
+   "AmazonEgyptOffers/24573": {
+    "h": "1d921e560bd2e572",
+    "t": 1798315543.7319665
    }
   },
   "done": {
@@ -35293,7 +35305,7 @@
     }
    },
    "AmazonEgyptOffers/24573": {
-    "t": 1798315254.1354167,
+    "t": 1798315543.7319665,
     "deals": {
      "B0FWK752WG": {
       "seg": "0b9a5745cdf8ee2c",
@@ -35302,6 +35314,14 @@
      "B0G1YMRKB4": {
       "seg": "f32ea4e480b97612",
       "price": 226.0
+     },
+     "B0FWK3DLHP": {
+      "seg": "5dcc5f2722df9f29",
+      "price": 186.0
+     },
+     "B0HK8N5NJD": {
+      "seg": "73a12966850dd69d",
+      "price": 31.5
      }
     }
    }
@@ -35331,28 +35351,6 @@
    }
   },
   "published": {
-   "3687": {
-    "fp": "بنطلون باراشوت برباط للنساء من كوتون، مقاس 36|298.00",
-    "hash": "cb574d4d8afe7a5a",
-    "t": 1798053344.9705198,
-    "asin": "B0CVN4B41K",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CVN4B41K?tag=offershunte0f-21",
-    "price": 298.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3688": {
-    "fp": "مكنسه بلاك اند ديكر لاسلكيه موديل pv1420l b5|3299.00",
-    "hash": "7b8a19c2dadd20c3",
-    "t": 1798053344.9705198,
-    "asin": "B07FSSKG48",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07FSSKG48?th=1&tag=offershunte0f-21",
-    "price": 3299.0,
-    "list_price": 8800.0,
-    "disc": 62
-   },
    "3689": {
     "fp": "كوتشي الشمواه من lcw|499.00",
     "hash": "f9959804d6f244eb",
@@ -40828,6 +40826,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0G1YMRKB4?tag=offershunte0f-21",
     "price": 226.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4187": {
+    "fp": "شهد صينيه دجاج مجمده، 20 قطعه|186.00",
+    "hash": "17ec0c21492ea023",
+    "t": 1798315543.7319665,
+    "asin": "B0FWK3DLHP",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FWK3DLHP?tag=offershunte0f-21",
+    "price": 186.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4188": {
+    "fp": "خبز بانيني بالقمح الكامل من ريتش بيك|31.50",
+    "hash": "c0a4a6571532fefc",
+    "t": 1798315543.7319665,
+    "asin": "B0HK8N5NJD",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0HK8N5NJD?tag=offershunte0f-21",
+    "price": 31.5,
     "list_price": null,
     "disc": 0
    }
@@ -51238,6 +51258,33 @@
    "price": 226.0,
    "t": 1798315254.1354167,
    "asin": "B0G1YMRKB4"
+  },
+  "B0FWK3DLHP": {
+   "tokens": [
+    "شهد",
+    "صينيه",
+    "دجاج",
+    "مجمده",
+    "20",
+    "قطعه"
+   ],
+   "price": 186.0,
+   "t": 1798315543.7319665,
+   "asin": "B0FWK3DLHP"
+  },
+  "B0HK8N5NJD": {
+   "tokens": [
+    "خبز",
+    "بانيني",
+    "بالقمح",
+    "الكامل",
+    "من",
+    "ريتش",
+    "بيك"
+   ],
+   "price": 31.5,
+   "t": 1798315543.7319665,
+   "asin": "B0HK8N5NJD"
   }
  },
  "price_history": {
