@@ -6262,7 +6262,7 @@
   },
   "B0HJWJKP3B": {
    "price": 299.0,
-   "t": 1797765640.9040732
+   "t": 1798293346.221236
   },
   "B0HR9XX31M": {
    "price": 120.99,
@@ -16335,7 +16335,8 @@
   "bobs bake سكيني بار بروتين شوكولاته بالحليب 6|225.00": 1798291833.5459604,
   "ميني بليندر كوب عصير المنزليه المحموله خلاط لاسلكي|450.00": 1798292132.2219212,
   "جيلي كريم بالكولاجين والنياسيناميد لمكافحه الشيخوخه من ميديكيوب|799.00": 1798292132.2219212,
-  "لب بذور اليقطين من ابو عوف، 450 جرام|189.00": 1798293027.7991998
+  "لب بذور اليقطين من ابو عوف، 450 جرام|189.00": 1798293027.7991998,
+  "ال سي وايكيكي بوكسر قطن بقصه منتظمه للرجال،|299.00": 1798293339.3487027
  },
  "leads": {
   "posts": {
@@ -17067,7 +17068,8 @@
    "Deals3alMashy/19833": 1798292132.2219212,
    "EgyDiscounts/14563": 1798292132.2219212,
    "Mego_Reviews/35037": 1798293027.7991998,
-   "Deals3alMashy/19834": 1798293027.7991998
+   "Deals3alMashy/19834": 1798293027.7991998,
+   "Deals3alMashy/19835": 1798293339.3487027
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19071,18 +19073,18 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 3880,
+    "lead_read.Mego_Reviews": 3900,
     "lead_new.Mego_Reviews": 19,
-    "direct_image_source": 40,
+    "direct_image_source": 41,
     "lead_published.Mego_Reviews": 15,
-    "direct_single": 49,
-    "fb_skipped_cap": 49,
-    "lead_read.Deals3alMashy": 3880,
-    "lead_new.Deals3alMashy": 28,
-    "lead_published.Deals3alMashy": 18,
-    "lead_read.EgyDiscounts": 3157,
+    "direct_single": 50,
+    "fb_skipped_cap": 50,
+    "lead_read.Deals3alMashy": 3900,
+    "lead_new.Deals3alMashy": 29,
+    "lead_published.Deals3alMashy": 19,
+    "lead_read.EgyDiscounts": 3175,
     "lead_new.EgyDiscounts": 29,
-    "lead_read.AmazonEgyptOffers": 3880,
+    "lead_read.AmazonEgyptOffers": 3900,
     "lead_new.AmazonEgyptOffers": 20,
     "direct_deferred_run_cap": 7,
     "lead_published.AmazonEgyptOffers": 5,
@@ -19099,17 +19101,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T15:50:43+02:00",
+   "at": "2026-12-26T15:55:53+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "skip_on_channel": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -25781,6 +25782,10 @@
    "Deals3alMashy/19834": {
     "h": "7b9d3bec17e949af",
     "t": 1798293027.7991998
+   },
+   "Deals3alMashy/19835": {
+    "h": "610eef9701ec0b05",
+    "t": 1798293339.3487027
    }
   },
   "done": {
@@ -33720,6 +33725,15 @@
       "price": 15199.0
      }
     }
+   },
+   "Deals3alMashy/19835": {
+    "t": 1798293339.3487027,
+    "deals": {
+     "B0HJWJKP3B": {
+      "seg": "bc56ba0f72ccb96b",
+      "price": 299.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33747,17 +33761,6 @@
    }
   },
   "published": {
-   "3619": {
-    "fp": "ماكينه صنع الساندويتشات 3 في 1 من كينوود،|1699.00",
-    "hash": "7b228db2a8c59512",
-    "t": 1798034729.937678,
-    "asin": "B08XRRVVVX",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08XRRVVVX?th=1&tag=offershunte0f-21",
-    "price": 1699.0,
-    "list_price": 2735.0,
-    "disc": 37
-   },
    "3620": {
     "fp": "بلوزه جيرسي مطبوعه برقبه دايريه للرجال من ال|179.00",
     "hash": "47beb278ca7ef5d1",
@@ -39246,6 +39249,17 @@
     "price": 189.0,
     "list_price": 270.0,
     "disc": 30
+   },
+   "4119": {
+    "fp": "ال سي وايكيكي بوكسر قطن بقصه منتظمه للرجال،|299.00",
+    "hash": "fbc0999acbd12b7a",
+    "t": 1798293339.3487027,
+    "asin": "B0HJWJKP3B",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HJWJKP3B?th=1&psc=1&tag=offershunte0f-21",
+    "price": 299.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -48712,6 +48726,22 @@
    "price": 189.0,
    "t": 1798293027.7991998,
    "asin": "B08WJNNS2Q"
+  },
+  "B0HJWJKP3B": {
+   "tokens": [
+    "ال",
+    "سي",
+    "وايكيكي",
+    "بوكسر",
+    "قطن",
+    "بقصه",
+    "منتظمه",
+    "للرجال",
+    "قطع"
+   ],
+   "price": 299.0,
+   "t": 1798293339.3487027,
+   "asin": "B0HJWJKP3B"
   }
  },
  "price_history": {
