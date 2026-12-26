@@ -3941,8 +3941,8 @@
    "t": 1796329885.9644525
   },
   "B0C1ZHD658": {
-   "price": 3304.49,
-   "t": 1796329914.8288958
+   "price": 2753.0,
+   "t": 1798290049.6159582
   },
   "B0D4WFGF9T": {
    "price": 479.66,
@@ -13391,6 +13391,10 @@
   "B0H2W28L8B": {
    "price": 85.0,
    "t": 1798289130.7179186
+  },
+  "B0HFG5F7X9": {
+   "price": 99.0,
+   "t": 1798290064.2161891
   }
  },
  "fps": {
@@ -16299,11 +16303,12 @@
   "قهوه من نسكافيه سايله بعلبه قهوه فوريه بالتحميص|18.00": 1798286729.101642,
   "ايرفراير من بلاك اند ديكر 220 فولت 50|4299.00": 1798287939.6435833,
   "سبلاش للجسم لوف تيل من ايفا سينسيز، 85|85.00": 1798289124.308488,
-  "برفيوم emanuel ungaro diva rouge eau de 100ml|3858.00": 1798289726.4496949
+  "برفيوم emanuel ungaro diva rouge eau de 100ml|3858.00": 1798289726.4496949,
+  "مقلاه هواييه رويال اسينشال من سيلفر كريست، af|2753.00": 1798290043.1564612,
+  "محدد عيون جل طراز rb 0922، مقاوم للماء|99.00": 1798290043.1564612
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34874": 1798030830.9232574,
    "Deals3alMashy/19557": 1798031425.9233527,
    "EgyDiscounts/14422": 1798031425.9233527,
    "Deals3alMashy/19558": 1798032045.0019865,
@@ -17023,7 +17028,9 @@
    "Deals3alMashy/19823": 1798287624.8629053,
    "Mego_Reviews/35035": 1798287939.6435833,
    "Deals3alMashy/19824": 1798289124.308488,
-   "EgyDiscounts/14559": 1798289726.4496949
+   "EgyDiscounts/14559": 1798289726.4496949,
+   "Deals3alMashy/19825": 1798290043.1564612,
+   "Deals3alMashy/19826": 1798290043.1564612
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19027,47 +19034,49 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 3640,
+    "lead_read.Mego_Reviews": 3660,
     "lead_new.Mego_Reviews": 17,
-    "direct_image_source": 33,
+    "direct_image_source": 34,
     "lead_published.Mego_Reviews": 14,
-    "direct_single": 41,
-    "fb_skipped_cap": 41,
-    "lead_read.Deals3alMashy": 3640,
-    "lead_new.Deals3alMashy": 17,
-    "lead_published.Deals3alMashy": 13,
-    "lead_read.EgyDiscounts": 2947,
+    "direct_single": 43,
+    "fb_skipped_cap": 43,
+    "lead_read.Deals3alMashy": 3660,
+    "lead_new.Deals3alMashy": 20,
+    "lead_published.Deals3alMashy": 15,
+    "lead_read.EgyDiscounts": 2963,
     "lead_new.EgyDiscounts": 25,
-    "lead_read.AmazonEgyptOffers": 3640,
+    "lead_read.AmazonEgyptOffers": 3660,
     "lead_new.AmazonEgyptOffers": 20,
-    "direct_deferred_run_cap": 6,
+    "direct_deferred_run_cap": 7,
     "lead_published.AmazonEgyptOffers": 5,
     "direct_skip_duplicate_product": 8,
-    "skip_on_channel": 19,
+    "skip_on_channel": 20,
     "lead_published.EgyDiscounts": 12,
     "direct_grouped": 3,
-    "direct_split": 32,
-    "direct_image_source_split": 11,
+    "direct_split": 36,
+    "direct_image_source_split": 12,
     "direct_edited_reprocess": 4,
     "direct_skip_quiet": 17,
     "direct_skip_review": 6
    }
   },
   "last_run": {
-   "at": "2026-12-26T14:55:41+02:00",
+   "at": "2026-12-26T15:01:12+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 1,
+    "lead_new.Deals3alMashy": 3,
+    "skip_on_channel": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "direct_split": 4,
-    "direct_skip_review": 3,
     "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "direct_deferred_run_cap": 1,
+    "lead_read.EgyDiscounts": 16,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -25673,6 +25682,14 @@
    "EgyDiscounts/14559": {
     "h": "10a2f0ef25d7d527",
     "t": 1798289726.4496949
+   },
+   "Deals3alMashy/19825": {
+    "h": "9de6bd199a13e984",
+    "t": 1798290043.1564612
+   },
+   "Deals3alMashy/19826": {
+    "h": "50ec55ae75ba5d86",
+    "t": 1798290043.1564612
    }
   },
   "done": {
@@ -33456,6 +33473,33 @@
       "price": 3858.0
      }
     }
+   },
+   "Deals3alMashy/19825": {
+    "t": 1798290043.1564612,
+    "deals": {
+     "B08T7BGSR3": {
+      "seg": "c47487a6c6ce504d",
+      "price": 3959.0
+     }
+    }
+   },
+   "Deals3alMashy/19826": {
+    "t": 1798290043.1564612,
+    "deals": {
+     "B0C1ZHD658": {
+      "seg": "2b2b31fb6fbc37e3",
+      "price": 2753.0
+     }
+    }
+   },
+   "Deals3alMashy/19827": {
+    "t": 1798290043.1564612,
+    "deals": {
+     "B0HFG5F7X9": {
+      "seg": "4f16b6c7fafda796",
+      "price": 99.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33483,28 +33527,6 @@
    }
   },
   "published": {
-   "3611": {
-    "fp": "مكفيتيز بسكويت دايجستيف اوريجينال 384 جم|54.00",
-    "hash": "8ac4bc3a5e895dc9",
-    "t": 1798032045.0019865,
-    "asin": "B07G88G1WW",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07G88G1WW?tag=offershunte0f-21",
-    "price": 54.0,
-    "list_price": 70.0,
-    "disc": 22
-   },
-   "3612": {
-    "fp": "مضخه مياه طرفيه ذاتيه مستر لايت من توتال،|1640.00",
-    "hash": "62eefc38e4f9b9d3",
-    "t": 1798032933.362259,
-    "asin": "B07QX7R5PG",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07QX7R5PG?tag=offershunte0f-21",
-    "price": 1640.0,
-    "list_price": 2029.0,
-    "disc": 19
-   },
    "3613": {
     "fp": "النسخه ال 5g كما موضح في الصوره علشان|17799.00",
     "hash": "3ff5ab9589344ea0",
@@ -38982,6 +39004,28 @@
     "price": 3858.0,
     "list_price": null,
     "disc": 0
+   },
+   "4111": {
+    "fp": "مقلاه هواييه رويال اسينشال من سيلفر كريست، af|2753.00",
+    "hash": "3b028afe661dd893",
+    "t": 1798290043.1564612,
+    "asin": "B0C1ZHD658",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0C1ZHD658?tag=offershunte0f-21",
+    "price": 2753.0,
+    "list_price": 3977.0,
+    "disc": 30
+   },
+   "4112": {
+    "fp": "محدد عيون جل طراز rb 0922، مقاوم للماء|99.00",
+    "hash": "fa6f724275aeaa54",
+    "t": 1798290043.1564612,
+    "asin": "B0HFG5F7X9",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0HFG5F7X9?th=1&tag=offershunte0f-21",
+    "price": 99.0,
+    "list_price": 167.0,
+    "disc": 40
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -48294,6 +48338,59 @@
    "price": 85.0,
    "t": 1798289124.308488,
    "asin": "B0H2W28L8B"
+  },
+  "B0C1ZHD658": {
+   "tokens": [
+    "مقلاه",
+    "هواييه",
+    "رويال",
+    "اسينشال",
+    "من",
+    "سيلفر",
+    "كريست",
+    "af",
+    "18",
+    "شاشه",
+    "رقميه",
+    "سعه",
+    "لتر",
+    "2400",
+    "وات",
+    "اسود"
+   ],
+   "price": 2753.0,
+   "t": 1798290043.1564612,
+   "asin": "B0C1ZHD658"
+  },
+  "B0HFG5F7X9": {
+   "tokens": [
+    "محدد",
+    "عيون",
+    "جل",
+    "طراز",
+    "rb",
+    "0922",
+    "مقاوم",
+    "للماء",
+    "وللتلطخ",
+    "بثبات",
+    "فايق",
+    "طويل",
+    "الامد",
+    "وقوام",
+    "ناعم",
+    "سهل",
+    "الانسياب",
+    "من",
+    "روز",
+    "بيري",
+    "جم",
+    "درجه",
+    "101"
+   ],
+   "price": 99.0,
+   "t": 1798290043.1564612,
+   "asin": "B0HFG5F7X9"
   }
  },
  "price_history": {
