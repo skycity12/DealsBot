@@ -13407,6 +13407,14 @@
   "B0FV33G4BX": {
    "price": 225.0,
    "t": 1798291838.073092
+  },
+  "B0CD39DYGX": {
+   "price": 450.0,
+   "t": 1798292138.8912568
+  },
+  "B0DGPSZVW3": {
+   "price": 799.0,
+   "t": 1798292150.1133966
   }
  },
  "fps": {
@@ -16320,12 +16328,12 @@
   "محدد عيون جل طراز rb 0922، مقاوم للماء|99.00": 1798290043.1564612,
   "الوطنيه برايم دولاب ميني ايليت 5 دور ابيض|1969.00": 1798290646.128235,
   "ب اقل من ثلث|73.00": 1798290646.128235,
-  "bobs bake سكيني بار بروتين شوكولاته بالحليب 6|225.00": 1798291833.5459604
+  "bobs bake سكيني بار بروتين شوكولاته بالحليب 6|225.00": 1798291833.5459604,
+  "ميني بليندر كوب عصير المنزليه المحموله خلاط لاسلكي|450.00": 1798292132.2219212,
+  "جيلي كريم بالكولاجين والنياسيناميد لمكافحه الشيخوخه من ميديكيوب|799.00": 1798292132.2219212
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19560": 1798032933.362259,
-   "EgyDiscounts/14423": 1798032933.362259,
    "Mego_Reviews/34875": 1798033244.527202,
    "Mego_Reviews/34876": 1798033829.8230407,
    "Mego_Reviews/34877": 1798034429.0080423,
@@ -17052,7 +17060,9 @@
    "Mego_Reviews/35036": 1798291229.3310483,
    "Deals3alMashy/19831": 1798291229.3310483,
    "EgyDiscounts/14562": 1798291229.3310483,
-   "Deals3alMashy/19832": 1798291833.5459604
+   "Deals3alMashy/19832": 1798291833.5459604,
+   "Deals3alMashy/19833": 1798292132.2219212,
+   "EgyDiscounts/14563": 1798292132.2219212
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19056,24 +19066,24 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 3780,
+    "lead_read.Mego_Reviews": 3800,
     "lead_new.Mego_Reviews": 18,
-    "direct_image_source": 37,
+    "direct_image_source": 39,
     "lead_published.Mego_Reviews": 14,
-    "direct_single": 46,
-    "fb_skipped_cap": 46,
-    "lead_read.Deals3alMashy": 3780,
-    "lead_new.Deals3alMashy": 26,
-    "lead_published.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 3067,
-    "lead_new.EgyDiscounts": 28,
-    "lead_read.AmazonEgyptOffers": 3780,
+    "direct_single": 48,
+    "fb_skipped_cap": 48,
+    "lead_read.Deals3alMashy": 3800,
+    "lead_new.Deals3alMashy": 27,
+    "lead_published.Deals3alMashy": 18,
+    "lead_read.EgyDiscounts": 3085,
+    "lead_new.EgyDiscounts": 29,
+    "lead_read.AmazonEgyptOffers": 3800,
     "lead_new.AmazonEgyptOffers": 20,
     "direct_deferred_run_cap": 7,
     "lead_published.AmazonEgyptOffers": 5,
     "direct_skip_duplicate_product": 9,
     "skip_on_channel": 26,
-    "lead_published.EgyDiscounts": 13,
+    "lead_published.EgyDiscounts": 14,
     "direct_grouped": 3,
     "direct_split": 40,
     "direct_image_source_split": 12,
@@ -19084,18 +19094,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T15:30:45+02:00",
+   "at": "2026-12-26T15:35:57+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
+    "direct_image_source": 2,
     "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "lead_published.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -25749,6 +25760,14 @@
    "Deals3alMashy/19832": {
     "h": "c2f7ea093c7c8ade",
     "t": 1798291833.5459604
+   },
+   "Deals3alMashy/19833": {
+    "h": "4f3fc97296ae53c6",
+    "t": 1798292132.2219212
+   },
+   "EgyDiscounts/14563": {
+    "h": "a6fa7ddf3d97300d",
+    "t": 1798292132.2219212
    }
   },
   "done": {
@@ -33652,6 +33671,24 @@
       "price": 225.0
      }
     }
+   },
+   "Deals3alMashy/19833": {
+    "t": 1798292132.2219212,
+    "deals": {
+     "B0CD39DYGX": {
+      "seg": "9e5cc9ef34443c6d",
+      "price": 450.0
+     }
+    }
+   },
+   "EgyDiscounts/14563": {
+    "t": 1798292132.2219212,
+    "deals": {
+     "B0DGPSZVW3": {
+      "seg": "ed70598a821983df",
+      "price": 799.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33679,28 +33716,6 @@
    }
   },
   "published": {
-   "3616": {
-    "fp": "حلاوه طحينيه من الميزان، 900 جرام|129.00",
-    "hash": "236adb9d05f8a0f6",
-    "t": 1798034127.187091,
-    "asin": "B0BTMJ6S8J",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BTMJ6S8J?tag=offershunte0f-21",
-    "price": 129.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3617": {
-    "fp": "مربي الفراوله البوادي 680 جم|680.00",
-    "hash": "4d2132afd1ba968d",
-    "t": 1798034429.0080423,
-    "asin": "B0CSZ1SKPV",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0CSZ1SKPV?th=1&tag=offershunte0f-21",
-    "price": 680.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3618": {
     "fp": "شوكولاته ميني ديري ميلك اريزيستبل 136 5 جرام،|199.00",
     "hash": "928a14351ff01816",
@@ -39178,6 +39193,28 @@
     "price": 225.0,
     "list_price": 336.0,
     "disc": 33
+   },
+   "4116": {
+    "fp": "ميني بليندر كوب عصير المنزليه المحموله خلاط لاسلكي|450.00",
+    "hash": "14f2a16e236f0173",
+    "t": 1798292132.2219212,
+    "asin": "B0CD39DYGX",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CD39DYGX?tag=offershunte0f-21",
+    "price": 450.0,
+    "list_price": 700.0,
+    "disc": 35
+   },
+   "4117": {
+    "fp": "جيلي كريم بالكولاجين والنياسيناميد لمكافحه الشيخوخه من ميديكيوب|799.00",
+    "hash": "8c95571eb7e07f0e",
+    "t": 1798292132.2219212,
+    "asin": "B0DGPSZVW3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DGPSZVW3?tag=offershunte0f-21",
+    "price": 799.0,
+    "list_price": 1417.0,
+    "disc": 43
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -48587,6 +48624,48 @@
    "price": 225.0,
    "t": 1798291833.5459604,
    "asin": "B0FV33G4BX"
+  },
+  "B0CD39DYGX": {
+   "tokens": [
+    "ميني",
+    "بليندر",
+    "كوب",
+    "عصير",
+    "المنزليه",
+    "المحموله",
+    "خلاط",
+    "لاسلكي",
+    "المصاحبه",
+    "الكهرباييه",
+    "سعه",
+    "كبيره",
+    "بطاريه",
+    "لاسلكيه",
+    "محموله",
+    "ابيض",
+    "750",
+    "واط"
+   ],
+   "price": 450.0,
+   "t": 1798292132.2219212,
+   "asin": "B0CD39DYGX"
+  },
+  "B0DGPSZVW3": {
+   "tokens": [
+    "جيلي",
+    "كريم",
+    "بالكولاجين",
+    "والنياسيناميد",
+    "لمكافحه",
+    "الشيخوخه",
+    "من",
+    "ميديكيوب",
+    "50",
+    "مل"
+   ],
+   "price": 799.0,
+   "t": 1798292132.2219212,
+   "asin": "B0DGPSZVW3"
   }
  },
  "price_history": {
