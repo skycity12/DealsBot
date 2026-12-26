@@ -5934,7 +5934,7 @@
   },
   "B0D9HM1BGS": {
    "price": 199.0,
-   "t": 1797882671.7723837
+   "t": 1798286175.488022
   },
   "B0CMY8MZX2": {
    "price": 253.39,
@@ -13379,6 +13379,10 @@
   "B0FL9PXH7D": {
    "price": 405.0,
    "t": 1798285532.1426091
+  },
+  "B0GS9TP3MD": {
+   "price": 246.0,
+   "t": 1798286132.385566
   }
  },
  "fps": {
@@ -16281,17 +16285,12 @@
   "تونر مقشر بحمض الجليكوليك 200 مل مقشر يومي|237.00": 1798283730.4615893,
   "قهوه العبد محوجه داكنه، 100 غرام|90.00": 1798284627.0577366,
   "شاشه حمايه من الزجاج المقوي من نيو سي،|268.00": 1798285226.7212408,
-  "حفاضات اطفال بانتس من بامبرز 64 قطعه مقاس|405.00": 1798285525.827026
+  "حفاضات اطفال بانتس من بامبرز 64 قطعه مقاس|405.00": 1798285525.827026,
+  "طقم بيجامه تي شيرت باكمام قصيره ورقبه دايريه|246.00": 1798286126.753447,
+  "شاحن من جي باور بتقنيه usb، متوافق مع|199.00": 1798286126.753447
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24317": 1798026930.3748603,
-   "AmazonEgyptOffers/24318": 1798026930.3748603,
-   "AmazonEgyptOffers/24319": 1798026930.3748603,
-   "AmazonEgyptOffers/24320": 1798026930.3748603,
-   "AmazonEgyptOffers/24321": 1798026930.3748603,
-   "AmazonEgyptOffers/24322": 1798026930.3748603,
-   "AmazonEgyptOffers/24323": 1798026930.3748603,
    "EgyDiscounts/14420": 1798027531.767725,
    "AmazonEgyptOffers/24324": 1798027236.2223256,
    "AmazonEgyptOffers/24325": 1798027236.2223256,
@@ -17022,7 +17021,10 @@
    "Mego_Reviews/35031": 1798284627.0577366,
    "EgyDiscounts/14557": 1798284627.0577366,
    "Deals3alMashy/19819": 1798285226.7212408,
-   "Mego_Reviews/35032": 1798285525.827026
+   "Mego_Reviews/35032": 1798285525.827026,
+   "Deals3alMashy/19820": 1798286126.753447,
+   "Deals3alMashy/19821": 1798286126.753447,
+   "Deals3alMashy/19822": 1798286126.753447
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19026,23 +19028,23 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 3380,
+    "lead_read.Mego_Reviews": 3400,
     "lead_new.Mego_Reviews": 14,
-    "direct_image_source": 28,
+    "direct_image_source": 30,
     "lead_published.Mego_Reviews": 12,
-    "direct_single": 35,
-    "fb_skipped_cap": 36,
-    "lead_read.Deals3alMashy": 3380,
-    "lead_new.Deals3alMashy": 12,
-    "lead_published.Deals3alMashy": 10,
-    "lead_read.EgyDiscounts": 2736,
+    "direct_single": 37,
+    "fb_skipped_cap": 37,
+    "lead_read.Deals3alMashy": 3400,
+    "lead_new.Deals3alMashy": 15,
+    "lead_published.Deals3alMashy": 12,
+    "lead_read.EgyDiscounts": 2753,
     "lead_new.EgyDiscounts": 24,
-    "lead_read.AmazonEgyptOffers": 3380,
+    "lead_read.AmazonEgyptOffers": 3400,
     "lead_new.AmazonEgyptOffers": 20,
     "direct_deferred_run_cap": 6,
     "lead_published.AmazonEgyptOffers": 5,
     "direct_skip_duplicate_product": 8,
-    "skip_on_channel": 16,
+    "skip_on_channel": 17,
     "lead_published.EgyDiscounts": 11,
     "direct_grouped": 3,
     "direct_split": 28,
@@ -19053,12 +19055,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T13:50:32+02:00",
+   "at": "2026-12-26T13:56:24+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "skip_on_channel": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -25630,6 +25637,18 @@
    "Mego_Reviews/35032": {
     "h": "e0b4d84ca87cdf75",
     "t": 1798285525.827026
+   },
+   "Deals3alMashy/19820": {
+    "h": "8c5b2de0dba8456f",
+    "t": 1798286126.753447
+   },
+   "Deals3alMashy/19821": {
+    "h": "c743a80bcf0c1e4f",
+    "t": 1798286126.753447
+   },
+   "Deals3alMashy/19822": {
+    "h": "ef02c88d4dfdc20e",
+    "t": 1798286126.753447
    }
   },
   "done": {
@@ -33320,6 +33339,33 @@
       "price": 405.0
      }
     }
+   },
+   "Deals3alMashy/19820": {
+    "t": 1798286126.753447,
+    "deals": {
+     "B0GS9TP3MD": {
+      "seg": "02db815c0b36a604",
+      "price": 246.0
+     }
+    }
+   },
+   "Deals3alMashy/19821": {
+    "t": 1798286126.753447,
+    "deals": {
+     "B0GY91NC94": {
+      "seg": "6884bca9d34cd076",
+      "price": 90.0
+     }
+    }
+   },
+   "Deals3alMashy/19822": {
+    "t": 1798286126.753447,
+    "deals": {
+     "B0D9HM1BGS": {
+      "seg": "4494c637f3340409",
+      "price": 199.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33347,28 +33393,6 @@
    }
   },
   "published": {
-   "3605": {
-    "fp": null,
-    "hash": "45da23628b425b1e",
-    "t": 1798030531.5475838,
-    "asin": "grp:14f9e79cacfea5e4",
-    "img": "source",
-    "link": "https://www.amazon.eg/promotion/psp/A2K5OVR59YYSH9?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
-   "3606": {
-    "fp": "تيشرت للرجال من astk|166.00",
-    "hash": "36e8a40157b95734",
-    "t": 1798030830.9232574,
-    "asin": "B0CG9X95T3",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CG9X95T3?th=1&psc=1&tag=offershunte0f-21",
-    "price": 166.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3607": {
     "fp": "1 منظف زجاج من فريدا 600 مل قطعتين|65.00",
     "hash": "d66d02e7005168a2",
@@ -38846,6 +38870,28 @@
     "price": 405.0,
     "list_price": null,
     "disc": 0
+   },
+   "4105": {
+    "fp": "طقم بيجامه تي شيرت باكمام قصيره ورقبه دايريه|246.00",
+    "hash": "90adc623a98e591f",
+    "t": 1798286126.753447,
+    "asin": "B0GS9TP3MD",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GS9TP3MD?tag=offershunte0f-21",
+    "price": 246.0,
+    "list_price": 399.0,
+    "disc": 38
+   },
+   "4106": {
+    "fp": "شاحن من جي باور بتقنيه usb، متوافق مع|199.00",
+    "hash": "c7523442ce66dd5c",
+    "t": 1798286126.753447,
+    "asin": "B0D9HM1BGS",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D9HM1BGS?tag=offershunte0f-21",
+    "price": 199.0,
+    "list_price": 416.0,
+    "disc": 52
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -48075,6 +48121,52 @@
    "price": 405.0,
    "t": 1798285525.827026,
    "asin": "B0FL9PXH7D"
+  },
+  "B0GS9TP3MD": {
+   "tokens": [
+    "طقم",
+    "بيجامه",
+    "تي",
+    "شيرت",
+    "باكمام",
+    "قصيره",
+    "ورقبه",
+    "دايريه",
+    "مع",
+    "شورت",
+    "للاولاد",
+    "من",
+    "جيل",
+    "عبوه",
+    "من",
+    "قطعه",
+    "واحده"
+   ],
+   "price": 246.0,
+   "t": 1798286126.753447,
+   "asin": "B0GS9TP3MD"
+  },
+  "B0D9HM1BGS": {
+   "tokens": [
+    "شاحن",
+    "من",
+    "جي",
+    "باور",
+    "بتقنيه",
+    "usb",
+    "متوافق",
+    "مع",
+    "ايفون",
+    "14",
+    "13",
+    "وجالاكسي",
+    "وبيكسل",
+    "وايباد",
+    "بمنفذين"
+   ],
+   "price": 199.0,
+   "t": 1798286126.753447,
+   "asin": "B0D9HM1BGS"
   }
  },
  "price_history": {
