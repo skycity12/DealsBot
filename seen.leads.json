@@ -13395,6 +13395,14 @@
   "B0HFG5F7X9": {
    "price": 99.0,
    "t": 1798290064.2161891
+  },
+  "B0D4ZH85YW": {
+   "price": 1969.0,
+   "t": 1798290652.8070266
+  },
+  "B0DD3DZ5MB": {
+   "price": 73.0,
+   "t": 1798290666.9083295
   }
  },
  "fps": {
@@ -16305,12 +16313,12 @@
   "سبلاش للجسم لوف تيل من ايفا سينسيز، 85|85.00": 1798289124.308488,
   "برفيوم emanuel ungaro diva rouge eau de 100ml|3858.00": 1798289726.4496949,
   "مقلاه هواييه رويال اسينشال من سيلفر كريست، af|2753.00": 1798290043.1564612,
-  "محدد عيون جل طراز rb 0922، مقاوم للماء|99.00": 1798290043.1564612
+  "محدد عيون جل طراز rb 0922، مقاوم للماء|99.00": 1798290043.1564612,
+  "الوطنيه برايم دولاب ميني ايليت 5 دور ابيض|1969.00": 1798290646.128235,
+  "ب اقل من ثلث|73.00": 1798290646.128235
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19557": 1798031425.9233527,
-   "EgyDiscounts/14422": 1798031425.9233527,
    "Deals3alMashy/19558": 1798032045.0019865,
    "Deals3alMashy/19560": 1798032933.362259,
    "EgyDiscounts/14423": 1798032933.362259,
@@ -17033,7 +17041,9 @@
    "Deals3alMashy/19826": 1798290043.1564612,
    "Deals3alMashy/19827": 1798290334.5534403,
    "Deals3alMashy/19828": 1798290334.5534403,
-   "EgyDiscounts/14560": 1798290334.5534403
+   "EgyDiscounts/14560": 1798290334.5534403,
+   "Deals3alMashy/19829": 1798290646.128235,
+   "EgyDiscounts/14561": 1798290646.128235
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19037,24 +19047,24 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 3680,
+    "lead_read.Mego_Reviews": 3700,
     "lead_new.Mego_Reviews": 17,
-    "direct_image_source": 34,
+    "direct_image_source": 36,
     "lead_published.Mego_Reviews": 14,
-    "direct_single": 43,
-    "fb_skipped_cap": 43,
-    "lead_read.Deals3alMashy": 3680,
-    "lead_new.Deals3alMashy": 22,
-    "lead_published.Deals3alMashy": 15,
-    "lead_read.EgyDiscounts": 2979,
-    "lead_new.EgyDiscounts": 26,
-    "lead_read.AmazonEgyptOffers": 3680,
+    "direct_single": 45,
+    "fb_skipped_cap": 45,
+    "lead_read.Deals3alMashy": 3700,
+    "lead_new.Deals3alMashy": 23,
+    "lead_published.Deals3alMashy": 16,
+    "lead_read.EgyDiscounts": 2996,
+    "lead_new.EgyDiscounts": 27,
+    "lead_read.AmazonEgyptOffers": 3700,
     "lead_new.AmazonEgyptOffers": 20,
     "direct_deferred_run_cap": 7,
     "lead_published.AmazonEgyptOffers": 5,
     "direct_skip_duplicate_product": 8,
     "skip_on_channel": 23,
-    "lead_published.EgyDiscounts": 12,
+    "lead_published.EgyDiscounts": 13,
     "direct_grouped": 3,
     "direct_split": 40,
     "direct_image_source_split": 12,
@@ -19065,17 +19075,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T15:05:40+02:00",
+   "at": "2026-12-26T15:11:16+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_split": 4,
-    "skip_on_channel": 3,
-    "direct_skip_fingerprint": 3,
-    "lead_read.EgyDiscounts": 16,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 1,
+    "lead_published.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -25701,6 +25713,14 @@
    "EgyDiscounts/14560": {
     "h": "9f7e5cc5a85a8759",
     "t": 1798290334.5534403
+   },
+   "Deals3alMashy/19829": {
+    "h": "706adc5ad478bebc",
+    "t": 1798290646.128235
+   },
+   "EgyDiscounts/14561": {
+    "h": "a5a2220da97df893",
+    "t": 1798290646.128235
    }
   },
   "done": {
@@ -33541,6 +33561,24 @@
       "price": 18.0
      }
     }
+   },
+   "Deals3alMashy/19829": {
+    "t": 1798290646.128235,
+    "deals": {
+     "B0D4ZH85YW": {
+      "seg": "363e420e15cc4713",
+      "price": 1969.0
+     }
+    }
+   },
+   "EgyDiscounts/14561": {
+    "t": 1798290646.128235,
+    "deals": {
+     "B0DD3DZ5MB": {
+      "seg": "8a0ec2f540d3c213",
+      "price": 73.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33568,28 +33606,6 @@
    }
   },
   "published": {
-   "3613": {
-    "fp": "النسخه ال 5g كما موضح في الصوره علشان|17799.00",
-    "hash": "3ff5ab9589344ea0",
-    "t": 1798032933.362259,
-    "asin": "B0FLDJKZ9J",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FLDJKZ9J?th=1&tag=offershunte0f-21",
-    "price": 17799.0,
-    "list_price": 23850.0,
-    "disc": 25
-   },
-   "3614": {
-    "fp": "شرايط شمع لازاله الشعر من فيت|98.00",
-    "hash": "2828c275bbdee7cc",
-    "t": 1798033244.527202,
-    "asin": "B07MJM1LVJ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07MJM1LVJ?tag=offershunte0f-21",
-    "price": 98.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3615": {
     "fp": "بلسم لوريال باريس الفيف كولاجن ليفتر 360 مل|144.00",
     "hash": "355fb9bca9cb12d7",
@@ -39067,6 +39083,28 @@
     "price": 99.0,
     "list_price": 167.0,
     "disc": 40
+   },
+   "4113": {
+    "fp": "الوطنيه برايم دولاب ميني ايليت 5 دور ابيض|1969.00",
+    "hash": "f52e66f68b6534d0",
+    "t": 1798290646.128235,
+    "asin": "B0D4ZH85YW",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D4ZH85YW?th=1&tag=offershunte0f-21",
+    "price": 1969.0,
+    "list_price": 2906.0,
+    "disc": 32
+   },
+   "4114": {
+    "fp": "ب اقل من ثلث|73.00",
+    "hash": "aebd87055dab0ebd",
+    "t": 1798290646.128235,
+    "asin": "B0DD3DZ5MB",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DD3DZ5MB?tag=offershunte0f-21",
+    "price": 73.0,
+    "list_price": 225.0,
+    "disc": 67
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -48432,6 +48470,32 @@
    "price": 99.0,
    "t": 1798290043.1564612,
    "asin": "B0HFG5F7X9"
+  },
+  "B0D4ZH85YW": {
+   "tokens": [
+    "الوطنيه",
+    "برايم",
+    "دولاب",
+    "ميني",
+    "ايليت",
+    "دور",
+    "ابيض",
+    "رمادي",
+    "بلاستيك"
+   ],
+   "price": 1969.0,
+   "t": 1798290646.128235,
+   "asin": "B0D4ZH85YW"
+  },
+  "B0DD3DZ5MB": {
+   "tokens": [
+    "اقل",
+    "من",
+    "ثلث"
+   ],
+   "price": 73.0,
+   "t": 1798290646.128235,
+   "asin": "B0DD3DZ5MB"
   }
  },
  "price_history": {
