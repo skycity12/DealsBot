@@ -13647,6 +13647,14 @@
   "B0FD8V8CM2": {
    "price": 223.0,
    "t": 1798317374.7289371
+  },
+  "B0CYCCZS9G": {
+   "price": 80.0,
+   "t": 1798317656.1495621
+  },
+  "B0DV5J4ZRS": {
+   "price": 840.0,
+   "t": 1798317672.7219296
   }
  },
  "fps": {
@@ -16634,11 +16642,12 @@
   "خبز بانيني بالقمح الكامل من ريتش بيك|31.50": 1798315543.7319665,
   "شهد ناجتس دجاج مجمد 400 جرام|87.00": 1798315826.9598777,
   "تكييف فريش سمارت سبليت انفرتر بارد وساخن قوه|21303.00": 1798317355.7572248,
-  "قميص للرجال من astk|223.00": 1798317355.7572248
+  "قميص للرجال من astk|223.00": 1798317355.7572248,
+  "زجاجه مياه اكريليك مع علامات توقيت مبتكره مانعه|80.00": 1798317641.6312559,
+  "الماس او دي بارفان مسك مارشميلو للنساء 100|840.00": 1798317641.6312559
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14442": 1798058428.3382967,
    "Deals3alMashy/19611": 1798059032.3530076,
    "Mego_Reviews/34912": 1798059346.8081636,
    "AmazonEgyptOffers/24359": 1798059346.8081636,
@@ -17344,7 +17353,9 @@
    "AmazonEgyptOffers/24575": 1798315826.9598777,
    "AmazonEgyptOffers/24576": 1798315826.9598777,
    "Mego_Reviews/35055": 1798317355.7572248,
-   "Mego_Reviews/35056": 1798317355.7572248
+   "Mego_Reviews/35056": 1798317355.7572248,
+   "AmazonEgyptOffers/24577": 1798317641.6312559,
+   "AmazonEgyptOffers/24578": 1798317641.6312559
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19348,21 +19359,21 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 5520,
+    "lead_read.Mego_Reviews": 5540,
     "lead_new.Mego_Reviews": 39,
-    "direct_image_source": 105,
+    "direct_image_source": 107,
     "lead_published.Mego_Reviews": 28,
-    "direct_single": 120,
-    "fb_skipped_cap": 120,
-    "lead_read.Deals3alMashy": 5520,
+    "direct_single": 122,
+    "fb_skipped_cap": 122,
+    "lead_read.Deals3alMashy": 5540,
     "lead_new.Deals3alMashy": 57,
     "lead_published.Deals3alMashy": 37,
-    "lead_read.EgyDiscounts": 4633,
+    "lead_read.EgyDiscounts": 4651,
     "lead_new.EgyDiscounts": 40,
-    "lead_read.AmazonEgyptOffers": 5520,
-    "lead_new.AmazonEgyptOffers": 101,
+    "lead_read.AmazonEgyptOffers": 5540,
+    "lead_new.AmazonEgyptOffers": 103,
     "direct_deferred_run_cap": 42,
-    "lead_published.AmazonEgyptOffers": 41,
+    "lead_published.AmazonEgyptOffers": 43,
     "direct_skip_duplicate_product": 13,
     "skip_on_channel": 63,
     "lead_published.EgyDiscounts": 20,
@@ -19377,20 +19388,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T22:36:23+02:00",
+   "at": "2026-12-26T22:41:21+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 2,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2
    }
   },
   "block_log": [
@@ -26470,6 +26481,14 @@
    "Mego_Reviews/35056": {
     "h": "c33dceb2deab137a",
     "t": 1798317355.7572248
+   },
+   "AmazonEgyptOffers/24577": {
+    "h": "8fe6ac58a6f75a43",
+    "t": 1798317641.6312559
+   },
+   "AmazonEgyptOffers/24578": {
+    "h": "fc31fc84d38d999a",
+    "t": 1798317641.6312559
    }
   },
   "done": {
@@ -35404,6 +35423,24 @@
       "price": 223.0
      }
     }
+   },
+   "AmazonEgyptOffers/24577": {
+    "t": 1798317641.6312559,
+    "deals": {
+     "B0CYCCZS9G": {
+      "seg": "a34714102167fc55",
+      "price": 80.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24578": {
+    "t": 1798317641.6312559,
+    "deals": {
+     "B0DV5J4ZRS": {
+      "seg": "28f8f813ce8eec15",
+      "price": 840.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35431,28 +35468,6 @@
    }
   },
   "published": {
-   "3693": {
-    "fp": "ايكيا اطباق اوفتاست باللون الابيض، 25 سم ،|480.00",
-    "hash": "fc23000d7e15e058",
-    "t": 1798055141.697786,
-    "asin": "B01BRGLKPE",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B01BRGLKPE?psc=1&tag=offershunte0f-21",
-    "price": 480.0,
-    "list_price": 713.0,
-    "disc": 32
-   },
-   "3694": {
-    "fp": "وعاء غسيل ارز فولاذ مقاوم للصدا، 180 سم،|210.00",
-    "hash": "0f1a21049db060a5",
-    "t": 1798055141.697786,
-    "asin": "B09YDD7G8Y",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09YDD7G8Y?tag=offershunte0f-21",
-    "price": 210.0,
-    "list_price": 738.0,
-    "disc": 71
-   },
    "3695": {
     "fp": "سماعات للراس لاسلكيه تدعم خاصيه الغاء الضوضاء الفايقه|2300.00",
     "hash": "5df35467c1f2ba13",
@@ -40928,6 +40943,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FD8V8CM2?th=1&psc=1&tag=offershunte0f-21",
     "price": 223.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4193": {
+    "fp": "زجاجه مياه اكريليك مع علامات توقيت مبتكره مانعه|80.00",
+    "hash": "5c08fe678010093f",
+    "t": 1798317641.6312559,
+    "asin": "B0CYCCZS9G",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CYCCZS9G?tag=offershunte0f-21",
+    "price": 80.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4194": {
+    "fp": "الماس او دي بارفان مسك مارشميلو للنساء 100|840.00",
+    "hash": "bb32bafcaa75b7ea",
+    "t": 1798317641.6312559,
+    "asin": "B0DV5J4ZRS",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DV5J4ZRS?tag=offershunte0f-21",
+    "price": 840.0,
     "list_price": null,
     "disc": 0
    }
@@ -51408,6 +51445,41 @@
    "price": 223.0,
    "t": 1798317355.7572248,
    "asin": "B0FD8V8CM2"
+  },
+  "B0CYCCZS9G": {
+   "tokens": [
+    "زجاجه",
+    "مياه",
+    "اكريليك",
+    "مع",
+    "علامات",
+    "توقيت",
+    "مبتكره",
+    "مانعه",
+    "للتسرب",
+    "500",
+    "مل",
+    "اخضر"
+   ],
+   "price": 80.0,
+   "t": 1798317641.6312559,
+   "asin": "B0CYCCZS9G"
+  },
+  "B0DV5J4ZRS": {
+   "tokens": [
+    "الماس",
+    "او",
+    "دي",
+    "بارفان",
+    "مسك",
+    "مارشميلو",
+    "للنساء",
+    "100",
+    "مل"
+   ],
+   "price": 840.0,
+   "t": 1798317641.6312559,
+   "asin": "B0DV5J4ZRS"
   }
  },
  "price_history": {
