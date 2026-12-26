@@ -17014,7 +17014,8 @@
    "AmazonEgyptOffers/24520": 1798252529.962784,
    "AmazonEgyptOffers/24521": 1798252529.962784,
    "AmazonEgyptOffers/24522": 1798255829.177242,
-   "AmazonEgyptOffers/24523": 1798256443.776673
+   "AmazonEgyptOffers/24523": 1798256443.776673,
+   "Mego_Reviews/35022": 1798269027.7039819
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19018,18 +19019,18 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 2240,
-    "lead_new.Mego_Reviews": 2,
+    "lead_read.Mego_Reviews": 2260,
+    "lead_new.Mego_Reviews": 3,
     "direct_image_source": 12,
     "lead_published.Mego_Reviews": 1,
     "direct_single": 13,
     "fb_skipped_cap": 15,
-    "lead_read.Deals3alMashy": 2240,
+    "lead_read.Deals3alMashy": 2260,
     "lead_new.Deals3alMashy": 4,
     "lead_published.Deals3alMashy": 3,
-    "lead_read.EgyDiscounts": 1801,
+    "lead_read.EgyDiscounts": 1817,
     "lead_new.EgyDiscounts": 16,
-    "lead_read.AmazonEgyptOffers": 2240,
+    "lead_read.AmazonEgyptOffers": 2260,
     "lead_new.AmazonEgyptOffers": 20,
     "direct_deferred_run_cap": 4,
     "lead_published.AmazonEgyptOffers": 5,
@@ -19040,14 +19041,16 @@
     "direct_split": 8,
     "direct_image_source_split": 3,
     "direct_edited_reprocess": 3,
-    "direct_skip_quiet": 17
+    "direct_skip_quiet": 17,
+    "direct_skip_review": 1
    }
   },
   "last_run": {
-   "at": "2026-12-26T09:05:44+02:00",
+   "at": "2026-12-26T09:10:31+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_skip_review": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
@@ -25521,6 +25524,10 @@
    "AmazonEgyptOffers/24523": {
     "h": "03818759f1b52063",
     "t": 1798256443.776673
+   },
+   "Mego_Reviews/35022": {
+    "h": "be0c5bdbc8351ee4",
+    "t": 1798269027.7039819
    }
   },
   "done": {
@@ -32944,6 +32951,15 @@
      "B00XHWTK36": {
       "seg": "31f33b4dc712f801",
       "price": 179.95
+     }
+    }
+   },
+   "Mego_Reviews/35022": {
+    "t": 1798269027.7039819,
+    "deals": {
+     "B0D4VMKPDV": {
+      "seg": "310ca4eff7bc6c90",
+      "price": 1888.0
      }
     }
    }
