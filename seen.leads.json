@@ -11334,7 +11334,7 @@
   },
   "B091NYFVWK": {
    "price": 70.0,
-   "t": 1797948969.4488785
+   "t": 1798313452.6799114
   },
   "grp:0b1d9ee9c220d7ec": {
    "price": 1.0,
@@ -13603,6 +13603,10 @@
   "B09SFGV51J": {
    "price": 29.0,
    "t": 1798313134.3064518
+  },
+  "B089GX2J3L": {
+   "price": 129.28,
+   "t": 1798313438.3028247
   }
  },
  "fps": {
@@ -16577,11 +16581,12 @@
   "لطافه عطر جيف مي جورماند فانيلا فريك او|1367.00": 1798310429.1074505,
   "مجموعه من 10 شموع لهب غير معطره، مقاس|50.00": 1798311030.3535087,
   "مبرد مياه كولدير كلاسيك|5499.00": 1798312225.109495,
-  "كيس مكرونه اسباجيتي من لمتنا، 1 كجم|29.00": 1798313128.3688002
+  "كيس مكرونه اسباجيتي من لمتنا، 1 كجم|29.00": 1798313128.3688002,
+  "سايل تنظيف الاطباق وفير 4 لتر|129.28": 1798313425.7981007,
+  "منظف ارضيات ماجيك من ماكسيل 1 8 وينتر|70.00": 1798313425.7981007
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19598": 1798054255.2487752,
    "Mego_Reviews/34909": 1798054548.382053,
    "Mego_Reviews/34910": 1798054831.7923367,
    "Deals3alMashy/19599": 1798055141.697786,
@@ -17288,7 +17293,10 @@
    "AmazonEgyptOffers/24565": 1798311030.3535087,
    "AmazonEgyptOffers/24566": 1798311328.6522362,
    "Mego_Reviews/35053": 1798312225.109495,
-   "Deals3alMashy/19854": 1798313128.3688002
+   "Deals3alMashy/19854": 1798313128.3688002,
+   "AmazonEgyptOffers/24567": 1798313425.7981007,
+   "AmazonEgyptOffers/24568": 1798313425.7981007,
+   "AmazonEgyptOffers/24569": 1798313425.7981007
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19292,23 +19300,23 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 5240,
+    "lead_read.Mego_Reviews": 5260,
     "lead_new.Mego_Reviews": 36,
-    "direct_image_source": 95,
+    "direct_image_source": 97,
     "lead_published.Mego_Reviews": 26,
-    "direct_single": 107,
-    "fb_skipped_cap": 106,
-    "lead_read.Deals3alMashy": 5240,
+    "direct_single": 109,
+    "fb_skipped_cap": 108,
+    "lead_read.Deals3alMashy": 5260,
     "lead_new.Deals3alMashy": 49,
     "lead_published.Deals3alMashy": 33,
-    "lead_read.EgyDiscounts": 4381,
+    "lead_read.EgyDiscounts": 4399,
     "lead_new.EgyDiscounts": 40,
-    "lead_read.AmazonEgyptOffers": 5240,
-    "lead_new.AmazonEgyptOffers": 86,
+    "lead_read.AmazonEgyptOffers": 5260,
+    "lead_new.AmazonEgyptOffers": 89,
     "direct_deferred_run_cap": 34,
-    "lead_published.AmazonEgyptOffers": 33,
+    "lead_published.AmazonEgyptOffers": 35,
     "direct_skip_duplicate_product": 12,
-    "skip_on_channel": 57,
+    "skip_on_channel": 58,
     "lead_published.EgyDiscounts": 20,
     "direct_grouped": 5,
     "direct_split": 68,
@@ -19321,20 +19329,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T21:25:43+02:00",
+   "at": "2026-12-26T21:30:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 3,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "skip_on_channel": 1
    }
   },
   "block_log": [
@@ -26342,6 +26351,18 @@
    "Deals3alMashy/19854": {
     "h": "a9af4a2b49a3969a",
     "t": 1798313128.3688002
+   },
+   "AmazonEgyptOffers/24567": {
+    "h": "8767f81174cb6da3",
+    "t": 1798313425.7981007
+   },
+   "AmazonEgyptOffers/24568": {
+    "h": "9d0ca95fb8d5ee58",
+    "t": 1798313425.7981007
+   },
+   "AmazonEgyptOffers/24569": {
+    "h": "078b837dfcf5bb06",
+    "t": 1798313425.7981007
    }
   },
   "done": {
@@ -35102,6 +35123,33 @@
       "price": 29.0
      }
     }
+   },
+   "AmazonEgyptOffers/24567": {
+    "t": 1798313425.7981007,
+    "deals": {
+     "B089GX2J3L": {
+      "seg": "0e2ae5e1bda39c57",
+      "price": 129.28
+     }
+    }
+   },
+   "AmazonEgyptOffers/24568": {
+    "t": 1798313425.7981007,
+    "deals": {
+     "B08WJJ74MK": {
+      "seg": "a9d0fb2431a26fa3",
+      "price": 45.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24569": {
+    "t": 1798313425.7981007,
+    "deals": {
+     "B091NYFVWK": {
+      "seg": "2a16e73f9628a3bd",
+      "price": 70.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35129,28 +35177,6 @@
    }
   },
   "published": {
-   "3679": {
-    "fp": null,
-    "hash": "c8c25bde51c361c4",
-    "t": 1798051236.789657,
-    "asin": "grp:bf6cebcc03e4c3d2",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=%D8%AA%D8%B1%D9%86%D8%AF%D9%8A%D9%88%D9%84+%D9%82%D9%85%D9%8A%D8%B5&rh=p_6%3AA1ZVRGNO5AYLOV%2Cp_123%3A685592%2Cp_n_g-101015233022111%3A96332615031&s=price-asc-rank&dc=&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
-   "3680": {
-    "fp": "1 طقم تيل فرامل امامي من بوش موديل|754.00",
-    "hash": "7e990c893dc03019",
-    "t": 1798051533.2116609,
-    "asin": "B00BHHMGTI",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B00BHHMGTI?tag=offershunte0f-21",
-    "price": 754.0,
-    "list_price": 1380.0,
-    "disc": 45
-   },
    "3681": {
     "fp": "ل subaru impreza subaru forester subaru legacy subaru|853.00",
     "hash": "1fb4edf804a3741c",
@@ -40628,6 +40654,28 @@
     "price": 29.0,
     "list_price": 42.0,
     "disc": 30
+   },
+   "4179": {
+    "fp": "سايل تنظيف الاطباق وفير 4 لتر|129.28",
+    "hash": "d9999dfcb396f54b",
+    "t": 1798313425.7981007,
+    "asin": "B089GX2J3L",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B089GX2J3L?tag=offershunte0f-21",
+    "price": 129.28,
+    "list_price": null,
+    "disc": 0
+   },
+   "4180": {
+    "fp": "منظف ارضيات ماجيك من ماكسيل 1 8 وينتر|70.00",
+    "hash": "07adced3d4c3a567",
+    "t": 1798313425.7981007,
+    "asin": "B091NYFVWK",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B091NYFVWK?tag=offershunte0f-21",
+    "price": 70.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -50941,6 +50989,32 @@
    "price": 29.0,
    "t": 1798313128.3688002,
    "asin": "B09SFGV51J"
+  },
+  "B089GX2J3L": {
+   "tokens": [
+    "سايل",
+    "تنظيف",
+    "الاطباق",
+    "وفير",
+    "لتر"
+   ],
+   "price": 129.28,
+   "t": 1798313425.7981007,
+   "asin": "B089GX2J3L"
+  },
+  "B091NYFVWK": {
+   "tokens": [
+    "منظف",
+    "ارضيات",
+    "ماجيك",
+    "من",
+    "ماكسيل",
+    "وينتر",
+    "ايس"
+   ],
+   "price": 70.0,
+   "t": 1798313425.7981007,
+   "asin": "B091NYFVWK"
   }
  },
  "price_history": {
