@@ -13523,6 +13523,14 @@
   "grp:8254b6ead3c868fd": {
    "price": 1.0,
    "t": 1798303233.3805969
+  },
+  "B0FL9SMK3K": {
+   "price": 63.0,
+   "t": 1798303846.2626386
+  },
+  "B00MTFSKVU": {
+   "price": 3303.0,
+   "t": 1798303856.678624
   }
  },
  "fps": {
@@ -16471,7 +16479,9 @@
   "اوكسي 8 كجم 1 كجم|404.00": 1798301429.1939301,
   "قلم تحديد الشفاه مات كومفورت 8 ساعات 02|190.00": 1798302327.965635,
   "ارز ابيض مصري من الساعه 1 كجم|35.00": 1798303540.0965729,
-  "لبن جهينه خالي الدسم 1 5 لتر|65.00": 1798303540.0965729
+  "لبن جهينه خالي الدسم 1 5 لتر|65.00": 1798303540.0965729,
+  "4 علب فول مدمس ساده من هارفست، 400|63.00": 1798303841.8606117,
+  "لو معانا شوجر دادي|3303.00": 1798303841.8606117
  },
  "leads": {
   "posts": {
@@ -17204,7 +17214,9 @@
    "AmazonEgyptOffers/24549": 1798303228.03548,
    "Mego_Reviews/35045": 1798303540.0965729,
    "Deals3alMashy/19845": 1798303540.0965729,
-   "EgyDiscounts/14567": 1798303540.0965729
+   "EgyDiscounts/14567": 1798303540.0965729,
+   "Mego_Reviews/35046": 1798303841.8606117,
+   "Deals3alMashy/19846": 1798303841.8606117
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19208,27 +19220,27 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 4580,
-    "lead_new.Mego_Reviews": 28,
-    "direct_image_source": 73,
-    "lead_published.Mego_Reviews": 21,
-    "direct_single": 81,
-    "fb_skipped_cap": 81,
-    "lead_read.Deals3alMashy": 4580,
-    "lead_new.Deals3alMashy": 39,
+    "lead_read.Mego_Reviews": 4600,
+    "lead_new.Mego_Reviews": 29,
+    "direct_image_source": 74,
+    "lead_published.Mego_Reviews": 22,
+    "direct_single": 83,
+    "fb_skipped_cap": 83,
+    "lead_read.Deals3alMashy": 4600,
+    "lead_new.Deals3alMashy": 40,
     "lead_published.Deals3alMashy": 27,
-    "lead_read.EgyDiscounts": 3787,
-    "lead_new.EgyDiscounts": 35,
-    "lead_read.AmazonEgyptOffers": 4580,
-    "lead_new.AmazonEgyptOffers": 54,
-    "direct_deferred_run_cap": 17,
+    "lead_read.EgyDiscounts": 3805,
+    "lead_new.EgyDiscounts": 36,
+    "lead_read.AmazonEgyptOffers": 4600,
+    "lead_new.AmazonEgyptOffers": 58,
+    "direct_deferred_run_cap": 22,
     "lead_published.AmazonEgyptOffers": 22,
     "direct_skip_duplicate_product": 12,
-    "skip_on_channel": 42,
-    "lead_published.EgyDiscounts": 16,
+    "skip_on_channel": 43,
+    "lead_published.EgyDiscounts": 17,
     "direct_grouped": 5,
-    "direct_split": 56,
-    "direct_image_source_split": 13,
+    "direct_split": 58,
+    "direct_image_source_split": 14,
     "direct_edited_reprocess": 5,
     "direct_skip_quiet": 17,
     "direct_skip_review": 14,
@@ -19236,26 +19248,25 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T18:46:13+02:00",
+   "at": "2026-12-26T18:51:06+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "direct_split": 7,
-    "direct_skip_duplicate_product": 3,
-    "skip_on_channel": 1,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source_split": 1,
-    "lead_published.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 1,
+    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 2,
-    "direct_image_source": 1,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
+    "direct_image_source_split": 1,
     "lead_published.EgyDiscounts": 1,
-    "direct_deferred_run_cap": 3,
+    "direct_deferred_run_cap": 5,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2
+    "lead_new.AmazonEgyptOffers": 4
    }
   },
   "block_log": [
@@ -26119,6 +26130,14 @@
    "EgyDiscounts/14567": {
     "h": "369127496552e600",
     "t": 1798303540.0965729
+   },
+   "Mego_Reviews/35046": {
+    "h": "fe8846331057ba28",
+    "t": 1798303841.8606117
+   },
+   "Deals3alMashy/19846": {
+    "h": "c34d17c554a4b4de",
+    "t": 1798303841.8606117
    }
   },
   "done": {
@@ -34539,6 +34558,33 @@
       "price": 65.0
      }
     }
+   },
+   "Mego_Reviews/35046": {
+    "t": 1798303841.8606117,
+    "deals": {
+     "B0FL9SMK3K": {
+      "seg": "66efc5fdefaf2641",
+      "price": 63.0
+     }
+    }
+   },
+   "Deals3alMashy/19846": {
+    "t": 1798303841.8606117,
+    "deals": {
+     "B0F2B7N2NM": {
+      "seg": "48f2f9334a281b80",
+      "price": 1965.0
+     }
+    }
+   },
+   "EgyDiscounts/14568": {
+    "t": 1798303841.8606117,
+    "deals": {
+     "B00MTFSKVU": {
+      "seg": "726385b71acc2122",
+      "price": 3303.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34566,28 +34612,6 @@
    }
   },
   "published": {
-   "3653": {
-    "fp": "بسكويت ويفر مونشي بالشوكولاته والبندق من كورونا|89.00",
-    "hash": "f29ed1b7291d170e",
-    "t": 1798045854.843588,
-    "asin": "B09WLSP4JB",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B09WLSP4JB?th=1&psc=1&tag=offershunte0f-21",
-    "price": 89.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3654": {
-    "fp": null,
-    "hash": "184f8878047686fc",
-    "t": 1798046131.6206775,
-    "asin": "grp:0682e7f01572a81f",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=B0CW1YHRFG%7CB0GXG44PGS%7CB0HLS5C8CL%7CB0FXH9N788%7CB0CYY61S2V%7CB0G1VHKMKZ%7CB0BJ7BKF8F%7CB0CSSS1LH8%7CB0CSSFS52L%7CB0GY3QF68B%7CB0D4VMKPDV%7CB0F6XV7SJS%7CB0G1YS2Q8B%7CB0FRNLG1XR%7CB0CKFFXL28%7CB0CTFP77XC%7CB0DGV2SVVJ%7CB0FRNLGBL9%7CB0CGZXTKG4%7CB0FRN787QX&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&hidden-keywords=B0CW1YHRFG%7CB0GXG44PGS%7CB0HLS5C8CL%7CB0FXH9N788%7CB0CYY61S2V%7CB0G1VHKMKZ%7CB0BJ7BKF8F%7CB0CSSS1LH8%7CB0CSSFS52L%7CB0GY3QF68B%7CB0D4VMKPDV%7CB0F6XV7SJS%7CB0G1YS2Q8B%7CB0FRNLG1XR%7CB0CKFFXL28%7CB0CTFP77XC%7CB0DGV2SVVJ%7CB0FRNLGBL9%7CB0CGZXTKG4%7CB0FRN787QX&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3655": {
     "fp": "ويفر كورونا بنكهه الفانيليا|92.00",
     "hash": "e3bfca26d2cee7a2",
@@ -40065,6 +40089,28 @@
     "price": 65.0,
     "list_price": null,
     "disc": 0
+   },
+   "4153": {
+    "fp": "4 علب فول مدمس ساده من هارفست، 400|63.00",
+    "hash": "faa4cb8446258079",
+    "t": 1798303841.8606117,
+    "asin": "B0FL9SMK3K",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FL9SMK3K?th=1&tag=offershunte0f-21",
+    "price": 63.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4154": {
+    "fp": "لو معانا شوجر دادي|3303.00",
+    "hash": "52e541f738ecbea4",
+    "t": 1798303841.8606117,
+    "asin": "B00MTFSKVU",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B00MTFSKVU?th=1&psc=1&tag=offershunte0f-21",
+    "price": 3303.0,
+    "list_price": 8000.0,
+    "disc": 58
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -49997,6 +50043,32 @@
    "price": 65.0,
    "t": 1798303540.0965729,
    "asin": "B08WJS8BD1"
+  },
+  "B0FL9SMK3K": {
+   "tokens": [
+    "علب",
+    "فول",
+    "مدمس",
+    "ساده",
+    "من",
+    "هارفست",
+    "400",
+    "جم"
+   ],
+   "price": 63.0,
+   "t": 1798303841.8606117,
+   "asin": "B0FL9SMK3K"
+  },
+  "B00MTFSKVU": {
+   "tokens": [
+    "لو",
+    "معانا",
+    "شوجر",
+    "دادي"
+   ],
+   "price": 3303.0,
+   "t": 1798303841.8606117,
+   "asin": "B00MTFSKVU"
   }
  },
  "price_history": {
