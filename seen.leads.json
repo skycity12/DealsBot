@@ -8226,7 +8226,7 @@
   },
   "B0HP2581QK": {
    "price": 35.0,
-   "t": 1798027242.9543476
+   "t": 1798326646.3802304
   },
   "B0HFPRMGMT": {
    "price": 399.0,
@@ -10809,8 +10809,8 @@
    "t": 1797798644.885439
   },
   "B0093053V4": {
-   "price": 190.0,
-   "t": 1797799232.817759
+   "price": 38.0,
+   "t": 1798326658.3034053
   },
   "B0CVXTXJ9J": {
    "price": 143.0,
@@ -16121,7 +16121,7 @@
   "مربي تين من البوادي، 650 جرام|39.99": 1798026628.4185112,
   "فوط صحيه دريم سوفت نيس طويله 40 فوطه|108.00": 1798026930.3748603,
   "قهوه تركيه خفيفه التحميص من ابو عوف،عبوه 100|89.99": 1798026930.3748603,
-  "دقيق الضحي كامل الحبه 1 كيلو|35.00": 1798027236.2223256,
+  "دقيق الضحي كامل الحبه 1 كيلو|35.00": 1798326636.5506968,
   "ابو عوف بن فلتر امريكي 200 جم|229.19": 1798027236.2223256,
   "2 مكرونه سباجيتي من الضحي 400 جرام|21.00": 1798027531.767725,
   "فوط يوميه معطره طويله من فريش دايز، 72|199.95": 1798027531.767725,
@@ -16679,12 +16679,12 @@
   "موبايل شاومي ريدمي 17، رام 4gb تخزين 256gb،|10999.00": 1798324543.0502572,
   "جهاز مشي محمول 3 في 1 للاستخدام تحت|9689.00": 1798325146.4616866,
   "سنبو عصاره sj 3143|1272.00": 1798326330.1759188,
-  "مخلل مشكل من العجيبي 1 كيلو|34.00": 1798326330.1759188
+  "مخلل مشكل من العجيبي 1 كيلو|34.00": 1798326330.1759188,
+  "رز السوهاجي 5 كيلو|38.00": 1798326636.5506968
  },
  "leads": {
   "posts": {
    "Mego_Reviews/34914": 1798076728.9128919,
-   "Deals3alMashy/19619": 1798067430.1593752,
    "Deals3alMashy/19620": 1798067743.7179382,
    "AmazonEgyptOffers/24367": 1798068640.4381566,
    "EgyDiscounts/14447": 1798068937.8827214,
@@ -19399,44 +19399,45 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 300,
+    "lead_read.Mego_Reviews": 320,
     "lead_new.Mego_Reviews": 2,
-    "lead_read.Deals3alMashy": 300,
+    "lead_read.Deals3alMashy": 320,
     "lead_new.Deals3alMashy": 3,
-    "lead_read.EgyDiscounts": 195,
-    "lead_new.EgyDiscounts": 3,
-    "lead_read.AmazonEgyptOffers": 300,
+    "lead_read.EgyDiscounts": 207,
+    "lead_new.EgyDiscounts": 5,
+    "lead_read.AmazonEgyptOffers": 320,
     "lead_new.AmazonEgyptOffers": 2,
     "direct_image_source": 6,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 7,
-    "fb_skipped_cap": 7,
-    "direct_split": 9,
-    "skip_on_channel": 2,
+    "direct_single": 9,
+    "fb_skipped_cap": 9,
+    "direct_split": 16,
+    "skip_on_channel": 5,
     "direct_skip_review": 1,
     "lead_published.Mego_Reviews": 1,
     "lead_published.Deals3alMashy": 3,
-    "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 1,
-    "direct_deferred_run_cap": 2
+    "direct_image_source_split": 3,
+    "lead_published.EgyDiscounts": 3,
+    "direct_deferred_run_cap": 4,
+    "direct_skip_duplicate_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-27T01:05:58+02:00",
+   "at": "2026-12-27T01:11:06+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 12,
     "lead_new.EgyDiscounts": 2,
     "direct_split": 7,
-    "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 1,
+    "skip_on_channel": 3,
+    "direct_image_source_split": 2,
+    "lead_published.EgyDiscounts": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_skip_duplicate_product": 1,
     "direct_deferred_run_cap": 2,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
@@ -35753,11 +35754,31 @@
     }
    },
    "EgyDiscounts/14582": {
-    "t": 1798326330.1759188,
+    "t": 1798326636.5506968,
     "deals": {
      "B0CL5M64CR": {
-      "seg": "3b2f93a2d7d68448",
+      "seg": "be9281c1ab29d8b6",
       "price": 34.0
+     },
+     "B0HP2581QK": {
+      "seg": "9d9191483dad5523",
+      "price": 35.0
+     },
+     "B0FHQH4PLD": {
+      "seg": "73965a7b5a66c61a",
+      "price": 76.0
+     },
+     "B0BTMJ6S8J": {
+      "seg": "ccfeaac1373743e3",
+      "price": null
+     },
+     "B06ZXXPYMG": {
+      "seg": "79a70f3d2ac96619",
+      "price": 130.0
+     },
+     "B0093053V4": {
+      "seg": "39d32042eb38f037",
+      "price": 38.0
      }
     }
    }
@@ -35787,28 +35808,6 @@
    }
   },
   "published": {
-   "3712": {
-    "fp": "بنطلون جينز قصير للكاحل للرجال بقصه ضيقه من|536.53",
-    "hash": "01af1e66a0eca25b",
-    "t": 1798061129.4768054,
-    "asin": "B0FXBP8H16",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FXBP8H16?tag=offershunte0f-21",
-    "price": 536.53,
-    "list_price": null,
-    "disc": 0
-   },
-   "3713": {
-    "fp": "جل اكسجين باور من فيلفيتا، 3 لتر، عبوه|300.00",
-    "hash": "4556ffc69bcfd9a9",
-    "t": 1798062333.2616067,
-    "asin": "B0FLBH92NP",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FLBH92NP?th=1&tag=offershunte0f-21",
-    "price": 300.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3714": {
     "fp": "غني بمركب كيرا بانثينول 400 مل|260.00",
     "hash": "d8196ffcdb3659ec",
@@ -41286,6 +41285,28 @@
     "price": 34.0,
     "list_price": null,
     "disc": 0
+   },
+   "4212": {
+    "fp": "دقيق الضحي كامل الحبه 1 كيلو|35.00",
+    "hash": "30d77a9e49d074c3",
+    "t": 1798326636.5506968,
+    "asin": "B0HP2581QK",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0HP2581QK?tag=offershunte0f-21",
+    "price": 35.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4213": {
+    "fp": "رز السوهاجي 5 كيلو|38.00",
+    "hash": "c162de7bf292d248",
+    "t": 1798326636.5506968,
+    "asin": "B0093053V4",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0093053V4?th=1&tag=offershunte0f-21",
+    "price": 38.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -42434,7 +42455,7 @@
     "كيلو"
    ],
    "price": 35.0,
-   "t": 1798027236.2223256,
+   "t": 1798326636.5506968,
    "asin": "B0HP2581QK"
   },
   "B08WJN1RZL": {
@@ -51969,6 +51990,16 @@
    "price": 1272.0,
    "t": 1798326330.1759188,
    "asin": "B06XFT52JC"
+  },
+  "B0093053V4": {
+   "tokens": [
+    "رز",
+    "السوهاجي",
+    "كيلو"
+   ],
+   "price": 38.0,
+   "t": 1798326636.5506968,
+   "asin": "B0093053V4"
   }
  },
  "price_history": {
