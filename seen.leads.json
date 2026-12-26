@@ -17012,7 +17012,8 @@
    "AmazonEgyptOffers/24517": 1798244996.4902492,
    "EgyDiscounts/14548": 1798246829.6259997,
    "AmazonEgyptOffers/24518": 1798249529.0741668,
-   "EgyDiscounts/14549": 1798250443.8587952
+   "EgyDiscounts/14549": 1798250443.8587952,
+   "AmazonEgyptOffers/24519": 1798252229.8093886
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19016,19 +19017,19 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 1100,
+    "lead_read.Mego_Reviews": 1120,
     "lead_new.Mego_Reviews": 2,
     "direct_image_source": 12,
     "lead_published.Mego_Reviews": 1,
     "direct_single": 13,
     "fb_skipped_cap": 15,
-    "lead_read.Deals3alMashy": 1100,
+    "lead_read.Deals3alMashy": 1120,
     "lead_new.Deals3alMashy": 4,
     "lead_published.Deals3alMashy": 3,
-    "lead_read.EgyDiscounts": 889,
+    "lead_read.EgyDiscounts": 905,
     "lead_new.EgyDiscounts": 16,
-    "lead_read.AmazonEgyptOffers": 1100,
-    "lead_new.AmazonEgyptOffers": 15,
+    "lead_read.AmazonEgyptOffers": 1120,
+    "lead_new.AmazonEgyptOffers": 16,
     "direct_deferred_run_cap": 4,
     "lead_published.AmazonEgyptOffers": 5,
     "direct_skip_duplicate_product": 5,
@@ -19038,11 +19039,11 @@
     "direct_split": 8,
     "direct_image_source_split": 3,
     "direct_edited_reprocess": 3,
-    "direct_skip_quiet": 12
+    "direct_skip_quiet": 13
    }
   },
   "last_run": {
-   "at": "2026-12-26T04:25:41+02:00",
+   "at": "2026-12-26T04:30:33+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19051,7 +19052,8 @@
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_skip_quiet": 1
    }
   },
   "block_log": [
@@ -25499,6 +25501,10 @@
    "EgyDiscounts/14549": {
     "h": "e2ca83a6950f749e",
     "t": 1798250443.8587952
+   },
+   "AmazonEgyptOffers/24519": {
+    "h": "4b5e6edc99ee7d00",
+    "t": 1798252229.8093886
    }
   },
   "done": {
