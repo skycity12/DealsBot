@@ -469,8 +469,8 @@
    "t": 1795345887.6032112
   },
   "B0D8WKC1HW": {
-   "price": 5381.1,
-   "t": 1796327501.9988256
+   "price": 5979.0,
+   "t": 1798314376.1114514
   },
   "B0BHRHR1GR": {
    "price": 342.0,
@@ -10853,8 +10853,8 @@
    "t": 1797847838.3365293
   },
   "B0G2YHPF2P": {
-   "price": 999.0,
-   "t": 1798056647.5656512
+   "price": 990.0,
+   "t": 1798314363.5824635
   },
   "B0CYTBMXL8": {
    "price": 1421.0,
@@ -16593,12 +16593,12 @@
   "سايل تنظيف الاطباق وفير 4 لتر|129.28": 1798313425.7981007,
   "منظف ارضيات ماجيك من ماكسيل 1 8 وينتر|70.00": 1798313425.7981007,
   "بكرات مطبخ وايت ماجيك 6 لفافات، طبقتان قويه|71.00": 1798314037.8467374,
-  "حلاوه سبريد بالشوكولاته من الرشيدي الميزان 150 جم|36.00": 1798314037.8467374
+  "حلاوه سبريد بالشوكولاته من الرشيدي الميزان 150 جم|36.00": 1798314037.8467374,
+  "بيكو مفرمه طعام 500 واط سعه 1 1|990.00": 1798314352.8085754,
+  "قلايه هواييه ذكيه 5 5 لتر من شاومي|5979.00": 1798314352.8085754
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19599": 1798055141.697786,
-   "Deals3alMashy/19600": 1798055141.697786,
    "Deals3alMashy/19601": 1798055430.79437,
    "Deals3alMashy/19602": 1798055430.79437,
    "EgyDiscounts/14439": 1798058128.7815793,
@@ -17306,7 +17306,10 @@
    "AmazonEgyptOffers/24568": 1798313425.7981007,
    "AmazonEgyptOffers/24569": 1798313425.7981007,
    "Deals3alMashy/19855": 1798314037.8467374,
-   "Deals3alMashy/19856": 1798314037.8467374
+   "Deals3alMashy/19856": 1798314037.8467374,
+   "Deals3alMashy/19857": 1798314352.8085754,
+   "Deals3alMashy/19858": 1798314352.8085754,
+   "Deals3alMashy/19859": 1798314352.8085754
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19310,23 +19313,23 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 5300,
+    "lead_read.Mego_Reviews": 5320,
     "lead_new.Mego_Reviews": 36,
-    "direct_image_source": 99,
+    "direct_image_source": 101,
     "lead_published.Mego_Reviews": 26,
-    "direct_single": 111,
-    "fb_skipped_cap": 110,
-    "lead_read.Deals3alMashy": 5300,
-    "lead_new.Deals3alMashy": 54,
-    "lead_published.Deals3alMashy": 35,
-    "lead_read.EgyDiscounts": 4435,
+    "direct_single": 113,
+    "fb_skipped_cap": 112,
+    "lead_read.Deals3alMashy": 5320,
+    "lead_new.Deals3alMashy": 57,
+    "lead_published.Deals3alMashy": 37,
+    "lead_read.EgyDiscounts": 4453,
     "lead_new.EgyDiscounts": 40,
-    "lead_read.AmazonEgyptOffers": 5300,
+    "lead_read.AmazonEgyptOffers": 5320,
     "lead_new.AmazonEgyptOffers": 89,
     "direct_deferred_run_cap": 37,
     "lead_published.AmazonEgyptOffers": 35,
     "direct_skip_duplicate_product": 12,
-    "skip_on_channel": 58,
+    "skip_on_channel": 59,
     "lead_published.EgyDiscounts": 20,
     "direct_grouped": 5,
     "direct_split": 68,
@@ -19339,17 +19342,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T21:41:04+02:00",
+   "at": "2026-12-26T21:46:25+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 5,
+    "lead_new.Deals3alMashy": 3,
     "direct_image_source": 2,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 3,
+    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -26381,6 +26384,18 @@
    "Deals3alMashy/19856": {
     "h": "9c7e2ccf8de9e35d",
     "t": 1798314037.8467374
+   },
+   "Deals3alMashy/19857": {
+    "h": "6ae9dac3013f554e",
+    "t": 1798314352.8085754
+   },
+   "Deals3alMashy/19858": {
+    "h": "2a19cd30e23faf30",
+    "t": 1798314352.8085754
+   },
+   "Deals3alMashy/19859": {
+    "h": "5726d01d9a40c291",
+    "t": 1798314352.8085754
    }
   },
   "done": {
@@ -35186,6 +35201,33 @@
       "price": 36.0
      }
     }
+   },
+   "Deals3alMashy/19857": {
+    "t": 1798314352.8085754,
+    "deals": {
+     "B0G2YHPF2P": {
+      "seg": "3bfac40c05651462",
+      "price": 990.0
+     }
+    }
+   },
+   "Deals3alMashy/19858": {
+    "t": 1798314352.8085754,
+    "deals": {
+     "grp:66177b10e990ffd5": {
+      "seg": "454eacf1b1ceb9be",
+      "price": null
+     }
+    }
+   },
+   "Deals3alMashy/19859": {
+    "t": 1798314352.8085754,
+    "deals": {
+     "B0D8WKC1HW": {
+      "seg": "f82b8d92c072c6d9",
+      "price": 5979.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35213,28 +35255,6 @@
    }
   },
   "published": {
-   "3683": {
-    "fp": "حفاضات اطفال من بامبرز، 56 قطعه، مقاس 4|495.00",
-    "hash": "56191e5852890a0d",
-    "t": 1798052132.124894,
-    "asin": "B07FPKC6QP",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07FPKC6QP?th=1&tag=offershunte0f-21",
-    "price": 495.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3684": {
-    "fp": "وعاء ميلامين كابانا من مومنتس، مقاس 12 سم،|49.00",
-    "hash": "a0f250dcd6030e80",
-    "t": 1798052427.6490736,
-    "asin": "B0CZPPD51K",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CZPPD51K?th=1&psc=1&tag=offershunte0f-21",
-    "price": 49.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3685": {
     "fp": "كريم اساس سيروم راديانت 355 جرام كراميل فاتح|163.00",
     "hash": "425a3ee85c3afef0",
@@ -40712,6 +40732,28 @@
     "price": 36.0,
     "list_price": 46.0,
     "disc": 21
+   },
+   "4183": {
+    "fp": "بيكو مفرمه طعام 500 واط سعه 1 1|990.00",
+    "hash": "357a557212eb1ace",
+    "t": 1798314352.8085754,
+    "asin": "B0G2YHPF2P",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0G2YHPF2P?tag=offershunte0f-21",
+    "price": 990.0,
+    "list_price": 1299.0,
+    "disc": 23
+   },
+   "4184": {
+    "fp": "قلايه هواييه ذكيه 5 5 لتر من شاومي|5979.00",
+    "hash": "77db95c535a4cb0f",
+    "t": 1798314352.8085754,
+    "asin": "B0D8WKC1HW",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D8WKC1HW?th=1&tag=offershunte0f-21",
+    "price": 5979.0,
+    "list_price": 9367.0,
+    "disc": 36
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -43546,8 +43588,8 @@
     "ابيض",
     "chp34546w"
    ],
-   "price": 999.0,
-   "t": 1798056629.0596304,
+   "price": 990.0,
+   "t": 1798314352.8085754,
    "asin": "B0G2YHPF2P"
   },
   "B0DGDNJHQL": {
@@ -51084,6 +51126,20 @@
    "price": 36.0,
    "t": 1798314037.8467374,
    "asin": "B08X5Y3NS7"
+  },
+  "B0D8WKC1HW": {
+   "tokens": [
+    "قلايه",
+    "هواييه",
+    "ذكيه",
+    "لتر",
+    "من",
+    "شاومي",
+    "eu"
+   ],
+   "price": 5979.0,
+   "t": 1798314352.8085754,
+   "asin": "B0D8WKC1HW"
   }
  },
  "price_history": {
