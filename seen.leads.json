@@ -13587,6 +13587,10 @@
   "B0BDXS9G7L": {
    "price": 272.0,
    "t": 1798308645.5777469
+  },
+  "B0DH9XX7B1": {
+   "price": 568.0,
+   "t": 1798309853.4355376
   }
  },
  "fps": {
@@ -16556,13 +16560,11 @@
   "منظف الوجه المايي ومزيل المكياج اليومي ميسيلار من|246.00": 1798308329.347536,
   "20 بطاريه كاميليون aa|99.00": 1798308625.9889235,
   "سنتروم سيلفر، 30 قرص|272.00": 1798308625.9889235,
-  "مسحوق غسيل غساله الاطباق برايحه الليمون من فينيش،|388.00": 1798309227.3160584
+  "مسحوق غسيل غساله الاطباق برايحه الليمون من فينيش،|388.00": 1798309227.3160584,
+  "جهاز قياس ضغط الدم من جرانزيا|568.00": 1798309847.175195
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34903": 1798050632.9354706,
-   "Deals3alMashy/19590": 1798050632.9354706,
-   "EgyDiscounts/14433": 1798050632.9354706,
    "Mego_Reviews/34904": 1798050928.332805,
    "EgyDiscounts/14434": 1798050928.332805,
    "Mego_Reviews/34905": 1798051236.789657,
@@ -17279,7 +17281,8 @@
    "Mego_Reviews/35050": 1798308926.1194544,
    "AmazonEgyptOffers/24562": 1798308926.1194544,
    "AmazonEgyptOffers/24563": 1798308926.1194544,
-   "Deals3alMashy/19853": 1798309227.3160584
+   "Deals3alMashy/19853": 1798309227.3160584,
+   "Mego_Reviews/35051": 1798309847.175195
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19283,18 +19286,18 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 5000,
-    "lead_new.Mego_Reviews": 33,
-    "direct_image_source": 90,
-    "lead_published.Mego_Reviews": 24,
-    "direct_single": 102,
-    "fb_skipped_cap": 101,
-    "lead_read.Deals3alMashy": 5000,
+    "lead_read.Mego_Reviews": 5020,
+    "lead_new.Mego_Reviews": 34,
+    "direct_image_source": 91,
+    "lead_published.Mego_Reviews": 25,
+    "direct_single": 103,
+    "fb_skipped_cap": 102,
+    "lead_read.Deals3alMashy": 5020,
     "lead_new.Deals3alMashy": 48,
     "lead_published.Deals3alMashy": 32,
-    "lead_read.EgyDiscounts": 4165,
+    "lead_read.EgyDiscounts": 4183,
     "lead_new.EgyDiscounts": 40,
-    "lead_read.AmazonEgyptOffers": 5000,
+    "lead_read.AmazonEgyptOffers": 5020,
     "lead_new.AmazonEgyptOffers": 83,
     "direct_deferred_run_cap": 34,
     "lead_published.AmazonEgyptOffers": 31,
@@ -19312,10 +19315,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T20:25:57+02:00",
+   "at": "2026-12-26T20:31:04+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
@@ -26301,6 +26308,10 @@
    "Deals3alMashy/19853": {
     "h": "97f597dd1d8b1ffb",
     "t": 1798309227.3160584
+   },
+   "Mego_Reviews/35051": {
+    "h": "87b46c1f2d5bc9f1",
+    "t": 1798309847.175195
    }
   },
   "done": {
@@ -34998,6 +35009,15 @@
       "price": 388.0
      }
     }
+   },
+   "Mego_Reviews/35051": {
+    "t": 1798309847.175195,
+    "deals": {
+     "B0DH9XX7B1": {
+      "seg": "8d5461fba54cf1ce",
+      "price": 568.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35025,17 +35045,6 @@
    }
   },
   "published": {
-   "3674": {
-    "fp": "فرن غاز هوفر بلت ان 60 60 سم|23279.00",
-    "hash": "299e6132399b71a6",
-    "t": 1798049746.4142163,
-    "asin": "B0F194DNX7",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0F194DNX7?tag=offershunte0f-21",
-    "price": 23279.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3675": {
     "fp": "شفاط مطبخ بيلت ان موديل hd9pebma1leg 3 سرعات،|10304.00",
     "hash": "97266e530b0b8835",
@@ -40524,6 +40533,17 @@
     "price": 388.0,
     "list_price": 532.0,
     "disc": 27
+   },
+   "4174": {
+    "fp": "جهاز قياس ضغط الدم من جرانزيا|568.00",
+    "hash": "580db070be7922d8",
+    "t": 1798309847.175195,
+    "asin": "B0DH9XX7B1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DH9XX7B1?tag=offershunte0f-21",
+    "price": 568.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -50780,6 +50800,19 @@
    "price": 388.0,
    "t": 1798309227.3160584,
    "asin": "B001CJ2N94"
+  },
+  "B0DH9XX7B1": {
+   "tokens": [
+    "جهاز",
+    "قياس",
+    "ضغط",
+    "الدم",
+    "من",
+    "جرانزيا"
+   ],
+   "price": 568.0,
+   "t": 1798309847.175195,
+   "asin": "B0DH9XX7B1"
   }
  },
  "price_history": {
