@@ -13471,6 +13471,10 @@
   "B012L0Y00W": {
    "price": 104.0,
    "t": 1798296650.7035763
+  },
+  "B008CN7K46": {
+   "price": 106.0,
+   "t": 1798296945.6922739
   }
  },
  "fps": {
@@ -16401,7 +16405,8 @@
   "شورت جينز للنساء من ليفايس|202.00": 1798296028.2748697,
   "غسول لليدين من دوش، 450 مل، وردي|39.00": 1798296028.2748697,
   "جهاز طبخ الارز 2 8 لتر، 1100 واط|2869.00": 1798296326.879601,
-  "قهوه من نسكافيه بودره كلاسيك سريعه التحضير 1|104.00": 1798296642.121084
+  "قهوه من نسكافيه بودره كلاسيك سريعه التحضير 1|104.00": 1798296642.121084,
+  "شرايط شمع بارد لازاله شعر الوجه من فيت|106.00": 1798296937.389305
  },
  "leads": {
   "posts": {
@@ -17134,7 +17139,8 @@
    "AmazonEgyptOffers/24533": 1798296028.2748697,
    "AmazonEgyptOffers/24534": 1798296326.879601,
    "AmazonEgyptOffers/24535": 1798296642.121084,
-   "AmazonEgyptOffers/24536": 1798296642.121084
+   "AmazonEgyptOffers/24536": 1798296642.121084,
+   "AmazonEgyptOffers/24537": 1798296937.389305
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19138,21 +19144,21 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 4120,
+    "lead_read.Mego_Reviews": 4140,
     "lead_new.Mego_Reviews": 22,
-    "direct_image_source": 55,
+    "direct_image_source": 56,
     "lead_published.Mego_Reviews": 17,
-    "direct_single": 63,
-    "fb_skipped_cap": 63,
-    "lead_read.Deals3alMashy": 4120,
+    "direct_single": 64,
+    "fb_skipped_cap": 64,
+    "lead_read.Deals3alMashy": 4140,
     "lead_new.Deals3alMashy": 34,
     "lead_published.Deals3alMashy": 23,
-    "lead_read.EgyDiscounts": 3373,
+    "lead_read.EgyDiscounts": 3391,
     "lead_new.EgyDiscounts": 31,
-    "lead_read.AmazonEgyptOffers": 4120,
-    "lead_new.AmazonEgyptOffers": 37,
+    "lead_read.AmazonEgyptOffers": 4140,
+    "lead_new.AmazonEgyptOffers": 38,
     "direct_deferred_run_cap": 12,
-    "lead_published.AmazonEgyptOffers": 12,
+    "lead_published.AmazonEgyptOffers": 13,
     "direct_skip_duplicate_product": 9,
     "skip_on_channel": 35,
     "lead_published.EgyDiscounts": 15,
@@ -19166,7 +19172,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T16:50:58+02:00",
+   "at": "2026-12-26T16:55:54+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19175,8 +19181,7 @@
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "skip_on_channel": 1,
+    "lead_new.AmazonEgyptOffers": 1,
     "direct_image_source": 1,
     "lead_published.AmazonEgyptOffers": 1,
     "direct_single": 1,
@@ -25936,6 +25941,10 @@
    "AmazonEgyptOffers/24536": {
     "h": "c2704e1894026118",
     "t": 1798296642.121084
+   },
+   "AmazonEgyptOffers/24537": {
+    "h": "8b08c8e41d96938c",
+    "t": 1798296937.389305
    }
   },
   "done": {
@@ -34073,6 +34082,15 @@
       "price": 104.0
      }
     }
+   },
+   "AmazonEgyptOffers/24537": {
+    "t": 1798296937.389305,
+    "deals": {
+     "B008CN7K46": {
+      "seg": "982ed187a4cdf606",
+      "price": 106.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34100,17 +34118,6 @@
    }
   },
   "published": {
-   "3634": {
-    "fp": "ماكينه حلاقه فلامينجو للنساء من ايليت شفره صلبه|19.00",
-    "hash": "9ff312272f9f37aa",
-    "t": 1798040131.3197546,
-    "asin": "B0DYZ3GNCL",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DYZ3GNCL?tag=offershunte0f-21",
-    "price": 19.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3635": {
     "fp": "قهوه بالهيل اليمني بوزن 200 جرام فاتح|99.00",
     "hash": "a84145d13f71e954",
@@ -39597,6 +39604,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B012L0Y00W?tag=offershunte0f-21",
     "price": 104.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4134": {
+    "fp": "شرايط شمع بارد لازاله شعر الوجه من فيت|106.00",
+    "hash": "77c4be48986ec498",
+    "t": 1798296937.389305,
+    "asin": "B008CN7K46",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B008CN7K46?th=1&tag=offershunte0f-21",
+    "price": 106.0,
     "list_price": null,
     "disc": 0
    }
@@ -49280,6 +49298,25 @@
    "price": 104.0,
    "t": 1798296642.121084,
    "asin": "B012L0Y00W"
+  },
+  "B008CN7K46": {
+   "tokens": [
+    "شرايط",
+    "شمع",
+    "بارد",
+    "لازاله",
+    "شعر",
+    "الوجه",
+    "من",
+    "فيت",
+    "عبوه",
+    "من",
+    "20",
+    "قطعه"
+   ],
+   "price": 106.0,
+   "t": 1798296937.389305,
+   "asin": "B008CN7K46"
   }
  },
  "price_history": {
