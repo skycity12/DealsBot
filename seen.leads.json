@@ -11717,8 +11717,8 @@
    "t": 1798020034.4558609
   },
   "B0BB2Q9DQR": {
-   "price": 4445.0,
-   "t": 1798020639.5882244
+   "price": 4299.0,
+   "t": 1798287945.914646
   },
   "B0CXQ37R7D": {
    "price": 399.0,
@@ -16292,7 +16292,8 @@
   "حفاضات اطفال بانتس من بامبرز 64 قطعه مقاس|405.00": 1798285525.827026,
   "طقم بيجامه تي شيرت باكمام قصيره ورقبه دايريه|246.00": 1798286126.753447,
   "شاحن من جي باور بتقنيه usb، متوافق مع|199.00": 1798286126.753447,
-  "قهوه من نسكافيه سايله بعلبه قهوه فوريه بالتحميص|18.00": 1798286729.101642
+  "قهوه من نسكافيه سايله بعلبه قهوه فوريه بالتحميص|18.00": 1798286729.101642,
+  "ايرفراير من بلاك اند ديكر 220 فولت 50|4299.00": 1798287939.6435833
  },
  "leads": {
   "posts": {
@@ -17024,7 +17025,8 @@
    "Deals3alMashy/19822": 1798286126.753447,
    "Mego_Reviews/35033": 1798286729.101642,
    "Mego_Reviews/35034": 1798287326.4475522,
-   "Deals3alMashy/19823": 1798287624.8629053
+   "Deals3alMashy/19823": 1798287624.8629053,
+   "Mego_Reviews/35035": 1798287939.6435833
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19028,18 +19030,18 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 3500,
-    "lead_new.Mego_Reviews": 16,
-    "direct_image_source": 31,
-    "lead_published.Mego_Reviews": 13,
-    "direct_single": 38,
-    "fb_skipped_cap": 38,
-    "lead_read.Deals3alMashy": 3500,
+    "lead_read.Mego_Reviews": 3520,
+    "lead_new.Mego_Reviews": 17,
+    "direct_image_source": 32,
+    "lead_published.Mego_Reviews": 14,
+    "direct_single": 39,
+    "fb_skipped_cap": 39,
+    "lead_read.Deals3alMashy": 3520,
     "lead_new.Deals3alMashy": 16,
     "lead_published.Deals3alMashy": 12,
-    "lead_read.EgyDiscounts": 2835,
+    "lead_read.EgyDiscounts": 2851,
     "lead_new.EgyDiscounts": 24,
-    "lead_read.AmazonEgyptOffers": 3500,
+    "lead_read.AmazonEgyptOffers": 3520,
     "lead_new.AmazonEgyptOffers": 20,
     "direct_deferred_run_cap": 6,
     "lead_published.AmazonEgyptOffers": 5,
@@ -19055,13 +19057,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T14:20:28+02:00",
+   "at": "2026-12-26T14:25:55+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "skip_on_channel": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -25657,6 +25662,10 @@
    "Deals3alMashy/19823": {
     "h": "a809ed4f02632ad9",
     "t": 1798287624.8629053
+   },
+   "Mego_Reviews/35035": {
+    "h": "bda4265f0394eee9",
+    "t": 1798287939.6435833
    }
   },
   "done": {
@@ -33401,6 +33410,15 @@
       "price": 18.0
      }
     }
+   },
+   "Mego_Reviews/35035": {
+    "t": 1798287939.6435833,
+    "deals": {
+     "B0BB2Q9DQR": {
+      "seg": "4cebba2b1dde6b6e",
+      "price": 4299.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33428,17 +33446,6 @@
    }
   },
   "published": {
-   "3608": {
-    "fp": "2 واقي ومنظف سيارات 3 في 1 من|50.00",
-    "hash": "50de3891b2e0a30a",
-    "t": 1798031133.4705791,
-    "asin": "B08WJNDTZZ",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B08WJNDTZZ?th=1&tag=offershunte0f-21",
-    "price": 50.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3609": {
     "fp": "3 اريال 10 كيلو داوني|549.00",
     "hash": "affbc146de39628d",
@@ -38927,6 +38934,17 @@
     "price": 18.0,
     "list_price": null,
     "disc": 0
+   },
+   "4108": {
+    "fp": "ايرفراير من بلاك اند ديكر 220 فولت 50|4299.00",
+    "hash": "c197210b40539a17",
+    "t": 1798287939.6435833,
+    "asin": "B0BB2Q9DQR",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BB2Q9DQR?tag=offershunte0f-21",
+    "price": 4299.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -39604,20 +39622,21 @@
   },
   "B0BB2Q9DQR": {
    "tokens": [
-    "اير",
-    "فراير",
+    "ايرفراير",
+    "من",
     "بلاك",
     "اند",
     "ديكر",
+    "220",
+    "فولت",
+    "50",
+    "هرتز",
     "لتر",
     "1800",
-    "وات",
-    "موديل",
-    "af575",
-    "b5"
+    "واط"
    ],
-   "price": 4445.0,
-   "t": 1798020629.904691,
+   "price": 4299.0,
+   "t": 1798287939.6435833,
    "asin": "B0BB2Q9DQR"
   },
   "B0DTKJTYS1": {
