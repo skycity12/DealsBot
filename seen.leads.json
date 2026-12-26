@@ -13427,6 +13427,14 @@
   "B0HL5BS5R5": {
    "price": 99.0,
    "t": 1798293646.7342548
+  },
+  "B0DH8FB37Q": {
+   "price": 151.0,
+   "t": 1798293935.7879782
+  },
+  "B0GCX1KPYW": {
+   "price": 175.0,
+   "t": 1798293980.5137424
   }
  },
  "fps": {
@@ -16346,12 +16354,12 @@
   "لب بذور اليقطين من ابو عوف، 450 جرام|189.00": 1798293027.7991998,
   "ال سي وايكيكي بوكسر قطن بقصه منتظمه للرجال،|299.00": 1798293339.3487027,
   "ساعه يد للنساء من دانيال كلاين بعرض انالوج|1651.00": 1798293631.2331343,
-  "شرابات قصيره للرجال ديفاكتو فيت من القطن، طقم|99.00": 1798293631.2331343
+  "شرابات قصيره للرجال ديفاكتو فيت من القطن، طقم|99.00": 1798293631.2331343,
+  "مطحنه توابل خشبيه 16 5 سم بيج|151.00": 1798293928.5988262,
+  "مكمل غذايي ماجبليند خليط مغنيسيوم 5 في 1|175.00": 1798293928.5988262
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19562": 1798034729.937678,
-   "Deals3alMashy/19563": 1798034729.937678,
    "Mego_Reviews/34879": 1798035028.7861435,
    "Mego_Reviews/34880": 1798035028.7861435,
    "Deals3alMashy/19564": 1798035334.3012164,
@@ -17079,7 +17087,9 @@
    "Deals3alMashy/19835": 1798293339.3487027,
    "Deals3alMashy/19836": 1798293631.2331343,
    "Deals3alMashy/19837": 1798293631.2331343,
-   "Deals3alMashy/19838": 1798293631.2331343
+   "Deals3alMashy/19838": 1798293631.2331343,
+   "Deals3alMashy/19839": 1798293928.5988262,
+   "EgyDiscounts/14564": 1798293928.5988262
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19083,24 +19093,24 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 3920,
+    "lead_read.Mego_Reviews": 3940,
     "lead_new.Mego_Reviews": 20,
-    "direct_image_source": 43,
+    "direct_image_source": 45,
     "lead_published.Mego_Reviews": 15,
-    "direct_single": 52,
-    "fb_skipped_cap": 52,
-    "lead_read.Deals3alMashy": 3920,
-    "lead_new.Deals3alMashy": 32,
-    "lead_published.Deals3alMashy": 21,
-    "lead_read.EgyDiscounts": 3193,
-    "lead_new.EgyDiscounts": 30,
-    "lead_read.AmazonEgyptOffers": 3920,
-    "lead_new.AmazonEgyptOffers": 20,
-    "direct_deferred_run_cap": 8,
+    "direct_single": 54,
+    "fb_skipped_cap": 53,
+    "lead_read.Deals3alMashy": 3940,
+    "lead_new.Deals3alMashy": 33,
+    "lead_published.Deals3alMashy": 22,
+    "lead_read.EgyDiscounts": 3211,
+    "lead_new.EgyDiscounts": 31,
+    "lead_read.AmazonEgyptOffers": 3940,
+    "lead_new.AmazonEgyptOffers": 22,
+    "direct_deferred_run_cap": 10,
     "lead_published.AmazonEgyptOffers": 5,
     "direct_skip_duplicate_product": 9,
     "skip_on_channel": 29,
-    "lead_published.EgyDiscounts": 14,
+    "lead_published.EgyDiscounts": 15,
     "direct_grouped": 3,
     "direct_split": 40,
     "direct_image_source_split": 12,
@@ -19111,23 +19121,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T16:00:58+02:00",
+   "at": "2026-12-26T16:06:35+02:00",
    "stats": {
-    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
+    "lead_new.Deals3alMashy": 1,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
+    "lead_published.Deals3alMashy": 1,
     "direct_single": 2,
-    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 1,
-    "direct_deferred_run_cap": 1,
+    "lead_published.EgyDiscounts": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -25811,6 +25820,14 @@
    "Deals3alMashy/19838": {
     "h": "ba2d9c1d62debecd",
     "t": 1798293631.2331343
+   },
+   "Deals3alMashy/19839": {
+    "h": "a4d6fedfa82d0c46",
+    "t": 1798293928.5988262
+   },
+   "EgyDiscounts/14564": {
+    "h": "a488f9788c45c7aa",
+    "t": 1798293928.5988262
    }
   },
   "done": {
@@ -33786,6 +33803,24 @@
       "price": 99.0
      }
     }
+   },
+   "Deals3alMashy/19839": {
+    "t": 1798293928.5988262,
+    "deals": {
+     "B0DH8FB37Q": {
+      "seg": "50f581b2e3f23306",
+      "price": 151.0
+     }
+    }
+   },
+   "EgyDiscounts/14564": {
+    "t": 1798293928.5988262,
+    "deals": {
+     "B0GCX1KPYW": {
+      "seg": "a4437d58ca693c3f",
+      "price": 175.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33813,28 +33848,6 @@
    }
   },
   "published": {
-   "3622": {
-    "fp": "حليب بودره جولد المرحله الثالثه من اس 26،|566.00",
-    "hash": "cf710c43247e0a3a",
-    "t": 1798035028.7861435,
-    "asin": "B093GQJ1X4",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B093GQJ1X4?tag=offershunte0f-21",
-    "price": 566.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3623": {
-    "fp": "قميص كاجوال c8315ax منسوج ومزود باكمام قصيره ورقبه|394.00",
-    "hash": "a2070cdae8ade580",
-    "t": 1798035334.3012164,
-    "asin": "B07XG74754",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07XG74754?th=1&psc=1&tag=offershunte0f-21",
-    "price": 394.0,
-    "list_price": 1299.0,
-    "disc": 69
-   },
    "3624": {
     "fp": "عبوات شفرات حلاقه حورس من 5 شفرات مع|300.00",
     "hash": "639b0f6d38c94bb7",
@@ -39312,6 +39325,28 @@
     "price": 99.0,
     "list_price": null,
     "disc": 0
+   },
+   "4122": {
+    "fp": "مطحنه توابل خشبيه 16 5 سم بيج|151.00",
+    "hash": "5da772da773fc501",
+    "t": 1798293928.5988262,
+    "asin": "B0DH8FB37Q",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DH8FB37Q?th=1&psc=1&tag=offershunte0f-21",
+    "price": 151.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4123": {
+    "fp": "مكمل غذايي ماجبليند خليط مغنيسيوم 5 في 1|175.00",
+    "hash": "7073bf6214786bed",
+    "t": 1798293928.5988262,
+    "asin": "B0GCX1KPYW",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GCX1KPYW?tag=offershunte0f-21",
+    "price": 175.0,
+    "list_price": 250.0,
+    "disc": 30
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -48837,6 +48872,38 @@
    "price": 99.0,
    "t": 1798293631.2331343,
    "asin": "B0HL5BS5R5"
+  },
+  "B0DH8FB37Q": {
+   "tokens": [
+    "مطحنه",
+    "توابل",
+    "خشبيه",
+    "16",
+    "سم",
+    "بيج"
+   ],
+   "price": 151.0,
+   "t": 1798293928.5988262,
+   "asin": "B0DH8FB37Q"
+  },
+  "B0GCX1KPYW": {
+   "tokens": [
+    "مكمل",
+    "غذايي",
+    "ماجبليند",
+    "خليط",
+    "مغنيسيوم",
+    "في",
+    "دعم",
+    "العضلات",
+    "والجهاز",
+    "العصبي",
+    "210",
+    "مجم"
+   ],
+   "price": 175.0,
+   "t": 1798293928.5988262,
+   "asin": "B0GCX1KPYW"
   }
  },
  "price_history": {
