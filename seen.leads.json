@@ -2929,8 +2929,8 @@
    "t": 1796222973.2130713
   },
   "B07YCWG4V3": {
-   "price": 399.21,
-   "t": 1796222997.980269
+   "price": 399.0,
+   "t": 1798307451.6857097
   },
   "B0FGWDG3Z6": {
    "price": 1888.0,
@@ -16531,14 +16531,11 @@
   "تونيك باكمام طويله وقصه فضفاضه تقليديه وياقه قميص|270.00": 1798305026.2174115,
   "مسحوق غسيل برايت 2 في 1 برايحه اللافندر|700.00": 1798306228.6621263,
   "ساعه naviforce الاصليه موديل nf9187 s rg|1173.00": 1798306527.4285548,
-  "البايع امازون|942.00": 1798306527.4285548
+  "البايع امازون|942.00": 1798306527.4285548,
+  "صينيه فرن من مارينكس بسعه 5 لتر مصنوعه|399.00": 1798307443.442637
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19585": 1798048248.8992581,
-   "EgyDiscounts/14429": 1798048248.8992581,
-   "AmazonEgyptOffers/24356": 1798048248.8992581,
-   "AmazonEgyptOffers/24357": 1798048248.8992581,
    "Mego_Reviews/34898": 1798049129.6848426,
    "Mego_Reviews/34899": 1798049129.6848426,
    "Mego_Reviews/34900": 1798049129.6848426,
@@ -17257,7 +17254,8 @@
    "Deals3alMashy/19852": 1798305928.289645,
    "AmazonEgyptOffers/24554": 1798305928.289645,
    "AmazonEgyptOffers/24555": 1798306228.6621263,
-   "EgyDiscounts/14569": 1798306527.4285548
+   "EgyDiscounts/14569": 1798306527.4285548,
+   "AmazonEgyptOffers/24556": 1798307443.442637
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19261,21 +19259,21 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 4820,
+    "lead_read.Mego_Reviews": 4840,
     "lead_new.Mego_Reviews": 29,
-    "direct_image_source": 81,
+    "direct_image_source": 82,
     "lead_published.Mego_Reviews": 22,
-    "direct_single": 93,
+    "direct_single": 94,
     "fb_skipped_cap": 93,
-    "lead_read.Deals3alMashy": 4820,
+    "lead_read.Deals3alMashy": 4840,
     "lead_new.Deals3alMashy": 47,
     "lead_published.Deals3alMashy": 31,
-    "lead_read.EgyDiscounts": 4003,
+    "lead_read.EgyDiscounts": 4021,
     "lead_new.EgyDiscounts": 38,
-    "lead_read.AmazonEgyptOffers": 4820,
-    "lead_new.AmazonEgyptOffers": 72,
+    "lead_read.AmazonEgyptOffers": 4840,
+    "lead_new.AmazonEgyptOffers": 73,
     "direct_deferred_run_cap": 31,
-    "lead_published.AmazonEgyptOffers": 25,
+    "lead_published.AmazonEgyptOffers": 26,
     "direct_skip_duplicate_product": 12,
     "skip_on_channel": 49,
     "lead_published.EgyDiscounts": 20,
@@ -19290,7 +19288,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T19:45:33+02:00",
+   "at": "2026-12-26T19:51:32+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19299,7 +19297,10 @@
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1
    }
   },
   "block_log": [
@@ -26227,6 +26228,10 @@
    "EgyDiscounts/14569": {
     "h": "cf7b7da85f96030c",
     "t": 1798306527.4285548
+   },
+   "AmazonEgyptOffers/24556": {
+    "h": "4142c71b4c802dc1",
+    "t": 1798307443.442637
    }
   },
   "done": {
@@ -34799,6 +34804,15 @@
       "price": 942.0
      }
     }
+   },
+   "AmazonEgyptOffers/24556": {
+    "t": 1798307443.442637,
+    "deals": {
+     "B07YCWG4V3": {
+      "seg": "b9b7bca559e3fcb3",
+      "price": 399.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34826,17 +34840,6 @@
    }
   },
   "published": {
-   "3665": {
-    "fp": "تلفزيون كريستال uhd مقاس 65 بوصه من سامسونج،|25499.00",
-    "hash": "4f22d7888ee6bb94",
-    "t": 1798047658.5425925,
-    "asin": "B0GWK5HWQB",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GWK5HWQB?th=1&tag=offershunte0f-21",
-    "price": 25499.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3666": {
     "fp": "مسحوق كرياتين مونوهيدرات ميكروني من ليمتلس الفا، يكفي|829.00",
     "hash": "38c28a2bbdee8bec",
@@ -40325,6 +40328,17 @@
     "price": 942.0,
     "list_price": 3000.0,
     "disc": 68
+   },
+   "4165": {
+    "fp": "صينيه فرن من مارينكس بسعه 5 لتر مصنوعه|399.00",
+    "hash": "bfd658b243d205b0",
+    "t": 1798307443.442637,
+    "asin": "B07YCWG4V3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07YCWG4V3?th=1&psc=1&tag=offershunte0f-21",
+    "price": 399.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -50462,6 +50476,24 @@
    "price": 942.0,
    "t": 1798306527.4285548,
    "asin": "B0CNZHZT1L"
+  },
+  "B07YCWG4V3": {
+   "tokens": [
+    "صينيه",
+    "فرن",
+    "من",
+    "مارينكس",
+    "بسعه",
+    "لتر",
+    "مصنوعه",
+    "من",
+    "الزجاج",
+    "لون",
+    "شفاف"
+   ],
+   "price": 399.0,
+   "t": 1798307443.442637,
+   "asin": "B07YCWG4V3"
   }
  },
  "price_history": {
