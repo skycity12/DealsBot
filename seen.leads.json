@@ -13679,6 +13679,14 @@
   "B06XFT52JC": {
    "price": 1272.0,
    "t": 1798326336.4854538
+  },
+  "B0C8667L3H": {
+   "price": 788.0,
+   "t": 1798326932.5782201
+  },
+  "B0DNWY167X": {
+   "price": 27.0,
+   "t": 1798326943.1124585
   }
  },
  "fps": {
@@ -16680,12 +16688,13 @@
   "جهاز مشي محمول 3 في 1 للاستخدام تحت|9689.00": 1798325146.4616866,
   "سنبو عصاره sj 3143|1272.00": 1798326330.1759188,
   "مخلل مشكل من العجيبي 1 كيلو|34.00": 1798326330.1759188,
-  "رز السوهاجي 5 كيلو|38.00": 1798326636.5506968
+  "رز السوهاجي 5 كيلو|38.00": 1798326636.5506968,
+  "ستاره ساده من الكتان العضوي ميستيف بلون كحلي|788.00": 1798326927.257648,
+  "مناديل تنظيف الاحذيه من الكوش، عبوه واحده 80|27.00": 1798326927.257648
  },
  "leads": {
   "posts": {
    "Mego_Reviews/34914": 1798076728.9128919,
-   "Deals3alMashy/19620": 1798067743.7179382,
    "AmazonEgyptOffers/24367": 1798068640.4381566,
    "EgyDiscounts/14447": 1798068937.8827214,
    "Deals3alMashy/19621": 1798069531.341367,
@@ -17389,7 +17398,9 @@
    "Deals3alMashy/19869": 1798324543.0502572,
    "Mego_Reviews/35059": 1798324829.601539,
    "Deals3alMashy/19870": 1798325146.4616866,
-   "Deals3alMashy/19871": 1798326330.1759188
+   "Deals3alMashy/19871": 1798326330.1759188,
+   "Mego_Reviews/35060": 1798326927.257648,
+   "Deals3alMashy/19872": 1798326927.257648
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19399,46 +19410,45 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 320,
-    "lead_new.Mego_Reviews": 2,
-    "lead_read.Deals3alMashy": 320,
-    "lead_new.Deals3alMashy": 3,
-    "lead_read.EgyDiscounts": 207,
-    "lead_new.EgyDiscounts": 5,
-    "lead_read.AmazonEgyptOffers": 320,
+    "lead_read.Mego_Reviews": 340,
+    "lead_new.Mego_Reviews": 3,
+    "lead_read.Deals3alMashy": 340,
+    "lead_new.Deals3alMashy": 4,
+    "lead_read.EgyDiscounts": 219,
+    "lead_new.EgyDiscounts": 8,
+    "lead_read.AmazonEgyptOffers": 340,
     "lead_new.AmazonEgyptOffers": 2,
-    "direct_image_source": 6,
+    "direct_image_source": 8,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 9,
-    "fb_skipped_cap": 9,
-    "direct_split": 16,
+    "direct_single": 11,
+    "fb_skipped_cap": 11,
+    "direct_split": 25,
     "skip_on_channel": 5,
     "direct_skip_review": 1,
-    "lead_published.Mego_Reviews": 1,
-    "lead_published.Deals3alMashy": 3,
+    "lead_published.Mego_Reviews": 2,
+    "lead_published.Deals3alMashy": 4,
     "direct_image_source_split": 3,
     "lead_published.EgyDiscounts": 3,
-    "direct_deferred_run_cap": 4,
+    "direct_deferred_run_cap": 7,
     "direct_skip_duplicate_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-27T01:11:06+02:00",
+   "at": "2026-12-27T01:15:56+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 12,
-    "lead_new.EgyDiscounts": 2,
-    "direct_split": 7,
-    "skip_on_channel": 3,
-    "direct_image_source_split": 2,
-    "lead_published.EgyDiscounts": 2,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_skip_duplicate_product": 1,
-    "direct_deferred_run_cap": 2,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 1,
+    "lead_published.Deals3alMashy": 1,
+    "lead_read.EgyDiscounts": 12,
+    "lead_new.EgyDiscounts": 3,
+    "direct_split": 9,
+    "direct_deferred_run_cap": 3,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -26612,6 +26622,14 @@
    "Deals3alMashy/19871": {
     "h": "c9e1063fed408ea1",
     "t": 1798326330.1759188
+   },
+   "Mego_Reviews/35060": {
+    "h": "886f1f08a0e0389d",
+    "t": 1798326927.257648
+   },
+   "Deals3alMashy/19872": {
+    "h": "856e25d37c1af0ec",
+    "t": 1798326927.257648
    }
   },
   "done": {
@@ -35781,6 +35799,24 @@
       "price": 38.0
      }
     }
+   },
+   "Mego_Reviews/35060": {
+    "t": 1798326927.257648,
+    "deals": {
+     "B0C8667L3H": {
+      "seg": "16db8c520c8a3ecf",
+      "price": 788.0
+     }
+    }
+   },
+   "Deals3alMashy/19872": {
+    "t": 1798326927.257648,
+    "deals": {
+     "B0DNWY167X": {
+      "seg": "4b55c4fe8ff66d77",
+      "price": 27.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35808,28 +35844,6 @@
    }
   },
   "published": {
-   "3714": {
-    "fp": "غني بمركب كيرا بانثينول 400 مل|260.00",
-    "hash": "d8196ffcdb3659ec",
-    "t": 1798063531.6580281,
-    "asin": "B0FS842PX3",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0FS842PX3?tag=offershunte0f-21",
-    "price": 260.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3715": {
-    "fp": "باساباهس زجاجه بيسيك جالون اخضر، 1 5 لتر|124.00",
-    "hash": "7d56be18da7738ef",
-    "t": 1798063829.3516097,
-    "asin": "B0B7RPDXYP",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0B7RPDXYP?th=1&psc=1&tag=offershunte0f-21",
-    "price": 124.0,
-    "list_price": 139.0,
-    "disc": 10
-   },
    "3716": {
     "fp": "كوزينور وسايد سرير للنوم عبوه من قطعتين وساده|700.00",
     "hash": "010b20d1f9c98093",
@@ -41307,6 +41321,28 @@
     "price": 38.0,
     "list_price": null,
     "disc": 0
+   },
+   "4214": {
+    "fp": "ستاره ساده من الكتان العضوي ميستيف بلون كحلي|788.00",
+    "hash": "15e3aa7598cd878b",
+    "t": 1798326927.257648,
+    "asin": "B0C8667L3H",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0C8667L3H?tag=offershunte0f-21",
+    "price": 788.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4215": {
+    "fp": "مناديل تنظيف الاحذيه من الكوش، عبوه واحده 80|27.00",
+    "hash": "8cd367cbbf9d3db7",
+    "t": 1798326927.257648,
+    "asin": "B0DNWY167X",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DNWY167X?psc=1&tag=offershunte0f-21",
+    "price": 27.0,
+    "list_price": 36.0,
+    "disc": 25
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -52000,6 +52036,48 @@
    "price": 38.0,
    "t": 1798326636.5506968,
    "asin": "B0093053V4"
+  },
+  "B0C8667L3H": {
+   "tokens": [
+    "ستاره",
+    "ساده",
+    "من",
+    "الكتان",
+    "العضوي",
+    "ميستيف",
+    "بلون",
+    "كحلي",
+    "واحده",
+    "مقاس",
+    "150",
+    "سم",
+    "280"
+   ],
+   "price": 788.0,
+   "t": 1798326927.257648,
+   "asin": "B0C8667L3H"
+  },
+  "B0DNWY167X": {
+   "tokens": [
+    "مناديل",
+    "تنظيف",
+    "الاحذيه",
+    "من",
+    "الكوش",
+    "عبوه",
+    "واحده",
+    "80",
+    "منديل",
+    "منظف",
+    "احذيه",
+    "رياضيه",
+    "مزيل",
+    "اوساخ",
+    "وبقع"
+   ],
+   "price": 27.0,
+   "t": 1798326927.257648,
+   "asin": "B0DNWY167X"
   }
  },
  "price_history": {
