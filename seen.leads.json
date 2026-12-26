@@ -11949,8 +11949,8 @@
    "t": 1798036239.345435
   },
   "B07BPLFNM8": {
-   "price": 349.99,
-   "t": 1798036250.0968106
+   "price": 349.0,
+   "t": 1798300832.4722903
   },
   "B0FV327HMN": {
    "price": 390.0,
@@ -13503,6 +13503,10 @@
   "B0FKHFNP7F": {
    "price": 240.0,
    "t": 1798299936.4020193
+  },
+  "B085Z6C2XF": {
+   "price": 966.0,
+   "t": 1798300847.496504
   }
  },
  "fps": {
@@ -16443,11 +16447,12 @@
   "3 ماكينات حلاقه فلامينجو للنساء من ايليت|19.00": 1798299650.1479902,
   "لمبه فانوس خلفي ذكيه للحمايه والسلامه للدراجه الجبليه|92.00": 1798299650.1479902,
   "قميص كاجوال عصري منسوج بقصه عاديه ورقبه قميص|240.00": 1798299930.479408,
-  "بسكويت بيسكو مصر سوبر لوكس بالطعم الساده، 12|44.00": 1798300533.6725488
+  "بسكويت بيسكو مصر سوبر لوكس بالطعم الساده، 12|44.00": 1798300533.6725488,
+  "شامبو هيد اند شولدرز smooth silky، 1000 مل|349.00": 1798300827.0407953,
+  "قاري بطاقات متعدد البطاقات 3 في 1 بواجهه|966.00": 1798300827.0407953
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34885": 1798041637.683386,
    "Deals3alMashy/19573": 1798041932.7281857,
    "Mego_Reviews/34886": 1798042231.6544087,
    "Deals3alMashy/19574": 1798042231.6544087,
@@ -17172,7 +17177,9 @@
    "Deals3alMashy/19841": 1798299650.1479902,
    "Deals3alMashy/19842": 1798299930.479408,
    "Deals3alMashy/19843": 1798299930.479408,
-   "Mego_Reviews/35041": 1798300533.6725488
+   "Mego_Reviews/35041": 1798300533.6725488,
+   "Deals3alMashy/19844": 1798300827.0407953,
+   "AmazonEgyptOffers/24543": 1798300827.0407953
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19176,21 +19183,21 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 4380,
+    "lead_read.Mego_Reviews": 4400,
     "lead_new.Mego_Reviews": 24,
-    "direct_image_source": 65,
+    "direct_image_source": 67,
     "lead_published.Mego_Reviews": 19,
-    "direct_single": 73,
-    "fb_skipped_cap": 72,
-    "lead_read.Deals3alMashy": 4380,
-    "lead_new.Deals3alMashy": 37,
-    "lead_published.Deals3alMashy": 25,
-    "lead_read.EgyDiscounts": 3607,
+    "direct_single": 75,
+    "fb_skipped_cap": 74,
+    "lead_read.Deals3alMashy": 4400,
+    "lead_new.Deals3alMashy": 38,
+    "lead_published.Deals3alMashy": 26,
+    "lead_read.EgyDiscounts": 3625,
     "lead_new.EgyDiscounts": 32,
-    "lead_read.AmazonEgyptOffers": 4380,
-    "lead_new.AmazonEgyptOffers": 44,
-    "direct_deferred_run_cap": 13,
-    "lead_published.AmazonEgyptOffers": 18,
+    "lead_read.AmazonEgyptOffers": 4400,
+    "lead_new.AmazonEgyptOffers": 46,
+    "direct_deferred_run_cap": 14,
+    "lead_published.AmazonEgyptOffers": 19,
     "direct_skip_duplicate_product": 9,
     "skip_on_channel": 37,
     "lead_published.EgyDiscounts": 15,
@@ -19204,19 +19211,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T17:56:19+02:00",
+   "at": "2026-12-26T18:00:57+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -26020,6 +26030,14 @@
    "Mego_Reviews/35041": {
     "h": "f3c8b4669b937bbf",
     "t": 1798300533.6725488
+   },
+   "Deals3alMashy/19844": {
+    "h": "98e428af0d5ec81b",
+    "t": 1798300827.0407953
+   },
+   "AmazonEgyptOffers/24543": {
+    "h": "504b7163aeffd9b4",
+    "t": 1798300827.0407953
    }
   },
   "done": {
@@ -34289,6 +34307,24 @@
       "price": 44.0
      }
     }
+   },
+   "Deals3alMashy/19844": {
+    "t": 1798300827.0407953,
+    "deals": {
+     "B07BPLFNM8": {
+      "seg": "90685c90e187a12d",
+      "price": 349.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24543": {
+    "t": 1798300827.0407953,
+    "deals": {
+     "B085Z6C2XF": {
+      "seg": "8d881e7ee5605cf6",
+      "price": 966.0
+     }
+    }
    }
   },
   "repairs": {
@@ -34316,28 +34352,6 @@
    }
   },
   "published": {
-   "3644": {
-    "fp": "برطمان مخلل مختلط من العجيبي، 1 كيلوجرام|38.00",
-    "hash": "f0620dbfdc0879fe",
-    "t": 1798043429.4658275,
-    "asin": "B0CL5M64CR",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CL5M64CR?tag=offershunte0f-21",
-    "price": 38.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3645": {
-    "fp": null,
-    "hash": "ad64e30b52dec888",
-    "t": 1798044042.4318855,
-    "asin": "grp:25f2571802253a8d",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=B07RRQY8F5%7CB08WJQ2LM6%7CB093GQJ1X4%7CB09X4D56V7%7CB0HMRLKC7S%7CB0G6RQHPC5%7CB0FHQH4PLD%7CB0F3XMB9XF%7CB0BTMJ6S8J%7CB0BZRXKDPC%7CB087TTC9SN%7CB0B9LRN5Z6%7CB0F3XMB9XF%7CB08WJMRLWL%7CB0D914LQBH%7CB08WJKRXCM%7CB0CKXX66CF%7CB08MVSFDMY%7CB0DMPB4QJJ%7CB0B49Y92DB%7CB08WJMBH3C%7CB09R4V4LQT%7CB097DYY5T2%7CB09KM6ZL3W%7CB0DKFPJF5N%7CB07G85HNQT%7CB0FHQH4PLD%7CB01N7HPTHR%7CB0D6TDNZMT%7CB0D967CXLX%7CB0GL9CLHRL%7CB08WJNCX3Y%7CB0C11491W6%7CB08WJNMWX5%7CB0BQHD1CYG%7CB0HM75FNV3%7CB07G88G1WW%7CB0BHZND6JK%7CB08WJS8BD1%7CB0H71LRVPR%7CB0CD61BQ8M%7CB08ZNTDX38%7CB07G8KWL8G%7CB0D1M1Y67T%7CB08WJKLS2D%7CB08WJJK68J%7CB0GTQP2MML%7CB0BH4QCVGP%7CB07CF4MH9V%7CB07BZ265BB%7CB07CBHXPJY%7CB07BYTSCY8%7CB07FZMDL1X%7CB07BZ448QJ%7CB07NF59M2J%7CB07G8946S4%7CB0GNZJ7B38%7CB09R4SWV5F%7CB0GH2GN43N%7CB0CF1Z9JLM%7CB0FM8FZ3LD%7CB08YY124PT%7CB0B9LQ6Z3K%7CB0B9LRCM74%7CB0B9LQ344D%7CB0B9LRN5Z6%7CB08WJL8QKW%7CB08WJL9CPW%7CB0DZVWN6Z1%7CB0DZXNH71G%7CB0DZVWTN7N%7CB0DKFPJF5N%7CB07FZPPXHQ%7CB0D2LR2DMQ%7CB08X68P7M5%7CB08WJMP58Q%7CB0CFJQVVNC%7CB0FL9SMK3K%7CB0FV4B9FD2%7CB00FFE8TDG&rh=p_6%3AA1ZVRGNO5AYLOV&hidden-keywords=B07RRQY8F5%7CB08WJQ2LM6%7CB093GQJ1X4%7CB09X4D56V7%7CB0HMRLKC7S%7CB0G6RQHPC5%7CB0FHQH4PLD%7CB0F3XMB9XF%7CB0BTMJ6S8J%7CB0BZRXKDPC%7CB087TTC9SN%7CB0B9LRN5Z6%7CB0F3XMB9XF%7CB08WJMRLWL%7CB0D914LQBH%7CB08WJKRXCM%7CB0CKXX66CF%7CB08MVSFDMY%7CB0DMPB4QJJ%7CB0B49Y92DB%7CB08WJMBH3C%7CB09R4V4LQT%7CB097DYY5T2%7CB09KM6ZL3W%7CB0DKFPJF5N%7CB07G85HNQT%7CB0FHQH4PLD%7CB01N7HPTHR%7CB0D6TDNZMT%7CB0D967CXLX%7CB0GL9CLHRL%7CB08WJNCX3Y%7CB0C11491W6%7CB08WJNMWX5%7CB0BQHD1CYG%7CB0HM75FNV3%7CB07G88G1WW%7CB0BHZND6JK%7CB08WJS8BD1%7CB0H71LRVPR%7CB0CD61BQ8M%7CB08ZNTDX38%7CB07G8KWL8G%7CB0D1M1Y67T%7CB08WJKLS2D%7CB08WJJK68J%7CB0GTQP2MML%7CB0BH4QCVGP%7CB07CF4MH9V%7CB07BZ265BB%7CB07CBHXPJY%7CB07BYTSCY8%7CB07FZMDL1X%7CB07BZ448QJ%7CB07NF59M2J%7CB07G8946S4%7CB0GNZJ7B38%7CB09R4SWV5F%7CB0GH2GN43N%7CB0CF1Z9JLM%7CB0FM8FZ3LD%7CB08YY124PT%7CB0B9LQ6Z3K%7CB0B9LRCM74%7CB0B9LQ344D%7CB0B9LRN5Z6%7CB08WJL8QKW%7CB08WJL9CPW%7CB0DZVWN6Z1%7CB0DZXNH71G%7CB0DZVWTN7N%7CB0DKFPJF5N%7CB07FZPPXHQ%7CB0D2LR2DMQ%7CB08X68P7M5%7CB08WJMP58Q%7CB0CFJQVVNC%7CB0FL9SMK3K%7CB0FV4B9FD2%7CB00FFE8TDG&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3646": {
     "fp": "حلاوه بالشوكولاته قابله للدهن من البوادي 300 جرام|63.00",
     "hash": "3e1099e0c683c739",
@@ -39815,6 +39829,28 @@
     "price": 44.0,
     "list_price": null,
     "disc": 0
+   },
+   "4144": {
+    "fp": "شامبو هيد اند شولدرز smooth silky، 1000 مل|349.00",
+    "hash": "10338e76e7ad222e",
+    "t": 1798300827.0407953,
+    "asin": "B07BPLFNM8",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07BPLFNM8?th=1&tag=offershunte0f-21",
+    "price": 349.0,
+    "list_price": 500.0,
+    "disc": 30
+   },
+   "4145": {
+    "fp": "قاري بطاقات متعدد البطاقات 3 في 1 بواجهه|966.00",
+    "hash": "19ebd4158025437b",
+    "t": 1798300827.0407953,
+    "asin": "B085Z6C2XF",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B085Z6C2XF?tag=offershunte0f-21",
+    "price": 966.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -41594,8 +41630,8 @@
     "1000",
     "مل"
    ],
-   "price": 349.99,
-   "t": 1798036228.3275857,
+   "price": 349.0,
+   "t": 1798300827.0407953,
    "asin": "B07BPLFNM8"
   },
   "B0FV327HMN": {
@@ -49660,6 +49696,23 @@
    "price": 44.0,
    "t": 1798300533.6725488,
    "asin": "B08WJMRLWL"
+  },
+  "B085Z6C2XF": {
+   "tokens": [
+    "قاري",
+    "بطاقات",
+    "متعدد",
+    "البطاقات",
+    "في",
+    "بواجهه",
+    "usb",
+    "يدعم",
+    "بطاقات",
+    "sd"
+   ],
+   "price": 966.0,
+   "t": 1798300827.0407953,
+   "asin": "B085Z6C2XF"
   }
  },
  "price_history": {
