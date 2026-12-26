@@ -9566,7 +9566,7 @@
   },
   "B0FBS18FW7": {
    "price": 49.0,
-   "t": 1798047672.080422
+   "t": 1798327235.538374
   },
   "B0GQBX1GR7": {
    "price": 49999.0,
@@ -10814,7 +10814,7 @@
   },
   "B0CVXTXJ9J": {
    "price": 143.0,
-   "t": 1797799245.391164
+   "t": 1798327251.687349
   },
   "B0CBBL2FXP": {
    "price": 520.0,
@@ -16690,7 +16690,9 @@
   "مخلل مشكل من العجيبي 1 كيلو|34.00": 1798326330.1759188,
   "رز السوهاجي 5 كيلو|38.00": 1798326636.5506968,
   "ستاره ساده من الكتان العضوي ميستيف بلون كحلي|788.00": 1798326927.257648,
-  "مناديل تنظيف الاحذيه من الكوش، عبوه واحده 80|27.00": 1798326927.257648
+  "مناديل تنظيف الاحذيه من الكوش، عبوه واحده 80|27.00": 1798326927.257648,
+  "مقشه ومساحه قابله للطي وتعديل|49.00": 1798327230.2085423,
+  "فول سوداني محمص من جافكو، 1 كيلو|143.00": 1798327230.2085423
  },
  "leads": {
   "posts": {
@@ -17400,7 +17402,9 @@
    "Deals3alMashy/19870": 1798325146.4616866,
    "Deals3alMashy/19871": 1798326330.1759188,
    "Mego_Reviews/35060": 1798326927.257648,
-   "Deals3alMashy/19872": 1798326927.257648
+   "Deals3alMashy/19872": 1798326927.257648,
+   "Mego_Reviews/35061": 1798327230.2085423,
+   "EgyDiscounts/14582": 1798327230.2085423
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19410,44 +19414,46 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 340,
-    "lead_new.Mego_Reviews": 3,
-    "lead_read.Deals3alMashy": 340,
+    "lead_read.Mego_Reviews": 360,
+    "lead_new.Mego_Reviews": 4,
+    "lead_read.Deals3alMashy": 360,
     "lead_new.Deals3alMashy": 4,
-    "lead_read.EgyDiscounts": 219,
-    "lead_new.EgyDiscounts": 8,
-    "lead_read.AmazonEgyptOffers": 340,
+    "lead_read.EgyDiscounts": 231,
+    "lead_new.EgyDiscounts": 12,
+    "lead_read.AmazonEgyptOffers": 360,
     "lead_new.AmazonEgyptOffers": 2,
-    "direct_image_source": 8,
+    "direct_image_source": 9,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 11,
-    "fb_skipped_cap": 11,
-    "direct_split": 25,
-    "skip_on_channel": 5,
+    "direct_single": 13,
+    "fb_skipped_cap": 13,
+    "direct_split": 34,
+    "skip_on_channel": 10,
     "direct_skip_review": 1,
-    "lead_published.Mego_Reviews": 2,
+    "lead_published.Mego_Reviews": 3,
     "lead_published.Deals3alMashy": 4,
-    "direct_image_source_split": 3,
-    "lead_published.EgyDiscounts": 3,
-    "direct_deferred_run_cap": 7,
+    "direct_image_source_split": 4,
+    "lead_published.EgyDiscounts": 4,
+    "direct_deferred_run_cap": 10,
     "direct_skip_duplicate_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-27T01:15:56+02:00",
+   "at": "2026-12-27T01:21:04+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
+    "direct_image_source": 1,
     "lead_published.Mego_Reviews": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "lead_published.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 12,
-    "lead_new.EgyDiscounts": 3,
+    "lead_new.EgyDiscounts": 4,
     "direct_split": 9,
+    "skip_on_channel": 5,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
     "direct_deferred_run_cap": 3,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
@@ -26630,6 +26636,14 @@
    "Deals3alMashy/19872": {
     "h": "856e25d37c1af0ec",
     "t": 1798326927.257648
+   },
+   "Mego_Reviews/35061": {
+    "h": "75bb439d76120bb1",
+    "t": 1798327230.2085423
+   },
+   "EgyDiscounts/14582": {
+    "h": "1598c1936d264fc6",
+    "t": 1798327230.2085423
    }
   },
   "done": {
@@ -35772,22 +35786,22 @@
     }
    },
    "EgyDiscounts/14582": {
-    "t": 1798326636.5506968,
+    "t": 1798327230.2085423,
     "deals": {
      "B0CL5M64CR": {
-      "seg": "be9281c1ab29d8b6",
+      "seg": "2f8aec0346c289c1",
       "price": 34.0
      },
      "B0HP2581QK": {
-      "seg": "9d9191483dad5523",
+      "seg": "011cf9f4080da270",
       "price": 35.0
      },
      "B0FHQH4PLD": {
-      "seg": "73965a7b5a66c61a",
+      "seg": "1488499a6787fd98",
       "price": 76.0
      },
      "B0BTMJ6S8J": {
-      "seg": "ccfeaac1373743e3",
+      "seg": "47fbedaabc7df186",
       "price": null
      },
      "B06ZXXPYMG": {
@@ -35795,8 +35809,12 @@
       "price": 130.0
      },
      "B0093053V4": {
-      "seg": "39d32042eb38f037",
+      "seg": "d921caecf9fee49a",
       "price": 38.0
+     },
+     "B0CVXTXJ9J": {
+      "seg": "66638c945e961fd4",
+      "price": 143.0
      }
     }
    },
@@ -35815,6 +35833,15 @@
      "B0DNWY167X": {
       "seg": "4b55c4fe8ff66d77",
       "price": 27.0
+     }
+    }
+   },
+   "Mego_Reviews/35061": {
+    "t": 1798327230.2085423,
+    "deals": {
+     "B0FBS18FW7": {
+      "seg": "0bcfab50794ac4b6",
+      "price": 49.0
      }
     }
    }
@@ -35844,28 +35871,6 @@
    }
   },
   "published": {
-   "3716": {
-    "fp": "كوزينور وسايد سرير للنوم عبوه من قطعتين وساده|700.00",
-    "hash": "010b20d1f9c98093",
-    "t": 1798064131.9603825,
-    "asin": "B09NNFZK6J",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09NNFZK6J?th=1&tag=offershunte0f-21",
-    "price": 700.0,
-    "list_price": 999.0,
-    "disc": 29
-   },
-   "3717": {
-    "fp": "طقم ملابس داخليه من القطن بدون اكمام للبنات|87.00",
-    "hash": "5b0c245059ac3e28",
-    "t": 1798064430.4129982,
-    "asin": "B0GNKLW2KK",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GNKLW2KK?th=1&psc=1&tag=offershunte0f-21",
-    "price": 87.0,
-    "list_price": 177.0,
-    "disc": 50
-   },
    "3718": {
     "fp": "شاور جل بينك ليجانس ايسنس من موشن، 1|56.00",
     "hash": "b3d3f96430aa4546",
@@ -41343,6 +41348,28 @@
     "price": 27.0,
     "list_price": 36.0,
     "disc": 25
+   },
+   "4216": {
+    "fp": "مقشه ومساحه قابله للطي وتعديل|49.00",
+    "hash": "abb077a5cb1c9b50",
+    "t": 1798327230.2085423,
+    "asin": "B0FBS18FW7",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FBS18FW7?th=1&tag=offershunte0f-21",
+    "price": 49.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4217": {
+    "fp": "فول سوداني محمص من جافكو، 1 كيلو|143.00",
+    "hash": "3b0ee8c62ec5a46d",
+    "t": 1798327230.2085423,
+    "asin": "B0CVXTXJ9J",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0CVXTXJ9J?psc=1&tag=offershunte0f-21",
+    "price": 143.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -43562,15 +43589,12 @@
    "tokens": [
     "مقشه",
     "ومساحه",
-    "مطاطيه",
-    "سيليكون",
-    "متينه",
-    "بمقبض",
-    "طويل",
-    "30"
+    "قابله",
+    "للطي",
+    "وتعديل"
    ],
    "price": 49.0,
-   "t": 1798047658.5425925,
+   "t": 1798327230.2085423,
    "asin": "B0FBS18FW7"
   },
   "B0GWK5HWQB": {
@@ -52078,6 +52102,19 @@
    "price": 27.0,
    "t": 1798326927.257648,
    "asin": "B0DNWY167X"
+  },
+  "B0CVXTXJ9J": {
+   "tokens": [
+    "فول",
+    "سوداني",
+    "محمص",
+    "من",
+    "جافكو",
+    "كيلو"
+   ],
+   "price": 143.0,
+   "t": 1798327230.2085423,
+   "asin": "B0CVXTXJ9J"
   }
  },
  "price_history": {
