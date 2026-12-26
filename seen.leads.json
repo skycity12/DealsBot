@@ -7733,8 +7733,8 @@
    "t": 1796925516.5425029
   },
   "B0HMRLKC7S": {
-   "price": 494.0,
-   "t": 1798152645.5246174
+   "price": 49.0,
+   "t": 1798276247.1975834
   },
   "B0BPC57YW3": {
    "price": 221.0,
@@ -16209,11 +16209,11 @@
   "شاحن ugreen nexode pro 100w gan|1799.00": 1798241437.307659,
   "ارز مصري من الضحي، 5 كجم عبوه من|179.95": 1798242629.4130616,
   "اوكسي جل 2 5 لتر|174.00": 1798272329.1040857,
-  "موبايل nothing phone 3a pro 256 12gb|31935.00": 1798275934.8851786
+  "موبايل nothing phone 3a pro 256 12gb|31935.00": 1798275934.8851786,
+  "الكيلو واقف بحوالي 49 جنيه وفر في اكبر|49.00": 1798276241.9617393
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34844": 1798017028.917135,
    "Mego_Reviews/34845": 1798018849.4381304,
    "Mego_Reviews/34846": 1798017948.004116,
    "Mego_Reviews/34847": 1798017948.004116,
@@ -16985,7 +16985,8 @@
    "AmazonEgyptOffers/24523": 1798256443.776673,
    "Mego_Reviews/35022": 1798269027.7039819,
    "Mego_Reviews/35023": 1798272329.1040857,
-   "Mego_Reviews/35024": 1798275934.8851786
+   "Mego_Reviews/35024": 1798275934.8851786,
+   "Mego_Reviews/35025": 1798276241.9617393
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18989,18 +18990,18 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 2720,
-    "lead_new.Mego_Reviews": 5,
-    "direct_image_source": 14,
-    "lead_published.Mego_Reviews": 3,
-    "direct_single": 15,
-    "fb_skipped_cap": 16,
-    "lead_read.Deals3alMashy": 2720,
+    "lead_read.Mego_Reviews": 2740,
+    "lead_new.Mego_Reviews": 6,
+    "direct_image_source": 15,
+    "lead_published.Mego_Reviews": 4,
+    "direct_single": 16,
+    "fb_skipped_cap": 17,
+    "lead_read.Deals3alMashy": 2740,
     "lead_new.Deals3alMashy": 4,
     "lead_published.Deals3alMashy": 3,
-    "lead_read.EgyDiscounts": 2185,
+    "lead_read.EgyDiscounts": 2201,
     "lead_new.EgyDiscounts": 16,
-    "lead_read.AmazonEgyptOffers": 2720,
+    "lead_read.AmazonEgyptOffers": 2740,
     "lead_new.AmazonEgyptOffers": 20,
     "direct_deferred_run_cap": 4,
     "lead_published.AmazonEgyptOffers": 5,
@@ -19016,7 +19017,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T11:05:47+02:00",
+   "at": "2026-12-26T11:10:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
@@ -25509,6 +25510,10 @@
    "Mego_Reviews/35024": {
     "h": "a721bae3006d5dd1",
     "t": 1798275934.8851786
+   },
+   "Mego_Reviews/35025": {
+    "h": "e7c5c80e3cb88030",
+    "t": 1798276241.9617393
    }
   },
   "done": {
@@ -32961,6 +32966,15 @@
       "price": 31935.0
      }
     }
+   },
+   "Mego_Reviews/35025": {
+    "t": 1798276241.9617393,
+    "deals": {
+     "B0HMRLKC7S": {
+      "seg": "63975cc5d77c3597",
+      "price": 49.0
+     }
+    }
    }
   },
   "repairs": {
@@ -32988,17 +33002,6 @@
    }
   },
   "published": {
-   "3584": {
-    "fp": "تيشرت من فايروود|137.00",
-    "hash": "d6696883ec5cdf24",
-    "t": 1798026030.9778233,
-    "asin": "B0D2W11LXN",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D2W11LXN?th=1&psc=1&tag=offershunte0f-21",
-    "price": 137.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3585": {
     "fp": "منظف مراحيض باور بلس برايحه الليمون من هاربيك،|92.00",
     "hash": "ee8e83c7efb1d64c",
@@ -38487,6 +38490,17 @@
     "price": 31935.0,
     "list_price": null,
     "disc": 0
+   },
+   "4084": {
+    "fp": "الكيلو واقف بحوالي 49 جنيه وفر في اكبر|49.00",
+    "hash": "da443cf50c490d1c",
+    "t": 1798276241.9617393,
+    "asin": "B0HMRLKC7S",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HMRLKC7S?th=1&tag=offershunte0f-21",
+    "price": 49.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -39896,13 +39910,19 @@
   },
   "B0HMRLKC7S": {
    "tokens": [
-    "اريال",
-    "10",
-    "كيلو",
-    "داوني"
+    "الكيلو",
+    "واقف",
+    "بحوالي",
+    "49",
+    "وفر",
+    "في",
+    "اكبر",
+    "بند",
+    "في",
+    "البيت"
    ],
-   "price": 494.0,
-   "t": 1798152627.3805125,
+   "price": 49.0,
+   "t": 1798276241.9617393,
    "asin": "B0HMRLKC7S"
   },
   "B07S31J528": {
