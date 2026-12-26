@@ -7158,7 +7158,7 @@
   },
   "B07NDR6Z54": {
    "price": 73.0,
-   "t": 1797960956.1808343
+   "t": 1798319134.6585634
   },
   "B08DJ183VH": {
    "price": 199.0,
@@ -11506,7 +11506,7 @@
   },
   "B07JNHWV1F": {
    "price": 239.0,
-   "t": 1797962448.3025331
+   "t": 1798319145.1198497
   },
   "B0DRT5QPC4": {
    "price": 497.0,
@@ -16644,7 +16644,9 @@
   "تكييف فريش سمارت سبليت انفرتر بارد وساخن قوه|21303.00": 1798317355.7572248,
   "قميص للرجال من astk|223.00": 1798317355.7572248,
   "زجاجه مياه اكريليك مع علامات توقيت مبتكره مانعه|80.00": 1798317641.6312559,
-  "الماس او دي بارفان مسك مارشميلو للنساء 100|840.00": 1798317641.6312559
+  "الماس او دي بارفان مسك مارشميلو للنساء 100|840.00": 1798317641.6312559,
+  "ولاعه قوس كهرباييه، ولاعه بلازما بدون لهب ومقاومه|73.00": 1798319129.0613694,
+  "مجموعه العنايه بالطفل من 13 قطعه ملحقات الرعايه|239.00": 1798319129.0613694
  },
  "leads": {
   "posts": {
@@ -17348,7 +17350,9 @@
    "Mego_Reviews/35056": 1798317355.7572248,
    "AmazonEgyptOffers/24577": 1798317641.6312559,
    "AmazonEgyptOffers/24578": 1798317641.6312559,
-   "EgyDiscounts/14571": 1798318829.3859107
+   "EgyDiscounts/14571": 1798318829.3859107,
+   "Deals3alMashy/19860": 1798319129.0613694,
+   "Deals3alMashy/19861": 1798319129.0613694
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19352,20 +19356,20 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 5620,
+    "lead_read.Mego_Reviews": 5640,
     "lead_new.Mego_Reviews": 39,
-    "direct_image_source": 107,
+    "direct_image_source": 109,
     "lead_published.Mego_Reviews": 28,
-    "direct_single": 122,
-    "fb_skipped_cap": 122,
-    "lead_read.Deals3alMashy": 5620,
-    "lead_new.Deals3alMashy": 57,
-    "lead_published.Deals3alMashy": 37,
-    "lead_read.EgyDiscounts": 4723,
+    "direct_single": 124,
+    "fb_skipped_cap": 124,
+    "lead_read.Deals3alMashy": 5640,
+    "lead_new.Deals3alMashy": 60,
+    "lead_published.Deals3alMashy": 39,
+    "lead_read.EgyDiscounts": 4741,
     "lead_new.EgyDiscounts": 41,
-    "lead_read.AmazonEgyptOffers": 5620,
+    "lead_read.AmazonEgyptOffers": 5640,
     "lead_new.AmazonEgyptOffers": 103,
-    "direct_deferred_run_cap": 42,
+    "direct_deferred_run_cap": 43,
     "lead_published.AmazonEgyptOffers": 43,
     "direct_skip_duplicate_product": 13,
     "skip_on_channel": 63,
@@ -19382,15 +19386,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T23:00:32+02:00",
+   "at": "2026-12-26T23:05:53+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 1,
-    "direct_skip_no_product": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -26484,6 +26492,14 @@
    "EgyDiscounts/14571": {
     "h": "b138091013622bb4",
     "t": 1798318829.3859107
+   },
+   "Deals3alMashy/19860": {
+    "h": "ab5ad009a2e5c6fe",
+    "t": 1798319129.0613694
+   },
+   "Deals3alMashy/19861": {
+    "h": "4f23d7a4e985a1e5",
+    "t": 1798319129.0613694
    }
   },
   "done": {
@@ -35436,6 +35452,24 @@
       "price": 840.0
      }
     }
+   },
+   "Deals3alMashy/19860": {
+    "t": 1798319129.0613694,
+    "deals": {
+     "B07NDR6Z54": {
+      "seg": "21fd0813dcf5c8e3",
+      "price": 73.0
+     }
+    }
+   },
+   "Deals3alMashy/19861": {
+    "t": 1798319129.0613694,
+    "deals": {
+     "B07JNHWV1F": {
+      "seg": "510d2a4b223647d1",
+      "price": 239.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35463,28 +35497,6 @@
    }
   },
   "published": {
-   "3695": {
-    "fp": "سماعات للراس لاسلكيه تدعم خاصيه الغاء الضوضاء الفايقه|2300.00",
-    "hash": "5df35467c1f2ba13",
-    "t": 1798055430.79437,
-    "asin": "B0CWV5LG6M",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CWV5LG6M?th=1&tag=offershunte0f-21",
-    "price": 2300.0,
-    "list_price": 3998.0,
-    "disc": 42
-   },
-   "3696": {
-    "fp": "توفرت من جديد وبتخلص بسرعه|2300.00",
-    "hash": "0059e72b45d0f4f5",
-    "t": 1798055430.79437,
-    "asin": "B0CWV4ZG6H",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CWV4ZG6H?tag=offershunte0f-21",
-    "price": 2300.0,
-    "list_price": 3750.0,
-    "disc": 38
-   },
    "3697": {
     "fp": "بادي سبلاش برايحه العود من ماء الذهب 100|91.00",
     "hash": "eaa2915be7a57c74",
@@ -40962,6 +40974,28 @@
     "price": 840.0,
     "list_price": null,
     "disc": 0
+   },
+   "4195": {
+    "fp": "ولاعه قوس كهرباييه، ولاعه بلازما بدون لهب ومقاومه|73.00",
+    "hash": "cc1ed9b85924bcd7",
+    "t": 1798319129.0613694,
+    "asin": "B07NDR6Z54",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07NDR6Z54?th=1&tag=offershunte0f-21",
+    "price": 73.0,
+    "list_price": 209.0,
+    "disc": 65
+   },
+   "4196": {
+    "fp": "مجموعه العنايه بالطفل من 13 قطعه ملحقات الرعايه|239.00",
+    "hash": "8783702a3d51cd54",
+    "t": 1798319129.0613694,
+    "asin": "B07JNHWV1F",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07JNHWV1F?tag=offershunte0f-21",
+    "price": 239.0,
+    "list_price": 575.0,
+    "disc": 58
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -51475,6 +51509,58 @@
    "price": 840.0,
    "t": 1798317641.6312559,
    "asin": "B0DV5J4ZRS"
+  },
+  "B07NDR6Z54": {
+   "tokens": [
+    "ولاعه",
+    "قوس",
+    "كهرباييه",
+    "ولاعه",
+    "بلازما",
+    "بدون",
+    "لهب",
+    "ومقاومه",
+    "للرياح",
+    "وقابله",
+    "لاعاده",
+    "الشحن",
+    "بمنفذ",
+    "usb",
+    "للشواء",
+    "وموقد",
+    "الغاز",
+    "والشموع",
+    "والالعاب",
+    "الناريه",
+    "روز",
+    "جولد"
+   ],
+   "price": 73.0,
+   "t": 1798319129.0613694,
+   "asin": "B07NDR6Z54"
+  },
+  "B07JNHWV1F": {
+   "tokens": [
+    "مجموعه",
+    "العنايه",
+    "بالطفل",
+    "من",
+    "13",
+    "قطعه",
+    "ملحقات",
+    "الرعايه",
+    "الصحيه",
+    "للمنزل",
+    "والسفر",
+    "مع",
+    "شنطه",
+    "حمل",
+    "ازرق",
+    "مونففين"
+   ],
+   "price": 239.0,
+   "t": 1798319129.0613694,
+   "asin": "B07JNHWV1F"
   }
  },
  "price_history": {
