@@ -7545,8 +7545,8 @@
    "t": 1796899301.368779
   },
   "B0FHQH4PLD": {
-   "price": 76.0,
-   "t": 1798122354.7378812
+   "price": 65.0,
+   "t": 1798323041.4754558
   },
   "B0838VQ3XZ": {
    "price": 555.0,
@@ -16666,11 +16666,11 @@
   "شمع تصفيف الشعر فاتيكا ناتشورالز 140 جم ملمع|68.50": 1798320331.439608,
   "زيت زيتون من شانا 250 مليلتر|134.00": 1798321833.7446084,
   "مبرد مايي redragon ccw 3014 360mm|2947.00": 1798321833.7446084,
-  "شامبو جراند كلير المضاد للقشره|290.00": 1798322729.8597856
+  "شامبو جراند كلير المضاد للقشره|290.00": 1798322729.8597856,
+  "مسحوق غسيل جل فيلفيتا 1 5 كجم|65.00": 1798323031.5962448
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19613": 1798063829.3516097,
    "Deals3alMashy/19614": 1798064131.9603825,
    "Deals3alMashy/19615": 1798064430.4129982,
    "Deals3alMashy/19616": 1798064430.4129982,
@@ -17377,7 +17377,8 @@
    "Deals3alMashy/19868": 1798320929.114036,
    "Mego_Reviews/35057": 1798321833.7446084,
    "EgyDiscounts/14572": 1798321833.7446084,
-   "AmazonEgyptOffers/24580": 1798322729.8597856
+   "AmazonEgyptOffers/24580": 1798322729.8597856,
+   "AmazonEgyptOffers/24581": 1798323031.5962448
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19387,22 +19388,22 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 40,
+    "lead_read.Mego_Reviews": 60,
     "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 40,
+    "lead_read.Deals3alMashy": 60,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 31,
+    "lead_read.EgyDiscounts": 45,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 40,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1
+    "lead_read.AmazonEgyptOffers": 60,
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2
    }
   },
   "last_run": {
-   "at": "2026-12-27T00:05:48+02:00",
+   "at": "2026-12-27T00:10:48+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -26559,6 +26560,10 @@
    "AmazonEgyptOffers/24580": {
     "h": "2c6a47a35eacd850",
     "t": 1798322729.8597856
+   },
+   "AmazonEgyptOffers/24581": {
+    "h": "cdeb62104298b598",
+    "t": 1798323031.5962448
    }
   },
   "done": {
@@ -35632,6 +35637,15 @@
       "price": 290.0
      }
     }
+   },
+   "AmazonEgyptOffers/24581": {
+    "t": 1798323031.5962448,
+    "deals": {
+     "B0FHQH4PLD": {
+      "seg": "3c00e747e25db6ef",
+      "price": 65.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35659,17 +35673,6 @@
    }
   },
   "published": {
-   "3706": {
-    "fp": "اداه لخفق اللبن والبيض كهرباييه محموله قابله لاعاده|118.00",
-    "hash": "54a97b56be82dea1",
-    "t": 1798059032.3530076,
-    "asin": "B086HLZSCT",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B086HLZSCT?th=1&tag=offershunte0f-21",
-    "price": 118.0,
-    "list_price": 193.0,
-    "disc": 38
-   },
    "3707": {
     "fp": "ايرفراير 2000 واط من لوما بيلا 8 لتر|3254.00",
     "hash": "84e1592275978298",
@@ -41158,6 +41161,17 @@
     "price": 290.0,
     "list_price": null,
     "disc": 0
+   },
+   "4206": {
+    "fp": "مسحوق غسيل جل فيلفيتا 1 5 كجم|65.00",
+    "hash": "5c17ca5ea59cae29",
+    "t": 1798323031.5962448,
+    "asin": "B0FHQH4PLD",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FHQH4PLD?tag=offershunte0f-21",
+    "price": 65.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -45728,18 +45742,12 @@
    "tokens": [
     "مسحوق",
     "غسيل",
-    "من",
-    "فيلفيتا",
     "جل",
-    "برايحه",
-    "منعشه",
-    "سعه",
-    "كجم",
-    "وزن",
-    "كيلوجرام"
+    "فيلفيتا",
+    "كجم"
    ],
-   "price": 76.0,
-   "t": 1798122331.3514245,
+   "price": 65.0,
+   "t": 1798323031.5962448,
    "asin": "B0FHQH4PLD"
   },
   "B08WJLG1P7": {
