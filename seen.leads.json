@@ -4318,7 +4318,7 @@
   },
   "B0DNMWHNM6": {
    "price": 1399.0,
-   "t": 1798022464.0366619
+   "t": 1798280434.1997535
   },
   "B0BVR582K2": {
    "price": 182.0,
@@ -8722,7 +8722,7 @@
   },
   "B0CSSS1LH8": {
    "price": 1888.0,
-   "t": 1797432332.8822978
+   "t": 1798280445.136911
   },
   "B06XTTZB9G": {
    "price": 2.0,
@@ -16227,16 +16227,12 @@
   "جل تنظيف الوجه وازاله المكياج من ريف دي|422.00": 1798278024.3847952,
   "مكمل غذايي premium v bulk للضخامه العضليه بنكهه|1660.00": 1798278024.3847952,
   "مكمل بروتين الشوفان بكريمه الفراوله 900 جم من|623.00": 1798278332.1273506,
-  "طقم عشاء تريومف بينشو لومينارك، 46 قطعه|3271.00": 1798279530.8637142
+  "طقم عشاء تريومف بينشو لومينارك، 46 قطعه|3271.00": 1798279530.8637142,
+  "تجميعه عروض الكاميرات واسبابك موجوده|1399.00": 1798280425.3456874,
+  "كاميرا مراقبه tp link c250 dome 2 8mm|1888.00": 1798280425.3456874
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14415": 1798020929.7255838,
-   "Mego_Reviews/34852": 1798020929.7255838,
-   "AmazonEgyptOffers/24305": 1798020929.7255838,
-   "AmazonEgyptOffers/24306": 1798020929.7255838,
-   "AmazonEgyptOffers/24307": 1798020929.7255838,
-   "AmazonEgyptOffers/24308": 1798020929.7255838,
    "Mego_Reviews/34853": 1798021532.0162203,
    "Mego_Reviews/34854": 1798021832.444708,
    "Mego_Reviews/34855": 1798021832.444708,
@@ -19003,37 +18999,43 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 3000,
-    "lead_new.Mego_Reviews": 10,
+    "lead_read.Mego_Reviews": 3020,
+    "lead_new.Mego_Reviews": 11,
     "direct_image_source": 18,
-    "lead_published.Mego_Reviews": 7,
-    "direct_single": 21,
-    "fb_skipped_cap": 21,
-    "lead_read.Deals3alMashy": 3000,
+    "lead_published.Mego_Reviews": 9,
+    "direct_single": 23,
+    "fb_skipped_cap": 23,
+    "lead_read.Deals3alMashy": 3020,
     "lead_new.Deals3alMashy": 4,
     "lead_published.Deals3alMashy": 3,
-    "lead_read.EgyDiscounts": 2413,
+    "lead_read.EgyDiscounts": 2430,
     "lead_new.EgyDiscounts": 21,
-    "lead_read.AmazonEgyptOffers": 3000,
+    "lead_read.AmazonEgyptOffers": 3020,
     "lead_new.AmazonEgyptOffers": 20,
-    "direct_deferred_run_cap": 5,
+    "direct_deferred_run_cap": 6,
     "lead_published.AmazonEgyptOffers": 5,
     "direct_skip_duplicate_product": 6,
     "skip_on_channel": 10,
     "lead_published.EgyDiscounts": 8,
     "direct_grouped": 2,
-    "direct_split": 14,
-    "direct_image_source_split": 5,
+    "direct_split": 17,
+    "direct_image_source_split": 7,
     "direct_edited_reprocess": 4,
     "direct_skip_quiet": 17,
     "direct_skip_review": 2
    }
   },
   "last_run": {
-   "at": "2026-12-26T12:15:28+02:00",
+   "at": "2026-12-26T12:20:56+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_split": 3,
+    "direct_image_source_split": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
@@ -33083,6 +33085,19 @@
       "price": 3271.0
      }
     }
+   },
+   "Mego_Reviews/35030": {
+    "t": 1798280425.3456874,
+    "deals": {
+     "B0DNMWHNM6": {
+      "seg": "6b8de96c2d792c2a",
+      "price": 1399.0
+     },
+     "B0CSSS1LH8": {
+      "seg": "6a0ea603c9e18247",
+      "price": 1888.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33110,28 +33125,6 @@
    }
   },
   "published": {
-   "3590": {
-    "fp": "قهوه تركيه خفيفه التحميص من ابو عوف،عبوه 100|89.99",
-    "hash": "a0aeee8f386b0428",
-    "t": 1798026930.3748603,
-    "asin": "B09CF3FF8V",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09CF3FF8V?tag=offershunte0f-21",
-    "price": 89.99,
-    "list_price": null,
-    "disc": 0
-   },
-   "3591": {
-    "fp": "دقيق الضحي كامل الحبه 1 كيلو|35.00",
-    "hash": "30d77a9e49d074c3",
-    "t": 1798027236.2223256,
-    "asin": "B0HP2581QK",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HP2581QK?tag=offershunte0f-21",
-    "price": 35.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3592": {
     "fp": "ابو عوف بن فلتر امريكي 200 جم|229.19",
     "hash": "fdf92e0acc933e5d",
@@ -38609,6 +38602,28 @@
     "price": 3271.0,
     "list_price": 6890.0,
     "disc": 52
+   },
+   "4090": {
+    "fp": "تجميعه عروض الكاميرات واسبابك موجوده|1399.00",
+    "hash": "4654c6a6929b69b3",
+    "t": 1798280425.3456874,
+    "asin": "B0DNMWHNM6",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0DNMWHNM6?tag=offershunte0f-21",
+    "price": 1399.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4091": {
+    "fp": "كاميرا مراقبه tp link c250 dome 2 8mm|1888.00",
+    "hash": "79c6acfc5b8755b2",
+    "t": 1798280425.3456874,
+    "asin": "B0CSSS1LH8",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0CSSS1LH8?th=1&tag=offershunte0f-21",
+    "price": 1888.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -39459,27 +39474,13 @@
   },
   "B0DNMWHNM6": {
    "tokens": [
-    "ضمان",
-    "سنتين",
-    "360",
-    "درجه",
-    "رويه",
-    "ليليه",
-    "12",
-    "متر",
-    "تدعم",
-    "شريحه",
-    "مايكرو",
-    "sd",
-    "حتي",
-    "512",
-    "جيجابايت",
-    "تصوير",
-    "2k",
-    "qhd"
+    "تجميعه",
+    "الكاميرات",
+    "واسبابك",
+    "موجوده"
    ],
    "price": 1399.0,
-   "t": 1798022427.738996,
+   "t": 1798280425.3456874,
    "asin": "B0DNMWHNM6"
   },
   "B0C8NXYT44": {
@@ -47617,6 +47618,26 @@
    "price": 3271.0,
    "t": 1798279530.8637142,
    "asin": "B08NK3HQG4"
+  },
+  "B0CSSS1LH8": {
+   "tokens": [
+    "كاميرا",
+    "مراقبه",
+    "tp",
+    "link",
+    "c250",
+    "dome",
+    "8mm",
+    "بدقه",
+    "ميجا",
+    "بكسل",
+    "موديل",
+    "vigi",
+    "c250"
+   ],
+   "price": 1888.0,
+   "t": 1798280425.3456874,
+   "asin": "B0CSSS1LH8"
   }
  },
  "price_history": {
