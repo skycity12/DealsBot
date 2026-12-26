@@ -13387,6 +13387,10 @@
   "B0D1YJZ2N3": {
    "price": 18.0,
    "t": 1798286735.5114324
+  },
+  "B0H2W28L8B": {
+   "price": 85.0,
+   "t": 1798289130.7179186
   }
  },
  "fps": {
@@ -16293,7 +16297,8 @@
   "طقم بيجامه تي شيرت باكمام قصيره ورقبه دايريه|246.00": 1798286126.753447,
   "شاحن من جي باور بتقنيه usb، متوافق مع|199.00": 1798286126.753447,
   "قهوه من نسكافيه سايله بعلبه قهوه فوريه بالتحميص|18.00": 1798286729.101642,
-  "ايرفراير من بلاك اند ديكر 220 فولت 50|4299.00": 1798287939.6435833
+  "ايرفراير من بلاك اند ديكر 220 فولت 50|4299.00": 1798287939.6435833,
+  "سبلاش للجسم لوف تيل من ايفا سينسيز، 85|85.00": 1798289124.308488
  },
  "leads": {
   "posts": {
@@ -17024,7 +17029,8 @@
    "Mego_Reviews/35033": 1798286729.101642,
    "Mego_Reviews/35034": 1798287326.4475522,
    "Deals3alMashy/19823": 1798287624.8629053,
-   "Mego_Reviews/35035": 1798287939.6435833
+   "Mego_Reviews/35035": 1798287939.6435833,
+   "Deals3alMashy/19824": 1798289124.308488
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19028,18 +19034,18 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 3580,
+    "lead_read.Mego_Reviews": 3600,
     "lead_new.Mego_Reviews": 17,
-    "direct_image_source": 32,
+    "direct_image_source": 33,
     "lead_published.Mego_Reviews": 14,
-    "direct_single": 39,
-    "fb_skipped_cap": 39,
-    "lead_read.Deals3alMashy": 3580,
-    "lead_new.Deals3alMashy": 16,
-    "lead_published.Deals3alMashy": 12,
-    "lead_read.EgyDiscounts": 2899,
+    "direct_single": 40,
+    "fb_skipped_cap": 40,
+    "lead_read.Deals3alMashy": 3600,
+    "lead_new.Deals3alMashy": 17,
+    "lead_published.Deals3alMashy": 13,
+    "lead_read.EgyDiscounts": 2915,
     "lead_new.EgyDiscounts": 24,
-    "lead_read.AmazonEgyptOffers": 3580,
+    "lead_read.AmazonEgyptOffers": 3600,
     "lead_new.AmazonEgyptOffers": 20,
     "direct_deferred_run_cap": 6,
     "lead_published.AmazonEgyptOffers": 5,
@@ -19055,12 +19061,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-26T14:40:31+02:00",
+   "at": "2026-12-26T14:45:41+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -25660,6 +25670,10 @@
    "Mego_Reviews/35035": {
     "h": "bda4265f0394eee9",
     "t": 1798287939.6435833
+   },
+   "Deals3alMashy/19824": {
+    "h": "3cf8e4ef8e29cc7c",
+    "t": 1798289124.308488
    }
   },
   "done": {
@@ -33413,6 +33427,15 @@
       "price": 4299.0
      }
     }
+   },
+   "Deals3alMashy/19824": {
+    "t": 1798289124.308488,
+    "deals": {
+     "B0H2W28L8B": {
+      "seg": "ae5b9f60cca5a782",
+      "price": 85.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33440,17 +33463,6 @@
    }
   },
   "published": {
-   "3609": {
-    "fp": "3 اريال 10 كيلو داوني|549.00",
-    "hash": "affbc146de39628d",
-    "t": 1798031133.4705791,
-    "asin": "B0HMRLKC7S",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0HMRLKC7S?th=1&tag=offershunte0f-21",
-    "price": 549.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3610": {
     "fp": "بطانيه للاريكه، من الصوف والبوليستر الناعم، مريحه وخفيفه|400.00",
     "hash": "61c64e4f717270e5",
@@ -38939,6 +38951,17 @@
     "price": 4299.0,
     "list_price": null,
     "disc": 0
+   },
+   "4109": {
+    "fp": "سبلاش للجسم لوف تيل من ايفا سينسيز، 85|85.00",
+    "hash": "aef05784528c721e",
+    "t": 1798289124.308488,
+    "asin": "B0H2W28L8B",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H2W28L8B?tag=offershunte0f-21",
+    "price": 85.0,
+    "list_price": 105.0,
+    "disc": 19
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -48235,6 +48258,22 @@
    "price": 18.0,
    "t": 1798286729.101642,
    "asin": "B0D1YJZ2N3"
+  },
+  "B0H2W28L8B": {
+   "tokens": [
+    "سبلاش",
+    "للجسم",
+    "لوف",
+    "تيل",
+    "من",
+    "ايفا",
+    "سينسيز",
+    "85",
+    "مل"
+   ],
+   "price": 85.0,
+   "t": 1798289124.308488,
+   "asin": "B0H2W28L8B"
   }
  },
  "price_history": {
