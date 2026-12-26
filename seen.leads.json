@@ -11142,7 +11142,7 @@
   },
   "B00BLNOUMO": {
    "price": 422.0,
-   "t": 1797931236.62379
+   "t": 1798278029.1205978
   },
   "B0FCZTYSN6": {
    "price": 899.0,
@@ -13331,6 +13331,10 @@
   "B0DFG9437H": {
    "price": 267.0,
    "t": 1798276552.1435816
+  },
+  "B0DKTRQM7K": {
+   "price": 1660.0,
+   "t": 1798278069.14085
   }
  },
  "fps": {
@@ -16215,14 +16219,12 @@
   "اوكسي جل 2 5 لتر|174.00": 1798272329.1040857,
   "موبايل nothing phone 3a pro 256 12gb|31935.00": 1798275934.8851786,
   "الكيلو واقف بحوالي 49 جنيه وفر في اكبر|49.00": 1798276241.9617393,
-  "طقم دفايه للبنات من قطونيل|267.00": 1798276546.3601577
+  "طقم دفايه للبنات من قطونيل|267.00": 1798276546.3601577,
+  "جل تنظيف الوجه وازاله المكياج من ريف دي|422.00": 1798278024.3847952,
+  "مكمل غذايي premium v bulk للضخامه العضليه بنكهه|1660.00": 1798278024.3847952
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34845": 1798018849.4381304,
-   "EgyDiscounts/14413": 1798018849.4381304,
-   "Mego_Reviews/34848": 1798018849.4381304,
-   "EgyDiscounts/14414": 1798018849.4381304,
    "Mego_Reviews/34849": 1798019431.3507497,
    "Mego_Reviews/34850": 1798020028.0814183,
    "Mego_Reviews/34851": 1798020629.904691,
@@ -16990,7 +16992,8 @@
    "Mego_Reviews/35024": 1798275934.8851786,
    "Mego_Reviews/35025": 1798276241.9617393,
    "Mego_Reviews/35026": 1798276546.3601577,
-   "EgyDiscounts/14550": 1798277726.1371682
+   "EgyDiscounts/14550": 1798277726.1371682,
+   "Mego_Reviews/35027": 1798278024.3847952
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -18994,43 +18997,49 @@
     "direct_image_ok": 2
    },
    "2026-12-26": {
-    "lead_read.Mego_Reviews": 2840,
-    "lead_new.Mego_Reviews": 7,
-    "direct_image_source": 16,
-    "lead_published.Mego_Reviews": 5,
-    "direct_single": 17,
-    "fb_skipped_cap": 18,
-    "lead_read.Deals3alMashy": 2840,
+    "lead_read.Mego_Reviews": 2860,
+    "lead_new.Mego_Reviews": 8,
+    "direct_image_source": 17,
+    "lead_published.Mego_Reviews": 6,
+    "direct_single": 19,
+    "fb_skipped_cap": 19,
+    "lead_read.Deals3alMashy": 2860,
     "lead_new.Deals3alMashy": 4,
     "lead_published.Deals3alMashy": 3,
-    "lead_read.EgyDiscounts": 2281,
-    "lead_new.EgyDiscounts": 18,
-    "lead_read.AmazonEgyptOffers": 2840,
+    "lead_read.EgyDiscounts": 2297,
+    "lead_new.EgyDiscounts": 19,
+    "lead_read.AmazonEgyptOffers": 2860,
     "lead_new.AmazonEgyptOffers": 20,
-    "direct_deferred_run_cap": 4,
+    "direct_deferred_run_cap": 5,
     "lead_published.AmazonEgyptOffers": 5,
     "direct_skip_duplicate_product": 5,
     "skip_on_channel": 8,
-    "lead_published.EgyDiscounts": 6,
+    "lead_published.EgyDiscounts": 7,
     "direct_grouped": 2,
-    "direct_split": 8,
-    "direct_image_source_split": 3,
+    "direct_split": 11,
+    "direct_image_source_split": 4,
     "direct_edited_reprocess": 4,
     "direct_skip_quiet": 17,
     "direct_skip_review": 1
    }
   },
   "last_run": {
-   "at": "2026-12-26T11:35:29+02:00",
+   "at": "2026-12-26T11:41:17+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "direct_edited_reprocess": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 1,
-    "skip_on_channel": 1,
+    "direct_split": 3,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "fb_skipped_cap": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -25524,6 +25533,10 @@
    "EgyDiscounts/14550": {
     "h": "83d05dcbbf27e284",
     "t": 1798277726.1371682
+   },
+   "Mego_Reviews/35027": {
+    "h": "071ada96e0a7a46e",
+    "t": 1798278024.3847952
    }
   },
   "done": {
@@ -33003,6 +33016,24 @@
       "price": 9270.0
      }
     }
+   },
+   "Mego_Reviews/35027": {
+    "t": 1798278024.3847952,
+    "deals": {
+     "B00BLNOUMO": {
+      "seg": "14002d47b3349a02",
+      "price": 422.0
+     }
+    }
+   },
+   "EgyDiscounts/14552": {
+    "t": 1798278024.3847952,
+    "deals": {
+     "B0DKTRQM7K": {
+      "seg": "4e77267703632800",
+      "price": 1660.0
+     }
+    }
    }
   },
   "repairs": {
@@ -33030,28 +33061,6 @@
    }
   },
   "published": {
-   "3586": {
-    "fp": "سيروم الاظافر من كابيكسي|125.00",
-    "hash": "49512d1eafa5f3a3",
-    "t": 1798026329.1500514,
-    "asin": "B0HK1CZ716",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HK1CZ716?tag=offershunte0f-21",
-    "price": 125.0,
-    "list_price": 250.0,
-    "disc": 50
-   },
-   "3587": {
-    "fp": null,
-    "hash": "45da23628b425b1e",
-    "t": 1798026628.4185112,
-    "asin": "grp:0cf7bbe367f48bb5",
-    "img": "source",
-    "link": "https://www.amazon.eg/promotion/psp/A2EMES7OKKPI28?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3588": {
     "fp": "مربي تين من البوادي، 650 جرام|39.99",
     "hash": "bdc56e73826bf87d",
@@ -38529,6 +38538,28 @@
     "price": 267.0,
     "list_price": null,
     "disc": 0
+   },
+   "4086": {
+    "fp": "جل تنظيف الوجه وازاله المكياج من ريف دي|422.00",
+    "hash": "4ac004169b9d5a48",
+    "t": 1798278024.3847952,
+    "asin": "B00BLNOUMO",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B00BLNOUMO?tag=offershunte0f-21",
+    "price": 422.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4087": {
+    "fp": "مكمل غذايي premium v bulk للضخامه العضليه بنكهه|1660.00",
+    "hash": "e101487276206233",
+    "t": 1798278024.3847952,
+    "asin": "B0DKTRQM7K",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0DKTRQM7K?tag=offershunte0f-21",
+    "price": 1660.0,
+    "list_price": 2730.0,
+    "disc": 39
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -47467,6 +47498,45 @@
    "price": 267.0,
    "t": 1798276546.3601577,
    "asin": "B0DFG9437H"
+  },
+  "B00BLNOUMO": {
+   "tokens": [
+    "جل",
+    "تنظيف",
+    "الوجه",
+    "وازاله",
+    "المكياج",
+    "من",
+    "ريف",
+    "دي",
+    "ميل",
+    "200",
+    "مل",
+    "من",
+    "نوكس"
+   ],
+   "price": 422.0,
+   "t": 1798278024.3847952,
+   "asin": "B00BLNOUMO"
+  },
+  "B0DKTRQM7K": {
+   "tokens": [
+    "مكمل",
+    "غذايي",
+    "premium",
+    "bulk",
+    "للضخامه",
+    "العضليه",
+    "بنكهه",
+    "الفراوله",
+    "من",
+    "فيكتور",
+    "مارتينيز",
+    "كجم"
+   ],
+   "price": 1660.0,
+   "t": 1798278024.3847952,
+   "asin": "B0DKTRQM7K"
   }
  },
  "price_history": {
