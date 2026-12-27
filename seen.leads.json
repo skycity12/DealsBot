@@ -13795,6 +13795,14 @@
   "B0FLDVBQFD": {
    "price": 60.0,
    "t": 1798377676.45804
+  },
+  "B0BK4JD1BR": {
+   "price": 12.7,
+   "t": 1798378568.3602204
+  },
+  "B0FN47JHR5": {
+   "price": 442.0,
+   "t": 1798378579.0057986
   }
  },
  "fps": {
@@ -16835,7 +16843,9 @@
   "ضمان دولي خزان مياه 220 مل مع وظيفه|1534.00": 1798376129.8076386,
   "غراء خشب ممتاز بولبوند من فيفيكول 900 جم|68.00": 1798376431.6567488,
   "سناكس بروتين من بالانس 70جم|12.00": 1798377629.7175639,
-  "قطعتين مشروب من مونستر|60.00": 1798377629.7175639
+  "قطعتين مشروب من مونستر|60.00": 1798377629.7175639,
+  "مشروب v7 اناناس 300مل|12.70": 1798378556.5916994,
+  "مكمل بروتين الشوفان بكريمه الفراوله 900 جم من|442.00": 1798378556.5916994
  },
  "leads": {
   "posts": {
@@ -17504,7 +17514,9 @@
    "Mego_Reviews/35079": 1798377629.7175639,
    "Deals3alMashy/19896": 1798377929.1826477,
    "EgyDiscounts/14606": 1798377929.1826477,
-   "Deals3alMashy/19897": 1798378230.6184735
+   "Deals3alMashy/19897": 1798378230.6184735,
+   "Mego_Reviews/35080": 1798378556.5916994,
+   "Mego_Reviews/35081": 1798378556.5916994
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19514,26 +19526,26 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 3800,
-    "lead_new.Mego_Reviews": 25,
-    "lead_read.Deals3alMashy": 3800,
-    "lead_new.Deals3alMashy": 32,
-    "lead_read.EgyDiscounts": 2308,
+    "lead_read.Mego_Reviews": 3820,
+    "lead_new.Mego_Reviews": 27,
+    "lead_read.Deals3alMashy": 3820,
+    "lead_new.Deals3alMashy": 33,
+    "lead_read.EgyDiscounts": 2322,
     "lead_new.EgyDiscounts": 42,
-    "lead_read.AmazonEgyptOffers": 3800,
+    "lead_read.AmazonEgyptOffers": 3820,
     "lead_new.AmazonEgyptOffers": 7,
-    "direct_image_source": 42,
+    "direct_image_source": 43,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 52,
-    "fb_skipped_cap": 53,
-    "direct_split": 95,
-    "skip_on_channel": 38,
+    "direct_single": 54,
+    "fb_skipped_cap": 55,
+    "direct_split": 97,
+    "skip_on_channel": 39,
     "direct_skip_review": 10,
-    "lead_published.Mego_Reviews": 15,
+    "lead_published.Mego_Reviews": 17,
     "lead_published.Deals3alMashy": 23,
-    "direct_image_source_split": 14,
+    "direct_image_source_split": 15,
     "lead_published.EgyDiscounts": 17,
-    "direct_deferred_run_cap": 25,
+    "direct_deferred_run_cap": 26,
     "direct_skip_duplicate_product": 9,
     "direct_edited_reprocess": 3,
     "direct_skip_quiet": 9,
@@ -19543,16 +19555,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T15:30:44+02:00",
+   "at": "2026-12-27T15:36:29+02:00",
    "stats": {
-    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
+    "lead_new.Mego_Reviews": 2,
     "direct_split": 2,
-    "skip_on_channel": 2,
+    "skip_on_channel": 1,
     "direct_image_source_split": 1,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_image_source": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 14,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -26994,8 +27010,8 @@
     "t": 1798377629.7175639
    },
    "Mego_Reviews/35080": {
-    "h": "cf1cee337f1f71c1",
-    "t": 1798377629.7175639
+    "h": "bf2316efb97541c7",
+    "t": 1798378556.5916994
    },
    "Deals3alMashy/19896": {
     "h": "4ac06b6358328617",
@@ -27008,6 +27024,10 @@
    "Deals3alMashy/19897": {
     "h": "be5f5b320c3a178f",
     "t": 1798378230.6184735
+   },
+   "Mego_Reviews/35081": {
+    "h": "86b808f2c3a2aa5c",
+    "t": 1798378556.5916994
    }
   },
   "done": {
@@ -36783,11 +36803,15 @@
     }
    },
    "Mego_Reviews/35080": {
-    "t": 1798378230.6184735,
+    "t": 1798378556.5916994,
     "deals": {
      "B0FLDVBQFD": {
-      "seg": "41304f45d7df2887",
+      "seg": "b504d1818d0a359b",
       "price": 60.0
+     },
+     "B0BK4JD1BR": {
+      "seg": "8bf341797f900fbb",
+      "price": 12.7
      }
     }
    },
@@ -36817,6 +36841,15 @@
       "price": 60.0
      }
     }
+   },
+   "Mego_Reviews/35081": {
+    "t": 1798378556.5916994,
+    "deals": {
+     "B0FN47JHR5": {
+      "seg": "9f4daeedc06d0d71",
+      "price": 442.0
+     }
+    }
    }
   },
   "repairs": {
@@ -36844,28 +36877,6 @@
    }
   },
   "published": {
-   "3762": {
-    "fp": "ساعه كيو اند vs44j003y بسوار راتنج للرجال انالوج|973.00",
-    "hash": "21d12394c7482131",
-    "t": 1798112725.9022377,
-    "asin": "B085TN82JG",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B085TN82JG?tag=offershunte0f-21",
-    "price": 973.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3763": {
-    "fp": "معجون كاري اصفر 400 جم من جيه ليك|115.00",
-    "hash": "2ca8c306e11dd331",
-    "t": 1798113330.87287,
-    "asin": "B0F9VN5D75",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0F9VN5D75?tag=offershunte0f-21",
-    "price": 115.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3764": {
     "fp": "مقوي اشاره واي فاي 300 ميجابت في الثانيه|650.00",
     "hash": "5af724e9e0708a24",
@@ -42341,6 +42352,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FLDVBQFD?th=1&tag=offershunte0f-21",
     "price": 60.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4262": {
+    "fp": "مشروب v7 اناناس 300مل|12.70",
+    "hash": "d9d2a556f879b65d",
+    "t": 1798378556.5916994,
+    "asin": "B0BK4JD1BR",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0BK4JD1BR?th=1&tag=offershunte0f-21",
+    "price": 12.7,
+    "list_price": null,
+    "disc": 0
+   },
+   "4263": {
+    "fp": "مكمل بروتين الشوفان بكريمه الفراوله 900 جم من|442.00",
+    "hash": "8e4842f8e3527985",
+    "t": 1798378556.5916994,
+    "asin": "B0FN47JHR5",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FN47JHR5?tag=offershunte0f-21",
+    "price": 442.0,
     "list_price": null,
     "disc": 0
    }
@@ -53604,6 +53637,34 @@
    "price": 60.0,
    "t": 1798377629.7175639,
    "asin": "B0FLDVBQFD"
+  },
+  "B0BK4JD1BR": {
+   "tokens": [
+    "مشروب",
+    "v7",
+    "اناناس",
+    "300مل"
+   ],
+   "price": 12.7,
+   "t": 1798378556.5916994,
+   "asin": "B0BK4JD1BR"
+  },
+  "B0FN47JHR5": {
+   "tokens": [
+    "مكمل",
+    "بروتين",
+    "الشوفان",
+    "بكريمه",
+    "الفراوله",
+    "900",
+    "جم",
+    "من",
+    "ريد",
+    "ريكس"
+   ],
+   "price": 442.0,
+   "t": 1798378556.5916994,
+   "asin": "B0FN47JHR5"
   }
  },
  "price_history": {
