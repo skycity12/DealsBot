@@ -13755,6 +13755,14 @@
   "B0DSQ2J3YS": {
    "price": 88.0,
    "t": 1798372552.1535342
+  },
+  "B0DTKB1JYN": {
+   "price": 12.0,
+   "t": 1798374653.5820854
+  },
+  "B0FGWV4XW1": {
+   "price": 36.0,
+   "t": 1798374671.833787
   }
  },
  "fps": {
@@ -16783,12 +16791,12 @@
   "ممسحه من ونكا مصنوعه من القطن والمعدن للارضيه|88.00": 1798372531.1695619,
   "مزيل دهون المطبخ من فريدا 550 جرام|52.00": 1798372832.6027756,
   "لاب توب جيمينج hp victus موديل 15 fb3031ne|58499.00": 1798372832.6027756,
-  "قطاعه ch 400m من تورنيدو|1005.00": 1798373728.923227
+  "قطاعه ch 400m من تورنيدو|1005.00": 1798373728.923227,
+  "شيبسي تايجر اكسيلانس فلفل حلو|12.00": 1798374644.660381,
+  "ثلاث اكياس|36.00": 1798374644.660381
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19646": 1798115434.0629869,
-   "Deals3alMashy/19647": 1798115434.0629869,
    "Deals3alMashy/19648": 1798115731.1727357,
    "Deals3alMashy/19649": 1798115731.1727357,
    "Deals3alMashy/19650": 1798116025.7038097,
@@ -19473,26 +19481,26 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 3540,
+    "lead_read.Mego_Reviews": 3560,
     "lead_new.Mego_Reviews": 20,
-    "lead_read.Deals3alMashy": 3540,
+    "lead_read.Deals3alMashy": 3560,
     "lead_new.Deals3alMashy": 21,
-    "lead_read.EgyDiscounts": 2125,
-    "lead_new.EgyDiscounts": 28,
-    "lead_read.AmazonEgyptOffers": 3540,
+    "lead_read.EgyDiscounts": 2140,
+    "lead_new.EgyDiscounts": 29,
+    "lead_read.AmazonEgyptOffers": 3560,
     "lead_new.AmazonEgyptOffers": 7,
     "direct_image_source": 33,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 38,
-    "fb_skipped_cap": 39,
-    "direct_split": 59,
+    "direct_single": 40,
+    "fb_skipped_cap": 41,
+    "direct_split": 64,
     "skip_on_channel": 24,
     "direct_skip_review": 9,
     "lead_published.Mego_Reviews": 12,
     "lead_published.Deals3alMashy": 17,
-    "direct_image_source_split": 9,
-    "lead_published.EgyDiscounts": 11,
-    "direct_deferred_run_cap": 15,
+    "direct_image_source_split": 11,
+    "lead_published.EgyDiscounts": 13,
+    "direct_deferred_run_cap": 16,
     "direct_skip_duplicate_product": 7,
     "direct_edited_reprocess": 2,
     "direct_skip_quiet": 9,
@@ -19500,14 +19508,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T14:25:32+02:00",
+   "at": "2026-12-27T14:31:22+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 14,
-    "lead_new.EgyDiscounts": 0,
+    "lead_read.EgyDiscounts": 15,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 5,
+    "direct_image_source_split": 2,
+    "lead_published.EgyDiscounts": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -36491,6 +36505,19 @@
       "price": 1005.0
      }
     }
+   },
+   "EgyDiscounts/14601": {
+    "t": 1798374644.660381,
+    "deals": {
+     "B0DTKB1JYN": {
+      "seg": "a2142d429b9d23da",
+      "price": 12.0
+     },
+     "B0FGWV4XW1": {
+      "seg": "cc7f66967fa4c8b4",
+      "price": 36.0
+     }
+    }
    }
   },
   "repairs": {
@@ -36518,28 +36545,6 @@
    }
   },
   "published": {
-   "3747": {
-    "fp": "كريم مرطب سكين اكتيف، 4 فيتامين سي ونياسيناميد،|155.00",
-    "hash": "7a5ce779762ea0dd",
-    "t": 1798109440.1800854,
-    "asin": "B0H1CVG5N6",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H1CVG5N6?tag=offershunte0f-21",
-    "price": 155.0,
-    "list_price": 270.0,
-    "disc": 42
-   },
-   "3748": {
-    "fp": "جارنييه سكين اكتيف، كريم مرطب فريش و بلامب،|135.00",
-    "hash": "4372a88884c2c09a",
-    "t": 1798109440.1800854,
-    "asin": "B0H1CHHY4M",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H1CHHY4M?tag=offershunte0f-21",
-    "price": 135.0,
-    "list_price": 270.0,
-    "disc": 50
-   },
    "3749": {
     "fp": "محول قابس عالمي z4 من بلاستيك ايه بي|99.00",
     "hash": "5a6d1b8ee59547b1",
@@ -42015,6 +42020,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08Y8XKKPR?tag=offershunte0f-21",
     "price": 1005.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4247": {
+    "fp": "شيبسي تايجر اكسيلانس فلفل حلو|12.00",
+    "hash": "b13ed039449676a4",
+    "t": 1798374644.660381,
+    "asin": "B0DTKB1JYN",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0DTKB1JYN?th=1&tag=offershunte0f-21",
+    "price": 12.0,
+    "list_price": 15.0,
+    "disc": 19
+   },
+   "4248": {
+    "fp": "ثلاث اكياس|36.00",
+    "hash": "5302c3a9e567a0e2",
+    "t": 1798374644.660381,
+    "asin": "B0FGWV4XW1",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FGWV4XW1?th=1&tag=offershunte0f-21",
+    "price": 36.0,
     "list_price": null,
     "disc": 0
    }
@@ -53089,6 +53116,27 @@
    "price": 58499.0,
    "t": 1798372832.6027756,
    "asin": "B0HFG2DBRP"
+  },
+  "B0DTKB1JYN": {
+   "tokens": [
+    "شيبسي",
+    "تايجر",
+    "اكسيلانس",
+    "فلفل",
+    "حلو"
+   ],
+   "price": 12.0,
+   "t": 1798374644.660381,
+   "asin": "B0DTKB1JYN"
+  },
+  "B0FGWV4XW1": {
+   "tokens": [
+    "ثلاث",
+    "اكياس"
+   ],
+   "price": 36.0,
+   "t": 1798374644.660381,
+   "asin": "B0FGWV4XW1"
   }
  },
  "price_history": {
