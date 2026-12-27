@@ -13863,6 +13863,10 @@
   "B0BFDZNLNM": {
    "price": 677.0,
    "t": 1798385148.6097684
+  },
+  "B0114DO9VC": {
+   "price": 26.0,
+   "t": 1798385435.1299036
   }
  },
  "fps": {
@@ -16924,7 +16928,8 @@
   "منظم مطبخ 3 ادوار منظم ادوات متعدد الاستخدام|198.00": 1798384530.1394196,
   "ستاير تعتيم عازله للحراره بملمس قطيفه ناعم مع|881.00": 1798384842.6505697,
   "طقم اواني الطبخ من ماستر الزنوكي، مطلي بالجرانيت|9283.00": 1798385130.5420642,
-  "طاسات قلي تفلون من تروفال، طقم مكون من|677.00": 1798385130.5420642
+  "طاسات قلي تفلون من تروفال، طقم مكون من|677.00": 1798385130.5420642,
+  "غسول وجه بالفحم من بوبانا، عبوه 50 جم|26.00": 1798385428.5175803
  },
  "leads": {
   "posts": {
@@ -17599,7 +17604,10 @@
    "EgyDiscounts/14611": 1798384530.1394196,
    "Deals3alMashy/19911": 1798384842.6505697,
    "Deals3alMashy/19912": 1798385130.5420642,
-   "Deals3alMashy/19913": 1798385130.5420642
+   "Deals3alMashy/19913": 1798385130.5420642,
+   "Deals3alMashy/19914": 1798385428.5175803,
+   "Deals3alMashy/19915": 1798385428.5175803,
+   "EgyDiscounts/14612": 1798385428.5175803
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19609,23 +19617,23 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 4280,
+    "lead_read.Mego_Reviews": 4300,
     "lead_new.Mego_Reviews": 31,
-    "lead_read.Deals3alMashy": 4280,
-    "lead_new.Deals3alMashy": 56,
-    "lead_read.EgyDiscounts": 2642,
-    "lead_new.EgyDiscounts": 44,
-    "lead_read.AmazonEgyptOffers": 4280,
+    "lead_read.Deals3alMashy": 4300,
+    "lead_new.Deals3alMashy": 58,
+    "lead_read.EgyDiscounts": 2657,
+    "lead_new.EgyDiscounts": 45,
+    "lead_read.AmazonEgyptOffers": 4300,
     "lead_new.AmazonEgyptOffers": 14,
-    "direct_image_source": 63,
+    "direct_image_source": 64,
     "lead_published.AmazonEgyptOffers": 7,
-    "direct_single": 75,
-    "fb_skipped_cap": 75,
+    "direct_single": 76,
+    "fb_skipped_cap": 76,
     "direct_split": 106,
-    "skip_on_channel": 51,
-    "direct_skip_review": 11,
+    "skip_on_channel": 52,
+    "direct_skip_review": 12,
     "lead_published.Mego_Reviews": 18,
-    "lead_published.Deals3alMashy": 37,
+    "lead_published.Deals3alMashy": 38,
     "direct_image_source_split": 18,
     "lead_published.EgyDiscounts": 18,
     "direct_deferred_run_cap": 32,
@@ -19638,19 +19646,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T17:25:59+02:00",
+   "at": "2026-12-27T17:30:43+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1,
+    "lead_new.Deals3alMashy": 2,
+    "skip_on_channel": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 15,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_skip_review": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -27220,6 +27229,18 @@
    "Deals3alMashy/19913": {
     "h": "0860a27573332df4",
     "t": 1798385130.5420642
+   },
+   "Deals3alMashy/19914": {
+    "h": "9eacbbf58461b494",
+    "t": 1798385428.5175803
+   },
+   "Deals3alMashy/19915": {
+    "h": "8e94cb16f68fe6cb",
+    "t": 1798385428.5175803
+   },
+   "EgyDiscounts/14612": {
+    "h": "04497b49eaa86ec9",
+    "t": 1798385428.5175803
    }
   },
   "done": {
@@ -37310,6 +37331,33 @@
       "price": 677.0
      }
     }
+   },
+   "Deals3alMashy/19914": {
+    "t": 1798385428.5175803,
+    "deals": {
+     "B095PXCLKW": {
+      "seg": "c468f7dc57089eba",
+      "price": 222.0
+     }
+    }
+   },
+   "Deals3alMashy/19915": {
+    "t": 1798385428.5175803,
+    "deals": {
+     "B0114DO9VC": {
+      "seg": "0c2baee12c05671c",
+      "price": 26.0
+     }
+    }
+   },
+   "EgyDiscounts/14612": {
+    "t": 1798385428.5175803,
+    "deals": {
+     "B0DFYJKVXC": {
+      "seg": "45fcb16b115af933",
+      "price": 33599.0
+     }
+    }
    }
   },
   "repairs": {
@@ -37337,17 +37385,6 @@
    }
   },
   "published": {
-   "3785": {
-    "fp": "كشاف somita r3 بروفيشنال لايت الموديل r3|887.00",
-    "hash": "b3767113cc735637",
-    "t": 1798117532.0217333,
-    "asin": "B0DY52K7LS",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DY52K7LS?tag=offershunte0f-21",
-    "price": 887.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3786": {
     "fp": "راوتر 1200 وات من ورك كرافت|1729.34",
     "hash": "874f7d0e5dc1270b",
@@ -42836,6 +42873,17 @@
     "price": 677.0,
     "list_price": 846.0,
     "disc": 19
+   },
+   "4285": {
+    "fp": "غسول وجه بالفحم من بوبانا، عبوه 50 جم|26.00",
+    "hash": "3a4e9198e07e2245",
+    "t": 1798385428.5175803,
+    "asin": "B0114DO9VC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0114DO9VC?tag=offershunte0f-21",
+    "price": 26.0,
+    "list_price": 43.0,
+    "disc": 39
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -54510,6 +54558,21 @@
    "price": 677.0,
    "t": 1798385130.5420642,
    "asin": "B0BFDZNLNM"
+  },
+  "B0114DO9VC": {
+   "tokens": [
+    "غسول",
+    "وجه",
+    "بالفحم",
+    "من",
+    "بوبانا",
+    "عبوه",
+    "50",
+    "جم"
+   ],
+   "price": 26.0,
+   "t": 1798385428.5175803,
+   "asin": "B0114DO9VC"
   }
  },
  "price_history": {
