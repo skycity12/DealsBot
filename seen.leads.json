@@ -5101,8 +5101,8 @@
    "t": 1797450332.673605
   },
   "B08WJL9LYJ": {
-   "price": 116.0,
-   "t": 1798241134.907504
+   "price": 116.55,
+   "t": 1798414549.6515424
   },
   "B08WJJ61WM": {
    "price": 136.99,
@@ -17141,11 +17141,11 @@
   "موزع ماء بخزان من سبيد، حار وبارد، 2|4704.91": 1798412253.6148114,
   "لوشن الجسم بينك فانيليا فيوجن من بودي ليشوس|68.00": 1798412253.6148114,
   "كريم الطفح الجلدي الناتج عن الحفاض من بلانكي|49.99": 1798414231.0629265,
-  "جونسون سايل استحمام وقت النوم للاطفال، 300 مل،|92.57": 1798414231.0629265
+  "جونسون سايل استحمام وقت النوم للاطفال، 300 مل،|92.57": 1798414231.0629265,
+  "سايل تنظيف لجميع الاغراض من فيبا، 3 كجم،|116.55": 1798414539.890759
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19711": 1798155347.7141986,
    "Deals3alMashy/19712": 1798155632.4010487,
    "Deals3alMashy/19713": 1798155929.4870467,
    "Deals3alMashy/19714": 1798156225.01505,
@@ -17765,7 +17765,8 @@
    "EgyDiscounts/14631": 1798414231.0629265,
    "AmazonEgyptOffers/24622": 1798414231.0629265,
    "AmazonEgyptOffers/24623": 1798414231.0629265,
-   "AmazonEgyptOffers/24624": 1798414231.0629265
+   "AmazonEgyptOffers/24624": 1798414231.0629265,
+   "AmazonEgyptOffers/24625": 1798414539.890759
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19780,48 +19781,45 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 400,
+    "lead_read.Mego_Reviews": 420,
     "lead_new.Mego_Reviews": 3,
-    "lead_read.Deals3alMashy": 400,
+    "lead_read.Deals3alMashy": 420,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 209,
+    "lead_read.EgyDiscounts": 220,
     "lead_new.EgyDiscounts": 6,
     "direct_split": 11,
     "skip_on_channel": 11,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 400,
-    "lead_new.AmazonEgyptOffers": 10,
+    "lead_read.AmazonEgyptOffers": 420,
+    "lead_new.AmazonEgyptOffers": 11,
     "direct_skip_review": 2,
     "direct_image_source_split": 2,
     "lead_published.EgyDiscounts": 2,
-    "direct_single": 8,
-    "fb_skipped_cap": 9,
-    "direct_image_source": 7,
+    "direct_single": 9,
+    "fb_skipped_cap": 10,
+    "direct_image_source": 8,
     "lead_published.Mego_Reviews": 1,
     "direct_grouped": 1,
-    "lead_published.AmazonEgyptOffers": 6,
+    "lead_published.AmazonEgyptOffers": 7,
     "direct_deferred_run_cap": 3,
     "direct_edited_reprocess": 1
    }
   },
   "last_run": {
-   "at": "2026-12-28T01:31:05+02:00",
+   "at": "2026-12-28T01:35:57+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 11,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 3,
-    "skip_on_channel": 4,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -27765,6 +27763,10 @@
    "AmazonEgyptOffers/24624": {
     "h": "1d0f41013bbd318f",
     "t": 1798414231.0629265
+   },
+   "AmazonEgyptOffers/24625": {
+    "h": "cab98a16c8880570",
+    "t": 1798414539.890759
    }
   },
   "done": {
@@ -38781,6 +38783,15 @@
       "price": 92.57
      }
     }
+   },
+   "AmazonEgyptOffers/24625": {
+    "t": 1798414539.890759,
+    "deals": {
+     "B08WJL9LYJ": {
+      "seg": "62d781d1696b3af1",
+      "price": 116.55
+     }
+    }
    }
   },
   "repairs": {
@@ -38808,17 +38819,6 @@
    }
   },
   "published": {
-   "3850": {
-    "fp": "كيس قناع الشعر بالصبار من ايفا 250 مل|42.00",
-    "hash": "698856d0db0353ef",
-    "t": 1798138531.5560489,
-    "asin": "B0B74JWMQ6",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0B74JWMQ6?tag=offershunte0f-21",
-    "price": 42.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3851": {
     "fp": "اديداس احذيه ريسبونس للرجال|1801.00",
     "hash": "05e74b33cbbd8055",
@@ -44305,6 +44305,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08WJJNGWH?tag=offershunte0f-21",
     "price": 92.57,
+    "list_price": null,
+    "disc": 0
+   },
+   "4350": {
+    "fp": "سايل تنظيف لجميع الاغراض من فيبا، 3 كجم،|116.55",
+    "hash": "92a75707a11f0142",
+    "t": 1798414539.890759,
+    "asin": "B08WJL9LYJ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJL9LYJ?tag=offershunte0f-21",
+    "price": 116.55,
     "list_price": null,
     "disc": 0
    }
@@ -53126,15 +53137,18 @@
   },
   "B08WJL9LYJ": {
    "tokens": [
-    "صابون",
+    "سايل",
     "تنظيف",
+    "لجميع",
+    "الاغراض",
+    "من",
     "فيبا",
     "كجم",
     "برايحه",
     "الليمون"
    ],
-   "price": 116.0,
-   "t": 1798241128.290153,
+   "price": 116.55,
+   "t": 1798414539.890759,
    "asin": "B08WJL9LYJ"
   },
   "B0CYY61S2V": {
