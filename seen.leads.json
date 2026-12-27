@@ -13735,6 +13735,10 @@
   "B0D4YPT6QW": {
    "price": 193.0,
    "t": 1798369237.345972
+  },
+  "B0DHJHMHFS": {
+   "price": 399.0,
+   "t": 1798370148.5353792
   }
  },
  "fps": {
@@ -16754,16 +16758,11 @@
   "مشروب طاقه من ريد بول 250 مل|51.00": 1798365925.5182104,
   "ماكينه صنع الزبادي من سيتي موديل hma 1003|399.00": 1798366229.6530328,
   "سيروم ايتود للجنسين يدعم صحه الرموش بالبيوتين والبانثينول|193.00": 1798369230.710863,
-  "تصل الي 1500 ميجابت ثانيه ax1500|1888.00": 1798369828.0598047
+  "تصل الي 1500 ميجابت ثانيه ax1500|1888.00": 1798369828.0598047,
+  "لاقط بلوتوث من تي بي لينك موديل ub500|399.00": 1798370141.9692965
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14457": 1798110643.7076318,
-   "Mego_Reviews/34937": 1798110643.7076318,
-   "Deals3alMashy/19641": 1798110643.7076318,
-   "Deals3alMashy/19642": 1798110643.7076318,
-   "Deals3alMashy/19643": 1798110943.8812306,
-   "Deals3alMashy/19644": 1798110943.8812306,
    "EgyDiscounts/14456": 1798111229.5857034,
    "Mego_Reviews/34938": 1798111526.749217,
    "Deals3alMashy/19645": 1798111526.749217,
@@ -17447,7 +17446,8 @@
    "Deals3alMashy/19881": 1798368930.1661656,
    "Deals3alMashy/19882": 1798369230.710863,
    "EgyDiscounts/14596": 1798369828.0598047,
-   "EgyDiscounts/14597": 1798369828.0598047
+   "EgyDiscounts/14597": 1798369828.0598047,
+   "EgyDiscounts/14598": 1798370141.9692965
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19457,25 +19457,25 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 3240,
+    "lead_read.Mego_Reviews": 3260,
     "lead_new.Mego_Reviews": 17,
-    "lead_read.Deals3alMashy": 3240,
+    "lead_read.Deals3alMashy": 3260,
     "lead_new.Deals3alMashy": 16,
-    "lead_read.EgyDiscounts": 1923,
-    "lead_new.EgyDiscounts": 23,
-    "lead_read.AmazonEgyptOffers": 3240,
+    "lead_read.EgyDiscounts": 1936,
+    "lead_new.EgyDiscounts": 24,
+    "lead_read.AmazonEgyptOffers": 3260,
     "lead_new.AmazonEgyptOffers": 7,
-    "direct_image_source": 24,
+    "direct_image_source": 25,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 29,
-    "fb_skipped_cap": 31,
+    "direct_single": 30,
+    "fb_skipped_cap": 32,
     "direct_split": 55,
     "skip_on_channel": 23,
     "direct_skip_review": 5,
     "lead_published.Mego_Reviews": 10,
     "lead_published.Deals3alMashy": 13,
     "direct_image_source_split": 9,
-    "lead_published.EgyDiscounts": 8,
+    "lead_published.EgyDiscounts": 9,
     "direct_deferred_run_cap": 13,
     "direct_skip_duplicate_product": 7,
     "direct_edited_reprocess": 2,
@@ -19484,16 +19484,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T13:10:40+02:00",
+   "at": "2026-12-27T13:15:55+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "direct_edited_reprocess": 1,
-    "lead_read.EgyDiscounts": 12,
-    "lead_new.EgyDiscounts": 2,
-    "direct_skip_review": 1,
+    "lead_read.EgyDiscounts": 13,
+    "lead_new.EgyDiscounts": 1,
     "direct_image_source": 1,
     "lead_published.EgyDiscounts": 1,
     "direct_single": 1,
@@ -26831,6 +26829,10 @@
    "EgyDiscounts/14597": {
     "h": "68cdf11287ed8fb7",
     "t": 1798369828.0598047
+   },
+   "EgyDiscounts/14598": {
+    "h": "d219cb97c96f77b4",
+    "t": 1798370141.9692965
    }
   },
   "done": {
@@ -36326,6 +36328,15 @@
       "price": 1888.0
      }
     }
+   },
+   "EgyDiscounts/14598": {
+    "t": 1798370141.9692965,
+    "deals": {
+     "B0DHJHMHFS": {
+      "seg": "5cde359c97ba6802",
+      "price": 399.0
+     }
+    }
    }
   },
   "repairs": {
@@ -36353,17 +36364,6 @@
    }
   },
   "published": {
-   "3738": {
-    "fp": "defacto تي شيرت اساسي من القطن 100 بقصه|199.00",
-    "hash": "a8829ef60a333227",
-    "t": 1798106725.2181017,
-    "asin": "B0GXBX7X9V",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GXBX7X9V?th=1&psc=1&tag=offershunte0f-21",
-    "price": 199.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3739": {
     "fp": "بذور الكتان من ابو عوف، 450 جرام|70.00",
     "hash": "384c7002364686aa",
@@ -41852,6 +41852,17 @@
     "price": 1888.0,
     "list_price": 2450.0,
     "disc": 22
+   },
+   "4238": {
+    "fp": "لاقط بلوتوث من تي بي لينك موديل ub500|399.00",
+    "hash": "cc9ee597da16f3ec",
+    "t": 1798370141.9692965,
+    "asin": "B0DHJHMHFS",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DHJHMHFS?tag=offershunte0f-21",
+    "price": 399.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -52801,6 +52812,22 @@
    "price": 1888.0,
    "t": 1798369828.0598047,
    "asin": "B0D4VMKPDV"
+  },
+  "B0DHJHMHFS": {
+   "tokens": [
+    "لاقط",
+    "بلوتوث",
+    "من",
+    "تي",
+    "بي",
+    "لينك",
+    "موديل",
+    "ub500",
+    "بلس"
+   ],
+   "price": 399.0,
+   "t": 1798370141.9692965,
+   "asin": "B0DHJHMHFS"
   }
  },
  "price_history": {
