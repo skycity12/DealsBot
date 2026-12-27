@@ -12846,7 +12846,7 @@
   },
   "grp:66177b10e990ffd5": {
    "price": 1.0,
-   "t": 1798178750.8947737
+   "t": 1798391449.5553586
   },
   "grp:0a21350e8b8e19be": {
    "price": 1.0,
@@ -13895,6 +13895,10 @@
   "B0HLXWZGP3": {
    "price": 26999.0,
    "t": 1798390884.908073
+  },
+  "B0CJRYWB44": {
+   "price": 238.0,
+   "t": 1798391435.8574343
   }
  },
  "fps": {
@@ -16964,12 +16968,11 @@
   "ميزان بشاشه lcd مصنوع من ستانلس ستيل فضي|174.00": 1798387827.9491308,
   "سكر زمزم 1 كجم|33.95": 1798389330.1445527,
   "منظف زجاج السيارات المدمج من ليكوي مولي|116.00": 1798390835.536813,
-  "موبايل ريدمي نوت 17 برو شبكه الجيل الخامس|26999.00": 1798390835.536813
+  "موبايل ريدمي نوت 17 برو شبكه الجيل الخامس|26999.00": 1798390835.536813,
+  "بسكويت ويفر اصابع من تيفاني بالحليب والشوكولاته، وزن|238.00": 1798391428.4198093
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19674": 1798132228.0347805,
-   "Deals3alMashy/19675": 1798132228.0347805,
    "Deals3alMashy/19676": 1798132532.5758402,
    "AmazonEgyptOffers/24401": 1798132532.5758402,
    "Deals3alMashy/19677": 1798132833.6020136,
@@ -17642,7 +17645,9 @@
    "Deals3alMashy/19921": 1798390835.536813,
    "Deals3alMashy/19922": 1798391129.4117074,
    "Deals3alMashy/19923": 1798391129.4117074,
-   "EgyDiscounts/14618": 1798391129.4117074
+   "EgyDiscounts/14618": 1798391129.4117074,
+   "Deals3alMashy/19924": 1798391428.4198093,
+   "Deals3alMashy/19925": 1798391428.4198093
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19652,48 +19657,49 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 4680,
+    "lead_read.Mego_Reviews": 4700,
     "lead_new.Mego_Reviews": 35,
-    "lead_read.Deals3alMashy": 4680,
-    "lead_new.Deals3alMashy": 68,
-    "lead_read.EgyDiscounts": 2889,
+    "lead_read.Deals3alMashy": 4700,
+    "lead_new.Deals3alMashy": 70,
+    "lead_read.EgyDiscounts": 2899,
     "lead_new.EgyDiscounts": 48,
-    "lead_read.AmazonEgyptOffers": 4680,
+    "lead_read.AmazonEgyptOffers": 4700,
     "lead_new.AmazonEgyptOffers": 24,
-    "direct_image_source": 75,
+    "direct_image_source": 77,
     "lead_published.AmazonEgyptOffers": 11,
-    "direct_single": 83,
-    "fb_skipped_cap": 85,
+    "direct_single": 84,
+    "fb_skipped_cap": 87,
     "direct_split": 110,
     "skip_on_channel": 58,
     "direct_skip_review": 15,
     "lead_published.Mego_Reviews": 19,
-    "lead_published.Deals3alMashy": 43,
+    "lead_published.Deals3alMashy": 45,
     "direct_image_source_split": 18,
     "lead_published.EgyDiscounts": 18,
     "direct_deferred_run_cap": 38,
     "direct_skip_duplicate_product": 11,
     "direct_edited_reprocess": 4,
     "direct_skip_quiet": 9,
-    "direct_grouped": 8,
+    "direct_grouped": 9,
     "direct_image_ok": 2,
     "direct_skip_duplicate_caption": 2,
     "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2026-12-27T19:05:35+02:00",
+   "at": "2026-12-27T19:10:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 2,
-    "direct_skip_duplicate_product": 2,
-    "direct_split": 2,
-    "skip_on_channel": 1,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 1,
+    "fb_skipped_cap": 2,
+    "direct_grouped": 1,
     "lead_read.EgyDiscounts": 10,
-    "lead_new.EgyDiscounts": 1,
-    "direct_skip_review": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -27351,6 +27357,14 @@
    "EgyDiscounts/14618": {
     "h": "affd246d51090952",
     "t": 1798391129.4117074
+   },
+   "Deals3alMashy/19924": {
+    "h": "7fb47a05c70e90f6",
+    "t": 1798391428.4198093
+   },
+   "Deals3alMashy/19925": {
+    "h": "2a19cd30e23faf30",
+    "t": 1798391428.4198093
    }
   },
   "done": {
@@ -37647,6 +37661,24 @@
       "price": 24639.0
      }
     }
+   },
+   "Deals3alMashy/19924": {
+    "t": 1798391428.4198093,
+    "deals": {
+     "B0CJRYWB44": {
+      "seg": "fff394ef455db102",
+      "price": 238.0
+     }
+    }
+   },
+   "Deals3alMashy/19925": {
+    "t": 1798391428.4198093,
+    "deals": {
+     "grp:66177b10e990ffd5": {
+      "seg": "b8a6e14932034c9e",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -37674,28 +37706,6 @@
    }
   },
   "published": {
-   "3796": {
-    "fp": "قلم احمر شفاه ديزاير من سيبيل، لون كرانبيري|113.00",
-    "hash": "0a2cd646aadf217b",
-    "t": 1798123529.4445095,
-    "asin": "B091CVKV93",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B091CVKV93?th=1&tag=offershunte0f-21",
-    "price": 113.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3797": {
-    "fp": "القصيم شطه 130 جرام|43.86",
-    "hash": "d664cbe2e60bcf53",
-    "t": 1798124130.7752247,
-    "asin": "B09KM6ZL3W",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09KM6ZL3W?tag=offershunte0f-21",
-    "price": 43.86,
-    "list_price": null,
-    "disc": 0
-   },
    "3798": {
     "fp": "عود اسنان 2 في 1 عدد 30 قطعه|16.00",
     "hash": "04adafe0889644eb",
@@ -43173,6 +43183,28 @@
     "price": 26999.0,
     "list_price": 28799.0,
     "disc": 6
+   },
+   "4296": {
+    "fp": "بسكويت ويفر اصابع من تيفاني بالحليب والشوكولاته، وزن|238.00",
+    "hash": "9ad0106af9ecc7f5",
+    "t": 1798391428.4198093,
+    "asin": "B0CJRYWB44",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CJRYWB44?tag=offershunte0f-21",
+    "price": 238.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4297": {
+    "fp": null,
+    "hash": "72869a710b2816a4",
+    "t": 1798391428.4198093,
+    "asin": "grp:66177b10e990ffd5",
+    "img": "source",
+    "link": "https://www.amazon.eg/promotion/psp/A3M3DQYEVCZ1F4?tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -54963,6 +54995,23 @@
    "price": 26999.0,
    "t": 1798390835.536813,
    "asin": "B0HLXWZGP3"
+  },
+  "B0CJRYWB44": {
+   "tokens": [
+    "بسكويت",
+    "ويفر",
+    "اصابع",
+    "من",
+    "تيفاني",
+    "بالحليب",
+    "والشوكولاته",
+    "وزن",
+    "26",
+    "جرام"
+   ],
+   "price": 238.0,
+   "t": 1798391428.4198093,
+   "asin": "B0CJRYWB44"
   }
  },
  "price_history": {
