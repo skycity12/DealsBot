@@ -13903,6 +13903,14 @@
   "B0FLNNSKT3": {
    "price": 95.0,
    "t": 1798392648.9649112
+  },
+  "B08WL9VVL9": {
+   "price": 60.76,
+   "t": 1798394749.326905
+  },
+  "B0G34LHCBK": {
+   "price": 44.0,
+   "t": 1798394764.4985776
   }
  },
  "fps": {
@@ -16978,12 +16986,12 @@
   "ترمس حراري صغير للقهوه واللبن والشاي، ترمس حراري|95.00": 1798392629.629207,
   "طقم ادوات توزيع سيليكون بمقابض خشبيه للمطبخ من|289.00": 1798392944.3699179,
   "جل استحمام ديفا بيوتي 2 لتر|119.00": 1798393227.1420777,
-  "قطعتين مزيل عرق برايحه العود العربي من فاكيشن،|137.00": 1798394430.5799577
+  "قطعتين مزيل عرق برايحه العود العربي من فاكيشن،|137.00": 1798394430.5799577,
+  "وسادات ما بعد الولاده فايقه الامتصاص من دراي|60.76": 1798394740.751556,
+  "سكين متعدد الاستخدامات من خليط الالومنيوم وزن 52|44.00": 1798394740.751556
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24417": 1798135527.6171703,
-   "AmazonEgyptOffers/24418": 1798135527.6171703,
    "Mego_Reviews/34960": 1798135844.9986808,
    "AmazonEgyptOffers/24419": 1798136428.3125272,
    "Deals3alMashy/19681": 1798136729.1043832,
@@ -17637,7 +17645,10 @@
    "Deals3alMashy/19928": 1798392944.3699179,
    "Deals3alMashy/19929": 1798392944.3699179,
    "Mego_Reviews/35090": 1798393227.1420777,
-   "Mego_Reviews/35091": 1798394430.5799577
+   "Mego_Reviews/35091": 1798394430.5799577,
+   "AmazonEgyptOffers/24601": 1798394740.751556,
+   "AmazonEgyptOffers/24602": 1798394740.751556,
+   "AmazonEgyptOffers/24603": 1798394740.751556
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19647,18 +19658,18 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 4900,
+    "lead_read.Mego_Reviews": 4920,
     "lead_new.Mego_Reviews": 38,
-    "lead_read.Deals3alMashy": 4900,
+    "lead_read.Deals3alMashy": 4920,
     "lead_new.Deals3alMashy": 74,
-    "lead_read.EgyDiscounts": 2999,
+    "lead_read.EgyDiscounts": 3009,
     "lead_new.EgyDiscounts": 48,
-    "lead_read.AmazonEgyptOffers": 4900,
-    "lead_new.AmazonEgyptOffers": 24,
-    "direct_image_source": 83,
-    "lead_published.AmazonEgyptOffers": 11,
-    "direct_single": 89,
-    "fb_skipped_cap": 93,
+    "lead_read.AmazonEgyptOffers": 4920,
+    "lead_new.AmazonEgyptOffers": 28,
+    "direct_image_source": 85,
+    "lead_published.AmazonEgyptOffers": 13,
+    "direct_single": 91,
+    "fb_skipped_cap": 95,
     "direct_split": 110,
     "skip_on_channel": 59,
     "direct_skip_review": 15,
@@ -19666,8 +19677,8 @@
     "lead_published.Deals3alMashy": 49,
     "direct_image_source_split": 18,
     "lead_published.EgyDiscounts": 18,
-    "direct_deferred_run_cap": 38,
-    "direct_skip_duplicate_product": 11,
+    "direct_deferred_run_cap": 39,
+    "direct_skip_duplicate_product": 12,
     "direct_edited_reprocess": 4,
     "direct_skip_quiet": 9,
     "direct_grouped": 10,
@@ -19677,20 +19688,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T20:00:49+02:00",
+   "at": "2026-12-27T20:06:13+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 10,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 4,
+    "direct_skip_duplicate_product": 1,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -27382,6 +27395,18 @@
    "Mego_Reviews/35091": {
     "h": "594262fb4928c84a",
     "t": 1798394430.5799577
+   },
+   "AmazonEgyptOffers/24601": {
+    "h": "fffae1ce80313eae",
+    "t": 1798394740.751556
+   },
+   "AmazonEgyptOffers/24602": {
+    "h": "b2dcbe131d7d2526",
+    "t": 1798394740.751556
+   },
+   "AmazonEgyptOffers/24603": {
+    "h": "957198f4b0c60bc3",
+    "t": 1798394740.751556
    }
   },
   "done": {
@@ -37759,6 +37784,33 @@
       "price": 137.0
      }
     }
+   },
+   "AmazonEgyptOffers/24601": {
+    "t": 1798394740.751556,
+    "deals": {
+     "B0BHZPTPY2": {
+      "seg": "9dd36bb85b853a1d",
+      "price": 27.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24602": {
+    "t": 1798394740.751556,
+    "deals": {
+     "B08WL9VVL9": {
+      "seg": "fa3093251284c814",
+      "price": 60.76
+     }
+    }
+   },
+   "AmazonEgyptOffers/24603": {
+    "t": 1798394740.751556,
+    "deals": {
+     "B0G34LHCBK": {
+      "seg": "9ee2697dcaf3d73c",
+      "price": 44.0
+     }
+    }
    }
   },
   "repairs": {
@@ -37786,28 +37838,6 @@
    }
   },
   "published": {
-   "3804": {
-    "fp": "مناديل سحب ultra soft عدد 3 عبوات 550|78.00",
-    "hash": "b806850b547d5376",
-    "t": 1798127140.3221445,
-    "asin": "B091Q7MRVL",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B091Q7MRVL?tag=offershunte0f-21",
-    "price": 78.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3805": {
-    "fp": "طقم مفكات براغي من بلاك اند ديكر a7183|499.00",
-    "hash": "a8218b9ff19fd078",
-    "t": 1798127428.3246264,
-    "asin": "B09BG65Y73",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09BG65Y73?th=1&psc=1&tag=offershunte0f-21",
-    "price": 499.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3806": {
     "fp": null,
     "hash": "a84c56cc24a5252e",
@@ -43283,6 +43313,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0GPNS62KQ?tag=offershunte0f-21",
     "price": 137.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4304": {
+    "fp": "وسادات ما بعد الولاده فايقه الامتصاص من دراي|60.76",
+    "hash": "fe4f8eeb766c499c",
+    "t": 1798394740.751556,
+    "asin": "B08WL9VVL9",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WL9VVL9?tag=offershunte0f-21",
+    "price": 60.76,
+    "list_price": null,
+    "disc": 0
+   },
+   "4305": {
+    "fp": "سكين متعدد الاستخدامات من خليط الالومنيوم وزن 52|44.00",
+    "hash": "18d730de282fb767",
+    "t": 1798394740.751556,
+    "asin": "B0G34LHCBK",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0G34LHCBK?tag=offershunte0f-21",
+    "price": 44.0,
     "list_price": null,
     "disc": 0
    }
@@ -55212,6 +55264,42 @@
    "price": 137.0,
    "t": 1798394430.5799577,
    "asin": "B0GPNS62KQ"
+  },
+  "B08WL9VVL9": {
+   "tokens": [
+    "وسادات",
+    "ما",
+    "بعد",
+    "الولاده",
+    "فايقه",
+    "الامتصاص",
+    "من",
+    "دراي",
+    "بوست",
+    "10",
+    "فوط"
+   ],
+   "price": 60.76,
+   "t": 1798394740.751556,
+   "asin": "B08WL9VVL9"
+  },
+  "B0G34LHCBK": {
+   "tokens": [
+    "سكين",
+    "متعدد",
+    "الاستخدامات",
+    "من",
+    "خليط",
+    "الالومنيوم",
+    "وزن",
+    "52",
+    "جم",
+    "بعرض",
+    "سم"
+   ],
+   "price": 44.0,
+   "t": 1798394740.751556,
+   "asin": "B0G34LHCBK"
   }
  },
  "price_history": {
