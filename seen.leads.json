@@ -13963,6 +13963,10 @@
   "B0HF12JKR2": {
    "price": 321.0,
    "t": 1798401934.1269796
+  },
+  "B0H5RJ6F91": {
+   "price": 150.0,
+   "t": 1798403739.235378
   }
  },
  "fps": {
@@ -17056,13 +17060,11 @@
   "جل استحمام من دوش 1 لتر، ارجواني|74.00": 1798400731.976815,
   "بخاخ جسم للرجال من اكس، 150 مل، لون|115.00": 1798401032.141467,
   "بطانيه منزليه فلانيل للاريكه من مينترا، بطانيه صوف|592.00": 1798401341.133269,
-  "رف احذيه بلاستيكي من 5 مستويات قابل للتكديس|321.00": 1798401928.5688252
+  "رف احذيه بلاستيكي من 5 مستويات قابل للتكديس|321.00": 1798401928.5688252,
+  "جهاز قياس السكر يويل 660|150.00": 1798403733.3046026
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34968": 1798144246.0451722,
-   "Mego_Reviews/34969": 1798144246.0451722,
-   "Mego_Reviews/34970": 1798144526.4869158,
    "Deals3alMashy/19694": 1798144838.7322297,
    "EgyDiscounts/14484": 1798144838.7322297,
    "Mego_Reviews/34971": 1798145135.90465,
@@ -17707,7 +17709,8 @@
    "AmazonEgyptOffers/24607": 1798401032.141467,
    "Deals3alMashy/19942": 1798401341.133269,
    "Deals3alMashy/19943": 1798401928.5688252,
-   "Deals3alMashy/19944": 1798402229.9076543
+   "Deals3alMashy/19944": 1798402229.9076543,
+   "Mego_Reviews/35101": 1798403733.3046026
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19717,22 +19720,22 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 5520,
-    "lead_new.Mego_Reviews": 47,
-    "lead_read.Deals3alMashy": 5520,
+    "lead_read.Mego_Reviews": 5540,
+    "lead_new.Mego_Reviews": 48,
+    "lead_read.Deals3alMashy": 5540,
     "lead_new.Deals3alMashy": 90,
-    "lead_read.EgyDiscounts": 3309,
+    "lead_read.EgyDiscounts": 3319,
     "lead_new.EgyDiscounts": 51,
-    "lead_read.AmazonEgyptOffers": 5520,
+    "lead_read.AmazonEgyptOffers": 5540,
     "lead_new.AmazonEgyptOffers": 32,
-    "direct_image_source": 100,
+    "direct_image_source": 101,
     "lead_published.AmazonEgyptOffers": 14,
-    "direct_single": 111,
-    "fb_skipped_cap": 116,
+    "direct_single": 112,
+    "fb_skipped_cap": 117,
     "direct_split": 133,
     "skip_on_channel": 71,
     "direct_skip_review": 18,
-    "lead_published.Mego_Reviews": 27,
+    "lead_published.Mego_Reviews": 28,
     "lead_published.Deals3alMashy": 60,
     "direct_image_source_split": 24,
     "lead_published.EgyDiscounts": 22,
@@ -19747,10 +19750,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T22:30:32+02:00",
+   "at": "2026-12-27T22:35:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 10,
@@ -27580,6 +27587,10 @@
    "Deals3alMashy/19944": {
     "h": "58d9e7fb6c5c3a44",
     "t": 1798402229.9076543
+   },
+   "Mego_Reviews/35101": {
+    "h": "b3023578d296a33c",
+    "t": 1798403733.3046026
    }
   },
   "done": {
@@ -38298,6 +38309,15 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35101": {
+    "t": 1798403733.3046026,
+    "deals": {
+     "B0H5RJ6F91": {
+      "seg": "d8b70a6a99b04e14",
+      "price": 150.0
+     }
+    }
    }
   },
   "repairs": {
@@ -38325,17 +38345,6 @@
    }
   },
   "published": {
-   "3828": {
-    "fp": "فلتر دش philips water مدمج awp1775bk، سعه 50|2990.00",
-    "hash": "5b02b722cfcc9d32",
-    "t": 1798133457.0100298,
-    "asin": "B0F4RDL4RL",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0F4RDL4RL?th=1&tag=offershunte0f-21",
-    "price": 2990.0,
-    "list_price": 3999.0,
-    "disc": 25
-   },
    "3829": {
     "fp": "فرن قلي هوايي وبخار nutricook steami xnc st330k|13350.00",
     "hash": "c9b23830aab00ed9",
@@ -43822,6 +43831,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/promotion/psp/A2EMES7OKKPI28?tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4328": {
+    "fp": "جهاز قياس السكر يويل 660|150.00",
+    "hash": "fc3fe382087698dc",
+    "t": 1798403733.3046026,
+    "asin": "B0H5RJ6F91",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H5RJ6F91?tag=offershunte0f-21",
+    "price": 150.0,
     "list_price": null,
     "disc": 0
    }
@@ -56057,6 +56077,18 @@
    "price": 321.0,
    "t": 1798401928.5688252,
    "asin": "B0HF12JKR2"
+  },
+  "B0H5RJ6F91": {
+   "tokens": [
+    "جهاز",
+    "قياس",
+    "السكر",
+    "يويل",
+    "660"
+   ],
+   "price": 150.0,
+   "t": 1798403733.3046026,
+   "asin": "B0H5RJ6F91"
   }
  },
  "price_history": {
