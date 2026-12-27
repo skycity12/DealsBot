@@ -17712,7 +17712,8 @@
    "AmazonEgyptOffers/24608": 1798404030.2707384,
    "AmazonEgyptOffers/24609": 1798404030.2707384,
    "Mego_Reviews/35102": 1798405842.4347298,
-   "Mego_Reviews/35103": 1798406425.6228027
+   "Mego_Reviews/35103": 1798406425.6228027,
+   "AmazonEgyptOffers/24610": 1798407041.9282668
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19722,21 +19723,21 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 5740,
+    "lead_read.Mego_Reviews": 5760,
     "lead_new.Mego_Reviews": 50,
-    "lead_read.Deals3alMashy": 5740,
+    "lead_read.Deals3alMashy": 5760,
     "lead_new.Deals3alMashy": 90,
-    "lead_read.EgyDiscounts": 3399,
+    "lead_read.EgyDiscounts": 3407,
     "lead_new.EgyDiscounts": 51,
-    "lead_read.AmazonEgyptOffers": 5740,
-    "lead_new.AmazonEgyptOffers": 34,
+    "lead_read.AmazonEgyptOffers": 5760,
+    "lead_new.AmazonEgyptOffers": 35,
     "direct_image_source": 104,
     "lead_published.AmazonEgyptOffers": 15,
     "direct_single": 115,
     "fb_skipped_cap": 120,
     "direct_split": 133,
     "skip_on_channel": 72,
-    "direct_skip_review": 18,
+    "direct_skip_review": 19,
     "lead_published.Mego_Reviews": 30,
     "lead_published.Deals3alMashy": 60,
     "direct_image_source_split": 24,
@@ -19752,7 +19753,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T23:25:36+02:00",
+   "at": "2026-12-27T23:30:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19761,7 +19762,8 @@
     "lead_read.EgyDiscounts": 8,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_skip_review": 1
    }
   },
   "block_log": [
@@ -27605,6 +27607,10 @@
    "Mego_Reviews/35103": {
     "h": "6d0fcf5497469b89",
     "t": 1798406425.6228027
+   },
+   "AmazonEgyptOffers/24610": {
+    "h": "a46262848b1141d3",
+    "t": 1798407041.9282668
    }
   },
   "done": {
@@ -38366,6 +38372,15 @@
      "B09GGFYMPH": {
       "seg": "e35a58de56df5e8e",
       "price": 79.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24610": {
+    "t": 1798407041.9282668,
+    "deals": {
+     "B0DTK97XVL": {
+      "seg": "bd1a48b51fd654f9",
+      "price": 7.2
      }
     }
    }
