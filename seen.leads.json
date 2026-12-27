@@ -5626,7 +5626,7 @@
   },
   "B0D4VMKPDV": {
    "price": 1888.0,
-   "t": 1797934553.881351
+   "t": 1798369834.1642346
   },
   "B098TXRBYM": {
    "price": 1889.1,
@@ -16753,11 +16753,11 @@
   "كريم لليدين من بوبانا لترطيب عميق وتقويه الاظافر،|46.00": 1798365639.9820702,
   "مشروب طاقه من ريد بول 250 مل|51.00": 1798365925.5182104,
   "ماكينه صنع الزبادي من سيتي موديل hma 1003|399.00": 1798366229.6530328,
-  "سيروم ايتود للجنسين يدعم صحه الرموش بالبيوتين والبانثينول|193.00": 1798369230.710863
+  "سيروم ايتود للجنسين يدعم صحه الرموش بالبيوتين والبانثينول|193.00": 1798369230.710863,
+  "تصل الي 1500 ميجابت ثانيه ax1500|1888.00": 1798369828.0598047
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19640": 1798110342.5299385,
    "EgyDiscounts/14457": 1798110643.7076318,
    "Mego_Reviews/34937": 1798110643.7076318,
    "Deals3alMashy/19641": 1798110643.7076318,
@@ -17446,7 +17446,8 @@
    "Mego_Reviews/35073": 1798368624.678837,
    "Deals3alMashy/19881": 1798368930.1661656,
    "Deals3alMashy/19882": 1798369230.710863,
-   "EgyDiscounts/14596": 1798369531.2171652
+   "EgyDiscounts/14596": 1798369828.0598047,
+   "EgyDiscounts/14597": 1798369828.0598047
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19456,42 +19457,47 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 3220,
+    "lead_read.Mego_Reviews": 3240,
     "lead_new.Mego_Reviews": 17,
-    "lead_read.Deals3alMashy": 3220,
+    "lead_read.Deals3alMashy": 3240,
     "lead_new.Deals3alMashy": 16,
-    "lead_read.EgyDiscounts": 1911,
-    "lead_new.EgyDiscounts": 21,
-    "lead_read.AmazonEgyptOffers": 3220,
+    "lead_read.EgyDiscounts": 1923,
+    "lead_new.EgyDiscounts": 23,
+    "lead_read.AmazonEgyptOffers": 3240,
     "lead_new.AmazonEgyptOffers": 7,
-    "direct_image_source": 23,
+    "direct_image_source": 24,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 28,
-    "fb_skipped_cap": 30,
+    "direct_single": 29,
+    "fb_skipped_cap": 31,
     "direct_split": 55,
     "skip_on_channel": 23,
-    "direct_skip_review": 4,
+    "direct_skip_review": 5,
     "lead_published.Mego_Reviews": 10,
     "lead_published.Deals3alMashy": 13,
     "direct_image_source_split": 9,
-    "lead_published.EgyDiscounts": 7,
+    "lead_published.EgyDiscounts": 8,
     "direct_deferred_run_cap": 13,
     "direct_skip_duplicate_product": 7,
-    "direct_edited_reprocess": 1,
+    "direct_edited_reprocess": 2,
     "direct_skip_quiet": 9,
     "direct_grouped": 4
    }
   },
   "last_run": {
-   "at": "2026-12-27T13:05:34+02:00",
+   "at": "2026-12-27T13:10:40+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 11,
-    "lead_new.EgyDiscounts": 1,
+    "direct_edited_reprocess": 1,
+    "lead_read.EgyDiscounts": 12,
+    "lead_new.EgyDiscounts": 2,
     "direct_skip_review": 1,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -26819,8 +26825,12 @@
     "t": 1798369230.710863
    },
    "EgyDiscounts/14596": {
-    "h": "fdc8b7942d78cf85",
-    "t": 1798369531.2171652
+    "h": "060f3ea2d1c335d3",
+    "t": 1798369828.0598047
+   },
+   "EgyDiscounts/14597": {
+    "h": "68cdf11287ed8fb7",
+    "t": 1798369828.0598047
    }
   },
   "done": {
@@ -36300,11 +36310,20 @@
     }
    },
    "EgyDiscounts/14596": {
-    "t": 1798369531.2171652,
+    "t": 1798369828.0598047,
     "deals": {
      "B075FR8B68": {
-      "seg": "8be40c48a2f063f4",
-      "price": 159.0
+      "seg": "29671adf06aef6c2",
+      "price": 155.0
+     }
+    }
+   },
+   "EgyDiscounts/14597": {
+    "t": 1798369828.0598047,
+    "deals": {
+     "B0D4VMKPDV": {
+      "seg": "86a940bfbfe9c5b6",
+      "price": 1888.0
      }
     }
    }
@@ -36334,17 +36353,6 @@
    }
   },
   "published": {
-   "3737": {
-    "fp": "كريم مرطب ومغدي للشعر بانثينول من هيبتا 100|81.00",
-    "hash": "40eb8c14556dafe7",
-    "t": 1798106725.2181017,
-    "asin": "B0BD9J465K",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BD9J465K?th=1&tag=offershunte0f-21",
-    "price": 81.0,
-    "list_price": 195.0,
-    "disc": 58
-   },
    "3738": {
     "fp": "defacto تي شيرت اساسي من القطن 100 بقصه|199.00",
     "hash": "a8829ef60a333227",
@@ -41833,6 +41841,17 @@
     "price": 193.0,
     "list_price": 287.0,
     "disc": 32
+   },
+   "4237": {
+    "fp": "تصل الي 1500 ميجابت ثانيه ax1500|1888.00",
+    "hash": "ee8397e16dc871a6",
+    "t": 1798369828.0598047,
+    "asin": "B0D4VMKPDV",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D4VMKPDV?tag=offershunte0f-21",
+    "price": 1888.0,
+    "list_price": 2450.0,
+    "disc": 22
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -52769,6 +52788,19 @@
    "price": 193.0,
    "t": 1798369230.710863,
    "asin": "B0D4YPT6QW"
+  },
+  "B0D4VMKPDV": {
+   "tokens": [
+    "تصل",
+    "الي",
+    "1500",
+    "ميجابت",
+    "ثانيه",
+    "ax1500"
+   ],
+   "price": 1888.0,
+   "t": 1798369828.0598047,
+   "asin": "B0D4VMKPDV"
   }
  },
  "price_history": {
