@@ -13819,6 +13819,14 @@
   "B0FGVNLFG7": {
    "price": 1086.0,
    "t": 1798379439.0071616
+  },
+  "B0D5YQJWCQ": {
+   "price": 699.0,
+   "t": 1798380943.2405548
+  },
+  "B0D6LYVPLT": {
+   "price": 391.0,
+   "t": 1798380955.0871081
   }
  },
  "fps": {
@@ -16867,13 +16875,12 @@
   "مكنسه كهرباييه بعصا لاسلكيه نمك اوروبي osv 102b|4703.00": 1798379128.8464758,
   "ماكينه تشذيب الحواجب وازاله شعر الوجه للنساء 2|125.00": 1798379128.8464758,
   "صينيه خبز من اذر مجوفه بمقاس 15 سم|86.00": 1798379423.813017,
-  "خلاط من الترازون، خلاط تجاري شديد التحمل 4500|1086.00": 1798379423.813017
+  "خلاط من الترازون، خلاط تجاري شديد التحمل 4500|1086.00": 1798379423.813017,
+  "ساعه للرجال من سكيمي، 1818cmgn، كاموفلاج اخضر|699.00": 1798380933.474037,
+  "محفظه جلد مستورده من خامه فاخره بسوسته قويه|391.00": 1798380933.474037
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14464": 1798121461.236518,
-   "EgyDiscounts/14466": 1798121461.236518,
-   "Mego_Reviews/34948": 1798121461.236518,
    "Deals3alMashy/19660": 1798122052.5335884,
    "Mego_Reviews/34949": 1798122331.3514245,
    "AmazonEgyptOffers/24391": 1798122331.3514245,
@@ -17543,7 +17550,9 @@
    "Deals3alMashy/19903": 1798379423.813017,
    "Deals3alMashy/19904": 1798379423.813017,
    "Deals3alMashy/19905": 1798379728.4075692,
-   "AmazonEgyptOffers/24587": 1798380029.959091
+   "AmazonEgyptOffers/24587": 1798380029.959091,
+   "AmazonEgyptOffers/24588": 1798380933.474037,
+   "AmazonEgyptOffers/24589": 1798380933.474037
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19553,18 +19562,18 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 3960,
+    "lead_read.Mego_Reviews": 3980,
     "lead_new.Mego_Reviews": 27,
-    "lead_read.Deals3alMashy": 3960,
+    "lead_read.Deals3alMashy": 3980,
     "lead_new.Deals3alMashy": 43,
-    "lead_read.EgyDiscounts": 2419,
+    "lead_read.EgyDiscounts": 2432,
     "lead_new.EgyDiscounts": 42,
-    "lead_read.AmazonEgyptOffers": 3960,
-    "lead_new.AmazonEgyptOffers": 8,
-    "direct_image_source": 49,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 60,
-    "fb_skipped_cap": 61,
+    "lead_read.AmazonEgyptOffers": 3980,
+    "lead_new.AmazonEgyptOffers": 10,
+    "direct_image_source": 51,
+    "lead_published.AmazonEgyptOffers": 4,
+    "direct_single": 62,
+    "fb_skipped_cap": 63,
     "direct_split": 97,
     "skip_on_channel": 42,
     "direct_skip_review": 10,
@@ -19582,7 +19591,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T16:10:39+02:00",
+   "at": "2026-12-27T16:16:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19591,7 +19600,11 @@
     "lead_read.EgyDiscounts": 13,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2
    }
   },
   "block_log": [
@@ -27083,6 +27096,14 @@
    "AmazonEgyptOffers/24587": {
     "h": "6979246d6ccad369",
     "t": 1798380029.959091
+   },
+   "AmazonEgyptOffers/24588": {
+    "h": "4e2d5a115f5975ab",
+    "t": 1798380933.474037
+   },
+   "AmazonEgyptOffers/24589": {
+    "h": "68fe746d3ba33fe4",
+    "t": 1798380933.474037
    }
   },
   "done": {
@@ -36986,6 +37007,24 @@
       "price": 491.0
      }
     }
+   },
+   "AmazonEgyptOffers/24588": {
+    "t": 1798380933.474037,
+    "deals": {
+     "B0D5YQJWCQ": {
+      "seg": "f70ce441559fda39",
+      "price": 699.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24589": {
+    "t": 1798380933.474037,
+    "deals": {
+     "B0D6LYVPLT": {
+      "seg": "73730fc632aa710d",
+      "price": 391.0
+     }
+    }
    }
   },
   "repairs": {
@@ -37013,28 +37052,6 @@
    }
   },
   "published": {
-   "3770": {
-    "fp": "ديفاتول مطهر عالي التركيز 125 مل|30.00",
-    "hash": "a59e747c5007962f",
-    "t": 1798115130.5957572,
-    "asin": "B08WJMTDNX",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B08WJMTDNX?tag=offershunte0f-21",
-    "price": 30.0,
-    "list_price": 45.0,
-    "disc": 33
-   },
-   "3771": {
-    "fp": "ملح غسالات اطباق بالليمون من صافي، 1 5|160.00",
-    "hash": "7970672ee8f48874",
-    "t": 1798115434.0629869,
-    "asin": "B08YY2VFLZ",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B08YY2VFLZ?tag=offershunte0f-21",
-    "price": 160.0,
-    "list_price": 259.0,
-    "disc": 38
-   },
    "3772": {
     "fp": "حامل اطباق من جورونهي، ستانلس ستيل، اسود، للاطباق|683.00",
     "hash": "e246b6adc2f1ed12",
@@ -42512,6 +42529,28 @@
     "price": 1086.0,
     "list_price": 1520.0,
     "disc": 28
+   },
+   "4270": {
+    "fp": "ساعه للرجال من سكيمي، 1818cmgn، كاموفلاج اخضر|699.00",
+    "hash": "962b537ba8db3d72",
+    "t": 1798380933.474037,
+    "asin": "B0D5YQJWCQ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D5YQJWCQ?tag=offershunte0f-21",
+    "price": 699.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4271": {
+    "fp": "محفظه جلد مستورده من خامه فاخره بسوسته قويه|391.00",
+    "hash": "0d0c61d46e2dc781",
+    "t": 1798380933.474037,
+    "asin": "B0D6LYVPLT",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D6LYVPLT?tag=offershunte0f-21",
+    "price": 391.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -53920,6 +53959,41 @@
    "price": 1086.0,
    "t": 1798379423.813017,
    "asin": "B0FGVNLFG7"
+  },
+  "B0D5YQJWCQ": {
+   "tokens": [
+    "ساعه",
+    "للرجال",
+    "من",
+    "سكيمي",
+    "1818cmgn",
+    "كاموفلاج",
+    "اخضر"
+   ],
+   "price": 699.0,
+   "t": 1798380933.474037,
+   "asin": "B0D5YQJWCQ"
+  },
+  "B0D6LYVPLT": {
+   "tokens": [
+    "محفظه",
+    "جلد",
+    "مستورده",
+    "من",
+    "خامه",
+    "فاخره",
+    "بسوسته",
+    "قويه",
+    "مع",
+    "جيب",
+    "خلفي",
+    "للموبايل",
+    "لون",
+    "اسود"
+   ],
+   "price": 391.0,
+   "t": 1798380933.474037,
+   "asin": "B0D6LYVPLT"
   }
  },
  "price_history": {
