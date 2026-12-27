@@ -13975,6 +13975,10 @@
   "B0FBL32RV2": {
    "price": 180.0,
    "t": 1798405848.9654717
+  },
+  "B09GGFYMPH": {
+   "price": 79.0,
+   "t": 1798406432.2736933
   }
  },
  "fps": {
@@ -17071,13 +17075,11 @@
   "رف احذيه بلاستيكي من 5 مستويات قابل للتكديس|321.00": 1798401928.5688252,
   "جهاز قياس السكر يويل 660|150.00": 1798403733.3046026,
   "خلاط يدوي من ويننج ستار، st 5554|582.05": 1798404030.2707384,
-  "طقم بيجامه من سيزر|180.00": 1798405842.4347298
+  "طقم بيجامه من سيزر|180.00": 1798405842.4347298,
+  "تيشرت للرجال من هيرو بيسيك|79.00": 1798406425.6228027
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34974": 1798147228.3302493,
-   "Deals3alMashy/19700": 1798147228.3302493,
-   "Deals3alMashy/19701": 1798147228.3302493,
    "Mego_Reviews/34975": 1798148127.2778618,
    "Mego_Reviews/34976": 1798148427.5990438,
    "AmazonEgyptOffers/24433": 1798148726.7375686,
@@ -17709,7 +17711,8 @@
    "Mego_Reviews/35101": 1798403733.3046026,
    "AmazonEgyptOffers/24608": 1798404030.2707384,
    "AmazonEgyptOffers/24609": 1798404030.2707384,
-   "Mego_Reviews/35102": 1798405842.4347298
+   "Mego_Reviews/35102": 1798405842.4347298,
+   "Mego_Reviews/35103": 1798406425.6228027
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19719,22 +19722,22 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 5700,
-    "lead_new.Mego_Reviews": 49,
-    "lead_read.Deals3alMashy": 5700,
+    "lead_read.Mego_Reviews": 5720,
+    "lead_new.Mego_Reviews": 50,
+    "lead_read.Deals3alMashy": 5720,
     "lead_new.Deals3alMashy": 90,
-    "lead_read.EgyDiscounts": 3383,
+    "lead_read.EgyDiscounts": 3391,
     "lead_new.EgyDiscounts": 51,
-    "lead_read.AmazonEgyptOffers": 5700,
+    "lead_read.AmazonEgyptOffers": 5720,
     "lead_new.AmazonEgyptOffers": 34,
-    "direct_image_source": 103,
+    "direct_image_source": 104,
     "lead_published.AmazonEgyptOffers": 15,
-    "direct_single": 114,
-    "fb_skipped_cap": 119,
+    "direct_single": 115,
+    "fb_skipped_cap": 120,
     "direct_split": 133,
     "skip_on_channel": 72,
     "direct_skip_review": 18,
-    "lead_published.Mego_Reviews": 29,
+    "lead_published.Mego_Reviews": 30,
     "lead_published.Deals3alMashy": 60,
     "direct_image_source_split": 24,
     "lead_published.EgyDiscounts": 22,
@@ -19749,10 +19752,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T23:15:38+02:00",
+   "at": "2026-12-27T23:20:42+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 8,
@@ -27598,6 +27605,10 @@
    "Mego_Reviews/35102": {
     "h": "b6b06c12d1367b04",
     "t": 1798405842.4347298
+   },
+   "Mego_Reviews/35103": {
+    "h": "6d0fcf5497469b89",
+    "t": 1798406425.6228027
    }
   },
   "done": {
@@ -38352,6 +38363,15 @@
       "price": 180.0
      }
     }
+   },
+   "Mego_Reviews/35103": {
+    "t": 1798406425.6228027,
+    "deals": {
+     "B09GGFYMPH": {
+      "seg": "e35a58de56df5e8e",
+      "price": 79.0
+     }
+    }
    }
   },
   "repairs": {
@@ -38379,17 +38399,6 @@
    }
   },
   "published": {
-   "3831": {
-    "fp": "مرطب شفاه ديب كير|26.00",
-    "hash": "d2e8206b0cc02569",
-    "t": 1798134051.5317733,
-    "asin": "B0DG2KX5FB",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0DG2KX5FB?tag=offershunte0f-21",
-    "price": 26.0,
-    "list_price": 55.0,
-    "disc": 52
-   },
    "3832": {
     "fp": "سيروم فيتامين اكتيف سي جي من افين|800.00",
     "hash": "e0eb94f7c586fc9c",
@@ -43876,6 +43885,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FBL32RV2?th=1&psc=1&tag=offershunte0f-21",
     "price": 180.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4331": {
+    "fp": "تيشرت للرجال من هيرو بيسيك|79.00",
+    "hash": "1e613dc99d7d9ca0",
+    "t": 1798406425.6228027,
+    "asin": "B09GGFYMPH",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09GGFYMPH?th=1&psc=1&tag=offershunte0f-21",
+    "price": 79.0,
     "list_price": null,
     "disc": 0
    }
@@ -56148,6 +56168,18 @@
    "price": 180.0,
    "t": 1798405842.4347298,
    "asin": "B0FBL32RV2"
+  },
+  "B09GGFYMPH": {
+   "tokens": [
+    "تيشرت",
+    "للرجال",
+    "من",
+    "هيرو",
+    "بيسيك"
+   ],
+   "price": 79.0,
+   "t": 1798406425.6228027,
+   "asin": "B09GGFYMPH"
   }
  },
  "price_history": {
