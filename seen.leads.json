@@ -13923,6 +13923,10 @@
   "B07PLSDPYN": {
    "price": 169.0,
    "t": 1798395941.2037861
+  },
+  "B07W5G1Z4K": {
+   "price": 31.0,
+   "t": 1798396235.1881618
   }
  },
  "fps": {
@@ -17003,11 +17007,11 @@
   "سكين متعدد الاستخدامات من خليط الالومنيوم وزن 52|44.00": 1798394740.751556,
   "معجون فلفل احمر من جوشوجانج، 1 كجم|450.00": 1798395643.6091902,
   "توابل بطاطس من كنور، عبوه من 10 قطع|40.00": 1798395643.6091902,
-  "كابل usb من يوجرين بطول 1 متر متوافق|169.00": 1798395932.8758888
+  "كابل usb من يوجرين بطول 1 متر متوافق|169.00": 1798395932.8758888,
+  "جل حلاقه فوم بالنعناع للبشره العاديه ايس كول|31.00": 1798396228.5877128
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19683": 1798137028.5933619,
    "Deals3alMashy/19684": 1798137350.0408418,
    "Deals3alMashy/19685": 1798137350.0408418,
    "AmazonEgyptOffers/24420": 1798137350.0408418,
@@ -17667,7 +17671,9 @@
    "Deals3alMashy/19930": 1798395643.6091902,
    "AmazonEgyptOffers/24605": 1798395643.6091902,
    "Mego_Reviews/35094": 1798395932.8758888,
-   "Deals3alMashy/19931": 1798395932.8758888
+   "Deals3alMashy/19931": 1798395932.8758888,
+   "Deals3alMashy/19932": 1798396228.5877128,
+   "EgyDiscounts/14622": 1798396228.5877128
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19677,23 +19683,23 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 5000,
+    "lead_read.Mego_Reviews": 5020,
     "lead_new.Mego_Reviews": 41,
-    "lead_read.Deals3alMashy": 5000,
-    "lead_new.Deals3alMashy": 76,
-    "lead_read.EgyDiscounts": 3049,
-    "lead_new.EgyDiscounts": 49,
-    "lead_read.AmazonEgyptOffers": 5000,
+    "lead_read.Deals3alMashy": 5020,
+    "lead_new.Deals3alMashy": 77,
+    "lead_read.EgyDiscounts": 3059,
+    "lead_new.EgyDiscounts": 50,
+    "lead_read.AmazonEgyptOffers": 5020,
     "lead_new.AmazonEgyptOffers": 30,
-    "direct_image_source": 87,
+    "direct_image_source": 88,
     "lead_published.AmazonEgyptOffers": 14,
-    "direct_single": 96,
+    "direct_single": 97,
     "fb_skipped_cap": 100,
-    "direct_split": 116,
-    "skip_on_channel": 61,
-    "direct_skip_review": 15,
+    "direct_split": 119,
+    "skip_on_channel": 62,
+    "direct_skip_review": 17,
     "lead_published.Mego_Reviews": 21,
-    "lead_published.Deals3alMashy": 51,
+    "lead_published.Deals3alMashy": 52,
     "direct_image_source_split": 20,
     "lead_published.EgyDiscounts": 20,
     "direct_deferred_run_cap": 39,
@@ -19707,19 +19713,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T20:25:51+02:00",
+   "at": "2026-12-27T20:31:19+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_skip_duplicate_product": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
     "direct_image_source": 1,
     "lead_published.Deals3alMashy": 1,
     "direct_single": 1,
-    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 10,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 3,
+    "direct_skip_review": 2,
+    "skip_on_channel": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -27457,6 +27464,14 @@
    "Deals3alMashy/19931": {
     "h": "a49dcbb71f23aa36",
     "t": 1798395932.8758888
+   },
+   "Deals3alMashy/19932": {
+    "h": "c35f2c486bc66d70",
+    "t": 1798396228.5877128
+   },
+   "EgyDiscounts/14622": {
+    "h": "012b1d6a747f6bd6",
+    "t": 1798396228.5877128
    }
   },
   "done": {
@@ -37949,6 +37964,32 @@
       "price": 169.0
      }
     }
+   },
+   "Deals3alMashy/19932": {
+    "t": 1798396228.5877128,
+    "deals": {
+     "B07W5G1Z4K": {
+      "seg": "2b5e5120876fab97",
+      "price": 31.0
+     }
+    }
+   },
+   "EgyDiscounts/14622": {
+    "t": 1798396228.5877128,
+    "deals": {
+     "B0BG678JST": {
+      "seg": "cf73cd9f439e4092",
+      "price": 325.0
+     },
+     "B0BG68W46V": {
+      "seg": "d600005817ed6425",
+      "price": 325.0
+     },
+     "B0FZ43LZQ8": {
+      "seg": "2bcd156ae8c4d76a",
+      "price": 325.0
+     }
+    }
    }
   },
   "repairs": {
@@ -37976,17 +38017,6 @@
    }
   },
   "published": {
-   "3811": {
-    "fp": "ساعه دانيال كلاين الاصليه موديل dk 1 13656|2038.00",
-    "hash": "62cf91b23cf6940d",
-    "t": 1798129832.431844,
-    "asin": "B0DNRV49CK",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0DNRV49CK?tag=offershunte0f-21",
-    "price": 2038.0,
-    "list_price": 4600.0,
-    "disc": 55
-   },
    "3812": {
     "fp": "شامبو وبلسم من ناتافيس مضاد للتجعد 300 مليلتر|197.00",
     "hash": "63e6b5f577294e5b",
@@ -43475,6 +43505,17 @@
     "price": 169.0,
     "list_price": 289.0,
     "disc": 41
+   },
+   "4311": {
+    "fp": "جل حلاقه فوم بالنعناع للبشره العاديه ايس كول|31.00",
+    "hash": "c4a6cfc9323b9c1f",
+    "t": 1798396228.5877128,
+    "asin": "B07W5G1Z4K",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07W5G1Z4K?tag=offershunte0f-21",
+    "price": 31.0,
+    "list_price": 68.0,
+    "disc": 54
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -55483,6 +55524,26 @@
    "price": 169.0,
    "t": 1798395932.8758888,
    "asin": "B07PLSDPYN"
+  },
+  "B07W5G1Z4K": {
+   "tokens": [
+    "جل",
+    "حلاقه",
+    "فوم",
+    "بالنعناع",
+    "للبشره",
+    "العاديه",
+    "ايس",
+    "كول",
+    "من",
+    "مان",
+    "لوك",
+    "40",
+    "جم"
+   ],
+   "price": 31.0,
+   "t": 1798396228.5877128,
+   "asin": "B07W5G1Z4K"
   }
  },
  "price_history": {
