@@ -4981,16 +4981,16 @@
    "t": 1796499347.7660575
   },
   "B07BYDJ3L6": {
-   "price": 23.5,
-   "t": 1796499964.5472958
+   "price": 21.0,
+   "t": 1798415451.9425912
   },
   "B07CF4CKSH": {
    "price": 21.0,
    "t": 1798307736.487534
   },
   "B0DBLYMRMP": {
-   "price": 47.0,
-   "t": 1797964898.5975924
+   "price": 18.0,
+   "t": 1798415440.9828055
   },
   "B0B37QFHPN": {
    "price": 497.5,
@@ -17142,11 +17142,12 @@
   "لوشن الجسم بينك فانيليا فيوجن من بودي ليشوس|68.00": 1798412253.6148114,
   "كريم الطفح الجلدي الناتج عن الحفاض من بلانكي|49.99": 1798414231.0629265,
   "جونسون سايل استحمام وقت النوم للاطفال، 300 مل،|92.57": 1798414231.0629265,
-  "سايل تنظيف لجميع الاغراض من فيبا، 3 كجم،|116.55": 1798414539.890759
+  "سايل تنظيف لجميع الاغراض من فيبا، 3 كجم،|116.55": 1798414539.890759,
+  "مكرونه بالبيستو سوز بالكريمه 158 جرام من الضحي|18.00": 1798415430.0547304,
+  "شعيريه الضحي 400 جرام|21.00": 1798415430.0547304
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19714": 1798156225.01505,
    "Deals3alMashy/19715": 1798156534.0072734,
    "Deals3alMashy/19716": 1798156534.0072734,
    "Deals3alMashy/19717": 1798157140.7080553,
@@ -19779,42 +19780,46 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 460,
+    "lead_read.Mego_Reviews": 480,
     "lead_new.Mego_Reviews": 3,
-    "lead_read.Deals3alMashy": 460,
+    "lead_read.Deals3alMashy": 480,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 242,
-    "lead_new.EgyDiscounts": 7,
-    "direct_split": 11,
+    "lead_read.EgyDiscounts": 252,
+    "lead_new.EgyDiscounts": 8,
+    "direct_split": 15,
     "skip_on_channel": 11,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 460,
+    "lead_read.AmazonEgyptOffers": 480,
     "lead_new.AmazonEgyptOffers": 11,
     "direct_skip_review": 2,
-    "direct_image_source_split": 2,
-    "lead_published.EgyDiscounts": 2,
-    "direct_single": 9,
-    "fb_skipped_cap": 10,
+    "direct_image_source_split": 4,
+    "lead_published.EgyDiscounts": 4,
+    "direct_single": 11,
+    "fb_skipped_cap": 12,
     "direct_image_source": 8,
     "lead_published.Mego_Reviews": 1,
     "direct_grouped": 1,
     "lead_published.AmazonEgyptOffers": 7,
-    "direct_deferred_run_cap": 3,
+    "direct_deferred_run_cap": 4,
     "direct_edited_reprocess": 2,
     "direct_skip_old": 1
    }
   },
   "last_run": {
-   "at": "2026-12-28T01:45:40+02:00",
+   "at": "2026-12-28T01:51:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "direct_edited_reprocess": 1,
-    "lead_read.EgyDiscounts": 11,
+    "lead_read.EgyDiscounts": 10,
     "lead_new.EgyDiscounts": 1,
-    "direct_skip_old": 1,
+    "direct_split": 4,
+    "direct_image_source_split": 2,
+    "lead_published.EgyDiscounts": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -38789,6 +38794,19 @@
       "price": 116.55
      }
     }
+   },
+   "EgyDiscounts/14632": {
+    "t": 1798415430.0547304,
+    "deals": {
+     "B0DBLYMRMP": {
+      "seg": "12273e61538c355b",
+      "price": 18.0
+     },
+     "B07BYDJ3L6": {
+      "seg": "d18fd43476ed5a82",
+      "price": 21.0
+     }
+    }
    }
   },
   "repairs": {
@@ -38816,28 +38834,6 @@
    }
   },
   "published": {
-   "3851": {
-    "fp": "اديداس احذيه ريسبونس للرجال|1801.00",
-    "hash": "05e74b33cbbd8055",
-    "t": 1798138832.9564488,
-    "asin": "B0CYT98S53",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CYT98S53?tag=offershunte0f-21",
-    "price": 1801.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3852": {
-    "fp": "لو مقاسك 42 5|1813.00",
-    "hash": "e399cdb7e7496aa1",
-    "t": 1798140026.4927945,
-    "asin": "B0BSFZYPQN",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BSFZYPQN?th=1&psc=1&tag=offershunte0f-21",
-    "price": 1813.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3853": {
     "fp": "كريم استحمام سينسيز جولد سبيل للعنايه بالبشره من|55.00",
     "hash": "95993a63ee94b145",
@@ -44313,6 +44309,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08WJL9LYJ?tag=offershunte0f-21",
     "price": 116.55,
+    "list_price": null,
+    "disc": 0
+   },
+   "4351": {
+    "fp": "مكرونه بالبيستو سوز بالكريمه 158 جرام من الضحي|18.00",
+    "hash": "8e76a4b4ee354ab8",
+    "t": 1798415430.0547304,
+    "asin": "B0DBLYMRMP",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0DBLYMRMP?tag=offershunte0f-21",
+    "price": 18.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4352": {
+    "fp": "شعيريه الضحي 400 جرام|21.00",
+    "hash": "98b3469b59b6f836",
+    "t": 1798415430.0547304,
+    "asin": "B07BYDJ3L6",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B07BYDJ3L6?th=1&tag=offershunte0f-21",
+    "price": 21.0,
     "list_price": null,
     "disc": 0
    }
@@ -56841,6 +56859,32 @@
    "price": 92.57,
    "t": 1798414231.0629265,
    "asin": "B08WJJNGWH"
+  },
+  "B0DBLYMRMP": {
+   "tokens": [
+    "مكرونه",
+    "بالبيستو",
+    "سوز",
+    "بالكريمه",
+    "158",
+    "جرام",
+    "من",
+    "الضحي"
+   ],
+   "price": 18.0,
+   "t": 1798415430.0547304,
+   "asin": "B0DBLYMRMP"
+  },
+  "B07BYDJ3L6": {
+   "tokens": [
+    "شعيريه",
+    "الضحي",
+    "400",
+    "جرام"
+   ],
+   "price": 21.0,
+   "t": 1798415430.0547304,
+   "asin": "B07BYDJ3L6"
   }
  },
  "price_history": {
