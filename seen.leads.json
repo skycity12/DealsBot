@@ -3505,8 +3505,8 @@
    "t": 1796469427.1312432
   },
   "B09T37VCPL": {
-   "price": 305.0,
-   "t": 1796318977.523227
+   "price": 299.0,
+   "t": 1798348837.4353766
   },
   "B0C8TXV9HH": {
    "price": 6487.61,
@@ -3514,7 +3514,7 @@
   },
   "B08143YQ5K": {
    "price": 599.0,
-   "t": 1797019786.0153408
+   "t": 1798348849.9123964
   },
   "B0C11491W6": {
    "price": 122.0,
@@ -16698,7 +16698,9 @@
   "مقشه ومساحه قابله للطي وتعديل|49.00": 1798327230.2085423,
   "فول سوداني محمص من جافكو، 1 كيلو|143.00": 1798327230.2085423,
   "لحاف فايبر مبطن قماش قطني من بينجوين 260|1028.00": 1798327536.2222986,
-  "مروحه شفاط زجاج من هيرفي فينتو، 220 240|470.00": 1798329040.5185368
+  "مروحه شفاط زجاج من هيرفي فينتو، 220 240|470.00": 1798329040.5185368,
+  "ماوس لاسلكي m100 من rapoo|299.00": 1798348828.2839353,
+  "كومبو كيبورد وماوس لاسلكي ضد المياه rapoo x1960|599.00": 1798348828.2839353
  },
  "leads": {
   "posts": {
@@ -19409,36 +19411,42 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 1800,
-    "lead_new.Mego_Reviews": 9,
-    "lead_read.Deals3alMashy": 1800,
+    "lead_read.Mego_Reviews": 1820,
+    "lead_new.Mego_Reviews": 10,
+    "lead_read.Deals3alMashy": 1820,
     "lead_new.Deals3alMashy": 4,
-    "lead_read.EgyDiscounts": 1095,
+    "lead_read.EgyDiscounts": 1107,
     "lead_new.EgyDiscounts": 16,
-    "lead_read.AmazonEgyptOffers": 1800,
+    "lead_read.AmazonEgyptOffers": 1820,
     "lead_new.AmazonEgyptOffers": 7,
     "direct_image_source": 11,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 15,
-    "fb_skipped_cap": 15,
-    "direct_split": 38,
+    "direct_single": 17,
+    "fb_skipped_cap": 17,
+    "direct_split": 41,
     "skip_on_channel": 13,
     "direct_skip_review": 2,
-    "lead_published.Mego_Reviews": 4,
+    "lead_published.Mego_Reviews": 6,
     "lead_published.Deals3alMashy": 4,
-    "direct_image_source_split": 4,
+    "direct_image_source_split": 6,
     "lead_published.EgyDiscounts": 5,
-    "direct_deferred_run_cap": 10,
+    "direct_deferred_run_cap": 11,
     "direct_skip_duplicate_product": 1,
     "direct_edited_reprocess": 1,
     "direct_skip_quiet": 9
    }
   },
   "last_run": {
-   "at": "2026-12-27T07:15:51+02:00",
+   "at": "2026-12-27T07:21:00+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_split": 3,
+    "direct_image_source_split": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 12,
@@ -35928,6 +35936,19 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35066": {
+    "t": 1798348828.2839353,
+    "deals": {
+     "B09T37VCPL": {
+      "seg": "fedca2f51895a91e",
+      "price": 299.0
+     },
+     "B08143YQ5K": {
+      "seg": "4971b7a18126befe",
+      "price": 599.0
+     }
+    }
    }
   },
   "repairs": {
@@ -35955,28 +35976,6 @@
    }
   },
   "published": {
-   "3720": {
-    "fp": "خلاط يدوي 3 في 1 من بلاك اند|2549.00",
-    "hash": "2258183c3aaf6b89",
-    "t": 1798065942.7047372,
-    "asin": "B08B8XGFGS",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08B8XGFGS?tag=offershunte0f-21",
-    "price": 2549.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3721": {
-    "fp": "قطعه لكل حساب|2650.00",
-    "hash": "9a87272f86662c70",
-    "t": 1798066225.9450243,
-    "asin": "B0DYJYHNGQ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DYJYHNGQ?th=1&tag=offershunte0f-21",
-    "price": 2650.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3722": {
     "fp": "مكواه بخار سمارت 1500 واط من اورايمو موديل|1549.00",
     "hash": "d9be62356920d772",
@@ -41452,6 +41451,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DQ8QTYGV?tag=offershunte0f-21",
     "price": 470.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4220": {
+    "fp": "ماوس لاسلكي m100 من rapoo|299.00",
+    "hash": "77ea98a20c17f385",
+    "t": 1798348828.2839353,
+    "asin": "B09T37VCPL",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B09T37VCPL?th=1&tag=offershunte0f-21",
+    "price": 299.0,
+    "list_price": 500.0,
+    "disc": 40
+   },
+   "4221": {
+    "fp": "كومبو كيبورد وماوس لاسلكي ضد المياه rapoo x1960|599.00",
+    "hash": "3b27c9974b285d7d",
+    "t": 1798348828.2839353,
+    "asin": "B08143YQ5K",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B08143YQ5K?th=1&tag=offershunte0f-21",
+    "price": 599.0,
     "list_price": null,
     "disc": 0
    }
@@ -52243,6 +52264,33 @@
    "price": 470.0,
    "t": 1798329040.5185368,
    "asin": "B0DQ8QTYGV"
+  },
+  "B09T37VCPL": {
+   "tokens": [
+    "ماوس",
+    "لاسلكي",
+    "m100",
+    "من",
+    "rapoo"
+   ],
+   "price": 299.0,
+   "t": 1798348828.2839353,
+   "asin": "B09T37VCPL"
+  },
+  "B08143YQ5K": {
+   "tokens": [
+    "كومبو",
+    "كيبورد",
+    "وماوس",
+    "لاسلكي",
+    "ضد",
+    "المياه",
+    "rapoo",
+    "x1960"
+   ],
+   "price": 599.0,
+   "t": 1798348828.2839353,
+   "asin": "B08143YQ5K"
   }
  },
  "price_history": {
