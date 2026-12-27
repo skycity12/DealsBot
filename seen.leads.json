@@ -7630,7 +7630,7 @@
   },
   "B0C6YMCYH9": {
    "price": 177.0,
-   "t": 1796914756.0496151
+   "t": 1798349138.7572854
   },
   "B0B622B1N2": {
    "price": 95.0,
@@ -16700,7 +16700,8 @@
   "لحاف فايبر مبطن قماش قطني من بينجوين 260|1028.00": 1798327536.2222986,
   "مروحه شفاط زجاج من هيرفي فينتو، 220 240|470.00": 1798329040.5185368,
   "ماوس لاسلكي m100 من rapoo|299.00": 1798348828.2839353,
-  "كومبو كيبورد وماوس لاسلكي ضد المياه rapoo x1960|599.00": 1798348828.2839353
+  "كومبو كيبورد وماوس لاسلكي ضد المياه rapoo x1960|599.00": 1798348828.2839353,
+  "ماوس العاب سلكي rapoo n500|177.00": 1798349131.2275107
  },
  "leads": {
   "posts": {
@@ -17401,7 +17402,8 @@
    "AmazonEgyptOffers/24585": 1798342225.9150445,
    "Mego_Reviews/35064": 1798344028.953998,
    "Mego_Reviews/35065": 1798344330.6103148,
-   "AmazonEgyptOffers/24586": 1798344330.6103148
+   "AmazonEgyptOffers/24586": 1798344330.6103148,
+   "Mego_Reviews/35066": 1798349131.2275107
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19411,24 +19413,24 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 1820,
-    "lead_new.Mego_Reviews": 10,
-    "lead_read.Deals3alMashy": 1820,
+    "lead_read.Mego_Reviews": 1840,
+    "lead_new.Mego_Reviews": 11,
+    "lead_read.Deals3alMashy": 1840,
     "lead_new.Deals3alMashy": 4,
-    "lead_read.EgyDiscounts": 1107,
+    "lead_read.EgyDiscounts": 1119,
     "lead_new.EgyDiscounts": 16,
-    "lead_read.AmazonEgyptOffers": 1820,
+    "lead_read.AmazonEgyptOffers": 1840,
     "lead_new.AmazonEgyptOffers": 7,
     "direct_image_source": 11,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 17,
-    "fb_skipped_cap": 17,
-    "direct_split": 41,
-    "skip_on_channel": 13,
+    "direct_single": 18,
+    "fb_skipped_cap": 18,
+    "direct_split": 44,
+    "skip_on_channel": 15,
     "direct_skip_review": 2,
-    "lead_published.Mego_Reviews": 6,
+    "lead_published.Mego_Reviews": 7,
     "lead_published.Deals3alMashy": 4,
-    "direct_image_source_split": 6,
+    "direct_image_source_split": 7,
     "lead_published.EgyDiscounts": 5,
     "direct_deferred_run_cap": 11,
     "direct_skip_duplicate_product": 1,
@@ -19437,16 +19439,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T07:21:00+02:00",
+   "at": "2026-12-27T07:25:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
     "direct_split": 3,
-    "direct_image_source_split": 2,
-    "lead_published.Mego_Reviews": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1,
+    "skip_on_channel": 2,
+    "direct_image_source_split": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 12,
@@ -26692,6 +26694,10 @@
    "AmazonEgyptOffers/24586": {
     "h": "fc9ae9152d2dfebb",
     "t": 1798344330.6103148
+   },
+   "Mego_Reviews/35066": {
+    "h": "2c04371f390314f4",
+    "t": 1798349131.2275107
    }
   },
   "done": {
@@ -35938,15 +35944,19 @@
     }
    },
    "Mego_Reviews/35066": {
-    "t": 1798348828.2839353,
+    "t": 1798349131.2275107,
     "deals": {
      "B09T37VCPL": {
-      "seg": "fedca2f51895a91e",
+      "seg": "71030b0e531346cb",
       "price": 299.0
      },
      "B08143YQ5K": {
-      "seg": "4971b7a18126befe",
+      "seg": "7120bdd21a159567",
       "price": 599.0
+     },
+     "B0C6YMCYH9": {
+      "seg": "180c512d75d40f8d",
+      "price": 177.0
      }
     }
    }
@@ -35976,17 +35986,6 @@
    }
   },
   "published": {
-   "3722": {
-    "fp": "مكواه بخار سمارت 1500 واط من اورايمو موديل|1549.00",
-    "hash": "d9be62356920d772",
-    "t": 1798066827.323708,
-    "asin": "B0DYKZF2PJ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DYKZF2PJ?tag=offershunte0f-21",
-    "price": 1549.0,
-    "list_price": 2100.0,
-    "disc": 26
-   },
    "3723": {
     "fp": "اداه خفق اللبن، اله كهرباييه صغيره محموله|98.00",
     "hash": "47a9aa1afe7a90bd",
@@ -41473,6 +41472,17 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B08143YQ5K?th=1&tag=offershunte0f-21",
     "price": 599.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4222": {
+    "fp": "ماوس العاب سلكي rapoo n500|177.00",
+    "hash": "040f8a95186db6c9",
+    "t": 1798349131.2275107,
+    "asin": "B0C6YMCYH9",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0C6YMCYH9?th=1&tag=offershunte0f-21",
+    "price": 177.0,
     "list_price": null,
     "disc": 0
    }
@@ -52291,6 +52301,18 @@
    "price": 599.0,
    "t": 1798348828.2839353,
    "asin": "B08143YQ5K"
+  },
+  "B0C6YMCYH9": {
+   "tokens": [
+    "ماوس",
+    "العاب",
+    "سلكي",
+    "rapoo",
+    "n500"
+   ],
+   "price": 177.0,
+   "t": 1798349131.2275107,
+   "asin": "B0C6YMCYH9"
   }
  },
  "price_history": {
