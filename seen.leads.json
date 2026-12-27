@@ -17408,7 +17408,9 @@
    "EgyDiscounts/14583": 1798327536.2222986,
    "EgyDiscounts/14584": 1798327536.2222986,
    "EgyDiscounts/14585": 1798327536.2222986,
-   "Mego_Reviews/35062": 1798329338.411111
+   "Mego_Reviews/35062": 1798329338.411111,
+   "Mego_Reviews/35063": 1798329629.4519882,
+   "EgyDiscounts/14586": 1798329629.4519882
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19418,13 +19420,13 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 500,
-    "lead_new.Mego_Reviews": 6,
-    "lead_read.Deals3alMashy": 500,
+    "lead_read.Mego_Reviews": 520,
+    "lead_new.Mego_Reviews": 7,
+    "lead_read.Deals3alMashy": 520,
     "lead_new.Deals3alMashy": 4,
-    "lead_read.EgyDiscounts": 315,
-    "lead_new.EgyDiscounts": 15,
-    "lead_read.AmazonEgyptOffers": 500,
+    "lead_read.EgyDiscounts": 327,
+    "lead_new.EgyDiscounts": 16,
+    "lead_read.AmazonEgyptOffers": 520,
     "lead_new.AmazonEgyptOffers": 2,
     "direct_image_source": 11,
     "lead_published.AmazonEgyptOffers": 2,
@@ -19439,21 +19441,20 @@
     "lead_published.EgyDiscounts": 5,
     "direct_deferred_run_cap": 10,
     "direct_skip_duplicate_product": 1,
-    "direct_edited_reprocess": 1
+    "direct_edited_reprocess": 1,
+    "direct_skip_quiet": 2
    }
   },
   "last_run": {
-   "at": "2026-12-27T01:55:42+02:00",
+   "at": "2026-12-27T02:00:32+02:00",
    "stats": {
-    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "direct_split": 2,
-    "direct_skip_review": 1,
+    "direct_skip_quiet": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 12,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -26659,6 +26660,14 @@
    "Mego_Reviews/35062": {
     "h": "cb165c7a9c81a2e4",
     "t": 1798329338.411111
+   },
+   "Mego_Reviews/35063": {
+    "h": "ad3c7d07aa32c265",
+    "t": 1798329629.4519882
+   },
+   "EgyDiscounts/14586": {
+    "h": "1976928f06e040d8",
+    "t": 1798329629.4519882
    }
   },
   "done": {
