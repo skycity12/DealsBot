@@ -13827,6 +13827,14 @@
   "B0D6LYVPLT": {
    "price": 391.0,
    "t": 1798380955.0871081
+  },
+  "B0BHZKP7NW": {
+   "price": 29.0,
+   "t": 1798383340.4032998
+  },
+  "B09KLWPW9F": {
+   "price": 102.0,
+   "t": 1798383354.0969794
   }
  },
  "fps": {
@@ -16879,12 +16887,12 @@
   "ساعه للرجال من سكيمي، 1818cmgn، كاموفلاج اخضر|699.00": 1798380933.474037,
   "محفظه جلد مستورده من خامه فاخره بسوسته قويه|391.00": 1798380933.474037,
   "مزيج بن مطحون من لافازا تحميص متوسط ارابيكا|349.00": 1798382129.1337504,
-  "شاحن حايط usb نوع سي بقدره 20 وات|249.00": 1798382729.8076043
+  "شاحن حايط usb نوع سي بقدره 20 وات|249.00": 1798382729.8076043,
+  "كورونا شوك 27 جرام لايت|29.00": 1798383331.5045629,
+  "زيت للجسم كامل من رو افريكان مغذي، مناسب|102.00": 1798383331.5045629
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24395": 1798124130.7752247,
-   "AmazonEgyptOffers/24396": 1798124130.7752247,
    "EgyDiscounts/14469": 1798124435.215701,
    "Deals3alMashy/19661": 1798124739.4584265,
    "Deals3alMashy/19662": 1798125032.0632477,
@@ -17550,7 +17558,9 @@
    "EgyDiscounts/14610": 1798382129.1337504,
    "Mego_Reviews/35083": 1798382428.8923194,
    "Deals3alMashy/19906": 1798383043.6435342,
-   "AmazonEgyptOffers/24590": 1798383098.5594127
+   "AmazonEgyptOffers/24590": 1798383098.5594127,
+   "AmazonEgyptOffers/24591": 1798383331.5045629,
+   "AmazonEgyptOffers/24592": 1798383331.5045629
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19560,18 +19570,18 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 4140,
+    "lead_read.Mego_Reviews": 4160,
     "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 4140,
+    "lead_read.Deals3alMashy": 4160,
     "lead_new.Deals3alMashy": 45,
-    "lead_read.EgyDiscounts": 2541,
+    "lead_read.EgyDiscounts": 2555,
     "lead_new.EgyDiscounts": 43,
-    "lead_read.AmazonEgyptOffers": 4140,
-    "lead_new.AmazonEgyptOffers": 11,
-    "direct_image_source": 51,
-    "lead_published.AmazonEgyptOffers": 4,
-    "direct_single": 65,
-    "fb_skipped_cap": 66,
+    "lead_read.AmazonEgyptOffers": 4160,
+    "lead_new.AmazonEgyptOffers": 13,
+    "direct_image_source": 53,
+    "lead_published.AmazonEgyptOffers": 6,
+    "direct_single": 67,
+    "fb_skipped_cap": 68,
     "direct_split": 106,
     "skip_on_channel": 49,
     "direct_skip_review": 11,
@@ -19589,7 +19599,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T16:51:45+02:00",
+   "at": "2026-12-27T16:56:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19598,8 +19608,11 @@
     "lead_read.EgyDiscounts": 14,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "skip_on_channel": 1
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2
    }
   },
   "block_log": [
@@ -27119,6 +27132,14 @@
    "AmazonEgyptOffers/24590": {
     "h": "580b7550b1ad82cb",
     "t": 1798383098.5594127
+   },
+   "AmazonEgyptOffers/24591": {
+    "h": "7b940b3591f787e0",
+    "t": 1798383331.5045629
+   },
+   "AmazonEgyptOffers/24592": {
+    "h": "534d8e82b7fe9bc9",
+    "t": 1798383331.5045629
    }
   },
   "done": {
@@ -37101,6 +37122,24 @@
       "price": 349.0
      }
     }
+   },
+   "AmazonEgyptOffers/24591": {
+    "t": 1798383331.5045629,
+    "deals": {
+     "B0BHZKP7NW": {
+      "seg": "7f28dc543e9f606c",
+      "price": 29.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24592": {
+    "t": 1798383331.5045629,
+    "deals": {
+     "B09KLWPW9F": {
+      "seg": "47810b093b54d850",
+      "price": 102.0
+     }
+    }
    }
   },
   "repairs": {
@@ -37128,28 +37167,6 @@
    }
   },
   "published": {
-   "3775": {
-    "fp": "بينجوين مروحه ستاند دواره رايعه 5 شفرات 18|1160.00",
-    "hash": "6537e6613fb832ca",
-    "t": 1798116025.7038097,
-    "asin": "B0F99VSGNR",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0F99VSGNR?tag=offershunte0f-21",
-    "price": 1160.0,
-    "list_price": 2079.0,
-    "disc": 44
-   },
-   "3776": {
-    "fp": "مكمل غذايي من سايتك نوتريشن، عبوه جامبو، فانيليا،|1673.00",
-    "hash": "ea84b65a85719d4e",
-    "t": 1798116025.7038097,
-    "asin": "B09SPXJQYY",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09SPXJQYY?tag=offershunte0f-21",
-    "price": 1673.0,
-    "list_price": 2055.0,
-    "disc": 18
-   },
    "3777": {
     "fp": "سيروم فيتامين سي من ناتافيس 30 مل بحمض|309.00",
     "hash": "ecb83027ce9a3480",
@@ -42627,6 +42644,28 @@
     "price": 249.0,
     "list_price": 399.0,
     "disc": 37
+   },
+   "4275": {
+    "fp": "كورونا شوك 27 جرام لايت|29.00",
+    "hash": "2631eb8f680e8f1b",
+    "t": 1798383331.5045629,
+    "asin": "B0BHZKP7NW",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BHZKP7NW?tag=offershunte0f-21",
+    "price": 29.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4276": {
+    "fp": "زيت للجسم كامل من رو افريكان مغذي، مناسب|102.00",
+    "hash": "a589dd95c13bb1e9",
+    "t": 1798383331.5045629,
+    "asin": "B09KLWPW9F",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09KLWPW9F?tag=offershunte0f-21",
+    "price": 102.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -54111,6 +54150,38 @@
    "price": 249.0,
    "t": 1798382729.8076043,
    "asin": "B0G53L24DF"
+  },
+  "B0BHZKP7NW": {
+   "tokens": [
+    "كورونا",
+    "شوك",
+    "27",
+    "جرام",
+    "لايت"
+   ],
+   "price": 29.0,
+   "t": 1798383331.5045629,
+   "asin": "B0BHZKP7NW"
+  },
+  "B09KLWPW9F": {
+   "tokens": [
+    "زيت",
+    "للجسم",
+    "كامل",
+    "من",
+    "رو",
+    "افريكان",
+    "مغذي",
+    "مناسب",
+    "لجميع",
+    "انواع",
+    "البشره",
+    "75",
+    "مل"
+   ],
+   "price": 102.0,
+   "t": 1798383331.5045629,
+   "asin": "B09KLWPW9F"
   }
  },
  "price_history": {
