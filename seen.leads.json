@@ -13707,6 +13707,10 @@
   "B07MTW7CFW": {
    "price": 105.0,
    "t": 1798361730.9027667
+  },
+  "B0BM72HMBC": {
+   "price": 199.0,
+   "t": 1798365334.2747638
   }
  },
  "fps": {
@@ -16720,13 +16724,12 @@
   "ماوس العاب سلكي rapoo n500|177.00": 1798349131.2275107,
   "منظف ارضيات برايحه الجريب فروت والاعشاب من ماكسيل|45.00": 1798359328.099309,
   "برسيل جل بلاك 900 جرام مع باور ،|485.00": 1798359328.099309,
-  "حفاضات هاجيز مقاس 2 ، 21 حفاضه|105.00": 1798361726.0806222
+  "حفاضات هاجيز مقاس 2 ، 21 حفاضه|105.00": 1798361726.0806222,
+  "ملقط قمامه بمقبض طويل، اداه مخلبيه، بطول 83|199.00": 1798365329.0517275
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34928": 1798105830.0683455,
    "Mego_Reviews/34929": 1798106725.2181017,
-   "Deals3alMashy/19632": 1798106137.5045733,
    "Mego_Reviews/34930": 1798106725.2181017,
    "Deals3alMashy/19633": 1798106725.2181017,
    "EgyDiscounts/14452": 1798107027.4023728,
@@ -17419,7 +17422,8 @@
    "Deals3alMashy/19873": 1798359328.099309,
    "Deals3alMashy/19874": 1798359328.099309,
    "Deals3alMashy/19875": 1798359644.8248396,
-   "Mego_Reviews/35069": 1798361726.0806222
+   "Mego_Reviews/35069": 1798361726.0806222,
+   "Deals3alMashy/19876": 1798365329.0517275
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19429,23 +19433,23 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 2920,
+    "lead_read.Mego_Reviews": 2940,
     "lead_new.Mego_Reviews": 14,
-    "lead_read.Deals3alMashy": 2920,
-    "lead_new.Deals3alMashy": 8,
-    "lead_read.EgyDiscounts": 1767,
+    "lead_read.Deals3alMashy": 2940,
+    "lead_new.Deals3alMashy": 9,
+    "lead_read.EgyDiscounts": 1779,
     "lead_new.EgyDiscounts": 16,
-    "lead_read.AmazonEgyptOffers": 2920,
+    "lead_read.AmazonEgyptOffers": 2940,
     "lead_new.AmazonEgyptOffers": 7,
-    "direct_image_source": 15,
+    "direct_image_source": 16,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 21,
-    "fb_skipped_cap": 21,
+    "direct_single": 22,
+    "fb_skipped_cap": 22,
     "direct_split": 44,
     "skip_on_channel": 17,
     "direct_skip_review": 2,
     "lead_published.Mego_Reviews": 8,
-    "lead_published.Deals3alMashy": 7,
+    "lead_published.Deals3alMashy": 8,
     "direct_image_source_split": 7,
     "lead_published.EgyDiscounts": 5,
     "direct_deferred_run_cap": 12,
@@ -19456,12 +19460,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T11:50:29+02:00",
+   "at": "2026-12-27T11:55:42+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 12,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -26733,6 +26741,10 @@
    "Mego_Reviews/35069": {
     "h": "7b8c45c2b33db381",
     "t": 1798361726.0806222
+   },
+   "Deals3alMashy/19876": {
+    "h": "c93379034fab36be",
+    "t": 1798365329.0517275
    }
   },
   "done": {
@@ -36048,6 +36060,15 @@
       "price": 105.0
      }
     }
+   },
+   "Deals3alMashy/19876": {
+    "t": 1798365329.0517275,
+    "deals": {
+     "B0BM72HMBC": {
+      "seg": "bac88046e3d3736c",
+      "price": 199.0
+     }
+    }
    }
   },
   "repairs": {
@@ -36075,17 +36096,6 @@
    }
   },
   "published": {
-   "3727": {
-    "fp": "برطمان ورق عنب 950 جرام من داريا|50.00",
-    "hash": "576669ae9af4c951",
-    "t": 1798094130.0486083,
-    "asin": "B0DDL39S79",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DDL39S79?tag=offershunte0f-21",
-    "price": 50.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3728": {
     "fp": "في تخفيضات علي احذيه اديداس|1761.00",
     "hash": "26de38fc0bd0f11e",
@@ -41574,6 +41584,17 @@
     "price": 105.0,
     "list_price": null,
     "disc": 0
+   },
+   "4227": {
+    "fp": "ملقط قمامه بمقبض طويل، اداه مخلبيه، بطول 83|199.00",
+    "hash": "a49870ea08bcb89a",
+    "t": 1798365329.0517275,
+    "asin": "B0BM72HMBC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BM72HMBC?tag=offershunte0f-21",
+    "price": 199.0,
+    "list_price": 322.0,
+    "disc": 38
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -52446,6 +52467,23 @@
    "price": 105.0,
    "t": 1798361726.0806222,
    "asin": "B07MTW7CFW"
+  },
+  "B0BM72HMBC": {
+   "tokens": [
+    "ملقط",
+    "قمامه",
+    "بمقبض",
+    "طويل",
+    "اداه",
+    "مخلبيه",
+    "بطول",
+    "83",
+    "سم",
+    "متعدد"
+   ],
+   "price": 199.0,
+   "t": 1798365329.0517275,
+   "asin": "B0BM72HMBC"
   }
  },
  "price_history": {
