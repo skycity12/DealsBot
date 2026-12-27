@@ -11818,7 +11818,7 @@
   },
   "grp:0cf7bbe367f48bb5": {
    "price": 1.0,
-   "t": 1798026634.7435815
+   "t": 1798402237.081442
   },
   "B0CSZ3LPGW": {
    "price": 39.99,
@@ -17061,7 +17061,6 @@
  "leads": {
   "posts": {
    "EgyDiscounts/14482": 1798143330.622091,
-   "AmazonEgyptOffers/24427": 1798143026.9928992,
    "AmazonEgyptOffers/24428": 1798143330.622091,
    "AmazonEgyptOffers/24429": 1798143330.622091,
    "Mego_Reviews/34966": 1798143628.8722844,
@@ -17713,7 +17712,8 @@
    "Deals3alMashy/19941": 1798401032.141467,
    "AmazonEgyptOffers/24607": 1798401032.141467,
    "Deals3alMashy/19942": 1798401341.133269,
-   "Deals3alMashy/19943": 1798401928.5688252
+   "Deals3alMashy/19943": 1798401928.5688252,
+   "Deals3alMashy/19944": 1798402229.9076543
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19723,37 +19723,37 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 5420,
+    "lead_read.Mego_Reviews": 5440,
     "lead_new.Mego_Reviews": 47,
-    "lead_read.Deals3alMashy": 5420,
-    "lead_new.Deals3alMashy": 89,
-    "lead_read.EgyDiscounts": 3259,
+    "lead_read.Deals3alMashy": 5440,
+    "lead_new.Deals3alMashy": 90,
+    "lead_read.EgyDiscounts": 3269,
     "lead_new.EgyDiscounts": 51,
-    "lead_read.AmazonEgyptOffers": 5420,
+    "lead_read.AmazonEgyptOffers": 5440,
     "lead_new.AmazonEgyptOffers": 32,
-    "direct_image_source": 99,
+    "direct_image_source": 100,
     "lead_published.AmazonEgyptOffers": 14,
     "direct_single": 111,
-    "fb_skipped_cap": 115,
+    "fb_skipped_cap": 116,
     "direct_split": 133,
     "skip_on_channel": 71,
     "direct_skip_review": 18,
     "lead_published.Mego_Reviews": 27,
-    "lead_published.Deals3alMashy": 59,
+    "lead_published.Deals3alMashy": 60,
     "direct_image_source_split": 24,
     "lead_published.EgyDiscounts": 22,
     "direct_deferred_run_cap": 40,
     "direct_skip_duplicate_product": 15,
     "direct_edited_reprocess": 5,
     "direct_skip_quiet": 9,
-    "direct_grouped": 11,
+    "direct_grouped": 12,
     "direct_image_ok": 3,
     "direct_skip_duplicate_caption": 6,
     "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2026-12-27T22:05:45+02:00",
+   "at": "2026-12-27T22:10:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19761,7 +19761,7 @@
     "lead_new.Deals3alMashy": 1,
     "direct_image_source": 1,
     "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
+    "direct_grouped": 1,
     "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 10,
     "lead_new.EgyDiscounts": 0,
@@ -27586,6 +27586,10 @@
    "Deals3alMashy/19943": {
     "h": "ba789deee5bc6cbe",
     "t": 1798401928.5688252
+   },
+   "Deals3alMashy/19944": {
+    "h": "58d9e7fb6c5c3a44",
+    "t": 1798402229.9076543
    }
   },
   "done": {
@@ -38295,6 +38299,15 @@
       "price": 321.0
      }
     }
+   },
+   "Deals3alMashy/19944": {
+    "t": 1798402229.9076543,
+    "deals": {
+     "grp:0cf7bbe367f48bb5": {
+      "seg": "da023484248f5e0d",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -38322,17 +38335,6 @@
    }
   },
   "published": {
-   "3827": {
-    "fp": "موزع مياه ساخن وبارد مع خزانه من سوناي،|5318.00",
-    "hash": "e557f8f8e8ba7050",
-    "t": 1798133457.0100298,
-    "asin": "B0DH52JCVN",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DH52JCVN?tag=offershunte0f-21",
-    "price": 5318.0,
-    "list_price": 5913.0,
-    "disc": 10
-   },
    "3828": {
     "fp": "فلتر دش philips water مدمج awp1775bk، سعه 50|2990.00",
     "hash": "5b02b722cfcc9d32",
@@ -43819,6 +43821,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0HF12JKR2?tag=offershunte0f-21",
     "price": 321.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4327": {
+    "fp": null,
+    "hash": "45da23628b425b1e",
+    "t": 1798402229.9076543,
+    "asin": "grp:0cf7bbe367f48bb5",
+    "img": "source",
+    "link": "https://www.amazon.eg/promotion/psp/A2EMES7OKKPI28?tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
