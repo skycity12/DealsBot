@@ -410,7 +410,7 @@
   },
   "B0FHKPPJNP": {
    "price": 839.0,
-   "t": 1798137639.1020668
+   "t": 1798376147.0867622
   },
   "B09SHJ69RH": {
    "price": 2706.65,
@@ -13783,6 +13783,10 @@
   "B0HMNQ22SG": {
    "price": 75999.0,
    "t": 1798375866.0857818
+  },
+  "B086KFNMG3": {
+   "price": 1534.0,
+   "t": 1798376136.7418787
   }
  },
  "fps": {
@@ -16464,7 +16468,7 @@
   "lc waikiki تيشيرت رياضي رجالي بياقه بولو|478.00": 1798137028.5933619,
   "جيبه جينز بقصه عاديه للنساء، من ال سي|349.00": 1798137350.0408418,
   "قميص عصري بتصميم رقبه نصف ايطاليه للرجال من|324.00": 1798137350.0408418,
-  "سمارت واتش infinix xwatch h4 موديل xw4l|839.00": 1798137632.078566,
+  "سمارت واتش infinix xwatch h4 موديل xw4l|839.00": 1798376129.8076386,
   "طحينه البوادي 125 جم مع عسل اسود 350|124.00": 1798137632.078566,
   "كيس قناع الشعر بالصبار من ايفا 250 مل|42.00": 1798138531.5560489,
   "اديداس احذيه ريسبونس للرجال|1801.00": 1798138832.9564488,
@@ -16819,16 +16823,11 @@
   "الوطنيه طقم اطباق فلو 26 قطعه رصاصي|896.00": 1798375227.8036344,
   "شريط مقاومه باور ريسيستانس عملي ومرن جدا للياقه|128.00": 1798375527.534959,
   "زجاجه مياه معزوله بتفريغ الهواء سعه 800 مل|199.00": 1798375841.7331262,
-  "و 90 الف|75999.00": 1798375841.7331262
+  "و 90 الف|75999.00": 1798375841.7331262,
+  "ضمان دولي خزان مياه 220 مل مع وظيفه|1534.00": 1798376129.8076386
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19654": 1798116939.9306586,
-   "Deals3alMashy/19657": 1798116939.9306586,
-   "AmazonEgyptOffers/24380": 1798116939.9306586,
-   "AmazonEgyptOffers/24381": 1798116939.9306586,
-   "AmazonEgyptOffers/24383": 1798116939.9306586,
-   "AmazonEgyptOffers/24384": 1798116939.9306586,
    "Mego_Reviews/34946": 1798117233.0372546,
    "Deals3alMashy/19658": 1798117233.0372546,
    "Mego_Reviews/34947": 1798117532.0217333,
@@ -17493,7 +17492,8 @@
    "Deals3alMashy/19893": 1798375841.7331262,
    "Deals3alMashy/19894": 1798375841.7331262,
    "EgyDiscounts/14601": 1798375841.7331262,
-   "EgyDiscounts/14603": 1798375841.7331262
+   "EgyDiscounts/14603": 1798375841.7331262,
+   "EgyDiscounts/14604": 1798376129.8076386
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19503,51 +19503,48 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 3640,
+    "lead_read.Mego_Reviews": 3660,
     "lead_new.Mego_Reviews": 20,
-    "lead_read.Deals3alMashy": 3640,
+    "lead_read.Deals3alMashy": 3660,
     "lead_new.Deals3alMashy": 28,
-    "lead_read.EgyDiscounts": 2196,
-    "lead_new.EgyDiscounts": 38,
-    "lead_read.AmazonEgyptOffers": 3640,
+    "lead_read.EgyDiscounts": 2210,
+    "lead_new.EgyDiscounts": 39,
+    "lead_read.AmazonEgyptOffers": 3660,
     "lead_new.AmazonEgyptOffers": 7,
     "direct_image_source": 40,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 47,
-    "fb_skipped_cap": 49,
-    "direct_split": 86,
+    "direct_single": 49,
+    "fb_skipped_cap": 51,
+    "direct_split": 88,
     "skip_on_channel": 30,
     "direct_skip_review": 10,
     "lead_published.Mego_Reviews": 12,
     "lead_published.Deals3alMashy": 23,
-    "direct_image_source_split": 12,
-    "lead_published.EgyDiscounts": 15,
+    "direct_image_source_split": 13,
+    "lead_published.EgyDiscounts": 17,
     "direct_deferred_run_cap": 23,
     "direct_skip_duplicate_product": 9,
     "direct_edited_reprocess": 2,
     "direct_skip_quiet": 9,
-    "direct_grouped": 5
+    "direct_grouped": 5,
+    "direct_image_ok": 1
    }
   },
   "last_run": {
-   "at": "2026-12-27T14:51:15+02:00",
+   "at": "2026-12-27T14:55:55+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 0,
+    "lead_read.EgyDiscounts": 14,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "skip_on_channel": 4,
-    "lead_read.EgyDiscounts": 14,
-    "lead_new.EgyDiscounts": 3,
-    "direct_split": 7,
-    "direct_skip_duplicate_product": 1,
-    "direct_skip_review": 1,
-    "lead_published.EgyDiscounts": 1,
-    "direct_deferred_run_cap": 1,
+    "direct_image_ok": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -26961,6 +26958,10 @@
    "EgyDiscounts/14603": {
     "h": "68286322928a55db",
     "t": 1798375841.7331262
+   },
+   "EgyDiscounts/14604": {
+    "h": "5c51fb9fe27fdc65",
+    "t": 1798376129.8076386
    }
   },
   "done": {
@@ -36664,6 +36665,19 @@
       "price": 75999.0
      }
     }
+   },
+   "EgyDiscounts/14604": {
+    "t": 1798376129.8076386,
+    "deals": {
+     "B086KFNMG3": {
+      "seg": "8bd31297f50c6a96",
+      "price": 1534.0
+     },
+     "B0FHKPPJNP": {
+      "seg": "c038fae6c9fd2fff",
+      "price": 839.0
+     }
+    }
    }
   },
   "repairs": {
@@ -36691,28 +36705,6 @@
    }
   },
   "published": {
-   "3757": {
-    "fp": "حليب رقم 3 لنمو للاطفال من عمر 12|89.00",
-    "hash": "a5738cfc83360956",
-    "t": 1798111526.749217,
-    "asin": "B08WJJH2RL",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJJH2RL?tag=offershunte0f-21",
-    "price": 89.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3758": {
-    "fp": "ببرونات مع حلمه استجابه طبيعيه من فيليبس افينت|1375.00",
-    "hash": "dae799f5452c987d",
-    "t": 1798111838.192015,
-    "asin": "B0CKRWFVP3",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CKRWFVP3?tag=offershunte0f-21",
-    "price": 1375.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3759": {
     "fp": null,
     "hash": "4be0f4e4a44e3ada",
@@ -42190,6 +42182,28 @@
     "price": 75999.0,
     "list_price": null,
     "disc": 0
+   },
+   "4257": {
+    "fp": "ضمان دولي خزان مياه 220 مل مع وظيفه|1534.00",
+    "hash": "d194a7d57b96cd0d",
+    "t": 1798376129.8076386,
+    "asin": "B086KFNMG3",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B086KFNMG3?tag=offershunte0f-21",
+    "price": 1534.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4258": {
+    "fp": "سمارت واتش infinix xwatch h4 موديل xw4l|839.00",
+    "hash": "f8ad1deb7fd2b174",
+    "t": 1798376129.8076386,
+    "asin": "B0FHKPPJNP",
+    "img": "amazon",
+    "link": "https://www.amazon.eg/dp/B0FHKPPJNP?th=1&tag=offershunte0f-21",
+    "price": 839.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -47665,7 +47679,7 @@
     "xw4l"
    ],
    "price": 839.0,
-   "t": 1798137632.078566,
+   "t": 1798376129.8076386,
    "asin": "B0FHKPPJNP"
   },
   "B0FLBDHCYG": {
@@ -53396,6 +53410,23 @@
    "price": 75999.0,
    "t": 1798375841.7331262,
    "asin": "B0HMNQ22SG"
+  },
+  "B086KFNMG3": {
+   "tokens": [
+    "ضمان",
+    "دولي",
+    "خزان",
+    "مياه",
+    "220",
+    "مل",
+    "مع",
+    "وظيفه",
+    "كالك",
+    "كلين"
+   ],
+   "price": 1534.0,
+   "t": 1798376129.8076386,
+   "asin": "B086KFNMG3"
   }
  },
  "price_history": {
