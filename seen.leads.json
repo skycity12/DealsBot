@@ -8869,8 +8869,8 @@
    "t": 1797253601.433734
   },
   "B0CGFC1JNF": {
-   "price": 1.0,
-   "t": 1797538831.6623864
+   "price": 119.0,
+   "t": 1798393232.6058738
   },
   "B0GRR2Y7CZ": {
    "price": 111.0,
@@ -16976,7 +16976,8 @@
   "بسكويت ويفر اصابع من تيفاني بالحليب والشوكولاته، وزن|238.00": 1798391428.4198093,
   "قلايه هواييه 1550 وات سعه 4 لتر من|3995.00": 1798392629.629207,
   "ترمس حراري صغير للقهوه واللبن والشاي، ترمس حراري|95.00": 1798392629.629207,
-  "طقم ادوات توزيع سيليكون بمقابض خشبيه للمطبخ من|289.00": 1798392944.3699179
+  "طقم ادوات توزيع سيليكون بمقابض خشبيه للمطبخ من|289.00": 1798392944.3699179,
+  "جل استحمام ديفا بيوتي 2 لتر|119.00": 1798393227.1420777
  },
  "leads": {
   "posts": {
@@ -17650,7 +17651,8 @@
    "Deals3alMashy/19926": 1798392629.629207,
    "Deals3alMashy/19927": 1798392629.629207,
    "Deals3alMashy/19928": 1798392944.3699179,
-   "Deals3alMashy/19929": 1798392944.3699179
+   "Deals3alMashy/19929": 1798392944.3699179,
+   "Mego_Reviews/35090": 1798393227.1420777
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19660,22 +19662,22 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 4800,
-    "lead_new.Mego_Reviews": 36,
-    "lead_read.Deals3alMashy": 4800,
+    "lead_read.Mego_Reviews": 4820,
+    "lead_new.Mego_Reviews": 37,
+    "lead_read.Deals3alMashy": 4820,
     "lead_new.Deals3alMashy": 74,
-    "lead_read.EgyDiscounts": 2949,
+    "lead_read.EgyDiscounts": 2959,
     "lead_new.EgyDiscounts": 48,
-    "lead_read.AmazonEgyptOffers": 4800,
+    "lead_read.AmazonEgyptOffers": 4820,
     "lead_new.AmazonEgyptOffers": 24,
-    "direct_image_source": 81,
+    "direct_image_source": 82,
     "lead_published.AmazonEgyptOffers": 11,
-    "direct_single": 87,
-    "fb_skipped_cap": 91,
+    "direct_single": 88,
+    "fb_skipped_cap": 92,
     "direct_split": 110,
     "skip_on_channel": 59,
     "direct_skip_review": 15,
-    "lead_published.Mego_Reviews": 19,
+    "lead_published.Mego_Reviews": 20,
     "lead_published.Deals3alMashy": 49,
     "direct_image_source_split": 18,
     "lead_published.EgyDiscounts": 18,
@@ -19690,17 +19692,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T19:36:10+02:00",
+   "at": "2026-12-27T19:40:40+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_grouped": 1,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
     "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 10,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -27388,6 +27389,10 @@
    "Deals3alMashy/19929": {
     "h": "dc6efa3190bcc364",
     "t": 1798392944.3699179
+   },
+   "Mego_Reviews/35090": {
+    "h": "b5bc1ee807f7fc5f",
+    "t": 1798393227.1420777
    }
   },
   "done": {
@@ -37747,6 +37752,15 @@
       "price": 289.0
      }
     }
+   },
+   "Mego_Reviews/35090": {
+    "t": 1798393227.1420777,
+    "deals": {
+     "B0CGFC1JNF": {
+      "seg": "256622d3c3b3bbb5",
+      "price": 119.0
+     }
+    }
    }
   },
   "repairs": {
@@ -37774,17 +37788,6 @@
    }
   },
   "published": {
-   "3802": {
-    "fp": "طقم مفكات من ايه بي تي، 37 قطعه|423.00",
-    "hash": "12347e7482d6b4f9",
-    "t": 1798125932.4114017,
-    "asin": "B0B3Y9G7CB",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0B3Y9G7CB?tag=offershunte0f-21",
-    "price": 423.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3803": {
     "fp": "مشابك كابلات ذاتيه اللصق مع لصق قوي، حامل|69.00",
     "hash": "cef245629734f3ca",
@@ -43273,6 +43276,17 @@
     "price": 289.0,
     "list_price": 620.0,
     "disc": 53
+   },
+   "4302": {
+    "fp": "جل استحمام ديفا بيوتي 2 لتر|119.00",
+    "hash": "af297260a18366cc",
+    "t": 1798393227.1420777,
+    "asin": "B0CGFC1JNF",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CGFC1JNF?tag=offershunte0f-21",
+    "price": 119.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -55171,6 +55185,18 @@
    "price": 289.0,
    "t": 1798392944.3699179,
    "asin": "B07QFY4PQ4"
+  },
+  "B0CGFC1JNF": {
+   "tokens": [
+    "جل",
+    "استحمام",
+    "ديفا",
+    "بيوتي",
+    "لتر"
+   ],
+   "price": 119.0,
+   "t": 1798393227.1420777,
+   "asin": "B0CGFC1JNF"
   }
  },
  "price_history": {
