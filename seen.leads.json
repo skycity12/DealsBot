@@ -13951,6 +13951,10 @@
   "B0FXC6K18X": {
    "price": 254.0,
    "t": 1798399858.709068
+  },
+  "B09KXYC7QV": {
+   "price": 115.0,
+   "t": 1798401039.7438061
   }
  },
  "fps": {
@@ -17041,14 +17045,12 @@
   "طقم دقايه من جونيور للاولاد|221.00": 1798399836.7030566,
   "13 14 سنه من قطونيل بناتي|254.00": 1798399836.7030566,
   "جهاز ستيم شوت من بيسيل جهاز تنظيف بالبخار|4550.00": 1798400731.976815,
-  "جل استحمام من دوش 1 لتر، ارجواني|74.00": 1798400731.976815
+  "جل استحمام من دوش 1 لتر، ارجواني|74.00": 1798400731.976815,
+  "بخاخ جسم للرجال من اكس، 150 مل، لون|115.00": 1798401032.141467
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14478": 1798141839.2331648,
    "EgyDiscounts/14479": 1798142131.5070987,
-   "EgyDiscounts/14480": 1798141839.2331648,
-   "EgyDiscounts/14481": 1798141839.2331648,
    "AmazonEgyptOffers/24424": 1798142426.9538643,
    "AmazonEgyptOffers/24425": 1798142426.9538643,
    "AmazonEgyptOffers/24426": 1798142426.9538643,
@@ -17702,7 +17704,10 @@
    "AmazonEgyptOffers/24606": 1798399534.2324812,
    "Mego_Reviews/35100": 1798399836.7030566,
    "Deals3alMashy/19938": 1798400731.976815,
-   "Deals3alMashy/19939": 1798400731.976815
+   "Deals3alMashy/19939": 1798400731.976815,
+   "Deals3alMashy/19940": 1798401032.141467,
+   "Deals3alMashy/19941": 1798401032.141467,
+   "AmazonEgyptOffers/24607": 1798401032.141467
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19712,23 +19717,23 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 5340,
+    "lead_read.Mego_Reviews": 5360,
     "lead_new.Mego_Reviews": 47,
-    "lead_read.Deals3alMashy": 5340,
-    "lead_new.Deals3alMashy": 85,
-    "lead_read.EgyDiscounts": 3219,
+    "lead_read.Deals3alMashy": 5360,
+    "lead_new.Deals3alMashy": 87,
+    "lead_read.EgyDiscounts": 3229,
     "lead_new.EgyDiscounts": 51,
-    "lead_read.AmazonEgyptOffers": 5340,
-    "lead_new.AmazonEgyptOffers": 31,
-    "direct_image_source": 96,
+    "lead_read.AmazonEgyptOffers": 5360,
+    "lead_new.AmazonEgyptOffers": 32,
+    "direct_image_source": 97,
     "lead_published.AmazonEgyptOffers": 14,
-    "direct_single": 108,
-    "fb_skipped_cap": 112,
-    "direct_split": 130,
-    "skip_on_channel": 68,
+    "direct_single": 109,
+    "fb_skipped_cap": 113,
+    "direct_split": 133,
+    "skip_on_channel": 71,
     "direct_skip_review": 18,
     "lead_published.Mego_Reviews": 27,
-    "lead_published.Deals3alMashy": 56,
+    "lead_published.Deals3alMashy": 57,
     "direct_image_source_split": 24,
     "lead_published.EgyDiscounts": 22,
     "direct_deferred_run_cap": 40,
@@ -19737,27 +19742,28 @@
     "direct_skip_quiet": 9,
     "direct_grouped": 11,
     "direct_image_ok": 3,
-    "direct_skip_duplicate_caption": 5,
+    "direct_skip_duplicate_caption": 6,
     "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2026-12-27T21:46:01+02:00",
+   "at": "2026-12-27T21:50:50+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 2,
     "direct_split": 3,
-    "direct_deferred_run_cap": 1,
+    "skip_on_channel": 3,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 10,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_skip_duplicate_caption": 1
    }
   },
   "block_log": [
@@ -27557,6 +27563,18 @@
    "Deals3alMashy/19939": {
     "h": "705c84a79e47d11d",
     "t": 1798400731.976815
+   },
+   "Deals3alMashy/19940": {
+    "h": "27615b51e33ac5bf",
+    "t": 1798401032.141467
+   },
+   "Deals3alMashy/19941": {
+    "h": "47f876eca58915ed",
+    "t": 1798401032.141467
+   },
+   "AmazonEgyptOffers/24607": {
+    "h": "c76e4fa0b418e2ad",
+    "t": 1798401032.141467
    }
   },
   "done": {
@@ -38213,6 +38231,41 @@
       "price": 74.0
      }
     }
+   },
+   "Deals3alMashy/19940": {
+    "t": 1798401032.141467,
+    "deals": {
+     "B0CP7NV936": {
+      "seg": "9d7c20c02d04ab84",
+      "price": 405.0
+     },
+     "B0G53L24DF": {
+      "seg": "7813259d958579a6",
+      "price": 249.0
+     },
+     "B0CYY61S2V": {
+      "seg": "6d84cbc66cab7448",
+      "price": 1799.0
+     }
+    }
+   },
+   "Deals3alMashy/19941": {
+    "t": 1798401032.141467,
+    "deals": {
+     "B09KXYC7QV": {
+      "seg": "c51cddf3bfeaf66b",
+      "price": 115.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24607": {
+    "t": 1798401032.141467,
+    "deals": {
+     "B09KXYC7QV": {
+      "seg": "2e5db7a282c84519",
+      "price": 115.0
+     }
+    }
    }
   },
   "repairs": {
@@ -38240,17 +38293,6 @@
    }
   },
   "published": {
-   "3824": {
-    "fp": "مساحه ارضيات فاخره للباركيه والسيراميك من next store|219.00",
-    "hash": "4b285f8f3179487c",
-    "t": 1798132833.6020136,
-    "asin": "B0FW4TLB23",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0FW4TLB23?th=1&tag=offershunte0f-21",
-    "price": 219.0,
-    "list_price": 300.0,
-    "disc": 27
-   },
    "3825": {
     "fp": "مكواه بخار للملابس من سوناي، 300 مل، اسود،|1825.00",
     "hash": "5f41a57a55a5908c",
@@ -43739,6 +43781,17 @@
     "price": 74.0,
     "list_price": 94.0,
     "disc": 21
+   },
+   "4324": {
+    "fp": "بخاخ جسم للرجال من اكس، 150 مل، لون|115.00",
+    "hash": "f2c42ee7cf1e4590",
+    "t": 1798401032.141467,
+    "asin": "B09KXYC7QV",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09KXYC7QV?th=1&tag=offershunte0f-21",
+    "price": 115.0,
+    "list_price": 215.0,
+    "disc": 46
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -55898,6 +55951,26 @@
    "price": 74.0,
    "t": 1798400731.976815,
    "asin": "B0CGPXMLKX"
+  },
+  "B09KXYC7QV": {
+   "tokens": [
+    "بخاخ",
+    "جسم",
+    "للرجال",
+    "من",
+    "اكس",
+    "150",
+    "مل",
+    "لون",
+    "اسود",
+    "الكمثري",
+    "وخشب",
+    "الارز",
+    "المجمد"
+   ],
+   "price": 115.0,
+   "t": 1798401032.141467,
+   "asin": "B09KXYC7QV"
   }
  },
  "price_history": {
