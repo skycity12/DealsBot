@@ -13995,6 +13995,10 @@
   "B0D6RY1XGN": {
    "price": 16222.0,
    "t": 1798407931.2047937
+  },
+  "B0B6WHDS7S": {
+   "price": 182.4,
+   "t": 1798408238.1927967
   }
  },
  "fps": {
@@ -17098,11 +17102,11 @@
   "حبوب الفطار بالشوفان من لينو، 500 جرام|69.85": 1798407630.7717369,
   "زجاجه مياه بلاستيك تريتان bpa free سعه 800|129.00": 1798407630.7717369,
   "غساله صحون ديجيتال من اوشن، 13 اعداد، 8|16222.00": 1798407925.792628,
-  "مكنسه كهرباييه بحاويه من بلاك اند ديكر 1600|3937.72": 1798407925.792628
+  "مكنسه كهرباييه بحاويه من بلاك اند ديكر 1600|3937.72": 1798407925.792628,
+  "صابون سايل عالي الجوده ومتعدد الاغراض استيكه 8|182.40": 1798408228.1004877
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34978": 1798149044.967897,
    "Mego_Reviews/34979": 1798149958.7506092,
    "AmazonEgyptOffers/24434": 1798150830.3866682,
    "Mego_Reviews/34980": 1798151427.4538076,
@@ -17739,7 +17743,8 @@
    "AmazonEgyptOffers/24614": 1798407630.7717369,
    "AmazonEgyptOffers/24615": 1798407630.7717369,
    "Deals3alMashy/19945": 1798407925.792628,
-   "AmazonEgyptOffers/24616": 1798407925.792628
+   "AmazonEgyptOffers/24616": 1798407925.792628,
+   "AmazonEgyptOffers/24617": 1798408228.1004877
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19749,18 +19754,18 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 5820,
+    "lead_read.Mego_Reviews": 5840,
     "lead_new.Mego_Reviews": 50,
-    "lead_read.Deals3alMashy": 5820,
+    "lead_read.Deals3alMashy": 5840,
     "lead_new.Deals3alMashy": 91,
-    "lead_read.EgyDiscounts": 3431,
+    "lead_read.EgyDiscounts": 3439,
     "lead_new.EgyDiscounts": 51,
-    "lead_read.AmazonEgyptOffers": 5820,
-    "lead_new.AmazonEgyptOffers": 49,
-    "direct_image_source": 110,
-    "lead_published.AmazonEgyptOffers": 20,
-    "direct_single": 121,
-    "fb_skipped_cap": 126,
+    "lead_read.AmazonEgyptOffers": 5840,
+    "lead_new.AmazonEgyptOffers": 50,
+    "direct_image_source": 111,
+    "lead_published.AmazonEgyptOffers": 21,
+    "direct_single": 122,
+    "fb_skipped_cap": 127,
     "direct_split": 133,
     "skip_on_channel": 72,
     "direct_skip_review": 19,
@@ -19779,22 +19784,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T23:45:53+02:00",
+   "at": "2026-12-27T23:50:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 8,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
     "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 1
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -27670,6 +27673,10 @@
    "AmazonEgyptOffers/24616": {
     "h": "b1e098091c8ea590",
     "t": 1798407925.792628
+   },
+   "AmazonEgyptOffers/24617": {
+    "h": "74d45713608c8f73",
+    "t": 1798408228.1004877
    }
   },
   "done": {
@@ -38505,6 +38512,15 @@
       "price": 3937.72
      }
     }
+   },
+   "AmazonEgyptOffers/24617": {
+    "t": 1798408228.1004877,
+    "deals": {
+     "B0B6WHDS7S": {
+      "seg": "8fc31c2cfed8bed9",
+      "price": 182.4
+     }
+    }
    }
   },
   "repairs": {
@@ -38532,17 +38548,6 @@
    }
   },
   "published": {
-   "3838": {
-    "fp": "كتاب تلوين مايي مع قلم سحري من بيونتي|24.00",
-    "hash": "c57fa46ce0490627",
-    "t": 1798134928.0541193,
-    "asin": "B09CPV16J5",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09CPV16J5?tag=offershunte0f-21",
-    "price": 24.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3839": {
     "fp": "مزيل وبر كهربايي من الملابس من سوكاني sk|255.00",
     "hash": "3a9777e5265eeb4f",
@@ -44029,6 +44034,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B07PVK6KF2?tag=offershunte0f-21",
     "price": 3937.72,
+    "list_price": null,
+    "disc": 0
+   },
+   "4338": {
+    "fp": "صابون سايل عالي الجوده ومتعدد الاغراض استيكه 8|182.40",
+    "hash": "2fb2e861e8c3fbbb",
+    "t": 1798408228.1004877,
+    "asin": "B0B6WHDS7S",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0B6WHDS7S?tag=offershunte0f-21",
+    "price": 182.4,
     "list_price": null,
     "disc": 0
    }
@@ -56397,6 +56413,23 @@
    "price": 16222.0,
    "t": 1798407925.792628,
    "asin": "B0D6RY1XGN"
+  },
+  "B0B6WHDS7S": {
+   "tokens": [
+    "صابون",
+    "سايل",
+    "عالي",
+    "الجوده",
+    "ومتعدد",
+    "الاغراض",
+    "استيكه",
+    "كجم",
+    "برايحه",
+    "الليمون"
+   ],
+   "price": 182.4,
+   "t": 1798408228.1004877,
+   "asin": "B0B6WHDS7S"
   }
  },
  "price_history": {
