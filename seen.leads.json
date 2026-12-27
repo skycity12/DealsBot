@@ -13787,6 +13787,14 @@
   "B086KFNMG3": {
    "price": 1534.0,
    "t": 1798376136.7418787
+  },
+  "B0DTKNCVY8": {
+   "price": 12.0,
+   "t": 1798377636.3074896
+  },
+  "B0FLDVBQFD": {
+   "price": 60.0,
+   "t": 1798377676.45804
   }
  },
  "fps": {
@@ -16825,12 +16833,13 @@
   "زجاجه مياه معزوله بتفريغ الهواء سعه 800 مل|199.00": 1798375841.7331262,
   "و 90 الف|75999.00": 1798375841.7331262,
   "ضمان دولي خزان مياه 220 مل مع وظيفه|1534.00": 1798376129.8076386,
-  "غراء خشب ممتاز بولبوند من فيفيكول 900 جم|68.00": 1798376431.6567488
+  "غراء خشب ممتاز بولبوند من فيفيكول 900 جم|68.00": 1798376431.6567488,
+  "سناكس بروتين من بالانس 70جم|12.00": 1798377629.7175639,
+  "قطعتين مشروب من مونستر|60.00": 1798377629.7175639
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14464": 1798121461.236518,
-   "AmazonEgyptOffers/24388": 1798118429.2628174,
    "AmazonEgyptOffers/24389": 1798119629.3579261,
    "Deals3alMashy/19659": 1798120223.969978,
    "EgyDiscounts/14465": 1798120831.2366903,
@@ -17490,7 +17499,10 @@
    "EgyDiscounts/14604": 1798376129.8076386,
    "Mego_Reviews/35077": 1798376431.6567488,
    "EgyDiscounts/14605": 1798376431.6567488,
-   "Deals3alMashy/19895": 1798377043.2246866
+   "Deals3alMashy/19895": 1798377043.2246866,
+   "Mego_Reviews/35078": 1798377629.7175639,
+   "Mego_Reviews/35079": 1798377629.7175639,
+   "Mego_Reviews/35080": 1798377629.7175639
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19500,26 +19512,26 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 3740,
-    "lead_new.Mego_Reviews": 21,
-    "lead_read.Deals3alMashy": 3740,
-    "lead_new.Deals3alMashy": 29,
-    "lead_read.EgyDiscounts": 2266,
-    "lead_new.EgyDiscounts": 40,
-    "lead_read.AmazonEgyptOffers": 3740,
+    "lead_read.Mego_Reviews": 3760,
+    "lead_new.Mego_Reviews": 24,
+    "lead_read.Deals3alMashy": 3760,
+    "lead_new.Deals3alMashy": 30,
+    "lead_read.EgyDiscounts": 2280,
+    "lead_new.EgyDiscounts": 41,
+    "lead_read.AmazonEgyptOffers": 3760,
     "lead_new.AmazonEgyptOffers": 7,
-    "direct_image_source": 40,
+    "direct_image_source": 42,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 50,
-    "fb_skipped_cap": 52,
-    "direct_split": 91,
-    "skip_on_channel": 32,
+    "direct_single": 52,
+    "fb_skipped_cap": 53,
+    "direct_split": 93,
+    "skip_on_channel": 34,
     "direct_skip_review": 10,
-    "lead_published.Mego_Reviews": 13,
+    "lead_published.Mego_Reviews": 15,
     "lead_published.Deals3alMashy": 23,
     "direct_image_source_split": 13,
     "lead_published.EgyDiscounts": 17,
-    "direct_deferred_run_cap": 23,
+    "direct_deferred_run_cap": 25,
     "direct_skip_duplicate_product": 9,
     "direct_edited_reprocess": 2,
     "direct_skip_quiet": 9,
@@ -19529,14 +19541,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T15:15:34+02:00",
+   "at": "2026-12-27T15:21:28+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 3,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "direct_split": 2,
+    "skip_on_channel": 2,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_deferred_run_cap": 2,
     "lead_read.EgyDiscounts": 14,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -26966,6 +26985,18 @@
    "Deals3alMashy/19895": {
     "h": "691c73af1d7974d1",
     "t": 1798377043.2246866
+   },
+   "Mego_Reviews/35078": {
+    "h": "13c7b043630f0071",
+    "t": 1798377629.7175639
+   },
+   "Mego_Reviews/35079": {
+    "h": "f7019bff3c5a7f8f",
+    "t": 1798377629.7175639
+   },
+   "Mego_Reviews/35080": {
+    "h": "cf1cee337f1f71c1",
+    "t": 1798377629.7175639
    }
   },
   "done": {
@@ -36717,6 +36748,37 @@
       "price": 60.0
      }
     }
+   },
+   "Mego_Reviews/35078": {
+    "t": 1798377629.7175639,
+    "deals": {
+     "B0DTKNCVY8": {
+      "seg": "4fcddd8a41b25f24",
+      "price": 12.0
+     }
+    }
+   },
+   "Mego_Reviews/35079": {
+    "t": 1798377629.7175639,
+    "deals": {
+     "B08WJSC7BB": {
+      "seg": "5bd234c0cb68bbce",
+      "price": 65.0
+     },
+     "B08WJS8BD1": {
+      "seg": "c028fdcfd0ae2883",
+      "price": 64.0
+     }
+    }
+   },
+   "Mego_Reviews/35080": {
+    "t": 1798377629.7175639,
+    "deals": {
+     "B0FLDVBQFD": {
+      "seg": "92a75fe834dc3787",
+      "price": 60.0
+     }
+    }
    }
   },
   "repairs": {
@@ -36744,28 +36806,6 @@
    }
   },
   "published": {
-   "3760": {
-    "fp": "شوايه جرانيت 28 سم من كوكين عبود رمادي|859.00",
-    "hash": "1e444a2507ffe949",
-    "t": 1798112428.5974288,
-    "asin": "B0DRSM8Q7J",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DRSM8Q7J?tag=offershunte0f-21",
-    "price": 859.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3761": {
-    "fp": "2 هيرو بيبي نيوتراسينس 2 حجم 400 جرام|329.00",
-    "hash": "20ee1d37f77db3e3",
-    "t": 1798112725.9022377,
-    "asin": "B09MKDQKCN",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B09MKDQKCN?th=1&tag=offershunte0f-21",
-    "price": 329.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3762": {
     "fp": "ساعه كيو اند vs44j003y بسوار راتنج للرجال انالوج|973.00",
     "hash": "21d12394c7482131",
@@ -42241,6 +42281,28 @@
     "img": "amazon",
     "link": "https://www.amazon.eg/dp/B0BVMX2YP5?tag=offershunte0f-21",
     "price": 68.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4260": {
+    "fp": "سناكس بروتين من بالانس 70جم|12.00",
+    "hash": "9483cbd7e59ae4d6",
+    "t": 1798377629.7175639,
+    "asin": "B0DTKNCVY8",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DTKNCVY8?th=1&tag=offershunte0f-21",
+    "price": 12.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4261": {
+    "fp": "قطعتين مشروب من مونستر|60.00",
+    "hash": "710a6d34a54916fd",
+    "t": 1798377629.7175639,
+    "asin": "B0FLDVBQFD",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FLDVBQFD?th=1&tag=offershunte0f-21",
+    "price": 60.0,
     "list_price": null,
     "disc": 0
    }
@@ -53481,6 +53543,29 @@
    "price": 68.0,
    "t": 1798376431.6567488,
    "asin": "B0BVMX2YP5"
+  },
+  "B0DTKNCVY8": {
+   "tokens": [
+    "سناكس",
+    "بروتين",
+    "من",
+    "بالانس",
+    "70جم"
+   ],
+   "price": 12.0,
+   "t": 1798377629.7175639,
+   "asin": "B0DTKNCVY8"
+  },
+  "B0FLDVBQFD": {
+   "tokens": [
+    "قطعتين",
+    "مشروب",
+    "من",
+    "مونستر"
+   ],
+   "price": 60.0,
+   "t": 1798377629.7175639,
+   "asin": "B0FLDVBQFD"
   }
  },
  "price_history": {
