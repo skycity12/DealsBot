@@ -13927,6 +13927,14 @@
   "B07W5G1Z4K": {
    "price": 31.0,
    "t": 1798396235.1881618
+  },
+  "B0GVTH4693": {
+   "price": 2163.0,
+   "t": 1798396546.3352022
+  },
+  "B08WJMNDB6": {
+   "price": 74.0,
+   "t": 1798396556.7411838
   }
  },
  "fps": {
@@ -17008,13 +17016,12 @@
   "معجون فلفل احمر من جوشوجانج، 1 كجم|450.00": 1798395643.6091902,
   "توابل بطاطس من كنور، عبوه من 10 قطع|40.00": 1798395643.6091902,
   "كابل usb من يوجرين بطول 1 متر متوافق|169.00": 1798395932.8758888,
-  "جل حلاقه فوم بالنعناع للبشره العاديه ايس كول|31.00": 1798396228.5877128
+  "جل حلاقه فوم بالنعناع للبشره العاديه ايس كول|31.00": 1798396228.5877128,
+  "تابو كاميرا مراقبه c245d بعدسه مزدوجه قابله للدوران|2163.00": 1798396540.898501,
+  "حلاوه طحينيه بالبندق من حلواني 275 جرام|74.00": 1798396540.898501
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19684": 1798137350.0408418,
-   "Deals3alMashy/19685": 1798137350.0408418,
-   "AmazonEgyptOffers/24420": 1798137350.0408418,
    "EgyDiscounts/14477": 1798137632.078566,
    "AmazonEgyptOffers/24421": 1798137632.078566,
    "Mego_Reviews/34961": 1798137943.6931334,
@@ -17673,7 +17680,10 @@
    "Mego_Reviews/35094": 1798395932.8758888,
    "Deals3alMashy/19931": 1798395932.8758888,
    "Deals3alMashy/19932": 1798396228.5877128,
-   "EgyDiscounts/14622": 1798396228.5877128
+   "EgyDiscounts/14622": 1798396228.5877128,
+   "Deals3alMashy/19933": 1798396540.898501,
+   "Deals3alMashy/19934": 1798396540.898501,
+   "Deals3alMashy/19935": 1798396540.898501
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19683,23 +19693,23 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 5020,
+    "lead_read.Mego_Reviews": 5040,
     "lead_new.Mego_Reviews": 41,
-    "lead_read.Deals3alMashy": 5020,
-    "lead_new.Deals3alMashy": 77,
-    "lead_read.EgyDiscounts": 3059,
+    "lead_read.Deals3alMashy": 5040,
+    "lead_new.Deals3alMashy": 80,
+    "lead_read.EgyDiscounts": 3069,
     "lead_new.EgyDiscounts": 50,
-    "lead_read.AmazonEgyptOffers": 5020,
+    "lead_read.AmazonEgyptOffers": 5040,
     "lead_new.AmazonEgyptOffers": 30,
-    "direct_image_source": 88,
+    "direct_image_source": 90,
     "lead_published.AmazonEgyptOffers": 14,
-    "direct_single": 97,
-    "fb_skipped_cap": 100,
+    "direct_single": 99,
+    "fb_skipped_cap": 102,
     "direct_split": 119,
-    "skip_on_channel": 62,
+    "skip_on_channel": 63,
     "direct_skip_review": 17,
     "lead_published.Mego_Reviews": 21,
-    "lead_published.Deals3alMashy": 52,
+    "lead_published.Deals3alMashy": 54,
     "direct_image_source_split": 20,
     "lead_published.EgyDiscounts": 20,
     "direct_deferred_run_cap": 39,
@@ -19713,20 +19723,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T20:31:19+02:00",
+   "at": "2026-12-27T20:36:07+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "lead_read.EgyDiscounts": 10,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 3,
-    "direct_skip_review": 2,
+    "lead_new.Deals3alMashy": 3,
     "skip_on_channel": 1,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "lead_read.EgyDiscounts": 10,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -27472,6 +27481,18 @@
    "EgyDiscounts/14622": {
     "h": "012b1d6a747f6bd6",
     "t": 1798396228.5877128
+   },
+   "Deals3alMashy/19933": {
+    "h": "93976de9648a38be",
+    "t": 1798396540.898501
+   },
+   "Deals3alMashy/19934": {
+    "h": "f92f0cd7e1747d0f",
+    "t": 1798396540.898501
+   },
+   "Deals3alMashy/19935": {
+    "h": "1cd8d51613e6f1d9",
+    "t": 1798396540.898501
    }
   },
   "done": {
@@ -37990,6 +38011,33 @@
       "price": 325.0
      }
     }
+   },
+   "Deals3alMashy/19933": {
+    "t": 1798396540.898501,
+    "deals": {
+     "B0C5MV7JG6": {
+      "seg": "15d04184e21664b1",
+      "price": 151.0
+     }
+    }
+   },
+   "Deals3alMashy/19934": {
+    "t": 1798396540.898501,
+    "deals": {
+     "B0GVTH4693": {
+      "seg": "00ae6d553d5cb9d8",
+      "price": 2163.0
+     }
+    }
+   },
+   "Deals3alMashy/19935": {
+    "t": 1798396540.898501,
+    "deals": {
+     "B08WJMNDB6": {
+      "seg": "b1f37333ecbfaed2",
+      "price": 74.0
+     }
+    }
    }
   },
   "repairs": {
@@ -38017,28 +38065,6 @@
    }
   },
   "published": {
-   "3812": {
-    "fp": "شامبو وبلسم من ناتافيس مضاد للتجعد 300 مليلتر|197.00",
-    "hash": "63e6b5f577294e5b",
-    "t": 1798130731.6166747,
-    "asin": "B0F4R77NDJ",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0F4R77NDJ?tag=offershunte0f-21",
-    "price": 197.0,
-    "list_price": 395.0,
-    "disc": 50
-   },
-   "3813": {
-    "fp": "مجموعه من واقيات من الشمس بتركيبه جل خفيفه|262.00",
-    "hash": "e25a2299cdfecd2f",
-    "t": 1798130731.6166747,
-    "asin": "B0GWXJD44S",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0GWXJD44S?tag=offershunte0f-21",
-    "price": 262.0,
-    "list_price": 350.0,
-    "disc": 25
-   },
    "3814": {
     "fp": "لوشن مزيج مهدي للبشره الحساسه من ايفا كزوميتيكس|119.00",
     "hash": "2d0a1c1445d336a6",
@@ -43516,6 +43542,28 @@
     "price": 31.0,
     "list_price": 68.0,
     "disc": 54
+   },
+   "4312": {
+    "fp": "تابو كاميرا مراقبه c245d بعدسه مزدوجه قابله للدوران|2163.00",
+    "hash": "0b97a295724e1349",
+    "t": 1798396540.898501,
+    "asin": "B0GVTH4693",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GVTH4693?tag=offershunte0f-21",
+    "price": 2163.0,
+    "list_price": 2888.0,
+    "disc": 25
+   },
+   "4313": {
+    "fp": "حلاوه طحينيه بالبندق من حلواني 275 جرام|74.00",
+    "hash": "cdff06550bf50ee7",
+    "t": 1798396540.898501,
+    "asin": "B08WJMNDB6",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJMNDB6?tag=offershunte0f-21",
+    "price": 74.0,
+    "list_price": 87.0,
+    "disc": 14
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -55544,6 +55592,36 @@
    "price": 31.0,
    "t": 1798396228.5877128,
    "asin": "B07W5G1Z4K"
+  },
+  "B0GVTH4693": {
+   "tokens": [
+    "تابو",
+    "كاميرا",
+    "مراقبه",
+    "c245d",
+    "بعدسه",
+    "مزدوجه",
+    "قابله",
+    "للدوران",
+    "والاماله"
+   ],
+   "price": 2163.0,
+   "t": 1798396540.898501,
+   "asin": "B0GVTH4693"
+  },
+  "B08WJMNDB6": {
+   "tokens": [
+    "حلاوه",
+    "طحينيه",
+    "بالبندق",
+    "من",
+    "حلواني",
+    "275",
+    "جرام"
+   ],
+   "price": 74.0,
+   "t": 1798396540.898501,
+   "asin": "B08WJMNDB6"
   }
  },
  "price_history": {
