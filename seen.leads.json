@@ -13835,6 +13835,10 @@
   "B09KLWPW9F": {
    "price": 102.0,
    "t": 1798383354.0969794
+  },
+  "B0FX2QZHNH": {
+   "price": 277.95,
+   "t": 1798383646.162553
   }
  },
  "fps": {
@@ -16889,11 +16893,11 @@
   "مزيج بن مطحون من لافازا تحميص متوسط ارابيكا|349.00": 1798382129.1337504,
   "شاحن حايط usb نوع سي بقدره 20 وات|249.00": 1798382729.8076043,
   "كورونا شوك 27 جرام لايت|29.00": 1798383331.5045629,
-  "زيت للجسم كامل من رو افريكان مغذي، مناسب|102.00": 1798383331.5045629
+  "زيت للجسم كامل من رو افريكان مغذي، مناسب|102.00": 1798383331.5045629,
+  "شرايح الدجاج الحاره المجمده من تيمري، 1 كجم،|277.95": 1798383640.1876469
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14469": 1798124435.215701,
    "Deals3alMashy/19661": 1798124739.4584265,
    "Deals3alMashy/19662": 1798125032.0632477,
    "Mego_Reviews/34953": 1798125341.182557,
@@ -17560,7 +17564,8 @@
    "Deals3alMashy/19906": 1798383043.6435342,
    "AmazonEgyptOffers/24590": 1798383098.5594127,
    "AmazonEgyptOffers/24591": 1798383331.5045629,
-   "AmazonEgyptOffers/24592": 1798383331.5045629
+   "AmazonEgyptOffers/24592": 1798383331.5045629,
+   "AmazonEgyptOffers/24593": 1798383640.1876469
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19570,18 +19575,18 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 4160,
+    "lead_read.Mego_Reviews": 4180,
     "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 4160,
+    "lead_read.Deals3alMashy": 4180,
     "lead_new.Deals3alMashy": 45,
-    "lead_read.EgyDiscounts": 2555,
+    "lead_read.EgyDiscounts": 2569,
     "lead_new.EgyDiscounts": 43,
-    "lead_read.AmazonEgyptOffers": 4160,
-    "lead_new.AmazonEgyptOffers": 13,
-    "direct_image_source": 53,
-    "lead_published.AmazonEgyptOffers": 6,
-    "direct_single": 67,
-    "fb_skipped_cap": 68,
+    "lead_read.AmazonEgyptOffers": 4180,
+    "lead_new.AmazonEgyptOffers": 14,
+    "direct_image_source": 54,
+    "lead_published.AmazonEgyptOffers": 7,
+    "direct_single": 68,
+    "fb_skipped_cap": 69,
     "direct_split": 106,
     "skip_on_channel": 49,
     "direct_skip_review": 11,
@@ -19599,7 +19604,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T16:56:02+02:00",
+   "at": "2026-12-27T17:00:54+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19608,11 +19613,11 @@
     "lead_read.EgyDiscounts": 14,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -27140,6 +27145,10 @@
    "AmazonEgyptOffers/24592": {
     "h": "534d8e82b7fe9bc9",
     "t": 1798383331.5045629
+   },
+   "AmazonEgyptOffers/24593": {
+    "h": "495efcf53b164749",
+    "t": 1798383640.1876469
    }
   },
   "done": {
@@ -37140,6 +37149,15 @@
       "price": 102.0
      }
     }
+   },
+   "AmazonEgyptOffers/24593": {
+    "t": 1798383640.1876469,
+    "deals": {
+     "B0FX2QZHNH": {
+      "seg": "85c6634888f6078c",
+      "price": 277.95
+     }
+    }
    }
   },
   "repairs": {
@@ -37167,17 +37185,6 @@
    }
   },
   "published": {
-   "3777": {
-    "fp": "سيروم فيتامين سي من ناتافيس 30 مل بحمض|309.00",
-    "hash": "ecb83027ce9a3480",
-    "t": 1798116329.334773,
-    "asin": "B0DTQ85XDK",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DTQ85XDK?tag=offershunte0f-21",
-    "price": 309.0,
-    "list_price": 619.0,
-    "disc": 50
-   },
    "3778": {
     "fp": "بعد تطبيق الكوبون اسفل المنتج|100.00",
     "hash": "cf9cd357c2e327a6",
@@ -42664,6 +42671,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B09KLWPW9F?tag=offershunte0f-21",
     "price": 102.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4277": {
+    "fp": "شرايح الدجاج الحاره المجمده من تيمري، 1 كجم،|277.95",
+    "hash": "2535032975188f80",
+    "t": 1798383640.1876469,
+    "asin": "B0FX2QZHNH",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FX2QZHNH?tag=offershunte0f-21",
+    "price": 277.95,
     "list_price": null,
     "disc": 0
    }
@@ -54182,6 +54200,21 @@
    "price": 102.0,
    "t": 1798383331.5045629,
    "asin": "B09KLWPW9F"
+  },
+  "B0FX2QZHNH": {
+   "tokens": [
+    "شرايح",
+    "الدجاج",
+    "الحاره",
+    "المجمده",
+    "من",
+    "تيمري",
+    "كجم",
+    "مصر"
+   ],
+   "price": 277.95,
+   "t": 1798383640.1876469,
+   "asin": "B0FX2QZHNH"
   }
  },
  "price_history": {
