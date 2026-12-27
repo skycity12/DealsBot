@@ -13775,6 +13775,14 @@
   "B08H4YYWCL": {
    "price": 128.0,
    "t": 1798375544.0563674
+  },
+  "B0HNT2V547": {
+   "price": 199.0,
+   "t": 1798375851.1068041
+  },
+  "B0HMNQ22SG": {
+   "price": 75999.0,
+   "t": 1798375866.0857818
   }
  },
  "fps": {
@@ -16809,16 +16817,13 @@
   "عدد 12 كيس شيبسي نايس فلفل حلو|129.00": 1798374929.6315742,
   "جراب كمبيوتر محمول من الجلد بلون برتقالي داكن|112.00": 1798375227.8036344,
   "الوطنيه طقم اطباق فلو 26 قطعه رصاصي|896.00": 1798375227.8036344,
-  "شريط مقاومه باور ريسيستانس عملي ومرن جدا للياقه|128.00": 1798375527.534959
+  "شريط مقاومه باور ريسيستانس عملي ومرن جدا للياقه|128.00": 1798375527.534959,
+  "زجاجه مياه معزوله بتفريغ الهواء سعه 800 مل|199.00": 1798375841.7331262,
+  "و 90 الف|75999.00": 1798375841.7331262
  },
  "leads": {
   "posts": {
    "Deals3alMashy/19654": 1798116939.9306586,
-   "Deals3alMashy/19655": 1798116632.4384592,
-   "Deals3alMashy/19656": 1798116632.4384592,
-   "EgyDiscounts/14462": 1798116632.4384592,
-   "AmazonEgyptOffers/24378": 1798116632.4384592,
-   "AmazonEgyptOffers/24379": 1798116632.4384592,
    "Deals3alMashy/19657": 1798116939.9306586,
    "AmazonEgyptOffers/24380": 1798116939.9306586,
    "AmazonEgyptOffers/24381": 1798116939.9306586,
@@ -17484,7 +17489,11 @@
    "Deals3alMashy/19889": 1798375227.8036344,
    "Deals3alMashy/19890": 1798375227.8036344,
    "Deals3alMashy/19891": 1798375527.534959,
-   "Deals3alMashy/19892": 1798375527.534959
+   "Deals3alMashy/19892": 1798375527.534959,
+   "Deals3alMashy/19893": 1798375841.7331262,
+   "Deals3alMashy/19894": 1798375841.7331262,
+   "EgyDiscounts/14601": 1798375841.7331262,
+   "EgyDiscounts/14603": 1798375841.7331262
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19494,48 +19503,51 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 3620,
+    "lead_read.Mego_Reviews": 3640,
     "lead_new.Mego_Reviews": 20,
-    "lead_read.Deals3alMashy": 3620,
-    "lead_new.Deals3alMashy": 26,
-    "lead_read.EgyDiscounts": 2182,
-    "lead_new.EgyDiscounts": 35,
-    "lead_read.AmazonEgyptOffers": 3620,
+    "lead_read.Deals3alMashy": 3640,
+    "lead_new.Deals3alMashy": 28,
+    "lead_read.EgyDiscounts": 2196,
+    "lead_new.EgyDiscounts": 38,
+    "lead_read.AmazonEgyptOffers": 3640,
     "lead_new.AmazonEgyptOffers": 7,
-    "direct_image_source": 38,
+    "direct_image_source": 40,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 45,
-    "fb_skipped_cap": 47,
-    "direct_split": 79,
-    "skip_on_channel": 26,
-    "direct_skip_review": 9,
+    "direct_single": 47,
+    "fb_skipped_cap": 49,
+    "direct_split": 86,
+    "skip_on_channel": 30,
+    "direct_skip_review": 10,
     "lead_published.Mego_Reviews": 12,
-    "lead_published.Deals3alMashy": 22,
+    "lead_published.Deals3alMashy": 23,
     "direct_image_source_split": 12,
-    "lead_published.EgyDiscounts": 14,
-    "direct_deferred_run_cap": 22,
-    "direct_skip_duplicate_product": 8,
+    "lead_published.EgyDiscounts": 15,
+    "direct_deferred_run_cap": 23,
+    "direct_skip_duplicate_product": 9,
     "direct_edited_reprocess": 2,
     "direct_skip_quiet": 9,
     "direct_grouped": 5
    }
   },
   "last_run": {
-   "at": "2026-12-27T14:45:54+02:00",
+   "at": "2026-12-27T14:51:15+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 2,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_grouped": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_single": 1,
+    "skip_on_channel": 4,
     "lead_read.EgyDiscounts": 14,
-    "lead_new.EgyDiscounts": 2,
-    "direct_split": 5,
-    "direct_deferred_run_cap": 2,
+    "lead_new.EgyDiscounts": 3,
+    "direct_split": 7,
+    "direct_skip_duplicate_product": 1,
+    "direct_skip_review": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -26933,6 +26945,22 @@
    "Deals3alMashy/19892": {
     "h": "8aacb6b3dbb93372",
     "t": 1798375527.534959
+   },
+   "Deals3alMashy/19893": {
+    "h": "63fb8260229837be",
+    "t": 1798375841.7331262
+   },
+   "Deals3alMashy/19894": {
+    "h": "599b2620d1b3df63",
+    "t": 1798375841.7331262
+   },
+   "EgyDiscounts/14601": {
+    "h": "0ab58f699cc3eb6c",
+    "t": 1798375841.7331262
+   },
+   "EgyDiscounts/14603": {
+    "h": "68286322928a55db",
+    "t": 1798375841.7331262
    }
   },
   "done": {
@@ -36541,23 +36569,27 @@
     }
    },
    "EgyDiscounts/14601": {
-    "t": 1798374929.6315742,
+    "t": 1798375841.7331262,
     "deals": {
      "B0DTKB1JYN": {
-      "seg": "57e090f5f0e8057c",
+      "seg": "07cae7444c253e7d",
       "price": 12.0
      },
      "B0FGWV4XW1": {
-      "seg": "0cbc9a47bcd61963",
+      "seg": "a76cb260fa9be59f",
       "price": 36.0
      },
      "B0DTK8NWJ9": {
-      "seg": "3d98ac8a40f58cca",
+      "seg": "9cc5e7a6ff139d7d",
       "price": 16.0
      },
      "B0HG7DBLB9": {
-      "seg": "ca49f8240c6391cf",
+      "seg": "c53419531f855136",
       "price": 129.0
+     },
+     "B0F7V2PSL5": {
+      "seg": "7ff04529bbae9c06",
+      "price": 8.0
      }
     }
    },
@@ -36605,6 +36637,33 @@
       "price": 128.0
      }
     }
+   },
+   "Deals3alMashy/19893": {
+    "t": 1798375841.7331262,
+    "deals": {
+     "B0HNT2V547": {
+      "seg": "c6a1be6423e4f56d",
+      "price": 199.0
+     }
+    }
+   },
+   "Deals3alMashy/19894": {
+    "t": 1798375841.7331262,
+    "deals": {
+     "grp:ead1acc1771d943f": {
+      "seg": "922fbe0a3a0a81aa",
+      "price": null
+     }
+    }
+   },
+   "EgyDiscounts/14603": {
+    "t": 1798375841.7331262,
+    "deals": {
+     "B0HMNQ22SG": {
+      "seg": "a46f00d14e17d389",
+      "price": 75999.0
+     }
+    }
    }
   },
   "repairs": {
@@ -36632,28 +36691,6 @@
    }
   },
   "published": {
-   "3755": {
-    "fp": "طقم اواني طبخ من تروفال، ستانلس ستيل باللون|2799.00",
-    "hash": "f0a7684185f55634",
-    "t": 1798110943.8812306,
-    "asin": "B0G3PKR64N",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0G3PKR64N?tag=offershunte0f-21",
-    "price": 2799.0,
-    "list_price": 3499.0,
-    "disc": 20
-   },
-   "3756": {
-    "fp": "مكواه بخار للملابس برو ستايل كير من تيفال،|5206.00",
-    "hash": "0d32776cc389365b",
-    "t": 1798110943.8812306,
-    "asin": "B07TD5T5J7",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07TD5T5J7?th=1&psc=1&tag=offershunte0f-21",
-    "price": 5206.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3757": {
     "fp": "حليب رقم 3 لنمو للاطفال من عمر 12|89.00",
     "hash": "a5738cfc83360956",
@@ -42131,6 +42168,28 @@
     "price": 128.0,
     "list_price": 169.0,
     "disc": 24
+   },
+   "4255": {
+    "fp": "زجاجه مياه معزوله بتفريغ الهواء سعه 800 مل|199.00",
+    "hash": "ec43645755620dfa",
+    "t": 1798375841.7331262,
+    "asin": "B0HNT2V547",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HNT2V547?th=1&tag=offershunte0f-21",
+    "price": 199.0,
+    "list_price": 350.0,
+    "disc": 43
+   },
+   "4256": {
+    "fp": "و 90 الف|75999.00",
+    "hash": "f4dbf9dbf0857ccf",
+    "t": 1798375841.7331262,
+    "asin": "B0HMNQ22SG",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HMNQ22SG?th=1&tag=offershunte0f-21",
+    "price": 75999.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -53299,6 +53358,44 @@
    "price": 128.0,
    "t": 1798375527.534959,
    "asin": "B08H4YYWCL"
+  },
+  "B0HNT2V547": {
+   "tokens": [
+    "زجاجه",
+    "مياه",
+    "معزوله",
+    "بتفريغ",
+    "الهواء",
+    "سعه",
+    "800",
+    "مل",
+    "من",
+    "سبورتسزون",
+    "قاروره",
+    "حراريه",
+    "من",
+    "الستانلس",
+    "ستيل",
+    "زجاجه",
+    "مانعه",
+    "للتسرب",
+    "للمشروبات",
+    "الساخنه",
+    "والبارده",
+    "ابيض"
+   ],
+   "price": 199.0,
+   "t": 1798375841.7331262,
+   "asin": "B0HNT2V547"
+  },
+  "B0HMNQ22SG": {
+   "tokens": [
+    "90",
+    "الف"
+   ],
+   "price": 75999.0,
+   "t": 1798375841.7331262,
+   "asin": "B0HMNQ22SG"
   }
  },
  "price_history": {
