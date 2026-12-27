@@ -6493,8 +6493,8 @@
    "t": 1796735287.4322374
   },
   "B0CGPXMLKX": {
-   "price": 77.0,
-   "t": 1796736054.4064329
+   "price": 74.0,
+   "t": 1798400749.6673167
   },
   "B0DY31TBNW": {
    "price": 15.0,
@@ -10649,8 +10649,8 @@
    "t": 1797772551.383646
   },
   "B01M3PWG8U": {
-   "price": 4649.0,
-   "t": 1797772563.0741532
+   "price": 4550.0,
+   "t": 1798400738.3354626
   },
   "B0DG358LVB": {
    "price": 186.0,
@@ -17039,12 +17039,12 @@
   "ترنج رياضي للنساء ببطانه مخمليه مقاس 3xl من|588.00": 1798397739.6643865,
   "هاند بلندر 5 1 بقوه 1000 واط|1007.00": 1798398026.243132,
   "طقم دقايه من جونيور للاولاد|221.00": 1798399836.7030566,
-  "13 14 سنه من قطونيل بناتي|254.00": 1798399836.7030566
+  "13 14 سنه من قطونيل بناتي|254.00": 1798399836.7030566,
+  "جهاز ستيم شوت من بيسيل جهاز تنظيف بالبخار|4550.00": 1798400731.976815,
+  "جل استحمام من دوش 1 لتر، ارجواني|74.00": 1798400731.976815
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19691": 1798141535.6788256,
-   "Deals3alMashy/19692": 1798141535.6788256,
    "EgyDiscounts/14478": 1798141839.2331648,
    "EgyDiscounts/14479": 1798142131.5070987,
    "EgyDiscounts/14480": 1798141839.2331648,
@@ -17700,7 +17700,9 @@
    "Mego_Reviews/35098": 1798398930.4066355,
    "Mego_Reviews/35099": 1798398930.4066355,
    "AmazonEgyptOffers/24606": 1798399534.2324812,
-   "Mego_Reviews/35100": 1798399836.7030566
+   "Mego_Reviews/35100": 1798399836.7030566,
+   "Deals3alMashy/19938": 1798400731.976815,
+   "Deals3alMashy/19939": 1798400731.976815
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19710,26 +19712,26 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 5320,
+    "lead_read.Mego_Reviews": 5340,
     "lead_new.Mego_Reviews": 47,
-    "lead_read.Deals3alMashy": 5320,
-    "lead_new.Deals3alMashy": 82,
-    "lead_read.EgyDiscounts": 3209,
+    "lead_read.Deals3alMashy": 5340,
+    "lead_new.Deals3alMashy": 85,
+    "lead_read.EgyDiscounts": 3219,
     "lead_new.EgyDiscounts": 51,
-    "lead_read.AmazonEgyptOffers": 5320,
+    "lead_read.AmazonEgyptOffers": 5340,
     "lead_new.AmazonEgyptOffers": 31,
-    "direct_image_source": 94,
+    "direct_image_source": 96,
     "lead_published.AmazonEgyptOffers": 14,
-    "direct_single": 106,
-    "fb_skipped_cap": 110,
-    "direct_split": 127,
+    "direct_single": 108,
+    "fb_skipped_cap": 112,
+    "direct_split": 130,
     "skip_on_channel": 68,
     "direct_skip_review": 18,
     "lead_published.Mego_Reviews": 27,
-    "lead_published.Deals3alMashy": 54,
+    "lead_published.Deals3alMashy": 56,
     "direct_image_source_split": 24,
     "lead_published.EgyDiscounts": 22,
-    "direct_deferred_run_cap": 39,
+    "direct_deferred_run_cap": 40,
     "direct_skip_duplicate_product": 15,
     "direct_edited_reprocess": 5,
     "direct_skip_quiet": 9,
@@ -19740,12 +19742,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T21:40:31+02:00",
+   "at": "2026-12-27T21:46:01+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_split": 3,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 10,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -27541,6 +27549,14 @@
    "Mego_Reviews/35100": {
     "h": "f3adcc8afb19adee",
     "t": 1798399836.7030566
+   },
+   "Deals3alMashy/19938": {
+    "h": "310751fd3bb4ee82",
+    "t": 1798400731.976815
+   },
+   "Deals3alMashy/19939": {
+    "h": "705c84a79e47d11d",
+    "t": 1798400731.976815
    }
   },
   "done": {
@@ -38179,6 +38195,24 @@
       "price": 254.0
      }
     }
+   },
+   "Deals3alMashy/19938": {
+    "t": 1798400731.976815,
+    "deals": {
+     "B01M3PWG8U": {
+      "seg": "04188e21ba543221",
+      "price": 4550.0
+     }
+    }
+   },
+   "Deals3alMashy/19939": {
+    "t": 1798400731.976815,
+    "deals": {
+     "B0CGPXMLKX": {
+      "seg": "035b39f09a7505d5",
+      "price": 74.0
+     }
+    }
    }
   },
   "repairs": {
@@ -38206,28 +38240,6 @@
    }
   },
   "published": {
-   "3822": {
-    "fp": "سلسله 4، مكنسه كهرباييه بدون كيس، برو باور،|9800.00",
-    "hash": "f68dc9030ff0022a",
-    "t": 1798132228.0347805,
-    "asin": "B0C575QMX5",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0C575QMX5?tag=offershunte0f-21",
-    "price": 9800.0,
-    "list_price": 12319.0,
-    "disc": 20
-   },
-   "3823": {
-    "fp": "طقم ملايه سرير من نايس هوم، 3 قطع،|469.00",
-    "hash": "43692e8c9d97a1f2",
-    "t": 1798132532.5758402,
-    "asin": "B091Q7SQR7",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B091Q7SQR7?th=1&tag=offershunte0f-21",
-    "price": 469.0,
-    "list_price": 973.0,
-    "disc": 51
-   },
    "3824": {
     "fp": "مساحه ارضيات فاخره للباركيه والسيراميك من next store|219.00",
     "hash": "4b285f8f3179487c",
@@ -43705,6 +43717,28 @@
     "price": 254.0,
     "list_price": null,
     "disc": 0
+   },
+   "4322": {
+    "fp": "جهاز ستيم شوت من بيسيل جهاز تنظيف بالبخار|4550.00",
+    "hash": "16428d59346170ae",
+    "t": 1798400731.976815,
+    "asin": "B01M3PWG8U",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B01M3PWG8U?psc=1&tag=offershunte0f-21",
+    "price": 4550.0,
+    "list_price": 6999.0,
+    "disc": 34
+   },
+   "4323": {
+    "fp": "جل استحمام من دوش 1 لتر، ارجواني|74.00",
+    "hash": "016452c493b8b91a",
+    "t": 1798400731.976815,
+    "asin": "B0CGPXMLKX",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CGPXMLKX?psc=1&tag=offershunte0f-21",
+    "price": 74.0,
+    "list_price": 94.0,
+    "disc": 21
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -55827,6 +55861,43 @@
    "price": 254.0,
    "t": 1798399836.7030566,
    "asin": "B0FXC6K18X"
+  },
+  "B01M3PWG8U": {
+   "tokens": [
+    "جهاز",
+    "ستيم",
+    "شوت",
+    "من",
+    "بيسيل",
+    "جهاز",
+    "تنظيف",
+    "بالبخار",
+    "متعدد",
+    "الاغراض",
+    "تنظيف",
+    "طبيعي",
+    "بدون",
+    "اي",
+    "مواد",
+    "كيمياييه",
+    "2635e"
+   ],
+   "price": 4550.0,
+   "t": 1798400731.976815,
+   "asin": "B01M3PWG8U"
+  },
+  "B0CGPXMLKX": {
+   "tokens": [
+    "جل",
+    "استحمام",
+    "من",
+    "دوش",
+    "لتر",
+    "ارجواني"
+   ],
+   "price": 74.0,
+   "t": 1798400731.976815,
+   "asin": "B0CGPXMLKX"
   }
  },
  "price_history": {
