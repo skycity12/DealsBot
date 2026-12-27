@@ -13967,6 +13967,10 @@
   "B0H5RJ6F91": {
    "price": 150.0,
    "t": 1798403739.235378
+  },
+  "B0DVTB4R18": {
+   "price": 582.05,
+   "t": 1798404041.1957986
   }
  },
  "fps": {
@@ -17061,12 +17065,11 @@
   "بخاخ جسم للرجال من اكس، 150 مل، لون|115.00": 1798401032.141467,
   "بطانيه منزليه فلانيل للاريكه من مينترا، بطانيه صوف|592.00": 1798401341.133269,
   "رف احذيه بلاستيكي من 5 مستويات قابل للتكديس|321.00": 1798401928.5688252,
-  "جهاز قياس السكر يويل 660|150.00": 1798403733.3046026
+  "جهاز قياس السكر يويل 660|150.00": 1798403733.3046026,
+  "خلاط يدوي من ويننج ستار، st 5554|582.05": 1798404030.2707384
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19694": 1798144838.7322297,
-   "EgyDiscounts/14484": 1798144838.7322297,
    "Mego_Reviews/34971": 1798145135.90465,
    "Deals3alMashy/19695": 1798145135.90465,
    "Mego_Reviews/34972": 1798145430.0839503,
@@ -17710,7 +17713,9 @@
    "Deals3alMashy/19942": 1798401341.133269,
    "Deals3alMashy/19943": 1798401928.5688252,
    "Deals3alMashy/19944": 1798402229.9076543,
-   "Mego_Reviews/35101": 1798403733.3046026
+   "Mego_Reviews/35101": 1798403733.3046026,
+   "AmazonEgyptOffers/24608": 1798404030.2707384,
+   "AmazonEgyptOffers/24609": 1798404030.2707384
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19720,20 +19725,20 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 5540,
+    "lead_read.Mego_Reviews": 5560,
     "lead_new.Mego_Reviews": 48,
-    "lead_read.Deals3alMashy": 5540,
+    "lead_read.Deals3alMashy": 5560,
     "lead_new.Deals3alMashy": 90,
-    "lead_read.EgyDiscounts": 3319,
+    "lead_read.EgyDiscounts": 3327,
     "lead_new.EgyDiscounts": 51,
-    "lead_read.AmazonEgyptOffers": 5540,
-    "lead_new.AmazonEgyptOffers": 32,
-    "direct_image_source": 101,
-    "lead_published.AmazonEgyptOffers": 14,
-    "direct_single": 112,
-    "fb_skipped_cap": 117,
+    "lead_read.AmazonEgyptOffers": 5560,
+    "lead_new.AmazonEgyptOffers": 34,
+    "direct_image_source": 102,
+    "lead_published.AmazonEgyptOffers": 15,
+    "direct_single": 113,
+    "fb_skipped_cap": 118,
     "direct_split": 133,
-    "skip_on_channel": 71,
+    "skip_on_channel": 72,
     "direct_skip_review": 18,
     "lead_published.Mego_Reviews": 28,
     "lead_published.Deals3alMashy": 60,
@@ -19750,20 +19755,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T22:35:47+02:00",
+   "at": "2026-12-27T22:40:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 10,
+    "lead_read.EgyDiscounts": 8,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2,
+    "skip_on_channel": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -27591,6 +27597,14 @@
    "Mego_Reviews/35101": {
     "h": "b3023578d296a33c",
     "t": 1798403733.3046026
+   },
+   "AmazonEgyptOffers/24608": {
+    "h": "5c5dfca3f166d90e",
+    "t": 1798404030.2707384
+   },
+   "AmazonEgyptOffers/24609": {
+    "h": "600214c9f7257693",
+    "t": 1798404030.2707384
    }
   },
   "done": {
@@ -38318,6 +38332,24 @@
       "price": 150.0
      }
     }
+   },
+   "AmazonEgyptOffers/24608": {
+    "t": 1798404030.2707384,
+    "deals": {
+     "B0H5RJ6F91": {
+      "seg": "b8b95341ee50a882",
+      "price": 150.97
+     }
+    }
+   },
+   "AmazonEgyptOffers/24609": {
+    "t": 1798404030.2707384,
+    "deals": {
+     "B0DVTB4R18": {
+      "seg": "65728ecba4ec965a",
+      "price": 582.05
+     }
+    }
    }
   },
   "repairs": {
@@ -38345,17 +38377,6 @@
    }
   },
   "published": {
-   "3829": {
-    "fp": "فرن قلي هوايي وبخار nutricook steami xnc st330k|13350.00",
-    "hash": "c9b23830aab00ed9",
-    "t": 1798133727.549818,
-    "asin": "B0FSKWMT1X",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FSKWMT1X?th=1&tag=offershunte0f-21",
-    "price": 13350.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3830": {
     "fp": "تجفيف سريع لطلاء الاظافر 75 مل|312.00",
     "hash": "b8bc92fa855c95f9",
@@ -43842,6 +43863,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0H5RJ6F91?tag=offershunte0f-21",
     "price": 150.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4329": {
+    "fp": "خلاط يدوي من ويننج ستار، st 5554|582.05",
+    "hash": "dbf4b0beb701d293",
+    "t": 1798404030.2707384,
+    "asin": "B0DVTB4R18",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DVTB4R18?tag=offershunte0f-21",
+    "price": 582.05,
     "list_price": null,
     "disc": 0
    }
@@ -56089,6 +56121,20 @@
    "price": 150.0,
    "t": 1798403733.3046026,
    "asin": "B0H5RJ6F91"
+  },
+  "B0DVTB4R18": {
+   "tokens": [
+    "خلاط",
+    "يدوي",
+    "من",
+    "ويننج",
+    "ستار",
+    "st",
+    "5554"
+   ],
+   "price": 582.05,
+   "t": 1798404030.2707384,
+   "asin": "B0DVTB4R18"
   }
  },
  "price_history": {
