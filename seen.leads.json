@@ -13851,6 +13851,10 @@
   "B0HKJSWS75": {
    "price": 198.0,
    "t": 1798384542.7012038
+  },
+  "B0DF6LF54F": {
+   "price": 881.0,
+   "t": 1798384849.4727204
   }
  },
  "fps": {
@@ -16909,11 +16913,11 @@
   "شرايح الدجاج الحاره المجمده من تيمري، 1 كجم،|277.95": 1798383640.1876469,
   "جهاز استنشاق البخار المحمول جرانزيا ريسبوميش بتقنيه الرذاذ|1006.00": 1798384229.537301,
   "رف لتبريد الخبز 51 37 سم، من نيوفلام|228.00": 1798384229.537301,
-  "منظم مطبخ 3 ادوار منظم ادوات متعدد الاستخدام|198.00": 1798384530.1394196
+  "منظم مطبخ 3 ادوار منظم ادوات متعدد الاستخدام|198.00": 1798384530.1394196,
+  "ستاير تعتيم عازله للحراره بملمس قطيفه ناعم مع|881.00": 1798384842.6505697
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19663": 1798125627.262476,
    "Deals3alMashy/19664": 1798125932.4114017,
    "Deals3alMashy/19665": 1798126251.6107836,
    "Mego_Reviews/34954": 1798127140.3221445,
@@ -17583,7 +17587,8 @@
    "Deals3alMashy/19908": 1798384229.537301,
    "Deals3alMashy/19909": 1798384229.537301,
    "Deals3alMashy/19910": 1798384530.1394196,
-   "EgyDiscounts/14611": 1798384530.1394196
+   "EgyDiscounts/14611": 1798384530.1394196,
+   "Deals3alMashy/19911": 1798384842.6505697
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19593,23 +19598,23 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 4240,
+    "lead_read.Mego_Reviews": 4260,
     "lead_new.Mego_Reviews": 31,
-    "lead_read.Deals3alMashy": 4240,
-    "lead_new.Deals3alMashy": 52,
-    "lead_read.EgyDiscounts": 2612,
+    "lead_read.Deals3alMashy": 4260,
+    "lead_new.Deals3alMashy": 53,
+    "lead_read.EgyDiscounts": 2627,
     "lead_new.EgyDiscounts": 44,
-    "lead_read.AmazonEgyptOffers": 4240,
+    "lead_read.AmazonEgyptOffers": 4260,
     "lead_new.AmazonEgyptOffers": 14,
-    "direct_image_source": 60,
+    "direct_image_source": 61,
     "lead_published.AmazonEgyptOffers": 7,
-    "direct_single": 72,
-    "fb_skipped_cap": 72,
+    "direct_single": 73,
+    "fb_skipped_cap": 73,
     "direct_split": 106,
     "skip_on_channel": 51,
     "direct_skip_review": 11,
     "lead_published.Mego_Reviews": 18,
-    "lead_published.Deals3alMashy": 34,
+    "lead_published.Deals3alMashy": 35,
     "direct_image_source_split": 18,
     "lead_published.EgyDiscounts": 18,
     "direct_deferred_run_cap": 31,
@@ -19622,18 +19627,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T17:16:29+02:00",
+   "at": "2026-12-27T17:20:56+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
     "lead_published.Deals3alMashy": 1,
     "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 15,
-    "lead_new.EgyDiscounts": 1,
-    "skip_on_channel": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -27191,6 +27196,10 @@
    "EgyDiscounts/14611": {
     "h": "68f0408ba01fe7a0",
     "t": 1798384530.1394196
+   },
+   "Deals3alMashy/19911": {
+    "h": "22a203e441718e6e",
+    "t": 1798384842.6505697
    }
   },
   "done": {
@@ -37254,6 +37263,15 @@
       "price": 60.0
      }
     }
+   },
+   "Deals3alMashy/19911": {
+    "t": 1798384842.6505697,
+    "deals": {
+     "B0DF6LF54F": {
+      "seg": "9a861e8e1796ec0c",
+      "price": 881.0
+     }
+    }
    }
   },
   "repairs": {
@@ -37281,17 +37299,6 @@
    }
   },
   "published": {
-   "3782": {
-    "fp": "خلاط اوايمو باور برو 600 واط بسعه 5|2799.00",
-    "hash": "a758d9a400a35d88",
-    "t": 1798116939.9306586,
-    "asin": "B0GPN49FF2",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GPN49FF2?tag=offershunte0f-21",
-    "price": 2799.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3783": {
     "fp": "هيدفون بلوتوث تون من جيه بي ال 770nc|3691.00",
     "hash": "7a419c9560827a78",
@@ -42780,6 +42787,17 @@
     "price": 198.0,
     "list_price": 248.0,
     "disc": 20
+   },
+   "4282": {
+    "fp": "ستاير تعتيم عازله للحراره بملمس قطيفه ناعم مع|881.00",
+    "hash": "339433d42b17d8ec",
+    "t": 1798384842.6505697,
+    "asin": "B0DF6LF54F",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DF6LF54F?th=1&tag=offershunte0f-21",
+    "price": 881.0,
+    "list_price": 1160.0,
+    "disc": 24
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -54368,6 +54386,46 @@
    "price": 198.0,
    "t": 1798384530.1394196,
    "asin": "B0HKJSWS75"
+  },
+  "B0DF6LF54F": {
+   "tokens": [
+    "ستاير",
+    "تعتيم",
+    "عازله",
+    "للحراره",
+    "بملمس",
+    "قطيفه",
+    "ناعم",
+    "مع",
+    "حلقات",
+    "تعليق",
+    "من",
+    "الصلب",
+    "بلون",
+    "فضي",
+    "لغرف",
+    "المعيشه",
+    "وغرف",
+    "النوم",
+    "لوح",
+    "ستاره",
+    "فردي",
+    "من",
+    "انتكس",
+    "كارتنز",
+    "هاوس",
+    "مقاس",
+    "50",
+    "متر",
+    "30",
+    "متر",
+    "طول",
+    "لون",
+    "كافيه"
+   ],
+   "price": 881.0,
+   "t": 1798384842.6505697,
+   "asin": "B0DF6LF54F"
   }
  },
  "price_history": {
