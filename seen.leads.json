@@ -13855,6 +13855,14 @@
   "B0DF6LF54F": {
    "price": 881.0,
    "t": 1798384849.4727204
+  },
+  "B0B2JWMD6R": {
+   "price": 9283.0,
+   "t": 1798385136.79755
+  },
+  "B0BFDZNLNM": {
+   "price": 677.0,
+   "t": 1798385148.6097684
   }
  },
  "fps": {
@@ -16914,11 +16922,12 @@
   "جهاز استنشاق البخار المحمول جرانزيا ريسبوميش بتقنيه الرذاذ|1006.00": 1798384229.537301,
   "رف لتبريد الخبز 51 37 سم، من نيوفلام|228.00": 1798384229.537301,
   "منظم مطبخ 3 ادوار منظم ادوات متعدد الاستخدام|198.00": 1798384530.1394196,
-  "ستاير تعتيم عازله للحراره بملمس قطيفه ناعم مع|881.00": 1798384842.6505697
+  "ستاير تعتيم عازله للحراره بملمس قطيفه ناعم مع|881.00": 1798384842.6505697,
+  "طقم اواني الطبخ من ماستر الزنوكي، مطلي بالجرانيت|9283.00": 1798385130.5420642,
+  "طاسات قلي تفلون من تروفال، طقم مكون من|677.00": 1798385130.5420642
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19664": 1798125932.4114017,
    "Deals3alMashy/19665": 1798126251.6107836,
    "Mego_Reviews/34954": 1798127140.3221445,
    "EgyDiscounts/14470": 1798127140.3221445,
@@ -17588,7 +17597,9 @@
    "Deals3alMashy/19909": 1798384229.537301,
    "Deals3alMashy/19910": 1798384530.1394196,
    "EgyDiscounts/14611": 1798384530.1394196,
-   "Deals3alMashy/19911": 1798384842.6505697
+   "Deals3alMashy/19911": 1798384842.6505697,
+   "Deals3alMashy/19912": 1798385130.5420642,
+   "Deals3alMashy/19913": 1798385130.5420642
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19598,26 +19609,26 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 4260,
+    "lead_read.Mego_Reviews": 4280,
     "lead_new.Mego_Reviews": 31,
-    "lead_read.Deals3alMashy": 4260,
-    "lead_new.Deals3alMashy": 53,
-    "lead_read.EgyDiscounts": 2627,
+    "lead_read.Deals3alMashy": 4280,
+    "lead_new.Deals3alMashy": 56,
+    "lead_read.EgyDiscounts": 2642,
     "lead_new.EgyDiscounts": 44,
-    "lead_read.AmazonEgyptOffers": 4260,
+    "lead_read.AmazonEgyptOffers": 4280,
     "lead_new.AmazonEgyptOffers": 14,
-    "direct_image_source": 61,
+    "direct_image_source": 63,
     "lead_published.AmazonEgyptOffers": 7,
-    "direct_single": 73,
-    "fb_skipped_cap": 73,
+    "direct_single": 75,
+    "fb_skipped_cap": 75,
     "direct_split": 106,
     "skip_on_channel": 51,
     "direct_skip_review": 11,
     "lead_published.Mego_Reviews": 18,
-    "lead_published.Deals3alMashy": 35,
+    "lead_published.Deals3alMashy": 37,
     "direct_image_source_split": 18,
     "lead_published.EgyDiscounts": 18,
-    "direct_deferred_run_cap": 31,
+    "direct_deferred_run_cap": 32,
     "direct_skip_duplicate_product": 9,
     "direct_edited_reprocess": 3,
     "direct_skip_quiet": 9,
@@ -19627,16 +19638,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T17:20:56+02:00",
+   "at": "2026-12-27T17:25:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 15,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -27200,6 +27212,14 @@
    "Deals3alMashy/19911": {
     "h": "22a203e441718e6e",
     "t": 1798384842.6505697
+   },
+   "Deals3alMashy/19912": {
+    "h": "fa68837b438a3853",
+    "t": 1798385130.5420642
+   },
+   "Deals3alMashy/19913": {
+    "h": "0860a27573332df4",
+    "t": 1798385130.5420642
    }
   },
   "done": {
@@ -37272,6 +37292,24 @@
       "price": 881.0
      }
     }
+   },
+   "Deals3alMashy/19912": {
+    "t": 1798385130.5420642,
+    "deals": {
+     "B0B2JWMD6R": {
+      "seg": "02937639d1762f31",
+      "price": 9283.0
+     }
+    }
+   },
+   "Deals3alMashy/19913": {
+    "t": 1798385130.5420642,
+    "deals": {
+     "B0BFDZNLNM": {
+      "seg": "55875892cefcfe4e",
+      "price": 677.0
+     }
+    }
    }
   },
   "repairs": {
@@ -37299,28 +37337,6 @@
    }
   },
   "published": {
-   "3783": {
-    "fp": "هيدفون بلوتوث تون من جيه بي ال 770nc|3691.00",
-    "hash": "7a419c9560827a78",
-    "t": 1798117233.0372546,
-    "asin": "B09CYX92NB",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09CYX92NB?th=1&tag=offershunte0f-21",
-    "price": 3691.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3784": {
-    "fp": "دايس توب كات للاولاد بطباعه مختلفه وشورت بوكسر|120.00",
-    "hash": "5986faabfa854d06",
-    "t": 1798117233.0372546,
-    "asin": "B0DL4DRVD9",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DL4DRVD9?th=1&psc=1&tag=offershunte0f-21",
-    "price": 120.0,
-    "list_price": 199.0,
-    "disc": 39
-   },
    "3785": {
     "fp": "كشاف somita r3 بروفيشنال لايت الموديل r3|887.00",
     "hash": "b3767113cc735637",
@@ -42798,6 +42814,28 @@
     "price": 881.0,
     "list_price": 1160.0,
     "disc": 24
+   },
+   "4283": {
+    "fp": "طقم اواني الطبخ من ماستر الزنوكي، مطلي بالجرانيت|9283.00",
+    "hash": "54abab37cd74d389",
+    "t": 1798385130.5420642,
+    "asin": "B0B2JWMD6R",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0B2JWMD6R?tag=offershunte0f-21",
+    "price": 9283.0,
+    "list_price": 11999.0,
+    "disc": 22
+   },
+   "4284": {
+    "fp": "طاسات قلي تفلون من تروفال، طقم مكون من|677.00",
+    "hash": "d96fbc82ac187e00",
+    "t": 1798385130.5420642,
+    "asin": "B0BFDZNLNM",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BFDZNLNM?th=1&tag=offershunte0f-21",
+    "price": 677.0,
+    "list_price": 846.0,
+    "disc": 19
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -54426,6 +54464,52 @@
    "price": 881.0,
    "t": 1798384842.6505697,
    "asin": "B0DF6LF54F"
+  },
+  "B0B2JWMD6R": {
+   "tokens": [
+    "طقم",
+    "اواني",
+    "الطبخ",
+    "من",
+    "ماستر",
+    "الزنوكي",
+    "مطلي",
+    "بالجرانيت",
+    "باللون",
+    "البيج",
+    "مع",
+    "طلاء",
+    "جرانيت",
+    "يتكون",
+    "من",
+    "28",
+    "قطعه"
+   ],
+   "price": 9283.0,
+   "t": 1798385130.5420642,
+   "asin": "B0B2JWMD6R"
+  },
+  "B0BFDZNLNM": {
+   "tokens": [
+    "طاسات",
+    "قلي",
+    "تفلون",
+    "من",
+    "تروفال",
+    "طقم",
+    "مكون",
+    "من",
+    "قطع",
+    "مقاس",
+    "14",
+    "16",
+    "18",
+    "20",
+    "سم"
+   ],
+   "price": 677.0,
+   "t": 1798385130.5420642,
+   "asin": "B0BFDZNLNM"
   }
  },
  "price_history": {
