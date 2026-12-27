@@ -13883,6 +13883,10 @@
   "grp:6eeafbc5a4efe948": {
    "price": 1.0,
    "t": 1798389650.2965586
+  },
+  "grp:a46e55698371199f": {
+   "price": 1.0,
+   "t": 1798389952.3561165
   }
  },
  "fps": {
@@ -16954,7 +16958,6 @@
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34957": 1798130731.6166747,
    "Deals3alMashy/19669": 1798131032.1948647,
    "Deals3alMashy/19670": 1798131032.1948647,
    "Deals3alMashy/19671": 1798131343.0829575,
@@ -17629,7 +17632,8 @@
    "AmazonEgyptOffers/24596": 1798389330.1445527,
    "AmazonEgyptOffers/24597": 1798389330.1445527,
    "AmazonEgyptOffers/24598": 1798389330.1445527,
-   "AmazonEgyptOffers/24599": 1798389644.0846026
+   "AmazonEgyptOffers/24599": 1798389644.0846026,
+   "AmazonEgyptOffers/24600": 1798389942.9046178
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19639,18 +19643,18 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 4580,
+    "lead_read.Mego_Reviews": 4600,
     "lead_new.Mego_Reviews": 35,
-    "lead_read.Deals3alMashy": 4580,
+    "lead_read.Deals3alMashy": 4600,
     "lead_new.Deals3alMashy": 64,
-    "lead_read.EgyDiscounts": 2835,
+    "lead_read.EgyDiscounts": 2846,
     "lead_new.EgyDiscounts": 46,
-    "lead_read.AmazonEgyptOffers": 4580,
-    "lead_new.AmazonEgyptOffers": 23,
-    "direct_image_source": 72,
-    "lead_published.AmazonEgyptOffers": 10,
+    "lead_read.AmazonEgyptOffers": 4600,
+    "lead_new.AmazonEgyptOffers": 24,
+    "direct_image_source": 73,
+    "lead_published.AmazonEgyptOffers": 11,
     "direct_single": 81,
-    "fb_skipped_cap": 83,
+    "fb_skipped_cap": 84,
     "direct_split": 108,
     "skip_on_channel": 57,
     "direct_skip_review": 14,
@@ -19662,14 +19666,14 @@
     "direct_skip_duplicate_product": 9,
     "direct_edited_reprocess": 4,
     "direct_skip_quiet": 9,
-    "direct_grouped": 7,
+    "direct_grouped": 8,
     "direct_image_ok": 2,
     "direct_skip_duplicate_caption": 2,
     "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2026-12-27T18:41:00+02:00",
+   "at": "2026-12-27T18:45:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19678,8 +19682,8 @@
     "lead_read.EgyDiscounts": 11,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "direct_image_source": 2,
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
     "lead_published.AmazonEgyptOffers": 1,
     "direct_grouped": 1,
     "fb_skipped_cap": 1
@@ -27314,6 +27318,10 @@
    "AmazonEgyptOffers/24599": {
     "h": "1e00032185b6b97f",
     "t": 1798389644.0846026
+   },
+   "AmazonEgyptOffers/24600": {
+    "h": "b3ed0eed20796cc7",
+    "t": 1798389942.9046178
    }
   },
   "done": {
@@ -37552,6 +37560,15 @@
       "price": null
      }
     }
+   },
+   "AmazonEgyptOffers/24600": {
+    "t": 1798389942.9046178,
+    "deals": {
+     "grp:a46e55698371199f": {
+      "seg": "62b12676f97b4c9e",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -37579,17 +37596,6 @@
    }
   },
   "published": {
-   "3793": {
-    "fp": "سايل كابيكسي للجنسين للشعر الخفيف 70 مل لتقويه|497.50",
-    "hash": "5b13aeef6648bdf0",
-    "t": 1798122331.3514245,
-    "asin": "B0DC5DYDHL",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DC5DYDHL?tag=offershunte0f-21",
-    "price": 497.5,
-    "list_price": null,
-    "disc": 0
-   },
    "3794": {
     "fp": "مسحوق غسيل من فيلفيتا، جل برايحه منعشه، سعه|76.00",
     "hash": "b7fd9327abea8c91",
@@ -43075,6 +43081,17 @@
     "asin": "grp:6eeafbc5a4efe948",
     "img": "source",
     "link": "https://www.amazon.eg/s?k=diva+shower+gel+4+liter&rh=p_36%3A26000-29000%2Cp_6%3AA1ZVRGNO5AYLOV%2Cp_123%3A18619658%2Cp_n_g-101014352179111%3A81841723031&dc=&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4293": {
+    "fp": null,
+    "hash": "45da23628b425b1e",
+    "t": 1798389942.9046178,
+    "asin": "grp:a46e55698371199f",
+    "img": "source",
+    "link": "https://www.amazon.eg/promotion/psp/A17FVFS85TASE8?tag=offershunte0f-21",
     "price": null,
     "list_price": null,
     "disc": 0
