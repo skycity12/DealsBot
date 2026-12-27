@@ -13727,6 +13727,10 @@
   "grp:75d4ac6437183f1f": {
    "price": 1.0,
    "t": 1798367736.804254
+  },
+  "grp:49c441c9ea018dc3": {
+   "price": 1.0,
+   "t": 1798368937.1083515
   }
  },
  "fps": {
@@ -16748,9 +16752,6 @@
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34936": 1798109440.1800854,
-   "EgyDiscounts/14454": 1798109440.1800854,
-   "EgyDiscounts/14455": 1798109731.0432544,
    "Deals3alMashy/19638": 1798110031.1922107,
    "Deals3alMashy/19639": 1798110031.1922107,
    "Deals3alMashy/19640": 1798110342.5299385,
@@ -17439,7 +17440,8 @@
    "EgyDiscounts/14592": 1798367730.317491,
    "EgyDiscounts/14593": 1798368029.3303487,
    "EgyDiscounts/14594": 1798368348.8851438,
-   "Mego_Reviews/35073": 1798368624.678837
+   "Mego_Reviews/35073": 1798368624.678837,
+   "Deals3alMashy/19881": 1798368930.1661656
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19449,40 +19451,43 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 3160,
+    "lead_read.Mego_Reviews": 3180,
     "lead_new.Mego_Reviews": 17,
-    "lead_read.Deals3alMashy": 3160,
-    "lead_new.Deals3alMashy": 14,
-    "lead_read.EgyDiscounts": 1880,
+    "lead_read.Deals3alMashy": 3180,
+    "lead_new.Deals3alMashy": 15,
+    "lead_read.EgyDiscounts": 1890,
     "lead_new.EgyDiscounts": 20,
-    "lead_read.AmazonEgyptOffers": 3160,
+    "lead_read.AmazonEgyptOffers": 3180,
     "lead_new.AmazonEgyptOffers": 7,
-    "direct_image_source": 21,
+    "direct_image_source": 22,
     "lead_published.AmazonEgyptOffers": 2,
     "direct_single": 27,
-    "fb_skipped_cap": 28,
+    "fb_skipped_cap": 29,
     "direct_split": 55,
     "skip_on_channel": 23,
     "direct_skip_review": 3,
     "lead_published.Mego_Reviews": 10,
-    "lead_published.Deals3alMashy": 11,
+    "lead_published.Deals3alMashy": 12,
     "direct_image_source_split": 9,
     "lead_published.EgyDiscounts": 7,
     "direct_deferred_run_cap": 13,
     "direct_skip_duplicate_product": 7,
     "direct_edited_reprocess": 1,
     "direct_skip_quiet": 9,
-    "direct_grouped": 3
+    "direct_grouped": 4
    }
   },
   "last_run": {
-   "at": "2026-12-27T12:50:28+02:00",
+   "at": "2026-12-27T12:55:48+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 10,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -26802,6 +26807,10 @@
    "Mego_Reviews/35073": {
     "h": "b8254bb0ecddc09d",
     "t": 1798368624.678837
+   },
+   "Deals3alMashy/19881": {
+    "h": "69386b46b416e8a1",
+    "t": 1798368930.1661656
    }
   },
   "done": {
@@ -36261,6 +36270,15 @@
       "price": 92.0
      }
     }
+   },
+   "Deals3alMashy/19881": {
+    "t": 1798368930.1661656,
+    "deals": {
+     "grp:49c441c9ea018dc3": {
+      "seg": "730699ad48217a47",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -36288,17 +36306,6 @@
    }
   },
   "published": {
-   "3735": {
-    "fp": "بادي سبلاش للجسم والشعر فورايفريونج 100مل من ماء|93.00",
-    "hash": "d8d7a99ac957ff21",
-    "t": 1798106137.5045733,
-    "asin": "B0FSSQBZNK",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FSSQBZNK?tag=offershunte0f-21",
-    "price": 93.0,
-    "list_price": 275.0,
-    "disc": 66
-   },
    "3736": {
     "fp": "هاير تلفزيون 55 بوصه بنظام تشغيل جوجل qled|21160.00",
     "hash": "0c03b7790311b103",
@@ -41784,6 +41791,17 @@
     "asin": "grp:75d4ac6437183f1f",
     "img": "source",
     "link": "https://www.amazon.eg/promotion/psp/A1Q4VRGQD00451?tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4235": {
+    "fp": null,
+    "hash": "45da23628b425b1e",
+    "t": 1798368930.1661656,
+    "asin": "grp:49c441c9ea018dc3",
+    "img": "source",
+    "link": "https://www.amazon.eg/-/ar/promotion/psp/A1Q4VRGQD00451?tag=offershunte0f-21",
     "price": null,
     "list_price": null,
     "disc": 0
