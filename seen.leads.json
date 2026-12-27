@@ -13943,6 +13943,14 @@
   "B0F6VGD2BQ": {
    "price": 1007.0,
    "t": 1798398045.8939133
+  },
+  "B0BPC98KRK": {
+   "price": 221.0,
+   "t": 1798399845.7046497
+  },
+  "B0FXC6K18X": {
+   "price": 254.0,
+   "t": 1798399858.709068
   }
  },
  "fps": {
@@ -17029,7 +17037,9 @@
   "حلاوه طحينيه بالبندق من حلواني 275 جرام|74.00": 1798396540.898501,
   "طقم دفايه للرجال دايس|325.00": 1798397739.6643865,
   "ترنج رياضي للنساء ببطانه مخمليه مقاس 3xl من|588.00": 1798397739.6643865,
-  "هاند بلندر 5 1 بقوه 1000 واط|1007.00": 1798398026.243132
+  "هاند بلندر 5 1 بقوه 1000 واط|1007.00": 1798398026.243132,
+  "طقم دقايه من جونيور للاولاد|221.00": 1798399836.7030566,
+  "13 14 سنه من قطونيل بناتي|254.00": 1798399836.7030566
  },
  "leads": {
   "posts": {
@@ -17692,7 +17702,8 @@
    "Deals3alMashy/19937": 1798398628.9874644,
    "Mego_Reviews/35098": 1798398930.4066355,
    "Mego_Reviews/35099": 1798398930.4066355,
-   "AmazonEgyptOffers/24606": 1798399534.2324812
+   "AmazonEgyptOffers/24606": 1798399534.2324812,
+   "Mego_Reviews/35100": 1798399836.7030566
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19702,24 +19713,24 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 5260,
-    "lead_new.Mego_Reviews": 46,
-    "lead_read.Deals3alMashy": 5260,
+    "lead_read.Mego_Reviews": 5280,
+    "lead_new.Mego_Reviews": 47,
+    "lead_read.Deals3alMashy": 5280,
     "lead_new.Deals3alMashy": 82,
-    "lead_read.EgyDiscounts": 3179,
+    "lead_read.EgyDiscounts": 3189,
     "lead_new.EgyDiscounts": 51,
-    "lead_read.AmazonEgyptOffers": 5260,
+    "lead_read.AmazonEgyptOffers": 5280,
     "lead_new.AmazonEgyptOffers": 31,
     "direct_image_source": 94,
     "lead_published.AmazonEgyptOffers": 14,
-    "direct_single": 104,
-    "fb_skipped_cap": 108,
-    "direct_split": 124,
+    "direct_single": 106,
+    "fb_skipped_cap": 110,
+    "direct_split": 127,
     "skip_on_channel": 68,
-    "direct_skip_review": 17,
-    "lead_published.Mego_Reviews": 25,
+    "direct_skip_review": 18,
+    "lead_published.Mego_Reviews": 27,
     "lead_published.Deals3alMashy": 54,
-    "direct_image_source_split": 22,
+    "direct_image_source_split": 24,
     "lead_published.EgyDiscounts": 22,
     "direct_deferred_run_cap": 39,
     "direct_skip_duplicate_product": 15,
@@ -19732,17 +19743,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T21:25:40+02:00",
+   "at": "2026-12-27T21:31:07+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_split": 3,
+    "direct_skip_review": 1,
+    "direct_image_source_split": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 10,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "skip_on_channel": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -27530,6 +27546,10 @@
    "AmazonEgyptOffers/24606": {
     "h": "fa751e89ff5489a0",
     "t": 1798399534.2324812
+   },
+   "Mego_Reviews/35100": {
+    "h": "f3adcc8afb19adee",
+    "t": 1798399836.7030566
    }
   },
   "done": {
@@ -38151,6 +38171,23 @@
       "price": 849.0
      }
     }
+   },
+   "Mego_Reviews/35100": {
+    "t": 1798399836.7030566,
+    "deals": {
+     "B0BPC9CQRR": {
+      "seg": "7205f4877ddb2057",
+      "price": 221.0
+     },
+     "B0BPC98KRK": {
+      "seg": "797ccf916e36494e",
+      "price": 221.0
+     },
+     "B0FXC6K18X": {
+      "seg": "e52a6dd6cce97974",
+      "price": 254.0
+     }
+    }
    }
   },
   "repairs": {
@@ -38178,28 +38215,6 @@
    }
   },
   "published": {
-   "3820": {
-    "fp": "مجموعه ممسحه نوافذ متعدده الاغراض بمقبض مريح للزجاج|27.00",
-    "hash": "900fe86cad67e8f0",
-    "t": 1798131931.194859,
-    "asin": "B0H6CY7HTN",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0H6CY7HTN?tag=offershunte0f-21",
-    "price": 27.0,
-    "list_price": 69.0,
-    "disc": 60
-   },
-   "3821": {
-    "fp": "مجموعه فرش سلك صغيره للتنظيف بيد بلاستيك من|27.00",
-    "hash": "40dfecb8902a9fd8",
-    "t": 1798132228.0347805,
-    "asin": "B08WLCQV5C",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B08WLCQV5C?tag=offershunte0f-21",
-    "price": 27.0,
-    "list_price": 62.0,
-    "disc": 56
-   },
    "3822": {
     "fp": "سلسله 4، مكنسه كهرباييه بدون كيس، برو باور،|9800.00",
     "hash": "f68dc9030ff0022a",
@@ -43675,6 +43690,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0B6STD6KN?tag=offershunte0f-21",
     "price": 849.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4320": {
+    "fp": "طقم دقايه من جونيور للاولاد|221.00",
+    "hash": "a5db97cc66815c4e",
+    "t": 1798399836.7030566,
+    "asin": "B0BPC98KRK",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0BPC98KRK?th=1&psc=1&tag=offershunte0f-21",
+    "price": 221.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4321": {
+    "fp": "13 14 سنه من قطونيل بناتي|254.00",
+    "hash": "9c62c495159a7f87",
+    "t": 1798399836.7030566,
+    "asin": "B0FXC6K18X",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FXC6K18X?th=1&psc=1&tag=offershunte0f-21",
+    "price": 254.0,
     "list_price": null,
     "disc": 0
    }
@@ -55774,6 +55811,31 @@
    "price": 1007.0,
    "t": 1798398026.243132,
    "asin": "B0F6VGD2BQ"
+  },
+  "B0BPC98KRK": {
+   "tokens": [
+    "طقم",
+    "دقايه",
+    "من",
+    "جونيور",
+    "للاولاد"
+   ],
+   "price": 221.0,
+   "t": 1798399836.7030566,
+   "asin": "B0BPC98KRK"
+  },
+  "B0FXC6K18X": {
+   "tokens": [
+    "13",
+    "14",
+    "سنه",
+    "من",
+    "قطونيل",
+    "بناتي"
+   ],
+   "price": 254.0,
+   "t": 1798399836.7030566,
+   "asin": "B0FXC6K18X"
   }
  },
  "price_history": {
