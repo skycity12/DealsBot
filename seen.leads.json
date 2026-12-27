@@ -2673,8 +2673,8 @@
    "t": 1796125340.3477044
   },
   "B07FZPPXHQ": {
-   "price": 60.5,
-   "t": 1798143353.8759189
+   "price": 60.0,
+   "t": 1798387833.897274
   },
   "B0FTXHLV8Y": {
    "price": 268.0,
@@ -13871,6 +13871,10 @@
   "B0HVDNVLY5": {
    "price": 99.0,
    "t": 1798387550.1672993
+  },
+  "B07F5SCDD3": {
+   "price": 174.0,
+   "t": 1798387845.3074355
   }
  },
  "fps": {
@@ -16935,7 +16939,9 @@
   "طاسات قلي تفلون من تروفال، طقم مكون من|677.00": 1798385130.5420642,
   "غسول وجه بالفحم من بوبانا، عبوه 50 جم|26.00": 1798385428.5175803,
   "10 فوط ميكروفايبر للمطبخ والسياره|99.00": 1798387545.428028,
-  "قطاعه طعام اكسبرس 120 سعه 350 مل من|625.00": 1798387545.428028
+  "قطاعه طعام اكسبرس 120 سعه 350 مل من|625.00": 1798387545.428028,
+  "شاي اسود خرز من العروسه 250 جرام|60.00": 1798387827.9491308,
+  "ميزان بشاشه lcd مصنوع من ستانلس ستيل فضي|174.00": 1798387827.9491308
  },
  "leads": {
   "posts": {
@@ -17609,7 +17615,9 @@
    "Deals3alMashy/19916": 1798387227.7983503,
    "Mego_Reviews/35086": 1798387545.428028,
    "Mego_Reviews/35087": 1798387545.428028,
-   "Deals3alMashy/19917": 1798387545.428028
+   "Deals3alMashy/19917": 1798387545.428028,
+   "Deals3alMashy/19918": 1798387827.9491308,
+   "Deals3alMashy/19919": 1798387827.9491308
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19619,26 +19627,26 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 4440,
+    "lead_read.Mego_Reviews": 4460,
     "lead_new.Mego_Reviews": 34,
-    "lead_read.Deals3alMashy": 4440,
-    "lead_new.Deals3alMashy": 62,
-    "lead_read.EgyDiscounts": 2758,
+    "lead_read.Deals3alMashy": 4460,
+    "lead_new.Deals3alMashy": 64,
+    "lead_read.EgyDiscounts": 2769,
     "lead_new.EgyDiscounts": 46,
-    "lead_read.AmazonEgyptOffers": 4440,
-    "lead_new.AmazonEgyptOffers": 14,
-    "direct_image_source": 66,
+    "lead_read.AmazonEgyptOffers": 4460,
+    "lead_new.AmazonEgyptOffers": 15,
+    "direct_image_source": 68,
     "lead_published.AmazonEgyptOffers": 7,
-    "direct_single": 78,
-    "fb_skipped_cap": 78,
+    "direct_single": 80,
+    "fb_skipped_cap": 80,
     "direct_split": 106,
     "skip_on_channel": 53,
     "direct_skip_review": 14,
     "lead_published.Mego_Reviews": 19,
-    "lead_published.Deals3alMashy": 39,
+    "lead_published.Deals3alMashy": 41,
     "direct_image_source_split": 18,
     "lead_published.EgyDiscounts": 18,
-    "direct_deferred_run_cap": 34,
+    "direct_deferred_run_cap": 35,
     "direct_skip_duplicate_product": 9,
     "direct_edited_reprocess": 4,
     "direct_skip_quiet": 9,
@@ -19649,23 +19657,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T18:06:11+02:00",
+   "at": "2026-12-27T18:10:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 2,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 0,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 2,
     "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
+    "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
-    "lead_published.Deals3alMashy": 1,
-    "direct_deferred_run_cap": 2,
     "lead_read.EgyDiscounts": 11,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -27265,6 +27271,14 @@
    "Deals3alMashy/19917": {
     "h": "11f1d87b99db82ea",
     "t": 1798387545.428028
+   },
+   "Deals3alMashy/19918": {
+    "h": "da4f3e818e9ce86f",
+    "t": 1798387827.9491308
+   },
+   "Deals3alMashy/19919": {
+    "h": "0be89c0650d82bf5",
+    "t": 1798387827.9491308
    }
   },
   "done": {
@@ -37427,6 +37441,24 @@
       "price": 625.0
      }
     }
+   },
+   "Deals3alMashy/19918": {
+    "t": 1798387827.9491308,
+    "deals": {
+     "B07FZPPXHQ": {
+      "seg": "785810e677f8f8a9",
+      "price": 60.0
+     }
+    }
+   },
+   "Deals3alMashy/19919": {
+    "t": 1798387827.9491308,
+    "deals": {
+     "B07F5SCDD3": {
+      "seg": "6b3d0511eca673da",
+      "price": 174.0
+     }
+    }
    }
   },
   "repairs": {
@@ -37454,28 +37486,6 @@
    }
   },
   "published": {
-   "3788": {
-    "fp": "نشا ذره نقي ايزي كوك من حلو الشام،|22.00",
-    "hash": "f2fb6912e3370f9e",
-    "t": 1798120223.969978,
-    "asin": "B0G4XV84Q4",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0G4XV84Q4?tag=offershunte0f-21",
-    "price": 22.0,
-    "list_price": 32.0,
-    "disc": 31
-   },
-   "3789": {
-    "fp": "ديدوس كوكيز الفواكه شيكولاته بيضاء 16 قطعه|95.50",
-    "hash": "63ce4d6d77ebbc03",
-    "t": 1798120831.2366903,
-    "asin": "B0F6N9VXQT",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0F6N9VXQT?tag=offershunte0f-21",
-    "price": 95.5,
-    "list_price": null,
-    "disc": 0
-   },
    "3790": {
     "fp": "كريم لتقويه والتحكم بتلف الشعر 400 مل من|214.00",
     "hash": "2b1200859a49fca7",
@@ -42953,6 +42963,28 @@
     "price": 625.0,
     "list_price": 1104.0,
     "disc": 43
+   },
+   "4288": {
+    "fp": "شاي اسود خرز من العروسه 250 جرام|60.00",
+    "hash": "654b6132c1384892",
+    "t": 1798387827.9491308,
+    "asin": "B07FZPPXHQ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07FZPPXHQ?tag=offershunte0f-21",
+    "price": 60.0,
+    "list_price": 79.0,
+    "disc": 24
+   },
+   "4289": {
+    "fp": "ميزان بشاشه lcd مصنوع من ستانلس ستيل فضي|174.00",
+    "hash": "68908b2ba83bc2dc",
+    "t": 1798387827.9491308,
+    "asin": "B07F5SCDD3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07F5SCDD3?tag=offershunte0f-21",
+    "price": 174.0,
+    "list_price": 351.0,
+    "disc": 50
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -48716,8 +48748,8 @@
     "250",
     "جرام"
    ],
-   "price": 60.5,
-   "t": 1798143330.622091,
+   "price": 60.0,
+   "t": 1798387827.9491308,
    "asin": "B07FZPPXHQ"
   },
   "B0DWTD7YVV": {
@@ -54675,6 +54707,28 @@
    "price": 625.0,
    "t": 1798387545.428028,
    "asin": "B09DPZPPS6"
+  },
+  "B07F5SCDD3": {
+   "tokens": [
+    "ميزان",
+    "بشاشه",
+    "lcd",
+    "مصنوع",
+    "من",
+    "ستانلس",
+    "ستيل",
+    "فضي",
+    "بسعه",
+    "500",
+    "غرام",
+    "يقيس",
+    "جرام",
+    "اونصه",
+    "حبه"
+   ],
+   "price": 174.0,
+   "t": 1798387827.9491308,
+   "asin": "B07F5SCDD3"
   }
  },
  "price_history": {
