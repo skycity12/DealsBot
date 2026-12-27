@@ -5357,8 +5357,8 @@
    "t": 1796565802.9822652
   },
   "B018QZ9HHM": {
-   "price": 32.0,
-   "t": 1796567156.6866503
+   "price": 33.95,
+   "t": 1798389340.4449742
   },
   "B08YN6HRGJ": {
    "price": 312.0,
@@ -13875,6 +13875,10 @@
   "B07F5SCDD3": {
    "price": 174.0,
    "t": 1798387845.3074355
+  },
+  "grp:46f9b2b4d73a623c": {
+   "price": 1.0,
+   "t": 1798389357.6961498
   }
  },
  "fps": {
@@ -16941,11 +16945,11 @@
   "10 فوط ميكروفايبر للمطبخ والسياره|99.00": 1798387545.428028,
   "قطاعه طعام اكسبرس 120 سعه 350 مل من|625.00": 1798387545.428028,
   "شاي اسود خرز من العروسه 250 جرام|60.00": 1798387827.9491308,
-  "ميزان بشاشه lcd مصنوع من ستانلس ستيل فضي|174.00": 1798387827.9491308
+  "ميزان بشاشه lcd مصنوع من ستانلس ستيل فضي|174.00": 1798387827.9491308,
+  "سكر زمزم 1 كجم|33.95": 1798389330.1445527
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14471": 1798129832.431844,
    "Mego_Reviews/34957": 1798130731.6166747,
    "Deals3alMashy/19669": 1798131032.1948647,
    "Deals3alMashy/19670": 1798131032.1948647,
@@ -17617,7 +17621,10 @@
    "Deals3alMashy/19918": 1798387827.9491308,
    "Deals3alMashy/19919": 1798387827.9491308,
    "AmazonEgyptOffers/24595": 1798388131.2925425,
-   "Mego_Reviews/35088": 1798388737.596268
+   "Mego_Reviews/35088": 1798388737.596268,
+   "AmazonEgyptOffers/24596": 1798389330.1445527,
+   "AmazonEgyptOffers/24597": 1798389330.1445527,
+   "AmazonEgyptOffers/24598": 1798389330.1445527
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19627,37 +19634,37 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 4540,
+    "lead_read.Mego_Reviews": 4560,
     "lead_new.Mego_Reviews": 35,
-    "lead_read.Deals3alMashy": 4540,
+    "lead_read.Deals3alMashy": 4560,
     "lead_new.Deals3alMashy": 64,
-    "lead_read.EgyDiscounts": 2813,
+    "lead_read.EgyDiscounts": 2824,
     "lead_new.EgyDiscounts": 46,
-    "lead_read.AmazonEgyptOffers": 4540,
-    "lead_new.AmazonEgyptOffers": 16,
-    "direct_image_source": 68,
-    "lead_published.AmazonEgyptOffers": 7,
-    "direct_single": 80,
-    "fb_skipped_cap": 80,
+    "lead_read.AmazonEgyptOffers": 4560,
+    "lead_new.AmazonEgyptOffers": 21,
+    "direct_image_source": 70,
+    "lead_published.AmazonEgyptOffers": 9,
+    "direct_single": 81,
+    "fb_skipped_cap": 82,
     "direct_split": 108,
-    "skip_on_channel": 56,
+    "skip_on_channel": 57,
     "direct_skip_review": 14,
     "lead_published.Mego_Reviews": 19,
     "lead_published.Deals3alMashy": 41,
     "direct_image_source_split": 18,
     "lead_published.EgyDiscounts": 18,
-    "direct_deferred_run_cap": 35,
+    "direct_deferred_run_cap": 37,
     "direct_skip_duplicate_product": 9,
     "direct_edited_reprocess": 4,
     "direct_skip_quiet": 9,
-    "direct_grouped": 5,
+    "direct_grouped": 6,
     "direct_image_ok": 2,
     "direct_skip_duplicate_caption": 2,
     "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2026-12-27T18:30:31+02:00",
+   "at": "2026-12-27T18:36:05+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19666,7 +19673,14 @@
     "lead_read.EgyDiscounts": 11,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 5,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 1,
+    "fb_skipped_cap": 2,
+    "skip_on_channel": 1,
+    "direct_grouped": 1,
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -27282,6 +27296,18 @@
    "Mego_Reviews/35088": {
     "h": "bf2316efb97541c7",
     "t": 1798388737.596268
+   },
+   "AmazonEgyptOffers/24596": {
+    "h": "b8722b6a4b0d476d",
+    "t": 1798389330.1445527
+   },
+   "AmazonEgyptOffers/24597": {
+    "h": "b2f166a2715696e5",
+    "t": 1798389330.1445527
+   },
+   "AmazonEgyptOffers/24598": {
+    "h": "c71d7cbfa357144a",
+    "t": 1798389330.1445527
    }
   },
   "done": {
@@ -37484,6 +37510,33 @@
       "price": 12.7
      }
     }
+   },
+   "AmazonEgyptOffers/24596": {
+    "t": 1798389330.1445527,
+    "deals": {
+     "B018QZ9HHM": {
+      "seg": "794079b99b44ae9d",
+      "price": 33.95
+     }
+    }
+   },
+   "AmazonEgyptOffers/24597": {
+    "t": 1798389330.1445527,
+    "deals": {
+     "B0DTKB1JYN": {
+      "seg": "0c03ae7e53bfae90",
+      "price": 12.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24598": {
+    "t": 1798389330.1445527,
+    "deals": {
+     "grp:46f9b2b4d73a623c": {
+      "seg": "7416ba7117b9fbad",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -37511,28 +37564,6 @@
    }
   },
   "published": {
-   "3790": {
-    "fp": "كريم لتقويه والتحكم بتلف الشعر 400 مل من|214.00",
-    "hash": "2b1200859a49fca7",
-    "t": 1798121133.6814368,
-    "asin": "B0F2JB97CD",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0F2JB97CD?tag=offershunte0f-21",
-    "price": 214.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3791": {
-    "fp": "بلسم جليس اكوا ريفايف المرطب للشعر 360 مل|110.00",
-    "hash": "474d71afbe215df2",
-    "t": 1798121461.236518,
-    "asin": "B0DWG3KW1B",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0DWG3KW1B?tag=offershunte0f-21",
-    "price": 110.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3792": {
     "fp": "بستله 30 لتر موف مع ابيض|199.00",
     "hash": "670688af70b11b7e",
@@ -43010,6 +43041,28 @@
     "price": 174.0,
     "list_price": 351.0,
     "disc": 50
+   },
+   "4290": {
+    "fp": "سكر زمزم 1 كجم|33.95",
+    "hash": "40330ffc4bc7faef",
+    "t": 1798389330.1445527,
+    "asin": "B018QZ9HHM",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B018QZ9HHM?tag=offershunte0f-21",
+    "price": 33.95,
+    "list_price": null,
+    "disc": 0
+   },
+   "4291": {
+    "fp": null,
+    "hash": "d34a3229b6739358",
+    "t": 1798389330.1445527,
+    "asin": "grp:46f9b2b4d73a623c",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=diva+shower+gel+2+liter&rh=p_36%3A12000-15000%2Cp_6%3AA1ZVRGNO5AYLOV%2Cp_123%3A18619658&dc=&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -54754,6 +54807,16 @@
    "price": 174.0,
    "t": 1798387827.9491308,
    "asin": "B07F5SCDD3"
+  },
+  "B018QZ9HHM": {
+   "tokens": [
+    "سكر",
+    "زمزم",
+    "كجم"
+   ],
+   "price": 33.95,
+   "t": 1798389330.1445527,
+   "asin": "B018QZ9HHM"
   }
  },
  "price_history": {
