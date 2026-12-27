@@ -5706,7 +5706,7 @@
   },
   "B08Y8XKKPR": {
    "price": 1005.0,
-   "t": 1798143033.2356052
+   "t": 1798373733.7849984
   },
   "B07W667LYY": {
    "price": 199.0,
@@ -16782,14 +16782,11 @@
   "تونه صلبه من دولفين، 200 جرام سهله الفتح|66.00": 1798372531.1695619,
   "ممسحه من ونكا مصنوعه من القطن والمعدن للارضيه|88.00": 1798372531.1695619,
   "مزيل دهون المطبخ من فريدا 550 جرام|52.00": 1798372832.6027756,
-  "لاب توب جيمينج hp victus موديل 15 fb3031ne|58499.00": 1798372832.6027756
+  "لاب توب جيمينج hp victus موديل 15 fb3031ne|58499.00": 1798372832.6027756,
+  "قطاعه ch 400m من تورنيدو|1005.00": 1798373728.923227
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34943": 1798114529.125619,
-   "AmazonEgyptOffers/24375": 1798114529.125619,
-   "AmazonEgyptOffers/24376": 1798114529.125619,
-   "AmazonEgyptOffers/24377": 1798114529.125619,
    "Mego_Reviews/34944": 1798114826.7794023,
    "Deals3alMashy/19646": 1798115434.0629869,
    "Deals3alMashy/19647": 1798115434.0629869,
@@ -17466,7 +17463,8 @@
    "Deals3alMashy/19887": 1798372531.1695619,
    "Mego_Reviews/35075": 1798372832.6027756,
    "EgyDiscounts/14599": 1798372832.6027756,
-   "EgyDiscounts/14600": 1798372832.6027756
+   "EgyDiscounts/14600": 1798372832.6027756,
+   "Mego_Reviews/35076": 1798373728.923227
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19476,22 +19474,22 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 3480,
-    "lead_new.Mego_Reviews": 19,
-    "lead_read.Deals3alMashy": 3480,
+    "lead_read.Mego_Reviews": 3500,
+    "lead_new.Mego_Reviews": 20,
+    "lead_read.Deals3alMashy": 3500,
     "lead_new.Deals3alMashy": 21,
-    "lead_read.EgyDiscounts": 2083,
+    "lead_read.EgyDiscounts": 2097,
     "lead_new.EgyDiscounts": 28,
-    "lead_read.AmazonEgyptOffers": 3480,
+    "lead_read.AmazonEgyptOffers": 3500,
     "lead_new.AmazonEgyptOffers": 7,
-    "direct_image_source": 32,
+    "direct_image_source": 33,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 37,
-    "fb_skipped_cap": 38,
+    "direct_single": 38,
+    "fb_skipped_cap": 39,
     "direct_split": 59,
     "skip_on_channel": 24,
     "direct_skip_review": 9,
-    "lead_published.Mego_Reviews": 11,
+    "lead_published.Mego_Reviews": 12,
     "lead_published.Deals3alMashy": 17,
     "direct_image_source_split": 9,
     "lead_published.EgyDiscounts": 11,
@@ -19503,10 +19501,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T14:10:33+02:00",
+   "at": "2026-12-27T14:15:44+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 14,
@@ -26884,6 +26886,10 @@
    "EgyDiscounts/14600": {
     "h": "44fa6c9812dc1e2f",
     "t": 1798372832.6027756
+   },
+   "Mego_Reviews/35076": {
+    "h": "bfcfcacab49a0c4e",
+    "t": 1798373728.923227
    }
   },
   "done": {
@@ -36481,6 +36487,15 @@
       "price": 58499.0
      }
     }
+   },
+   "Mego_Reviews/35076": {
+    "t": 1798373728.923227,
+    "deals": {
+     "B08Y8XKKPR": {
+      "seg": "52c783207d762357",
+      "price": 1005.0
+     }
+    }
    }
   },
   "repairs": {
@@ -36508,17 +36523,6 @@
    }
   },
   "published": {
-   "3746": {
-    "fp": "مجموعه لعب عروسات لزوجان الموضه ستار جيرل لافلي|204.00",
-    "hash": "f6b75408355d6a55",
-    "t": 1798108531.2703993,
-    "asin": "B0GZCWKQMZ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GZCWKQMZ?tag=offershunte0f-21",
-    "price": 204.0,
-    "list_price": 356.0,
-    "disc": 42
-   },
    "3747": {
     "fp": "كريم مرطب سكين اكتيف، 4 فيتامين سي ونياسيناميد،|155.00",
     "hash": "7a5ce779762ea0dd",
@@ -42005,6 +42009,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0HFG2DBRP?th=1&tag=offershunte0f-21",
     "price": 58499.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4246": {
+    "fp": "قطاعه ch 400m من تورنيدو|1005.00",
+    "hash": "a12a25bfc4e6e5b9",
+    "t": 1798373728.923227,
+    "asin": "B08Y8XKKPR",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08Y8XKKPR?tag=offershunte0f-21",
+    "price": 1005.0,
     "list_price": null,
     "disc": 0
    }
@@ -47711,17 +47726,14 @@
   },
   "B08Y8XKKPR": {
    "tokens": [
-    "كبه",
-    "تورنيدو",
-    "400",
-    "وات",
-    "لتر",
-    "موديل",
+    "قطاعه",
     "ch",
-    "400m"
+    "400m",
+    "من",
+    "تورنيدو"
    ],
    "price": 1005.0,
-   "t": 1798143026.9928992,
+   "t": 1798373728.923227,
    "asin": "B08Y8XKKPR"
   },
   "B0DKTTVCXF": {
