@@ -13691,6 +13691,14 @@
   "B0DQ8QTYGV": {
    "price": 470.0,
    "t": 1798329045.0168626
+  },
+  "B08WJMVT9Y": {
+   "price": 45.0,
+   "t": 1798359333.5678089
+  },
+  "B08X6FJY3F": {
+   "price": 485.0,
+   "t": 1798359371.0360634
   }
  },
  "fps": {
@@ -16701,7 +16709,9 @@
   "مروحه شفاط زجاج من هيرفي فينتو، 220 240|470.00": 1798329040.5185368,
   "ماوس لاسلكي m100 من rapoo|299.00": 1798348828.2839353,
   "كومبو كيبورد وماوس لاسلكي ضد المياه rapoo x1960|599.00": 1798348828.2839353,
-  "ماوس العاب سلكي rapoo n500|177.00": 1798349131.2275107
+  "ماوس العاب سلكي rapoo n500|177.00": 1798349131.2275107,
+  "منظف ارضيات برايحه الجريب فروت والاعشاب من ماكسيل|45.00": 1798359328.099309,
+  "برسيل جل بلاك 900 جرام مع باور ،|485.00": 1798359328.099309
  },
  "leads": {
   "posts": {
@@ -17402,7 +17412,9 @@
    "AmazonEgyptOffers/24586": 1798344330.6103148,
    "Mego_Reviews/35066": 1798349131.2275107,
    "Mego_Reviews/35067": 1798351527.6097448,
-   "Mego_Reviews/35068": 1798356930.946472
+   "Mego_Reviews/35068": 1798356930.946472,
+   "Deals3alMashy/19873": 1798359328.099309,
+   "Deals3alMashy/19874": 1798359328.099309
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19412,38 +19424,43 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 2520,
+    "lead_read.Mego_Reviews": 2540,
     "lead_new.Mego_Reviews": 13,
-    "lead_read.Deals3alMashy": 2520,
-    "lead_new.Deals3alMashy": 4,
-    "lead_read.EgyDiscounts": 1527,
+    "lead_read.Deals3alMashy": 2540,
+    "lead_new.Deals3alMashy": 7,
+    "lead_read.EgyDiscounts": 1539,
     "lead_new.EgyDiscounts": 16,
-    "lead_read.AmazonEgyptOffers": 2520,
+    "lead_read.AmazonEgyptOffers": 2540,
     "lead_new.AmazonEgyptOffers": 7,
-    "direct_image_source": 11,
+    "direct_image_source": 13,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 18,
-    "fb_skipped_cap": 18,
+    "direct_single": 20,
+    "fb_skipped_cap": 19,
     "direct_split": 44,
     "skip_on_channel": 17,
     "direct_skip_review": 2,
     "lead_published.Mego_Reviews": 7,
-    "lead_published.Deals3alMashy": 4,
+    "lead_published.Deals3alMashy": 6,
     "direct_image_source_split": 7,
     "lead_published.EgyDiscounts": 5,
-    "direct_deferred_run_cap": 11,
+    "direct_deferred_run_cap": 12,
     "direct_skip_duplicate_product": 1,
     "direct_edited_reprocess": 1,
     "direct_skip_quiet": 9
    }
   },
   "last_run": {
-   "at": "2026-12-27T10:10:41+02:00",
+   "at": "2026-12-27T10:16:18+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 12,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -26699,6 +26716,14 @@
    "Mego_Reviews/35068": {
     "h": "2e6130867ab1ce54",
     "t": 1798356930.946472
+   },
+   "Deals3alMashy/19873": {
+    "h": "b723cabfc5824c46",
+    "t": 1798359328.099309
+   },
+   "Deals3alMashy/19874": {
+    "h": "1d1c3e55393b77fe",
+    "t": 1798359328.099309
    }
   },
   "done": {
@@ -35978,6 +36003,24 @@
       "price": 404.0
      }
     }
+   },
+   "Deals3alMashy/19873": {
+    "t": 1798359328.099309,
+    "deals": {
+     "B08WJMVT9Y": {
+      "seg": "52a6446a0d899be0",
+      "price": 45.0
+     }
+    }
+   },
+   "Deals3alMashy/19874": {
+    "t": 1798359328.099309,
+    "deals": {
+     "B08X6FJY3F": {
+      "seg": "56e30347036d79ba",
+      "price": 485.0
+     }
+    }
    }
   },
   "repairs": {
@@ -36005,28 +36048,6 @@
    }
   },
   "published": {
-   "3723": {
-    "fp": "اداه خفق اللبن، اله كهرباييه صغيره محموله|98.00",
-    "hash": "47a9aa1afe7a90bd",
-    "t": 1798067430.1593752,
-    "asin": "B09W4FRCG2",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09W4FRCG2?th=1&psc=1&tag=offershunte0f-21",
-    "price": 98.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3724": {
-    "fp": "مجفف شعر احترافي 4 في 1 pt v5|312.00",
-    "hash": "19ff774fa9ec4547",
-    "t": 1798069531.341367,
-    "asin": "B09H64Q28X",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09H64Q28X?tag=offershunte0f-21",
-    "price": 312.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3725": {
     "fp": "man zone fiber gel wax 125 ml extra|110.00",
     "hash": "fea473ab85e703d7",
@@ -41502,6 +41523,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0C6YMCYH9?th=1&tag=offershunte0f-21",
     "price": 177.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4223": {
+    "fp": "منظف ارضيات برايحه الجريب فروت والاعشاب من ماكسيل|45.00",
+    "hash": "c189693130d1d144",
+    "t": 1798359328.099309,
+    "asin": "B08WJMVT9Y",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJMVT9Y?th=1&tag=offershunte0f-21",
+    "price": 45.0,
+    "list_price": 62.0,
+    "disc": 27
+   },
+   "4224": {
+    "fp": "برسيل جل بلاك 900 جرام مع باور ،|485.00",
+    "hash": "b48b47d3fb137fc3",
+    "t": 1798359328.099309,
+    "asin": "B08X6FJY3F",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08X6FJY3F?tag=offershunte0f-21",
+    "price": 485.0,
     "list_price": null,
     "disc": 0
    }
@@ -52332,6 +52375,38 @@
    "price": 177.0,
    "t": 1798349131.2275107,
    "asin": "B0C6YMCYH9"
+  },
+  "B08WJMVT9Y": {
+   "tokens": [
+    "منظف",
+    "ارضيات",
+    "برايحه",
+    "الجريب",
+    "فروت",
+    "والاعشاب",
+    "من",
+    "ماكسيل",
+    "ماجيك",
+    "لتر"
+   ],
+   "price": 45.0,
+   "t": 1798359328.099309,
+   "asin": "B08WJMVT9Y"
+  },
+  "B08X6FJY3F": {
+   "tokens": [
+    "برسيل",
+    "جل",
+    "بلاك",
+    "900",
+    "جرام",
+    "مع",
+    "باور",
+    "كيلو"
+   ],
+   "price": 485.0,
+   "t": 1798359328.099309,
+   "asin": "B08X6FJY3F"
   }
  },
  "price_history": {
