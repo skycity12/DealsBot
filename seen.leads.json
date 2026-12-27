@@ -13803,6 +13803,14 @@
   "B0FN47JHR5": {
    "price": 442.0,
    "t": 1798378579.0057986
+  },
+  "B08WJMBH3C": {
+   "price": 54.0,
+   "t": 1798378833.3516848
+  },
+  "B0HNPD97TC": {
+   "price": 399.0,
+   "t": 1798378845.528473
   }
  },
  "fps": {
@@ -16845,12 +16853,13 @@
   "سناكس بروتين من بالانس 70جم|12.00": 1798377629.7175639,
   "قطعتين مشروب من مونستر|60.00": 1798377629.7175639,
   "مشروب v7 اناناس 300مل|12.70": 1798378556.5916994,
-  "مكمل بروتين الشوفان بكريمه الفراوله 900 جم من|442.00": 1798378556.5916994
+  "مكمل بروتين الشوفان بكريمه الفراوله 900 جم من|442.00": 1798378556.5916994,
+  "اكسترا هايجين مناديل مبلله لافندر 80 منديل|54.00": 1798378827.531325,
+  "حذاء ركض رمادي من القماش الشبكي المنسوج برباط،|399.00": 1798378827.531325
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14464": 1798121461.236518,
-   "AmazonEgyptOffers/24389": 1798119629.3579261,
    "Deals3alMashy/19659": 1798120223.969978,
    "EgyDiscounts/14465": 1798120831.2366903,
    "AmazonEgyptOffers/24390": 1798120831.2366903,
@@ -17516,7 +17525,9 @@
    "EgyDiscounts/14606": 1798377929.1826477,
    "Deals3alMashy/19897": 1798378230.6184735,
    "Mego_Reviews/35080": 1798378556.5916994,
-   "Mego_Reviews/35081": 1798378556.5916994
+   "Mego_Reviews/35081": 1798378556.5916994,
+   "Deals3alMashy/19898": 1798378827.531325,
+   "Deals3alMashy/19899": 1798378827.531325
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19526,23 +19537,23 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 3820,
+    "lead_read.Mego_Reviews": 3840,
     "lead_new.Mego_Reviews": 27,
-    "lead_read.Deals3alMashy": 3820,
-    "lead_new.Deals3alMashy": 33,
-    "lead_read.EgyDiscounts": 2322,
+    "lead_read.Deals3alMashy": 3840,
+    "lead_new.Deals3alMashy": 35,
+    "lead_read.EgyDiscounts": 2336,
     "lead_new.EgyDiscounts": 42,
-    "lead_read.AmazonEgyptOffers": 3820,
+    "lead_read.AmazonEgyptOffers": 3840,
     "lead_new.AmazonEgyptOffers": 7,
-    "direct_image_source": 43,
+    "direct_image_source": 45,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 54,
-    "fb_skipped_cap": 55,
+    "direct_single": 56,
+    "fb_skipped_cap": 57,
     "direct_split": 97,
     "skip_on_channel": 39,
     "direct_skip_review": 10,
     "lead_published.Mego_Reviews": 17,
-    "lead_published.Deals3alMashy": 23,
+    "lead_published.Deals3alMashy": 25,
     "direct_image_source_split": 15,
     "lead_published.EgyDiscounts": 17,
     "direct_deferred_run_cap": 26,
@@ -19555,20 +19566,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T15:36:29+02:00",
+   "at": "2026-12-27T15:40:53+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 2,
-    "direct_split": 2,
-    "skip_on_channel": 1,
-    "direct_image_source_split": 1,
-    "lead_published.Mego_Reviews": 2,
+    "lead_new.Mego_Reviews": 0,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_image_source": 1,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 14,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -27028,6 +27035,14 @@
    "Mego_Reviews/35081": {
     "h": "86b808f2c3a2aa5c",
     "t": 1798378556.5916994
+   },
+   "Deals3alMashy/19898": {
+    "h": "211ccc1fd00845c6",
+    "t": 1798378827.531325
+   },
+   "Deals3alMashy/19899": {
+    "h": "599a8e7f353e69c5",
+    "t": 1798378827.531325
    }
   },
   "done": {
@@ -36850,6 +36865,24 @@
       "price": 442.0
      }
     }
+   },
+   "Deals3alMashy/19898": {
+    "t": 1798378827.531325,
+    "deals": {
+     "B08WJMBH3C": {
+      "seg": "49472a9b6af5e05d",
+      "price": 54.0
+     }
+    }
+   },
+   "Deals3alMashy/19899": {
+    "t": 1798378827.531325,
+    "deals": {
+     "B0HNPD97TC": {
+      "seg": "7093d8fcf42a6cf2",
+      "price": 399.0
+     }
+    }
    }
   },
   "repairs": {
@@ -36877,28 +36910,6 @@
    }
   },
   "published": {
-   "3764": {
-    "fp": "مقوي اشاره واي فاي 300 ميجابت في الثانيه|650.00",
-    "hash": "5af724e9e0708a24",
-    "t": 1798113928.3723676,
-    "asin": "B00AHXXJVW",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B00AHXXJVW?th=1&tag=offershunte0f-21",
-    "price": 650.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3765": {
-    "fp": "اورجاكيرا لوشن حمايه من الشمس 200مل|95.00",
-    "hash": "04baa07241510bc6",
-    "t": 1798114529.125619,
-    "asin": "B0H23KXC4N",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H23KXC4N?tag=offershunte0f-21",
-    "price": 95.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3766": {
     "fp": "مكمل غذايي ميز بتركيبه الاحماض الامينيه بنكهه البطيخ،|829.90",
     "hash": "a645068a318281ad",
@@ -42374,6 +42385,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FN47JHR5?tag=offershunte0f-21",
     "price": 442.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4264": {
+    "fp": "اكسترا هايجين مناديل مبلله لافندر 80 منديل|54.00",
+    "hash": "5a34f19813ac732d",
+    "t": 1798378827.531325,
+    "asin": "B08WJMBH3C",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJMBH3C?tag=offershunte0f-21",
+    "price": 54.0,
+    "list_price": 82.0,
+    "disc": 34
+   },
+   "4265": {
+    "fp": "حذاء ركض رمادي من القماش الشبكي المنسوج برباط،|399.00",
+    "hash": "4990f79d87388a75",
+    "t": 1798378827.531325,
+    "asin": "B0HNPD97TC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HNPD97TC?th=1&psc=1&tag=offershunte0f-21",
+    "price": 399.0,
     "list_price": null,
     "disc": 0
    }
@@ -53665,6 +53698,37 @@
    "price": 442.0,
    "t": 1798378556.5916994,
    "asin": "B0FN47JHR5"
+  },
+  "B08WJMBH3C": {
+   "tokens": [
+    "اكسترا",
+    "هايجين",
+    "مناديل",
+    "مبلله",
+    "لافندر",
+    "80",
+    "منديل"
+   ],
+   "price": 54.0,
+   "t": 1798378827.531325,
+   "asin": "B08WJMBH3C"
+  },
+  "B0HNPD97TC": {
+   "tokens": [
+    "حذاء",
+    "ركض",
+    "رمادي",
+    "من",
+    "القماش",
+    "الشبكي",
+    "المنسوج",
+    "برباط",
+    "مقاس",
+    "44"
+   ],
+   "price": 399.0,
+   "t": 1798378827.531325,
+   "asin": "B0HNPD97TC"
   }
  },
  "price_history": {
