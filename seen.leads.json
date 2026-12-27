@@ -10677,8 +10677,8 @@
    "t": 1797778839.0730033
   },
   "B0BVMX2YP5": {
-   "price": 68.4,
-   "t": 1797780047.8983362
+   "price": 68.0,
+   "t": 1798376437.4291184
   },
   "B07VRSTQ7Z": {
    "price": 46.0,
@@ -16824,12 +16824,11 @@
   "شريط مقاومه باور ريسيستانس عملي ومرن جدا للياقه|128.00": 1798375527.534959,
   "زجاجه مياه معزوله بتفريغ الهواء سعه 800 مل|199.00": 1798375841.7331262,
   "و 90 الف|75999.00": 1798375841.7331262,
-  "ضمان دولي خزان مياه 220 مل مع وظيفه|1534.00": 1798376129.8076386
+  "ضمان دولي خزان مياه 220 مل مع وظيفه|1534.00": 1798376129.8076386,
+  "غراء خشب ممتاز بولبوند من فيفيكول 900 جم|68.00": 1798376431.6567488
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34946": 1798117233.0372546,
-   "Deals3alMashy/19658": 1798117233.0372546,
    "Mego_Reviews/34947": 1798117532.0217333,
    "EgyDiscounts/14463": 1798117532.0217333,
    "AmazonEgyptOffers/24385": 1798117532.0217333,
@@ -17493,7 +17492,9 @@
    "Deals3alMashy/19894": 1798375841.7331262,
    "EgyDiscounts/14601": 1798375841.7331262,
    "EgyDiscounts/14603": 1798375841.7331262,
-   "EgyDiscounts/14604": 1798376129.8076386
+   "EgyDiscounts/14604": 1798376129.8076386,
+   "Mego_Reviews/35077": 1798376431.6567488,
+   "EgyDiscounts/14605": 1798376431.6567488
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19503,22 +19504,22 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 3660,
-    "lead_new.Mego_Reviews": 20,
-    "lead_read.Deals3alMashy": 3660,
+    "lead_read.Mego_Reviews": 3680,
+    "lead_new.Mego_Reviews": 21,
+    "lead_read.Deals3alMashy": 3680,
     "lead_new.Deals3alMashy": 28,
-    "lead_read.EgyDiscounts": 2210,
-    "lead_new.EgyDiscounts": 39,
-    "lead_read.AmazonEgyptOffers": 3660,
+    "lead_read.EgyDiscounts": 2224,
+    "lead_new.EgyDiscounts": 40,
+    "lead_read.AmazonEgyptOffers": 3680,
     "lead_new.AmazonEgyptOffers": 7,
     "direct_image_source": 40,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 49,
-    "fb_skipped_cap": 51,
-    "direct_split": 88,
-    "skip_on_channel": 30,
+    "direct_single": 50,
+    "fb_skipped_cap": 52,
+    "direct_split": 91,
+    "skip_on_channel": 31,
     "direct_skip_review": 10,
-    "lead_published.Mego_Reviews": 12,
+    "lead_published.Mego_Reviews": 13,
     "lead_published.Deals3alMashy": 23,
     "direct_image_source_split": 13,
     "lead_published.EgyDiscounts": 17,
@@ -19527,24 +19528,26 @@
     "direct_edited_reprocess": 2,
     "direct_skip_quiet": 9,
     "direct_grouped": 5,
-    "direct_image_ok": 1
+    "direct_image_ok": 2,
+    "direct_skip_duplicate_caption": 2
    }
   },
   "last_run": {
-   "at": "2026-12-27T14:55:55+02:00",
+   "at": "2026-12-27T15:00:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_split": 3,
+    "direct_image_ok": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "direct_skip_duplicate_caption": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 14,
     "lead_new.EgyDiscounts": 1,
-    "direct_split": 2,
-    "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_image_ok": 1,
+    "skip_on_channel": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -26962,6 +26965,14 @@
    "EgyDiscounts/14604": {
     "h": "5c51fb9fe27fdc65",
     "t": 1798376129.8076386
+   },
+   "Mego_Reviews/35077": {
+    "h": "99f0bfe2d5dbc8e3",
+    "t": 1798376431.6567488
+   },
+   "EgyDiscounts/14605": {
+    "h": "c77c6124f59451c1",
+    "t": 1798376431.6567488
    }
   },
   "done": {
@@ -36678,6 +36689,32 @@
       "price": 839.0
      }
     }
+   },
+   "Mego_Reviews/35077": {
+    "t": 1798376431.6567488,
+    "deals": {
+     "B0BVMX2YP5": {
+      "seg": "b13a819d25ee4f15",
+      "price": 68.0
+     },
+     "B09VTDLMZC": {
+      "seg": "4d521e4d62c5ab39",
+      "price": 68.0
+     },
+     "B0DMKJ4Q38": {
+      "seg": "827c22a70b5fac3c",
+      "price": 68.0
+     }
+    }
+   },
+   "EgyDiscounts/14605": {
+    "t": 1798376431.6567488,
+    "deals": {
+     "B0CJRLRMN2": {
+      "seg": "b77e451f428224e7",
+      "price": 1028.0
+     }
+    }
    }
   },
   "repairs": {
@@ -36705,17 +36742,6 @@
    }
   },
   "published": {
-   "3759": {
-    "fp": null,
-    "hash": "4be0f4e4a44e3ada",
-    "t": 1798112428.5974288,
-    "asin": "grp:c747d3ca1a3699e4",
-    "img": "source",
-    "link": "https://www.amazon.eg/-/ar/gp/goldbox?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3760": {
     "fp": "شوايه جرانيت 28 سم من كوكين عبود رمادي|859.00",
     "hash": "1e444a2507ffe949",
@@ -42202,6 +42228,17 @@
     "img": "amazon",
     "link": "https://www.amazon.eg/dp/B0FHKPPJNP?th=1&tag=offershunte0f-21",
     "price": 839.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4259": {
+    "fp": "غراء خشب ممتاز بولبوند من فيفيكول 900 جم|68.00",
+    "hash": "a169bc15cda36cb9",
+    "t": 1798376431.6567488,
+    "asin": "B0BVMX2YP5",
+    "img": "amazon",
+    "link": "https://www.amazon.eg/dp/B0BVMX2YP5?tag=offershunte0f-21",
+    "price": 68.0,
     "list_price": null,
     "disc": 0
    }
@@ -53427,6 +53464,21 @@
    "price": 1534.0,
    "t": 1798376129.8076386,
    "asin": "B086KFNMG3"
+  },
+  "B0BVMX2YP5": {
+   "tokens": [
+    "غراء",
+    "خشب",
+    "ممتاز",
+    "بولبوند",
+    "من",
+    "فيفيكول",
+    "900",
+    "جم"
+   ],
+   "price": 68.0,
+   "t": 1798376431.6567488,
+   "asin": "B0BVMX2YP5"
   }
  },
  "price_history": {
