@@ -13919,6 +13919,10 @@
   "B09V51WF73": {
    "price": 40.0,
    "t": 1798395667.2462933
+  },
+  "B07PLSDPYN": {
+   "price": 169.0,
+   "t": 1798395941.2037861
   }
  },
  "fps": {
@@ -16998,12 +17002,11 @@
   "وسادات ما بعد الولاده فايقه الامتصاص من دراي|60.76": 1798394740.751556,
   "سكين متعدد الاستخدامات من خليط الالومنيوم وزن 52|44.00": 1798394740.751556,
   "معجون فلفل احمر من جوشوجانج، 1 كجم|450.00": 1798395643.6091902,
-  "توابل بطاطس من كنور، عبوه من 10 قطع|40.00": 1798395643.6091902
+  "توابل بطاطس من كنور، عبوه من 10 قطع|40.00": 1798395643.6091902,
+  "كابل usb من يوجرين بطول 1 متر متوافق|169.00": 1798395932.8758888
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19681": 1798136729.1043832,
-   "Deals3alMashy/19682": 1798136729.1043832,
    "Deals3alMashy/19683": 1798137028.5933619,
    "Deals3alMashy/19684": 1798137350.0408418,
    "Deals3alMashy/19685": 1798137350.0408418,
@@ -17662,7 +17665,9 @@
    "EgyDiscounts/14620": 1798395331.4161325,
    "Mego_Reviews/35093": 1798395643.6091902,
    "Deals3alMashy/19930": 1798395643.6091902,
-   "AmazonEgyptOffers/24605": 1798395643.6091902
+   "AmazonEgyptOffers/24605": 1798395643.6091902,
+   "Mego_Reviews/35094": 1798395932.8758888,
+   "Deals3alMashy/19931": 1798395932.8758888
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19672,27 +19677,27 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 4980,
-    "lead_new.Mego_Reviews": 40,
-    "lead_read.Deals3alMashy": 4980,
-    "lead_new.Deals3alMashy": 75,
-    "lead_read.EgyDiscounts": 3039,
+    "lead_read.Mego_Reviews": 5000,
+    "lead_new.Mego_Reviews": 41,
+    "lead_read.Deals3alMashy": 5000,
+    "lead_new.Deals3alMashy": 76,
+    "lead_read.EgyDiscounts": 3049,
     "lead_new.EgyDiscounts": 49,
-    "lead_read.AmazonEgyptOffers": 4980,
+    "lead_read.AmazonEgyptOffers": 5000,
     "lead_new.AmazonEgyptOffers": 30,
-    "direct_image_source": 86,
+    "direct_image_source": 87,
     "lead_published.AmazonEgyptOffers": 14,
-    "direct_single": 95,
-    "fb_skipped_cap": 99,
+    "direct_single": 96,
+    "fb_skipped_cap": 100,
     "direct_split": 116,
     "skip_on_channel": 61,
     "direct_skip_review": 15,
     "lead_published.Mego_Reviews": 21,
-    "lead_published.Deals3alMashy": 50,
+    "lead_published.Deals3alMashy": 51,
     "direct_image_source_split": 20,
     "lead_published.EgyDiscounts": 20,
     "direct_deferred_run_cap": 39,
-    "direct_skip_duplicate_product": 13,
+    "direct_skip_duplicate_product": 14,
     "direct_edited_reprocess": 4,
     "direct_skip_quiet": 9,
     "direct_grouped": 10,
@@ -19702,25 +19707,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T20:21:16+02:00",
+   "at": "2026-12-27T20:25:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "direct_skip_duplicate_product": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "direct_split": 4,
-    "direct_image_source_split": 1,
+    "direct_image_source": 1,
     "lead_published.Deals3alMashy": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_skip_duplicate_caption": 3,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 10,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -27448,6 +27449,14 @@
    "AmazonEgyptOffers/24605": {
     "h": "77d1689dcf20855d",
     "t": 1798395643.6091902
+   },
+   "Mego_Reviews/35094": {
+    "h": "f6f7fb77391d9aaa",
+    "t": 1798395932.8758888
+   },
+   "Deals3alMashy/19931": {
+    "h": "a49dcbb71f23aa36",
+    "t": 1798395932.8758888
    }
   },
   "done": {
@@ -37922,6 +37931,24 @@
       "price": 40.0
      }
     }
+   },
+   "Mego_Reviews/35094": {
+    "t": 1798395932.8758888,
+    "deals": {
+     "B0FRN8J85X": {
+      "seg": "e343d0a56cb2e514",
+      "price": 249.0
+     }
+    }
+   },
+   "Deals3alMashy/19931": {
+    "t": 1798395932.8758888,
+    "deals": {
+     "B07PLSDPYN": {
+      "seg": "adc84fea2c3f5853",
+      "price": 169.0
+     }
+    }
    }
   },
   "repairs": {
@@ -37949,17 +37976,6 @@
    }
   },
   "published": {
-   "3810": {
-    "fp": "بيركس حله مدوره 3 20 لتر مع الغطاء|918.33",
-    "hash": "0a6413c468c4ceca",
-    "t": 1798129246.8491833,
-    "asin": "B073D5G77H",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B073D5G77H?tag=offershunte0f-21",
-    "price": 918.33,
-    "list_price": null,
-    "disc": 0
-   },
    "3811": {
     "fp": "ساعه دانيال كلاين الاصليه موديل dk 1 13656|2038.00",
     "hash": "62cf91b23cf6940d",
@@ -43448,6 +43464,17 @@
     "price": 40.0,
     "list_price": null,
     "disc": 0
+   },
+   "4310": {
+    "fp": "كابل usb من يوجرين بطول 1 متر متوافق|169.00",
+    "hash": "6a2e803b8f77685f",
+    "t": 1798395932.8758888,
+    "asin": "B07PLSDPYN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07PLSDPYN?th=1&tag=offershunte0f-21",
+    "price": 169.0,
+    "list_price": 289.0,
+    "disc": 41
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -55439,6 +55466,23 @@
    "price": 40.0,
    "t": 1798395643.6091902,
    "asin": "B09V51WF73"
+  },
+  "B07PLSDPYN": {
+   "tokens": [
+    "كابل",
+    "usb",
+    "من",
+    "يوجرين",
+    "بطول",
+    "متر",
+    "متوافق",
+    "مع",
+    "الهواتف",
+    "الذكيه"
+   ],
+   "price": 169.0,
+   "t": 1798395932.8758888,
+   "asin": "B07PLSDPYN"
   }
  },
  "price_history": {
