@@ -9414,7 +9414,7 @@
   },
   "B0CP7NV936": {
    "price": 405.0,
-   "t": 1798156539.121772
+   "t": 1798382737.531609
   },
   "B0GDH1Y584": {
    "price": 546.0,
@@ -11442,7 +11442,7 @@
   },
   "B0G53L24DF": {
    "price": 249.0,
-   "t": 1797958535.476485
+   "t": 1798382747.6095583
   },
   "B0GS2MMPT1": {
    "price": 1699.0,
@@ -16564,7 +16564,7 @@
   "ماكينه صنع السندوتشات kc1159 دي اس بي، 750|675.00": 1798154438.6533244,
   "فرشاه سيليكون لتنظيف زجاجات المياه بمقبض طويل من|14.00": 1798155632.4010487,
   "ديفاكتو شرابات رياضيه قطنيه للرجال من 3 قطع|99.00": 1798155929.4870467,
-  "شاحن من انكر بمنفذ usb متوافق مع ايفون|405.00": 1798156534.0072734,
+  "شاحن من انكر بمنفذ usb متوافق مع ايفون|405.00": 1798382729.8076043,
   "سماعات اذن داخليه طراز p41i بالغاء ضوضاء تكيفي|1965.00": 1798182331.4925776,
   "اوكسي 8 كجم 1 كجم|449.00": 1798183229.0105617,
   "شوكولاته داكنه بالبندق الفرعوني من ايفري مومنت|37.00": 1798185645.510418,
@@ -16878,12 +16878,11 @@
   "خلاط من الترازون، خلاط تجاري شديد التحمل 4500|1086.00": 1798379423.813017,
   "ساعه للرجال من سكيمي، 1818cmgn، كاموفلاج اخضر|699.00": 1798380933.474037,
   "محفظه جلد مستورده من خامه فاخره بسوسته قويه|391.00": 1798380933.474037,
-  "مزيج بن مطحون من لافازا تحميص متوسط ارابيكا|349.00": 1798382129.1337504
+  "مزيج بن مطحون من لافازا تحميص متوسط ارابيكا|349.00": 1798382129.1337504,
+  "شاحن حايط usb نوع سي بقدره 20 وات|249.00": 1798382729.8076043
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34950": 1798123529.4445095,
-   "Mego_Reviews/34951": 1798123529.4445095,
    "AmazonEgyptOffers/24395": 1798124130.7752247,
    "AmazonEgyptOffers/24396": 1798124130.7752247,
    "EgyDiscounts/14469": 1798124435.215701,
@@ -19559,26 +19558,26 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 4080,
+    "lead_read.Mego_Reviews": 4100,
     "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 4080,
-    "lead_new.Deals3alMashy": 43,
-    "lead_read.EgyDiscounts": 2499,
+    "lead_read.Deals3alMashy": 4100,
+    "lead_new.Deals3alMashy": 44,
+    "lead_read.EgyDiscounts": 2513,
     "lead_new.EgyDiscounts": 43,
-    "lead_read.AmazonEgyptOffers": 4080,
+    "lead_read.AmazonEgyptOffers": 4100,
     "lead_new.AmazonEgyptOffers": 10,
     "direct_image_source": 51,
     "lead_published.AmazonEgyptOffers": 4,
-    "direct_single": 63,
-    "fb_skipped_cap": 64,
-    "direct_split": 100,
+    "direct_single": 65,
+    "fb_skipped_cap": 66,
+    "direct_split": 103,
     "skip_on_channel": 45,
     "direct_skip_review": 11,
     "lead_published.Mego_Reviews": 17,
-    "lead_published.Deals3alMashy": 29,
-    "direct_image_source_split": 16,
+    "lead_published.Deals3alMashy": 31,
+    "direct_image_source_split": 18,
     "lead_published.EgyDiscounts": 18,
-    "direct_deferred_run_cap": 28,
+    "direct_deferred_run_cap": 29,
     "direct_skip_duplicate_product": 9,
     "direct_edited_reprocess": 3,
     "direct_skip_quiet": 9,
@@ -19588,13 +19587,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T16:40:32+02:00",
+   "at": "2026-12-27T16:45:56+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_split": 3,
+    "direct_image_source_split": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 14,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -37066,6 +37070,19 @@
       "price": 349.0
      }
     }
+   },
+   "Deals3alMashy/19906": {
+    "t": 1798382729.8076043,
+    "deals": {
+     "B0CP7NV936": {
+      "seg": "41988d8ba283bbcf",
+      "price": 405.0
+     },
+     "B0G53L24DF": {
+      "seg": "fb6135ab06b883e1",
+      "price": 249.0
+     }
+    }
    }
   },
   "repairs": {
@@ -37093,28 +37110,6 @@
    }
   },
   "published": {
-   "3773": {
-    "fp": "مسحوق غسيل برسيل يونيفرسال جل 35 غسله ،|280.00",
-    "hash": "62fe01b5f2340302",
-    "t": 1798115731.1727357,
-    "asin": "B09X4D56V7",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09X4D56V7?tag=offershunte0f-21",
-    "price": 280.0,
-    "list_price": 399.0,
-    "disc": 29
-   },
-   "3774": {
-    "fp": "حليب كورونا بالشوكولاته بستيفيا، حجم كبير 45 جم|48.00",
-    "hash": "35d4649536314369",
-    "t": 1798115731.1727357,
-    "asin": "B0GVKS8F7Q",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GVKS8F7Q?tag=offershunte0f-21",
-    "price": 48.0,
-    "list_price": 63.0,
-    "disc": 23
-   },
    "3775": {
     "fp": "بينجوين مروحه ستاند دواره رايعه 5 شفرات 18|1160.00",
     "hash": "6537e6613fb832ca",
@@ -42592,6 +42587,28 @@
     "price": 349.0,
     "list_price": 500.0,
     "disc": 30
+   },
+   "4273": {
+    "fp": "شاحن من انكر بمنفذ usb متوافق مع ايفون|405.00",
+    "hash": "dea1f9e46169137b",
+    "t": 1798382729.8076043,
+    "asin": "B0CP7NV936",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0CP7NV936?tag=offershunte0f-21",
+    "price": 405.0,
+    "list_price": 729.0,
+    "disc": 44
+   },
+   "4274": {
+    "fp": "شاحن حايط usb نوع سي بقدره 20 وات|249.00",
+    "hash": "a50950f1e606ea64",
+    "t": 1798382729.8076043,
+    "asin": "B0G53L24DF",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0G53L24DF?th=1&tag=offershunte0f-21",
+    "price": 249.0,
+    "list_price": 399.0,
+    "disc": 37
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -49046,7 +49063,7 @@
     "متعدده"
    ],
    "price": 405.0,
-   "t": 1798156534.0072734,
+   "t": 1798382729.8076043,
    "asin": "B0CP7NV936"
   },
   "B0F2B7N2NM": {
@@ -54053,6 +54070,29 @@
    "price": 349.0,
    "t": 1798382129.1337504,
    "asin": "B00T41Y1NS"
+  },
+  "B0G53L24DF": {
+   "tokens": [
+    "شاحن",
+    "حايط",
+    "usb",
+    "نوع",
+    "سي",
+    "بقدره",
+    "20",
+    "وات",
+    "من",
+    "اورايمو",
+    "ocw",
+    "5203e",
+    "بمنفذين",
+    "بي",
+    "دي",
+    "وكيو"
+   ],
+   "price": 249.0,
+   "t": 1798382729.8076043,
+   "asin": "B0G53L24DF"
   }
  },
  "price_history": {
