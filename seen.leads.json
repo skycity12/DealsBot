@@ -13959,6 +13959,10 @@
   "B08SG67GH8": {
    "price": 592.0,
    "t": 1798401346.2700753
+  },
+  "B0HF12JKR2": {
+   "price": 321.0,
+   "t": 1798401934.1269796
   }
  },
  "fps": {
@@ -17051,12 +17055,11 @@
   "جهاز ستيم شوت من بيسيل جهاز تنظيف بالبخار|4550.00": 1798400731.976815,
   "جل استحمام من دوش 1 لتر، ارجواني|74.00": 1798400731.976815,
   "بخاخ جسم للرجال من اكس، 150 مل، لون|115.00": 1798401032.141467,
-  "بطانيه منزليه فلانيل للاريكه من مينترا، بطانيه صوف|592.00": 1798401341.133269
+  "بطانيه منزليه فلانيل للاريكه من مينترا، بطانيه صوف|592.00": 1798401341.133269,
+  "رف احذيه بلاستيكي من 5 مستويات قابل للتكديس|321.00": 1798401928.5688252
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34965": 1798142729.3542695,
-   "Deals3alMashy/19693": 1798142729.3542695,
    "EgyDiscounts/14482": 1798143330.622091,
    "AmazonEgyptOffers/24427": 1798143026.9928992,
    "AmazonEgyptOffers/24428": 1798143330.622091,
@@ -17709,7 +17712,8 @@
    "Deals3alMashy/19940": 1798401032.141467,
    "Deals3alMashy/19941": 1798401032.141467,
    "AmazonEgyptOffers/24607": 1798401032.141467,
-   "Deals3alMashy/19942": 1798401341.133269
+   "Deals3alMashy/19942": 1798401341.133269,
+   "Deals3alMashy/19943": 1798401928.5688252
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19719,23 +19723,23 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 5400,
+    "lead_read.Mego_Reviews": 5420,
     "lead_new.Mego_Reviews": 47,
-    "lead_read.Deals3alMashy": 5400,
-    "lead_new.Deals3alMashy": 88,
-    "lead_read.EgyDiscounts": 3249,
+    "lead_read.Deals3alMashy": 5420,
+    "lead_new.Deals3alMashy": 89,
+    "lead_read.EgyDiscounts": 3259,
     "lead_new.EgyDiscounts": 51,
-    "lead_read.AmazonEgyptOffers": 5400,
+    "lead_read.AmazonEgyptOffers": 5420,
     "lead_new.AmazonEgyptOffers": 32,
-    "direct_image_source": 98,
+    "direct_image_source": 99,
     "lead_published.AmazonEgyptOffers": 14,
-    "direct_single": 110,
-    "fb_skipped_cap": 114,
+    "direct_single": 111,
+    "fb_skipped_cap": 115,
     "direct_split": 133,
     "skip_on_channel": 71,
     "direct_skip_review": 18,
     "lead_published.Mego_Reviews": 27,
-    "lead_published.Deals3alMashy": 58,
+    "lead_published.Deals3alMashy": 59,
     "direct_image_source_split": 24,
     "lead_published.EgyDiscounts": 22,
     "direct_deferred_run_cap": 40,
@@ -19749,12 +19753,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T22:00:33+02:00",
+   "at": "2026-12-27T22:05:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 10,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -27574,6 +27582,10 @@
    "Deals3alMashy/19942": {
     "h": "5b7a518630cf6c5c",
     "t": 1798401341.133269
+   },
+   "Deals3alMashy/19943": {
+    "h": "ba789deee5bc6cbe",
+    "t": 1798401928.5688252
    }
   },
   "done": {
@@ -38274,6 +38286,15 @@
       "price": 592.0
      }
     }
+   },
+   "Deals3alMashy/19943": {
+    "t": 1798401928.5688252,
+    "deals": {
+     "B0HF12JKR2": {
+      "seg": "113f1fbd5ecaea12",
+      "price": 321.0
+     }
+    }
    }
   },
   "repairs": {
@@ -38301,17 +38322,6 @@
    }
   },
   "published": {
-   "3826": {
-    "fp": null,
-    "hash": "190bc7b7216918de",
-    "t": 1798133130.660729,
-    "asin": "grp:a51b16e68302daea",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?i=audible&rh=n%3A215454597031%2Cp_n_feature_six_browse-bin%3A219336732031%2Cp_n_feature_twelve_browse-bin%3A219336748031&s=review-rank&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3827": {
     "fp": "موزع مياه ساخن وبارد مع خزانه من سوناي،|5318.00",
     "hash": "e557f8f8e8ba7050",
@@ -43800,6 +43810,17 @@
     "price": 592.0,
     "list_price": 740.0,
     "disc": 19
+   },
+   "4326": {
+    "fp": "رف احذيه بلاستيكي من 5 مستويات قابل للتكديس|321.00",
+    "hash": "330bd0ec0446fa4f",
+    "t": 1798401928.5688252,
+    "asin": "B0HF12JKR2",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HF12JKR2?tag=offershunte0f-21",
+    "price": 321.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -56015,6 +56036,24 @@
    "price": 592.0,
    "t": 1798401341.133269,
    "asin": "B08SG67GH8"
+  },
+  "B0HF12JKR2": {
+   "tokens": [
+    "رف",
+    "احذيه",
+    "بلاستيكي",
+    "من",
+    "مستويات",
+    "قابل",
+    "للتكديس",
+    "من",
+    "برو",
+    "بلاست",
+    "اسود"
+   ],
+   "price": 321.0,
+   "t": 1798401928.5688252,
+   "asin": "B0HF12JKR2"
   }
  },
  "price_history": {
