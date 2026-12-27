@@ -13979,6 +13979,14 @@
   "B09GGFYMPH": {
    "price": 79.0,
    "t": 1798406432.2736933
+  },
+  "B08WJPR6T6": {
+   "price": 44.56,
+   "t": 1798407340.734338
+  },
+  "B08WJLG7SM": {
+   "price": 36.09,
+   "t": 1798407352.9860952
   }
  },
  "fps": {
@@ -17076,11 +17084,12 @@
   "جهاز قياس السكر يويل 660|150.00": 1798403733.3046026,
   "خلاط يدوي من ويننج ستار، st 5554|582.05": 1798404030.2707384,
   "طقم بيجامه من سيزر|180.00": 1798405842.4347298,
-  "تيشرت للرجال من هيرو بيسيك|79.00": 1798406425.6228027
+  "تيشرت للرجال من هيرو بيسيك|79.00": 1798406425.6228027,
+  "رقايق شوفان سريعه التحضير من تريجو 350 جم|44.56": 1798407331.5476441,
+  "رقايق الشوفان حبوب كبيره من تريجو 350 جم|36.09": 1798407331.5476441
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34975": 1798148127.2778618,
    "Mego_Reviews/34976": 1798148427.5990438,
    "AmazonEgyptOffers/24433": 1798148726.7375686,
    "Mego_Reviews/34978": 1798149044.967897,
@@ -17713,7 +17722,9 @@
    "AmazonEgyptOffers/24609": 1798404030.2707384,
    "Mego_Reviews/35102": 1798405842.4347298,
    "Mego_Reviews/35103": 1798406425.6228027,
-   "AmazonEgyptOffers/24610": 1798407041.9282668
+   "AmazonEgyptOffers/24610": 1798407041.9282668,
+   "AmazonEgyptOffers/24611": 1798407331.5476441,
+   "AmazonEgyptOffers/24612": 1798407331.5476441
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19723,18 +19734,18 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 5760,
+    "lead_read.Mego_Reviews": 5780,
     "lead_new.Mego_Reviews": 50,
-    "lead_read.Deals3alMashy": 5760,
+    "lead_read.Deals3alMashy": 5780,
     "lead_new.Deals3alMashy": 90,
-    "lead_read.EgyDiscounts": 3407,
+    "lead_read.EgyDiscounts": 3415,
     "lead_new.EgyDiscounts": 51,
-    "lead_read.AmazonEgyptOffers": 5760,
-    "lead_new.AmazonEgyptOffers": 35,
-    "direct_image_source": 104,
-    "lead_published.AmazonEgyptOffers": 15,
-    "direct_single": 115,
-    "fb_skipped_cap": 120,
+    "lead_read.AmazonEgyptOffers": 5780,
+    "lead_new.AmazonEgyptOffers": 42,
+    "direct_image_source": 106,
+    "lead_published.AmazonEgyptOffers": 17,
+    "direct_single": 117,
+    "fb_skipped_cap": 122,
     "direct_split": 133,
     "skip_on_channel": 72,
     "direct_skip_review": 19,
@@ -19742,7 +19753,7 @@
     "lead_published.Deals3alMashy": 60,
     "direct_image_source_split": 24,
     "lead_published.EgyDiscounts": 22,
-    "direct_deferred_run_cap": 40,
+    "direct_deferred_run_cap": 45,
     "direct_skip_duplicate_product": 15,
     "direct_edited_reprocess": 5,
     "direct_skip_quiet": 9,
@@ -19753,7 +19764,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T23:30:47+02:00",
+   "at": "2026-12-27T23:36:12+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19762,8 +19773,12 @@
     "lead_read.EgyDiscounts": 8,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_skip_review": 1
+    "lead_new.AmazonEgyptOffers": 7,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 5
    }
   },
   "block_log": [
@@ -27611,6 +27626,14 @@
    "AmazonEgyptOffers/24610": {
     "h": "a46262848b1141d3",
     "t": 1798407041.9282668
+   },
+   "AmazonEgyptOffers/24611": {
+    "h": "333e0fd84f33c4c5",
+    "t": 1798407331.5476441
+   },
+   "AmazonEgyptOffers/24612": {
+    "h": "84e2053f56da04e2",
+    "t": 1798407331.5476441
    }
   },
   "done": {
@@ -38383,6 +38406,24 @@
       "price": 7.2
      }
     }
+   },
+   "AmazonEgyptOffers/24611": {
+    "t": 1798407331.5476441,
+    "deals": {
+     "B08WJPR6T6": {
+      "seg": "54e6cfaf7c2ce9b1",
+      "price": 44.56
+     }
+    }
+   },
+   "AmazonEgyptOffers/24612": {
+    "t": 1798407331.5476441,
+    "deals": {
+     "B08WJLG7SM": {
+      "seg": "b765f7b75cbe579b",
+      "price": 36.09
+     }
+    }
    }
   },
   "repairs": {
@@ -38410,28 +38451,6 @@
    }
   },
   "published": {
-   "3832": {
-    "fp": "سيروم فيتامين اكتيف سي جي من افين|800.00",
-    "hash": "e0eb94f7c586fc9c",
-    "t": 1798134051.5317733,
-    "asin": "B0CNKJTV1X",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CNKJTV1X?psc=1&tag=offershunte0f-21",
-    "price": 800.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3833": {
-    "fp": null,
-    "hash": "45da23628b425b1e",
-    "t": 1798134326.6039913,
-    "asin": "grp:4a248ef9ab0f0ebb",
-    "img": "source",
-    "link": "https://www.amazon.eg/-/en/promotion/psp/A3FN85MPLLOCWE?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3834": {
     "fp": "موزع مياه pd001 مع 3 حنفيات وثلاجه مدمجه|6655.00",
     "hash": "43b010da987b7b3d",
@@ -43907,6 +43926,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B09GGFYMPH?th=1&psc=1&tag=offershunte0f-21",
     "price": 79.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4332": {
+    "fp": "رقايق شوفان سريعه التحضير من تريجو 350 جم|44.56",
+    "hash": "79a3c4eb12cb2e11",
+    "t": 1798407331.5476441,
+    "asin": "B08WJPR6T6",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJPR6T6?tag=offershunte0f-21",
+    "price": 44.56,
+    "list_price": null,
+    "disc": 0
+   },
+   "4333": {
+    "fp": "رقايق الشوفان حبوب كبيره من تريجو 350 جم|36.09",
+    "hash": "a67633810a77db63",
+    "t": 1798407331.5476441,
+    "asin": "B08WJLG7SM",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJLG7SM?tag=offershunte0f-21",
+    "price": 36.09,
     "list_price": null,
     "disc": 0
    }
@@ -56191,6 +56232,36 @@
    "price": 79.0,
    "t": 1798406425.6228027,
    "asin": "B09GGFYMPH"
+  },
+  "B08WJPR6T6": {
+   "tokens": [
+    "رقايق",
+    "شوفان",
+    "سريعه",
+    "التحضير",
+    "من",
+    "تريجو",
+    "350",
+    "جم"
+   ],
+   "price": 44.56,
+   "t": 1798407331.5476441,
+   "asin": "B08WJPR6T6"
+  },
+  "B08WJLG7SM": {
+   "tokens": [
+    "رقايق",
+    "الشوفان",
+    "حبوب",
+    "كبيره",
+    "من",
+    "تريجو",
+    "350",
+    "جم"
+   ],
+   "price": 36.09,
+   "t": 1798407331.5476441,
+   "asin": "B08WJLG7SM"
   }
  },
  "price_history": {
