@@ -7810,7 +7810,7 @@
   },
   "B08WJJNGWH": {
    "price": 92.57,
-   "t": 1796932364.4600468
+   "t": 1798414256.0644207
   },
   "B0DKXLDJ24": {
    "price": 2999.0,
@@ -10774,7 +10774,7 @@
   },
   "B09KM6Q2WQ": {
    "price": 49.99,
-   "t": 1797789749.9212625
+   "t": 1798414243.5590932
   },
   "B08FC2Z88F": {
    "price": 1316.0,
@@ -17139,12 +17139,12 @@
   "محضر الطعام من كينوود بقوه 750 وات، متعدد|3139.09": 1798412131.7711725,
   "مكمل غذايي ثاندر جاين، فراوله، 5 44 كجم|1840.08": 1798412131.7711725,
   "موزع ماء بخزان من سبيد، حار وبارد، 2|4704.91": 1798412253.6148114,
-  "لوشن الجسم بينك فانيليا فيوجن من بودي ليشوس|68.00": 1798412253.6148114
+  "لوشن الجسم بينك فانيليا فيوجن من بودي ليشوس|68.00": 1798412253.6148114,
+  "كريم الطفح الجلدي الناتج عن الحفاض من بلانكي|49.99": 1798414231.0629265,
+  "جونسون سايل استحمام وقت النوم للاطفال، 300 مل،|92.57": 1798414231.0629265
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19709": 1798155027.3103201,
-   "Deals3alMashy/19710": 1798155027.3103201,
    "Deals3alMashy/19711": 1798155347.7141986,
    "Deals3alMashy/19712": 1798155632.4010487,
    "Deals3alMashy/19713": 1798155929.4870467,
@@ -17761,7 +17761,11 @@
    "AmazonEgyptOffers/24619": 1798412131.7711725,
    "AmazonEgyptOffers/24620": 1798412253.6148114,
    "AmazonEgyptOffers/24621": 1798412253.6148114,
-   "Mego_Reviews/35106": 1798413030.6719604
+   "Mego_Reviews/35106": 1798413030.6719604,
+   "EgyDiscounts/14631": 1798414231.0629265,
+   "AmazonEgyptOffers/24622": 1798414231.0629265,
+   "AmazonEgyptOffers/24623": 1798414231.0629265,
+   "AmazonEgyptOffers/24624": 1798414231.0629265
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19776,41 +19780,48 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 380,
+    "lead_read.Mego_Reviews": 400,
     "lead_new.Mego_Reviews": 3,
-    "lead_read.Deals3alMashy": 380,
+    "lead_read.Deals3alMashy": 400,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 198,
-    "lead_new.EgyDiscounts": 5,
-    "direct_split": 8,
-    "skip_on_channel": 7,
+    "lead_read.EgyDiscounts": 209,
+    "lead_new.EgyDiscounts": 6,
+    "direct_split": 11,
+    "skip_on_channel": 11,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 380,
-    "lead_new.AmazonEgyptOffers": 6,
+    "lead_read.AmazonEgyptOffers": 400,
+    "lead_new.AmazonEgyptOffers": 10,
     "direct_skip_review": 2,
     "direct_image_source_split": 2,
     "lead_published.EgyDiscounts": 2,
-    "direct_single": 6,
-    "fb_skipped_cap": 7,
-    "direct_image_source": 5,
+    "direct_single": 8,
+    "fb_skipped_cap": 9,
+    "direct_image_source": 7,
     "lead_published.Mego_Reviews": 1,
     "direct_grouped": 1,
-    "lead_published.AmazonEgyptOffers": 4,
-    "direct_deferred_run_cap": 2,
+    "lead_published.AmazonEgyptOffers": 6,
+    "direct_deferred_run_cap": 3,
     "direct_edited_reprocess": 1
    }
   },
   "last_run": {
-   "at": "2026-12-28T01:25:46+02:00",
+   "at": "2026-12-28T01:31:05+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 11,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 3,
+    "skip_on_channel": 4,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 4,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -27738,6 +27749,22 @@
    "Mego_Reviews/35106": {
     "h": "4a002b1f3f9ac2b9",
     "t": 1798413030.6719604
+   },
+   "EgyDiscounts/14631": {
+    "h": "224e91e9bffa57a6",
+    "t": 1798414231.0629265
+   },
+   "AmazonEgyptOffers/24622": {
+    "h": "9a32275e46ffcec4",
+    "t": 1798414231.0629265
+   },
+   "AmazonEgyptOffers/24623": {
+    "h": "9b66d549a89fb78c",
+    "t": 1798414231.0629265
+   },
+   "AmazonEgyptOffers/24624": {
+    "h": "1d0f41013bbd318f",
+    "t": 1798414231.0629265
    }
   },
   "done": {
@@ -38710,6 +38737,50 @@
       "price": 112.0
      }
     }
+   },
+   "EgyDiscounts/14631": {
+    "t": 1798414231.0629265,
+    "deals": {
+     "B07FZPPXHQ": {
+      "seg": "99126f4a2bece83b",
+      "price": 60.0
+     },
+     "B0FKKRVV9V": {
+      "seg": "ed3eee65505a6ed5",
+      "price": 809.0
+     },
+     "B0FKKK4199": {
+      "seg": "00515cd3eef6978e",
+      "price": 404.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24622": {
+    "t": 1798414231.0629265,
+    "deals": {
+     "grp:30794a3605640011": {
+      "seg": "78a53e73049f7784",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24623": {
+    "t": 1798414231.0629265,
+    "deals": {
+     "B09KM6Q2WQ": {
+      "seg": "37a7b6d573e29835",
+      "price": 49.99
+     }
+    }
+   },
+   "AmazonEgyptOffers/24624": {
+    "t": 1798414231.0629265,
+    "deals": {
+     "B08WJJNGWH": {
+      "seg": "4bb7d744383243d1",
+      "price": 92.57
+     }
+    }
    }
   },
   "repairs": {
@@ -38737,28 +38808,6 @@
    }
   },
   "published": {
-   "3848": {
-    "fp": "سمارت واتش infinix xwatch h4 موديل xw4l|839.00",
-    "hash": "d2e4376975bc8c46",
-    "t": 1798137632.078566,
-    "asin": "B0FHKPPJNP",
-    "img": "amazon",
-    "link": "https://www.amazon.eg/dp/B0FHKPPJNP?th=1&tag=offershunte0f-21",
-    "price": 839.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3849": {
-    "fp": "طحينه البوادي 125 جم مع عسل اسود 350|124.00",
-    "hash": "1cb395a278bf1b3a",
-    "t": 1798137632.078566,
-    "asin": "B0FLBDHCYG",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FLBDHCYG?th=1&tag=offershunte0f-21",
-    "price": 124.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3850": {
     "fp": "كيس قناع الشعر بالصبار من ايفا 250 مل|42.00",
     "hash": "698856d0db0353ef",
@@ -44234,6 +44283,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FGCZFZTG?tag=offershunte0f-21",
     "price": 68.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4348": {
+    "fp": "كريم الطفح الجلدي الناتج عن الحفاض من بلانكي|49.99",
+    "hash": "e8a9d6764cb0d323",
+    "t": 1798414231.0629265,
+    "asin": "B09KM6Q2WQ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09KM6Q2WQ?tag=offershunte0f-21",
+    "price": 49.99,
+    "list_price": null,
+    "disc": 0
+   },
+   "4349": {
+    "fp": "جونسون سايل استحمام وقت النوم للاطفال، 300 مل،|92.57",
+    "hash": "832489a39df04965",
+    "t": 1798414231.0629265,
+    "asin": "B08WJJNGWH",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJJNGWH?tag=offershunte0f-21",
+    "price": 92.57,
     "list_price": null,
     "disc": 0
    }
@@ -56723,6 +56794,42 @@
    "price": 68.0,
    "t": 1798412253.6148114,
    "asin": "B0FGCZFZTG"
+  },
+  "B09KM6Q2WQ": {
+   "tokens": [
+    "كريم",
+    "الطفح",
+    "الجلدي",
+    "الناتج",
+    "عن",
+    "الحفاض",
+    "من",
+    "بلانكي",
+    "كيدز",
+    "75",
+    "مل"
+   ],
+   "price": 49.99,
+   "t": 1798414231.0629265,
+   "asin": "B09KM6Q2WQ"
+  },
+  "B08WJJNGWH": {
+   "tokens": [
+    "جونسون",
+    "سايل",
+    "استحمام",
+    "وقت",
+    "النوم",
+    "للاطفال",
+    "300",
+    "مل",
+    "تركيبه",
+    "بالافندر",
+    "الكام"
+   ],
+   "price": 92.57,
+   "t": 1798414231.0629265,
+   "asin": "B08WJJNGWH"
   }
  },
  "price_history": {
