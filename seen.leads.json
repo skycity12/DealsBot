@@ -14019,6 +14019,14 @@
   "B0BGJFVC13": {
    "price": 1840.08,
    "t": 1798412156.8766136
+  },
+  "B0BVBKVFSH": {
+   "price": 4704.91,
+   "t": 1798412262.9023886
+  },
+  "B0FGCZFZTG": {
+   "price": 68.0,
+   "t": 1798412275.974254
   }
  },
  "fps": {
@@ -17129,7 +17137,9 @@
   "كاري اصفر 400 جرام من j lek|115.00": 1798410934.135092,
   "زعتر باب الشام 15 جرام|19.00": 1798410934.135092,
   "محضر الطعام من كينوود بقوه 750 وات، متعدد|3139.09": 1798412131.7711725,
-  "مكمل غذايي ثاندر جاين، فراوله، 5 44 كجم|1840.08": 1798412131.7711725
+  "مكمل غذايي ثاندر جاين، فراوله، 5 44 كجم|1840.08": 1798412131.7711725,
+  "موزع ماء بخزان من سبيد، حار وبارد، 2|4704.91": 1798412253.6148114,
+  "لوشن الجسم بينك فانيليا فيوجن من بودي ليشوس|68.00": 1798412253.6148114
  },
  "leads": {
   "posts": {
@@ -17761,7 +17771,9 @@
    "EgyDiscounts/14630": 1798410934.135092,
    "Mego_Reviews/35105": 1798411532.016296,
    "AmazonEgyptOffers/24618": 1798412131.7711725,
-   "AmazonEgyptOffers/24619": 1798412131.7711725
+   "AmazonEgyptOffers/24619": 1798412131.7711725,
+   "AmazonEgyptOffers/24620": 1798412253.6148114,
+   "AmazonEgyptOffers/24621": 1798412253.6148114
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19776,31 +19788,31 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 240,
+    "lead_read.Mego_Reviews": 260,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 240,
+    "lead_read.Deals3alMashy": 260,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 121,
+    "lead_read.EgyDiscounts": 132,
     "lead_new.EgyDiscounts": 5,
     "direct_split": 8,
     "skip_on_channel": 5,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 240,
-    "lead_new.AmazonEgyptOffers": 4,
+    "lead_read.AmazonEgyptOffers": 260,
+    "lead_new.AmazonEgyptOffers": 6,
     "direct_skip_review": 2,
     "direct_image_source_split": 2,
     "lead_published.EgyDiscounts": 2,
-    "direct_single": 4,
-    "fb_skipped_cap": 5,
-    "direct_image_source": 3,
+    "direct_single": 6,
+    "fb_skipped_cap": 7,
+    "direct_image_source": 5,
     "lead_published.Mego_Reviews": 1,
     "direct_grouped": 1,
-    "lead_published.AmazonEgyptOffers": 2,
+    "lead_published.AmazonEgyptOffers": 4,
     "direct_deferred_run_cap": 2
    }
   },
   "last_run": {
-   "at": "2026-12-28T00:56:08+02:00",
+   "at": "2026-12-28T00:58:03+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19809,12 +19821,11 @@
     "lead_read.EgyDiscounts": 11,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4,
+    "lead_new.AmazonEgyptOffers": 2,
     "direct_image_source": 2,
     "lead_published.AmazonEgyptOffers": 2,
     "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 2
+    "fb_skipped_cap": 2
    }
   },
   "block_log": [
@@ -27730,6 +27741,14 @@
    "AmazonEgyptOffers/24619": {
     "h": "e79bf9588ee6257f",
     "t": 1798412131.7711725
+   },
+   "AmazonEgyptOffers/24620": {
+    "h": "638346094e025a37",
+    "t": 1798412253.6148114
+   },
+   "AmazonEgyptOffers/24621": {
+    "h": "674fed14be7c47fd",
+    "t": 1798412253.6148114
    }
   },
   "done": {
@@ -38675,6 +38694,24 @@
       "price": 1840.08
      }
     }
+   },
+   "AmazonEgyptOffers/24620": {
+    "t": 1798412253.6148114,
+    "deals": {
+     "B0BVBKVFSH": {
+      "seg": "22d997779ae0e5e1",
+      "price": 4704.91
+     }
+    }
+   },
+   "AmazonEgyptOffers/24621": {
+    "t": 1798412253.6148114,
+    "deals": {
+     "B0FGCZFZTG": {
+      "seg": "d4e6d364c782f91d",
+      "price": 68.0
+     }
+    }
    }
   },
   "repairs": {
@@ -38702,28 +38739,6 @@
    }
   },
   "published": {
-   "3846": {
-    "fp": "جيبه جينز بقصه عاديه للنساء، من ال سي|349.00",
-    "hash": "9a07827a71c93f23",
-    "t": 1798137350.0408418,
-    "asin": "B0FT3CP9TG",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FT3CP9TG?tag=offershunte0f-21",
-    "price": 349.0,
-    "list_price": 439.0,
-    "disc": 20
-   },
-   "3847": {
-    "fp": "قميص عصري بتصميم رقبه نصف ايطاليه للرجال من|324.00",
-    "hash": "af2cbb61947d544a",
-    "t": 1798137350.0408418,
-    "asin": "B0DT4VX2Q4",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DT4VX2Q4?th=1&psc=1&tag=offershunte0f-21",
-    "price": 324.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3848": {
     "fp": "سمارت واتش infinix xwatch h4 موديل xw4l|839.00",
     "hash": "d2e4376975bc8c46",
@@ -44199,6 +44214,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0BGJFVC13?tag=offershunte0f-21",
     "price": 1840.08,
+    "list_price": null,
+    "disc": 0
+   },
+   "4346": {
+    "fp": "موزع ماء بخزان من سبيد، حار وبارد، 2|4704.91",
+    "hash": "bcfd72a899fda8c9",
+    "t": 1798412253.6148114,
+    "asin": "B0BVBKVFSH",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BVBKVFSH?tag=offershunte0f-21",
+    "price": 4704.91,
+    "list_price": null,
+    "disc": 0
+   },
+   "4347": {
+    "fp": "لوشن الجسم بينك فانيليا فيوجن من بودي ليشوس|68.00",
+    "hash": "dcb7ca4d6b1dffc3",
+    "t": 1798412253.6148114,
+    "asin": "B0FGCZFZTG",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FGCZFZTG?tag=offershunte0f-21",
+    "price": 68.0,
     "list_price": null,
     "disc": 0
    }
@@ -56654,6 +56691,40 @@
    "price": 1840.08,
    "t": 1798412131.7711725,
    "asin": "B0BGJFVC13"
+  },
+  "B0BVBKVFSH": {
+   "tokens": [
+    "موزع",
+    "ماء",
+    "بخزان",
+    "من",
+    "سبيد",
+    "حار",
+    "وبارد",
+    "حنفيه",
+    "اسود",
+    "احمر"
+   ],
+   "price": 4704.91,
+   "t": 1798412253.6148114,
+   "asin": "B0BVBKVFSH"
+  },
+  "B0FGCZFZTG": {
+   "tokens": [
+    "لوشن",
+    "الجسم",
+    "بينك",
+    "فانيليا",
+    "فيوجن",
+    "من",
+    "بودي",
+    "ليشوس",
+    "50",
+    "مل"
+   ],
+   "price": 68.0,
+   "t": 1798412253.6148114,
+   "asin": "B0FGCZFZTG"
   }
  },
  "price_history": {
