@@ -13747,6 +13747,10 @@
   "B0HL5JYMMR": {
    "price": 199.0,
    "t": 1798371048.2145972
+  },
+  "B075FR8B68": {
+   "price": 155.0,
+   "t": 1798372231.9941454
   }
  },
  "fps": {
@@ -16769,7 +16773,8 @@
   "تصل الي 1500 ميجابت ثانيه ax1500|1888.00": 1798369828.0598047,
   "لاقط بلوتوث من تي بي لينك موديل ub500|399.00": 1798370141.9692965,
   "قميص منسوج مخطط بقصه عاديه للرجال طراز tmnss23go00085|272.00": 1798371029.6419878,
-  "ديفاكتو بوكسر للاولاد من 3 قطع|199.00": 1798371029.6419878
+  "ديفاكتو بوكسر للاولاد من 3 قطع|199.00": 1798371029.6419878,
+  "محول نانو لاسلكي usb mw150us من ميركوسيس|155.00": 1798372226.794565
  },
  "leads": {
   "posts": {
@@ -17451,7 +17456,8 @@
    "EgyDiscounts/14598": 1798370141.9692965,
    "Deals3alMashy/19883": 1798371029.6419878,
    "Deals3alMashy/19884": 1798371029.6419878,
-   "Deals3alMashy/19885": 1798371632.9508057
+   "Deals3alMashy/19885": 1798371632.9508057,
+   "Mego_Reviews/35074": 1798372226.794565
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19461,22 +19467,22 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 3380,
-    "lead_new.Mego_Reviews": 17,
-    "lead_read.Deals3alMashy": 3380,
+    "lead_read.Mego_Reviews": 3400,
+    "lead_new.Mego_Reviews": 18,
+    "lead_read.Deals3alMashy": 3400,
     "lead_new.Deals3alMashy": 19,
-    "lead_read.EgyDiscounts": 2014,
+    "lead_read.EgyDiscounts": 2027,
     "lead_new.EgyDiscounts": 24,
-    "lead_read.AmazonEgyptOffers": 3380,
+    "lead_read.AmazonEgyptOffers": 3400,
     "lead_new.AmazonEgyptOffers": 7,
-    "direct_image_source": 27,
+    "direct_image_source": 28,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 32,
-    "fb_skipped_cap": 34,
+    "direct_single": 33,
+    "fb_skipped_cap": 35,
     "direct_split": 59,
     "skip_on_channel": 23,
     "direct_skip_review": 9,
-    "lead_published.Mego_Reviews": 10,
+    "lead_published.Mego_Reviews": 11,
     "lead_published.Deals3alMashy": 15,
     "direct_image_source_split": 9,
     "lead_published.EgyDiscounts": 9,
@@ -19488,10 +19494,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T13:45:31+02:00",
+   "at": "2026-12-27T13:50:39+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 13,
@@ -26845,6 +26855,10 @@
    "Deals3alMashy/19885": {
     "h": "3e3971e5284bc772",
     "t": 1798371632.9508057
+   },
+   "Mego_Reviews/35074": {
+    "h": "60858890b0f36b0c",
+    "t": 1798372226.794565
    }
   },
   "done": {
@@ -36388,6 +36402,15 @@
       "price": 131.0
      }
     }
+   },
+   "Mego_Reviews/35074": {
+    "t": 1798372226.794565,
+    "deals": {
+     "B075FR8B68": {
+      "seg": "c80ed459312a3b76",
+      "price": 155.0
+     }
+    }
    }
   },
   "repairs": {
@@ -36415,17 +36438,6 @@
    }
   },
   "published": {
-   "3741": {
-    "fp": "مشروم شرايح وقطع من دريا 850 جم|10.00",
-    "hash": "dc6c104d7bdf1f28",
-    "t": 1798107630.2936049,
-    "asin": "B08WJMP58Q",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJMP58Q?tag=offershunte0f-21",
-    "price": 10.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3742": {
     "fp": "مجموعه هدايا للاطفال من فيليبس افينت ناتشورال ريسبونس|87.00",
     "hash": "afc07254fc99594e",
@@ -41912,6 +41924,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0HL5JYMMR?th=1&psc=1&tag=offershunte0f-21",
     "price": 199.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4241": {
+    "fp": "محول نانو لاسلكي usb mw150us من ميركوسيس|155.00",
+    "hash": "2e8f1529c1b3be5f",
+    "t": 1798372226.794565,
+    "asin": "B075FR8B68",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B075FR8B68?tag=offershunte0f-21",
+    "price": 155.0,
     "list_price": null,
     "disc": 0
    }
@@ -52914,6 +52937,20 @@
    "price": 199.0,
    "t": 1798371029.6419878,
    "asin": "B0HL5JYMMR"
+  },
+  "B075FR8B68": {
+   "tokens": [
+    "محول",
+    "نانو",
+    "لاسلكي",
+    "usb",
+    "mw150us",
+    "من",
+    "ميركوسيس"
+   ],
+   "price": 155.0,
+   "t": 1798372226.794565,
+   "asin": "B075FR8B68"
   }
  },
  "price_history": {
