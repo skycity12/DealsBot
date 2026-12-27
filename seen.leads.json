@@ -12338,7 +12338,7 @@
   },
   "B0HR9MZ9H1": {
    "price": 100.0,
-   "t": 1798110664.6523442
+   "t": 1798383968.8144171
   },
   "B07TD5T5J7": {
    "price": 5206.0,
@@ -16431,7 +16431,7 @@
   "مسحوق شوكولاته من نسكويك|83.00": 1798110342.5299385,
   "مايونيز بالكاتشب من هاينز، 285 جرام|56.00": 1798110342.5299385,
   "مناديل مبلله منعشه برايحه الفاكهه الحمضيه من اكسترا|148.00": 1798110643.7076318,
-  "طقم ملاعق شاي ستانلس ستيل ابو حمده من|100.00": 1798110643.7076318,
+  "طقم ملاعق شاي ستانلس ستيل ابو حمده من|100.00": 1798383955.5342827,
   "طقم اواني طبخ من تروفال، ستانلس ستيل باللون|2799.00": 1798324543.0502572,
   "مكواه بخار للملابس برو ستايل كير من تيفال،|5206.00": 1798110943.8812306,
   "حليب رقم 3 لنمو للاطفال من عمر 12|89.00": 1798111526.749217,
@@ -16898,7 +16898,6 @@
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19661": 1798124739.4584265,
    "Deals3alMashy/19662": 1798125032.0632477,
    "Mego_Reviews/34953": 1798125341.182557,
    "Deals3alMashy/19663": 1798125627.262476,
@@ -17565,7 +17564,8 @@
    "AmazonEgyptOffers/24590": 1798383098.5594127,
    "AmazonEgyptOffers/24591": 1798383331.5045629,
    "AmazonEgyptOffers/24592": 1798383331.5045629,
-   "AmazonEgyptOffers/24593": 1798383640.1876469
+   "AmazonEgyptOffers/24593": 1798383640.1876469,
+   "Deals3alMashy/19907": 1798383955.5342827
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19575,23 +19575,23 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 4180,
-    "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 4180,
-    "lead_new.Deals3alMashy": 45,
-    "lead_read.EgyDiscounts": 2569,
+    "lead_read.Mego_Reviews": 4200,
+    "lead_new.Mego_Reviews": 30,
+    "lead_read.Deals3alMashy": 4200,
+    "lead_new.Deals3alMashy": 46,
+    "lead_read.EgyDiscounts": 2583,
     "lead_new.EgyDiscounts": 43,
-    "lead_read.AmazonEgyptOffers": 4180,
+    "lead_read.AmazonEgyptOffers": 4200,
     "lead_new.AmazonEgyptOffers": 14,
-    "direct_image_source": 54,
+    "direct_image_source": 56,
     "lead_published.AmazonEgyptOffers": 7,
-    "direct_single": 68,
-    "fb_skipped_cap": 69,
+    "direct_single": 69,
+    "fb_skipped_cap": 70,
     "direct_split": 106,
     "skip_on_channel": 49,
     "direct_skip_review": 11,
     "lead_published.Mego_Reviews": 17,
-    "lead_published.Deals3alMashy": 31,
+    "lead_published.Deals3alMashy": 32,
     "direct_image_source_split": 18,
     "lead_published.EgyDiscounts": 18,
     "direct_deferred_run_cap": 29,
@@ -19604,20 +19604,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T17:00:54+02:00",
+   "at": "2026-12-27T17:06:17+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 14,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -27149,6 +27149,10 @@
    "AmazonEgyptOffers/24593": {
     "h": "495efcf53b164749",
     "t": 1798383640.1876469
+   },
+   "Deals3alMashy/19907": {
+    "h": "5b34458ce0aae4ad",
+    "t": 1798383955.5342827
    }
   },
   "done": {
@@ -37158,6 +37162,15 @@
       "price": 277.95
      }
     }
+   },
+   "Deals3alMashy/19907": {
+    "t": 1798383955.5342827,
+    "deals": {
+     "B0HR9MZ9H1": {
+      "seg": "5887692c33346625",
+      "price": 100.0
+     }
+    }
    }
   },
   "repairs": {
@@ -37185,17 +37198,6 @@
    }
   },
   "published": {
-   "3778": {
-    "fp": "بعد تطبيق الكوبون اسفل المنتج|100.00",
-    "hash": "cf9cd357c2e327a6",
-    "t": 1798116329.334773,
-    "asin": "B0F2FYCQW8",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0F2FYCQW8?tag=offershunte0f-21",
-    "price": 100.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3779": {
     "fp": "ستيكر الكريسماس عيد الميلاد سانتا كلوز 16 قطعه|41.00",
     "hash": "d0415c0c26e637b0",
@@ -42684,6 +42686,17 @@
     "price": 277.95,
     "list_price": null,
     "disc": 0
+   },
+   "4278": {
+    "fp": "طقم ملاعق شاي ستانلس ستيل ابو حمده من|100.00",
+    "hash": "cc1dd763b554827f",
+    "t": 1798383955.5342827,
+    "asin": "B0HR9MZ9H1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HR9MZ9H1?tag=offershunte0f-21",
+    "price": 100.0,
+    "list_price": 140.0,
+    "disc": 28
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -46549,7 +46562,7 @@
     "قطعه"
    ],
    "price": 100.0,
-   "t": 1798110643.7076318,
+   "t": 1798383955.5342827,
    "asin": "B0HR9MZ9H1"
   },
   "B0G3PKR64N": {
