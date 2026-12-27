@@ -4713,8 +4713,8 @@
    "t": 1796474845.8711436
   },
   "B0CF1Z9JLM": {
-   "price": 19.5,
-   "t": 1796475644.908799
+   "price": 19.0,
+   "t": 1798410951.6612935
   },
   "B0DVQ3Y475": {
    "price": 48.0,
@@ -12362,7 +12362,7 @@
   },
   "B0F9VN5D75": {
    "price": 115.0,
-   "t": 1798113336.382266
+   "t": 1798410940.7266784
   },
   "B00AHXXJVW": {
    "price": 650.0,
@@ -17113,11 +17113,12 @@
   "مكنسه كهرباييه بحاويه من بلاك اند ديكر 1600|3937.72": 1798407925.792628,
   "صابون سايل عالي الجوده ومتعدد الاغراض استيكه 8|182.40": 1798408228.1004877,
   "2 بادي من سيلفي|95.00": 1798408528.901179,
-  "موبايل samsung galaxy a17 5g نسخه 8 256|17799.00": 1798408528.901179
+  "موبايل samsung galaxy a17 5g نسخه 8 256|17799.00": 1798408528.901179,
+  "كاري اصفر 400 جرام من j lek|115.00": 1798410934.135092,
+  "زعتر باب الشام 15 جرام|19.00": 1798410934.135092
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34983": 1798151724.390581,
    "Deals3alMashy/19702": 1798152036.1244018,
    "Deals3alMashy/19703": 1798152327.9918258,
    "Deals3alMashy/19704": 1798152627.3805125,
@@ -17748,7 +17749,8 @@
    "EgyDiscounts/14626": 1798408834.6298745,
    "EgyDiscounts/14627": 1798408834.6298745,
    "EgyDiscounts/14628": 1798409126.4308083,
-   "EgyDiscounts/14629": 1798409727.035025
+   "EgyDiscounts/14629": 1798409727.035025,
+   "EgyDiscounts/14630": 1798410934.135092
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19763,29 +19765,39 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 140,
+    "lead_read.Mego_Reviews": 160,
     "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 140,
+    "lead_read.Deals3alMashy": 160,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 66,
-    "lead_new.EgyDiscounts": 4,
-    "direct_split": 5,
-    "skip_on_channel": 4,
+    "lead_read.EgyDiscounts": 77,
+    "lead_new.EgyDiscounts": 5,
+    "direct_split": 8,
+    "skip_on_channel": 5,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 140,
+    "lead_read.AmazonEgyptOffers": 160,
     "lead_new.AmazonEgyptOffers": 0,
-    "direct_skip_review": 2
+    "direct_skip_review": 2,
+    "direct_image_source_split": 2,
+    "lead_published.EgyDiscounts": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2
    }
   },
   "last_run": {
-   "at": "2026-12-28T00:30:33+02:00",
+   "at": "2026-12-28T00:36:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 10,
-    "lead_new.EgyDiscounts": 0,
+    "lead_read.EgyDiscounts": 11,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 3,
+    "direct_image_source_split": 2,
+    "lead_published.EgyDiscounts": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "skip_on_channel": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -27687,6 +27699,10 @@
    "EgyDiscounts/14629": {
     "h": "84248db25a689893",
     "t": 1798409727.035025
+   },
+   "EgyDiscounts/14630": {
+    "h": "de865e390ff8827c",
+    "t": 1798410934.135092
    }
   },
   "done": {
@@ -38588,6 +38604,23 @@
       "price": 1.0
      }
     }
+   },
+   "EgyDiscounts/14630": {
+    "t": 1798410934.135092,
+    "deals": {
+     "B0F9VN5D75": {
+      "seg": "29e5ffc63345fd40",
+      "price": 115.0
+     },
+     "B0FHQH4PLD": {
+      "seg": "09e48015db87cb61",
+      "price": 76.0
+     },
+     "B0CF1Z9JLM": {
+      "seg": "5b429e6cb8b279cb",
+      "price": 19.0
+     }
+    }
    }
   },
   "repairs": {
@@ -38615,28 +38648,6 @@
    }
   },
   "published": {
-   "3841": {
-    "fp": "حفاضات اطفال من بامبرز، 70 قطعه، مقاس 5|449.00",
-    "hash": "f6de32b8f6440b39",
-    "t": 1798135527.6171703,
-    "asin": "B0976ZF83N",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0976ZF83N?th=1&tag=offershunte0f-21",
-    "price": 449.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3842": {
-    "fp": "قهوه تركيه ساده داكنه من العبد، 100 جرام|69.00",
-    "hash": "fa1a54ff98740eca",
-    "t": 1798135527.6171703,
-    "asin": "B0GY9JGSJ1",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GY9JGSJ1?tag=offershunte0f-21",
-    "price": 69.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3843": {
     "fp": "بن تركي وسط ساده من نوريكا 100 جرام|114.35",
     "hash": "30c9c5f76a3c4ed1",
@@ -44114,6 +44125,28 @@
     "price": 17799.0,
     "list_price": null,
     "disc": 0
+   },
+   "4341": {
+    "fp": "كاري اصفر 400 جرام من j lek|115.00",
+    "hash": "414b6bd3a027b3d1",
+    "t": 1798410934.135092,
+    "asin": "B0F9VN5D75",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0F9VN5D75?tag=offershunte0f-21",
+    "price": 115.0,
+    "list_price": 310.0,
+    "disc": 62
+   },
+   "4342": {
+    "fp": "زعتر باب الشام 15 جرام|19.00",
+    "hash": "f6e63fc72c242387",
+    "t": 1798410934.135092,
+    "asin": "B0CF1Z9JLM",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0CF1Z9JLM?tag=offershunte0f-21",
+    "price": 19.0,
+    "list_price": 43.0,
+    "disc": 55
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -48120,17 +48153,15 @@
   },
   "B0F9VN5D75": {
    "tokens": [
-    "معجون",
     "كاري",
     "اصفر",
     "400",
-    "جم",
+    "جرام",
     "من",
-    "جيه",
-    "ليك"
+    "lek"
    ],
    "price": 115.0,
-   "t": 1798113330.87287,
+   "t": 1798410934.135092,
    "asin": "B0F9VN5D75"
   },
   "B00AHXXJVW": {
@@ -56522,6 +56553,18 @@
    "price": 17799.0,
    "t": 1798408528.901179,
    "asin": "B0FLDK16XX"
+  },
+  "B0CF1Z9JLM": {
+   "tokens": [
+    "زعتر",
+    "باب",
+    "الشام",
+    "15",
+    "جرام"
+   ],
+   "price": 19.0,
+   "t": 1798410934.135092,
+   "asin": "B0CF1Z9JLM"
   }
  },
  "price_history": {
