@@ -13887,6 +13887,14 @@
   "grp:a46e55698371199f": {
    "price": 1.0,
    "t": 1798389952.3561165
+  },
+  "B07PY522MP": {
+   "price": 116.0,
+   "t": 1798390843.0805752
+  },
+  "B0HLXWZGP3": {
+   "price": 26999.0,
+   "t": 1798390884.908073
   }
  },
  "fps": {
@@ -16954,14 +16962,12 @@
   "قطاعه طعام اكسبرس 120 سعه 350 مل من|625.00": 1798387545.428028,
   "شاي اسود خرز من العروسه 250 جرام|60.00": 1798387827.9491308,
   "ميزان بشاشه lcd مصنوع من ستانلس ستيل فضي|174.00": 1798387827.9491308,
-  "سكر زمزم 1 كجم|33.95": 1798389330.1445527
+  "سكر زمزم 1 كجم|33.95": 1798389330.1445527,
+  "منظف زجاج السيارات المدمج من ليكوي مولي|116.00": 1798390835.536813,
+  "موبايل ريدمي نوت 17 برو شبكه الجيل الخامس|26999.00": 1798390835.536813
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19671": 1798131343.0829575,
-   "Deals3alMashy/19672": 1798131343.0829575,
-   "Deals3alMashy/19673": 1798131630.2081203,
-   "AmazonEgyptOffers/24400": 1798131630.2081203,
    "Deals3alMashy/19674": 1798132228.0347805,
    "Deals3alMashy/19675": 1798132228.0347805,
    "Deals3alMashy/19676": 1798132532.5758402,
@@ -17631,7 +17637,9 @@
    "AmazonEgyptOffers/24597": 1798389330.1445527,
    "AmazonEgyptOffers/24598": 1798389330.1445527,
    "AmazonEgyptOffers/24599": 1798389644.0846026,
-   "AmazonEgyptOffers/24600": 1798389942.9046178
+   "AmazonEgyptOffers/24600": 1798389942.9046178,
+   "Deals3alMashy/19920": 1798390835.536813,
+   "Deals3alMashy/19921": 1798390835.536813
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19641,26 +19649,26 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 4640,
+    "lead_read.Mego_Reviews": 4660,
     "lead_new.Mego_Reviews": 35,
-    "lead_read.Deals3alMashy": 4640,
-    "lead_new.Deals3alMashy": 64,
-    "lead_read.EgyDiscounts": 2868,
-    "lead_new.EgyDiscounts": 46,
-    "lead_read.AmazonEgyptOffers": 4640,
+    "lead_read.Deals3alMashy": 4660,
+    "lead_new.Deals3alMashy": 66,
+    "lead_read.EgyDiscounts": 2879,
+    "lead_new.EgyDiscounts": 47,
+    "lead_read.AmazonEgyptOffers": 4660,
     "lead_new.AmazonEgyptOffers": 24,
-    "direct_image_source": 73,
+    "direct_image_source": 75,
     "lead_published.AmazonEgyptOffers": 11,
-    "direct_single": 81,
-    "fb_skipped_cap": 84,
+    "direct_single": 83,
+    "fb_skipped_cap": 85,
     "direct_split": 108,
     "skip_on_channel": 57,
     "direct_skip_review": 14,
     "lead_published.Mego_Reviews": 19,
-    "lead_published.Deals3alMashy": 41,
+    "lead_published.Deals3alMashy": 43,
     "direct_image_source_split": 18,
     "lead_published.EgyDiscounts": 18,
-    "direct_deferred_run_cap": 37,
+    "direct_deferred_run_cap": 38,
     "direct_skip_duplicate_product": 9,
     "direct_edited_reprocess": 4,
     "direct_skip_quiet": 9,
@@ -19671,14 +19679,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T18:55:28+02:00",
+   "at": "2026-12-27T19:01:33+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 11,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -27316,6 +27329,14 @@
    "AmazonEgyptOffers/24600": {
     "h": "b3ed0eed20796cc7",
     "t": 1798389942.9046178
+   },
+   "Deals3alMashy/19920": {
+    "h": "1aa00dfb5ba1316d",
+    "t": 1798390835.536813
+   },
+   "Deals3alMashy/19921": {
+    "h": "6c84d35a3b8f4d74",
+    "t": 1798390835.536813
    }
   },
   "done": {
@@ -37563,6 +37584,24 @@
       "price": null
      }
     }
+   },
+   "Deals3alMashy/19920": {
+    "t": 1798390835.536813,
+    "deals": {
+     "B07PY522MP": {
+      "seg": "2200b39e7d04ca51",
+      "price": 116.0
+     }
+    }
+   },
+   "Deals3alMashy/19921": {
+    "t": 1798390835.536813,
+    "deals": {
+     "B0HLXWZGP3": {
+      "seg": "0db7bd7a34153bc7",
+      "price": 26999.0
+     }
+    }
    }
   },
   "repairs": {
@@ -37590,28 +37629,6 @@
    }
   },
   "published": {
-   "3794": {
-    "fp": "مسحوق غسيل من فيلفيتا، جل برايحه منعشه، سعه|76.00",
-    "hash": "b7fd9327abea8c91",
-    "t": 1798122331.3514245,
-    "asin": "B0FHQH4PLD",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FHQH4PLD?tag=offershunte0f-21",
-    "price": 76.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3795": {
-    "fp": "فاصوليا حمراء من دريا 400 جم|32.00",
-    "hash": "b68826c1166c5dd7",
-    "t": 1798122630.703949,
-    "asin": "B08WJLG1P7",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJLG1P7?tag=offershunte0f-21",
-    "price": 32.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3796": {
     "fp": "قلم احمر شفاه ديزاير من سيبيل، لون كرانبيري|113.00",
     "hash": "0a2cd646aadf217b",
@@ -43089,6 +43106,28 @@
     "price": null,
     "list_price": null,
     "disc": 0
+   },
+   "4294": {
+    "fp": "منظف زجاج السيارات المدمج من ليكوي مولي|116.00",
+    "hash": "43beda2b00c22040",
+    "t": 1798390835.536813,
+    "asin": "B07PY522MP",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07PY522MP?th=1&psc=1&tag=offershunte0f-21",
+    "price": 116.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4295": {
+    "fp": "موبايل ريدمي نوت 17 برو شبكه الجيل الخامس|26999.00",
+    "hash": "0cbbf4903cfba9c2",
+    "t": 1798390835.536813,
+    "asin": "B0HLXWZGP3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HLXWZGP3?th=1&tag=offershunte0f-21",
+    "price": 26999.0,
+    "list_price": 28799.0,
+    "disc": 6
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -54843,6 +54882,42 @@
    "price": 33.95,
    "t": 1798389330.1445527,
    "asin": "B018QZ9HHM"
+  },
+  "B07PY522MP": {
+   "tokens": [
+    "منظف",
+    "زجاج",
+    "السيارات",
+    "المدمج",
+    "من",
+    "ليكوي",
+    "مولي"
+   ],
+   "price": 116.0,
+   "t": 1798390835.536813,
+   "asin": "B07PY522MP"
+  },
+  "B0HLXWZGP3": {
+   "tokens": [
+    "موبايل",
+    "ريدمي",
+    "نوت",
+    "17",
+    "برو",
+    "شبكه",
+    "الجيل",
+    "الخامس",
+    "5g",
+    "سعه",
+    "12",
+    "جيجا",
+    "بايت",
+    "256",
+    "جيجا"
+   ],
+   "price": 26999.0,
+   "t": 1798390835.536813,
+   "asin": "B0HLXWZGP3"
   }
  },
  "price_history": {
