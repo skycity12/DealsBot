@@ -3401,8 +3401,8 @@
    "t": 1796308621.4316177
   },
   "B08YNS16KZ": {
-   "price": 90.93,
-   "t": 1796308653.30552
+   "price": 86.0,
+   "t": 1798379429.238966
   },
   "B0GH2H1C45": {
    "price": 97.2,
@@ -13815,6 +13815,10 @@
   "B0DBGMXK4T": {
    "price": 125.0,
    "t": 1798379152.981508
+  },
+  "B0FGVNLFG7": {
+   "price": 1086.0,
+   "t": 1798379439.0071616
   }
  },
  "fps": {
@@ -16861,12 +16865,13 @@
   "اكسترا هايجين مناديل مبلله لافندر 80 منديل|54.00": 1798378827.531325,
   "حذاء ركض رمادي من القماش الشبكي المنسوج برباط،|399.00": 1798378827.531325,
   "مكنسه كهرباييه بعصا لاسلكيه نمك اوروبي osv 102b|4703.00": 1798379128.8464758,
-  "ماكينه تشذيب الحواجب وازاله شعر الوجه للنساء 2|125.00": 1798379128.8464758
+  "ماكينه تشذيب الحواجب وازاله شعر الوجه للنساء 2|125.00": 1798379128.8464758,
+  "صينيه خبز من اذر مجوفه بمقاس 15 سم|86.00": 1798379423.813017,
+  "خلاط من الترازون، خلاط تجاري شديد التحمل 4500|1086.00": 1798379423.813017
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14464": 1798121461.236518,
-   "Deals3alMashy/19659": 1798120223.969978,
    "EgyDiscounts/14465": 1798120831.2366903,
    "AmazonEgyptOffers/24390": 1798120831.2366903,
    "EgyDiscounts/14466": 1798121461.236518,
@@ -17536,7 +17541,9 @@
    "Deals3alMashy/19899": 1798378827.531325,
    "Deals3alMashy/19900": 1798379128.8464758,
    "Deals3alMashy/19901": 1798379128.8464758,
-   "Deals3alMashy/19902": 1798379128.8464758
+   "Deals3alMashy/19902": 1798379128.8464758,
+   "Deals3alMashy/19903": 1798379423.813017,
+   "Deals3alMashy/19904": 1798379423.813017
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19546,26 +19553,26 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 3860,
+    "lead_read.Mego_Reviews": 3880,
     "lead_new.Mego_Reviews": 27,
-    "lead_read.Deals3alMashy": 3860,
-    "lead_new.Deals3alMashy": 39,
-    "lead_read.EgyDiscounts": 2350,
+    "lead_read.Deals3alMashy": 3880,
+    "lead_new.Deals3alMashy": 42,
+    "lead_read.EgyDiscounts": 2364,
     "lead_new.EgyDiscounts": 42,
-    "lead_read.AmazonEgyptOffers": 3860,
+    "lead_read.AmazonEgyptOffers": 3880,
     "lead_new.AmazonEgyptOffers": 7,
-    "direct_image_source": 47,
+    "direct_image_source": 49,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 58,
-    "fb_skipped_cap": 59,
+    "direct_single": 60,
+    "fb_skipped_cap": 61,
     "direct_split": 97,
     "skip_on_channel": 40,
     "direct_skip_review": 10,
     "lead_published.Mego_Reviews": 17,
-    "lead_published.Deals3alMashy": 27,
+    "lead_published.Deals3alMashy": 29,
     "direct_image_source_split": 15,
     "lead_published.EgyDiscounts": 17,
-    "direct_deferred_run_cap": 27,
+    "direct_deferred_run_cap": 28,
     "direct_skip_duplicate_product": 9,
     "direct_edited_reprocess": 3,
     "direct_skip_quiet": 9,
@@ -19575,17 +19582,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T15:46:00+02:00",
+   "at": "2026-12-27T15:50:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 4,
+    "lead_new.Deals3alMashy": 3,
     "direct_image_source": 2,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "skip_on_channel": 1,
     "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 14,
     "lead_new.EgyDiscounts": 0,
@@ -27066,6 +27072,14 @@
    "Deals3alMashy/19902": {
     "h": "dfaf10eff54f71dd",
     "t": 1798379128.8464758
+   },
+   "Deals3alMashy/19903": {
+    "h": "9755e7f92ea4296f",
+    "t": 1798379423.813017
+   },
+   "Deals3alMashy/19904": {
+    "h": "b7651d76434d317d",
+    "t": 1798379423.813017
    }
   },
   "done": {
@@ -36933,6 +36947,24 @@
       "price": 125.0
      }
     }
+   },
+   "Deals3alMashy/19903": {
+    "t": 1798379423.813017,
+    "deals": {
+     "B08YNS16KZ": {
+      "seg": "9edfb796dbfbd589",
+      "price": 86.0
+     }
+    }
+   },
+   "Deals3alMashy/19904": {
+    "t": 1798379423.813017,
+    "deals": {
+     "B0FGVNLFG7": {
+      "seg": "5dd96f8ae1c1fa3f",
+      "price": 1086.0
+     }
+    }
    }
   },
   "repairs": {
@@ -36960,28 +36992,6 @@
    }
   },
   "published": {
-   "3768": {
-    "fp": "مناديل تنظيف المطبخ من سيلينسيو|56.00",
-    "hash": "24349fc96588eaa8",
-    "t": 1798114826.7794023,
-    "asin": "B0D1N7JFPS",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0D1N7JFPS?tag=offershunte0f-21",
-    "price": 56.0,
-    "list_price": 83.0,
-    "disc": 32
-   },
-   "3769": {
-    "fp": "استونيش منظف ارضيات بزهره اللافندر 1 لتر ،|148.00",
-    "hash": "db1b6dc976ca741d",
-    "t": 1798115130.5957572,
-    "asin": "B07S8WJCPS",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B07S8WJCPS?tag=offershunte0f-21",
-    "price": 148.0,
-    "list_price": 217.0,
-    "disc": 31
-   },
    "3770": {
     "fp": "ديفاتول مطهر عالي التركيز 125 مل|30.00",
     "hash": "a59e747c5007962f",
@@ -42459,6 +42469,28 @@
     "price": 125.0,
     "list_price": 203.0,
     "disc": 38
+   },
+   "4268": {
+    "fp": "صينيه خبز من اذر مجوفه بمقاس 15 سم|86.00",
+    "hash": "b324b35de4b64147",
+    "t": 1798379423.813017,
+    "asin": "B08YNS16KZ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08YNS16KZ?tag=offershunte0f-21",
+    "price": 86.0,
+    "list_price": 133.0,
+    "disc": 35
+   },
+   "4269": {
+    "fp": "خلاط من الترازون، خلاط تجاري شديد التحمل 4500|1086.00",
+    "hash": "e1bbff7d59398ac6",
+    "t": 1798379423.813017,
+    "asin": "B0FGVNLFG7",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FGVNLFG7?tag=offershunte0f-21",
+    "price": 1086.0,
+    "list_price": 1520.0,
+    "disc": 28
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -53828,6 +53860,45 @@
    "price": 125.0,
    "t": 1798379128.8464758,
    "asin": "B0DBGMXK4T"
+  },
+  "B08YNS16KZ": {
+   "tokens": [
+    "صينيه",
+    "خبز",
+    "من",
+    "اذر",
+    "مجوفه",
+    "بمقاس",
+    "15",
+    "سم",
+    "20",
+    "سم",
+    "سم",
+    "بلون",
+    "رمادي",
+    "مصنوعه",
+    "من",
+    "جرانيت"
+   ],
+   "price": 86.0,
+   "t": 1798379423.813017,
+   "asin": "B08YNS16KZ"
+  },
+  "B0FGVNLFG7": {
+   "tokens": [
+    "خلاط",
+    "من",
+    "الترازون",
+    "خلاط",
+    "تجاري",
+    "شديد",
+    "التحمل",
+    "4500",
+    "وات"
+   ],
+   "price": 1086.0,
+   "t": 1798379423.813017,
+   "asin": "B0FGVNLFG7"
   }
  },
  "price_history": {
