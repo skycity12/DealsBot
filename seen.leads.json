@@ -11270,7 +11270,7 @@
   },
   "grp:859ff02e2f0d07d9": {
    "price": 1.0,
-   "t": 1797944132.8084345
+   "t": 1798375532.6302252
   },
   "B0HJW434XT": {
    "price": 179.0,
@@ -13771,6 +13771,10 @@
   "B0CFLQJZMQ": {
    "price": 112.0,
    "t": 1798375233.2979372
+  },
+  "B08H4YYWCL": {
+   "price": 128.0,
+   "t": 1798375544.0563674
   }
  },
  "fps": {
@@ -16804,14 +16808,12 @@
   "ثلاث اكياس|36.00": 1798374644.660381,
   "عدد 12 كيس شيبسي نايس فلفل حلو|129.00": 1798374929.6315742,
   "جراب كمبيوتر محمول من الجلد بلون برتقالي داكن|112.00": 1798375227.8036344,
-  "الوطنيه طقم اطباق فلو 26 قطعه رصاصي|896.00": 1798375227.8036344
+  "الوطنيه طقم اطباق فلو 26 قطعه رصاصي|896.00": 1798375227.8036344,
+  "شريط مقاومه باور ريسيستانس عملي ومرن جدا للياقه|128.00": 1798375527.534959
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34945": 1798116329.334773,
-   "Deals3alMashy/19653": 1798116329.334773,
    "Deals3alMashy/19654": 1798116939.9306586,
-   "AmazonEgyptOffers/24382": 1798116329.334773,
    "Deals3alMashy/19655": 1798116632.4384592,
    "Deals3alMashy/19656": 1798116632.4384592,
    "EgyDiscounts/14462": 1798116632.4384592,
@@ -17480,7 +17482,9 @@
    "Mego_Reviews/35076": 1798373728.923227,
    "Deals3alMashy/19888": 1798374929.6315742,
    "Deals3alMashy/19889": 1798375227.8036344,
-   "Deals3alMashy/19890": 1798375227.8036344
+   "Deals3alMashy/19890": 1798375227.8036344,
+   "Deals3alMashy/19891": 1798375527.534959,
+   "Deals3alMashy/19892": 1798375527.534959
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19490,34 +19494,34 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 3600,
+    "lead_read.Mego_Reviews": 3620,
     "lead_new.Mego_Reviews": 20,
-    "lead_read.Deals3alMashy": 3600,
-    "lead_new.Deals3alMashy": 24,
-    "lead_read.EgyDiscounts": 2168,
-    "lead_new.EgyDiscounts": 33,
-    "lead_read.AmazonEgyptOffers": 3600,
+    "lead_read.Deals3alMashy": 3620,
+    "lead_new.Deals3alMashy": 26,
+    "lead_read.EgyDiscounts": 2182,
+    "lead_new.EgyDiscounts": 35,
+    "lead_read.AmazonEgyptOffers": 3620,
     "lead_new.AmazonEgyptOffers": 7,
-    "direct_image_source": 36,
+    "direct_image_source": 38,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 44,
-    "fb_skipped_cap": 45,
-    "direct_split": 74,
+    "direct_single": 45,
+    "fb_skipped_cap": 47,
+    "direct_split": 79,
     "skip_on_channel": 26,
     "direct_skip_review": 9,
     "lead_published.Mego_Reviews": 12,
-    "lead_published.Deals3alMashy": 20,
+    "lead_published.Deals3alMashy": 22,
     "direct_image_source_split": 12,
     "lead_published.EgyDiscounts": 14,
-    "direct_deferred_run_cap": 20,
+    "direct_deferred_run_cap": 22,
     "direct_skip_duplicate_product": 8,
     "direct_edited_reprocess": 2,
     "direct_skip_quiet": 9,
-    "direct_grouped": 4
+    "direct_grouped": 5
    }
   },
   "last_run": {
-   "at": "2026-12-27T14:40:55+02:00",
+   "at": "2026-12-27T14:45:54+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19525,8 +19529,9 @@
     "lead_new.Deals3alMashy": 2,
     "direct_image_source": 2,
     "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
+    "direct_grouped": 1,
     "fb_skipped_cap": 2,
+    "direct_single": 1,
     "lead_read.EgyDiscounts": 14,
     "lead_new.EgyDiscounts": 2,
     "direct_split": 5,
@@ -26920,6 +26925,14 @@
    "Deals3alMashy/19890": {
     "h": "b0d4ee7368b829f1",
     "t": 1798375227.8036344
+   },
+   "Deals3alMashy/19891": {
+    "h": "ade81caf71872939",
+    "t": 1798375527.534959
+   },
+   "Deals3alMashy/19892": {
+    "h": "8aacb6b3dbb93372",
+    "t": 1798375527.534959
    }
   },
   "done": {
@@ -36574,6 +36587,24 @@
       "price": 896.0
      }
     }
+   },
+   "Deals3alMashy/19891": {
+    "t": 1798375527.534959,
+    "deals": {
+     "grp:859ff02e2f0d07d9": {
+      "seg": "cbc683af07f499c2",
+      "price": null
+     }
+    }
+   },
+   "Deals3alMashy/19892": {
+    "t": 1798375527.534959,
+    "deals": {
+     "B08H4YYWCL": {
+      "seg": "70eef33a0e5b48dd",
+      "price": 128.0
+     }
+    }
    }
   },
   "repairs": {
@@ -36601,28 +36632,6 @@
    }
   },
   "published": {
-   "3753": {
-    "fp": "مناديل مبلله منعشه برايحه الفاكهه الحمضيه من اكسترا|148.00",
-    "hash": "f8e0ca8fe8a1152b",
-    "t": 1798110643.7076318,
-    "asin": "B09R4T2K6J",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09R4T2K6J?th=1&tag=offershunte0f-21",
-    "price": 148.0,
-    "list_price": 237.0,
-    "disc": 37
-   },
-   "3754": {
-    "fp": "طقم ملاعق شاي ستانلس ستيل ابو حمده من|100.00",
-    "hash": "cc1dd763b554827f",
-    "t": 1798110643.7076318,
-    "asin": "B0HR9MZ9H1",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HR9MZ9H1?tag=offershunte0f-21",
-    "price": 100.0,
-    "list_price": 140.0,
-    "disc": 28
-   },
    "3755": {
     "fp": "طقم اواني طبخ من تروفال، ستانلس ستيل باللون|2799.00",
     "hash": "f0a7684185f55634",
@@ -42100,6 +42109,28 @@
     "price": 896.0,
     "list_price": 1367.0,
     "disc": 34
+   },
+   "4253": {
+    "fp": null,
+    "hash": "45da23628b425b1e",
+    "t": 1798375527.534959,
+    "asin": "grp:859ff02e2f0d07d9",
+    "img": "source",
+    "link": "https://www.amazon.eg/promotion/psp/A2G2G5HK7RZMZJ?tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4254": {
+    "fp": "شريط مقاومه باور ريسيستانس عملي ومرن جدا للياقه|128.00",
+    "hash": "1cc08e47efda7231",
+    "t": 1798375527.534959,
+    "asin": "B08H4YYWCL",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08H4YYWCL?tag=offershunte0f-21",
+    "price": 128.0,
+    "list_price": 169.0,
+    "disc": 24
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -53245,6 +53276,29 @@
    "price": 896.0,
    "t": 1798375227.8036344,
    "asin": "B0F6YRX4Q3"
+  },
+  "B08H4YYWCL": {
+   "tokens": [
+    "شريط",
+    "مقاومه",
+    "باور",
+    "ريسيستانس",
+    "عملي",
+    "ومرن",
+    "جدا",
+    "للياقه",
+    "البدنيه",
+    "والجيم",
+    "المنزلي",
+    "من",
+    "باندز",
+    "موديل",
+    "jt",
+    "003"
+   ],
+   "price": 128.0,
+   "t": 1798375527.534959,
+   "asin": "B08H4YYWCL"
   }
  },
  "price_history": {
