@@ -14007,6 +14007,10 @@
   "B0FLDK16XX": {
    "price": 17799.0,
    "t": 1798408550.3541496
+  },
+  "grp:30794a3605640011": {
+   "price": 1.0,
+   "t": 1798411537.0338087
   }
  },
  "fps": {
@@ -17119,8 +17123,6 @@
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19702": 1798152036.1244018,
-   "Deals3alMashy/19703": 1798152327.9918258,
    "Deals3alMashy/19704": 1798152627.3805125,
    "EgyDiscounts/14486": 1798152627.3805125,
    "Mego_Reviews/34984": 1798152932.1638372,
@@ -17750,7 +17752,8 @@
    "EgyDiscounts/14627": 1798408834.6298745,
    "EgyDiscounts/14628": 1798409126.4308083,
    "EgyDiscounts/14629": 1798409727.035025,
-   "EgyDiscounts/14630": 1798410934.135092
+   "EgyDiscounts/14630": 1798410934.135092,
+   "Mego_Reviews/35105": 1798411532.016296
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19765,29 +19768,36 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 180,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 180,
+    "lead_read.Mego_Reviews": 200,
+    "lead_new.Mego_Reviews": 1,
+    "lead_read.Deals3alMashy": 200,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 88,
+    "lead_read.EgyDiscounts": 99,
     "lead_new.EgyDiscounts": 5,
     "direct_split": 8,
     "skip_on_channel": 5,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 180,
+    "lead_read.AmazonEgyptOffers": 200,
     "lead_new.AmazonEgyptOffers": 0,
     "direct_skip_review": 2,
     "direct_image_source_split": 2,
     "lead_published.EgyDiscounts": 2,
     "direct_single": 2,
-    "fb_skipped_cap": 2
+    "fb_skipped_cap": 3,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_grouped": 1
    }
   },
   "last_run": {
-   "at": "2026-12-28T00:40:31+02:00",
+   "at": "2026-12-28T00:45:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 11,
@@ -27697,6 +27707,10 @@
    "EgyDiscounts/14630": {
     "h": "de865e390ff8827c",
     "t": 1798410934.135092
+   },
+   "Mego_Reviews/35105": {
+    "h": "5f0fc8908fbc8b80",
+    "t": 1798411532.016296
    }
   },
   "done": {
@@ -38615,6 +38629,15 @@
       "price": 19.0
      }
     }
+   },
+   "Mego_Reviews/35105": {
+    "t": 1798411532.016296,
+    "deals": {
+     "grp:30794a3605640011": {
+      "seg": "3312caea0e680504",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -38642,17 +38665,6 @@
    }
   },
   "published": {
-   "3843": {
-    "fp": "بن تركي وسط ساده من نوريكا 100 جرام|114.35",
-    "hash": "30c9c5f76a3c4ed1",
-    "t": 1798136428.3125272,
-    "asin": "B0HNKK6DXY",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HNKK6DXY?tag=offershunte0f-21",
-    "price": 114.35,
-    "list_price": null,
-    "disc": 0
-   },
    "3844": {
     "fp": "قلايه هواييه رقميه 3000 سلسله xl بنافذه عرض|6199.00",
     "hash": "b45708252d5eb52e",
@@ -44141,6 +44153,17 @@
     "price": 19.0,
     "list_price": 43.0,
     "disc": 55
+   },
+   "4343": {
+    "fp": null,
+    "hash": "01e3bdad6ff98ac8",
+    "t": 1798411532.016296,
+    "asin": "grp:30794a3605640011",
+    "img": "source",
+    "link": "https://www.amazon.eg/promotion/psp/A4LJZH0J58FRG?tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
