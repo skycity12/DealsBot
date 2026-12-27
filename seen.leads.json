@@ -13971,6 +13971,10 @@
   "B0DVTB4R18": {
    "price": 582.05,
    "t": 1798404041.1957986
+  },
+  "B0FBL32RV2": {
+   "price": 180.0,
+   "t": 1798405848.9654717
   }
  },
  "fps": {
@@ -17066,12 +17070,11 @@
   "بطانيه منزليه فلانيل للاريكه من مينترا، بطانيه صوف|592.00": 1798401341.133269,
   "رف احذيه بلاستيكي من 5 مستويات قابل للتكديس|321.00": 1798401928.5688252,
   "جهاز قياس السكر يويل 660|150.00": 1798403733.3046026,
-  "خلاط يدوي من ويننج ستار، st 5554|582.05": 1798404030.2707384
+  "خلاط يدوي من ويننج ستار، st 5554|582.05": 1798404030.2707384,
+  "طقم بيجامه من سيزر|180.00": 1798405842.4347298
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24431": 1798146630.7449152,
-   "AmazonEgyptOffers/24432": 1798146630.7449152,
    "Mego_Reviews/34974": 1798147228.3302493,
    "Deals3alMashy/19700": 1798147228.3302493,
    "Deals3alMashy/19701": 1798147228.3302493,
@@ -17705,7 +17708,8 @@
    "Deals3alMashy/19944": 1798402229.9076543,
    "Mego_Reviews/35101": 1798403733.3046026,
    "AmazonEgyptOffers/24608": 1798404030.2707384,
-   "AmazonEgyptOffers/24609": 1798404030.2707384
+   "AmazonEgyptOffers/24609": 1798404030.2707384,
+   "Mego_Reviews/35102": 1798405842.4347298
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19715,22 +19719,22 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 5660,
-    "lead_new.Mego_Reviews": 48,
-    "lead_read.Deals3alMashy": 5660,
+    "lead_read.Mego_Reviews": 5680,
+    "lead_new.Mego_Reviews": 49,
+    "lead_read.Deals3alMashy": 5680,
     "lead_new.Deals3alMashy": 90,
-    "lead_read.EgyDiscounts": 3367,
+    "lead_read.EgyDiscounts": 3375,
     "lead_new.EgyDiscounts": 51,
-    "lead_read.AmazonEgyptOffers": 5660,
+    "lead_read.AmazonEgyptOffers": 5680,
     "lead_new.AmazonEgyptOffers": 34,
-    "direct_image_source": 102,
+    "direct_image_source": 103,
     "lead_published.AmazonEgyptOffers": 15,
-    "direct_single": 113,
-    "fb_skipped_cap": 118,
+    "direct_single": 114,
+    "fb_skipped_cap": 119,
     "direct_split": 133,
     "skip_on_channel": 72,
     "direct_skip_review": 18,
-    "lead_published.Mego_Reviews": 28,
+    "lead_published.Mego_Reviews": 29,
     "lead_published.Deals3alMashy": 60,
     "direct_image_source_split": 24,
     "lead_published.EgyDiscounts": 22,
@@ -19745,10 +19749,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-27T23:05:32+02:00",
+   "at": "2026-12-27T23:10:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 8,
@@ -27590,6 +27598,10 @@
    "AmazonEgyptOffers/24609": {
     "h": "600214c9f7257693",
     "t": 1798404030.2707384
+   },
+   "Mego_Reviews/35102": {
+    "h": "b6b06c12d1367b04",
+    "t": 1798405842.4347298
    }
   },
   "done": {
@@ -38335,6 +38347,15 @@
       "price": 582.05
      }
     }
+   },
+   "Mego_Reviews/35102": {
+    "t": 1798405842.4347298,
+    "deals": {
+     "B0FBL32RV2": {
+      "seg": "e8bb3a7255faf5db",
+      "price": 180.0
+     }
+    }
    }
   },
   "repairs": {
@@ -38362,17 +38383,6 @@
    }
   },
   "published": {
-   "3830": {
-    "fp": "تجفيف سريع لطلاء الاظافر 75 مل|312.00",
-    "hash": "b8bc92fa855c95f9",
-    "t": 1798133727.549818,
-    "asin": "B0020058GO",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0020058GO?tag=offershunte0f-21",
-    "price": 312.0,
-    "list_price": 570.0,
-    "disc": 45
-   },
    "3831": {
     "fp": "مرطب شفاه ديب كير|26.00",
     "hash": "d2e8206b0cc02569",
@@ -43859,6 +43869,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DVTB4R18?tag=offershunte0f-21",
     "price": 582.05,
+    "list_price": null,
+    "disc": 0
+   },
+   "4330": {
+    "fp": "طقم بيجامه من سيزر|180.00",
+    "hash": "186156af6c1bb999",
+    "t": 1798405842.4347298,
+    "asin": "B0FBL32RV2",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FBL32RV2?th=1&psc=1&tag=offershunte0f-21",
+    "price": 180.0,
     "list_price": null,
     "disc": 0
    }
@@ -56120,6 +56141,17 @@
    "price": 582.05,
    "t": 1798404030.2707384,
    "asin": "B0DVTB4R18"
+  },
+  "B0FBL32RV2": {
+   "tokens": [
+    "طقم",
+    "بيجامه",
+    "من",
+    "سيزر"
+   ],
+   "price": 180.0,
+   "t": 1798405842.4347298,
+   "asin": "B0FBL32RV2"
   }
  },
  "price_history": {
