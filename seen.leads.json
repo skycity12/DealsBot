@@ -4329,8 +4329,8 @@
    "t": 1796398629.2414224
   },
   "B07QFY4PQ4": {
-   "price": 256.3,
-   "t": 1796399182.1670904
+   "price": 289.0,
+   "t": 1798392962.1658287
   },
   "B0F1ZHMX36": {
    "price": 135.0,
@@ -12858,7 +12858,7 @@
   },
   "grp:c9b48ecb4422f415": {
    "price": 1.0,
-   "t": 1798184133.8283207
+   "t": 1798392950.7458744
   },
   "B0FVY7SV7K": {
    "price": 37.0,
@@ -16975,11 +16975,11 @@
   "موبايل ريدمي نوت 17 برو شبكه الجيل الخامس|26999.00": 1798390835.536813,
   "بسكويت ويفر اصابع من تيفاني بالحليب والشوكولاته، وزن|238.00": 1798391428.4198093,
   "قلايه هواييه 1550 وات سعه 4 لتر من|3995.00": 1798392629.629207,
-  "ترمس حراري صغير للقهوه واللبن والشاي، ترمس حراري|95.00": 1798392629.629207
+  "ترمس حراري صغير للقهوه واللبن والشاي، ترمس حراري|95.00": 1798392629.629207,
+  "طقم ادوات توزيع سيليكون بمقابض خشبيه للمطبخ من|289.00": 1798392944.3699179
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34958": 1798133727.549818,
    "EgyDiscounts/14473": 1798134051.5317733,
    "AmazonEgyptOffers/24403": 1798134051.5317733,
    "Mego_Reviews/34959": 1798134326.6039913,
@@ -17648,7 +17648,9 @@
    "Deals3alMashy/19925": 1798391428.4198093,
    "Mego_Reviews/35089": 1798392331.2504268,
    "Deals3alMashy/19926": 1798392629.629207,
-   "Deals3alMashy/19927": 1798392629.629207
+   "Deals3alMashy/19927": 1798392629.629207,
+   "Deals3alMashy/19928": 1798392944.3699179,
+   "Deals3alMashy/19929": 1798392944.3699179
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19658,37 +19660,37 @@
     "direct_skip_no_product": 1
    },
    "2026-12-27": {
-    "lead_read.Mego_Reviews": 4780,
+    "lead_read.Mego_Reviews": 4800,
     "lead_new.Mego_Reviews": 36,
-    "lead_read.Deals3alMashy": 4780,
-    "lead_new.Deals3alMashy": 72,
-    "lead_read.EgyDiscounts": 2939,
+    "lead_read.Deals3alMashy": 4800,
+    "lead_new.Deals3alMashy": 74,
+    "lead_read.EgyDiscounts": 2949,
     "lead_new.EgyDiscounts": 48,
-    "lead_read.AmazonEgyptOffers": 4780,
+    "lead_read.AmazonEgyptOffers": 4800,
     "lead_new.AmazonEgyptOffers": 24,
-    "direct_image_source": 79,
+    "direct_image_source": 81,
     "lead_published.AmazonEgyptOffers": 11,
-    "direct_single": 86,
-    "fb_skipped_cap": 89,
+    "direct_single": 87,
+    "fb_skipped_cap": 91,
     "direct_split": 110,
     "skip_on_channel": 59,
     "direct_skip_review": 15,
     "lead_published.Mego_Reviews": 19,
-    "lead_published.Deals3alMashy": 47,
+    "lead_published.Deals3alMashy": 49,
     "direct_image_source_split": 18,
     "lead_published.EgyDiscounts": 18,
     "direct_deferred_run_cap": 38,
     "direct_skip_duplicate_product": 11,
     "direct_edited_reprocess": 4,
     "direct_skip_quiet": 9,
-    "direct_grouped": 9,
+    "direct_grouped": 10,
     "direct_image_ok": 2,
     "direct_skip_duplicate_caption": 2,
     "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2026-12-27T19:30:58+02:00",
+   "at": "2026-12-27T19:36:10+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -19696,8 +19698,9 @@
     "lead_new.Deals3alMashy": 2,
     "direct_image_source": 2,
     "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
+    "direct_grouped": 1,
     "fb_skipped_cap": 2,
+    "direct_single": 1,
     "lead_read.EgyDiscounts": 10,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -27377,6 +27380,14 @@
    "Deals3alMashy/19927": {
     "h": "ed639154840419ac",
     "t": 1798392629.629207
+   },
+   "Deals3alMashy/19928": {
+    "h": "5423a35afc608b8e",
+    "t": 1798392944.3699179
+   },
+   "Deals3alMashy/19929": {
+    "h": "dc6efa3190bcc364",
+    "t": 1798392944.3699179
    }
   },
   "done": {
@@ -37718,6 +37729,24 @@
       "price": 95.0
      }
     }
+   },
+   "Deals3alMashy/19928": {
+    "t": 1798392944.3699179,
+    "deals": {
+     "grp:c9b48ecb4422f415": {
+      "seg": "f47aa2b305bdf9a6",
+      "price": null
+     }
+    }
+   },
+   "Deals3alMashy/19929": {
+    "t": 1798392944.3699179,
+    "deals": {
+     "B07QFY4PQ4": {
+      "seg": "0ad41f71a1325a75",
+      "price": 289.0
+     }
+    }
    }
   },
   "repairs": {
@@ -37745,28 +37774,6 @@
    }
   },
   "published": {
-   "3800": {
-    "fp": "30 عود تنظيف الاسنان بالخيط|11.00",
-    "hash": "2efa8e4edb31add6",
-    "t": 1798125341.182557,
-    "asin": "B0DT1VGD3W",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DT1VGD3W?tag=offershunte0f-21",
-    "price": 11.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3801": {
-    "fp": "موبايل ذكي هواوي نوفا 15 ماكس يدعم شبكه|18580.00",
-    "hash": "5712241c84dad700",
-    "t": 1798125627.262476,
-    "asin": "B0H29YX7ZG",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H29YX7ZG?th=1&tag=offershunte0f-21",
-    "price": 18580.0,
-    "list_price": 21999.0,
-    "disc": 15
-   },
    "3802": {
     "fp": "طقم مفكات من ايه بي تي، 37 قطعه|423.00",
     "hash": "12347e7482d6b4f9",
@@ -43244,6 +43251,28 @@
     "price": 95.0,
     "list_price": 250.0,
     "disc": 62
+   },
+   "4300": {
+    "fp": null,
+    "hash": "dfbedf018422f4bf",
+    "t": 1798392944.3699179,
+    "asin": "grp:c9b48ecb4422f415",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=B0GMCLT976%7CB0HCW4FR9T%7CB0F194DNX7%7CB0HCW471LN%7CB0DFYJKVXC%7CB0DFYJTVWY&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4301": {
+    "fp": "طقم ادوات توزيع سيليكون بمقابض خشبيه للمطبخ من|289.00",
+    "hash": "afa2b252858f7bc9",
+    "t": 1798392944.3699179,
+    "asin": "B07QFY4PQ4",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07QFY4PQ4?tag=offershunte0f-21",
+    "price": 289.0,
+    "list_price": 620.0,
+    "disc": 53
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -55111,6 +55140,37 @@
    "price": 95.0,
    "t": 1798392629.629207,
    "asin": "B0FLNNSKT3"
+  },
+  "B07QFY4PQ4": {
+   "tokens": [
+    "طقم",
+    "ادوات",
+    "توزيع",
+    "سيليكون",
+    "بمقابض",
+    "خشبيه",
+    "للمطبخ",
+    "من",
+    "12",
+    "قطعه",
+    "من",
+    "فيفايو",
+    "معلقه",
+    "سباتولا",
+    "ومعلقه",
+    "تقليب",
+    "ومساكه",
+    "طعام",
+    "بمقابض",
+    "خشبيه",
+    "مع",
+    "حامل",
+    "اخضر",
+    "مينت"
+   ],
+   "price": 289.0,
+   "t": 1798392944.3699179,
+   "asin": "B07QFY4PQ4"
   }
  },
  "price_history": {
