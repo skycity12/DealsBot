@@ -17757,7 +17757,8 @@
    "Mego_Reviews/35104": 1798408528.901179,
    "EgyDiscounts/14626": 1798408834.6298745,
    "EgyDiscounts/14627": 1798408834.6298745,
-   "EgyDiscounts/14628": 1798409126.4308083
+   "EgyDiscounts/14628": 1798409126.4308083,
+   "EgyDiscounts/14629": 1798409727.035025
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19772,28 +19773,31 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 60,
+    "lead_read.Mego_Reviews": 80,
     "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 60,
+    "lead_read.Deals3alMashy": 80,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 26,
-    "lead_new.EgyDiscounts": 3,
-    "direct_split": 3,
+    "lead_read.EgyDiscounts": 36,
+    "lead_new.EgyDiscounts": 4,
+    "direct_split": 5,
     "skip_on_channel": 4,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 60,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_read.AmazonEgyptOffers": 80,
+    "lead_new.AmazonEgyptOffers": 0,
+    "direct_skip_review": 2
    }
   },
   "last_run": {
-   "at": "2026-12-28T00:10:33+02:00",
+   "at": "2026-12-28T00:15:30+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 9,
-    "lead_new.EgyDiscounts": 0,
+    "lead_read.EgyDiscounts": 10,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
+    "direct_skip_review": 2,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -27691,6 +27695,10 @@
    "EgyDiscounts/14628": {
     "h": "369127496552e600",
     "t": 1798409126.4308083
+   },
+   "EgyDiscounts/14629": {
+    "h": "84248db25a689893",
+    "t": 1798409727.035025
    }
   },
   "done": {
@@ -38577,6 +38585,19 @@
      "B08WJS8BD1": {
       "seg": "9b64a9c713f21cf0",
       "price": 65.0
+     }
+    }
+   },
+   "EgyDiscounts/14629": {
+    "t": 1798409727.035025,
+    "deals": {
+     "B09R4T2K6J": {
+      "seg": "15a34c85d215b010",
+      "price": 1.0
+     },
+     "B0HF5PPP21": {
+      "seg": "bf0a7e081273183f",
+      "price": 1.0
      }
     }
    }
