@@ -14079,6 +14079,14 @@
   "B08Z7G7FMJ": {
    "price": 16.0,
    "t": 1798456847.5599065
+  },
+  "grp:c459012e637d51c4": {
+   "price": 1.0,
+   "t": 1798457143.3685288
+  },
+  "B0DJFMDC45": {
+   "price": 65.0,
+   "t": 1798457155.908281
   }
  },
  "fps": {
@@ -17212,7 +17220,8 @@
   "مناديل سحب زينه الترا 4 طبقات عدد 3|78.00": 1798456529.8870592,
   "مناديل بيضاء فليكسي عبوه من 3 قطع 500|72.00": 1798456529.8870592,
   "زيت عباد الشمس عافيه 2 2 لتر عبوه|203.00": 1798456827.7277203,
-  "مكرونه سباجيتي ايطاليانو 400 جرام|16.00": 1798456827.7277203
+  "مكرونه سباجيتي ايطاليانو 400 جرام|16.00": 1798456827.7277203,
+  "2 مزيل عرق سايل من بوديليشس برايحه وردي|65.00": 1798457137.709976
  },
  "leads": {
   "posts": {
@@ -17824,12 +17833,14 @@
    "Mego_Reviews/35124": 1798456241.932095,
    "AmazonEgyptOffers/24632": 1798456241.932095,
    "Mego_Reviews/35125": 1798456827.7277203,
-   "Mego_Reviews/35126": 1798456827.7277203,
+   "Mego_Reviews/35126": 1798457137.709976,
    "EgyDiscounts/14635": 1798456827.7277203,
    "AmazonEgyptOffers/24633": 1798456827.7277203,
    "AmazonEgyptOffers/24634": 1798456827.7277203,
    "AmazonEgyptOffers/24635": 1798456827.7277203,
-   "AmazonEgyptOffers/24636": 1798456827.7277203
+   "AmazonEgyptOffers/24636": 1798456827.7277203,
+   "Deals3alMashy/19950": 1798457137.709976,
+   "AmazonEgyptOffers/24637": 1798457137.709976
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19844,56 +19855,54 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 3280,
-    "lead_new.Mego_Reviews": 28,
-    "lead_read.Deals3alMashy": 3280,
-    "lead_new.Deals3alMashy": 6,
-    "lead_read.EgyDiscounts": 1657,
+    "lead_read.Mego_Reviews": 3300,
+    "lead_new.Mego_Reviews": 29,
+    "lead_read.Deals3alMashy": 3300,
+    "lead_new.Deals3alMashy": 7,
+    "lead_read.EgyDiscounts": 1669,
     "lead_new.EgyDiscounts": 11,
     "direct_split": 31,
-    "skip_on_channel": 24,
+    "skip_on_channel": 25,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 3280,
-    "lead_new.AmazonEgyptOffers": 31,
+    "lead_read.AmazonEgyptOffers": 3300,
+    "lead_new.AmazonEgyptOffers": 34,
     "direct_skip_review": 4,
     "direct_image_source_split": 8,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 29,
-    "fb_skipped_cap": 29,
-    "direct_image_source": 22,
+    "direct_single": 30,
+    "fb_skipped_cap": 31,
+    "direct_image_source": 24,
     "lead_published.Mego_Reviews": 15,
-    "direct_grouped": 2,
-    "lead_published.AmazonEgyptOffers": 9,
-    "direct_deferred_run_cap": 14,
-    "direct_edited_reprocess": 8,
+    "direct_grouped": 3,
+    "lead_published.AmazonEgyptOffers": 10,
+    "direct_deferred_run_cap": 16,
+    "direct_edited_reprocess": 9,
     "direct_skip_old": 1,
     "direct_skip_duplicate_product": 9,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
-    "lead_published.Deals3alMashy": 3
+    "lead_published.Deals3alMashy": 4
    }
   },
   "last_run": {
-   "at": "2026-12-28T13:20:55+02:00",
+   "at": "2026-12-28T13:26:04+02:00",
    "stats": {
     "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 2,
-    "direct_split": 3,
-    "direct_skip_duplicate_product": 1,
-    "skip_on_channel": 5,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 1,
+    "skip_on_channel": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 12,
-    "lead_new.EgyDiscounts": 1,
-    "direct_skip_review": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 6,
+    "lead_new.AmazonEgyptOffers": 3,
     "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
     "direct_deferred_run_cap": 2
    }
   },
@@ -27972,8 +27981,8 @@
     "t": 1798456827.7277203
    },
    "Mego_Reviews/35126": {
-    "h": "25a88a3c6474a064",
-    "t": 1798456827.7277203
+    "h": "664bd1e912c10af7",
+    "t": 1798457137.709976
    },
    "EgyDiscounts/14635": {
     "h": "d4fb9078bd5a735e",
@@ -27994,6 +28003,14 @@
    "AmazonEgyptOffers/24636": {
     "h": "a9c4c9916d9592b4",
     "t": 1798456827.7277203
+   },
+   "Deals3alMashy/19950": {
+    "h": "4aa8eb930c0e366f",
+    "t": 1798457137.709976
+   },
+   "AmazonEgyptOffers/24637": {
+    "h": "a539d3d57faa72e6",
+    "t": 1798457137.709976
    }
   },
   "done": {
@@ -39256,10 +39273,10 @@
     }
    },
    "Mego_Reviews/35126": {
-    "t": 1798456827.7277203,
+    "t": 1798457137.709976,
     "deals": {
      "B0FKK4R9TR": {
-      "seg": "4045f384b1f79bfe",
+      "seg": "0cfed22d379e645b",
       "price": 203.0
      }
     }
@@ -39308,6 +39325,24 @@
       "price": 16.0
      }
     }
+   },
+   "Deals3alMashy/19950": {
+    "t": 1798457137.709976,
+    "deals": {
+     "grp:c459012e637d51c4": {
+      "seg": "02757678666b60cd",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24637": {
+    "t": 1798457137.709976,
+    "deals": {
+     "B0DJFMDC45": {
+      "seg": "5774b8e28be9440d",
+      "price": 65.0
+     }
+    }
    }
   },
   "repairs": {
@@ -39335,28 +39370,6 @@
    }
   },
   "published": {
-   "3872": {
-    "fp": "ماكينه حلاقه من لورد بخرطوشه 5 شفرات براس|350.00",
-    "hash": "75361df960ab441b",
-    "t": 1798145135.90465,
-    "asin": "B0F9X56X62",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0F9X56X62?psc=1&tag=offershunte0f-21",
-    "price": 350.0,
-    "list_price": 500.0,
-    "disc": 30
-   },
-   "3873": {
-    "fp": "تيشرت بقصه ملايمه واكمام قصيره ورقبه دايريه ضيقه|104.00",
-    "hash": "60cbf3c3de796559",
-    "t": 1798145430.0839503,
-    "asin": "B07XBFMWQ9",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07XBFMWQ9?th=1&psc=1&tag=offershunte0f-21",
-    "price": 104.0,
-    "list_price": 129.0,
-    "disc": 19
-   },
    "3874": {
     "fp": "قلم احمر شفاه ديزاير من سيبيل، راسبيري 04|114.00",
     "hash": "20a8d5a9283c0fee",
@@ -44832,6 +44845,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08Z7G7FMJ?th=1&tag=offershunte0f-21",
     "price": 16.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4372": {
+    "fp": null,
+    "hash": "ab2a3b1607ae80d6",
+    "t": 1798457137.709976,
+    "asin": "grp:c459012e637d51c4",
+    "img": "source",
+    "link": "https://www.amazon.eg/promotion/psp/A3N4XOF1QVELBJ?tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4373": {
+    "fp": "2 مزيل عرق سايل من بوديليشس برايحه وردي|65.00",
+    "hash": "c5627028b74378fb",
+    "t": 1798457137.709976,
+    "asin": "B0DJFMDC45",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DJFMDC45?tag=offershunte0f-21",
+    "price": 65.0,
     "list_price": null,
     "disc": 0
    }
@@ -57625,6 +57660,25 @@
    "price": 16.0,
    "t": 1798456827.7277203,
    "asin": "B08Z7G7FMJ"
+  },
+  "B0DJFMDC45": {
+   "tokens": [
+    "مزيل",
+    "عرق",
+    "سايل",
+    "من",
+    "بوديليشس",
+    "برايحه",
+    "وردي",
+    "فانيليا",
+    "للنساء",
+    "سعه",
+    "50",
+    "مل"
+   ],
+   "price": 65.0,
+   "t": 1798457137.709976,
+   "asin": "B0DJFMDC45"
   }
  },
  "price_history": {
