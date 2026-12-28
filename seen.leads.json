@@ -8577,8 +8577,8 @@
    "t": 1797112606.2446775
   },
   "B0D967CXLX": {
-   "price": 90.0,
-   "t": 1797112862.639543
+   "price": 72.0,
+   "t": 1798456547.942546
   },
   "B0D8JQNNM3": {
    "price": 150.0,
@@ -14067,6 +14067,10 @@
   "B0DPVGLXF4": {
    "price": 510.0,
    "t": 1798456258.5367148
+  },
+  "B0H1YXNNMK": {
+   "price": 78.0,
+   "t": 1798456537.107497
   }
  },
  "fps": {
@@ -17196,7 +17200,9 @@
   "توتال اله غسيل بالضغط العالي من تولز 120|3444.00": 1798454428.13127,
   "مبرد هواء من فريش، 25 لتر|2675.00": 1798455631.0512347,
   "سماعه اذن سوني لاسلكيه بالبلوتوث موديل wi c100|1169.00": 1798455943.7183168,
-  "فيتامين ماجنيكالم غليسينات المغنيسيوم من فيتا كير، 200|510.00": 1798456241.932095
+  "فيتامين ماجنيكالم غليسينات المغنيسيوم من فيتا كير، 200|510.00": 1798456241.932095,
+  "مناديل سحب زينه الترا 4 طبقات عدد 3|78.00": 1798456529.8870592,
+  "مناديل بيضاء فليكسي عبوه من 3 قطع 500|72.00": 1798456529.8870592
  },
  "leads": {
   "posts": {
@@ -17806,7 +17812,8 @@
    "Mego_Reviews/35123": 1798455943.7183168,
    "EgyDiscounts/14634": 1798455943.7183168,
    "Mego_Reviews/35124": 1798456241.932095,
-   "AmazonEgyptOffers/24632": 1798456241.932095
+   "AmazonEgyptOffers/24632": 1798456241.932095,
+   "Mego_Reviews/35125": 1798456529.8870592
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19821,42 +19828,44 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 3240,
-    "lead_new.Mego_Reviews": 25,
-    "lead_read.Deals3alMashy": 3240,
+    "lead_read.Mego_Reviews": 3260,
+    "lead_new.Mego_Reviews": 26,
+    "lead_read.Deals3alMashy": 3260,
     "lead_new.Deals3alMashy": 6,
-    "lead_read.EgyDiscounts": 1634,
+    "lead_read.EgyDiscounts": 1645,
     "lead_new.EgyDiscounts": 10,
-    "direct_split": 25,
+    "direct_split": 28,
     "skip_on_channel": 19,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 3240,
-    "lead_new.AmazonEgyptOffers": 21,
+    "lead_read.AmazonEgyptOffers": 3260,
+    "lead_new.AmazonEgyptOffers": 25,
     "direct_skip_review": 3,
-    "direct_image_source_split": 6,
+    "direct_image_source_split": 8,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 25,
-    "fb_skipped_cap": 25,
+    "direct_single": 27,
+    "fb_skipped_cap": 27,
     "direct_image_source": 20,
-    "lead_published.Mego_Reviews": 12,
+    "lead_published.Mego_Reviews": 14,
     "direct_grouped": 2,
     "lead_published.AmazonEgyptOffers": 8,
-    "direct_deferred_run_cap": 8,
+    "direct_deferred_run_cap": 12,
     "direct_edited_reprocess": 7,
     "direct_skip_old": 1,
-    "direct_skip_duplicate_product": 7,
+    "direct_skip_duplicate_product": 8,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
     "lead_published.Deals3alMashy": 3
    }
   },
   "last_run": {
-   "at": "2026-12-28T13:11:06+02:00",
+   "at": "2026-12-28T13:15:56+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
+    "direct_split": 3,
+    "direct_skip_duplicate_product": 1,
+    "direct_image_source_split": 2,
+    "lead_published.Mego_Reviews": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
@@ -19864,9 +19873,8 @@
     "lead_read.EgyDiscounts": 11,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 2
+    "lead_new.AmazonEgyptOffers": 4,
+    "direct_deferred_run_cap": 4
    }
   },
   "block_log": [
@@ -27938,6 +27946,10 @@
    "AmazonEgyptOffers/24632": {
     "h": "6c2f16dcf0185310",
     "t": 1798456241.932095
+   },
+   "Mego_Reviews/35125": {
+    "h": "78e1d8e7e6af66e7",
+    "t": 1798456529.8870592
    }
   },
   "done": {
@@ -39181,6 +39193,23 @@
       "price": 510.0
      }
     }
+   },
+   "Mego_Reviews/35125": {
+    "t": 1798456529.8870592,
+    "deals": {
+     "B09R4T2K6J": {
+      "seg": "a2f132c10d45edaa",
+      "price": 100.0
+     },
+     "B0H1YXNNMK": {
+      "seg": "4ee5c6baa26832be",
+      "price": 78.0
+     },
+     "B0D967CXLX": {
+      "seg": "ff51b05c475d46a6",
+      "price": 72.0
+     }
+    }
    }
   },
   "repairs": {
@@ -39208,28 +39237,6 @@
    }
   },
   "published": {
-   "3868": {
-    "fp": "عطر الجسم ميستيك بلو للرجال من ايفا، 150|55.00",
-    "hash": "582275eeafa5054a",
-    "t": 1798144526.4869158,
-    "asin": "B0DDY896Z5",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DDY896Z5?tag=offershunte0f-21",
-    "price": 55.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3869": {
-    "fp": "سبراي للرجال ميستيك بلو 150 مل قطعتين|110.00",
-    "hash": "7c6d4591dbf1412d",
-    "t": 1798144526.4869158,
-    "asin": "B0FJ8VQ458",
-    "img": "amazon",
-    "link": "https://www.amazon.eg/dp/B0FJ8VQ458?th=1&tag=offershunte0f-21",
-    "price": 110.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3870": {
     "fp": "طقم بيجامه للبنات من جونيور عبوه من قطعه|519.00",
     "hash": "bc45f6784f179b27",
@@ -44705,6 +44712,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DPVGLXF4?tag=offershunte0f-21",
     "price": 510.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4368": {
+    "fp": "مناديل سحب زينه الترا 4 طبقات عدد 3|78.00",
+    "hash": "006c82bf1f1e61d9",
+    "t": 1798456529.8870592,
+    "asin": "B0H1YXNNMK",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0H1YXNNMK?tag=offershunte0f-21",
+    "price": 78.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4369": {
+    "fp": "مناديل بيضاء فليكسي عبوه من 3 قطع 500|72.00",
+    "hash": "ec717626e90de905",
+    "t": 1798456529.8870592,
+    "asin": "B0D967CXLX",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0D967CXLX?tag=offershunte0f-21",
+    "price": 72.0,
     "list_price": null,
     "disc": 0
    }
@@ -57438,6 +57467,39 @@
    "price": 510.0,
    "t": 1798456241.932095,
    "asin": "B0DPVGLXF4"
+  },
+  "B0H1YXNNMK": {
+   "tokens": [
+    "مناديل",
+    "سحب",
+    "زينه",
+    "الترا",
+    "طبقات",
+    "عدد",
+    "قطع",
+    "480",
+    "منديل",
+    "تضيف"
+   ],
+   "price": 78.0,
+   "t": 1798456529.8870592,
+   "asin": "B0H1YXNNMK"
+  },
+  "B0D967CXLX": {
+   "tokens": [
+    "مناديل",
+    "بيضاء",
+    "فليكسي",
+    "عبوه",
+    "من",
+    "قطع",
+    "500",
+    "منديل",
+    "تضيف"
+   ],
+   "price": 72.0,
+   "t": 1798456529.8870592,
+   "asin": "B0D967CXLX"
   }
  },
  "price_history": {
