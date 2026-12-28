@@ -14355,6 +14355,10 @@
   "B073VSNS18": {
    "price": 308.0,
    "t": 1798500045.8823817
+  },
+  "B0CN4VLLRD": {
+   "price": 28698.81,
+   "t": 1798500346.4479082
   }
  },
  "fps": {
@@ -17566,11 +17570,11 @@
   "عطر ماء الذهب فلاوري n134 ايلي صعب للنساء|510.00": 1798498530.412113,
   "روب استحمام قطن للرجال من روزا هوم، مقاس|279.00": 1798499128.1839595,
   "تيشرت بولو كرودني باكمام قصيره للرجال من جاك|432.00": 1798500028.1305282,
-  "طقم سكاكين ستيك بيد حمراء من بيدريني، 6|308.00": 1798500028.1305282
+  "طقم سكاكين ستيك بيد حمراء من بيدريني، 6|308.00": 1798500028.1305282,
+  "تكييف هايسنس اسبليت 2 25 حصان بارد ساخن|28698.81": 1798500331.4617155
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14540": 1798241128.290153,
    "EgyDiscounts/14542": 1798241734.091709,
    "EgyDiscounts/14543": 1798241437.307659,
    "AmazonEgyptOffers/24514": 1798242629.4130616,
@@ -18157,7 +18161,10 @@
    "Deals3alMashy/20022": 1798499431.108247,
    "Deals3alMashy/20023": 1798499431.108247,
    "Deals3alMashy/20024": 1798500028.1305282,
-   "Deals3alMashy/20025": 1798500028.1305282
+   "Deals3alMashy/20025": 1798500028.1305282,
+   "AmazonEgyptOffers/24681": 1798500331.4617155,
+   "AmazonEgyptOffers/24682": 1798500331.4617155,
+   "AmazonEgyptOffers/24683": 1798500331.4617155
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20183,40 +20190,43 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 340,
+    "lead_read.Mego_Reviews": 360,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 340,
+    "lead_read.Deals3alMashy": 360,
     "lead_new.Deals3alMashy": 16,
-    "lead_read.EgyDiscounts": 222,
+    "lead_read.EgyDiscounts": 235,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 340,
-    "lead_new.AmazonEgyptOffers": 15,
-    "skip_on_channel": 5,
-    "direct_image_source": 16,
+    "lead_read.AmazonEgyptOffers": 360,
+    "lead_new.AmazonEgyptOffers": 18,
+    "skip_on_channel": 6,
+    "direct_image_source": 17,
     "lead_published.Deals3alMashy": 11,
-    "direct_single": 15,
-    "fb_skipped_cap": 16,
+    "direct_single": 16,
+    "fb_skipped_cap": 17,
     "direct_deferred_run_cap": 10,
-    "lead_published.AmazonEgyptOffers": 5,
+    "lead_published.AmazonEgyptOffers": 6,
     "direct_grouped": 1,
-    "direct_skip_review": 1
+    "direct_skip_review": 1,
+    "direct_skip_no_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-29T01:20:52+02:00",
+   "at": "2026-12-29T01:25:54+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 13,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 3,
+    "direct_skip_no_product": 1,
+    "skip_on_channel": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -28960,6 +28970,18 @@
    "Deals3alMashy/20025": {
     "h": "c1d6fcc78ef8ce3b",
     "t": 1798500028.1305282
+   },
+   "AmazonEgyptOffers/24681": {
+    "h": "ef2a218acd10ea59",
+    "t": 1798500331.4617155
+   },
+   "AmazonEgyptOffers/24682": {
+    "h": "cab98a16c8880570",
+    "t": 1798500331.4617155
+   },
+   "AmazonEgyptOffers/24683": {
+    "h": "6951ecd7c3405869",
+    "t": 1798500331.4617155
    }
   },
   "done": {
@@ -41834,6 +41856,24 @@
       "price": 308.0
      }
     }
+   },
+   "AmazonEgyptOffers/24682": {
+    "t": 1798500331.4617155,
+    "deals": {
+     "B08WJL9LYJ": {
+      "seg": "62d781d1696b3af1",
+      "price": 116.55
+     }
+    }
+   },
+   "AmazonEgyptOffers/24683": {
+    "t": 1798500331.4617155,
+    "deals": {
+     "B0CN4VLLRD": {
+      "seg": "97fa157ac87983bb",
+      "price": 28698.81
+     }
+    }
    }
   },
   "repairs": {
@@ -41867,17 +41907,6 @@
    }
   },
   "published": {
-   "3969": {
-    "fp": "الاهرام طقم فرن الومنيوم كلاسيك 4 قطع 3|365.00",
-    "hash": "220eb8f2ef33d12a",
-    "t": 1798210228.9756222,
-    "asin": "B0H7XSRR3Z",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H7XSRR3Z?tag=offershunte0f-21",
-    "price": 365.0,
-    "list_price": 1465.0,
-    "disc": 75
-   },
    "3970": {
     "fp": "ده متوفر بنصف|845.00",
     "hash": "faca171dc6c2d1f9",
@@ -47364,6 +47393,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B073VSNS18?tag=offershunte0f-21",
     "price": 308.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4469": {
+    "fp": "تكييف هايسنس اسبليت 2 25 حصان بارد ساخن|28698.81",
+    "hash": "a4e221201beb22f8",
+    "t": 1798500331.4617155,
+    "asin": "B0CN4VLLRD",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CN4VLLRD?tag=offershunte0f-21",
+    "price": 28698.81,
     "list_price": null,
     "disc": 0
    }
@@ -61450,6 +61490,23 @@
    "price": 308.0,
    "t": 1798500028.1305282,
    "asin": "B073VSNS18"
+  },
+  "B0CN4VLLRD": {
+   "tokens": [
+    "تكييف",
+    "هايسنس",
+    "اسبليت",
+    "25",
+    "حصان",
+    "بارد",
+    "ساخن",
+    "انفرتر",
+    "ديچيتال",
+    "ابيض"
+   ],
+   "price": 28698.81,
+   "t": 1798500331.4617155,
+   "asin": "B0CN4VLLRD"
   }
  },
  "price_history": {
