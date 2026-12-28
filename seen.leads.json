@@ -14339,6 +14339,10 @@
   "B0DWT98T4H": {
    "price": 495.0,
    "t": 1798497963.457862
+  },
+  "B06XYHMGB8": {
+   "price": 425.0,
+   "t": 1798498259.6119626
   }
  },
  "fps": {
@@ -17545,11 +17549,11 @@
   "ديفا ميني منظف رغوي 480 مل رايحه بابلي|60.00": 1798497345.596401,
   "كريم تبييض وندرلاست من هيرباميد 50 مل|114.00": 1798497637.3905134,
   "مضرب يدوي st 5534 من ويننج ستار|595.00": 1798497947.432528,
-  "مقاس 2xl|495.00": 1798497947.432528
+  "مقاس 2xl|495.00": 1798497947.432528,
+  "كبسولات قهوه جراند انتنسو من نسكافيه دولتشي جوستو|425.00": 1798498255.0882165
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14534": 1798239029.2257347,
    "AmazonEgyptOffers/24510": 1798239341.7238936,
    "AmazonEgyptOffers/24511": 1798239627.3263726,
    "EgyDiscounts/14535": 1798239930.65433,
@@ -18136,7 +18140,8 @@
    "AmazonEgyptOffers/24680": 1798497345.596401,
    "Deals3alMashy/20015": 1798497637.3905134,
    "Deals3alMashy/20016": 1798497947.432528,
-   "Deals3alMashy/20017": 1798497947.432528
+   "Deals3alMashy/20017": 1798497947.432528,
+   "Deals3alMashy/20018": 1798498255.0882165
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20162,35 +20167,35 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 200,
+    "lead_read.Mego_Reviews": 220,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 200,
-    "lead_new.Deals3alMashy": 8,
-    "lead_read.EgyDiscounts": 131,
+    "lead_read.Deals3alMashy": 220,
+    "lead_new.Deals3alMashy": 9,
+    "lead_read.EgyDiscounts": 144,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 200,
+    "lead_read.AmazonEgyptOffers": 220,
     "lead_new.AmazonEgyptOffers": 15,
     "skip_on_channel": 4,
-    "direct_image_source": 10,
-    "lead_published.Deals3alMashy": 5,
-    "direct_single": 9,
-    "fb_skipped_cap": 10,
+    "direct_image_source": 11,
+    "lead_published.Deals3alMashy": 6,
+    "direct_single": 10,
+    "fb_skipped_cap": 11,
     "direct_deferred_run_cap": 10,
     "lead_published.AmazonEgyptOffers": 5,
     "direct_grouped": 1
    }
   },
   "last_run": {
-   "at": "2026-12-29T00:46:12+02:00",
+   "at": "2026-12-29T00:51:07+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 13,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -28906,6 +28911,10 @@
    "Deals3alMashy/20017": {
     "h": "3236ecab181f3698",
     "t": 1798497947.432528
+   },
+   "Deals3alMashy/20018": {
+    "h": "291a066934e58319",
+    "t": 1798498255.0882165
    }
   },
   "done": {
@@ -41708,6 +41717,15 @@
       "price": 495.0
      }
     }
+   },
+   "Deals3alMashy/20018": {
+    "t": 1798498255.0882165,
+    "deals": {
+     "B06XYHMGB8": {
+      "seg": "60b64b48ba1daecd",
+      "price": 425.0
+     }
+    }
    }
   },
   "repairs": {
@@ -41741,17 +41759,6 @@
    }
   },
   "published": {
-   "3963": {
-    "fp": "معطر جو رابيدو صن رايز 275 مل|38.50",
-    "hash": "66821bed1e44dbda",
-    "t": 1798208734.2205083,
-    "asin": "B08X6Q7W3J",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08X6Q7W3J?tag=offershunte0f-21",
-    "price": 38.5,
-    "list_price": null,
-    "disc": 0
-   },
    "3964": {
     "fp": null,
     "hash": "a73f0d5f852a3604",
@@ -47240,6 +47247,17 @@
     "price": 495.0,
     "list_price": null,
     "disc": 0
+   },
+   "4463": {
+    "fp": "كبسولات قهوه جراند انتنسو من نسكافيه دولتشي جوستو|425.00",
+    "hash": "9aee04791874243d",
+    "t": 1798498255.0882165,
+    "asin": "B06XYHMGB8",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B06XYHMGB8?tag=offershunte0f-21",
+    "price": 425.0,
+    "list_price": 850.0,
+    "disc": 50
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -61239,6 +61257,23 @@
    "price": 495.0,
    "t": 1798497947.432528,
    "asin": "B0DWT98T4H"
+  },
+  "B06XYHMGB8": {
+   "tokens": [
+    "كبسولات",
+    "قهوه",
+    "جراند",
+    "انتنسو",
+    "من",
+    "نسكافيه",
+    "دولتشي",
+    "جوستو",
+    "16",
+    "كبسوله"
+   ],
+   "price": 425.0,
+   "t": 1798498255.0882165,
+   "asin": "B06XYHMGB8"
   }
  },
  "price_history": {
