@@ -14159,6 +14159,10 @@
   "B09L6XZ3ZK": {
    "price": 87.0,
    "t": 1798466456.0648925
+  },
+  "B0C191NGQ3": {
+   "price": 116.0,
+   "t": 1798466754.0923023
   }
  },
  "fps": {
@@ -17308,7 +17312,8 @@
   "دباسه من الفولاذ المقاوم للصدا من ام اند|79.00": 1798465552.8507628,
   "شوكولاته فيريرو روشيه 8 قطع، 100 غرام|250.00": 1798465830.3570828,
   "زجاجه مياه ستانلس ستيل معزوله بتفريغ الهواء من|230.00": 1798466143.6025078,
-  "منخل دقيق من الفولاذ المقاوم للصدا للخبز مزدوج|87.00": 1798466447.4621863
+  "منخل دقيق من الفولاذ المقاوم للصدا للخبز مزدوج|87.00": 1798466447.4621863,
+  "صندل يوني بامب سريع الجفاف للاستخدام الداخلي والخارجي|116.00": 1798466744.5562997
  },
  "leads": {
   "posts": {
@@ -17946,7 +17951,9 @@
    "Deals3alMashy/19974": 1798466447.4621863,
    "AmazonEgyptOffers/24647": 1798466447.4621863,
    "AmazonEgyptOffers/24648": 1798466447.4621863,
-   "AmazonEgyptOffers/24649": 1798466447.4621863
+   "AmazonEgyptOffers/24649": 1798466447.4621863,
+   "Deals3alMashy/19975": 1798466744.5562997,
+   "AmazonEgyptOffers/24650": 1798466744.5562997
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19961,23 +19968,23 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 3920,
+    "lead_read.Mego_Reviews": 3940,
     "lead_new.Mego_Reviews": 40,
-    "lead_read.Deals3alMashy": 3920,
-    "lead_new.Deals3alMashy": 32,
-    "lead_read.EgyDiscounts": 2120,
+    "lead_read.Deals3alMashy": 3960,
+    "lead_new.Deals3alMashy": 33,
+    "lead_read.EgyDiscounts": 2136,
     "lead_new.EgyDiscounts": 20,
     "direct_split": 46,
     "skip_on_channel": 52,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 3920,
-    "lead_new.AmazonEgyptOffers": 46,
-    "direct_skip_review": 14,
+    "lead_read.AmazonEgyptOffers": 3940,
+    "lead_new.AmazonEgyptOffers": 47,
+    "direct_skip_review": 15,
     "direct_image_source_split": 8,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 45,
-    "fb_skipped_cap": 49,
-    "direct_image_source": 43,
+    "direct_single": 46,
+    "fb_skipped_cap": 50,
+    "direct_image_source": 44,
     "lead_published.Mego_Reviews": 19,
     "direct_grouped": 7,
     "lead_published.AmazonEgyptOffers": 13,
@@ -19987,27 +19994,26 @@
     "direct_skip_duplicate_product": 14,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
-    "lead_published.Deals3alMashy": 16,
+    "lead_published.Deals3alMashy": 17,
     "direct_skip_no_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-28T16:01:02+02:00",
+   "at": "2026-12-28T16:06:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
+    "lead_read.Deals3alMashy": 40,
     "lead_new.Deals3alMashy": 1,
-    "direct_skip_duplicate_product": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
-    "skip_on_channel": 2,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_skip_review": 1
    }
   },
   "block_log": [
@@ -28327,6 +28333,14 @@
    "AmazonEgyptOffers/24649": {
     "h": "b880d357b0844766",
     "t": 1798466447.4621863
+   },
+   "Deals3alMashy/19975": {
+    "h": "7bca30bd275e597a",
+    "t": 1798466744.5562997
+   },
+   "AmazonEgyptOffers/24650": {
+    "h": "f5fbcdc2a5071674",
+    "t": 1798466744.5562997
    }
   },
   "done": {
@@ -40159,6 +40173,24 @@
       "price": 66.0
      }
     }
+   },
+   "Deals3alMashy/19975": {
+    "t": 1798466744.5562997,
+    "deals": {
+     "B0C191NGQ3": {
+      "seg": "20bc86580e9ca07d",
+      "price": 116.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24650": {
+    "t": 1798466744.5562997,
+    "deals": {
+     "B0F449YGC6": {
+      "seg": "97accaec2eff2489",
+      "price": 1.0
+     }
+    }
    }
   },
   "repairs": {
@@ -40186,17 +40218,6 @@
    }
   },
   "published": {
-   "3893": {
-    "fp": "لما تشتري 2 باكيدج من دول|252.00",
-    "hash": "4b602b0c19796f02",
-    "t": 1798151427.4538076,
-    "asin": "B0FL9QHZ43",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FL9QHZ43?th=1&tag=offershunte0f-21",
-    "price": 252.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3894": {
     "fp": "او اكس اي ال اس لافندر 8 كجم|474.00",
     "hash": "37b798185072f284",
@@ -45685,6 +45706,17 @@
     "price": 87.0,
     "list_price": null,
     "disc": 0
+   },
+   "4393": {
+    "fp": "صندل يوني بامب سريع الجفاف للاستخدام الداخلي والخارجي|116.00",
+    "hash": "3129ec48c7f9a181",
+    "t": 1798466744.5562997,
+    "asin": "B0C191NGQ3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0C191NGQ3?th=1&psc=1&tag=offershunte0f-21",
+    "price": 116.0,
+    "list_price": 229.0,
+    "disc": 49
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -58768,6 +58800,24 @@
    "price": 87.0,
    "t": 1798466447.4621863,
    "asin": "B09L6XZ3ZK"
+  },
+  "B0C191NGQ3": {
+   "tokens": [
+    "صندل",
+    "يوني",
+    "بامب",
+    "سريع",
+    "الجفاف",
+    "للاستخدام",
+    "الداخلي",
+    "والخارجي",
+    "للنساء",
+    "من",
+    "اوندا"
+   ],
+   "price": 116.0,
+   "t": 1798466744.5562997,
+   "asin": "B0C191NGQ3"
   }
  },
  "price_history": {
