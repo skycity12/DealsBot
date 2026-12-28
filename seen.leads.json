@@ -14247,6 +14247,10 @@
   "B08WJJDJJM": {
    "price": 209.0,
    "t": 1798479639.7261822
+  },
+  "B0H845FJF3": {
+   "price": 227.0,
+   "t": 1798480235.925157
   }
  },
  "fps": {
@@ -17420,12 +17424,11 @@
   "سيريلاك قرصيه بدون باللبن 125 جم|58.00": 1798477529.4451585,
   "علبه تونه قطع سهله الفتح من دولفين، 185|185.00": 1798479329.4204373,
   "لقطه عرض علي بناطيل لجينجز مصنوعه من القطن|209.00": 1798479632.4158945,
-  "ديفا جل استحمام 250 مل برايحه منعشه|30.00": 1798479931.055273
+  "ديفا جل استحمام 250 مل برايحه منعشه|30.00": 1798479931.055273,
+  "اكتيف شورت سباحه اكتيف اف كوفر للاولاد|227.00": 1798480228.4688337
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19771": 1798221026.993949,
-   "Deals3alMashy/19772": 1798221026.993949,
    "Deals3alMashy/19774": 1798221329.0397718,
    "Deals3alMashy/19775": 1798221329.0397718,
    "Deals3alMashy/19776": 1798221329.0397718,
@@ -18043,7 +18046,8 @@
    "Mego_Reviews/35144": 1798479329.4204373,
    "Deals3alMashy/19995": 1798479632.4158945,
    "Deals3alMashy/19996": 1798479931.055273,
-   "Deals3alMashy/19997": 1798479931.055273
+   "Deals3alMashy/19997": 1798479931.055273,
+   "AmazonEgyptOffers/24665": 1798480228.4688337
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20058,26 +20062,26 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 4820,
+    "lead_read.Mego_Reviews": 4840,
     "lead_new.Mego_Reviews": 47,
-    "lead_read.Deals3alMashy": 4960,
+    "lead_read.Deals3alMashy": 4980,
     "lead_new.Deals3alMashy": 56,
-    "lead_read.EgyDiscounts": 2840,
+    "lead_read.EgyDiscounts": 2856,
     "lead_new.EgyDiscounts": 31,
     "direct_split": 71,
     "skip_on_channel": 74,
     "direct_skip_fingerprint": 2,
-    "lead_read.AmazonEgyptOffers": 4820,
-    "lead_new.AmazonEgyptOffers": 71,
+    "lead_read.AmazonEgyptOffers": 4840,
+    "lead_new.AmazonEgyptOffers": 72,
     "direct_skip_review": 15,
     "direct_image_source_split": 11,
     "lead_published.EgyDiscounts": 8,
-    "direct_single": 73,
+    "direct_single": 74,
     "fb_skipped_cap": 79,
-    "direct_image_source": 72,
+    "direct_image_source": 73,
     "lead_published.Mego_Reviews": 25,
     "direct_grouped": 11,
-    "lead_published.AmazonEgyptOffers": 20,
+    "lead_published.AmazonEgyptOffers": 21,
     "direct_deferred_run_cap": 35,
     "direct_edited_reprocess": 10,
     "direct_skip_old": 1,
@@ -20092,21 +20096,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T19:45:49+02:00",
+   "at": "2026-12-28T19:51:18+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
-    "direct_skip_no_title": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1
    }
   },
   "block_log": [
@@ -28626,6 +28628,10 @@
    "Deals3alMashy/19997": {
     "h": "ae72ef5b4ba8a64b",
     "t": 1798479931.055273
+   },
+   "AmazonEgyptOffers/24665": {
+    "h": "9eed7ef8a96611fc",
+    "t": 1798480228.4688337
    }
   },
   "done": {
@@ -40940,6 +40946,15 @@
       "price": 277.0
      }
     }
+   },
+   "AmazonEgyptOffers/24665": {
+    "t": 1798480228.4688337,
+    "deals": {
+     "B0H845FJF3": {
+      "seg": "6fb079655cd469af",
+      "price": 227.0
+     }
+    }
    }
   },
   "repairs": {
@@ -40973,17 +40988,6 @@
    }
   },
   "published": {
-   "3925": {
-    "fp": "فيبا نزلت|67.00",
-    "hash": "dfbb63693e7eabb6",
-    "t": 1798188041.2331963,
-    "asin": "B08WJJP9N3",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJJP9N3?th=1&tag=offershunte0f-21",
-    "price": 67.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3926": {
     "fp": "خزنه معدنيه كبيره cb 2 مع قفل ولوحه|1756.00",
     "hash": "6418335d8a490a04",
@@ -46472,6 +46476,17 @@
     "price": 30.0,
     "list_price": 52.0,
     "disc": 42
+   },
+   "4425": {
+    "fp": "اكتيف شورت سباحه اكتيف اف كوفر للاولاد|227.00",
+    "hash": "29088d6ab602f050",
+    "t": 1798480228.4688337,
+    "asin": "B0H845FJF3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H845FJF3?th=1&psc=1&tag=offershunte0f-21",
+    "price": 227.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -59920,6 +59935,20 @@
    "price": 30.0,
    "t": 1798479931.055273,
    "asin": "B0DWLXZZV5"
+  },
+  "B0H845FJF3": {
+   "tokens": [
+    "اكتيف",
+    "شورت",
+    "سباحه",
+    "اكتيف",
+    "اف",
+    "كوفر",
+    "للاولاد"
+   ],
+   "price": 227.0,
+   "t": 1798480228.4688337,
+   "asin": "B0H845FJF3"
   }
  },
  "price_history": {
