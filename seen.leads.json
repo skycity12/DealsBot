@@ -14315,6 +14315,14 @@
   "B08BWVTQ9V": {
    "price": 123.05,
    "t": 1798496750.1145167
+  },
+  "B0H589X7T9": {
+   "price": 201.31,
+   "t": 1798497036.7422516
+  },
+  "grp:9bf997cca361d59d": {
+   "price": 1.0,
+   "t": 1798497051.216017
   }
  },
  "fps": {
@@ -17516,7 +17524,8 @@
   "خرطوشه بديله لمنقي المياه من باناسونيك طراز tk|845.00": 1798496429.2921731,
   "بلوزه للنساء من اندورا، موديل 35s23w30330|249.00": 1798496429.2921731,
   "طقم ملابس داخليه لوسي مكون من توب بنصف|123.05": 1798496742.8133218,
-  "حلو الشام ام علي بالمكسرات 150 جم|49.50": 1798496742.8133218
+  "حلو الشام ام علي بالمكسرات 150 جم|49.50": 1798496742.8133218,
+  "سالوبيت بكباسين باكمام طويله للاولاد من جوكي ام|201.31": 1798497027.7788587
  },
  "leads": {
   "posts": {
@@ -18100,7 +18109,10 @@
    "Deals3alMashy/20013": 1798496429.2921731,
    "Deals3alMashy/20014": 1798496742.8133218,
    "AmazonEgyptOffers/24675": 1798496742.8133218,
-   "AmazonEgyptOffers/24676": 1798496742.8133218
+   "AmazonEgyptOffers/24676": 1798496742.8133218,
+   "AmazonEgyptOffers/24677": 1798497027.7788587,
+   "AmazonEgyptOffers/24678": 1798497027.7788587,
+   "AmazonEgyptOffers/24679": 1798497027.7788587
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20126,40 +20138,42 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 120,
+    "lead_read.Mego_Reviews": 140,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 120,
+    "lead_read.Deals3alMashy": 140,
     "lead_new.Deals3alMashy": 5,
-    "lead_read.EgyDiscounts": 79,
+    "lead_read.EgyDiscounts": 92,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 120,
-    "lead_new.AmazonEgyptOffers": 10,
-    "skip_on_channel": 3,
-    "direct_image_source": 4,
+    "lead_read.AmazonEgyptOffers": 140,
+    "lead_new.AmazonEgyptOffers": 14,
+    "skip_on_channel": 4,
+    "direct_image_source": 6,
     "lead_published.Deals3alMashy": 2,
-    "direct_single": 4,
-    "fb_skipped_cap": 4,
-    "direct_deferred_run_cap": 9,
-    "lead_published.AmazonEgyptOffers": 2
+    "direct_single": 5,
+    "fb_skipped_cap": 6,
+    "direct_deferred_run_cap": 10,
+    "lead_published.AmazonEgyptOffers": 4,
+    "direct_grouped": 1
    }
   },
   "last_run": {
-   "at": "2026-12-29T00:26:22+02:00",
+   "at": "2026-12-29T00:31:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "skip_on_channel": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 13,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 6,
+    "lead_new.AmazonEgyptOffers": 4,
     "direct_image_source": 2,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
+    "direct_single": 1,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 4
+    "skip_on_channel": 1,
+    "direct_grouped": 1,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -28843,6 +28857,18 @@
    "AmazonEgyptOffers/24676": {
     "h": "60027a2bbf207c25",
     "t": 1798496742.8133218
+   },
+   "AmazonEgyptOffers/24677": {
+    "h": "404b38d5cf66c5fe",
+    "t": 1798497027.7788587
+   },
+   "AmazonEgyptOffers/24678": {
+    "h": "164a6f88f81c6653",
+    "t": 1798497027.7788587
+   },
+   "AmazonEgyptOffers/24679": {
+    "h": "f38f2c1c021b064c",
+    "t": 1798497027.7788587
    }
   },
   "done": {
@@ -41582,6 +41608,33 @@
       "price": 49.5
      }
     }
+   },
+   "AmazonEgyptOffers/24677": {
+    "t": 1798497027.7788587,
+    "deals": {
+     "B0H589X7T9": {
+      "seg": "28fb734945fc8b46",
+      "price": 201.31
+     }
+    }
+   },
+   "AmazonEgyptOffers/24678": {
+    "t": 1798497027.7788587,
+    "deals": {
+     "B0D873C5HR": {
+      "seg": "7e7fdfd7813419a4",
+      "price": 177.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24679": {
+    "t": 1798497027.7788587,
+    "deals": {
+     "grp:9bf997cca361d59d": {
+      "seg": "f54d92ab6d88adbb",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -41615,28 +41668,6 @@
    }
   },
   "published": {
-   "3957": {
-    "fp": "جل غسيل اوتوماتيك فيلفيتا برايحه العود الشرقي 3|135.00",
-    "hash": "7087a3c7e05bb40b",
-    "t": 1798205128.2914648,
-    "asin": "B0F8JGNHST",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0F8JGNHST?tag=offershunte0f-21",
-    "price": 135.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3958": {
-    "fp": "اقفال ابواب مغناطيسه من فوكتس رفيعه للغايه من|77.00",
-    "hash": "adacb4e89b98cfb0",
-    "t": 1798205429.4997616,
-    "asin": "B07YF5RD8V",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07YF5RD8V?th=1&psc=1&tag=offershunte0f-21",
-    "price": 77.0,
-    "list_price": 108.0,
-    "disc": 28
-   },
    "3959": {
     "fp": "زيت تشحيم الصدا فلامنجو كاركير 450 مل|132.00",
     "hash": "7bf1e1decad30bdf",
@@ -47112,6 +47143,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B018PPGH26?tag=offershunte0f-21",
     "price": 49.5,
+    "list_price": null,
+    "disc": 0
+   },
+   "4457": {
+    "fp": "سالوبيت بكباسين باكمام طويله للاولاد من جوكي ام|201.31",
+    "hash": "7b4d885c4c3a64b3",
+    "t": 1798497027.7788587,
+    "asin": "B0H589X7T9",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H589X7T9?tag=offershunte0f-21",
+    "price": 201.31,
+    "list_price": null,
+    "disc": 0
+   },
+   "4458": {
+    "fp": null,
+    "hash": "a52c3a99ecdd1daf",
+    "t": 1798497027.7788587,
+    "asin": "grp:9bf997cca361d59d",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?i=fashion&rh=n%3A18018165031%2Cp_4%3ASilvy%2Cp_6%3AA1ZVRGNO5AYLOV%2Cp_n_deal_type%3A26901035031&language=en&tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
@@ -61042,6 +61095,24 @@
    "price": 49.5,
    "t": 1798496742.8133218,
    "asin": "B018PPGH26"
+  },
+  "B0H589X7T9": {
+   "tokens": [
+    "سالوبيت",
+    "بكباسين",
+    "باكمام",
+    "طويله",
+    "للاولاد",
+    "من",
+    "جوكي",
+    "ام",
+    "ام",
+    "بطبعه",
+    "الامير"
+   ],
+   "price": 201.31,
+   "t": 1798497027.7788587,
+   "asin": "B0H589X7T9"
   }
  },
  "price_history": {
