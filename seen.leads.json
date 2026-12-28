@@ -14207,6 +14207,14 @@
   "B0114LXEHY": {
    "price": 308.0,
    "t": 1798470947.143048
+  },
+  "B09LS2QSLF": {
+   "price": 664.0,
+   "t": 1798472435.621886
+  },
+  "B096CSN8R1": {
+   "price": 1650.0,
+   "t": 1798472445.4229255
   }
  },
  "fps": {
@@ -17368,11 +17376,12 @@
   "منظف ارضيات ماكسيل ماجيك 1 لتر|40.00": 1798469431.3526094,
   "فوج نابليون عطر بخاخ للجسم للرجال يدوم طويلا|100.00": 1798470929.8038664,
   "مكمل ميلاتونين 60 قطعه من مايفي سليب لنوم|308.00": 1798470929.8038664,
-  "فالكيري قلم تحديد ثنايي الراس رفيع وازميل عريض|185.00": 1798471227.165471
+  "فالكيري قلم تحديد ثنايي الراس رفيع وازميل عريض|185.00": 1798471227.165471,
+  "بطاريه ليثيوم ايون 20 فولت 2 امبير في|664.00": 1798472430.5702949,
+  "كمبرويسور هواء اوتوماتيك ttac2506 من توتال|1650.00": 1798472430.5702949
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19761": 1798213229.0851269,
    "Deals3alMashy/19762": 1798213529.5446556,
    "EgyDiscounts/14518": 1798213529.5446556,
    "Deals3alMashy/19763": 1798213826.952032,
@@ -17995,7 +18004,9 @@
    "Deals3alMashy/19982": 1798470929.8038664,
    "Deals3alMashy/19983": 1798470929.8038664,
    "Deals3alMashy/19984": 1798471227.165471,
-   "AmazonEgyptOffers/24661": 1798471536.0177743
+   "AmazonEgyptOffers/24661": 1798471536.0177743,
+   "Deals3alMashy/19985": 1798472430.5702949,
+   "Deals3alMashy/19986": 1798472430.5702949
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20010,46 +20021,52 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 4300,
+    "lead_read.Mego_Reviews": 4320,
     "lead_new.Mego_Reviews": 41,
-    "lead_read.Deals3alMashy": 4440,
-    "lead_new.Deals3alMashy": 44,
-    "lead_read.EgyDiscounts": 2424,
-    "lead_new.EgyDiscounts": 21,
-    "direct_split": 51,
+    "lead_read.Deals3alMashy": 4460,
+    "lead_new.Deals3alMashy": 46,
+    "lead_read.EgyDiscounts": 2440,
+    "lead_new.EgyDiscounts": 22,
+    "direct_split": 55,
     "skip_on_channel": 57,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 4300,
+    "lead_read.AmazonEgyptOffers": 4320,
     "lead_new.AmazonEgyptOffers": 67,
     "direct_skip_review": 15,
     "direct_image_source_split": 9,
     "lead_published.EgyDiscounts": 5,
-    "direct_single": 60,
-    "fb_skipped_cap": 65,
-    "direct_image_source": 60,
+    "direct_single": 62,
+    "fb_skipped_cap": 67,
+    "direct_image_source": 62,
     "lead_published.Mego_Reviews": 20,
     "direct_grouped": 9,
     "lead_published.AmazonEgyptOffers": 20,
-    "direct_deferred_run_cap": 29,
+    "direct_deferred_run_cap": 30,
     "direct_edited_reprocess": 10,
     "direct_skip_old": 1,
     "direct_skip_duplicate_product": 15,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
-    "lead_published.Deals3alMashy": 24,
+    "lead_published.Deals3alMashy": 26,
     "direct_skip_no_product": 1,
     "direct_skip_duplicate_caption": 4
    }
   },
   "last_run": {
-   "at": "2026-12-28T17:35:41+02:00",
+   "at": "2026-12-28T17:40:56+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 4,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -28467,6 +28484,14 @@
    "AmazonEgyptOffers/24661": {
     "h": "85358334019b8bb1",
     "t": 1798471536.0177743
+   },
+   "Deals3alMashy/19985": {
+    "h": "ddb0ed97c9732db1",
+    "t": 1798472430.5702949
+   },
+   "Deals3alMashy/19986": {
+    "h": "51c8a224b16aa6df",
+    "t": 1798472430.5702949
    }
   },
   "done": {
@@ -40531,6 +40556,24 @@
       "price": 92.0
      }
     }
+   },
+   "Deals3alMashy/19985": {
+    "t": 1798472430.5702949,
+    "deals": {
+     "B09LS2QSLF": {
+      "seg": "7869ff9c1fadec60",
+      "price": 664.0
+     }
+    }
+   },
+   "Deals3alMashy/19986": {
+    "t": 1798472430.5702949,
+    "deals": {
+     "B096CSN8R1": {
+      "seg": "02d4bed35f7bca7c",
+      "price": 1650.0
+     }
+    }
    }
   },
   "repairs": {
@@ -40558,28 +40601,6 @@
    }
   },
   "published": {
-   "3910": {
-    "fp": "ماكينه صنع السندوتشات kc1159 دي اس بي، 750|675.00",
-    "hash": "63581ebeef749008",
-    "t": 1798154438.6533244,
-    "asin": "B0BVKSFP7V",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BVKSFP7V?tag=offershunte0f-21",
-    "price": 675.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3911": {
-    "fp": null,
-    "hash": "45da23628b425b1e",
-    "t": 1798155027.3103201,
-    "asin": "grp:49a5352eb292aac8",
-    "img": "source",
-    "link": "https://www.amazon.eg/-/ar/promotion/psp/A1D19FW86U76Y0?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3912": {
     "fp": "فرشاه سيليكون لتنظيف زجاجات المياه بمقبض طويل من|14.00",
     "hash": "1fc2d49e47d2a01d",
@@ -46057,6 +46078,28 @@
     "price": 92.0,
     "list_price": null,
     "disc": 0
+   },
+   "4410": {
+    "fp": "بطاريه ليثيوم ايون 20 فولت 2 امبير في|664.00",
+    "hash": "fc78c2de9bb88d24",
+    "t": 1798472430.5702949,
+    "asin": "B09LS2QSLF",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09LS2QSLF?tag=offershunte0f-21",
+    "price": 664.0,
+    "list_price": 1043.0,
+    "disc": 36
+   },
+   "4411": {
+    "fp": "كمبرويسور هواء اوتوماتيك ttac2506 من توتال|1650.00",
+    "hash": "885654c4d508d314",
+    "t": 1798472430.5702949,
+    "asin": "B096CSN8R1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B096CSN8R1?tag=offershunte0f-21",
+    "price": 1650.0,
+    "list_price": 2135.0,
+    "disc": 22
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -59309,6 +59352,39 @@
    "price": 308.0,
    "t": 1798470929.8038664,
    "asin": "B0114LXEHY"
+  },
+  "B09LS2QSLF": {
+   "tokens": [
+    "بطاريه",
+    "ليثيوم",
+    "ايون",
+    "20",
+    "فولت",
+    "امبير",
+    "في",
+    "الساعه",
+    "للادوات",
+    "من",
+    "انجكو",
+    "fbli20011",
+    "الليثيوم"
+   ],
+   "price": 664.0,
+   "t": 1798472430.5702949,
+   "asin": "B09LS2QSLF"
+  },
+  "B096CSN8R1": {
+   "tokens": [
+    "كمبرويسور",
+    "هواء",
+    "اوتوماتيك",
+    "ttac2506",
+    "من",
+    "توتال"
+   ],
+   "price": 1650.0,
+   "t": 1798472430.5702949,
+   "asin": "B096CSN8R1"
   }
  },
  "price_history": {
