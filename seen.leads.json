@@ -14283,6 +14283,14 @@
   "B0GRYZ92SL": {
    "price": 311.0,
    "t": 1798484149.9732924
+  },
+  "grp:d3b04bac99dc7363": {
+   "price": 1.0,
+   "t": 1798487442.6803925
+  },
+  "B0922ZC1NZ": {
+   "price": 1316.9,
+   "t": 1798487456.5717494
   }
  },
  "fps": {
@@ -17470,12 +17478,11 @@
   "2 توب حريمي من سيلفي|77.00": 1798484129.705519,
   "طقم نسايي كاجوال من ريد سيركل يتكون من|311.00": 1798484129.705519,
   "او دو بارفان فريشي انفيكتوس جولد r146 للرجال|412.00": 1798484442.1523705,
-  "نفس الطقم السابق بدون كبه|2155.00": 1798486532.6465433
+  "نفس الطقم السابق بدون كبه|2155.00": 1798486532.6465433,
+  "مكواه بخار للملابس سويفت من سوكاني|1316.90": 1798487433.0081913
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24495": 1798228243.9559364,
-   "AmazonEgyptOffers/24496": 1798228243.9559364,
    "Mego_Reviews/35012": 1798228526.6133301,
    "Mego_Reviews/35013": 1798229128.114309,
    "EgyDiscounts/14532": 1798228830.792368,
@@ -18069,7 +18076,9 @@
    "Deals3alMashy/20003": 1798484129.705519,
    "Deals3alMashy/20004": 1798484442.1523705,
    "Deals3alMashy/20005": 1798484442.1523705,
-   "EgyDiscounts/14660": 1798486532.6465433
+   "EgyDiscounts/14660": 1798486532.6465433,
+   "AmazonEgyptOffers/24668": 1798487433.0081913,
+   "AmazonEgyptOffers/24669": 1798487433.0081913
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20084,27 +20093,27 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 5300,
+    "lead_read.Mego_Reviews": 5320,
     "lead_new.Mego_Reviews": 56,
-    "lead_read.Deals3alMashy": 5440,
+    "lead_read.Deals3alMashy": 5460,
     "lead_new.Deals3alMashy": 65,
-    "lead_read.EgyDiscounts": 3188,
+    "lead_read.EgyDiscounts": 3202,
     "lead_new.EgyDiscounts": 34,
     "direct_split": 92,
     "skip_on_channel": 84,
     "direct_skip_fingerprint": 2,
-    "lead_read.AmazonEgyptOffers": 5300,
-    "lead_new.AmazonEgyptOffers": 74,
+    "lead_read.AmazonEgyptOffers": 5320,
+    "lead_new.AmazonEgyptOffers": 78,
     "direct_skip_review": 23,
     "direct_image_source_split": 16,
     "lead_published.EgyDiscounts": 11,
-    "direct_single": 89,
-    "fb_skipped_cap": 94,
-    "direct_image_source": 84,
+    "direct_single": 90,
+    "fb_skipped_cap": 96,
+    "direct_image_source": 86,
     "lead_published.Mego_Reviews": 30,
-    "direct_grouped": 11,
-    "lead_published.AmazonEgyptOffers": 22,
-    "direct_deferred_run_cap": 36,
+    "direct_grouped": 12,
+    "lead_published.AmazonEgyptOffers": 24,
+    "direct_deferred_run_cap": 38,
     "direct_edited_reprocess": 13,
     "direct_skip_old": 1,
     "direct_skip_duplicate_product": 19,
@@ -20118,7 +20127,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T21:45:46+02:00",
+   "at": "2026-12-28T21:51:09+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -20127,7 +20136,13 @@
     "lead_read.EgyDiscounts": 14,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 4,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 2,
+    "direct_single": 1,
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -28723,6 +28738,14 @@
    "EgyDiscounts/14660": {
     "h": "0930eb6a8329d349",
     "t": 1798486532.6465433
+   },
+   "AmazonEgyptOffers/24668": {
+    "h": "5bebcc569ad11b9a",
+    "t": 1798487433.0081913
+   },
+   "AmazonEgyptOffers/24669": {
+    "h": "c9cc498c888302f7",
+    "t": 1798487433.0081913
    }
   },
   "done": {
@@ -41252,6 +41275,24 @@
       "price": 2082.0
      }
     }
+   },
+   "AmazonEgyptOffers/24668": {
+    "t": 1798487433.0081913,
+    "deals": {
+     "grp:d3b04bac99dc7363": {
+      "seg": "4795977839627823",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24669": {
+    "t": 1798487433.0081913,
+    "deals": {
+     "B0922ZC1NZ": {
+      "seg": "cf49a627cce4ad48",
+      "price": 1316.9
+     }
+    }
    }
   },
   "repairs": {
@@ -41285,28 +41326,6 @@
    }
   },
   "published": {
-   "3941": {
-    "fp": "ساعه ذكيه 6 osw 807 من اورايمو شاشه|948.00",
-    "hash": "f68209a47bf95823",
-    "t": 1798199739.391329,
-    "asin": "B0FMR7H8FT",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FMR7H8FT?tag=offershunte0f-21",
-    "price": 948.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3942": {
-    "fp": "مشروم من ثمار 425 جرام|52.00",
-    "hash": "6b596e0e9df151f7",
-    "t": 1798201231.0872371,
-    "asin": "B0CDQLJR4H",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CDQLJR4H?tag=offershunte0f-21",
-    "price": 52.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3943": {
     "fp": "صويا صوص من ثمار 250 مل|31.00",
     "hash": "4084d5c186c10e3e",
@@ -46782,6 +46801,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0FPBH8S71?tag=offershunte0f-21",
     "price": 2082.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4441": {
+    "fp": null,
+    "hash": "fec0992bd9054645",
+    "t": 1798487433.0081913,
+    "asin": "grp:d3b04bac99dc7363",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=B006N23MBS%7CB006QV7H1M%7CB006QVAGVK%7CB006T98QDO%7CB006T9AMMM%7CB006T9ANBW%7CB006T9DHGU%7CB006T9DRKG%7CB00J4KEI6E%7CB07PBCRT8F%7CB0FXH9N788&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&hidden-keywords=B006N23MBS%7CB006QV7H1M%7CB006QVAGVK%7CB006T98QDO%7CB006T9AMMM%7CB006T9ANBW%7CB006T9DHGU%7CB006T9DRKG%7CB00J4KEI6E%7CB07PBCRT8F%7CB0FXH9N788&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4442": {
+    "fp": "مكواه بخار للملابس سويفت من سوكاني|1316.90",
+    "hash": "b30e7a1a397f9bb9",
+    "t": 1798487433.0081913,
+    "asin": "B0922ZC1NZ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0922ZC1NZ?tag=offershunte0f-21",
+    "price": 1316.9,
     "list_price": null,
     "disc": 0
    }
@@ -60478,6 +60519,19 @@
    "price": 2155.0,
    "t": 1798486532.6465433,
    "asin": "B0FK55DQ3P"
+  },
+  "B0922ZC1NZ": {
+   "tokens": [
+    "مكواه",
+    "بخار",
+    "للملابس",
+    "سويفت",
+    "من",
+    "سوكاني"
+   ],
+   "price": 1316.9,
+   "t": 1798487433.0081913,
+   "asin": "B0922ZC1NZ"
   }
  },
  "price_history": {
