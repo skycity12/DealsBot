@@ -14331,6 +14331,14 @@
   "B0DYZS7XZ7": {
    "price": 114.0,
    "t": 1798497644.0814173
+  },
+  "B0DVTKGX4T": {
+   "price": 595.0,
+   "t": 1798497953.1823003
+  },
+  "B0DWT98T4H": {
+   "price": 495.0,
+   "t": 1798497963.457862
   }
  },
  "fps": {
@@ -17535,7 +17543,9 @@
   "حلو الشام ام علي بالمكسرات 150 جم|49.50": 1798496742.8133218,
   "سالوبيت بكباسين باكمام طويله للاولاد من جوكي ام|201.31": 1798497027.7788587,
   "ديفا ميني منظف رغوي 480 مل رايحه بابلي|60.00": 1798497345.596401,
-  "كريم تبييض وندرلاست من هيرباميد 50 مل|114.00": 1798497637.3905134
+  "كريم تبييض وندرلاست من هيرباميد 50 مل|114.00": 1798497637.3905134,
+  "مضرب يدوي st 5534 من ويننج ستار|595.00": 1798497947.432528,
+  "مقاس 2xl|495.00": 1798497947.432528
  },
  "leads": {
   "posts": {
@@ -18124,7 +18134,9 @@
    "AmazonEgyptOffers/24678": 1798497027.7788587,
    "AmazonEgyptOffers/24679": 1798497027.7788587,
    "AmazonEgyptOffers/24680": 1798497345.596401,
-   "Deals3alMashy/20015": 1798497637.3905134
+   "Deals3alMashy/20015": 1798497637.3905134,
+   "Deals3alMashy/20016": 1798497947.432528,
+   "Deals3alMashy/20017": 1798497947.432528
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20150,35 +20162,35 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 180,
+    "lead_read.Mego_Reviews": 200,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 180,
-    "lead_new.Deals3alMashy": 6,
-    "lead_read.EgyDiscounts": 118,
+    "lead_read.Deals3alMashy": 200,
+    "lead_new.Deals3alMashy": 8,
+    "lead_read.EgyDiscounts": 131,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 180,
+    "lead_read.AmazonEgyptOffers": 200,
     "lead_new.AmazonEgyptOffers": 15,
     "skip_on_channel": 4,
-    "direct_image_source": 8,
-    "lead_published.Deals3alMashy": 3,
-    "direct_single": 7,
-    "fb_skipped_cap": 8,
+    "direct_image_source": 10,
+    "lead_published.Deals3alMashy": 5,
+    "direct_single": 9,
+    "fb_skipped_cap": 10,
     "direct_deferred_run_cap": 10,
     "lead_published.AmazonEgyptOffers": 5,
     "direct_grouped": 1
    }
   },
   "last_run": {
-   "at": "2026-12-29T00:40:54+02:00",
+   "at": "2026-12-29T00:46:12+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 13,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -28886,6 +28898,14 @@
    "Deals3alMashy/20015": {
     "h": "9887be9a2891a573",
     "t": 1798497637.3905134
+   },
+   "Deals3alMashy/20016": {
+    "h": "358f08baea033dff",
+    "t": 1798497947.432528
+   },
+   "Deals3alMashy/20017": {
+    "h": "3236ecab181f3698",
+    "t": 1798497947.432528
    }
   },
   "done": {
@@ -41670,6 +41690,24 @@
       "price": 114.0
      }
     }
+   },
+   "Deals3alMashy/20016": {
+    "t": 1798497947.432528,
+    "deals": {
+     "B0DVTKGX4T": {
+      "seg": "e5398a800248ec6d",
+      "price": 595.0
+     }
+    }
+   },
+   "Deals3alMashy/20017": {
+    "t": 1798497947.432528,
+    "deals": {
+     "B0DWT98T4H": {
+      "seg": "2486d540794ce7b8",
+      "price": 495.0
+     }
+    }
    }
   },
   "repairs": {
@@ -41703,28 +41741,6 @@
    }
   },
   "published": {
-   "3961": {
-    "fp": "ماكينه تحضير القهوه التركيه بقدره 600 وات وسعه|765.00",
-    "hash": "c682e8d60c746aaa",
-    "t": 1798208428.2854095,
-    "asin": "B0HQB77NH5",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HQB77NH5?th=1&tag=offershunte0f-21",
-    "price": 765.0,
-    "list_price": 950.0,
-    "disc": 19
-   },
-   "3962": {
-    "fp": "بنص السعر ميكروفون لافالير لاسلكي من كوميكا، نظام|1999.00",
-    "hash": "4bdcbfc6d10c2943",
-    "t": 1798208428.2854095,
-    "asin": "B09JLQWS4P",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09JLQWS4P?th=1&tag=offershunte0f-21",
-    "price": 1999.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3963": {
     "fp": "معطر جو رابيدو صن رايز 275 مل|38.50",
     "hash": "66821bed1e44dbda",
@@ -47202,6 +47218,28 @@
     "price": 114.0,
     "list_price": 212.0,
     "disc": 46
+   },
+   "4461": {
+    "fp": "مضرب يدوي st 5534 من ويننج ستار|595.00",
+    "hash": "cd24885697fbf9b3",
+    "t": 1798497947.432528,
+    "asin": "B0DVTKGX4T",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DVTKGX4T?th=1&psc=1&tag=offershunte0f-21",
+    "price": 595.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4462": {
+    "fp": "مقاس 2xl|495.00",
+    "hash": "a5865c2bf1a0ca1b",
+    "t": 1798497947.432528,
+    "asin": "B0DWT98T4H",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DWT98T4H?th=1&psc=1&tag=offershunte0f-21",
+    "price": 495.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -61178,6 +61216,29 @@
    "price": 114.0,
    "t": 1798497637.3905134,
    "asin": "B0DYZS7XZ7"
+  },
+  "B0DVTKGX4T": {
+   "tokens": [
+    "مضرب",
+    "يدوي",
+    "st",
+    "5534",
+    "من",
+    "ويننج",
+    "ستار"
+   ],
+   "price": 595.0,
+   "t": 1798497947.432528,
+   "asin": "B0DVTKGX4T"
+  },
+  "B0DWT98T4H": {
+   "tokens": [
+    "مقاس",
+    "2xl"
+   ],
+   "price": 495.0,
+   "t": 1798497947.432528,
+   "asin": "B0DWT98T4H"
   }
  },
  "price_history": {
