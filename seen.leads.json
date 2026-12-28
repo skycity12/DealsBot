@@ -14127,6 +14127,10 @@
   "grp:4577355ca6790a23": {
    "price": 1.0,
    "t": 1798462851.3530433
+  },
+  "B0C547P5LJ": {
+   "price": 53499.0,
+   "t": 1798463456.205114
   }
  },
  "fps": {
@@ -17269,11 +17273,11 @@
   "منظف التواليت من بريكس، 450 ملليلتر، ازرق|51.00": 1798461035.1347697,
   "حذاء جلد كلاسيكي للجنسين من ريبوك|1874.00": 1798462227.7840521,
   "قلايه هواييه 4 5 لتر af4500 b5 بشاشه|4888.00": 1798462527.6051877,
-  "بعد الخصم تطبيق الكوبون اسفل المنتج|535.00": 1798462830.9530356
+  "بعد الخصم تطبيق الكوبون اسفل المنتج|535.00": 1798462830.9530356,
+  "ثلاجه بفريزر سفلي سلسله 6 قايمه بذاتها kgn56lb3e9|53499.00": 1798463449.4287531
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14498": 1798204229.5600295,
    "Deals3alMashy/19744": 1798204840.5540524,
    "Deals3alMashy/19745": 1798204840.5540524,
    "Deals3alMashy/19746": 1798204840.5540524,
@@ -17897,7 +17901,8 @@
    "Deals3alMashy/19959": 1798462527.6051877,
    "Deals3alMashy/19960": 1798462830.9530356,
    "Deals3alMashy/19961": 1798462830.9530356,
-   "EgyDiscounts/14643": 1798463129.5972552
+   "EgyDiscounts/14643": 1798463129.5972552,
+   "Deals3alMashy/19962": 1798463449.4287531
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19912,23 +19917,23 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 3700,
+    "lead_read.Mego_Reviews": 3720,
     "lead_new.Mego_Reviews": 36,
-    "lead_read.Deals3alMashy": 3700,
-    "lead_new.Deals3alMashy": 19,
-    "lead_read.EgyDiscounts": 1950,
+    "lead_read.Deals3alMashy": 3720,
+    "lead_new.Deals3alMashy": 20,
+    "lead_read.EgyDiscounts": 1965,
     "lead_new.EgyDiscounts": 19,
     "direct_split": 40,
     "skip_on_channel": 39,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 3700,
+    "lead_read.AmazonEgyptOffers": 3720,
     "lead_new.AmazonEgyptOffers": 41,
     "direct_skip_review": 11,
     "direct_image_source_split": 8,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 38,
-    "fb_skipped_cap": 41,
-    "direct_image_source": 35,
+    "direct_single": 39,
+    "fb_skipped_cap": 42,
+    "direct_image_source": 36,
     "lead_published.Mego_Reviews": 18,
     "direct_grouped": 6,
     "lead_published.AmazonEgyptOffers": 12,
@@ -19938,21 +19943,23 @@
     "direct_skip_duplicate_product": 11,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
-    "lead_published.Deals3alMashy": 10,
+    "lead_published.Deals3alMashy": 11,
     "direct_skip_no_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-28T15:05:33+02:00",
+   "at": "2026-12-28T15:11:07+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 15,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 2,
-    "direct_skip_review": 2,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -28186,6 +28193,10 @@
    "EgyDiscounts/14643": {
     "h": "ffedd757f6968010",
     "t": 1798463129.5972552
+   },
+   "Deals3alMashy/19962": {
+    "h": "d28c67baf4222c1a",
+    "t": 1798463449.4287531
    }
   },
   "done": {
@@ -39804,6 +39815,15 @@
       "price": 58.0
      }
     }
+   },
+   "Deals3alMashy/19962": {
+    "t": 1798463449.4287531,
+    "deals": {
+     "B0C547P5LJ": {
+      "seg": "d45f0502e7e2c3da",
+      "price": 53499.0
+     }
+    }
    }
   },
   "repairs": {
@@ -39831,17 +39851,6 @@
    }
   },
   "published": {
-   "3885": {
-    "fp": "crown cream shoe polish 50 ml|30.00",
-    "hash": "ec9a83dd581c9a77",
-    "t": 1798147228.3302493,
-    "asin": "B08WJJ81WS",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJJ81WS?tag=offershunte0f-21",
-    "price": 30.0,
-    "list_price": 38.0,
-    "disc": 21
-   },
    "3886": {
     "fp": "توتال زراديه قطع قطريه tht130606p 160 ملم|100.00",
     "hash": "9c18ac3fb5b306a7",
@@ -45330,6 +45339,17 @@
     "price": null,
     "list_price": null,
     "disc": 0
+   },
+   "4385": {
+    "fp": "ثلاجه بفريزر سفلي سلسله 6 قايمه بذاتها kgn56lb3e9|53499.00",
+    "hash": "25266b4d0341f5f0",
+    "t": 1798463449.4287531,
+    "asin": "B0C547P5LJ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0C547P5LJ?tag=offershunte0f-21",
+    "price": 53499.0,
+    "list_price": 73918.0,
+    "disc": 27
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -58282,6 +58302,28 @@
    "price": 535.0,
    "t": 1798462830.9530356,
    "asin": "B0FX41SW7T"
+  },
+  "B0C547P5LJ": {
+   "tokens": [
+    "ثلاجه",
+    "بفريزر",
+    "سفلي",
+    "سلسله",
+    "قايمه",
+    "بذاتها",
+    "kgn56lb3e9",
+    "من",
+    "نوفروست",
+    "سعه",
+    "508",
+    "لتر",
+    "اسود",
+    "ديجيتال",
+    "بوش"
+   ],
+   "price": 53499.0,
+   "t": 1798463449.4287531,
+   "asin": "B0C547P5LJ"
   }
  },
  "price_history": {
