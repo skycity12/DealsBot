@@ -11689,8 +11689,8 @@
    "t": 1798013810.625598
   },
   "B0FGQ27SFL": {
-   "price": 630.0,
-   "t": 1798015834.9770763
+   "price": 591.0,
+   "t": 1798449636.1538234
   },
   "B07QJ7SWHN": {
    "price": 34.0,
@@ -17155,7 +17155,8 @@
   "شعيريه الضحي 400 جرام|21.00": 1798415430.0547304,
   "علبه تريتس المراعي|13.00": 1798436128.6700592,
   "2 لتر شاور لونا نسيم قطن بيري|96.00": 1798438527.3951674,
-  "12 8 4 سنه اتوفر كميه|221.00": 1798439430.0760598
+  "12 8 4 سنه اتوفر كميه|221.00": 1798439430.0760598,
+  "سيروم hyaltoin flooding smoothie من eqqualberry حجم 30|591.00": 1798449629.4087052
  },
  "leads": {
   "posts": {
@@ -17768,7 +17769,8 @@
    "Mego_Reviews/35113": 1798446030.3807716,
    "Mego_Reviews/35114": 1798449038.325886,
    "Mego_Reviews/35115": 1798449339.2195425,
-   "Mego_Reviews/35116": 1798449339.2195425
+   "Mego_Reviews/35116": 1798449339.2195425,
+   "Mego_Reviews/35117": 1798449629.4087052
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19783,24 +19785,24 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 2760,
-    "lead_new.Mego_Reviews": 17,
-    "lead_read.Deals3alMashy": 2760,
+    "lead_read.Mego_Reviews": 2780,
+    "lead_new.Mego_Reviews": 18,
+    "lead_read.Deals3alMashy": 2780,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 1392,
+    "lead_read.EgyDiscounts": 1402,
     "lead_new.EgyDiscounts": 9,
     "direct_split": 25,
     "skip_on_channel": 18,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 2760,
+    "lead_read.AmazonEgyptOffers": 2780,
     "lead_new.AmazonEgyptOffers": 18,
     "direct_skip_review": 2,
     "direct_image_source_split": 6,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 15,
+    "direct_single": 16,
     "fb_skipped_cap": 16,
-    "direct_image_source": 9,
-    "lead_published.Mego_Reviews": 5,
+    "direct_image_source": 10,
+    "lead_published.Mego_Reviews": 6,
     "direct_grouped": 1,
     "lead_published.AmazonEgyptOffers": 7,
     "direct_deferred_run_cap": 4,
@@ -19812,13 +19814,13 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T11:15:41+02:00",
+   "at": "2026-12-28T11:21:17+02:00",
    "stats": {
-    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 2,
-    "direct_skip_duplicate_product": 1,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 10,
@@ -27840,6 +27842,10 @@
    "Mego_Reviews/35116": {
     "h": "860759b06ce7fb76",
     "t": 1798449339.2195425
+   },
+   "Mego_Reviews/35117": {
+    "h": "a117efd6b2727848",
+    "t": 1798449629.4087052
    }
   },
   "done": {
@@ -38957,6 +38963,15 @@
       "price": 69.0
      }
     }
+   },
+   "Mego_Reviews/35117": {
+    "t": 1798449629.4087052,
+    "deals": {
+     "B0FGQ27SFL": {
+      "seg": "6538e853c83ffe31",
+      "price": 591.0
+     }
+    }
    }
   },
   "repairs": {
@@ -38984,17 +38999,6 @@
    }
   },
   "published": {
-   "3857": {
-    "fp": null,
-    "hash": "6a4a730201c90bc4",
-    "t": 1798141535.6788256,
-    "asin": "grp:5eb3080f38d1aba9",
-    "img": "source",
-    "link": "https://www.amazon.eg/stores/EvaCosmetics/page/4430FBDE-0F57-4AA7-A050-789F94D0F11B?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3858": {
     "fp": "ايڤا صن اند سي كريم واقي من الشمس|90.00",
     "hash": "84660e0db3f28d45",
@@ -44483,6 +44487,17 @@
     "price": 221.0,
     "list_price": null,
     "disc": 0
+   },
+   "4357": {
+    "fp": "سيروم hyaltoin flooding smoothie من eqqualberry حجم 30|591.00",
+    "hash": "cd0b570cb613983c",
+    "t": 1798449629.4087052,
+    "asin": "B0FGQ27SFL",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FGQ27SFL?psc=1&tag=offershunte0f-21",
+    "price": 591.0,
+    "list_price": 1400.0,
+    "disc": 57
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -45004,8 +45019,8 @@
     "30",
     "مل"
    ],
-   "price": 630.0,
-   "t": 1798015829.038368,
+   "price": 591.0,
+   "t": 1798449629.4087052,
    "asin": "B0FGQ27SFL"
   },
   "B07QJ7SWHN": {
