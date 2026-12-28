@@ -4246,7 +4246,7 @@
   },
   "B0FK55DQ3P": {
    "price": 2155.0,
-   "t": 1797263500.337177
+   "t": 1798486543.076251
   },
   "B0095VADIY": {
    "price": 230.02,
@@ -8926,7 +8926,7 @@
   },
   "B0FPBH8S71": {
    "price": 2082.0,
-   "t": 1798143338.1512733
+   "t": 1798486553.928181
   },
   "B08MVRZCM4": {
    "price": 200.0,
@@ -16980,7 +16980,7 @@
   "اباجوره مكتب ليد بقدره 10 وات و3 اوضاع|443.00": 1798142729.3542695,
   "كبه تورنيدو 400 وات 1 لتر موديل ch|1005.00": 1798143026.9928992,
   "شامبو من ايفا للشعر المتضرر، يقوي الشعر مع|75.00": 1798143026.9928992,
-  "طقم اواني تروفال ستانلس ستيل غير لاصق 9|2082.00": 1798143330.622091,
+  "طقم اواني تروفال ستانلس ستيل غير لاصق 9|2082.00": 1798486532.6465433,
   "شاي اسود خرز من العروسه 250 جرام|60.50": 1798143330.622091,
   "تيشرت من ترنديول|152.00": 1798143628.8722844,
   "عطر الجسم ميستيك بلو للرجال من ايفا، 150|55.00": 1798144526.4869158,
@@ -17469,15 +17469,11 @@
   "مبيض اوريجينال من كلوريل، 2 كجم مع منظف|123.00": 1798483831.0519624,
   "2 توب حريمي من سيلفي|77.00": 1798484129.705519,
   "طقم نسايي كاجوال من ريد سيركل يتكون من|311.00": 1798484129.705519,
-  "او دو بارفان فريشي انفيكتوس جولد r146 للرجال|412.00": 1798484442.1523705
+  "او دو بارفان فريشي انفيكتوس جولد r146 للرجال|412.00": 1798484442.1523705,
+  "نفس الطقم السابق بدون كبه|2155.00": 1798486532.6465433
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19791": 1798227039.1904218,
-   "Deals3alMashy/19792": 1798227039.1904218,
-   "AmazonEgyptOffers/24493": 1798227039.1904218,
-   "Deals3alMashy/19793": 1798227330.083646,
-   "Deals3alMashy/19794": 1798227330.083646,
    "Deals3alMashy/19795": 1798227633.2427816,
    "Deals3alMashy/19796": 1798227633.2427816,
    "AmazonEgyptOffers/24494": 1798227633.2427816,
@@ -18077,7 +18073,8 @@
    "Mego_Reviews/35149": 1798484129.705519,
    "Deals3alMashy/20003": 1798484129.705519,
    "Deals3alMashy/20004": 1798484442.1523705,
-   "Deals3alMashy/20005": 1798484442.1523705
+   "Deals3alMashy/20005": 1798484442.1523705,
+   "EgyDiscounts/14660": 1798486532.6465433
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20092,22 +20089,22 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 5240,
+    "lead_read.Mego_Reviews": 5260,
     "lead_new.Mego_Reviews": 56,
-    "lead_read.Deals3alMashy": 5380,
+    "lead_read.Deals3alMashy": 5400,
     "lead_new.Deals3alMashy": 65,
-    "lead_read.EgyDiscounts": 3146,
-    "lead_new.EgyDiscounts": 33,
-    "direct_split": 89,
-    "skip_on_channel": 83,
+    "lead_read.EgyDiscounts": 3160,
+    "lead_new.EgyDiscounts": 34,
+    "direct_split": 92,
+    "skip_on_channel": 84,
     "direct_skip_fingerprint": 2,
-    "lead_read.AmazonEgyptOffers": 5240,
+    "lead_read.AmazonEgyptOffers": 5260,
     "lead_new.AmazonEgyptOffers": 74,
     "direct_skip_review": 23,
-    "direct_image_source_split": 14,
-    "lead_published.EgyDiscounts": 9,
-    "direct_single": 87,
-    "fb_skipped_cap": 92,
+    "direct_image_source_split": 16,
+    "lead_published.EgyDiscounts": 11,
+    "direct_single": 89,
+    "fb_skipped_cap": 94,
     "direct_image_source": 84,
     "lead_published.Mego_Reviews": 30,
     "direct_grouped": 11,
@@ -20126,14 +20123,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T21:30:34+02:00",
+   "at": "2026-12-28T21:36:03+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 14,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 3,
+    "skip_on_channel": 1,
+    "direct_image_source_split": 2,
+    "lead_published.EgyDiscounts": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -28727,6 +28730,10 @@
    "Deals3alMashy/20005": {
     "h": "5c58d0e8a3fd3311",
     "t": 1798484442.1523705
+   },
+   "EgyDiscounts/14660": {
+    "h": "0930eb6a8329d349",
+    "t": 1798486532.6465433
    }
   },
   "done": {
@@ -41239,6 +41246,23 @@
       "price": 77.0
      }
     }
+   },
+   "EgyDiscounts/14660": {
+    "t": 1798486532.6465433,
+    "deals": {
+     "B0G3PKR64N": {
+      "seg": "e8600414338a467c",
+      "price": 2799.0
+     },
+     "B0FK55DQ3P": {
+      "seg": "c419b214f87fcde8",
+      "price": 2155.0
+     },
+     "B0FPBH8S71": {
+      "seg": "c7c9c3e40b5996e1",
+      "price": 2082.0
+     }
+    }
    }
   },
   "repairs": {
@@ -41272,28 +41296,6 @@
    }
   },
   "published": {
-   "3939": {
-    "fp": "موبايل samsung galaxy a18 4g مساحه 128 رام|13999.00",
-    "hash": "c9014bc85a63d91a",
-    "t": 1798199441.0018334,
-    "asin": "B0HNH46GQH",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HNH46GQH?tag=offershunte0f-21",
-    "price": 13999.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3940": {
-    "fp": "جوال سامسونج جالكسي a27 بشبكه 5g، سعه تخزين|18999.00",
-    "hash": "ee1861f06af35535",
-    "t": 1798199441.0018334,
-    "asin": "B0H4LNZP8H",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H4LNZP8H?tag=offershunte0f-21",
-    "price": 18999.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3941": {
     "fp": "ساعه ذكيه 6 osw 807 من اورايمو شاشه|948.00",
     "hash": "f68209a47bf95823",
@@ -46771,6 +46773,28 @@
     "price": 412.0,
     "list_price": 550.0,
     "disc": 25
+   },
+   "4439": {
+    "fp": "نفس الطقم السابق بدون كبه|2155.00",
+    "hash": "2d4c197ba45c5bf7",
+    "t": 1798486532.6465433,
+    "asin": "B0FK55DQ3P",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FK55DQ3P?tag=offershunte0f-21",
+    "price": 2155.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4440": {
+    "fp": "طقم اواني تروفال ستانلس ستيل غير لاصق 9|2082.00",
+    "hash": "0dd1a2ce50e7ac75",
+    "t": 1798486532.6465433,
+    "asin": "B0FPBH8S71",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FPBH8S71?tag=offershunte0f-21",
+    "price": 2082.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -52525,7 +52549,7 @@
     "blu"
    ],
    "price": 2082.0,
-   "t": 1798143330.622091,
+   "t": 1798486532.6465433,
    "asin": "B0FPBH8S71"
   },
   "B07FZPPXHQ": {
@@ -60453,6 +60477,18 @@
    "price": 412.0,
    "t": 1798484442.1523705,
    "asin": "B0CFW9SYG1"
+  },
+  "B0FK55DQ3P": {
+   "tokens": [
+    "نفس",
+    "الطقم",
+    "السابق",
+    "بدون",
+    "كبه"
+   ],
+   "price": 2155.0,
+   "t": 1798486532.6465433,
+   "asin": "B0FK55DQ3P"
   }
  },
  "price_history": {
