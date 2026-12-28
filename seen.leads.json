@@ -14047,6 +14047,14 @@
   "B09BDW7YKJ": {
    "price": 2279.0,
    "t": 1798454143.8621616
+  },
+  "grp:c858951411fda46d": {
+   "price": 1.0,
+   "t": 1798454433.4313834
+  },
+  "B091BVHXJJ": {
+   "price": 3444.0,
+   "t": 1798454442.9662437
   }
  },
  "fps": {
@@ -17172,7 +17180,8 @@
   "سماعه oraimo spacebuds neo من اورايمو موديل otw|599.00": 1798450225.8510382,
   "علبه اقلام من بريما|17.00": 1798452333.8268306,
   "قميص شورت منسوج بنسيج محبوك باكمام قصيره ورقبه|281.00": 1798454128.8911395,
-  "مروحه ستاند جامبو من بريفيكس 21 بوصه sfj|2279.00": 1798454128.8911395
+  "مروحه ستاند جامبو من بريفيكس 21 بوصه sfj|2279.00": 1798454128.8911395,
+  "توتال اله غسيل بالضغط العالي من تولز 120|3444.00": 1798454428.13127
  },
  "leads": {
   "posts": {
@@ -17782,7 +17791,10 @@
    "Mego_Reviews/35119": 1798450535.3458984,
    "Mego_Reviews/35120": 1798452333.8268306,
    "Deals3alMashy/19946": 1798454128.8911395,
-   "Deals3alMashy/19947": 1798454128.8911395
+   "Deals3alMashy/19947": 1798454128.8911395,
+   "Mego_Reviews/35121": 1798454428.13127,
+   "Deals3alMashy/19948": 1798454428.13127,
+   "Deals3alMashy/19949": 1798454428.13127
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19797,47 +19809,49 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 3100,
-    "lead_new.Mego_Reviews": 21,
-    "lead_read.Deals3alMashy": 3100,
-    "lead_new.Deals3alMashy": 4,
-    "lead_read.EgyDiscounts": 1562,
+    "lead_read.Mego_Reviews": 3120,
+    "lead_new.Mego_Reviews": 22,
+    "lead_read.Deals3alMashy": 3120,
+    "lead_new.Deals3alMashy": 6,
+    "lead_read.EgyDiscounts": 1572,
     "lead_new.EgyDiscounts": 9,
     "direct_split": 25,
     "skip_on_channel": 19,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 3100,
+    "lead_read.AmazonEgyptOffers": 3120,
     "lead_new.AmazonEgyptOffers": 18,
     "direct_skip_review": 2,
     "direct_image_source_split": 6,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 20,
-    "fb_skipped_cap": 20,
-    "direct_image_source": 14,
-    "lead_published.Mego_Reviews": 8,
-    "direct_grouped": 1,
+    "direct_single": 21,
+    "fb_skipped_cap": 22,
+    "direct_image_source": 16,
+    "lead_published.Mego_Reviews": 9,
+    "direct_grouped": 2,
     "lead_published.AmazonEgyptOffers": 7,
     "direct_deferred_run_cap": 6,
     "direct_edited_reprocess": 7,
     "direct_skip_old": 1,
-    "direct_skip_duplicate_product": 6,
+    "direct_skip_duplicate_product": 7,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
-    "lead_published.Deals3alMashy": 2
+    "lead_published.Deals3alMashy": 3
    }
   },
   "last_run": {
-   "at": "2026-12-28T12:35:51+02:00",
+   "at": "2026-12-28T12:40:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 4,
+    "lead_new.Mego_Reviews": 1,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_grouped": 1,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 2,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 2,
+    "direct_skip_duplicate_product": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
     "lead_read.EgyDiscounts": 10,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -27881,6 +27895,18 @@
    "Deals3alMashy/19947": {
     "h": "ea04043340ef7ce4",
     "t": 1798454128.8911395
+   },
+   "Mego_Reviews/35121": {
+    "h": "162a75e018a6a981",
+    "t": 1798454428.13127
+   },
+   "Deals3alMashy/19948": {
+    "h": "2fe1aa8784ed5ed0",
+    "t": 1798454428.13127
+   },
+   "Deals3alMashy/19949": {
+    "h": "e9008159ae28ba44",
+    "t": 1798454428.13127
    }
   },
   "done": {
@@ -39052,6 +39078,33 @@
       "price": 2279.0
      }
     }
+   },
+   "Mego_Reviews/35121": {
+    "t": 1798454428.13127,
+    "deals": {
+     "grp:c858951411fda46d": {
+      "seg": "0e51052b08c4fd03",
+      "price": null
+     }
+    }
+   },
+   "Deals3alMashy/19948": {
+    "t": 1798454428.13127,
+    "deals": {
+     "B00XYEVCZ6": {
+      "seg": "fe84b6bd534e0097",
+      "price": 199.0
+     }
+    }
+   },
+   "Deals3alMashy/19949": {
+    "t": 1798454428.13127,
+    "deals": {
+     "B091BVHXJJ": {
+      "seg": "c7b9487f3b4e1a82",
+      "price": 3444.0
+     }
+    }
    }
   },
   "repairs": {
@@ -39079,28 +39132,6 @@
    }
   },
   "published": {
-   "3862": {
-    "fp": "اباجوره مكتب ليد بقدره 10 وات و3 اوضاع|443.00",
-    "hash": "0dbdb276ea13009b",
-    "t": 1798142729.3542695,
-    "asin": "B08LKHTF4Q",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08LKHTF4Q?th=1&tag=offershunte0f-21",
-    "price": 443.0,
-    "list_price": 634.0,
-    "disc": 30
-   },
-   "3863": {
-    "fp": "كبه تورنيدو 400 وات 1 لتر موديل ch|1005.00",
-    "hash": "239a5167e513b677",
-    "t": 1798143026.9928992,
-    "asin": "B08Y8XKKPR",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08Y8XKKPR?tag=offershunte0f-21",
-    "price": 1005.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3864": {
     "fp": "شامبو من ايفا للشعر المتضرر، يقوي الشعر مع|75.00",
     "hash": "d4b138f2e30e762a",
@@ -44578,6 +44609,28 @@
     "price": 2279.0,
     "list_price": 2835.0,
     "disc": 19
+   },
+   "4362": {
+    "fp": null,
+    "hash": "d63777637bcdc5cd",
+    "t": 1798454428.13127,
+    "asin": "grp:c858951411fda46d",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=B0B1C1Q7CK%7CB0B1C1Q7CK%7CB0B1C1Q7CK%7CB0B1BWZPFB%7CB0B1C1MKB7&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&hidden-keywords=B0B1C1Q7CK%7CB0B1C1Q7CK%7CB0B1C1Q7CK%7CB0B1BWZPFB%7CB0B1C1MKB7&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4363": {
+    "fp": "توتال اله غسيل بالضغط العالي من تولز 120|3444.00",
+    "hash": "faa92827f6a1f47a",
+    "t": 1798454428.13127,
+    "asin": "B091BVHXJJ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B091BVHXJJ?tag=offershunte0f-21",
+    "price": 3444.0,
+    "list_price": 5129.0,
+    "disc": 32
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -57246,6 +57299,22 @@
    "price": 2279.0,
    "t": 1798454128.8911395,
    "asin": "B09BDW7YKJ"
+  },
+  "B091BVHXJJ": {
+   "tokens": [
+    "توتال",
+    "اله",
+    "غسيل",
+    "بالضغط",
+    "العالي",
+    "من",
+    "تولز",
+    "120",
+    "بار"
+   ],
+   "price": 3444.0,
+   "t": 1798454428.13127,
+   "asin": "B091BVHXJJ"
   }
  },
  "price_history": {
