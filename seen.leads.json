@@ -9805,8 +9805,8 @@
    "t": 1798213833.722777
   },
   "B0922ZG9D5": {
-   "price": 220.0,
-   "t": 1797504938.3823054
+   "price": 217.0,
+   "t": 1798480531.7257245
   },
   "B001EL0VW6": {
    "price": 878.13,
@@ -17425,15 +17425,11 @@
   "علبه تونه قطع سهله الفتح من دولفين، 185|185.00": 1798479329.4204373,
   "لقطه عرض علي بناطيل لجينجز مصنوعه من القطن|209.00": 1798479632.4158945,
   "ديفا جل استحمام 250 مل برايحه منعشه|30.00": 1798479931.055273,
-  "اكتيف شورت سباحه اكتيف اف كوفر للاولاد|227.00": 1798480228.4688337
+  "اكتيف شورت سباحه اكتيف اف كوفر للاولاد|227.00": 1798480228.4688337,
+  "طقم مفكات مكون من 10 قطعه من توتال،|217.00": 1798480526.1416843
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19774": 1798221329.0397718,
-   "Deals3alMashy/19775": 1798221329.0397718,
-   "Deals3alMashy/19776": 1798221329.0397718,
-   "Deals3alMashy/19777": 1798221329.0397718,
-   "EgyDiscounts/14525": 1798221329.0397718,
    "Deals3alMashy/19779": 1798221631.1804354,
    "Deals3alMashy/19780": 1798221631.1804354,
    "AmazonEgyptOffers/24485": 1798222229.2228956,
@@ -18047,7 +18043,8 @@
    "Deals3alMashy/19995": 1798479632.4158945,
    "Deals3alMashy/19996": 1798479931.055273,
    "Deals3alMashy/19997": 1798479931.055273,
-   "AmazonEgyptOffers/24665": 1798480228.4688337
+   "AmazonEgyptOffers/24665": 1798480228.4688337,
+   "Deals3alMashy/19998": 1798480526.1416843
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20062,23 +20059,23 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 4840,
+    "lead_read.Mego_Reviews": 4860,
     "lead_new.Mego_Reviews": 47,
-    "lead_read.Deals3alMashy": 4980,
-    "lead_new.Deals3alMashy": 56,
-    "lead_read.EgyDiscounts": 2856,
+    "lead_read.Deals3alMashy": 5000,
+    "lead_new.Deals3alMashy": 57,
+    "lead_read.EgyDiscounts": 2872,
     "lead_new.EgyDiscounts": 31,
     "direct_split": 71,
     "skip_on_channel": 74,
     "direct_skip_fingerprint": 2,
-    "lead_read.AmazonEgyptOffers": 4840,
+    "lead_read.AmazonEgyptOffers": 4860,
     "lead_new.AmazonEgyptOffers": 72,
     "direct_skip_review": 15,
     "direct_image_source_split": 11,
     "lead_published.EgyDiscounts": 8,
-    "direct_single": 74,
-    "fb_skipped_cap": 79,
-    "direct_image_source": 73,
+    "direct_single": 75,
+    "fb_skipped_cap": 80,
+    "direct_image_source": 74,
     "lead_published.Mego_Reviews": 25,
     "direct_grouped": 11,
     "lead_published.AmazonEgyptOffers": 21,
@@ -20088,7 +20085,7 @@
     "direct_skip_duplicate_product": 17,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
-    "lead_published.Deals3alMashy": 31,
+    "lead_published.Deals3alMashy": 32,
     "direct_skip_no_product": 1,
     "direct_skip_duplicate_caption": 4,
     "direct_image_none": 1,
@@ -20096,19 +20093,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T19:51:18+02:00",
+   "at": "2026-12-28T19:55:42+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -28632,6 +28630,10 @@
    "AmazonEgyptOffers/24665": {
     "h": "9eed7ef8a96611fc",
     "t": 1798480228.4688337
+   },
+   "Deals3alMashy/19998": {
+    "h": "4484aae6292dba6b",
+    "t": 1798480526.1416843
    }
   },
   "done": {
@@ -40955,6 +40957,15 @@
       "price": 227.0
      }
     }
+   },
+   "Deals3alMashy/19998": {
+    "t": 1798480526.1416843,
+    "deals": {
+     "B0922ZG9D5": {
+      "seg": "51ff1ca0e7637f40",
+      "price": 217.0
+     }
+    }
    }
   },
   "repairs": {
@@ -40988,17 +40999,6 @@
    }
   },
   "published": {
-   "3926": {
-    "fp": "خزنه معدنيه كبيره cb 2 مع قفل ولوحه|1756.00",
-    "hash": "6418335d8a490a04",
-    "t": 1798189528.8584535,
-    "asin": "B008N4JKIS",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B008N4JKIS?th=1&psc=1&tag=offershunte0f-21",
-    "price": 1756.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3927": {
     "fp": "جل ملابس ملون من فيلفيتا 3 لتر|120.00",
     "hash": "80022470c92a9ffb",
@@ -46487,6 +46487,17 @@
     "price": 227.0,
     "list_price": null,
     "disc": 0
+   },
+   "4426": {
+    "fp": "طقم مفكات مكون من 10 قطعه من توتال،|217.00",
+    "hash": "2b09c54d3aedcec5",
+    "t": 1798480526.1416843,
+    "asin": "B0922ZG9D5",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0922ZG9D5?psc=1&tag=offershunte0f-21",
+    "price": 217.0,
+    "list_price": 301.0,
+    "disc": 27
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -59949,6 +59960,22 @@
    "price": 227.0,
    "t": 1798480228.4688337,
    "asin": "B0H845FJF3"
+  },
+  "B0922ZG9D5": {
+   "tokens": [
+    "طقم",
+    "مفكات",
+    "مكون",
+    "من",
+    "10",
+    "قطعه",
+    "من",
+    "توتال",
+    "thtdc251001"
+   ],
+   "price": 217.0,
+   "t": 1798480526.1416843,
+   "asin": "B0922ZG9D5"
   }
  },
  "price_history": {
