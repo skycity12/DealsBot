@@ -14299,6 +14299,10 @@
   "B0FKK54DTQ": {
    "price": 17.98,
    "t": 1798487748.2439058
+  },
+  "B0HP6D19WY": {
+   "price": 240.0,
+   "t": 1798488038.3425248
   }
  },
  "fps": {
@@ -17489,13 +17493,12 @@
   "نفس الطقم السابق بدون كبه|2155.00": 1798486532.6465433,
   "مكواه بخار للملابس سويفت من سوكاني|1316.90": 1798487433.0081913,
   "حبوب قمح الشيكولاته شوكابيك من نستله 375 جم|121.90": 1798487725.807379,
-  "شاي اسود من العروسه 40 جم عبوه من|17.98": 1798487725.807379
+  "شاي اسود من العروسه 40 جم عبوه من|17.98": 1798487725.807379,
+  "بنطلون رياضي نسايي كلاسيك من وايت كلاسيك ستور|240.00": 1798488029.313671
  },
  "leads": {
   "posts": {
    "Mego_Reviews/35013": 1798229128.114309,
-   "EgyDiscounts/14532": 1798228830.792368,
-   "AmazonEgyptOffers/24497": 1798228830.792368,
    "Mego_Reviews/35014": 1798229435.2636795,
    "Deals3alMashy/19798": 1798229435.2636795,
    "Mego_Reviews/35015": 1798230029.7349856,
@@ -18089,7 +18092,9 @@
    "AmazonEgyptOffers/24668": 1798487433.0081913,
    "AmazonEgyptOffers/24669": 1798487433.0081913,
    "AmazonEgyptOffers/24670": 1798487725.807379,
-   "AmazonEgyptOffers/24671": 1798487725.807379
+   "AmazonEgyptOffers/24671": 1798487725.807379,
+   "EgyDiscounts/14661": 1798488029.313671,
+   "AmazonEgyptOffers/24672": 1798488029.313671
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20104,22 +20109,22 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 5340,
+    "lead_read.Mego_Reviews": 5360,
     "lead_new.Mego_Reviews": 56,
-    "lead_read.Deals3alMashy": 5480,
+    "lead_read.Deals3alMashy": 5500,
     "lead_new.Deals3alMashy": 65,
-    "lead_read.EgyDiscounts": 3216,
-    "lead_new.EgyDiscounts": 34,
-    "direct_split": 92,
-    "skip_on_channel": 84,
+    "lead_read.EgyDiscounts": 3230,
+    "lead_new.EgyDiscounts": 35,
+    "direct_split": 96,
+    "skip_on_channel": 85,
     "direct_skip_fingerprint": 2,
-    "lead_read.AmazonEgyptOffers": 5340,
-    "lead_new.AmazonEgyptOffers": 81,
+    "lead_read.AmazonEgyptOffers": 5360,
+    "lead_new.AmazonEgyptOffers": 82,
     "direct_skip_review": 23,
-    "direct_image_source_split": 16,
-    "lead_published.EgyDiscounts": 11,
-    "direct_single": 92,
-    "fb_skipped_cap": 98,
+    "direct_image_source_split": 17,
+    "lead_published.EgyDiscounts": 12,
+    "direct_single": 93,
+    "fb_skipped_cap": 99,
     "direct_image_source": 88,
     "lead_published.Mego_Reviews": 30,
     "direct_grouped": 12,
@@ -20132,27 +20137,29 @@
     "direct_image_ok": 1,
     "lead_published.Deals3alMashy": 37,
     "direct_skip_no_product": 1,
-    "direct_skip_duplicate_caption": 4,
+    "direct_skip_duplicate_caption": 7,
     "direct_image_none": 1,
     "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2026-12-28T21:55:59+02:00",
+   "at": "2026-12-28T22:00:52+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 14,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 4,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "direct_skip_duplicate_caption": 3,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1
+    "lead_new.AmazonEgyptOffers": 1,
+    "skip_on_channel": 1
    }
   },
   "block_log": [
@@ -28764,6 +28771,14 @@
    "AmazonEgyptOffers/24671": {
     "h": "0bbea1c90e787046",
     "t": 1798487725.807379
+   },
+   "EgyDiscounts/14661": {
+    "h": "44c196b26b709c63",
+    "t": 1798488029.313671
+   },
+   "AmazonEgyptOffers/24672": {
+    "h": "e85ddc5e8d48fb51",
+    "t": 1798488029.313671
    }
   },
   "done": {
@@ -41329,6 +41344,36 @@
       "price": 17.98
      }
     }
+   },
+   "EgyDiscounts/14661": {
+    "t": 1798488029.313671,
+    "deals": {
+     "B0HP6D19WY": {
+      "seg": "ece8ddaee763868c",
+      "price": 240.0
+     },
+     "B0HP6GYXFV": {
+      "seg": "2d11d377badd7676",
+      "price": 240.0
+     },
+     "B0HP6JJ6Q7": {
+      "seg": "2761bf6d59af840b",
+      "price": 240.0
+     },
+     "B0HP6GZ4J2": {
+      "seg": "458fd595c8a6107d",
+      "price": 240.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24672": {
+    "t": 1798488029.313671,
+    "deals": {
+     "B0B4BDWQHY": {
+      "seg": "e33b253fe45e3aa8",
+      "price": 2675.0
+     }
+    }
    }
   },
   "repairs": {
@@ -41362,17 +41407,6 @@
    }
   },
   "published": {
-   "3945": {
-    "fp": "سخان سيراميك كهربايي بقدره 1500 وات، بترموستات وقاعده|1193.00",
-    "hash": "d30648c10eeed255",
-    "t": 1798201542.4221027,
-    "asin": "B0BMYLRTDZ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BMYLRTDZ?tag=offershunte0f-21",
-    "price": 1193.0,
-    "list_price": 1799.0,
-    "disc": 33
-   },
    "3946": {
     "fp": "خل تفاح من ثمار 250 مل|27.00",
     "hash": "ac9116892b944f93",
@@ -46859,6 +46893,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FKK54DTQ?tag=offershunte0f-21",
     "price": 17.98,
+    "list_price": null,
+    "disc": 0
+   },
+   "4445": {
+    "fp": "بنطلون رياضي نسايي كلاسيك من وايت كلاسيك ستور|240.00",
+    "hash": "f1895230d19f06db",
+    "t": 1798488029.313671,
+    "asin": "B0HP6D19WY",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0HP6D19WY?th=1&psc=1&tag=offershunte0f-21",
+    "price": 240.0,
     "list_price": null,
     "disc": 0
    }
@@ -60599,6 +60644,21 @@
    "price": 17.98,
    "t": 1798487725.807379,
    "asin": "B0FKK54DTQ"
+  },
+  "B0HP6D19WY": {
+   "tokens": [
+    "بنطلون",
+    "رياضي",
+    "نسايي",
+    "كلاسيك",
+    "من",
+    "وايت",
+    "كلاسيك",
+    "ستور"
+   ],
+   "price": 240.0,
+   "t": 1798488029.313671,
+   "asin": "B0HP6D19WY"
   }
  },
  "price_history": {
