@@ -14099,6 +14099,10 @@
   "B08DJMJQSQ": {
    "price": 841.0,
    "t": 1798459251.4572341
+  },
+  "B0CKBX33SW": {
+   "price": 51.0,
+   "t": 1798461041.88047
   }
  },
  "fps": {
@@ -17237,15 +17241,11 @@
   "حزام رجالي تكتيكي من قماش مقاس موحد قابل|120.00": 1798457429.7783368,
   "دفايه رجالي من دايس|340.00": 1798458641.461455,
   "30 قرص غسالات اطباق maxell magic 30|260.00": 1798458641.461455,
-  "ماكينه حلاقه الانف والاذن المقاومه للماء سلسله 3000|841.00": 1798459245.845466
+  "ماكينه حلاقه الانف والاذن المقاومه للماء سلسله 3000|841.00": 1798459245.845466,
+  "منظف التواليت من بريكس، 450 ملليلتر، ازرق|51.00": 1798461035.1347697
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19742": 1798201542.4221027,
-   "Deals3alMashy/19743": 1798201542.4221027,
-   "EgyDiscounts/14493": 1798201834.882323,
-   "AmazonEgyptOffers/24461": 1798201834.882323,
-   "AmazonEgyptOffers/24462": 1798201834.882323,
    "EgyDiscounts/14494": 1798202128.5355797,
    "AmazonEgyptOffers/24463": 1798202128.5355797,
    "EgyDiscounts/14495": 1798202730.3275836,
@@ -17862,7 +17862,9 @@
    "AmazonEgyptOffers/24640": 1798460429.350751,
    "Mego_Reviews/35130": 1798460731.1923313,
    "AmazonEgyptOffers/24641": 1798460731.1923313,
-   "AmazonEgyptOffers/24642": 1798460731.1923313
+   "AmazonEgyptOffers/24642": 1798460731.1923313,
+   "AmazonEgyptOffers/24643": 1798461035.1347697,
+   "AmazonEgyptOffers/24644": 1798461035.1347697
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19877,26 +19879,26 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 3540,
+    "lead_read.Mego_Reviews": 3560,
     "lead_new.Mego_Reviews": 33,
-    "lead_read.Deals3alMashy": 3540,
+    "lead_read.Deals3alMashy": 3560,
     "lead_new.Deals3alMashy": 13,
-    "lead_read.EgyDiscounts": 1832,
+    "lead_read.EgyDiscounts": 1846,
     "lead_new.EgyDiscounts": 15,
     "direct_split": 33,
-    "skip_on_channel": 33,
+    "skip_on_channel": 34,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 3540,
-    "lead_new.AmazonEgyptOffers": 39,
+    "lead_read.AmazonEgyptOffers": 3560,
+    "lead_new.AmazonEgyptOffers": 41,
     "direct_skip_review": 7,
     "direct_image_source_split": 8,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 34,
-    "fb_skipped_cap": 35,
-    "direct_image_source": 28,
+    "direct_single": 35,
+    "fb_skipped_cap": 36,
+    "direct_image_source": 29,
     "lead_published.Mego_Reviews": 17,
     "direct_grouped": 3,
-    "lead_published.AmazonEgyptOffers": 11,
+    "lead_published.AmazonEgyptOffers": 12,
     "direct_deferred_run_cap": 18,
     "direct_edited_reprocess": 9,
     "direct_skip_old": 1,
@@ -19908,18 +19910,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T14:25:36+02:00",
+   "at": "2026-12-28T14:30:48+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_skip_duplicate_product": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 14,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 2,
-    "skip_on_channel": 2
+    "skip_on_channel": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -28095,6 +28100,14 @@
    "AmazonEgyptOffers/24642": {
     "h": "1864e11338155586",
     "t": 1798460731.1923313
+   },
+   "AmazonEgyptOffers/24643": {
+    "h": "c6bbcffb442e1500",
+    "t": 1798461035.1347697
+   },
+   "AmazonEgyptOffers/24644": {
+    "h": "e33887438c4f3412",
+    "t": 1798461035.1347697
    }
   },
   "done": {
@@ -39575,6 +39588,24 @@
       "price": null
      }
     }
+   },
+   "AmazonEgyptOffers/24643": {
+    "t": 1798461035.1347697,
+    "deals": {
+     "grp:c459012e637d51c4": {
+      "seg": "80572dd1367d17bb",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24644": {
+    "t": 1798461035.1347697,
+    "deals": {
+     "B0CKBX33SW": {
+      "seg": "963afbe65a7f1369",
+      "price": 51.0
+     }
+    }
    }
   },
   "repairs": {
@@ -39602,17 +39633,6 @@
    }
   },
   "published": {
-   "3878": {
-    "fp": null,
-    "hash": "7da447a55272844a",
-    "t": 1798146042.805128,
-    "asin": "grp:03c19991ea71523e",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=B0F43Y9G1N%7CB0F44118R2%7CB0GQZRGCRN%7CB0F4414KNP%7CB0GQZPXFDG%7CB0F43YT4VJ%7CB0GR183JDP%7CB0GQZVR5RW%7CB0GR189HGQ%7CB0GR15J77Q%7CB0GR123BHV%7CB0GR11Z9J5%7CB0GQZKBWMM%7CB0GQZW1PPZ%7CB0GQZNZ84F%7CB0GR14CC62%7CB0GR14XD95%7CB0GR18CT79%7CB0GQZJQKJ4%7CB0F43XZHW8%7CB0GQZND948%7CB0GQZLNZK4%7CB0GR15CRGH%7CB0GQZH4218%7CB0GNSKM2WD%7CB0GR12V5C3%7CB0GR12RMPV%7CB0GQZS1DBC%7CB0F441WHV4%7CB0GQZXMJ22%7CB0F43ZQBXR%7CB0F43Y4F6C%7CB0F441HMRR%7CB0GR11FM1R%7CB0F441Z6YK%7CB0GQZVZ4K9%7CB0GQZG561Q%7CB0GQZM8DZR%7CB0GR15JM7G%7CB0GQZPW7LX%7CB0GNSZR9JB%7CB0F442R8M4%7CB0GQZSLBN5%7CB0F43YYZDL%7CB0GR11G6DW%7CB0GQZW2GCQ%7CB0FHPCYP27%7CB0GQZXKKW5%7CB0GR18RPJ6%7CB0GR1575TN%7CB0GQZPSFK8%7CB0GQZM5F42%7CB0F43XH23G%7CB0GQZP68Q8%7CB0GQZSHWHX%7CB0GQZP6VG4%7CB0F43Z16CP%7CB0GR12FGB8%7CB0GQZW4QM5%7CB0GNT488RK%7CB0F43Y8QSB%7CB0GQZRLMNQ%7CB0F441Y2NJ%7CB0GR156Z3T%7CB0GQZPY6Y1%7CB0F441PP54%7CB0GR123C1P%7CB0GQZPTQ5R%7CB0GNSS3S52%7CB0GR12HCY7%7CB0GNSZPQ7B%7CB0GR1CCVYC%7CB0F441FDL7%7CB0DVCFGVC9%7CB0GQZKQSXN%7CB0GNT7ZMNQ%7CB0GR15DLCB%7CB0F43ZGVX2%7CB0GR1C9V62%7CB0GQZKJSYB%7CB0GR14GSQ9%7CB0GNT5GH5Q%7CB0GQZLPZDW%7CB0GQZM7457%7CB0F43ZTG1H%7CB0GR12M85V%7CB0F443VJPG%7CB0F4447V57%7CB0F43ZCQBC%7CB0GR131ZM1%7CB0GQZRD3HC%7CB0F43Z9396%7CB0GR14WG9C%7CB0F43ZSMT6%7CB0GQZPJ4RS%7CB0F43YWQNG&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&hidden-keywords=B0F43Y9G1N%7CB0F44118R2%7CB0GQZRGCRN%7CB0F4414KNP%7CB0GQZPXFDG%7CB0F43YT4VJ%7CB0GR183JDP%7CB0GQZVR5RW%7CB0GR189HGQ%7CB0GR15J77Q%7CB0GR123BHV%7CB0GR11Z9J5%7CB0GQZKBWMM%7CB0GQZW1PPZ%7CB0GQZNZ84F%7CB0GR14CC62%7CB0GR14XD95%7CB0GR18CT79%7CB0GQZJQKJ4%7CB0F43XZHW8%7CB0GQZND948%7CB0GQZLNZK4%7CB0GR15CRGH%7CB0GQZH4218%7CB0GNSKM2WD%7CB0GR12V5C3%7CB0GR12RMPV%7CB0GQZS1DBC%7CB0F441WHV4%7CB0GQZXMJ22%7CB0F43ZQBXR%7CB0F43Y4F6C%7CB0F441HMRR%7CB0GR11FM1R%7CB0F441Z6YK%7CB0GQZVZ4K9%7CB0GQZG561Q%7CB0GQZM8DZR%7CB0GR15JM7G%7CB0GQZPW7LX%7CB0GNSZR9JB%7CB0F442R8M4%7CB0GQZSLBN5%7CB0F43YYZDL%7CB0GR11G6DW%7CB0GQZW2GCQ%7CB0FHPCYP27%7CB0GQZXKKW5%7CB0GR18RPJ6%7CB0GR1575TN%7CB0GQZPSFK8%7CB0GQZM5F42%7CB0F43XH23G%7CB0GQZP68Q8%7CB0GQZSHWHX%7CB0GQZP6VG4%7CB0F43Z16CP%7CB0GR12FGB8%7CB0GQZW4QM5%7CB0GNT488RK%7CB0F43Y8QSB%7CB0GQZRLMNQ%7CB0F441Y2NJ%7CB0GR156Z3T%7CB0GQZPY6Y1%7CB0F441PP54%7CB0GR123C1P%7CB0GQZPTQ5R%7CB0GNSS3S52%7CB0GR12HCY7%7CB0GNSZPQ7B%7CB0GR1CCVYC%7CB0F441FDL7%7CB0DVCFGVC9%7CB0GQZKQSXN%7CB0GNT7ZMNQ%7CB0GR15DLCB%7CB0F43ZGVX2%7CB0GR1C9V62%7CB0GQZKJSYB%7CB0GR14GSQ9%7CB0GNT5GH5Q%7CB0GQZLPZDW%7CB0GQZM7457%7CB0F43ZTG1H%7CB0GR12M85V%7CB0F443VJPG%7CB0F4447V57%7CB0F43ZCQBC%7CB0GR131ZM1%7CB0GQZRD3HC%7CB0F43Z9396%7CB0GR14WG9C%7CB0F43ZSMT6%7CB0GQZPJ4RS%7CB0F43YWQNG&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3879": {
     "fp": "علكه اشواغاندا من سويت دوز، 500 ملغ لكل|350.00",
     "hash": "487f20004e254f30",
@@ -45101,6 +45121,17 @@
     "price": 841.0,
     "list_price": 1737.0,
     "disc": 51
+   },
+   "4378": {
+    "fp": "منظف التواليت من بريكس، 450 ملليلتر، ازرق|51.00",
+    "hash": "852135bfdf5f438d",
+    "t": 1798461035.1347697,
+    "asin": "B0CKBX33SW",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CKBX33SW?tag=offershunte0f-21",
+    "price": 51.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -57973,6 +58004,20 @@
    "price": 841.0,
    "t": 1798459245.845466,
    "asin": "B08DJMJQSQ"
+  },
+  "B0CKBX33SW": {
+   "tokens": [
+    "منظف",
+    "التواليت",
+    "من",
+    "بريكس",
+    "450",
+    "ملليلتر",
+    "ازرق"
+   ],
+   "price": 51.0,
+   "t": 1798461035.1347697,
+   "asin": "B0CKBX33SW"
   }
  },
  "price_history": {
