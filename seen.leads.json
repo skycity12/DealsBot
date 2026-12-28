@@ -14199,6 +14199,14 @@
   "B08WJLB7GP": {
    "price": 40.0,
    "t": 1798469439.9586065
+  },
+  "B00G4UHN3C": {
+   "price": 100.0,
+   "t": 1798470936.171691
+  },
+  "B0114LXEHY": {
+   "price": 308.0,
+   "t": 1798470947.143048
   }
  },
  "fps": {
@@ -17357,11 +17365,12 @@
   "جل الصبار من امتنان، 140 مل|67.00": 1798467944.3931768,
   "لعبه مطابقه اشكال والوان البيض للاطفال الصغار، العاب|112.00": 1798468247.2941017,
   "ديفا سايل الاستحمام 250 مل عطر الطبيعه|30.00": 1798468843.601182,
-  "منظف ارضيات ماكسيل ماجيك 1 لتر|40.00": 1798469431.3526094
+  "منظف ارضيات ماكسيل ماجيك 1 لتر|40.00": 1798469431.3526094,
+  "فوج نابليون عطر بخاخ للجسم للرجال يدوم طويلا|100.00": 1798470929.8038664,
+  "مكمل ميلاتونين 60 قطعه من مايفي سليب لنوم|308.00": 1798470929.8038664
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24475": 1798211734.3625734,
    "EgyDiscounts/14517": 1798212632.1031203,
    "Deals3alMashy/19761": 1798213229.0851269,
    "Deals3alMashy/19762": 1798213529.5446556,
@@ -17982,7 +17991,9 @@
    "AmazonEgyptOffers/24658": 1798468534.2791784,
    "AmazonEgyptOffers/24659": 1798468843.601182,
    "AmazonEgyptOffers/24660": 1798468843.601182,
-   "EgyDiscounts/14648": 1798469431.3526094
+   "EgyDiscounts/14648": 1798469431.3526094,
+   "Deals3alMashy/19982": 1798470929.8038664,
+   "Deals3alMashy/19983": 1798470929.8038664
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19997,44 +20008,49 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 4200,
+    "lead_read.Mego_Reviews": 4220,
     "lead_new.Mego_Reviews": 41,
-    "lead_read.Deals3alMashy": 4340,
-    "lead_new.Deals3alMashy": 40,
-    "lead_read.EgyDiscounts": 2344,
+    "lead_read.Deals3alMashy": 4360,
+    "lead_new.Deals3alMashy": 43,
+    "lead_read.EgyDiscounts": 2360,
     "lead_new.EgyDiscounts": 21,
     "direct_split": 51,
     "skip_on_channel": 57,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 4200,
+    "lead_read.AmazonEgyptOffers": 4220,
     "lead_new.AmazonEgyptOffers": 66,
     "direct_skip_review": 15,
     "direct_image_source_split": 9,
     "lead_published.EgyDiscounts": 5,
-    "direct_single": 56,
-    "fb_skipped_cap": 61,
-    "direct_image_source": 56,
+    "direct_single": 58,
+    "fb_skipped_cap": 63,
+    "direct_image_source": 58,
     "lead_published.Mego_Reviews": 20,
     "direct_grouped": 9,
     "lead_published.AmazonEgyptOffers": 19,
-    "direct_deferred_run_cap": 28,
+    "direct_deferred_run_cap": 29,
     "direct_edited_reprocess": 10,
     "direct_skip_old": 1,
     "direct_skip_duplicate_product": 15,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
-    "lead_published.Deals3alMashy": 21,
+    "lead_published.Deals3alMashy": 23,
     "direct_skip_no_product": 1,
     "direct_skip_duplicate_caption": 4
    }
   },
   "last_run": {
-   "at": "2026-12-28T17:10:32+02:00",
+   "at": "2026-12-28T17:15:55+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -28438,6 +28454,14 @@
    "EgyDiscounts/14648": {
     "h": "0140c339a84251ad",
     "t": 1798469431.3526094
+   },
+   "Deals3alMashy/19982": {
+    "h": "1766c71f16d5d8f1",
+    "t": 1798470929.8038664
+   },
+   "Deals3alMashy/19983": {
+    "h": "10e4b10dad7c3348",
+    "t": 1798470929.8038664
    }
   },
   "done": {
@@ -40466,6 +40490,24 @@
       "price": 40.0
      }
     }
+   },
+   "Deals3alMashy/19982": {
+    "t": 1798470929.8038664,
+    "deals": {
+     "B00G4UHN3C": {
+      "seg": "6ad86a8d8b154828",
+      "price": 100.0
+     }
+    }
+   },
+   "Deals3alMashy/19983": {
+    "t": 1798470929.8038664,
+    "deals": {
+     "B0114LXEHY": {
+      "seg": "3a9aec5c3a3890e7",
+      "price": 308.0
+     }
+    }
    }
   },
   "repairs": {
@@ -40493,28 +40535,6 @@
    }
   },
   "published": {
-   "3906": {
-    "fp": "احمر شفاه ستاي تيدي تينت نود من مايبيلين|385.00",
-    "hash": "790615c39bc2a937",
-    "t": 1798153829.7267227,
-    "asin": "B0FDWW3G8V",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FDWW3G8V?tag=offershunte0f-21",
-    "price": 385.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3907": {
-    "fp": null,
-    "hash": "776ada8abeb2c7b2",
-    "t": 1798154127.4122684,
-    "asin": "grp:d78fdab008b67f7d",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=B0BLLXC7GX%7CB0CLDWVKZY%7CB0CLDWWZ27%7CB0CLDYDY7B%7CB0FLB37HLS%7CB0FLBB4L1X&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&hidden-keywords=B0BLLXC7GX%7CB0CLDWVKZY%7CB0CLDWWZ27%7CB0CLDYDY7B%7CB0FLB37HLS%7CB0FLBB4L1X&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3908": {
     "fp": "بلسم للشعر بالذهب والارجان من ايفا هير كلينيك|75.00",
     "hash": "8c948f8fbd8c48ae",
@@ -45992,6 +46012,28 @@
     "price": 40.0,
     "list_price": null,
     "disc": 0
+   },
+   "4406": {
+    "fp": "فوج نابليون عطر بخاخ للجسم للرجال يدوم طويلا|100.00",
+    "hash": "27e403143aabb477",
+    "t": 1798470929.8038664,
+    "asin": "B00G4UHN3C",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B00G4UHN3C?th=1&tag=offershunte0f-21",
+    "price": 100.0,
+    "list_price": 142.0,
+    "disc": 29
+   },
+   "4407": {
+    "fp": "مكمل ميلاتونين 60 قطعه من مايفي سليب لنوم|308.00",
+    "hash": "b7eddc9e1b33bf43",
+    "t": 1798470929.8038664,
+    "asin": "B0114LXEHY",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0114LXEHY?psc=1&tag=offershunte0f-21",
+    "price": 308.0,
+    "list_price": 380.0,
+    "disc": 18
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -59208,6 +59250,42 @@
    "price": 40.0,
    "t": 1798469431.3526094,
    "asin": "B08WJLB7GP"
+  },
+  "B00G4UHN3C": {
+   "tokens": [
+    "فوج",
+    "نابليون",
+    "عطر",
+    "بخاخ",
+    "للجسم",
+    "للرجال",
+    "يدوم",
+    "طويلا",
+    "بدون",
+    "غاز",
+    "120",
+    "مل"
+   ],
+   "price": 100.0,
+   "t": 1798470929.8038664,
+   "asin": "B00G4UHN3C"
+  },
+  "B0114LXEHY": {
+   "tokens": [
+    "مكمل",
+    "ميلاتونين",
+    "60",
+    "قطعه",
+    "من",
+    "مايفي",
+    "سليب",
+    "لنوم",
+    "اسرع",
+    "واعمق"
+   ],
+   "price": 308.0,
+   "t": 1798470929.8038664,
+   "asin": "B0114LXEHY"
   }
  },
  "price_history": {
