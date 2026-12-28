@@ -14163,6 +14163,14 @@
   "B0C191NGQ3": {
    "price": 116.0,
    "t": 1798466754.0923023
+  },
+  "B0HJWF7B5K": {
+   "price": 179.0,
+   "t": 1798467402.5483496
+  },
+  "B0BPC67SKL": {
+   "price": 260.0,
+   "t": 1798467412.7859006
   }
  },
  "fps": {
@@ -17313,11 +17321,12 @@
   "شوكولاته فيريرو روشيه 8 قطع، 100 غرام|250.00": 1798465830.3570828,
   "زجاجه مياه ستانلس ستيل معزوله بتفريغ الهواء من|230.00": 1798466143.6025078,
   "منخل دقيق من الفولاذ المقاوم للصدا للخبز مزدوج|87.00": 1798466447.4621863,
-  "صندل يوني بامب سريع الجفاف للاستخدام الداخلي والخارجي|116.00": 1798466744.5562997
+  "صندل يوني بامب سريع الجفاف للاستخدام الداخلي والخارجي|116.00": 1798466744.5562997,
+  "بلوزه جيرسي برقبه دايريه ضيقه للرجال من ال|179.00": 1798467360.9990857,
+  "junior boys 4761 07 baby and toddler underwear|260.00": 1798467360.9990857
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19750": 1798208130.8063092,
    "Deals3alMashy/19751": 1798208428.2854095,
    "Deals3alMashy/19752": 1798208428.2854095,
    "EgyDiscounts/14502": 1798208428.2854095,
@@ -17952,7 +17961,9 @@
    "AmazonEgyptOffers/24648": 1798466447.4621863,
    "AmazonEgyptOffers/24649": 1798466447.4621863,
    "Deals3alMashy/19975": 1798466744.5562997,
-   "AmazonEgyptOffers/24650": 1798466744.5562997
+   "AmazonEgyptOffers/24650": 1798466744.5562997,
+   "Deals3alMashy/19976": 1798467360.9990857,
+   "Deals3alMashy/19977": 1798467360.9990857
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19967,48 +19978,52 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 3960,
+    "lead_read.Mego_Reviews": 3980,
     "lead_new.Mego_Reviews": 40,
-    "lead_read.Deals3alMashy": 4000,
-    "lead_new.Deals3alMashy": 33,
-    "lead_read.EgyDiscounts": 2152,
+    "lead_read.Deals3alMashy": 4040,
+    "lead_new.Deals3alMashy": 36,
+    "lead_read.EgyDiscounts": 2168,
     "lead_new.EgyDiscounts": 20,
     "direct_split": 46,
     "skip_on_channel": 52,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 3960,
-    "lead_new.AmazonEgyptOffers": 48,
+    "lead_read.AmazonEgyptOffers": 3980,
+    "lead_new.AmazonEgyptOffers": 51,
     "direct_skip_review": 15,
     "direct_image_source_split": 8,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 46,
-    "fb_skipped_cap": 50,
-    "direct_image_source": 45,
+    "direct_single": 48,
+    "fb_skipped_cap": 52,
+    "direct_image_source": 47,
     "lead_published.Mego_Reviews": 19,
     "direct_grouped": 7,
     "lead_published.AmazonEgyptOffers": 13,
-    "direct_deferred_run_cap": 19,
+    "direct_deferred_run_cap": 23,
     "direct_edited_reprocess": 10,
     "direct_skip_old": 1,
     "direct_skip_duplicate_product": 14,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
-    "lead_published.Deals3alMashy": 17,
+    "lead_published.Deals3alMashy": 19,
     "direct_skip_no_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-28T16:10:43+02:00",
+   "at": "2026-12-28T16:17:01+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 40,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 4,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 1
+    "lead_new.AmazonEgyptOffers": 3
    }
   },
   "block_log": [
@@ -28336,6 +28351,14 @@
    "AmazonEgyptOffers/24650": {
     "h": "f5fbcdc2a5071674",
     "t": 1798466744.5562997
+   },
+   "Deals3alMashy/19976": {
+    "h": "e8725d78adaaf6ab",
+    "t": 1798467360.9990857
+   },
+   "Deals3alMashy/19977": {
+    "h": "1776ec0e6b45a11c",
+    "t": 1798467360.9990857
    }
   },
   "done": {
@@ -40186,6 +40209,24 @@
       "price": 1.0
      }
     }
+   },
+   "Deals3alMashy/19976": {
+    "t": 1798467360.9990857,
+    "deals": {
+     "B0HJWF7B5K": {
+      "seg": "a477e6748921a243",
+      "price": 179.0
+     }
+    }
+   },
+   "Deals3alMashy/19977": {
+    "t": 1798467360.9990857,
+    "deals": {
+     "B0BPC67SKL": {
+      "seg": "7fd6af0d62c9ec74",
+      "price": 260.0
+     }
+    }
    }
   },
   "repairs": {
@@ -40213,28 +40254,6 @@
    }
   },
   "published": {
-   "3894": {
-    "fp": "او اكس اي ال اس لافندر 8 كجم|474.00",
-    "hash": "37b798185072f284",
-    "t": 1798151427.4538076,
-    "asin": "B0B4339XBF",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0B4339XBF?tag=offershunte0f-21",
-    "price": 474.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3895": {
-    "fp": "بخاخ حمايه من الشمس بعامل حمايه من الشمس|269.00",
-    "hash": "858742a1ba3a705d",
-    "t": 1798152036.1244018,
-    "asin": "B0FNX9RKCM",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FNX9RKCM?th=1&psc=1&tag=offershunte0f-21",
-    "price": 269.0,
-    "list_price": 386.0,
-    "disc": 30
-   },
    "3896": {
     "fp": "مكواه بخار من فيليبس بقاعده ستيم جلايد بلس|3299.00",
     "hash": "6d0913368c82a1e2",
@@ -45712,6 +45731,28 @@
     "price": 116.0,
     "list_price": 229.0,
     "disc": 49
+   },
+   "4394": {
+    "fp": "بلوزه جيرسي برقبه دايريه ضيقه للرجال من ال|179.00",
+    "hash": "006d67fc777d3a51",
+    "t": 1798467360.9990857,
+    "asin": "B0HJWF7B5K",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HJWF7B5K?th=1&psc=1&tag=offershunte0f-21",
+    "price": 179.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4395": {
+    "fp": "junior boys 4761 07 baby and toddler underwear|260.00",
+    "hash": "1e3ecb98143def74",
+    "t": 1798467360.9990857,
+    "asin": "B0BPC67SKL",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BPC67SKL?tag=offershunte0f-21",
+    "price": 260.0,
+    "list_price": 400.0,
+    "disc": 35
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -58813,6 +58854,39 @@
    "price": 116.0,
    "t": 1798466744.5562997,
    "asin": "B0C191NGQ3"
+  },
+  "B0HJWF7B5K": {
+   "tokens": [
+    "بلوزه",
+    "جيرسي",
+    "برقبه",
+    "دايريه",
+    "ضيقه",
+    "للرجال",
+    "من",
+    "ال",
+    "سي",
+    "وايكيكي"
+   ],
+   "price": 179.0,
+   "t": 1798467360.9990857,
+   "asin": "B0HJWF7B5K"
+  },
+  "B0BPC67SKL": {
+   "tokens": [
+    "junior",
+    "boys",
+    "4761",
+    "07",
+    "baby",
+    "and",
+    "toddler",
+    "underwear",
+    "set"
+   ],
+   "price": 260.0,
+   "t": 1798467360.9990857,
+   "asin": "B0BPC67SKL"
   }
  },
  "price_history": {
