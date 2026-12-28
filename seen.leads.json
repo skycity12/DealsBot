@@ -14223,6 +14223,10 @@
   "B0DF6JYD5X": {
    "price": 119.0,
    "t": 1798473343.7653086
+  },
+  "B0CV13QPST": {
+   "price": 3199.0,
+   "t": 1798474871.181164
   }
  },
  "fps": {
@@ -17390,12 +17394,11 @@
   "لفه مفارش سيليكون للادراج بطانه منقوشه عمليه للمطبخ|177.00": 1798472727.9257352,
   "ثلاجه تركيه بدون جليد من واي لاين 491|5572.00": 1798473027.9730742,
   "مكمل غذايي جامبو ماس جينر من سايتك نوتريشن|1523.00": 1798473027.9730742,
-  "لوشن للجسم من ايفا كوزمتكس مرطب للبشره العاديه|119.00": 1798473338.7104812
+  "لوشن للجسم من ايفا كوزمتكس مرطب للبشره العاديه|119.00": 1798473338.7104812,
+  "بدل 4331 علي القاهره للمبيعات|3199.00": 1798474864.9908953
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19767": 1798215645.522092,
-   "Deals3alMashy/19768": 1798215645.522092,
    "Deals3alMashy/19769": 1798216231.1495755,
    "EgyDiscounts/14520": 1798216530.6517985,
    "EgyDiscounts/14521": 1798216530.6517985,
@@ -18015,7 +18018,10 @@
    "Deals3alMashy/19990": 1798473338.7104812,
    "EgyDiscounts/14649": 1798473338.7104812,
    "EgyDiscounts/14650": 1798473338.7104812,
-   "EgyDiscounts/14651": 1798474230.0528052
+   "EgyDiscounts/14651": 1798474230.0528052,
+   "Mego_Reviews/35139": 1798474864.9908953,
+   "Mego_Reviews/35140": 1798474864.9908953,
+   "EgyDiscounts/14652": 1798474864.9908953
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20030,24 +20036,24 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 4460,
-    "lead_new.Mego_Reviews": 42,
-    "lead_read.Deals3alMashy": 4600,
+    "lead_read.Mego_Reviews": 4480,
+    "lead_new.Mego_Reviews": 44,
+    "lead_read.Deals3alMashy": 4620,
     "lead_new.Deals3alMashy": 50,
-    "lead_read.EgyDiscounts": 2552,
-    "lead_new.EgyDiscounts": 28,
+    "lead_read.EgyDiscounts": 2568,
+    "lead_new.EgyDiscounts": 29,
     "direct_split": 67,
-    "skip_on_channel": 67,
+    "skip_on_channel": 69,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 4460,
+    "lead_read.AmazonEgyptOffers": 4480,
     "lead_new.AmazonEgyptOffers": 67,
     "direct_skip_review": 15,
     "direct_image_source_split": 11,
     "lead_published.EgyDiscounts": 7,
-    "direct_single": 67,
+    "direct_single": 68,
     "fb_skipped_cap": 72,
-    "direct_image_source": 65,
-    "lead_published.Mego_Reviews": 21,
+    "direct_image_source": 66,
+    "lead_published.Mego_Reviews": 22,
     "direct_grouped": 9,
     "lead_published.AmazonEgyptOffers": 20,
     "direct_deferred_run_cap": 33,
@@ -20062,14 +20068,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T18:15:37+02:00",
+   "at": "2026-12-28T18:21:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "skip_on_channel": 2,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -28527,6 +28537,18 @@
    "EgyDiscounts/14651": {
     "h": "e7a19a77a3f77c18",
     "t": 1798474230.0528052
+   },
+   "Mego_Reviews/35139": {
+    "h": "f680beebece38e8f",
+    "t": 1798474864.9908953
+   },
+   "Mego_Reviews/35140": {
+    "h": "737f80dcd60578f1",
+    "t": 1798474864.9908953
+   },
+   "EgyDiscounts/14652": {
+    "h": "c9d1caf9ac6facf0",
+    "t": 1798474864.9908953
    }
   },
   "done": {
@@ -40693,6 +40715,33 @@
       "price": 1.0
      }
     }
+   },
+   "Mego_Reviews/35139": {
+    "t": 1798474864.9908953,
+    "deals": {
+     "B0FKK4R9TR": {
+      "seg": "3a2859d9636182bf",
+      "price": 203.0
+     }
+    }
+   },
+   "Mego_Reviews/35140": {
+    "t": 1798474864.9908953,
+    "deals": {
+     "B0CV13QPST": {
+      "seg": "1be510459ec401d1",
+      "price": 3199.0
+     }
+    }
+   },
+   "EgyDiscounts/14652": {
+    "t": 1798474864.9908953,
+    "deals": {
+     "B0CV13QPST": {
+      "seg": "d2d3f911b2689520",
+      "price": 3199.0
+     }
+    }
    }
   },
   "repairs": {
@@ -40720,17 +40769,6 @@
    }
   },
   "published": {
-   "3917": {
-    "fp": null,
-    "hash": "a027d9d54d236d14",
-    "t": 1798179629.1283793,
-    "asin": "grp:0a21350e8b8e19be",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?i=fashion&rh=n%3A18018165031%2Cn%3A21845145031%2Cp_36%3A12500-%2Cp_4%3AB%2526W&s=price-asc-rank&dc=&hidden-keywords=b&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3918": {
     "fp": "سماعات اذن داخليه طراز p41i بالغاء ضوضاء تكيفي|1965.00",
     "hash": "364d7032bb831b1b",
@@ -46219,6 +46257,17 @@
     "price": 119.0,
     "list_price": 184.0,
     "disc": 35
+   },
+   "4417": {
+    "fp": "بدل 4331 علي القاهره للمبيعات|3199.00",
+    "hash": "ce0f0dca9ce2365e",
+    "t": 1798474864.9908953,
+    "asin": "B0CV13QPST",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CV13QPST?th=1&tag=offershunte0f-21",
+    "price": 3199.0,
+    "list_price": 4331.0,
+    "disc": 26
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -59585,6 +59634,18 @@
    "price": 119.0,
    "t": 1798473338.7104812,
    "asin": "B0DF6JYD5X"
+  },
+  "B0CV13QPST": {
+   "tokens": [
+    "بدل",
+    "4331",
+    "علي",
+    "القاهره",
+    "للمبيعات"
+   ],
+   "price": 3199.0,
+   "t": 1798474864.9908953,
+   "asin": "B0CV13QPST"
   }
  },
  "price_history": {
