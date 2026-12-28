@@ -7750,7 +7750,7 @@
   },
   "B0BG668RY3": {
    "price": 340.0,
-   "t": 1796928881.8222196
+   "t": 1798458647.2026253
   },
   "B0B133Y7TK": {
    "price": 553.33,
@@ -14091,6 +14091,10 @@
   "B0FHG9Y4R3": {
    "price": 120.0,
    "t": 1798457438.0737479
+  },
+  "B08WJLBSD8": {
+   "price": 260.0,
+   "t": 1798458659.1129034
   }
  },
  "fps": {
@@ -17226,13 +17230,12 @@
   "زيت عباد الشمس عافيه 2 2 لتر عبوه|203.00": 1798456827.7277203,
   "مكرونه سباجيتي ايطاليانو 400 جرام|16.00": 1798456827.7277203,
   "2 مزيل عرق سايل من بوديليشس برايحه وردي|65.00": 1798457137.709976,
-  "حزام رجالي تكتيكي من قماش مقاس موحد قابل|120.00": 1798457429.7783368
+  "حزام رجالي تكتيكي من قماش مقاس موحد قابل|120.00": 1798457429.7783368,
+  "دفايه رجالي من دايس|340.00": 1798458641.461455,
+  "30 قرص غسالات اطباق maxell magic 30|260.00": 1798458641.461455
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24456": 1798199441.0018334,
-   "AmazonEgyptOffers/24457": 1798199441.0018334,
-   "AmazonEgyptOffers/24458": 1798199441.0018334,
    "AmazonEgyptOffers/24459": 1798199739.391329,
    "EgyDiscounts/14491": 1798200633.6496067,
    "AmazonEgyptOffers/24460": 1798200938.7758431,
@@ -17845,7 +17848,9 @@
    "Deals3alMashy/19951": 1798457429.7783368,
    "AmazonEgyptOffers/24638": 1798457429.7783368,
    "AmazonEgyptOffers/24639": 1798457429.7783368,
-   "EgyDiscounts/14637": 1798457734.0488586
+   "EgyDiscounts/14637": 1798457734.0488586,
+   "Mego_Reviews/35127": 1798458641.461455,
+   "Mego_Reviews/35128": 1798458641.461455
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19860,27 +19865,27 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 3380,
-    "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 3380,
-    "lead_new.Deals3alMashy": 8,
-    "lead_read.EgyDiscounts": 1720,
-    "lead_new.EgyDiscounts": 12,
+    "lead_read.Mego_Reviews": 3400,
+    "lead_new.Mego_Reviews": 31,
+    "lead_read.Deals3alMashy": 3400,
+    "lead_new.Deals3alMashy": 9,
+    "lead_read.EgyDiscounts": 1734,
+    "lead_new.EgyDiscounts": 13,
     "direct_split": 33,
     "skip_on_channel": 26,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 3380,
+    "lead_read.AmazonEgyptOffers": 3400,
     "lead_new.AmazonEgyptOffers": 36,
     "direct_skip_review": 7,
     "direct_image_source_split": 8,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 31,
-    "fb_skipped_cap": 32,
-    "direct_image_source": 25,
-    "lead_published.Mego_Reviews": 15,
+    "direct_single": 33,
+    "fb_skipped_cap": 34,
+    "direct_image_source": 27,
+    "lead_published.Mego_Reviews": 17,
     "direct_grouped": 3,
     "lead_published.AmazonEgyptOffers": 11,
-    "direct_deferred_run_cap": 16,
+    "direct_deferred_run_cap": 18,
     "direct_edited_reprocess": 9,
     "direct_skip_old": 1,
     "direct_skip_duplicate_product": 9,
@@ -19890,14 +19895,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T13:45:32+02:00",
+   "at": "2026-12-28T13:51:11+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 13,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_deferred_run_cap": 2,
+    "lead_read.EgyDiscounts": 14,
+    "lead_new.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -28023,6 +28033,14 @@
    "EgyDiscounts/14637": {
     "h": "597b412c2225aa2c",
     "t": 1798457734.0488586
+   },
+   "Mego_Reviews/35127": {
+    "h": "8ecea584a64f64ae",
+    "t": 1798458641.461455
+   },
+   "Mego_Reviews/35128": {
+    "h": "46cc7f8e16383a3c",
+    "t": 1798458641.461455
    }
   },
   "done": {
@@ -39395,6 +39413,24 @@
       "price": 2.0
      }
     }
+   },
+   "Mego_Reviews/35127": {
+    "t": 1798458641.461455,
+    "deals": {
+     "B0BG668RY3": {
+      "seg": "bbfd9c0bcb164383",
+      "price": 340.0
+     }
+    }
+   },
+   "Mego_Reviews/35128": {
+    "t": 1798458641.461455,
+    "deals": {
+     "B08WJLBSD8": {
+      "seg": "388c5477f2960e9f",
+      "price": 260.0
+     }
+    }
    }
   },
   "repairs": {
@@ -39422,28 +39458,6 @@
    }
   },
   "published": {
-   "3875": {
-    "fp": "احمر شفاه لونا الكريمي غير اللامع رقم 959|107.00",
-    "hash": "9dfa3c7153325251",
-    "t": 1798145525.9625962,
-    "asin": "B0DZ2TVST9",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0DZ2TVST9?tag=offershunte0f-21",
-    "price": 107.0,
-    "list_price": 205.0,
-    "disc": 47
-   },
-   "3876": {
-    "fp": "بخاخ نانو ماسل ريلاكس مع المغنيسيوم واوميغا 3|197.00",
-    "hash": "19558120a194e6c4",
-    "t": 1798145727.7388096,
-    "asin": "B0HNW7NBR3",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HNW7NBR3?tag=offershunte0f-21",
-    "price": 197.0,
-    "list_price": 295.0,
-    "disc": 33
-   },
    "3877": {
     "fp": "ليب جلوس لونا، رقم 49|99.00",
     "hash": "4087ee5de18df8b7",
@@ -44919,6 +44933,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FHG9Y4R3?th=1&tag=offershunte0f-21",
     "price": 120.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4375": {
+    "fp": "دفايه رجالي من دايس|340.00",
+    "hash": "91bd35c29a482e99",
+    "t": 1798458641.461455,
+    "asin": "B0BG668RY3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BG668RY3?th=1&psc=1&tag=offershunte0f-21",
+    "price": 340.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4376": {
+    "fp": "30 قرص غسالات اطباق maxell magic 30|260.00",
+    "hash": "029bfc7ff372fb33",
+    "t": 1798458641.461455,
+    "asin": "B08WJLBSD8",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJLBSD8?tag=offershunte0f-21",
+    "price": 260.0,
     "list_price": null,
     "disc": 0
    }
@@ -57749,6 +57785,31 @@
    "price": 120.0,
    "t": 1798457429.7783368,
    "asin": "B0FHG9Y4R3"
+  },
+  "B0BG668RY3": {
+   "tokens": [
+    "دفايه",
+    "رجالي",
+    "من",
+    "دايس"
+   ],
+   "price": 340.0,
+   "t": 1798458641.461455,
+   "asin": "B0BG668RY3"
+  },
+  "B08WJLBSD8": {
+   "tokens": [
+    "30",
+    "قرص",
+    "غسالات",
+    "اطباق",
+    "maxell",
+    "magic",
+    "30"
+   ],
+   "price": 260.0,
+   "t": 1798458641.461455,
+   "asin": "B08WJLBSD8"
   }
  },
  "price_history": {
