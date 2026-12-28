@@ -11502,7 +11502,7 @@
   },
   "B0CL4Q9GMY": {
    "price": 135.0,
-   "t": 1797962136.1082084
+   "t": 1798493435.6270034
   },
   "B07JNHWV1F": {
    "price": 239.0,
@@ -17499,7 +17499,8 @@
   "غسول رغوي للوجه من ديرماسي لابز، 200 مل|177.00": 1798492239.9222178,
   "lc واكيكي بنطلون بكسرات بقصه عاديه للنساء|199.00": 1798492239.9222178,
   "كاميرا مراقبه منزليه c110 2k 3mp من تابو،|999.00": 1798492530.506955,
-  "شاحن نكسود برو سريع بقدره 100 واط و3|1799.00": 1798492829.2612772
+  "شاحن نكسود برو سريع بقدره 100 واط و3|1799.00": 1798492829.2612772,
+  "جل اوتوماتيك برايحه اللافندر 3 لتر من فيلفيتا|135.00": 1798493429.9654198
  },
  "leads": {
   "posts": {
@@ -18091,7 +18092,8 @@
    "Deals3alMashy/20007": 1798492239.9222178,
    "Deals3alMashy/20008": 1798492530.506955,
    "Deals3alMashy/20009": 1798492530.506955,
-   "Deals3alMashy/20010": 1798492829.2612772
+   "Deals3alMashy/20010": 1798492829.2612772,
+   "Mego_Reviews/35152": 1798493429.9654198
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20106,24 +20108,24 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 5700,
-    "lead_new.Mego_Reviews": 58,
-    "lead_read.Deals3alMashy": 5840,
+    "lead_read.Mego_Reviews": 5720,
+    "lead_new.Mego_Reviews": 59,
+    "lead_read.Deals3alMashy": 5860,
     "lead_new.Deals3alMashy": 73,
-    "lead_read.EgyDiscounts": 3468,
+    "lead_read.EgyDiscounts": 3482,
     "lead_new.EgyDiscounts": 35,
     "direct_split": 96,
     "skip_on_channel": 86,
     "direct_skip_fingerprint": 2,
-    "lead_read.AmazonEgyptOffers": 5700,
+    "lead_read.AmazonEgyptOffers": 5720,
     "lead_new.AmazonEgyptOffers": 82,
     "direct_skip_review": 23,
     "direct_image_source_split": 17,
     "lead_published.EgyDiscounts": 12,
-    "direct_single": 99,
-    "fb_skipped_cap": 105,
-    "direct_image_source": 94,
-    "lead_published.Mego_Reviews": 31,
+    "direct_single": 100,
+    "fb_skipped_cap": 106,
+    "direct_image_source": 95,
+    "lead_published.Mego_Reviews": 32,
     "direct_grouped": 12,
     "lead_published.AmazonEgyptOffers": 26,
     "direct_deferred_run_cap": 42,
@@ -20140,10 +20142,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T23:25:41+02:00",
+   "at": "2026-12-28T23:30:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 14,
@@ -28797,6 +28803,10 @@
    "Deals3alMashy/20010": {
     "h": "2f1a70ee86eff324",
     "t": 1798492829.2612772
+   },
+   "Mego_Reviews/35152": {
+    "h": "ba038da64ec22933",
+    "t": 1798493429.9654198
    }
   },
   "done": {
@@ -41455,6 +41465,15 @@
       "price": 1799.0
      }
     }
+   },
+   "Mego_Reviews/35152": {
+    "t": 1798493429.9654198,
+    "deals": {
+     "B0CL4Q9GMY": {
+      "seg": "4123c9b250c6a519",
+      "price": 135.0
+     }
+    }
    }
   },
   "repairs": {
@@ -41488,17 +41507,6 @@
    }
   },
   "published": {
-   "3952": {
-    "fp": "ساعه oraimo osw 825n watch 6rn الذكيه، شاشه|956.00",
-    "hash": "0d272e65a08561a0",
-    "t": 1798203328.85658,
-    "asin": "B0HBNLP293",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HBNLP293?tag=offershunte0f-21",
-    "price": 956.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3953": {
     "fp": null,
     "hash": "3d4d8b8860cfa00d",
@@ -46987,6 +46995,17 @@
     "price": 1799.0,
     "list_price": 3393.0,
     "disc": 46
+   },
+   "4452": {
+    "fp": "جل اوتوماتيك برايحه اللافندر 3 لتر من فيلفيتا|135.00",
+    "hash": "dbbaace3c508e517",
+    "t": 1798493429.9654198,
+    "asin": "B0CL4Q9GMY",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CL4Q9GMY?tag=offershunte0f-21",
+    "price": 135.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -60837,6 +60856,20 @@
    "price": 999.0,
    "t": 1798492530.506955,
    "asin": "B08ZNRFQBM"
+  },
+  "B0CL4Q9GMY": {
+   "tokens": [
+    "جل",
+    "اوتوماتيك",
+    "برايحه",
+    "اللافندر",
+    "لتر",
+    "من",
+    "فيلفيتا"
+   ],
+   "price": 135.0,
+   "t": 1798493429.9654198,
+   "asin": "B0CL4Q9GMY"
   }
  },
  "price_history": {
