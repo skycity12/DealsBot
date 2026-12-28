@@ -14059,6 +14059,10 @@
   "B0B4BDWQHY": {
    "price": 2675.0,
    "t": 1798455640.0942256
+  },
+  "B09YLCXLKY": {
+   "price": 1169.0,
+   "t": 1798455948.4580503
   }
  },
  "fps": {
@@ -17186,7 +17190,8 @@
   "قميص شورت منسوج بنسيج محبوك باكمام قصيره ورقبه|281.00": 1798454128.8911395,
   "مروحه ستاند جامبو من بريفيكس 21 بوصه sfj|2279.00": 1798454128.8911395,
   "توتال اله غسيل بالضغط العالي من تولز 120|3444.00": 1798454428.13127,
-  "مبرد هواء من فريش، 25 لتر|2675.00": 1798455631.0512347
+  "مبرد هواء من فريش، 25 لتر|2675.00": 1798455631.0512347,
+  "سماعه اذن سوني لاسلكيه بالبلوتوث موديل wi c100|1169.00": 1798455943.7183168
  },
  "leads": {
   "posts": {
@@ -17794,7 +17799,9 @@
    "Mego_Reviews/35121": 1798454428.13127,
    "Deals3alMashy/19948": 1798454428.13127,
    "Deals3alMashy/19949": 1798454428.13127,
-   "Mego_Reviews/35122": 1798455631.0512347
+   "Mego_Reviews/35122": 1798455631.0512347,
+   "Mego_Reviews/35123": 1798455943.7183168,
+   "EgyDiscounts/14634": 1798455943.7183168
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19809,24 +19816,24 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 3200,
-    "lead_new.Mego_Reviews": 23,
-    "lead_read.Deals3alMashy": 3200,
+    "lead_read.Mego_Reviews": 3220,
+    "lead_new.Mego_Reviews": 24,
+    "lead_read.Deals3alMashy": 3220,
     "lead_new.Deals3alMashy": 6,
-    "lead_read.EgyDiscounts": 1612,
-    "lead_new.EgyDiscounts": 9,
+    "lead_read.EgyDiscounts": 1623,
+    "lead_new.EgyDiscounts": 10,
     "direct_split": 25,
     "skip_on_channel": 19,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 3200,
+    "lead_read.AmazonEgyptOffers": 3220,
     "lead_new.AmazonEgyptOffers": 18,
-    "direct_skip_review": 2,
+    "direct_skip_review": 3,
     "direct_image_source_split": 6,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 22,
-    "fb_skipped_cap": 22,
-    "direct_image_source": 17,
-    "lead_published.Mego_Reviews": 10,
+    "direct_single": 23,
+    "fb_skipped_cap": 23,
+    "direct_image_source": 18,
+    "lead_published.Mego_Reviews": 11,
     "direct_grouped": 2,
     "lead_published.AmazonEgyptOffers": 7,
     "direct_deferred_run_cap": 6,
@@ -19839,17 +19846,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T13:01:14+02:00",
+   "at": "2026-12-28T13:05:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
     "direct_image_source": 1,
     "lead_published.Mego_Reviews": 1,
     "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 10,
-    "lead_new.EgyDiscounts": 0,
+    "lead_read.EgyDiscounts": 11,
+    "lead_new.EgyDiscounts": 1,
+    "direct_skip_review": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -27907,6 +27916,14 @@
    "Mego_Reviews/35122": {
     "h": "02131176079257d2",
     "t": 1798455631.0512347
+   },
+   "Mego_Reviews/35123": {
+    "h": "3823bcd456e62921",
+    "t": 1798455943.7183168
+   },
+   "EgyDiscounts/14634": {
+    "h": "f0b65dbf46b9f2ee",
+    "t": 1798455943.7183168
    }
   },
   "done": {
@@ -39114,6 +39131,24 @@
       "price": 2675.0
      }
     }
+   },
+   "Mego_Reviews/35123": {
+    "t": 1798455943.7183168,
+    "deals": {
+     "B09YLCXLKY": {
+      "seg": "72c22f4e968ade74",
+      "price": 1169.0
+     }
+    }
+   },
+   "EgyDiscounts/14634": {
+    "t": 1798455943.7183168,
+    "deals": {
+     "B096FMVXH4": {
+      "seg": "9a2767b05698fb9d",
+      "price": 160.0
+     }
+    }
    }
   },
   "repairs": {
@@ -39141,17 +39176,6 @@
    }
   },
   "published": {
-   "3865": {
-    "fp": "طقم اواني تروفال ستانلس ستيل غير لاصق 9|2082.00",
-    "hash": "68802fa9f6a33379",
-    "t": 1798143330.622091,
-    "asin": "B0FPBH8S71",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0FPBH8S71?tag=offershunte0f-21",
-    "price": 2082.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3866": {
     "fp": "شاي اسود خرز من العروسه 250 جرام|60.50",
     "hash": "a496bcbaa5f73780",
@@ -44640,6 +44664,17 @@
     "price": 2675.0,
     "list_price": null,
     "disc": 0
+   },
+   "4365": {
+    "fp": "سماعه اذن سوني لاسلكيه بالبلوتوث موديل wi c100|1169.00",
+    "hash": "c241f824aed756f3",
+    "t": 1798455943.7183168,
+    "asin": "B09YLCXLKY",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09YLCXLKY?th=1&tag=offershunte0f-21",
+    "price": 1169.0,
+    "list_price": 2000.0,
+    "disc": 41
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -57337,6 +57372,21 @@
    "price": 2675.0,
    "t": 1798455631.0512347,
    "asin": "B0B4BDWQHY"
+  },
+  "B09YLCXLKY": {
+   "tokens": [
+    "سماعه",
+    "اذن",
+    "سوني",
+    "لاسلكيه",
+    "بالبلوتوث",
+    "موديل",
+    "wi",
+    "c100"
+   ],
+   "price": 1169.0,
+   "t": 1798455943.7183168,
+   "asin": "B09YLCXLKY"
   }
  },
  "price_history": {
