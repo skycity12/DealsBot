@@ -14031,6 +14031,10 @@
   "B0D6TXW282": {
    "price": 96.0,
    "t": 1798438533.9273155
+  },
+  "B0BPC4XHNR": {
+   "price": 221.0,
+   "t": 1798439438.059298
   }
  },
  "fps": {
@@ -17150,7 +17154,8 @@
   "مكرونه بالبيستو سوز بالكريمه 158 جرام من الضحي|18.00": 1798415430.0547304,
   "شعيريه الضحي 400 جرام|21.00": 1798415430.0547304,
   "علبه تريتس المراعي|13.00": 1798436128.6700592,
-  "2 لتر شاور لونا نسيم قطن بيري|96.00": 1798438527.3951674
+  "2 لتر شاور لونا نسيم قطن بيري|96.00": 1798438527.3951674,
+  "12 8 4 سنه اتوفر كميه|221.00": 1798439430.0760598
  },
  "leads": {
   "posts": {
@@ -17768,7 +17773,8 @@
    "AmazonEgyptOffers/24631": 1798428329.6792047,
    "Mego_Reviews/35109": 1798432526.3409908,
    "Mego_Reviews/35110": 1798436128.6700592,
-   "Mego_Reviews/35111": 1798438527.3951674
+   "Mego_Reviews/35111": 1798438527.3951674,
+   "Mego_Reviews/35112": 1798439430.0760598
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19783,24 +19789,24 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 2080,
-    "lead_new.Mego_Reviews": 9,
-    "lead_read.Deals3alMashy": 2080,
+    "lead_read.Mego_Reviews": 2100,
+    "lead_new.Mego_Reviews": 10,
+    "lead_read.Deals3alMashy": 2100,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 1052,
+    "lead_read.EgyDiscounts": 1062,
     "lead_new.EgyDiscounts": 9,
-    "direct_split": 21,
-    "skip_on_channel": 14,
+    "direct_split": 23,
+    "skip_on_channel": 15,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 2080,
+    "lead_read.AmazonEgyptOffers": 2100,
     "lead_new.AmazonEgyptOffers": 18,
     "direct_skip_review": 2,
-    "direct_image_source_split": 5,
+    "direct_image_source_split": 6,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 14,
-    "fb_skipped_cap": 15,
+    "direct_single": 15,
+    "fb_skipped_cap": 16,
     "direct_image_source": 9,
-    "lead_published.Mego_Reviews": 4,
+    "lead_published.Mego_Reviews": 5,
     "direct_grouped": 1,
     "lead_published.AmazonEgyptOffers": 7,
     "direct_deferred_run_cap": 4,
@@ -19812,10 +19818,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T08:25:34+02:00",
+   "at": "2026-12-28T08:30:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_split": 2,
+    "direct_image_source_split": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "skip_on_channel": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 10,
@@ -27817,6 +27829,10 @@
    "Mego_Reviews/35111": {
     "h": "d1acba98159ed65c",
     "t": 1798438527.3951674
+   },
+   "Mego_Reviews/35112": {
+    "h": "9e5d0cda042fcf31",
+    "t": 1798439430.0760598
    }
   },
   "done": {
@@ -38885,6 +38901,19 @@
       "price": 234.0
      }
     }
+   },
+   "Mego_Reviews/35112": {
+    "t": 1798439430.0760598,
+    "deals": {
+     "B0BPC4XHNR": {
+      "seg": "6ef08151546e564f",
+      "price": 221.0
+     },
+     "B0FXC6K18X": {
+      "seg": "e4d3465ddb2cf5d5",
+      "price": 254.0
+     }
+    }
    }
   },
   "repairs": {
@@ -38912,17 +38941,6 @@
    }
   },
   "published": {
-   "3856": {
-    "fp": "eva skin care senses pearly haze رذاذ عطري|100.00",
-    "hash": "8996a414b29fef73",
-    "t": 1798141535.6788256,
-    "asin": "B0FLDJ1W8F",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FLDJ1W8F?tag=offershunte0f-21",
-    "price": 100.0,
-    "list_price": 210.0,
-    "disc": 52
-   },
    "3857": {
     "fp": null,
     "hash": "6a4a730201c90bc4",
@@ -44409,6 +44427,17 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0D6TMC1BZ?tag=offershunte0f-21",
     "price": 234.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4356": {
+    "fp": "12 8 4 سنه اتوفر كميه|221.00",
+    "hash": "95aeb911bec49802",
+    "t": 1798439430.0760598,
+    "asin": "B0BPC4XHNR",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0BPC4XHNR?th=1&psc=1&tag=offershunte0f-21",
+    "price": 221.0,
     "list_price": null,
     "disc": 0
    }
@@ -56997,6 +57026,17 @@
    "price": 234.0,
    "t": 1798438527.3951674,
    "asin": "B0D6TMC1BZ"
+  },
+  "B0BPC4XHNR": {
+   "tokens": [
+    "12",
+    "سنه",
+    "اتوفر",
+    "كميه"
+   ],
+   "price": 221.0,
+   "t": 1798439430.0760598,
+   "asin": "B0BPC4XHNR"
   }
  },
  "price_history": {
