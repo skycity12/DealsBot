@@ -14139,6 +14139,10 @@
   "B087CNRD8W": {
    "price": 63.0,
    "t": 1798464637.5841055
+  },
+  "grp:6c5832031540d413": {
+   "price": 1.0,
+   "t": 1798464938.4465678
   }
  },
  "fps": {
@@ -17289,7 +17293,6 @@
  "leads": {
   "posts": {
    "Deals3alMashy/19748": 1798206042.1165426,
-   "AmazonEgyptOffers/24465": 1798205731.9420774,
    "Deals3alMashy/19749": 1798206042.1165426,
    "Mego_Reviews/35002": 1798207244.9304922,
    "EgyDiscounts/14500": 1798207244.9304922,
@@ -17912,7 +17915,9 @@
    "Mego_Reviews/35134": 1798464332.3497846,
    "Mego_Reviews/35135": 1798464332.3497846,
    "Deals3alMashy/19965": 1798464332.3497846,
-   "Deals3alMashy/19966": 1798464632.1303275
+   "Deals3alMashy/19966": 1798464632.1303275,
+   "Deals3alMashy/19967": 1798464930.9199421,
+   "Deals3alMashy/19968": 1798464930.9199421
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19927,25 +19932,25 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 3800,
+    "lead_read.Mego_Reviews": 3820,
     "lead_new.Mego_Reviews": 39,
-    "lead_read.Deals3alMashy": 3800,
-    "lead_new.Deals3alMashy": 24,
-    "lead_read.EgyDiscounts": 2025,
+    "lead_read.Deals3alMashy": 3820,
+    "lead_new.Deals3alMashy": 26,
+    "lead_read.EgyDiscounts": 2040,
     "lead_new.EgyDiscounts": 19,
     "direct_split": 42,
-    "skip_on_channel": 44,
+    "skip_on_channel": 45,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 3800,
+    "lead_read.AmazonEgyptOffers": 3820,
     "lead_new.AmazonEgyptOffers": 41,
     "direct_skip_review": 12,
     "direct_image_source_split": 8,
     "lead_published.EgyDiscounts": 4,
     "direct_single": 41,
-    "fb_skipped_cap": 44,
-    "direct_image_source": 38,
+    "fb_skipped_cap": 45,
+    "direct_image_source": 39,
     "lead_published.Mego_Reviews": 19,
-    "direct_grouped": 6,
+    "direct_grouped": 7,
     "lead_published.AmazonEgyptOffers": 12,
     "direct_deferred_run_cap": 19,
     "direct_edited_reprocess": 10,
@@ -19953,20 +19958,21 @@
     "direct_skip_duplicate_product": 11,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
-    "lead_published.Deals3alMashy": 12,
+    "lead_published.Deals3alMashy": 13,
     "direct_skip_no_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-28T15:30:46+02:00",
+   "at": "2026-12-28T15:35:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 2,
+    "skip_on_channel": 1,
     "direct_image_source": 1,
     "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
+    "direct_grouped": 1,
     "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 15,
     "lead_new.EgyDiscounts": 0,
@@ -28231,6 +28237,14 @@
    "Deals3alMashy/19966": {
     "h": "9482e8784df1f0e9",
     "t": 1798464632.1303275
+   },
+   "Deals3alMashy/19967": {
+    "h": "dccc9dfba2953b8d",
+    "t": 1798464930.9199421
+   },
+   "Deals3alMashy/19968": {
+    "h": "53364527cf52f85e",
+    "t": 1798464930.9199421
    }
   },
   "done": {
@@ -39916,6 +39930,24 @@
       "price": 63.0
      }
     }
+   },
+   "Deals3alMashy/19967": {
+    "t": 1798464930.9199421,
+    "deals": {
+     "B07G88JZ8L": {
+      "seg": "329d5b536dab3250",
+      "price": 66.0
+     }
+    }
+   },
+   "Deals3alMashy/19968": {
+    "t": 1798464930.9199421,
+    "deals": {
+     "grp:6c5832031540d413": {
+      "seg": "21bd78a932611ff0",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -39943,17 +39975,6 @@
    }
   },
   "published": {
-   "3888": {
-    "fp": "مقشر قدم ايفا سكين كير تروبيكال من ايفا،|75.00",
-    "hash": "f7bd52ae38095723",
-    "t": 1798148726.7375686,
-    "asin": "B0FJ8WV2P2",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FJ8WV2P2?tag=offershunte0f-21",
-    "price": 75.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3889": {
     "fp": null,
     "hash": "ad83f58ad5fc1a32",
@@ -45442,6 +45463,17 @@
     "price": 63.0,
     "list_price": 79.0,
     "disc": 20
+   },
+   "4388": {
+    "fp": null,
+    "hash": "45da23628b425b1e",
+    "t": 1798464930.9199421,
+    "asin": "grp:6c5832031540d413",
+    "img": "source",
+    "link": "https://www.amazon.eg/promotion/psp/AIHCIWU7DTEBN?tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
