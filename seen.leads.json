@@ -14275,6 +14275,14 @@
   "B08YY2GZLS": {
    "price": 123.0,
    "t": 1798483836.2572005
+  },
+  "B08BWW5BVP": {
+   "price": 77.0,
+   "t": 1798484136.3176765
+  },
+  "B0GRYZ92SL": {
+   "price": 311.0,
+   "t": 1798484149.9732924
   }
  },
  "fps": {
@@ -17458,12 +17466,12 @@
   "شاحن من ويدبليويو بمنفذ usb متوافق مع ايفون|159.00": 1798482627.79922,
   "مجموعه شنط تخزين للسفر مكونه من 6 قطع|106.00": 1798482929.7083652,
   "صابون القرطم 90 جرام من حاج عرفه|56.00": 1798483231.5821097,
-  "مبيض اوريجينال من كلوريل، 2 كجم مع منظف|123.00": 1798483831.0519624
+  "مبيض اوريجينال من كلوريل، 2 كجم مع منظف|123.00": 1798483831.0519624,
+  "2 توب حريمي من سيلفي|77.00": 1798484129.705519,
+  "طقم نسايي كاجوال من ريد سيركل يتكون من|311.00": 1798484129.705519
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14528": 1798224929.5353942,
-   "EgyDiscounts/14529": 1798224929.5353942,
    "Mego_Reviews/35010": 1798225227.8679516,
    "Deals3alMashy/19787": 1798225530.017951,
    "EgyDiscounts/14530": 1798225530.017951,
@@ -18071,7 +18079,10 @@
    "Deals3alMashy/20002": 1798482929.7083652,
    "AmazonEgyptOffers/24667": 1798483231.5821097,
    "EgyDiscounts/14659": 1798483530.7546327,
-   "Mego_Reviews/35147": 1798483831.0519624
+   "Mego_Reviews/35147": 1798483831.0519624,
+   "Mego_Reviews/35148": 1798484129.705519,
+   "Mego_Reviews/35149": 1798484129.705519,
+   "Deals3alMashy/20003": 1798484129.705519
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20086,24 +20097,24 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 5080,
-    "lead_new.Mego_Reviews": 53,
-    "lead_read.Deals3alMashy": 5220,
-    "lead_new.Deals3alMashy": 62,
-    "lead_read.EgyDiscounts": 3034,
+    "lead_read.Mego_Reviews": 5100,
+    "lead_new.Mego_Reviews": 55,
+    "lead_read.Deals3alMashy": 5240,
+    "lead_new.Deals3alMashy": 63,
+    "lead_read.EgyDiscounts": 3048,
     "lead_new.EgyDiscounts": 33,
-    "direct_split": 83,
-    "skip_on_channel": 80,
+    "direct_split": 86,
+    "skip_on_channel": 81,
     "direct_skip_fingerprint": 2,
-    "lead_read.AmazonEgyptOffers": 5080,
+    "lead_read.AmazonEgyptOffers": 5100,
     "lead_new.AmazonEgyptOffers": 74,
-    "direct_skip_review": 19,
+    "direct_skip_review": 21,
     "direct_image_source_split": 14,
     "lead_published.EgyDiscounts": 9,
-    "direct_single": 84,
-    "fb_skipped_cap": 89,
-    "direct_image_source": 81,
-    "lead_published.Mego_Reviews": 29,
+    "direct_single": 86,
+    "fb_skipped_cap": 91,
+    "direct_image_source": 83,
+    "lead_published.Mego_Reviews": 30,
     "direct_grouped": 11,
     "lead_published.AmazonEgyptOffers": 22,
     "direct_deferred_run_cap": 36,
@@ -20112,7 +20123,7 @@
     "direct_skip_duplicate_product": 19,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
-    "lead_published.Deals3alMashy": 35,
+    "lead_published.Deals3alMashy": 36,
     "direct_skip_no_product": 1,
     "direct_skip_duplicate_caption": 4,
     "direct_image_none": 1,
@@ -20120,19 +20131,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T20:50:56+02:00",
+   "at": "2026-12-28T20:56:01+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 2,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 2,
+    "direct_split": 3,
+    "skip_on_channel": 1,
+    "direct_skip_review": 2,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_split": 3,
-    "direct_image_source_split": 1,
-    "direct_deferred_run_cap": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "lead_published.Deals3alMashy": 1,
     "lead_read.EgyDiscounts": 14,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -28708,6 +28720,18 @@
    "Mego_Reviews/35147": {
     "h": "e8ea70116e38018a",
     "t": 1798483831.0519624
+   },
+   "Mego_Reviews/35148": {
+    "h": "59b7d4ca498f6799",
+    "t": 1798484129.705519
+   },
+   "Mego_Reviews/35149": {
+    "h": "012e2a7322d82687",
+    "t": 1798484129.705519
+   },
+   "Deals3alMashy/20003": {
+    "h": "166eefbd6a99ae00",
+    "t": 1798484129.705519
    }
   },
   "done": {
@@ -41169,11 +41193,37 @@
     }
    },
    "Mego_Reviews/35148": {
-    "t": 1798483831.0519624,
+    "t": 1798484129.705519,
     "deals": {
      "B0HM1XWT9V": {
-      "seg": "533183ef9291e4eb",
+      "seg": "425c55d4d7263c69",
       "price": 247.0
+     },
+     "B09DGKXFLK": {
+      "seg": "a1ce0cc88d0149e8",
+      "price": 432.0
+     },
+     "B08MVSZ79P": {
+      "seg": "380a4ac0e268c876",
+      "price": 480.0
+     }
+    }
+   },
+   "Mego_Reviews/35149": {
+    "t": 1798484129.705519,
+    "deals": {
+     "B08BWW5BVP": {
+      "seg": "e22c4ee19738e714",
+      "price": 77.0
+     }
+    }
+   },
+   "Deals3alMashy/20003": {
+    "t": 1798484129.705519,
+    "deals": {
+     "B0GRYZ92SL": {
+      "seg": "0ee817d3e1420f6a",
+      "price": 311.0
      }
     }
    }
@@ -41209,28 +41259,6 @@
    }
   },
   "published": {
-   "3936": {
-    "fp": "شوكولاته داكنه بطعم الاسبريسو من ايون 90 جم|159.00",
-    "hash": "b41ab0e974713058",
-    "t": 1798196428.5989335,
-    "asin": "B08XK4XPWM",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08XK4XPWM?psc=1&tag=offershunte0f-21",
-    "price": 159.0,
-    "list_price": 185.0,
-    "disc": 14
-   },
-   "3937": {
-    "fp": "ديفا ميني غسول اليدين الرغوي، برايحه العلكه الفقاعيه،|22.00",
-    "hash": "7cd03644474acdff",
-    "t": 1798198530.6066186,
-    "asin": "B0HH934FF1",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HH934FF1?tag=offershunte0f-21",
-    "price": 22.0,
-    "list_price": 35.0,
-    "disc": 37
-   },
    "3938": {
     "fp": null,
     "hash": "45da23628b425b1e",
@@ -46708,6 +46736,28 @@
     "price": 247.0,
     "list_price": 432.0,
     "disc": 42
+   },
+   "4436": {
+    "fp": "2 توب حريمي من سيلفي|77.00",
+    "hash": "626b01f5d918a214",
+    "t": 1798484129.705519,
+    "asin": "B08BWW5BVP",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08BWW5BVP?th=1&psc=1&tag=offershunte0f-21",
+    "price": 77.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4437": {
+    "fp": "طقم نسايي كاجوال من ريد سيركل يتكون من|311.00",
+    "hash": "8a23deca55ba83d8",
+    "t": 1798484129.705519,
+    "asin": "B0GRYZ92SL",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GRYZ92SL?tag=offershunte0f-21",
+    "price": 311.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -60335,6 +60385,41 @@
    "price": 123.0,
    "t": 1798483831.0519624,
    "asin": "B08YY2GZLS"
+  },
+  "B08BWW5BVP": {
+   "tokens": [
+    "توب",
+    "حريمي",
+    "من",
+    "سيلفي"
+   ],
+   "price": 77.0,
+   "t": 1798484129.705519,
+   "asin": "B08BWW5BVP"
+  },
+  "B0GRYZ92SL": {
+   "tokens": [
+    "طقم",
+    "نسايي",
+    "كاجوال",
+    "من",
+    "ريد",
+    "سيركل",
+    "يتكون",
+    "من",
+    "سويت",
+    "شيرت",
+    "بغطاء",
+    "راس",
+    "وبنطلون",
+    "رياضي",
+    "برباط",
+    "عند",
+    "الكاحل"
+   ],
+   "price": 311.0,
+   "t": 1798484129.705519,
+   "asin": "B0GRYZ92SL"
   }
  },
  "price_history": {
