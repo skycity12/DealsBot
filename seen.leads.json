@@ -3797,8 +3797,8 @@
    "t": 1796325149.1063876
   },
   "B00MTCORQU": {
-   "price": 5572.1,
-   "t": 1796986289.493095
+   "price": 5572.0,
+   "t": 1798473034.7547143
   },
   "B01KXFJY9O": {
    "price": 16280.42,
@@ -10901,8 +10901,8 @@
    "t": 1797855360.2698739
   },
   "B09SPXJQYY": {
-   "price": 1673.0,
-   "t": 1798116041.9320185
+   "price": 1523.0,
+   "t": 1798473050.288797
   },
   "B07BQV41FB": {
    "price": 300.0,
@@ -17383,12 +17383,12 @@
   "فالكيري قلم تحديد ثنايي الراس رفيع وازميل عريض|185.00": 1798471227.165471,
   "بطاريه ليثيوم ايون 20 فولت 2 امبير في|664.00": 1798472430.5702949,
   "كمبرويسور هواء اوتوماتيك ttac2506 من توتال|1650.00": 1798472430.5702949,
-  "لفه مفارش سيليكون للادراج بطانه منقوشه عمليه للمطبخ|177.00": 1798472727.9257352
+  "لفه مفارش سيليكون للادراج بطانه منقوشه عمليه للمطبخ|177.00": 1798472727.9257352,
+  "ثلاجه تركيه بدون جليد من واي لاين 491|5572.00": 1798473027.9730742,
+  "مكمل غذايي جامبو ماس جينر من سايتك نوتريشن|1523.00": 1798473027.9730742
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19763": 1798213826.952032,
-   "Deals3alMashy/19764": 1798213826.952032,
    "Deals3alMashy/19765": 1798214135.1513479,
    "AmazonEgyptOffers/24476": 1798214431.3498075,
    "Mego_Reviews/35003": 1798214725.748768,
@@ -18010,7 +18010,8 @@
    "AmazonEgyptOffers/24661": 1798471536.0177743,
    "Deals3alMashy/19985": 1798472430.5702949,
    "Deals3alMashy/19986": 1798472430.5702949,
-   "Deals3alMashy/19987": 1798472727.9257352
+   "Deals3alMashy/19987": 1798472727.9257352,
+   "Mego_Reviews/35138": 1798473027.9730742
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20025,27 +20026,27 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 4340,
-    "lead_new.Mego_Reviews": 41,
-    "lead_read.Deals3alMashy": 4480,
+    "lead_read.Mego_Reviews": 4360,
+    "lead_new.Mego_Reviews": 42,
+    "lead_read.Deals3alMashy": 4500,
     "lead_new.Deals3alMashy": 47,
-    "lead_read.EgyDiscounts": 2456,
-    "lead_new.EgyDiscounts": 23,
-    "direct_split": 59,
-    "skip_on_channel": 58,
+    "lead_read.EgyDiscounts": 2472,
+    "lead_new.EgyDiscounts": 25,
+    "direct_split": 63,
+    "skip_on_channel": 60,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 4340,
+    "lead_read.AmazonEgyptOffers": 4360,
     "lead_new.AmazonEgyptOffers": 67,
     "direct_skip_review": 15,
-    "direct_image_source_split": 10,
-    "lead_published.EgyDiscounts": 6,
-    "direct_single": 64,
-    "fb_skipped_cap": 69,
-    "direct_image_source": 63,
-    "lead_published.Mego_Reviews": 20,
+    "direct_image_source_split": 11,
+    "lead_published.EgyDiscounts": 7,
+    "direct_single": 66,
+    "fb_skipped_cap": 71,
+    "direct_image_source": 64,
+    "lead_published.Mego_Reviews": 21,
     "direct_grouped": 9,
     "lead_published.AmazonEgyptOffers": 20,
-    "direct_deferred_run_cap": 31,
+    "direct_deferred_run_cap": 33,
     "direct_edited_reprocess": 10,
     "direct_skip_old": 1,
     "direct_skip_duplicate_product": 15,
@@ -20057,23 +20058,23 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T17:45:55+02:00",
+   "at": "2026-12-28T17:50:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
+    "lead_new.Mego_Reviews": 1,
     "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
+    "lead_published.Mego_Reviews": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 1,
+    "lead_new.EgyDiscounts": 2,
     "direct_split": 4,
-    "skip_on_channel": 1,
+    "skip_on_channel": 2,
     "direct_image_source_split": 1,
     "lead_published.EgyDiscounts": 1,
-    "direct_deferred_run_cap": 1,
+    "direct_deferred_run_cap": 2,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -28503,6 +28504,10 @@
    "Deals3alMashy/19987": {
     "h": "c6d57b44392805a5",
     "t": 1798472727.9257352
+   },
+   "Mego_Reviews/35138": {
+    "h": "7231ba419a797b57",
+    "t": 1798473027.9730742
    }
   },
   "done": {
@@ -40596,15 +40601,28 @@
     }
    },
    "EgyDiscounts/14649": {
-    "t": 1798472727.9257352,
+    "t": 1798473027.9730742,
     "deals": {
      "B0DPVGLXF4": {
-      "seg": "486adef839b1f62f",
+      "seg": "6276e08212470909",
       "price": 510.0
      },
      "B0GCX1KPYW": {
-      "seg": "f3acceb6defd1da8",
+      "seg": "cee76d502bdcf582",
       "price": 175.0
+     },
+     "B09SPXJQYY": {
+      "seg": "0cdec27df95b17bd",
+      "price": 1523.0
+     }
+    }
+   },
+   "Mego_Reviews/35138": {
+    "t": 1798473027.9730742,
+    "deals": {
+     "B00MTCORQU": {
+      "seg": "456bb65f83f0979d",
+      "price": 5572.0
      }
     }
    }
@@ -40634,28 +40652,6 @@
    }
   },
   "published": {
-   "3914": {
-    "fp": null,
-    "hash": "45da23628b425b1e",
-    "t": 1798156225.01505,
-    "asin": "grp:cb65fa2c1ba1f919",
-    "img": "source",
-    "link": "https://www.amazon.eg/promotion/psp/ANB9EHXLYDE27?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
-   "3915": {
-    "fp": "شاحن من انكر بمنفذ usb متوافق مع ايفون|405.00",
-    "hash": "dea1f9e46169137b",
-    "t": 1798156534.0072734,
-    "asin": "B0CP7NV936",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CP7NV936?tag=offershunte0f-21",
-    "price": 405.0,
-    "list_price": 729.0,
-    "disc": 44
-   },
    "3916": {
     "fp": null,
     "hash": "72869a710b2816a4",
@@ -46133,6 +46129,28 @@
     "price": 175.0,
     "list_price": 250.0,
     "disc": 30
+   },
+   "4414": {
+    "fp": "ثلاجه تركيه بدون جليد من واي لاين 491|5572.00",
+    "hash": "41d427c996207656",
+    "t": 1798473027.9730742,
+    "asin": "B00MTCORQU",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B00MTCORQU?tag=offershunte0f-21",
+    "price": 5572.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4415": {
+    "fp": "مكمل غذايي جامبو ماس جينر من سايتك نوتريشن|1523.00",
+    "hash": "5b5430853dd1a3f7",
+    "t": 1798473027.9730742,
+    "asin": "B09SPXJQYY",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B09SPXJQYY?tag=offershunte0f-21",
+    "price": 1523.0,
+    "list_price": 3200.0,
+    "disc": 52
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -50366,17 +50384,19 @@
    "tokens": [
     "مكمل",
     "غذايي",
+    "جامبو",
+    "ماس",
+    "جينر",
     "من",
     "سايتك",
     "نوتريشن",
-    "عبوه",
-    "جامبو",
-    "فانيليا",
+    "بنكهه",
+    "الفانيليا",
     "3520",
-    "كيلوجرام"
+    "كيلو"
    ],
-   "price": 1673.0,
-   "t": 1798116025.7038097,
+   "price": 1523.0,
+   "t": 1798473027.9730742,
    "asin": "B09SPXJQYY"
   },
   "B0DTQ85XDK": {
@@ -59456,6 +59476,27 @@
    "price": 177.0,
    "t": 1798472727.9257352,
    "asin": "B0FVW3RZD5"
+  },
+  "B00MTCORQU": {
+   "tokens": [
+    "ثلاجه",
+    "تركيه",
+    "بدون",
+    "جليد",
+    "من",
+    "واي",
+    "لاين",
+    "491",
+    "لتر",
+    "الستانلس",
+    "ستيل",
+    "wlr",
+    "266fk",
+    "مكونات"
+   ],
+   "price": 5572.0,
+   "t": 1798473027.9730742,
+   "asin": "B00MTCORQU"
   }
  },
  "price_history": {
