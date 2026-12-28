@@ -14243,6 +14243,10 @@
   "grp:f59b828b01e38943": {
    "price": 1.0,
    "t": 1798478441.6088958
+  },
+  "B08WJJDJJM": {
+   "price": 209.0,
+   "t": 1798479639.7261822
   }
  },
  "fps": {
@@ -17414,11 +17418,11 @@
   "بدل 4331 علي القاهره للمبيعات|3199.00": 1798474864.9908953,
   "احمر خدود سايل لوريال باريس لومي لو ليكويد|347.00": 1798477243.3209627,
   "سيريلاك قرصيه بدون باللبن 125 جم|58.00": 1798477529.4451585,
-  "علبه تونه قطع سهله الفتح من دولفين، 185|185.00": 1798479329.4204373
+  "علبه تونه قطع سهله الفتح من دولفين، 185|185.00": 1798479329.4204373,
+  "لقطه عرض علي بناطيل لجينجز مصنوعه من القطن|209.00": 1798479632.4158945
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19770": 1798220429.1740077,
    "Deals3alMashy/19771": 1798221026.993949,
    "Deals3alMashy/19772": 1798221026.993949,
    "Deals3alMashy/19774": 1798221329.0397718,
@@ -18035,7 +18039,8 @@
    "EgyDiscounts/14653": 1798477529.4451585,
    "AmazonEgyptOffers/24664": 1798477529.4451585,
    "Mego_Reviews/35143": 1798478429.6647906,
-   "Mego_Reviews/35144": 1798479329.4204373
+   "Mego_Reviews/35144": 1798479329.4204373,
+   "Deals3alMashy/19995": 1798479632.4158945
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20050,23 +20055,23 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 4780,
+    "lead_read.Mego_Reviews": 4800,
     "lead_new.Mego_Reviews": 47,
-    "lead_read.Deals3alMashy": 4920,
-    "lead_new.Deals3alMashy": 53,
-    "lead_read.EgyDiscounts": 2808,
+    "lead_read.Deals3alMashy": 4940,
+    "lead_new.Deals3alMashy": 54,
+    "lead_read.EgyDiscounts": 2824,
     "lead_new.EgyDiscounts": 31,
     "direct_split": 71,
     "skip_on_channel": 74,
     "direct_skip_fingerprint": 2,
-    "lead_read.AmazonEgyptOffers": 4780,
+    "lead_read.AmazonEgyptOffers": 4800,
     "lead_new.AmazonEgyptOffers": 71,
     "direct_skip_review": 15,
     "direct_image_source_split": 11,
     "lead_published.EgyDiscounts": 8,
-    "direct_single": 71,
-    "fb_skipped_cap": 77,
-    "direct_image_source": 70,
+    "direct_single": 72,
+    "fb_skipped_cap": 78,
+    "direct_image_source": 71,
     "lead_published.Mego_Reviews": 25,
     "direct_grouped": 11,
     "lead_published.AmazonEgyptOffers": 20,
@@ -20076,23 +20081,23 @@
     "direct_skip_duplicate_product": 17,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
-    "lead_published.Deals3alMashy": 29,
+    "lead_published.Deals3alMashy": 30,
     "direct_skip_no_product": 1,
     "direct_skip_duplicate_caption": 4,
     "direct_image_none": 1
    }
   },
   "last_run": {
-   "at": "2026-12-28T19:35:45+02:00",
+   "at": "2026-12-28T19:40:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
+    "lead_new.Mego_Reviews": 0,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 1,
     "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
+    "lead_published.Deals3alMashy": 1,
     "direct_single": 1,
     "fb_skipped_cap": 1,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -28604,6 +28609,10 @@
    "Mego_Reviews/35144": {
     "h": "6bd6d056d94533eb",
     "t": 1798479329.4204373
+   },
+   "Deals3alMashy/19995": {
+    "h": "ebd4800343b67097",
+    "t": 1798479632.4158945
    }
   },
   "done": {
@@ -40891,6 +40900,15 @@
       "price": 185.0
      }
     }
+   },
+   "Deals3alMashy/19995": {
+    "t": 1798479632.4158945,
+    "deals": {
+     "B08WJJDJJM": {
+      "seg": "fc9de199fd557100",
+      "price": 209.0
+     }
+    }
    }
   },
   "repairs": {
@@ -40924,17 +40942,6 @@
    }
   },
   "published": {
-   "3923": {
-    "fp": "اقراص غساله الاطباق لودفيك الكل في واحد ماكس|247.00",
-    "hash": "6c6c35108f36b562",
-    "t": 1798187140.00968,
-    "asin": "B0HM1XWT9V",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HM1XWT9V?psc=1&tag=offershunte0f-21",
-    "price": 247.0,
-    "list_price": 432.0,
-    "disc": 42
-   },
    "3924": {
     "fp": null,
     "hash": "18c93ce40b2602e4",
@@ -46423,6 +46430,17 @@
     "price": 185.0,
     "list_price": null,
     "disc": 0
+   },
+   "4423": {
+    "fp": "لقطه عرض علي بناطيل لجينجز مصنوعه من القطن|209.00",
+    "hash": "6a80f024f210e44d",
+    "t": 1798479632.4158945,
+    "asin": "B08WJJDJJM",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJJDJJM?th=1&psc=1&tag=offershunte0f-21",
+    "price": 209.0,
+    "list_price": 400.0,
+    "disc": 47
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -59836,6 +59854,27 @@
    "price": 58.0,
    "t": 1798477529.4451585,
    "asin": "B0GWXS68VQ"
+  },
+  "B08WJJDJJM": {
+   "tokens": [
+    "لقطه",
+    "علي",
+    "بناطيل",
+    "لجينجز",
+    "مصنوعه",
+    "من",
+    "القطن",
+    "بحزام",
+    "خصر",
+    "مطاطي",
+    "كارينا",
+    "نساء",
+    "مقاس",
+    "xl"
+   ],
+   "price": 209.0,
+   "t": 1798479632.4158945,
+   "asin": "B08WJJDJJM"
   }
  },
  "price_history": {
