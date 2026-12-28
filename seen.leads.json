@@ -14155,6 +14155,10 @@
   "B0CJG35F47": {
    "price": 230.0,
    "t": 1798466151.4674149
+  },
+  "B09L6XZ3ZK": {
+   "price": 87.0,
+   "t": 1798466456.0648925
   }
  },
  "fps": {
@@ -17303,12 +17307,11 @@
   "فريكه الضحي 500 جرام|63.00": 1798464632.1303275,
   "دباسه من الفولاذ المقاوم للصدا من ام اند|79.00": 1798465552.8507628,
   "شوكولاته فيريرو روشيه 8 قطع، 100 غرام|250.00": 1798465830.3570828,
-  "زجاجه مياه ستانلس ستيل معزوله بتفريغ الهواء من|230.00": 1798466143.6025078
+  "زجاجه مياه ستانلس ستيل معزوله بتفريغ الهواء من|230.00": 1798466143.6025078,
+  "منخل دقيق من الفولاذ المقاوم للصدا للخبز مزدوج|87.00": 1798466447.4621863
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35002": 1798207244.9304922,
-   "EgyDiscounts/14500": 1798207244.9304922,
    "AmazonEgyptOffers/24466": 1798207833.71207,
    "Deals3alMashy/19750": 1798208130.8063092,
    "Deals3alMashy/19751": 1798208428.2854095,
@@ -17939,7 +17942,11 @@
    "Deals3alMashy/19972": 1798466143.6025078,
    "Deals3alMashy/19973": 1798466143.6025078,
    "AmazonEgyptOffers/24645": 1798466143.6025078,
-   "AmazonEgyptOffers/24646": 1798466143.6025078
+   "AmazonEgyptOffers/24646": 1798466143.6025078,
+   "Deals3alMashy/19974": 1798466447.4621863,
+   "AmazonEgyptOffers/24647": 1798466447.4621863,
+   "AmazonEgyptOffers/24648": 1798466447.4621863,
+   "AmazonEgyptOffers/24649": 1798466447.4621863
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19954,30 +19961,30 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 3900,
+    "lead_read.Mego_Reviews": 3920,
     "lead_new.Mego_Reviews": 40,
-    "lead_read.Deals3alMashy": 3900,
-    "lead_new.Deals3alMashy": 31,
-    "lead_read.EgyDiscounts": 2104,
+    "lead_read.Deals3alMashy": 3920,
+    "lead_new.Deals3alMashy": 32,
+    "lead_read.EgyDiscounts": 2120,
     "lead_new.EgyDiscounts": 20,
     "direct_split": 46,
-    "skip_on_channel": 50,
+    "skip_on_channel": 52,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 3900,
-    "lead_new.AmazonEgyptOffers": 43,
+    "lead_read.AmazonEgyptOffers": 3920,
+    "lead_new.AmazonEgyptOffers": 46,
     "direct_skip_review": 14,
     "direct_image_source_split": 8,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 44,
-    "fb_skipped_cap": 48,
-    "direct_image_source": 42,
+    "direct_single": 45,
+    "fb_skipped_cap": 49,
+    "direct_image_source": 43,
     "lead_published.Mego_Reviews": 19,
     "direct_grouped": 7,
-    "lead_published.AmazonEgyptOffers": 12,
+    "lead_published.AmazonEgyptOffers": 13,
     "direct_deferred_run_cap": 19,
     "direct_edited_reprocess": 10,
     "direct_skip_old": 1,
-    "direct_skip_duplicate_product": 13,
+    "direct_skip_duplicate_product": 14,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
     "lead_published.Deals3alMashy": 16,
@@ -19985,22 +19992,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T15:56:03+02:00",
+   "at": "2026-12-28T16:01:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
-    "direct_skip_duplicate_product": 2,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Deals3alMashy": 1,
+    "direct_skip_duplicate_product": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "skip_on_channel": 2
+    "lead_new.AmazonEgyptOffers": 3,
+    "skip_on_channel": 2,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -28304,6 +28311,22 @@
    "AmazonEgyptOffers/24646": {
     "h": "49eec6c2f9df69ca",
     "t": 1798466143.6025078
+   },
+   "Deals3alMashy/19974": {
+    "h": "c1850d78fed399ac",
+    "t": 1798466447.4621863
+   },
+   "AmazonEgyptOffers/24647": {
+    "h": "e3cad0fc0dd4af0a",
+    "t": 1798466447.4621863
+   },
+   "AmazonEgyptOffers/24648": {
+    "h": "2354ce5cf5ded23e",
+    "t": 1798466447.4621863
+   },
+   "AmazonEgyptOffers/24649": {
+    "h": "b880d357b0844766",
+    "t": 1798466447.4621863
    }
   },
   "done": {
@@ -40100,6 +40123,42 @@
       "price": 841.0
      }
     }
+   },
+   "Deals3alMashy/19974": {
+    "t": 1798466447.4621863,
+    "deals": {
+     "B09475B38R": {
+      "seg": "ab4d2dc76e50efde",
+      "price": 72.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24647": {
+    "t": 1798466447.4621863,
+    "deals": {
+     "B08WJMRLWL": {
+      "seg": "d6eaeb4f3520c03a",
+      "price": 44.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24648": {
+    "t": 1798466447.4621863,
+    "deals": {
+     "B09L6XZ3ZK": {
+      "seg": "aab947959ff8bdce",
+      "price": 87.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24649": {
+    "t": 1798466447.4621863,
+    "deals": {
+     "B07G88JZ8L": {
+      "seg": "c7dde66f1306a8ce",
+      "price": 66.0
+     }
+    }
    }
   },
   "repairs": {
@@ -40127,17 +40186,6 @@
    }
   },
   "published": {
-   "3892": {
-    "fp": null,
-    "hash": "45da23628b425b1e",
-    "t": 1798151129.084707,
-    "asin": "grp:c9283b3a054ba0f2",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=milk&rh=p_6%3AA1ZVRGNO5AYLOV&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3893": {
     "fp": "لما تشتري 2 باكيدج من دول|252.00",
     "hash": "4b602b0c19796f02",
@@ -45626,6 +45674,17 @@
     "price": 230.0,
     "list_price": 414.0,
     "disc": 44
+   },
+   "4392": {
+    "fp": "منخل دقيق من الفولاذ المقاوم للصدا للخبز مزدوج|87.00",
+    "hash": "eef7e3dc7effb991",
+    "t": 1798466447.4621863,
+    "asin": "B09L6XZ3ZK",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09L6XZ3ZK?tag=offershunte0f-21",
+    "price": 87.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -58693,6 +58752,22 @@
    "price": 230.0,
    "t": 1798466143.6025078,
    "asin": "B0CJG35F47"
+  },
+  "B09L6XZ3ZK": {
+   "tokens": [
+    "منخل",
+    "دقيق",
+    "من",
+    "الفولاذ",
+    "المقاوم",
+    "للصدا",
+    "للخبز",
+    "مزدوج",
+    "الطبقات"
+   ],
+   "price": 87.0,
+   "t": 1798466447.4621863,
+   "asin": "B09L6XZ3ZK"
   }
  },
  "price_history": {
