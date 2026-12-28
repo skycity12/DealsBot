@@ -14347,6 +14347,14 @@
   "B096L5N51Q": {
    "price": 279.0,
    "t": 1798499133.307554
+  },
+  "B0CXQ7N8KM": {
+   "price": 432.0,
+   "t": 1798500033.6028194
+  },
+  "B073VSNS18": {
+   "price": 308.0,
+   "t": 1798500045.8823817
   }
  },
  "fps": {
@@ -17556,12 +17564,12 @@
   "مقاس 2xl|495.00": 1798497947.432528,
   "كبسولات قهوه جراند انتنسو من نسكافيه دولتشي جوستو|425.00": 1798498255.0882165,
   "عطر ماء الذهب فلاوري n134 ايلي صعب للنساء|510.00": 1798498530.412113,
-  "روب استحمام قطن للرجال من روزا هوم، مقاس|279.00": 1798499128.1839595
+  "روب استحمام قطن للرجال من روزا هوم، مقاس|279.00": 1798499128.1839595,
+  "تيشرت بولو كرودني باكمام قصيره للرجال من جاك|432.00": 1798500028.1305282,
+  "طقم سكاكين ستيك بيد حمراء من بيدريني، 6|308.00": 1798500028.1305282
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14536": 1798240543.4447649,
-   "EgyDiscounts/14537": 1798240827.909336,
    "EgyDiscounts/14540": 1798241128.290153,
    "EgyDiscounts/14542": 1798241734.091709,
    "EgyDiscounts/14543": 1798241437.307659,
@@ -18147,7 +18155,9 @@
    "Deals3alMashy/20020": 1798499128.1839595,
    "Deals3alMashy/20021": 1798499128.1839595,
    "Deals3alMashy/20022": 1798499431.108247,
-   "Deals3alMashy/20023": 1798499431.108247
+   "Deals3alMashy/20023": 1798499431.108247,
+   "Deals3alMashy/20024": 1798500028.1305282,
+   "Deals3alMashy/20025": 1798500028.1305282
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20173,19 +20183,19 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 320,
+    "lead_read.Mego_Reviews": 340,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 320,
-    "lead_new.Deals3alMashy": 14,
-    "lead_read.EgyDiscounts": 209,
+    "lead_read.Deals3alMashy": 340,
+    "lead_new.Deals3alMashy": 16,
+    "lead_read.EgyDiscounts": 222,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 320,
+    "lead_read.AmazonEgyptOffers": 340,
     "lead_new.AmazonEgyptOffers": 15,
     "skip_on_channel": 5,
-    "direct_image_source": 14,
-    "lead_published.Deals3alMashy": 9,
-    "direct_single": 13,
-    "fb_skipped_cap": 14,
+    "direct_image_source": 16,
+    "lead_published.Deals3alMashy": 11,
+    "direct_single": 15,
+    "fb_skipped_cap": 16,
     "direct_deferred_run_cap": 10,
     "lead_published.AmazonEgyptOffers": 5,
     "direct_grouped": 1,
@@ -20193,12 +20203,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T01:15:36+02:00",
+   "at": "2026-12-29T01:20:52+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 13,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -28938,6 +28952,14 @@
    "Deals3alMashy/20023": {
     "h": "a4a38ed928b2ce05",
     "t": 1798499431.108247
+   },
+   "Deals3alMashy/20024": {
+    "h": "b732860bc7e66c7a",
+    "t": 1798500028.1305282
+   },
+   "Deals3alMashy/20025": {
+    "h": "c1d6fcc78ef8ce3b",
+    "t": 1798500028.1305282
    }
   },
   "done": {
@@ -41794,6 +41816,24 @@
       "price": 349.0
      }
     }
+   },
+   "Deals3alMashy/20024": {
+    "t": 1798500028.1305282,
+    "deals": {
+     "B0CXQ7N8KM": {
+      "seg": "c84ea68507a50fef",
+      "price": 432.0
+     }
+    }
+   },
+   "Deals3alMashy/20025": {
+    "t": 1798500028.1305282,
+    "deals": {
+     "B073VSNS18": {
+      "seg": "062eccac6c2292f1",
+      "price": 308.0
+     }
+    }
    }
   },
   "repairs": {
@@ -41827,28 +41867,6 @@
    }
   },
   "published": {
-   "3967": {
-    "fp": null,
-    "hash": "bc06831d943d354e",
-    "t": 1798209636.0809186,
-    "asin": "grp:6a6743a5d818defa",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=Diva+Shower+Gel+4+Liter&rh=p_36%3A26000-26500%2Cp_123%3A18619658&dc=&language=ar_AE&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
-   "3968": {
-    "fp": "نيبولا مزيل عرق رول اون شيلد للرجال، حمايه|149.00",
-    "hash": "a17412f2424b83fe",
-    "t": 1798209928.022812,
-    "asin": "B0HDZ3XY2V",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0HDZ3XY2V?tag=offershunte0f-21",
-    "price": 149.0,
-    "list_price": 279.0,
-    "disc": 46
-   },
    "3969": {
     "fp": "الاهرام طقم فرن الومنيوم كلاسيك 4 قطع 3|365.00",
     "hash": "220eb8f2ef33d12a",
@@ -47326,6 +47344,28 @@
     "price": 29.0,
     "list_price": 42.0,
     "disc": 30
+   },
+   "4467": {
+    "fp": "تيشرت بولو كرودني باكمام قصيره للرجال من جاك|432.00",
+    "hash": "846e1c11ec7daed2",
+    "t": 1798500028.1305282,
+    "asin": "B0CXQ7N8KM",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CXQ7N8KM?th=1&psc=1&tag=offershunte0f-21",
+    "price": 432.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4468": {
+    "fp": "طقم سكاكين ستيك بيد حمراء من بيدريني، 6|308.00",
+    "hash": "610fe9cb7644996c",
+    "t": 1798500028.1305282,
+    "asin": "B073VSNS18",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B073VSNS18?tag=offershunte0f-21",
+    "price": 308.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -61375,6 +61415,41 @@
    "price": 279.0,
    "t": 1798499128.1839595,
    "asin": "B096L5N51Q"
+  },
+  "B0CXQ7N8KM": {
+   "tokens": [
+    "تيشرت",
+    "بولو",
+    "كرودني",
+    "باكمام",
+    "قصيره",
+    "للرجال",
+    "من",
+    "جاك",
+    "اند",
+    "جونز",
+    "عبوه",
+    "من",
+    "قطعه"
+   ],
+   "price": 432.0,
+   "t": 1798500028.1305282,
+   "asin": "B0CXQ7N8KM"
+  },
+  "B073VSNS18": {
+   "tokens": [
+    "طقم",
+    "سكاكين",
+    "ستيك",
+    "بيد",
+    "حمراء",
+    "من",
+    "بيدريني",
+    "قطع"
+   ],
+   "price": 308.0,
+   "t": 1798500028.1305282,
+   "asin": "B073VSNS18"
   }
  },
  "price_history": {
