@@ -14251,6 +14251,10 @@
   "B0H845FJF3": {
    "price": 227.0,
    "t": 1798480235.925157
+  },
+  "B0FWC2DVWT": {
+   "price": 77.0,
+   "t": 1798480838.9120421
   }
  },
  "fps": {
@@ -17426,12 +17430,11 @@
   "لقطه عرض علي بناطيل لجينجز مصنوعه من القطن|209.00": 1798479632.4158945,
   "ديفا جل استحمام 250 مل برايحه منعشه|30.00": 1798479931.055273,
   "اكتيف شورت سباحه اكتيف اف كوفر للاولاد|227.00": 1798480228.4688337,
-  "طقم مفكات مكون من 10 قطعه من توتال،|217.00": 1798480526.1416843
+  "طقم مفكات مكون من 10 قطعه من توتال،|217.00": 1798480526.1416843,
+  "المراعي زبادي طبيعي خفيف 12 105 جرام|77.00": 1798480831.2257245
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19779": 1798221631.1804354,
-   "Deals3alMashy/19780": 1798221631.1804354,
    "AmazonEgyptOffers/24485": 1798222229.2228956,
    "AmazonEgyptOffers/24486": 1798222229.2228956,
    "Deals3alMashy/19781": 1798222842.895317,
@@ -18039,12 +18042,13 @@
    "EgyDiscounts/14653": 1798477529.4451585,
    "AmazonEgyptOffers/24664": 1798477529.4451585,
    "Mego_Reviews/35143": 1798478429.6647906,
-   "Mego_Reviews/35144": 1798479329.4204373,
+   "Mego_Reviews/35144": 1798480831.2257245,
    "Deals3alMashy/19995": 1798479632.4158945,
    "Deals3alMashy/19996": 1798479931.055273,
    "Deals3alMashy/19997": 1798479931.055273,
    "AmazonEgyptOffers/24665": 1798480228.4688337,
-   "Deals3alMashy/19998": 1798480526.1416843
+   "Deals3alMashy/19998": 1798480526.1416843,
+   "Deals3alMashy/19999": 1798480831.2257245
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20059,30 +20063,30 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 4860,
-    "lead_new.Mego_Reviews": 47,
-    "lead_read.Deals3alMashy": 5000,
-    "lead_new.Deals3alMashy": 57,
-    "lead_read.EgyDiscounts": 2872,
+    "lead_read.Mego_Reviews": 4880,
+    "lead_new.Mego_Reviews": 49,
+    "lead_read.Deals3alMashy": 5020,
+    "lead_new.Deals3alMashy": 58,
+    "lead_read.EgyDiscounts": 2888,
     "lead_new.EgyDiscounts": 31,
-    "direct_split": 71,
-    "skip_on_channel": 74,
+    "direct_split": 73,
+    "skip_on_channel": 75,
     "direct_skip_fingerprint": 2,
-    "lead_read.AmazonEgyptOffers": 4860,
+    "lead_read.AmazonEgyptOffers": 4880,
     "lead_new.AmazonEgyptOffers": 72,
     "direct_skip_review": 15,
-    "direct_image_source_split": 11,
+    "direct_image_source_split": 12,
     "lead_published.EgyDiscounts": 8,
-    "direct_single": 75,
-    "fb_skipped_cap": 80,
-    "direct_image_source": 74,
-    "lead_published.Mego_Reviews": 25,
+    "direct_single": 76,
+    "fb_skipped_cap": 81,
+    "direct_image_source": 75,
+    "lead_published.Mego_Reviews": 26,
     "direct_grouped": 11,
     "lead_published.AmazonEgyptOffers": 21,
     "direct_deferred_run_cap": 35,
-    "direct_edited_reprocess": 10,
+    "direct_edited_reprocess": 11,
     "direct_skip_old": 1,
-    "direct_skip_duplicate_product": 17,
+    "direct_skip_duplicate_product": 18,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
     "lead_published.Deals3alMashy": 32,
@@ -20093,16 +20097,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T19:55:42+02:00",
+   "at": "2026-12-28T20:00:51+02:00",
    "stats": {
+    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
+    "lead_new.Mego_Reviews": 2,
+    "direct_split": 2,
+    "skip_on_channel": 1,
+    "direct_image_source_split": 1,
+    "lead_published.Mego_Reviews": 1,
     "direct_single": 1,
     "fb_skipped_cap": 1,
+    "direct_image_source": 1,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 1,
+    "direct_skip_duplicate_product": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -28612,8 +28621,8 @@
     "t": 1798478429.6647906
    },
    "Mego_Reviews/35144": {
-    "h": "6bd6d056d94533eb",
-    "t": 1798479329.4204373
+    "h": "0e18d0ab2d39f1e9",
+    "t": 1798480831.2257245
    },
    "Deals3alMashy/19995": {
     "h": "ebd4800343b67097",
@@ -28634,6 +28643,10 @@
    "Deals3alMashy/19998": {
     "h": "4484aae6292dba6b",
     "t": 1798480526.1416843
+   },
+   "Deals3alMashy/19999": {
+    "h": "57ced3fe8926e072",
+    "t": 1798480831.2257245
    }
   },
   "done": {
@@ -40914,11 +40927,15 @@
     }
    },
    "Mego_Reviews/35144": {
-    "t": 1798479329.4204373,
+    "t": 1798480831.2257245,
     "deals": {
      "B07M6HLBG8": {
-      "seg": "2b417687063e51cf",
+      "seg": "cba203875f7778e7",
       "price": 185.0
+     },
+     "B0FWC2DVWT": {
+      "seg": "31e35aa94a2e618b",
+      "price": 77.0
      }
     }
    },
@@ -40966,6 +40983,15 @@
       "price": 217.0
      }
     }
+   },
+   "Deals3alMashy/19999": {
+    "t": 1798480831.2257245,
+    "deals": {
+     "B0BG64HD5K": {
+      "seg": "f05d95d862509b89",
+      "price": 340.0
+     }
+    }
    }
   },
   "repairs": {
@@ -40999,17 +41025,6 @@
    }
   },
   "published": {
-   "3927": {
-    "fp": "جل ملابس ملون من فيلفيتا 3 لتر|120.00",
-    "hash": "80022470c92a9ffb",
-    "t": 1798191328.5572748,
-    "asin": "B08WJKTY8W",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJKTY8W?th=1&tag=offershunte0f-21",
-    "price": 120.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3928": {
     "fp": "جهاز بدالات تمرين صغير بشاشه lcd لتمارين الذراعين|1530.00",
     "hash": "ff4b16ca9c052d3b",
@@ -46498,6 +46513,17 @@
     "price": 217.0,
     "list_price": 301.0,
     "disc": 27
+   },
+   "4427": {
+    "fp": "المراعي زبادي طبيعي خفيف 12 105 جرام|77.00",
+    "hash": "174ecd3bd0bccd6e",
+    "t": 1798480831.2257245,
+    "asin": "B0FWC2DVWT",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FWC2DVWT?tag=offershunte0f-21",
+    "price": 77.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -59976,6 +60002,20 @@
    "price": 217.0,
    "t": 1798480526.1416843,
    "asin": "B0922ZG9D5"
+  },
+  "B0FWC2DVWT": {
+   "tokens": [
+    "المراعي",
+    "زبادي",
+    "طبيعي",
+    "خفيف",
+    "12",
+    "105",
+    "جرام"
+   ],
+   "price": 77.0,
+   "t": 1798480831.2257245,
+   "asin": "B0FWC2DVWT"
   }
  },
  "price_history": {
