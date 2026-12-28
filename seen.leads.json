@@ -14227,6 +14227,14 @@
   "B0CV13QPST": {
    "price": 3199.0,
    "t": 1798474871.181164
+  },
+  "grp:b5149a24fe5a8598": {
+   "price": 1.0,
+   "t": 1798477248.1714425
+  },
+  "B0DK75BFFX": {
+   "price": 347.0,
+   "t": 1798477262.3002865
   }
  },
  "fps": {
@@ -17395,12 +17403,11 @@
   "ثلاجه تركيه بدون جليد من واي لاين 491|5572.00": 1798473027.9730742,
   "مكمل غذايي جامبو ماس جينر من سايتك نوتريشن|1523.00": 1798473027.9730742,
   "لوشن للجسم من ايفا كوزمتكس مرطب للبشره العاديه|119.00": 1798473338.7104812,
-  "بدل 4331 علي القاهره للمبيعات|3199.00": 1798474864.9908953
+  "بدل 4331 علي القاهره للمبيعات|3199.00": 1798474864.9908953,
+  "احمر خدود سايل لوريال باريس لومي لو ليكويد|347.00": 1798477243.3209627
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24482": 1798217740.1626377,
-   "AmazonEgyptOffers/24483": 1798217740.1626377,
    "Mego_Reviews/35006": 1798219229.2495952,
    "AmazonEgyptOffers/24484": 1798219229.2495952,
    "Mego_Reviews/35007": 1798219527.235258,
@@ -18015,7 +18022,8 @@
    "EgyDiscounts/14652": 1798474864.9908953,
    "Deals3alMashy/19991": 1798475427.3684456,
    "AmazonEgyptOffers/24662": 1798476932.2818053,
-   "AmazonEgyptOffers/24663": 1798476932.2818053
+   "AmazonEgyptOffers/24663": 1798476932.2818053,
+   "Mego_Reviews/35142": 1798477243.3209627
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20030,27 +20038,27 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 4620,
-    "lead_new.Mego_Reviews": 44,
-    "lead_read.Deals3alMashy": 4760,
+    "lead_read.Mego_Reviews": 4640,
+    "lead_new.Mego_Reviews": 45,
+    "lead_read.Deals3alMashy": 4780,
     "lead_new.Deals3alMashy": 51,
-    "lead_read.EgyDiscounts": 2680,
-    "lead_new.EgyDiscounts": 29,
-    "direct_split": 67,
+    "lead_read.EgyDiscounts": 2696,
+    "lead_new.EgyDiscounts": 30,
+    "direct_split": 69,
     "skip_on_channel": 72,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 4620,
-    "lead_new.AmazonEgyptOffers": 69,
+    "lead_read.AmazonEgyptOffers": 4640,
+    "lead_new.AmazonEgyptOffers": 70,
     "direct_skip_review": 15,
     "direct_image_source_split": 11,
-    "lead_published.EgyDiscounts": 7,
-    "direct_single": 68,
-    "fb_skipped_cap": 72,
-    "direct_image_source": 66,
-    "lead_published.Mego_Reviews": 22,
-    "direct_grouped": 9,
+    "lead_published.EgyDiscounts": 8,
+    "direct_single": 69,
+    "fb_skipped_cap": 74,
+    "direct_image_source": 67,
+    "lead_published.Mego_Reviews": 23,
+    "direct_grouped": 10,
     "lead_published.AmazonEgyptOffers": 20,
-    "direct_deferred_run_cap": 33,
+    "direct_deferred_run_cap": 35,
     "direct_edited_reprocess": 10,
     "direct_skip_old": 1,
     "direct_skip_duplicate_product": 16,
@@ -20058,21 +20066,30 @@
     "direct_image_ok": 1,
     "lead_published.Deals3alMashy": 28,
     "direct_skip_no_product": 1,
-    "direct_skip_duplicate_caption": 4
+    "direct_skip_duplicate_caption": 4,
+    "direct_image_none": 1
    }
   },
   "last_run": {
-   "at": "2026-12-28T18:55:36+02:00",
+   "at": "2026-12-28T19:01:11+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
+    "direct_image_none": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "direct_deferred_run_cap": 2,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "skip_on_channel": 2
+    "lead_new.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -28552,6 +28569,10 @@
    "AmazonEgyptOffers/24663": {
     "h": "954e7eb42ff57725",
     "t": 1798476932.2818053
+   },
+   "Mego_Reviews/35142": {
+    "h": "a35c86101da91887",
+    "t": 1798477243.3209627
    }
   },
   "done": {
@@ -40772,6 +40793,24 @@
       "price": 3199.0
      }
     }
+   },
+   "Mego_Reviews/35142": {
+    "t": 1798477243.3209627,
+    "deals": {
+     "grp:b5149a24fe5a8598": {
+      "seg": "a3d019679629257f",
+      "price": null
+     }
+    }
+   },
+   "EgyDiscounts/14653": {
+    "t": 1798477243.3209627,
+    "deals": {
+     "B0DK75BFFX": {
+      "seg": "ec5b116393aa85d3",
+      "price": 347.0
+     }
+    }
    }
   },
   "repairs": {
@@ -40799,28 +40838,6 @@
    }
   },
   "published": {
-   "3918": {
-    "fp": "سماعات اذن داخليه طراز p41i بالغاء ضوضاء تكيفي|1965.00",
-    "hash": "364d7032bb831b1b",
-    "t": 1798182331.4925776,
-    "asin": "B0F2B7N2NM",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0F2B7N2NM?th=1&tag=offershunte0f-21",
-    "price": 1965.0,
-    "list_price": 4399.0,
-    "disc": 55
-   },
-   "3919": {
-    "fp": "اوكسي 8 كجم 1 كجم|449.00",
-    "hash": "b62558edbd77acb5",
-    "t": 1798183229.0105617,
-    "asin": "B0B433G4MV",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0B433G4MV?tag=offershunte0f-21",
-    "price": 449.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3920": {
     "fp": null,
     "hash": "dfbedf018422f4bf",
@@ -46298,6 +46315,28 @@
     "price": 3199.0,
     "list_price": 4331.0,
     "disc": 26
+   },
+   "4418": {
+    "fp": null,
+    "hash": "a7e44e0ed0efdb2a",
+    "t": 1798477243.3209627,
+    "asin": "grp:b5149a24fe5a8598",
+    "img": "source",
+    "link": "https://www.amazon.eg/-/en/promotion/psp/AIHCIWU7DTEBN?tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4419": {
+    "fp": "احمر خدود سايل لوريال باريس لومي لو ليكويد|347.00",
+    "hash": "58e1fb1ab27c30a7",
+    "t": 1798477243.3209627,
+    "asin": "B0DK75BFFX",
+    "img": "none",
+    "link": "https://www.amazon.eg/dp/B0DK75BFFX?tag=offershunte0f-21",
+    "price": 347.0,
+    "list_price": 600.0,
+    "disc": 42
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -59676,6 +59715,28 @@
    "price": 3199.0,
    "t": 1798474864.9908953,
    "asin": "B0CV13QPST"
+  },
+  "B0DK75BFFX": {
+   "tokens": [
+    "احمر",
+    "خدود",
+    "سايل",
+    "لوريال",
+    "باريس",
+    "لومي",
+    "لو",
+    "ليكويد",
+    "لون",
+    "خوخي",
+    "دافي",
+    "رقم",
+    "627",
+    "10",
+    "مل"
+   ],
+   "price": 347.0,
+   "t": 1798477243.3209627,
+   "asin": "B0DK75BFFX"
   }
  },
  "price_history": {
