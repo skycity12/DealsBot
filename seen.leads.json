@@ -10065,8 +10065,8 @@
    "t": 1797540664.8959575
   },
   "B0C5VVNBLV": {
-   "price": 299.0,
-   "t": 1797540677.4172068
+   "price": 269.0,
+   "t": 1798489245.0636568
   },
   "B0HF5HN6CQ": {
    "price": 84.0,
@@ -17494,13 +17494,11 @@
   "مكواه بخار للملابس سويفت من سوكاني|1316.90": 1798487433.0081913,
   "حبوب قمح الشيكولاته شوكابيك من نستله 375 جم|121.90": 1798487725.807379,
   "شاي اسود من العروسه 40 جم عبوه من|17.98": 1798487725.807379,
-  "بنطلون رياضي نسايي كلاسيك من وايت كلاسيك ستور|240.00": 1798488029.313671
+  "بنطلون رياضي نسايي كلاسيك من وايت كلاسيك ستور|240.00": 1798488029.313671,
+  "فلاشه بسعه 64 جيجابايت من هيكسيمي ضمان لمده|269.00": 1798489238.5079536
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35015": 1798230029.7349856,
-   "AmazonEgyptOffers/24500": 1798230029.7349856,
-   "AmazonEgyptOffers/24502": 1798230029.7349856,
    "Mego_Reviews/35016": 1798230640.3015523,
    "Deals3alMashy/19799": 1798231229.9225976,
    "Deals3alMashy/19800": 1798231229.9225976,
@@ -18090,7 +18088,8 @@
    "AmazonEgyptOffers/24671": 1798487725.807379,
    "EgyDiscounts/14661": 1798488029.313671,
    "AmazonEgyptOffers/24672": 1798488029.313671,
-   "Mego_Reviews/35150": 1798488931.8215592
+   "Mego_Reviews/35150": 1798488931.8215592,
+   "Mego_Reviews/35151": 1798489238.5079536
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20105,24 +20104,24 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 5420,
-    "lead_new.Mego_Reviews": 57,
-    "lead_read.Deals3alMashy": 5560,
+    "lead_read.Mego_Reviews": 5440,
+    "lead_new.Mego_Reviews": 58,
+    "lead_read.Deals3alMashy": 5580,
     "lead_new.Deals3alMashy": 65,
-    "lead_read.EgyDiscounts": 3272,
+    "lead_read.EgyDiscounts": 3286,
     "lead_new.EgyDiscounts": 35,
     "direct_split": 96,
     "skip_on_channel": 86,
     "direct_skip_fingerprint": 2,
-    "lead_read.AmazonEgyptOffers": 5420,
+    "lead_read.AmazonEgyptOffers": 5440,
     "lead_new.AmazonEgyptOffers": 82,
     "direct_skip_review": 23,
     "direct_image_source_split": 17,
     "lead_published.EgyDiscounts": 12,
-    "direct_single": 93,
-    "fb_skipped_cap": 99,
-    "direct_image_source": 88,
-    "lead_published.Mego_Reviews": 30,
+    "direct_single": 94,
+    "fb_skipped_cap": 100,
+    "direct_image_source": 89,
+    "lead_published.Mego_Reviews": 31,
     "direct_grouped": 12,
     "lead_published.AmazonEgyptOffers": 26,
     "direct_deferred_run_cap": 39,
@@ -20139,11 +20138,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T22:15:36+02:00",
+   "at": "2026-12-28T22:20:55+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 14,
@@ -28773,6 +28775,10 @@
    "Mego_Reviews/35150": {
     "h": "7da614ecb42fb2a2",
     "t": 1798488931.8215592
+   },
+   "Mego_Reviews/35151": {
+    "h": "55f78c68b0257dde",
+    "t": 1798489238.5079536
    }
   },
   "done": {
@@ -41377,6 +41383,15 @@
       "price": 311.0
      }
     }
+   },
+   "Mego_Reviews/35151": {
+    "t": 1798489238.5079536,
+    "deals": {
+     "B0C5VVNBLV": {
+      "seg": "a56d749156f62c9f",
+      "price": 269.0
+     }
+    }
    }
   },
   "repairs": {
@@ -41410,17 +41425,6 @@
    }
   },
   "published": {
-   "3946": {
-    "fp": "خل تفاح من ثمار 250 مل|27.00",
-    "hash": "ac9116892b944f93",
-    "t": 1798201834.882323,
-    "asin": "B0D1LC4SHC",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0D1LC4SHC?tag=offershunte0f-21",
-    "price": 27.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3947": {
     "fp": "رقايق الومنيوم متعدده الاغراض من سانيتا بطول 10|86.50",
     "hash": "b7d85ce5189609ba",
@@ -46907,6 +46911,17 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0HP6D19WY?th=1&psc=1&tag=offershunte0f-21",
     "price": 240.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4446": {
+    "fp": "فلاشه بسعه 64 جيجابايت من هيكسيمي ضمان لمده|269.00",
+    "hash": "efdcb7e5ad8ed607",
+    "t": 1798489238.5079536,
+    "asin": "B0C5VVNBLV",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0C5VVNBLV?tag=offershunte0f-21",
+    "price": 269.0,
     "list_price": null,
     "disc": 0
    }
@@ -60662,6 +60677,22 @@
    "price": 240.0,
    "t": 1798488029.313671,
    "asin": "B0HP6D19WY"
+  },
+  "B0C5VVNBLV": {
+   "tokens": [
+    "فلاشه",
+    "بسعه",
+    "64",
+    "جيجابايت",
+    "من",
+    "هيكسيمي",
+    "ضمان",
+    "لمده",
+    "سنوات"
+   ],
+   "price": 269.0,
+   "t": 1798489238.5079536,
+   "asin": "B0C5VVNBLV"
   }
  },
  "price_history": {
