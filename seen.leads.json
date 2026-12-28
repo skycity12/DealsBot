@@ -17148,7 +17148,6 @@
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19721": 1798173326.6157534,
    "Deals3alMashy/19722": 1798175129.9844887,
    "Deals3alMashy/19723": 1798176948.391681,
    "Deals3alMashy/19724": 1798178743.5841382,
@@ -17764,7 +17763,8 @@
    "AmazonEgyptOffers/24630": 1798423830.6461751,
    "Mego_Reviews/35107": 1798424428.2445252,
    "Mego_Reviews/35108": 1798425040.9255211,
-   "AmazonEgyptOffers/24631": 1798428329.6792047
+   "AmazonEgyptOffers/24631": 1798428329.6792047,
+   "Mego_Reviews/35109": 1798432526.3409908
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19779,16 +19779,16 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 1620,
-    "lead_new.Mego_Reviews": 6,
-    "lead_read.Deals3alMashy": 1620,
+    "lead_read.Mego_Reviews": 1640,
+    "lead_new.Mego_Reviews": 7,
+    "lead_read.Deals3alMashy": 1640,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 822,
+    "lead_read.EgyDiscounts": 832,
     "lead_new.EgyDiscounts": 9,
     "direct_split": 19,
     "skip_on_channel": 14,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 1620,
+    "lead_read.AmazonEgyptOffers": 1640,
     "lead_new.AmazonEgyptOffers": 18,
     "direct_skip_review": 2,
     "direct_image_source_split": 4,
@@ -19803,14 +19803,15 @@
     "direct_edited_reprocess": 4,
     "direct_skip_old": 1,
     "direct_skip_duplicate_product": 1,
-    "direct_skip_quiet": 10
+    "direct_skip_quiet": 11
    }
   },
   "last_run": {
-   "at": "2026-12-28T06:30:32+02:00",
+   "at": "2026-12-28T06:35:29+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_skip_quiet": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 10,
@@ -27800,6 +27801,10 @@
    "AmazonEgyptOffers/24631": {
     "h": "3527912d4c8d522d",
     "t": 1798428329.6792047
+   },
+   "Mego_Reviews/35109": {
+    "h": "fea5b7b1027a816a",
+    "t": 1798432526.3409908
    }
   },
   "done": {
