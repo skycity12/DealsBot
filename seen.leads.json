@@ -14175,6 +14175,14 @@
   "B084WW48B3": {
    "price": 70.0,
    "t": 1798467663.8794022
+  },
+  "B0DSLRGF1Q": {
+   "price": 123.0,
+   "t": 1798467952.112165
+  },
+  "B085PYR91M": {
+   "price": 67.0,
+   "t": 1798467966.744021
   }
  },
  "fps": {
@@ -17328,12 +17336,12 @@
   "صندل يوني بامب سريع الجفاف للاستخدام الداخلي والخارجي|116.00": 1798466744.5562997,
   "بلوزه جيرسي برقبه دايريه ضيقه للرجال من ال|179.00": 1798467360.9990857,
   "junior boys 4761 07 baby and toddler underwear|260.00": 1798467360.9990857,
-  "بخاخ كوردو بلس لتهديه البشره، 60 مل|70.00": 1798467645.9358015
+  "بخاخ كوردو بلس لتهديه البشره، 60 مل|70.00": 1798467645.9358015,
+  "مزيل عرق سايل من يوليشس برايحه لاكتيك اسيد|123.00": 1798467944.3931768,
+  "جل الصبار من امتنان، 140 مل|67.00": 1798467944.3931768
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19753": 1798208734.2205083,
-   "AmazonEgyptOffers/24467": 1798208734.2205083,
    "Deals3alMashy/19754": 1798209042.7427347,
    "AmazonEgyptOffers/24468": 1798209042.7427347,
    "AmazonEgyptOffers/24469": 1798209042.7427347,
@@ -17968,7 +17976,10 @@
    "Deals3alMashy/19977": 1798467360.9990857,
    "Deals3alMashy/19978": 1798467645.9358015,
    "AmazonEgyptOffers/24651": 1798467645.9358015,
-   "AmazonEgyptOffers/24652": 1798467645.9358015
+   "AmazonEgyptOffers/24652": 1798467645.9358015,
+   "Deals3alMashy/19979": 1798467944.3931768,
+   "AmazonEgyptOffers/24653": 1798467944.3931768,
+   "AmazonEgyptOffers/24654": 1798467944.3931768
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19983,53 +19994,54 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 4000,
+    "lead_read.Mego_Reviews": 4020,
     "lead_new.Mego_Reviews": 40,
-    "lead_read.Deals3alMashy": 4080,
-    "lead_new.Deals3alMashy": 37,
-    "lead_read.EgyDiscounts": 2184,
+    "lead_read.Deals3alMashy": 4120,
+    "lead_new.Deals3alMashy": 38,
+    "lead_read.EgyDiscounts": 2200,
     "lead_new.EgyDiscounts": 20,
     "direct_split": 46,
-    "skip_on_channel": 53,
+    "skip_on_channel": 54,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 4000,
-    "lead_new.AmazonEgyptOffers": 55,
+    "lead_read.AmazonEgyptOffers": 4020,
+    "lead_new.AmazonEgyptOffers": 58,
     "direct_skip_review": 15,
     "direct_image_source_split": 8,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 50,
-    "fb_skipped_cap": 54,
-    "direct_image_source": 49,
+    "direct_single": 52,
+    "fb_skipped_cap": 56,
+    "direct_image_source": 51,
     "lead_published.Mego_Reviews": 19,
     "direct_grouped": 7,
-    "lead_published.AmazonEgyptOffers": 15,
-    "direct_deferred_run_cap": 25,
+    "lead_published.AmazonEgyptOffers": 16,
+    "direct_deferred_run_cap": 26,
     "direct_edited_reprocess": 10,
     "direct_skip_old": 1,
     "direct_skip_duplicate_product": 14,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
-    "lead_published.Deals3alMashy": 19,
+    "lead_published.Deals3alMashy": 20,
     "direct_skip_no_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-28T16:21:11+02:00",
+   "at": "2026-12-28T16:26:13+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 40,
     "lead_new.Deals3alMashy": 1,
-    "skip_on_channel": 1,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 2
+    "lead_new.AmazonEgyptOffers": 3,
+    "skip_on_channel": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -28377,6 +28389,18 @@
    "AmazonEgyptOffers/24652": {
     "h": "acf138076f3df27b",
     "t": 1798467645.9358015
+   },
+   "Deals3alMashy/19979": {
+    "h": "cbfecfe9e03dc15c",
+    "t": 1798467944.3931768
+   },
+   "AmazonEgyptOffers/24653": {
+    "h": "9456cbb02265c48f",
+    "t": 1798467944.3931768
+   },
+   "AmazonEgyptOffers/24654": {
+    "h": "a8ac62d3808b649f",
+    "t": 1798467944.3931768
    }
   },
   "done": {
@@ -40272,6 +40296,33 @@
       "price": 70.0
      }
     }
+   },
+   "Deals3alMashy/19979": {
+    "t": 1798467944.3931768,
+    "deals": {
+     "B0DSLRGF1Q": {
+      "seg": "1ec9886d7a079ca5",
+      "price": 123.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24653": {
+    "t": 1798467944.3931768,
+    "deals": {
+     "B0BPC67SKL": {
+      "seg": "721bd09e4ef0eedb",
+      "price": 260.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24654": {
+    "t": 1798467944.3931768,
+    "deals": {
+     "B085PYR91M": {
+      "seg": "0d160806fdb6dc5a",
+      "price": 67.0
+     }
+    }
    }
   },
   "repairs": {
@@ -40299,28 +40350,6 @@
    }
   },
   "published": {
-   "3898": {
-    "fp": "اريال 10 كيلو داوني|494.00",
-    "hash": "bfcc0e7a86762a13",
-    "t": 1798152627.3805125,
-    "asin": "B0HMRLKC7S",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HMRLKC7S?th=1&tag=offershunte0f-21",
-    "price": 494.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3899": {
-    "fp": null,
-    "hash": "4e3857bf6e7f2d3f",
-    "t": 1798152932.1638372,
-    "asin": "grp:0ffc13825104e7d1",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=B0CJCF6C9B%7CB0FL9PXH7D%7CB0FL9N2HFR%7CB0CJCFPG45%7CB0FL9N56R8%7CB0FLB62YMC%7CB0FL9ZZRJW%7CB0FL9MN665%7CB0FL9Z8661%7CB0FL9WLH4W%7CB0HFKL4PBV%7CB0CJCLCHDJ%7CB0FLBDK1H9%7CB0HLDX88GC%7CB0FLB22XWN%7CB0FLBHDS93%7CB0HLF239GC%7CB0CJCFC2YV%7CB0FLB8VJ55&rh=p_6%3AA1ZVRGNO5AYLOV&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3900": {
     "fp": "دفايه بمروحه عموديه بقدره 2000 وات من بلاك|2060.10",
     "hash": "09b71e249ee8da45",
@@ -45796,6 +45825,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B084WW48B3?psc=1&tag=offershunte0f-21",
     "price": 70.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4398": {
+    "fp": "مزيل عرق سايل من يوليشس برايحه لاكتيك اسيد|123.00",
+    "hash": "0c4320bf3c0f6bc5",
+    "t": 1798467944.3931768,
+    "asin": "B0DSLRGF1Q",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DSLRGF1Q?tag=offershunte0f-21",
+    "price": 123.0,
+    "list_price": 190.0,
+    "disc": 35
+   },
+   "4399": {
+    "fp": "جل الصبار من امتنان، 140 مل|67.00",
+    "hash": "a61620135c4104c7",
+    "t": 1798467944.3931768,
+    "asin": "B085PYR91M",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B085PYR91M?th=1&tag=offershunte0f-21",
+    "price": 67.0,
     "list_price": null,
     "disc": 0
    }
@@ -58946,6 +58997,46 @@
    "price": 70.0,
    "t": 1798467645.9358015,
    "asin": "B084WW48B3"
+  },
+  "B0DSLRGF1Q": {
+   "tokens": [
+    "مزيل",
+    "عرق",
+    "سايل",
+    "من",
+    "يوليشس",
+    "برايحه",
+    "لاكتيك",
+    "اسيد",
+    "للجنسين",
+    "سعه",
+    "50",
+    "مل",
+    "يوفر",
+    "حمايه",
+    "لمده",
+    "48",
+    "ساعه",
+    "مع",
+    "تفتيح",
+    "البشره"
+   ],
+   "price": 123.0,
+   "t": 1798467944.3931768,
+   "asin": "B0DSLRGF1Q"
+  },
+  "B085PYR91M": {
+   "tokens": [
+    "جل",
+    "الصبار",
+    "من",
+    "امتنان",
+    "140",
+    "مل"
+   ],
+   "price": 67.0,
+   "t": 1798467944.3931768,
+   "asin": "B085PYR91M"
   }
  },
  "price_history": {
