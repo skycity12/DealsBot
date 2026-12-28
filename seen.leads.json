@@ -14323,6 +14323,10 @@
   "grp:9bf997cca361d59d": {
    "price": 1.0,
    "t": 1798497051.216017
+  },
+  "B0DWMG8F8D": {
+   "price": 60.0,
+   "t": 1798497354.3056867
   }
  },
  "fps": {
@@ -17525,7 +17529,8 @@
   "بلوزه للنساء من اندورا، موديل 35s23w30330|249.00": 1798496429.2921731,
   "طقم ملابس داخليه لوسي مكون من توب بنصف|123.05": 1798496742.8133218,
   "حلو الشام ام علي بالمكسرات 150 جم|49.50": 1798496742.8133218,
-  "سالوبيت بكباسين باكمام طويله للاولاد من جوكي ام|201.31": 1798497027.7788587
+  "سالوبيت بكباسين باكمام طويله للاولاد من جوكي ام|201.31": 1798497027.7788587,
+  "ديفا ميني منظف رغوي 480 مل رايحه بابلي|60.00": 1798497345.596401
  },
  "leads": {
   "posts": {
@@ -18112,7 +18117,8 @@
    "AmazonEgyptOffers/24676": 1798496742.8133218,
    "AmazonEgyptOffers/24677": 1798497027.7788587,
    "AmazonEgyptOffers/24678": 1798497027.7788587,
-   "AmazonEgyptOffers/24679": 1798497027.7788587
+   "AmazonEgyptOffers/24679": 1798497027.7788587,
+   "AmazonEgyptOffers/24680": 1798497345.596401
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20138,26 +20144,26 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 140,
+    "lead_read.Mego_Reviews": 160,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 140,
+    "lead_read.Deals3alMashy": 160,
     "lead_new.Deals3alMashy": 5,
-    "lead_read.EgyDiscounts": 92,
+    "lead_read.EgyDiscounts": 105,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 140,
-    "lead_new.AmazonEgyptOffers": 14,
+    "lead_read.AmazonEgyptOffers": 160,
+    "lead_new.AmazonEgyptOffers": 15,
     "skip_on_channel": 4,
-    "direct_image_source": 6,
+    "direct_image_source": 7,
     "lead_published.Deals3alMashy": 2,
-    "direct_single": 5,
-    "fb_skipped_cap": 6,
+    "direct_single": 6,
+    "fb_skipped_cap": 7,
     "direct_deferred_run_cap": 10,
-    "lead_published.AmazonEgyptOffers": 4,
+    "lead_published.AmazonEgyptOffers": 5,
     "direct_grouped": 1
    }
   },
   "last_run": {
-   "at": "2026-12-29T00:31:02+02:00",
+   "at": "2026-12-29T00:36:03+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -20166,14 +20172,11 @@
     "lead_read.EgyDiscounts": 13,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
     "direct_single": 1,
-    "fb_skipped_cap": 2,
-    "skip_on_channel": 1,
-    "direct_grouped": 1,
-    "direct_deferred_run_cap": 1
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -28869,6 +28872,10 @@
    "AmazonEgyptOffers/24679": {
     "h": "f38f2c1c021b064c",
     "t": 1798497027.7788587
+   },
+   "AmazonEgyptOffers/24680": {
+    "h": "2f48685f7f2985b9",
+    "t": 1798497345.596401
    }
   },
   "done": {
@@ -41635,6 +41642,15 @@
       "price": null
      }
     }
+   },
+   "AmazonEgyptOffers/24680": {
+    "t": 1798497345.596401,
+    "deals": {
+     "B0DWMG8F8D": {
+      "seg": "0e837e30403a0f90",
+      "price": 60.0
+     }
+    }
    }
   },
   "repairs": {
@@ -41668,17 +41684,6 @@
    }
   },
   "published": {
-   "3959": {
-    "fp": "زيت تشحيم الصدا فلامنجو كاركير 450 مل|132.00",
-    "hash": "7bf1e1decad30bdf",
-    "t": 1798205731.9420774,
-    "asin": "B09CLS693J",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09CLS693J?tag=offershunte0f-21",
-    "price": 132.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3960": {
     "fp": "اكسترا هايجين مناديل مبلله ماييه للاطفال اكسترا ترطيب|122.00",
     "hash": "568e1b0ff853f44f",
@@ -47165,6 +47170,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/s?i=fashion&rh=n%3A18018165031%2Cp_4%3ASilvy%2Cp_6%3AA1ZVRGNO5AYLOV%2Cp_n_deal_type%3A26901035031&language=en&tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4459": {
+    "fp": "ديفا ميني منظف رغوي 480 مل رايحه بابلي|60.00",
+    "hash": "b43b9b21e5bb187f",
+    "t": 1798497345.596401,
+    "asin": "B0DWMG8F8D",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DWMG8F8D?tag=offershunte0f-21",
+    "price": 60.0,
     "list_price": null,
     "disc": 0
    }
@@ -61113,6 +61129,22 @@
    "price": 201.31,
    "t": 1798497027.7788587,
    "asin": "B0H589X7T9"
+  },
+  "B0DWMG8F8D": {
+   "tokens": [
+    "ديفا",
+    "ميني",
+    "منظف",
+    "رغوي",
+    "480",
+    "مل",
+    "رايحه",
+    "بابلي",
+    "جم"
+   ],
+   "price": 60.0,
+   "t": 1798497345.596401,
+   "asin": "B0DWMG8F8D"
   }
  },
  "price_history": {
