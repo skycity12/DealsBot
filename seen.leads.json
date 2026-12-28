@@ -8478,7 +8478,7 @@
   },
   "B0DWLXZZV5": {
    "price": 30.0,
-   "t": 1797090752.9513047
+   "t": 1798479938.7349927
   },
   "B0HR6C4142": {
    "price": 5805.0,
@@ -17419,7 +17419,8 @@
   "احمر خدود سايل لوريال باريس لومي لو ليكويد|347.00": 1798477243.3209627,
   "سيريلاك قرصيه بدون باللبن 125 جم|58.00": 1798477529.4451585,
   "علبه تونه قطع سهله الفتح من دولفين، 185|185.00": 1798479329.4204373,
-  "لقطه عرض علي بناطيل لجينجز مصنوعه من القطن|209.00": 1798479632.4158945
+  "لقطه عرض علي بناطيل لجينجز مصنوعه من القطن|209.00": 1798479632.4158945,
+  "ديفا جل استحمام 250 مل برايحه منعشه|30.00": 1798479931.055273
  },
  "leads": {
   "posts": {
@@ -18040,7 +18041,9 @@
    "AmazonEgyptOffers/24664": 1798477529.4451585,
    "Mego_Reviews/35143": 1798478429.6647906,
    "Mego_Reviews/35144": 1798479329.4204373,
-   "Deals3alMashy/19995": 1798479632.4158945
+   "Deals3alMashy/19995": 1798479632.4158945,
+   "Deals3alMashy/19996": 1798479931.055273,
+   "Deals3alMashy/19997": 1798479931.055273
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20055,23 +20058,23 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 4800,
+    "lead_read.Mego_Reviews": 4820,
     "lead_new.Mego_Reviews": 47,
-    "lead_read.Deals3alMashy": 4940,
-    "lead_new.Deals3alMashy": 54,
-    "lead_read.EgyDiscounts": 2824,
+    "lead_read.Deals3alMashy": 4960,
+    "lead_new.Deals3alMashy": 56,
+    "lead_read.EgyDiscounts": 2840,
     "lead_new.EgyDiscounts": 31,
     "direct_split": 71,
     "skip_on_channel": 74,
     "direct_skip_fingerprint": 2,
-    "lead_read.AmazonEgyptOffers": 4800,
+    "lead_read.AmazonEgyptOffers": 4820,
     "lead_new.AmazonEgyptOffers": 71,
     "direct_skip_review": 15,
     "direct_image_source_split": 11,
     "lead_published.EgyDiscounts": 8,
-    "direct_single": 72,
-    "fb_skipped_cap": 78,
-    "direct_image_source": 71,
+    "direct_single": 73,
+    "fb_skipped_cap": 79,
+    "direct_image_source": 72,
     "lead_published.Mego_Reviews": 25,
     "direct_grouped": 11,
     "lead_published.AmazonEgyptOffers": 20,
@@ -20081,23 +20084,25 @@
     "direct_skip_duplicate_product": 17,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
-    "lead_published.Deals3alMashy": 30,
+    "lead_published.Deals3alMashy": 31,
     "direct_skip_no_product": 1,
     "direct_skip_duplicate_caption": 4,
-    "direct_image_none": 1
+    "direct_image_none": 1,
+    "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2026-12-28T19:40:51+02:00",
+   "at": "2026-12-28T19:45:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 2,
     "direct_image_source": 1,
     "lead_published.Deals3alMashy": 1,
     "direct_single": 1,
     "fb_skipped_cap": 1,
+    "direct_skip_no_title": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -28613,6 +28618,14 @@
    "Deals3alMashy/19995": {
     "h": "ebd4800343b67097",
     "t": 1798479632.4158945
+   },
+   "Deals3alMashy/19996": {
+    "h": "1a4c0a61b04c25e5",
+    "t": 1798479931.055273
+   },
+   "Deals3alMashy/19997": {
+    "h": "ae72ef5b4ba8a64b",
+    "t": 1798479931.055273
    }
   },
   "done": {
@@ -40909,6 +40922,24 @@
       "price": 209.0
      }
     }
+   },
+   "Deals3alMashy/19996": {
+    "t": 1798479931.055273,
+    "deals": {
+     "B0DWLXZZV5": {
+      "seg": "8be96f2ada37395a",
+      "price": 30.0
+     }
+    }
+   },
+   "Deals3alMashy/19997": {
+    "t": 1798479931.055273,
+    "deals": {
+     "B096L77ZYS": {
+      "seg": "b7a32296ad29fa75",
+      "price": 277.0
+     }
+    }
    }
   },
   "repairs": {
@@ -40942,17 +40973,6 @@
    }
   },
   "published": {
-   "3924": {
-    "fp": null,
-    "hash": "18c93ce40b2602e4",
-    "t": 1798187140.00968,
-    "asin": "grp:5ded6648d61525c8",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=edible+oil&rh=p_6%3AA1ZVRGNO5AYLOV&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3925": {
     "fp": "فيبا نزلت|67.00",
     "hash": "dfbb63693e7eabb6",
@@ -46441,6 +46461,17 @@
     "price": 209.0,
     "list_price": 400.0,
     "disc": 47
+   },
+   "4424": {
+    "fp": "ديفا جل استحمام 250 مل برايحه منعشه|30.00",
+    "hash": "060935576bd44404",
+    "t": 1798479931.055273,
+    "asin": "B0DWLXZZV5",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DWLXZZV5?tag=offershunte0f-21",
+    "price": 30.0,
+    "list_price": 52.0,
+    "disc": 42
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -59875,6 +59906,20 @@
    "price": 209.0,
    "t": 1798479632.4158945,
    "asin": "B08WJJDJJM"
+  },
+  "B0DWLXZZV5": {
+   "tokens": [
+    "ديفا",
+    "جل",
+    "استحمام",
+    "250",
+    "مل",
+    "برايحه",
+    "منعشه"
+   ],
+   "price": 30.0,
+   "t": 1798479931.055273,
+   "asin": "B0DWLXZZV5"
   }
  },
  "price_history": {
