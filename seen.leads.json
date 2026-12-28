@@ -14359,6 +14359,14 @@
   "B0CN4VLLRD": {
    "price": 28698.81,
    "t": 1798500346.4479082
+  },
+  "B07XG97K9F": {
+   "price": 417.0,
+   "t": 1798501535.0766265
+  },
+  "B07X41YS7P": {
+   "price": 437.0,
+   "t": 1798501547.3848832
   }
  },
  "fps": {
@@ -17571,7 +17579,9 @@
   "روب استحمام قطن للرجال من روزا هوم، مقاس|279.00": 1798499128.1839595,
   "تيشرت بولو كرودني باكمام قصيره للرجال من جاك|432.00": 1798500028.1305282,
   "طقم سكاكين ستيك بيد حمراء من بيدريني، 6|308.00": 1798500028.1305282,
-  "تكييف هايسنس اسبليت 2 25 حصان بارد ساخن|28698.81": 1798500331.4617155
+  "تكييف هايسنس اسبليت 2 25 حصان بارد ساخن|28698.81": 1798500331.4617155,
+  "قميص كاجوال بقصه عاديه منسوج برقبه بولو واكمام|417.00": 1798501528.5046158,
+  "ديفاكتو تيشرت بولو كاجوال للرجال بقصه عاديه ورقبه|437.00": 1798501528.5046158
  },
  "leads": {
   "posts": {
@@ -18163,7 +18173,9 @@
    "AmazonEgyptOffers/24681": 1798500331.4617155,
    "AmazonEgyptOffers/24682": 1798500331.4617155,
    "AmazonEgyptOffers/24683": 1798500331.4617155,
-   "Deals3alMashy/20026": 1798501239.2703133
+   "Deals3alMashy/20026": 1798501239.2703133,
+   "Deals3alMashy/20027": 1798501528.5046158,
+   "Deals3alMashy/20028": 1798501528.5046158
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20189,19 +20201,19 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 420,
+    "lead_read.Mego_Reviews": 440,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 420,
-    "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 274,
+    "lead_read.Deals3alMashy": 440,
+    "lead_new.Deals3alMashy": 19,
+    "lead_read.EgyDiscounts": 287,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 420,
+    "lead_read.AmazonEgyptOffers": 440,
     "lead_new.AmazonEgyptOffers": 18,
     "skip_on_channel": 6,
-    "direct_image_source": 18,
-    "lead_published.Deals3alMashy": 12,
-    "direct_single": 16,
-    "fb_skipped_cap": 18,
+    "direct_image_source": 20,
+    "lead_published.Deals3alMashy": 14,
+    "direct_single": 18,
+    "fb_skipped_cap": 20,
     "direct_deferred_run_cap": 10,
     "lead_published.AmazonEgyptOffers": 6,
     "direct_grouped": 2,
@@ -20210,16 +20222,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T01:40:53+02:00",
+   "at": "2026-12-29T01:45:57+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_grouped": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 13,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -28983,6 +28995,14 @@
    "Deals3alMashy/20026": {
     "h": "4beecfc9e3734efd",
     "t": 1798501239.2703133
+   },
+   "Deals3alMashy/20027": {
+    "h": "3eb430e2c0d29f1e",
+    "t": 1798501528.5046158
+   },
+   "Deals3alMashy/20028": {
+    "h": "0a7faf2fa03a3609",
+    "t": 1798501528.5046158
    }
   },
   "done": {
@@ -41884,6 +41904,24 @@
       "price": null
      }
     }
+   },
+   "Deals3alMashy/20027": {
+    "t": 1798501528.5046158,
+    "deals": {
+     "B07XG97K9F": {
+      "seg": "12a1b1c9439939f8",
+      "price": 417.0
+     }
+    }
+   },
+   "Deals3alMashy/20028": {
+    "t": 1798501528.5046158,
+    "deals": {
+     "B07X41YS7P": {
+      "seg": "14266bb15d28e310",
+      "price": 437.0
+     }
+    }
    }
   },
   "repairs": {
@@ -41917,28 +41955,6 @@
    }
   },
   "published": {
-   "3971": {
-    "fp": "مكواه بخار للملابس من بلاك اند ديكر، 2|6477.00",
-    "hash": "6410ccfaddbf2c14",
-    "t": 1798210827.7809553,
-    "asin": "B0D9YK59ZP",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D9YK59ZP?tag=offershunte0f-21",
-    "price": 6477.0,
-    "list_price": 10999.0,
-    "disc": 41
-   },
-   "3972": {
-    "fp": "شنطه دفل لينير داف اكس اس للجيم والتدريب|801.00",
-    "hash": "93bee818f317bf3a",
-    "t": 1798210827.7809553,
-    "asin": "B0CZS3K762",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CZS3K762?tag=offershunte0f-21",
-    "price": 801.0,
-    "list_price": 1499.0,
-    "disc": 46
-   },
    "3973": {
     "fp": "الاهرام طقم طواجن فرن مستطيله الومنيوم نقي كلاسيك|445.00",
     "hash": "9d7c275f53392642",
@@ -47414,6 +47430,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/promotion/psp/A2D00MJCYQYL9Y?tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4471": {
+    "fp": "قميص كاجوال بقصه عاديه منسوج برقبه بولو واكمام|417.00",
+    "hash": "119a786697fe523a",
+    "t": 1798501528.5046158,
+    "asin": "B07XG97K9F",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07XG97K9F?th=1&psc=1&tag=offershunte0f-21",
+    "price": 417.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4472": {
+    "fp": "ديفاكتو تيشرت بولو كاجوال للرجال بقصه عاديه ورقبه|437.00",
+    "hash": "6bf7671cc9268082",
+    "t": 1798501528.5046158,
+    "asin": "B07X41YS7P",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07X41YS7P?tag=offershunte0f-21",
+    "price": 437.0,
     "list_price": null,
     "disc": 0
    }
@@ -61517,6 +61555,47 @@
    "price": 28698.81,
    "t": 1798500331.4617155,
    "asin": "B0CN4VLLRD"
+  },
+  "B07XG97K9F": {
+   "tokens": [
+    "قميص",
+    "كاجوال",
+    "بقصه",
+    "عاديه",
+    "منسوج",
+    "برقبه",
+    "بولو",
+    "واكمام",
+    "قصيره",
+    "للرجال",
+    "من",
+    "ديفاكتو"
+   ],
+   "price": 417.0,
+   "t": 1798501528.5046158,
+   "asin": "B07XG97K9F"
+  },
+  "B07X41YS7P": {
+   "tokens": [
+    "ديفاكتو",
+    "تيشرت",
+    "بولو",
+    "كاجوال",
+    "للرجال",
+    "بقصه",
+    "عاديه",
+    "ورقبه",
+    "بولو",
+    "واكمام",
+    "قصيره",
+    "لون",
+    "اوف",
+    "وايت",
+    "مقاس"
+   ],
+   "price": 437.0,
+   "t": 1798501528.5046158,
+   "asin": "B07X41YS7P"
   }
  },
  "price_history": {
