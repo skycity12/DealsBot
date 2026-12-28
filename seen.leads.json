@@ -14147,6 +14147,10 @@
   "B08WT28RMR": {
    "price": 79.0,
    "t": 1798465559.4201884
+  },
+  "B00XUMGA6S": {
+   "price": 250.0,
+   "t": 1798465836.1964462
   }
  },
  "fps": {
@@ -17293,7 +17297,8 @@
   "ثلاجه بفريزر سفلي سلسله 6 قايمه بذاتها kgn56lb3e9|53499.00": 1798463449.4287531,
   "كونتيجو مج حراري بايرون 2 0 للبالغين من،|805.00": 1798464332.3497846,
   "فريكه الضحي 500 جرام|63.00": 1798464632.1303275,
-  "دباسه من الفولاذ المقاوم للصدا من ام اند|79.00": 1798465552.8507628
+  "دباسه من الفولاذ المقاوم للصدا من ام اند|79.00": 1798465552.8507628,
+  "شوكولاته فيريرو روشيه 8 قطع، 100 غرام|250.00": 1798465830.3570828
  },
  "leads": {
   "posts": {
@@ -17922,7 +17927,9 @@
    "Deals3alMashy/19967": 1798464930.9199421,
    "Deals3alMashy/19968": 1798464930.9199421,
    "EgyDiscounts/14647": 1798465228.1802607,
-   "Deals3alMashy/19969": 1798465552.8507628
+   "Deals3alMashy/19969": 1798465552.8507628,
+   "Mego_Reviews/35136": 1798465830.3570828,
+   "Deals3alMashy/19970": 1798465830.3570828
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19937,23 +19944,23 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 3860,
-    "lead_new.Mego_Reviews": 39,
-    "lead_read.Deals3alMashy": 3860,
-    "lead_new.Deals3alMashy": 27,
-    "lead_read.EgyDiscounts": 2072,
+    "lead_read.Mego_Reviews": 3880,
+    "lead_new.Mego_Reviews": 40,
+    "lead_read.Deals3alMashy": 3880,
+    "lead_new.Deals3alMashy": 28,
+    "lead_read.EgyDiscounts": 2088,
     "lead_new.EgyDiscounts": 20,
     "direct_split": 46,
-    "skip_on_channel": 47,
+    "skip_on_channel": 48,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 3860,
+    "lead_read.AmazonEgyptOffers": 3880,
     "lead_new.AmazonEgyptOffers": 41,
     "direct_skip_review": 14,
     "direct_image_source_split": 8,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 42,
-    "fb_skipped_cap": 46,
-    "direct_image_source": 40,
+    "direct_single": 43,
+    "fb_skipped_cap": 47,
+    "direct_image_source": 41,
     "lead_published.Mego_Reviews": 19,
     "direct_grouped": 7,
     "lead_published.AmazonEgyptOffers": 12,
@@ -19963,15 +19970,16 @@
     "direct_skip_duplicate_product": 11,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
-    "lead_published.Deals3alMashy": 14,
+    "lead_published.Deals3alMashy": 15,
     "direct_skip_no_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-28T15:46:10+02:00",
+   "at": "2026-12-28T15:50:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "skip_on_channel": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
     "direct_image_source": 1,
@@ -28257,6 +28265,14 @@
    "Deals3alMashy/19969": {
     "h": "f9da97fbc9b2b250",
     "t": 1798465552.8507628
+   },
+   "Mego_Reviews/35136": {
+    "h": "86c7b792d226ffca",
+    "t": 1798465830.3570828
+   },
+   "Deals3alMashy/19970": {
+    "h": "5133f98efa860582",
+    "t": 1798465830.3570828
    }
   },
   "done": {
@@ -39990,6 +40006,24 @@
       "price": 79.0
      }
     }
+   },
+   "Mego_Reviews/35136": {
+    "t": 1798465830.3570828,
+    "deals": {
+     "B08WJMRLWL": {
+      "seg": "ec99ffbfc0d2c513",
+      "price": 44.0
+     }
+    }
+   },
+   "Deals3alMashy/19970": {
+    "t": 1798465830.3570828,
+    "deals": {
+     "B00XUMGA6S": {
+      "seg": "5d67d674e3cdd719",
+      "price": 250.0
+     }
+    }
    }
   },
   "repairs": {
@@ -40017,17 +40051,6 @@
    }
   },
   "published": {
-   "3890": {
-    "fp": null,
-    "hash": "077d1f20c135bd56",
-    "t": 1798150830.3866682,
-    "asin": "grp:ed8a406ca68b8ba2",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?rh=p_6%3AA1ZVRGNO5AYLOV&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3891": {
     "fp": "زيت عباد الشمس 2 1 لتر من هلا|202.00",
     "hash": "bbe2396f0020872f",
@@ -45514,6 +45537,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08WT28RMR?th=1&psc=1&tag=offershunte0f-21",
     "price": 79.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4390": {
+    "fp": "شوكولاته فيريرو روشيه 8 قطع، 100 غرام|250.00",
+    "hash": "a4398aa047084ee7",
+    "t": 1798465830.3570828,
+    "asin": "B00XUMGA6S",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B00XUMGA6S?th=1&psc=1&tag=offershunte0f-21",
+    "price": 250.0,
     "list_price": null,
     "disc": 0
    }
@@ -58539,6 +58573,19 @@
    "price": 79.0,
    "t": 1798465552.8507628,
    "asin": "B08WT28RMR"
+  },
+  "B00XUMGA6S": {
+   "tokens": [
+    "شوكولاته",
+    "فيريرو",
+    "روشيه",
+    "قطع",
+    "100",
+    "غرام"
+   ],
+   "price": 250.0,
+   "t": 1798465830.3570828,
+   "asin": "B00XUMGA6S"
   }
  },
  "price_history": {
