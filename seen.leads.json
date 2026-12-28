@@ -14071,6 +14071,14 @@
   "B0H1YXNNMK": {
    "price": 78.0,
    "t": 1798456537.107497
+  },
+  "B0FKK4R9TR": {
+   "price": 203.0,
+   "t": 1798456833.0675848
+  },
+  "B08Z7G7FMJ": {
+   "price": 16.0,
+   "t": 1798456847.5599065
   }
  },
  "fps": {
@@ -17202,7 +17210,9 @@
   "سماعه اذن سوني لاسلكيه بالبلوتوث موديل wi c100|1169.00": 1798455943.7183168,
   "فيتامين ماجنيكالم غليسينات المغنيسيوم من فيتا كير، 200|510.00": 1798456241.932095,
   "مناديل سحب زينه الترا 4 طبقات عدد 3|78.00": 1798456529.8870592,
-  "مناديل بيضاء فليكسي عبوه من 3 قطع 500|72.00": 1798456529.8870592
+  "مناديل بيضاء فليكسي عبوه من 3 قطع 500|72.00": 1798456529.8870592,
+  "زيت عباد الشمس عافيه 2 2 لتر عبوه|203.00": 1798456827.7277203,
+  "مكرونه سباجيتي ايطاليانو 400 جرام|16.00": 1798456827.7277203
  },
  "leads": {
   "posts": {
@@ -17813,7 +17823,13 @@
    "EgyDiscounts/14634": 1798455943.7183168,
    "Mego_Reviews/35124": 1798456241.932095,
    "AmazonEgyptOffers/24632": 1798456241.932095,
-   "Mego_Reviews/35125": 1798456529.8870592
+   "Mego_Reviews/35125": 1798456827.7277203,
+   "Mego_Reviews/35126": 1798456827.7277203,
+   "EgyDiscounts/14635": 1798456827.7277203,
+   "AmazonEgyptOffers/24633": 1798456827.7277203,
+   "AmazonEgyptOffers/24634": 1798456827.7277203,
+   "AmazonEgyptOffers/24635": 1798456827.7277203,
+   "AmazonEgyptOffers/24636": 1798456827.7277203
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19828,53 +19844,57 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 3260,
-    "lead_new.Mego_Reviews": 26,
-    "lead_read.Deals3alMashy": 3260,
+    "lead_read.Mego_Reviews": 3280,
+    "lead_new.Mego_Reviews": 28,
+    "lead_read.Deals3alMashy": 3280,
     "lead_new.Deals3alMashy": 6,
-    "lead_read.EgyDiscounts": 1645,
-    "lead_new.EgyDiscounts": 10,
-    "direct_split": 28,
-    "skip_on_channel": 19,
+    "lead_read.EgyDiscounts": 1657,
+    "lead_new.EgyDiscounts": 11,
+    "direct_split": 31,
+    "skip_on_channel": 24,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 3260,
-    "lead_new.AmazonEgyptOffers": 25,
-    "direct_skip_review": 3,
+    "lead_read.AmazonEgyptOffers": 3280,
+    "lead_new.AmazonEgyptOffers": 31,
+    "direct_skip_review": 4,
     "direct_image_source_split": 8,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 27,
-    "fb_skipped_cap": 27,
-    "direct_image_source": 20,
-    "lead_published.Mego_Reviews": 14,
+    "direct_single": 29,
+    "fb_skipped_cap": 29,
+    "direct_image_source": 22,
+    "lead_published.Mego_Reviews": 15,
     "direct_grouped": 2,
-    "lead_published.AmazonEgyptOffers": 8,
-    "direct_deferred_run_cap": 12,
-    "direct_edited_reprocess": 7,
+    "lead_published.AmazonEgyptOffers": 9,
+    "direct_deferred_run_cap": 14,
+    "direct_edited_reprocess": 8,
     "direct_skip_old": 1,
-    "direct_skip_duplicate_product": 8,
+    "direct_skip_duplicate_product": 9,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
     "lead_published.Deals3alMashy": 3
    }
   },
   "last_run": {
-   "at": "2026-12-28T13:15:56+02:00",
+   "at": "2026-12-28T13:20:55+02:00",
    "stats": {
+    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
+    "lead_new.Mego_Reviews": 2,
     "direct_split": 3,
     "direct_skip_duplicate_product": 1,
-    "direct_image_source_split": 2,
-    "lead_published.Mego_Reviews": 2,
+    "skip_on_channel": 5,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 11,
-    "lead_new.EgyDiscounts": 0,
+    "lead_read.EgyDiscounts": 12,
+    "lead_new.EgyDiscounts": 1,
+    "direct_skip_review": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4,
-    "direct_deferred_run_cap": 4
+    "lead_new.AmazonEgyptOffers": 6,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -27948,8 +27968,32 @@
     "t": 1798456241.932095
    },
    "Mego_Reviews/35125": {
-    "h": "78e1d8e7e6af66e7",
-    "t": 1798456529.8870592
+    "h": "f3da498c897c51e9",
+    "t": 1798456827.7277203
+   },
+   "Mego_Reviews/35126": {
+    "h": "25a88a3c6474a064",
+    "t": 1798456827.7277203
+   },
+   "EgyDiscounts/14635": {
+    "h": "d4fb9078bd5a735e",
+    "t": 1798456827.7277203
+   },
+   "AmazonEgyptOffers/24633": {
+    "h": "b7b5cd3e89d0d5b2",
+    "t": 1798456827.7277203
+   },
+   "AmazonEgyptOffers/24634": {
+    "h": "a98a0ffcd430fb83",
+    "t": 1798456827.7277203
+   },
+   "AmazonEgyptOffers/24635": {
+    "h": "3084aeba38c35491",
+    "t": 1798456827.7277203
+   },
+   "AmazonEgyptOffers/24636": {
+    "h": "a9c4c9916d9592b4",
+    "t": 1798456827.7277203
    }
   },
   "done": {
@@ -39195,19 +39239,73 @@
     }
    },
    "Mego_Reviews/35125": {
-    "t": 1798456529.8870592,
+    "t": 1798456827.7277203,
     "deals": {
      "B09R4T2K6J": {
-      "seg": "a2f132c10d45edaa",
+      "seg": "ebad378750022810",
       "price": 100.0
      },
      "B0H1YXNNMK": {
-      "seg": "4ee5c6baa26832be",
-      "price": 78.0
+      "seg": "765e1246d271d93c",
+      "price": 75.0
      },
      "B0D967CXLX": {
-      "seg": "ff51b05c475d46a6",
+      "seg": "fcd2b75968e72131",
       "price": 72.0
+     }
+    }
+   },
+   "Mego_Reviews/35126": {
+    "t": 1798456827.7277203,
+    "deals": {
+     "B0FKK4R9TR": {
+      "seg": "4045f384b1f79bfe",
+      "price": 203.0
+     }
+    }
+   },
+   "EgyDiscounts/14635": {
+    "t": 1798456827.7277203,
+    "deals": {
+     "B09Y3HVD2Z": {
+      "seg": "2b93c882de54f680",
+      "price": 2.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24633": {
+    "t": 1798456827.7277203,
+    "deals": {
+     "B09YLCXLKY": {
+      "seg": "f97588167020ee31",
+      "price": 1169.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24634": {
+    "t": 1798456827.7277203,
+    "deals": {
+     "B0B4BDWQHY": {
+      "seg": "bdbf1f69f38c025b",
+      "price": 2675.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24635": {
+    "t": 1798456827.7277203,
+    "deals": {
+     "B08WJJH2RL": {
+      "seg": "6f2b98d21e71d592",
+      "price": 89.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24636": {
+    "t": 1798456827.7277203,
+    "deals": {
+     "B08Z7G7FMJ": {
+      "seg": "91a32a8aee4c2abc",
+      "price": 16.0
      }
     }
    }
@@ -39237,28 +39335,6 @@
    }
   },
   "published": {
-   "3870": {
-    "fp": "طقم بيجامه للبنات من جونيور عبوه من قطعه|519.00",
-    "hash": "bc45f6784f179b27",
-    "t": 1798144838.7322297,
-    "asin": "B0GQZSJ44G",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GQZSJ44G?th=1&psc=1&tag=offershunte0f-21",
-    "price": 519.0,
-    "list_price": 975.0,
-    "disc": 46
-   },
-   "3871": {
-    "fp": "حذاء كابتير بيس للرجال من اديداس|1907.00",
-    "hash": "8918d903b3473ccf",
-    "t": 1798145135.90465,
-    "asin": "B0F2GKJC3N",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0F2GKJC3N?th=1&psc=1&tag=offershunte0f-21",
-    "price": 1907.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3872": {
     "fp": "ماكينه حلاقه من لورد بخرطوشه 5 شفرات براس|350.00",
     "hash": "75361df960ab441b",
@@ -44734,6 +44810,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0D967CXLX?tag=offershunte0f-21",
     "price": 72.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4370": {
+    "fp": "زيت عباد الشمس عافيه 2 2 لتر عبوه|203.00",
+    "hash": "5c88dbe50dccdfaa",
+    "t": 1798456827.7277203,
+    "asin": "B0FKK4R9TR",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FKK4R9TR?th=1&tag=offershunte0f-21",
+    "price": 203.0,
+    "list_price": 266.0,
+    "disc": 23
+   },
+   "4371": {
+    "fp": "مكرونه سباجيتي ايطاليانو 400 جرام|16.00",
+    "hash": "029d0053fe0abea2",
+    "t": 1798456827.7277203,
+    "asin": "B08Z7G7FMJ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08Z7G7FMJ?th=1&tag=offershunte0f-21",
+    "price": 16.0,
     "list_price": null,
     "disc": 0
    }
@@ -57500,6 +57598,33 @@
    "price": 72.0,
    "t": 1798456529.8870592,
    "asin": "B0D967CXLX"
+  },
+  "B0FKK4R9TR": {
+   "tokens": [
+    "زيت",
+    "عباد",
+    "الشمس",
+    "عافيه",
+    "لتر",
+    "عبوه",
+    "من",
+    "قطعتين"
+   ],
+   "price": 203.0,
+   "t": 1798456827.7277203,
+   "asin": "B0FKK4R9TR"
+  },
+  "B08Z7G7FMJ": {
+   "tokens": [
+    "مكرونه",
+    "سباجيتي",
+    "ايطاليانو",
+    "400",
+    "جرام"
+   ],
+   "price": 16.0,
+   "t": 1798456827.7277203,
+   "asin": "B08Z7G7FMJ"
   }
  },
  "price_history": {
