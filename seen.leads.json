@@ -14039,6 +14039,14 @@
   "B093G46BMW": {
    "price": 17.0,
    "t": 1798452340.7678723
+  },
+  "B07XGGVNTJ": {
+   "price": 281.0,
+   "t": 1798454134.2618155
+  },
+  "B09BDW7YKJ": {
+   "price": 2279.0,
+   "t": 1798454143.8621616
   }
  },
  "fps": {
@@ -17162,7 +17170,9 @@
   "12 8 4 سنه اتوفر كميه|221.00": 1798439430.0760598,
   "سيروم hyaltoin flooding smoothie من eqqualberry حجم 30|591.00": 1798449629.4087052,
   "سماعه oraimo spacebuds neo من اورايمو موديل otw|599.00": 1798450225.8510382,
-  "علبه اقلام من بريما|17.00": 1798452333.8268306
+  "علبه اقلام من بريما|17.00": 1798452333.8268306,
+  "قميص شورت منسوج بنسيج محبوك باكمام قصيره ورقبه|281.00": 1798454128.8911395,
+  "مروحه ستاند جامبو من بريفيكس 21 بوصه sfj|2279.00": 1798454128.8911395
  },
  "leads": {
   "posts": {
@@ -17770,7 +17780,9 @@
    "Mego_Reviews/35117": 1798449629.4087052,
    "Mego_Reviews/35118": 1798450225.8510382,
    "Mego_Reviews/35119": 1798450535.3458984,
-   "Mego_Reviews/35120": 1798452333.8268306
+   "Mego_Reviews/35120": 1798452333.8268306,
+   "Deals3alMashy/19946": 1798454128.8911395,
+   "Deals3alMashy/19947": 1798454128.8911395
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19785,41 +19797,47 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 3080,
+    "lead_read.Mego_Reviews": 3100,
     "lead_new.Mego_Reviews": 21,
-    "lead_read.Deals3alMashy": 3080,
-    "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 1552,
+    "lead_read.Deals3alMashy": 3100,
+    "lead_new.Deals3alMashy": 4,
+    "lead_read.EgyDiscounts": 1562,
     "lead_new.EgyDiscounts": 9,
     "direct_split": 25,
     "skip_on_channel": 19,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 3080,
+    "lead_read.AmazonEgyptOffers": 3100,
     "lead_new.AmazonEgyptOffers": 18,
     "direct_skip_review": 2,
     "direct_image_source_split": 6,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 18,
-    "fb_skipped_cap": 18,
-    "direct_image_source": 12,
+    "direct_single": 20,
+    "fb_skipped_cap": 20,
+    "direct_image_source": 14,
     "lead_published.Mego_Reviews": 8,
     "direct_grouped": 1,
     "lead_published.AmazonEgyptOffers": 7,
-    "direct_deferred_run_cap": 4,
+    "direct_deferred_run_cap": 6,
     "direct_edited_reprocess": 7,
     "direct_skip_old": 1,
     "direct_skip_duplicate_product": 6,
     "direct_skip_quiet": 11,
-    "direct_image_ok": 1
+    "direct_image_ok": 1,
+    "lead_published.Deals3alMashy": 2
    }
   },
   "last_run": {
-   "at": "2026-12-28T12:30:34+02:00",
+   "at": "2026-12-28T12:35:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 4,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 2,
     "lead_read.EgyDiscounts": 10,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -27855,6 +27873,14 @@
    "Mego_Reviews/35120": {
     "h": "034481eba8120d2a",
     "t": 1798452333.8268306
+   },
+   "Deals3alMashy/19946": {
+    "h": "01b8e2ad4e107fd9",
+    "t": 1798454128.8911395
+   },
+   "Deals3alMashy/19947": {
+    "h": "ea04043340ef7ce4",
+    "t": 1798454128.8911395
    }
   },
   "done": {
@@ -39008,6 +39034,24 @@
       "price": 17.0
      }
     }
+   },
+   "Deals3alMashy/19946": {
+    "t": 1798454128.8911395,
+    "deals": {
+     "B07XGGVNTJ": {
+      "seg": "18e8e4952d960f31",
+      "price": 281.0
+     }
+    }
+   },
+   "Deals3alMashy/19947": {
+    "t": 1798454128.8911395,
+    "deals": {
+     "B09BDW7YKJ": {
+      "seg": "f215228515a6dc9a",
+      "price": 2279.0
+     }
+    }
    }
   },
   "repairs": {
@@ -39035,28 +39079,6 @@
    }
   },
   "published": {
-   "3860": {
-    "fp": "ملمع شفاه شوك اوت من شاو غير لزج،|94.00",
-    "hash": "6213e7777dde2645",
-    "t": 1798142426.9538643,
-    "asin": "B0G2HF75P6",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0G2HF75P6?tag=offershunte0f-21",
-    "price": 94.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3861": {
-    "fp": "حله ضغط زينوكس 16 فضي|1728.00",
-    "hash": "937fbdb53f68bfd5",
-    "t": 1798142729.3542695,
-    "asin": "B09JZHM3KV",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09JZHM3KV?tag=offershunte0f-21",
-    "price": 1728.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3862": {
     "fp": "اباجوره مكتب ليد بقدره 10 وات و3 اوضاع|443.00",
     "hash": "0dbdb276ea13009b",
@@ -44534,6 +44556,28 @@
     "price": 17.0,
     "list_price": null,
     "disc": 0
+   },
+   "4360": {
+    "fp": "قميص شورت منسوج بنسيج محبوك باكمام قصيره ورقبه|281.00",
+    "hash": "29470b4f51dca0bc",
+    "t": 1798454128.8911395,
+    "asin": "B07XGGVNTJ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07XGGVNTJ?tag=offershunte0f-21",
+    "price": 281.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4361": {
+    "fp": "مروحه ستاند جامبو من بريفيكس 21 بوصه sfj|2279.00",
+    "hash": "e7214269681ba354",
+    "t": 1798454128.8911395,
+    "asin": "B09BDW7YKJ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09BDW7YKJ?tag=offershunte0f-21",
+    "price": 2279.0,
+    "list_price": 2835.0,
+    "disc": 19
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -57158,6 +57202,50 @@
    "price": 17.0,
    "t": 1798452333.8268306,
    "asin": "B093G46BMW"
+  },
+  "B07XGGVNTJ": {
+   "tokens": [
+    "قميص",
+    "شورت",
+    "منسوج",
+    "بنسيج",
+    "محبوك",
+    "باكمام",
+    "قصيره",
+    "ورقبه",
+    "اباتشي",
+    "بقصه",
+    "عاديه",
+    "للشباب",
+    "من",
+    "ديفاكتو",
+    "عبوه",
+    "من",
+    "قطعه",
+    "واحده"
+   ],
+   "price": 281.0,
+   "t": 1798454128.8911395,
+   "asin": "B07XGGVNTJ"
+  },
+  "B09BDW7YKJ": {
+   "tokens": [
+    "مروحه",
+    "ستاند",
+    "جامبو",
+    "من",
+    "بريفيكس",
+    "21",
+    "بوصه",
+    "sfj",
+    "210",
+    "2725617936396",
+    "واط",
+    "اسود"
+   ],
+   "price": 2279.0,
+   "t": 1798454128.8911395,
+   "asin": "B09BDW7YKJ"
   }
  },
  "price_history": {
