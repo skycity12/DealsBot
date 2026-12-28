@@ -14303,6 +14303,14 @@
   "B0HP6D19WY": {
    "price": 240.0,
    "t": 1798488038.3425248
+  },
+  "B0DX852MDF": {
+   "price": 845.0,
+   "t": 1798496435.1226602
+  },
+  "B0C61X6ZV4": {
+   "price": 249.0,
+   "t": 1798496446.461178
   }
  },
  "fps": {
@@ -17500,7 +17508,9 @@
   "lc واكيكي بنطلون بكسرات بقصه عاديه للنساء|199.00": 1798492239.9222178,
   "كاميرا مراقبه منزليه c110 2k 3mp من تابو،|999.00": 1798492530.506955,
   "شاحن نكسود برو سريع بقدره 100 واط و3|1799.00": 1798492829.2612772,
-  "جل اوتوماتيك برايحه اللافندر 3 لتر من فيلفيتا|135.00": 1798493429.9654198
+  "جل اوتوماتيك برايحه اللافندر 3 لتر من فيلفيتا|135.00": 1798493429.9654198,
+  "خرطوشه بديله لمنقي المياه من باناسونيك طراز tk|845.00": 1798496429.2921731,
+  "بلوزه للنساء من اندورا، موديل 35s23w30330|249.00": 1798496429.2921731
  },
  "leads": {
   "posts": {
@@ -18079,7 +18089,9 @@
    "Mego_Reviews/35152": 1798493429.9654198,
    "AmazonEgyptOffers/24674": 1798494028.546144,
    "Mego_Reviews/35153": 1798495834.988441,
-   "Deals3alMashy/20011": 1798495834.988441
+   "Deals3alMashy/20011": 1798495834.988441,
+   "Deals3alMashy/20012": 1798496429.2921731,
+   "Deals3alMashy/20013": 1798496429.2921731
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20105,28 +20117,38 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 80,
+    "lead_read.Mego_Reviews": 100,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 80,
-    "lead_new.Deals3alMashy": 1,
-    "lead_read.EgyDiscounts": 53,
+    "lead_read.Deals3alMashy": 100,
+    "lead_new.Deals3alMashy": 4,
+    "lead_read.EgyDiscounts": 66,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 80,
-    "lead_new.AmazonEgyptOffers": 0,
-    "skip_on_channel": 2
+    "lead_read.AmazonEgyptOffers": 100,
+    "lead_new.AmazonEgyptOffers": 4,
+    "skip_on_channel": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 5
    }
   },
   "last_run": {
-   "at": "2026-12-29T00:15:41+02:00",
+   "at": "2026-12-29T00:21:08+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 5,
     "lead_read.EgyDiscounts": 13,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 4
    }
   },
   "block_log": [
@@ -28790,6 +28812,14 @@
    "Deals3alMashy/20011": {
     "h": "1766c71f16d5d8f1",
     "t": 1798495834.988441
+   },
+   "Deals3alMashy/20012": {
+    "h": "e29e78c2baf940dd",
+    "t": 1798496429.2921731
+   },
+   "Deals3alMashy/20013": {
+    "h": "935c0423729bc4cd",
+    "t": 1798496429.2921731
    }
   },
   "done": {
@@ -41484,6 +41514,24 @@
       "price": 100.0
      }
     }
+   },
+   "Deals3alMashy/20012": {
+    "t": 1798496429.2921731,
+    "deals": {
+     "B0DX852MDF": {
+      "seg": "223ed3587b7ed589",
+      "price": 845.0
+     }
+    }
+   },
+   "Deals3alMashy/20013": {
+    "t": 1798496429.2921731,
+    "deals": {
+     "B0C61X6ZV4": {
+      "seg": "678151e0058e348c",
+      "price": 249.0
+     }
+    }
    }
   },
   "repairs": {
@@ -41517,28 +41565,6 @@
    }
   },
   "published": {
-   "3953": {
-    "fp": null,
-    "hash": "3d4d8b8860cfa00d",
-    "t": 1798203630.8970819,
-    "asin": "grp:1481d68cf1e73545",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=B0CVJ41L7W%7CB0BQGKZ7PX%7CB0CVHZ5N1N%7CB0GZFBP9HS%7CB0BQGKYZ94%7CB0B3Y9G7CB%7CB0B37QFHPN%7CB0BQGM3B73%7CB0BQGM8FQP%7CB0BQGNW267%7CB0BQGNN834&hidden-keywords=B0CVJ41L7W%7CB0BQGKZ7PX%7CB0CVHZ5N1N%7CB0GZFBP9HS%7CB0BQGKYZ94%7CB0B3Y9G7CB%7CB0B37QFHPN%7CB0BQGM3B73%7CB0BQGM8FQP%7CB0BQGNW267%7CB0BQGNN834&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
-   "3954": {
-    "fp": "مطحنه وماكينه تحضير الاسبريسو من ويننج ستار 15|10637.00",
-    "hash": "0f55c9728637c0bd",
-    "t": 1798204229.5600295,
-    "asin": "B0DVZLW22V",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DVZLW22V?tag=offershunte0f-21",
-    "price": 10637.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3955": {
     "fp": "مصابيح ليد للسياره 8 الوان مع موسيقي حساسه|163.00",
     "hash": "4b5d765fe7786b4d",
@@ -47016,6 +47042,28 @@
     "price": 135.0,
     "list_price": null,
     "disc": 0
+   },
+   "4453": {
+    "fp": "خرطوشه بديله لمنقي المياه من باناسونيك طراز tk|845.00",
+    "hash": "fa43abd37dfd7c41",
+    "t": 1798496429.2921731,
+    "asin": "B0DX852MDF",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DX852MDF?tag=offershunte0f-21",
+    "price": 845.0,
+    "list_price": 1384.0,
+    "disc": 38
+   },
+   "4454": {
+    "fp": "بلوزه للنساء من اندورا، موديل 35s23w30330|249.00",
+    "hash": "096fe24b1d6162b9",
+    "t": 1798496429.2921731,
+    "asin": "B0C61X6ZV4",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0C61X6ZV4?tag=offershunte0f-21",
+    "price": 249.0,
+    "list_price": 450.0,
+    "disc": 44
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -60880,6 +60928,35 @@
    "price": 135.0,
    "t": 1798493429.9654198,
    "asin": "B0CL4Q9GMY"
+  },
+  "B0DX852MDF": {
+   "tokens": [
+    "خرطوشه",
+    "بديله",
+    "لمنقي",
+    "المياه",
+    "من",
+    "باناسونيك",
+    "طراز",
+    "tk",
+    "cs200c"
+   ],
+   "price": 845.0,
+   "t": 1798496429.2921731,
+   "asin": "B0DX852MDF"
+  },
+  "B0C61X6ZV4": {
+   "tokens": [
+    "بلوزه",
+    "للنساء",
+    "من",
+    "اندورا",
+    "موديل",
+    "35s23w30330"
+   ],
+   "price": 249.0,
+   "t": 1798496429.2921731,
+   "asin": "B0C61X6ZV4"
   }
  },
  "price_history": {
