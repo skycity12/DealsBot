@@ -1853,8 +1853,8 @@
    "t": 1795901863.4275517
   },
   "B0CFW4Q2GC": {
-   "price": 617.5,
-   "t": 1795903844.948561
+   "price": 510.0,
+   "t": 1798498537.337162
   },
   "B08WJMQ3NG": {
    "price": 188.0,
@@ -17550,11 +17550,11 @@
   "كريم تبييض وندرلاست من هيرباميد 50 مل|114.00": 1798497637.3905134,
   "مضرب يدوي st 5534 من ويننج ستار|595.00": 1798497947.432528,
   "مقاس 2xl|495.00": 1798497947.432528,
-  "كبسولات قهوه جراند انتنسو من نسكافيه دولتشي جوستو|425.00": 1798498255.0882165
+  "كبسولات قهوه جراند انتنسو من نسكافيه دولتشي جوستو|425.00": 1798498255.0882165,
+  "عطر ماء الذهب فلاوري n134 ايلي صعب للنساء|510.00": 1798498530.412113
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24510": 1798239341.7238936,
    "AmazonEgyptOffers/24511": 1798239627.3263726,
    "EgyDiscounts/14535": 1798239930.65433,
    "AmazonEgyptOffers/24512": 1798239930.65433,
@@ -18141,7 +18141,8 @@
    "Deals3alMashy/20015": 1798497637.3905134,
    "Deals3alMashy/20016": 1798497947.432528,
    "Deals3alMashy/20017": 1798497947.432528,
-   "Deals3alMashy/20018": 1798498255.0882165
+   "Deals3alMashy/20018": 1798498255.0882165,
+   "Deals3alMashy/20019": 1798498530.412113
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20167,26 +20168,26 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 220,
+    "lead_read.Mego_Reviews": 240,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 220,
-    "lead_new.Deals3alMashy": 9,
-    "lead_read.EgyDiscounts": 144,
+    "lead_read.Deals3alMashy": 240,
+    "lead_new.Deals3alMashy": 10,
+    "lead_read.EgyDiscounts": 157,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 220,
+    "lead_read.AmazonEgyptOffers": 240,
     "lead_new.AmazonEgyptOffers": 15,
     "skip_on_channel": 4,
-    "direct_image_source": 11,
-    "lead_published.Deals3alMashy": 6,
-    "direct_single": 10,
-    "fb_skipped_cap": 11,
+    "direct_image_source": 12,
+    "lead_published.Deals3alMashy": 7,
+    "direct_single": 11,
+    "fb_skipped_cap": 12,
     "direct_deferred_run_cap": 10,
     "lead_published.AmazonEgyptOffers": 5,
     "direct_grouped": 1
    }
   },
   "last_run": {
-   "at": "2026-12-29T00:51:07+02:00",
+   "at": "2026-12-29T00:55:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -28915,6 +28916,10 @@
    "Deals3alMashy/20018": {
     "h": "291a066934e58319",
     "t": 1798498255.0882165
+   },
+   "Deals3alMashy/20019": {
+    "h": "69273162bd403ed9",
+    "t": 1798498530.412113
    }
   },
   "done": {
@@ -41726,6 +41731,15 @@
       "price": 425.0
      }
     }
+   },
+   "Deals3alMashy/20019": {
+    "t": 1798498530.412113,
+    "deals": {
+     "B0CFW4Q2GC": {
+      "seg": "c6722b2792af736c",
+      "price": 510.0
+     }
+    }
    }
   },
   "repairs": {
@@ -41759,17 +41773,6 @@
    }
   },
   "published": {
-   "3964": {
-    "fp": null,
-    "hash": "a73f0d5f852a3604",
-    "t": 1798209329.277995,
-    "asin": "grp:1e5964374a228185",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=maxell+magic+air+freshener&rh=p_36%3A4000-4100%2Cp_123%3A1339870&dc=&language=en&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3965": {
     "fp": null,
     "hash": "f5bf9faa3d3c8ecf",
@@ -47258,6 +47261,17 @@
     "price": 425.0,
     "list_price": 850.0,
     "disc": 50
+   },
+   "4464": {
+    "fp": "عطر ماء الذهب فلاوري n134 ايلي صعب للنساء|510.00",
+    "hash": "17ccc781109b9d17",
+    "t": 1798498530.412113,
+    "asin": "B0CFW4Q2GC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CFW4Q2GC?tag=offershunte0f-21",
+    "price": 510.0,
+    "list_price": 937.0,
+    "disc": 45
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -61274,6 +61288,23 @@
    "price": 425.0,
    "t": 1798498255.0882165,
    "asin": "B06XYHMGB8"
+  },
+  "B0CFW4Q2GC": {
+   "tokens": [
+    "عطر",
+    "ماء",
+    "الذهب",
+    "فلاوري",
+    "n134",
+    "ايلي",
+    "صعب",
+    "للنساء",
+    "100",
+    "مل"
+   ],
+   "price": 510.0,
+   "t": 1798498530.412113,
+   "asin": "B0CFW4Q2GC"
   }
  },
  "price_history": {
