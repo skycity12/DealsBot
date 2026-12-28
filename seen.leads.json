@@ -2941,8 +2941,8 @@
    "t": 1796481954.7461078
   },
   "B0F7FVY8FS": {
-   "price": 657.0,
-   "t": 1796223167.2927945
+   "price": 599.0,
+   "t": 1798450231.5013871
   },
   "B08WJJKBTH": {
    "price": 36.0,
@@ -17156,11 +17156,11 @@
   "علبه تريتس المراعي|13.00": 1798436128.6700592,
   "2 لتر شاور لونا نسيم قطن بيري|96.00": 1798438527.3951674,
   "12 8 4 سنه اتوفر كميه|221.00": 1798439430.0760598,
-  "سيروم hyaltoin flooding smoothie من eqqualberry حجم 30|591.00": 1798449629.4087052
+  "سيروم hyaltoin flooding smoothie من eqqualberry حجم 30|591.00": 1798449629.4087052,
+  "سماعه oraimo spacebuds neo من اورايمو موديل otw|599.00": 1798450225.8510382
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19728": 1798191030.1158266,
    "Mego_Reviews/34996": 1798191626.6040835,
    "Deals3alMashy/19729": 1798191328.5572748,
    "Deals3alMashy/19730": 1798191626.6040835,
@@ -17770,7 +17770,8 @@
    "Mego_Reviews/35114": 1798449038.325886,
    "Mego_Reviews/35115": 1798449339.2195425,
    "Mego_Reviews/35116": 1798449339.2195425,
-   "Mego_Reviews/35117": 1798449629.4087052
+   "Mego_Reviews/35117": 1798449629.4087052,
+   "Mego_Reviews/35118": 1798450225.8510382
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19785,24 +19786,24 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 2800,
-    "lead_new.Mego_Reviews": 18,
-    "lead_read.Deals3alMashy": 2800,
+    "lead_read.Mego_Reviews": 2820,
+    "lead_new.Mego_Reviews": 19,
+    "lead_read.Deals3alMashy": 2820,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 1412,
+    "lead_read.EgyDiscounts": 1422,
     "lead_new.EgyDiscounts": 9,
     "direct_split": 25,
     "skip_on_channel": 18,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 2800,
+    "lead_read.AmazonEgyptOffers": 2820,
     "lead_new.AmazonEgyptOffers": 18,
     "direct_skip_review": 2,
     "direct_image_source_split": 6,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 16,
-    "fb_skipped_cap": 16,
-    "direct_image_source": 10,
-    "lead_published.Mego_Reviews": 6,
+    "direct_single": 17,
+    "fb_skipped_cap": 17,
+    "direct_image_source": 11,
+    "lead_published.Mego_Reviews": 7,
     "direct_grouped": 1,
     "lead_published.AmazonEgyptOffers": 7,
     "direct_deferred_run_cap": 4,
@@ -19814,10 +19815,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T11:25:43+02:00",
+   "at": "2026-12-28T11:30:39+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 10,
@@ -27843,6 +27848,10 @@
    "Mego_Reviews/35117": {
     "h": "a117efd6b2727848",
     "t": 1798449629.4087052
+   },
+   "Mego_Reviews/35118": {
+    "h": "4dedfcb768de4efb",
+    "t": 1798450225.8510382
    }
   },
   "done": {
@@ -38969,6 +38978,15 @@
       "price": 591.0
      }
     }
+   },
+   "Mego_Reviews/35118": {
+    "t": 1798450225.8510382,
+    "deals": {
+     "B0F7FVY8FS": {
+      "seg": "dca0a48712bfef83",
+      "price": 599.0
+     }
+    }
    }
   },
   "repairs": {
@@ -38996,17 +39014,6 @@
    }
   },
   "published": {
-   "3858": {
-    "fp": "ايڤا صن اند سي كريم واقي من الشمس|90.00",
-    "hash": "84660e0db3f28d45",
-    "t": 1798141839.2331648,
-    "asin": "B07P6YN5DG",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B07P6YN5DG?th=1&tag=offershunte0f-21",
-    "price": 90.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3859": {
     "fp": "حقيبه يد صغيره من كروسلاند للجنسين باللون الاسود|735.00",
     "hash": "7f0087b7704b88e5",
@@ -44495,6 +44502,17 @@
     "price": 591.0,
     "list_price": 1400.0,
     "disc": 57
+   },
+   "4358": {
+    "fp": "سماعه oraimo spacebuds neo من اورايمو موديل otw|599.00",
+    "hash": "6fcbd61dbf92ae34",
+    "t": 1798450225.8510382,
+    "asin": "B0F7FVY8FS",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F7FVY8FS?th=1&tag=offershunte0f-21",
+    "price": 599.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -57092,6 +57110,22 @@
    "price": 221.0,
    "t": 1798439430.0760598,
    "asin": "B0BPC4XHNR"
+  },
+  "B0F7FVY8FS": {
+   "tokens": [
+    "سماعه",
+    "oraimo",
+    "spacebuds",
+    "neo",
+    "من",
+    "اورايمو",
+    "موديل",
+    "otw",
+    "323"
+   ],
+   "price": 599.0,
+   "t": 1798450225.8510382,
+   "asin": "B0F7FVY8FS"
   }
  },
  "price_history": {
