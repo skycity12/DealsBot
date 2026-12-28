@@ -14035,6 +14035,10 @@
   "B0BPC4XHNR": {
    "price": 221.0,
    "t": 1798439438.059298
+  },
+  "B093G46BMW": {
+   "price": 17.0,
+   "t": 1798452340.7678723
   }
  },
  "fps": {
@@ -17157,11 +17161,11 @@
   "2 لتر شاور لونا نسيم قطن بيري|96.00": 1798438527.3951674,
   "12 8 4 سنه اتوفر كميه|221.00": 1798439430.0760598,
   "سيروم hyaltoin flooding smoothie من eqqualberry حجم 30|591.00": 1798449629.4087052,
-  "سماعه oraimo spacebuds neo من اورايمو موديل otw|599.00": 1798450225.8510382
+  "سماعه oraimo spacebuds neo من اورايمو موديل otw|599.00": 1798450225.8510382,
+  "علبه اقلام من بريما|17.00": 1798452333.8268306
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/34997": 1798193129.0299046,
    "Deals3alMashy/19734": 1798195528.63941,
    "Deals3alMashy/19735": 1798195528.63941,
    "Deals3alMashy/19736": 1798195824.4104853,
@@ -17765,7 +17769,8 @@
    "Mego_Reviews/35116": 1798449339.2195425,
    "Mego_Reviews/35117": 1798449629.4087052,
    "Mego_Reviews/35118": 1798450225.8510382,
-   "Mego_Reviews/35119": 1798450535.3458984
+   "Mego_Reviews/35119": 1798450535.3458984,
+   "Mego_Reviews/35120": 1798452333.8268306
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19780,24 +19785,24 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 2940,
-    "lead_new.Mego_Reviews": 20,
-    "lead_read.Deals3alMashy": 2940,
+    "lead_read.Mego_Reviews": 2960,
+    "lead_new.Mego_Reviews": 21,
+    "lead_read.Deals3alMashy": 2960,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 1482,
+    "lead_read.EgyDiscounts": 1492,
     "lead_new.EgyDiscounts": 9,
     "direct_split": 25,
     "skip_on_channel": 19,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 2940,
+    "lead_read.AmazonEgyptOffers": 2960,
     "lead_new.AmazonEgyptOffers": 18,
     "direct_skip_review": 2,
     "direct_image_source_split": 6,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 17,
-    "fb_skipped_cap": 17,
-    "direct_image_source": 11,
-    "lead_published.Mego_Reviews": 7,
+    "direct_single": 18,
+    "fb_skipped_cap": 18,
+    "direct_image_source": 12,
+    "lead_published.Mego_Reviews": 8,
     "direct_grouped": 1,
     "lead_published.AmazonEgyptOffers": 7,
     "direct_deferred_run_cap": 4,
@@ -19809,10 +19814,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T12:00:33+02:00",
+   "at": "2026-12-28T12:05:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 10,
@@ -27846,6 +27855,10 @@
    "Mego_Reviews/35119": {
     "h": "6928c5906c9e7af7",
     "t": 1798450535.3458984
+   },
+   "Mego_Reviews/35120": {
+    "h": "034481eba8120d2a",
+    "t": 1798452333.8268306
    }
   },
   "done": {
@@ -38990,6 +39003,15 @@
       "price": 479.0
      }
     }
+   },
+   "Mego_Reviews/35120": {
+    "t": 1798452333.8268306,
+    "deals": {
+     "B093G46BMW": {
+      "seg": "a836dba7af2c06f1",
+      "price": 17.0
+     }
+    }
    }
   },
   "repairs": {
@@ -39017,17 +39039,6 @@
    }
   },
   "published": {
-   "3859": {
-    "fp": "حقيبه يد صغيره من كروسلاند للجنسين باللون الاسود|735.00",
-    "hash": "7f0087b7704b88e5",
-    "t": 1798142426.9538643,
-    "asin": "B0DCVYHPD1",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DCVYHPD1?tag=offershunte0f-21",
-    "price": 735.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3860": {
     "fp": "ملمع شفاه شوك اوت من شاو غير لزج،|94.00",
     "hash": "6213e7777dde2645",
@@ -44514,6 +44525,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0F7FVY8FS?th=1&tag=offershunte0f-21",
     "price": 599.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4359": {
+    "fp": "علبه اقلام من بريما|17.00",
+    "hash": "278e1495199f6990",
+    "t": 1798452333.8268306,
+    "asin": "B093G46BMW",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B093G46BMW?tag=offershunte0f-21",
+    "price": 17.0,
     "list_price": null,
     "disc": 0
    }
@@ -57129,6 +57151,17 @@
    "price": 599.0,
    "t": 1798450225.8510382,
    "asin": "B0F7FVY8FS"
+  },
+  "B093G46BMW": {
+   "tokens": [
+    "علبه",
+    "اقلام",
+    "من",
+    "بريما"
+   ],
+   "price": 17.0,
+   "t": 1798452333.8268306,
+   "asin": "B093G46BMW"
   }
  },
  "price_history": {
