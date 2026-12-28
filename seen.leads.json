@@ -7434,7 +7434,7 @@
   },
   "B0CKFFXL28": {
    "price": 159.0,
-   "t": 1796850582.9725924
+   "t": 1798482644.9166217
   },
   "B0F5474TYZ": {
    "price": 330.0,
@@ -14259,6 +14259,10 @@
   "B0BG6BMJPZ": {
    "price": 340.0,
    "t": 1798481157.9405289
+  },
+  "B0FQJSCHCY": {
+   "price": 1699.0,
+   "t": 1798482634.6657393
   }
  },
  "fps": {
@@ -17437,13 +17441,12 @@
   "طقم مفكات مكون من 10 قطعه من توتال،|217.00": 1798480526.1416843,
   "المراعي زبادي طبيعي خفيف 12 105 جرام|77.00": 1798480831.2257245,
   "ساعه للنساء من دانيال كلاين|848.00": 1798481128.3684795,
-  "مقاس 3xl|340.00": 1798481128.3684795
+  "مقاس 3xl|340.00": 1798481128.3684795,
+  "هايكفيجين كاميرا شبكه ثابته ds 2cd1027g2h liuf sl|1699.00": 1798482627.79922,
+  "شاحن من ويدبليويو بمنفذ usb متوافق مع ايفون|159.00": 1798482627.79922
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14526": 1798223133.9636374,
-   "Mego_Reviews/35008": 1798223427.5799768,
-   "AmazonEgyptOffers/24487": 1798223427.5799768,
    "Mego_Reviews/35009": 1798223744.262781,
    "Deals3alMashy/19782": 1798223744.262781,
    "AmazonEgyptOffers/24488": 1798223744.262781,
@@ -18055,7 +18058,9 @@
    "Mego_Reviews/35145": 1798481128.3684795,
    "EgyDiscounts/14654": 1798481128.3684795,
    "AmazonEgyptOffers/24666": 1798481431.3063278,
-   "Mego_Reviews/35146": 1798481748.0109453
+   "Mego_Reviews/35146": 1798481748.0109453,
+   "Deals3alMashy/20000": 1798482627.79922,
+   "Deals3alMashy/20001": 1798482627.79922
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20070,23 +20075,23 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 4980,
+    "lead_read.Mego_Reviews": 5000,
     "lead_new.Mego_Reviews": 51,
-    "lead_read.Deals3alMashy": 5120,
-    "lead_new.Deals3alMashy": 59,
-    "lead_read.EgyDiscounts": 2964,
+    "lead_read.Deals3alMashy": 5140,
+    "lead_new.Deals3alMashy": 61,
+    "lead_read.EgyDiscounts": 2978,
     "lead_new.EgyDiscounts": 32,
     "direct_split": 80,
     "skip_on_channel": 80,
     "direct_skip_fingerprint": 2,
-    "lead_read.AmazonEgyptOffers": 4980,
+    "lead_read.AmazonEgyptOffers": 5000,
     "lead_new.AmazonEgyptOffers": 73,
     "direct_skip_review": 18,
     "direct_image_source_split": 13,
     "lead_published.EgyDiscounts": 9,
-    "direct_single": 78,
-    "fb_skipped_cap": 83,
-    "direct_image_source": 76,
+    "direct_single": 80,
+    "fb_skipped_cap": 85,
+    "direct_image_source": 78,
     "lead_published.Mego_Reviews": 27,
     "direct_grouped": 11,
     "lead_published.AmazonEgyptOffers": 21,
@@ -20096,7 +20101,7 @@
     "direct_skip_duplicate_product": 19,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
-    "lead_published.Deals3alMashy": 32,
+    "lead_published.Deals3alMashy": 34,
     "direct_skip_no_product": 1,
     "direct_skip_duplicate_caption": 4,
     "direct_image_none": 1,
@@ -20104,12 +20109,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T20:25:32+02:00",
+   "at": "2026-12-28T20:30:55+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 14,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -28661,6 +28670,14 @@
    "Mego_Reviews/35146": {
     "h": "90a4af3513098760",
     "t": 1798481748.0109453
+   },
+   "Deals3alMashy/20000": {
+    "h": "919998989a705614",
+    "t": 1798482627.79922
+   },
+   "Deals3alMashy/20001": {
+    "h": "bfe981e3f46bd578",
+    "t": 1798482627.79922
    }
   },
   "done": {
@@ -41066,6 +41083,24 @@
       "price": 456.0
      }
     }
+   },
+   "Deals3alMashy/20000": {
+    "t": 1798482627.79922,
+    "deals": {
+     "B0FQJSCHCY": {
+      "seg": "34cc8ea5b899fe39",
+      "price": 1699.0
+     }
+    }
+   },
+   "Deals3alMashy/20001": {
+    "t": 1798482627.79922,
+    "deals": {
+     "B0CKFFXL28": {
+      "seg": "206e47d80defe944",
+      "price": 159.0
+     }
+    }
    }
   },
   "repairs": {
@@ -41099,28 +41134,6 @@
    }
   },
   "published": {
-   "3930": {
-    "fp": "مصباح يدوي led 40 واط ابيض 6500 كلفن|175.00",
-    "hash": "62108668f069480a",
-    "t": 1798192529.4768102,
-    "asin": "B0F4RSH1TJ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0F4RSH1TJ?th=1&tag=offershunte0f-21",
-    "price": 175.0,
-    "list_price": 257.0,
-    "disc": 31
-   },
-   "3931": {
-    "fp": "مكواه بخار من بلاك اند ديكر، بقوه 1200|1819.00",
-    "hash": "a531c505b9406c12",
-    "t": 1798192529.4768102,
-    "asin": "B07MWK31LN",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07MWK31LN?tag=offershunte0f-21",
-    "price": 1819.0,
-    "list_price": 4022.0,
-    "disc": 54
-   },
    "3932": {
     "fp": "شريط قياس فولاذي توتال tmt126351 متر، مقاس 5|132.00",
     "hash": "e9a81f7fe570877e",
@@ -46598,6 +46611,28 @@
     "price": 340.0,
     "list_price": null,
     "disc": 0
+   },
+   "4430": {
+    "fp": "هايكفيجين كاميرا شبكه ثابته ds 2cd1027g2h liuf sl|1699.00",
+    "hash": "b4859289860f7c82",
+    "t": 1798482627.79922,
+    "asin": "B0FQJSCHCY",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FQJSCHCY?th=1&psc=1&tag=offershunte0f-21",
+    "price": 1699.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4431": {
+    "fp": "شاحن من ويدبليويو بمنفذ usb متوافق مع ايفون|159.00",
+    "hash": "721318ff5cb0aa88",
+    "t": 1798482627.79922,
+    "asin": "B0CKFFXL28",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CKFFXL28?th=1&tag=offershunte0f-21",
+    "price": 159.0,
+    "list_price": 275.0,
+    "disc": 42
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -60102,6 +60137,69 @@
    "price": 340.0,
    "t": 1798481128.3684795,
    "asin": "B0BG6BMJPZ"
+  },
+  "B0FQJSCHCY": {
+   "tokens": [
+    "هايكفيجين",
+    "كاميرا",
+    "شبكه",
+    "ثابته",
+    "ds",
+    "2cd1027g2h",
+    "liuf",
+    "sl",
+    "بدقه",
+    "ميجابكسل",
+    "من",
+    "كولورفو",
+    "ضوء",
+    "هايبرد",
+    "ذكي",
+    "صوت",
+    "ثنايي",
+    "الاتجاه",
+    "رويه",
+    "ليليه",
+    "ملونه",
+    "كامله",
+    "265",
+    "تصنيف",
+    "ip67",
+    "لمقاومه",
+    "المياه",
+    "والغبار"
+   ],
+   "price": 1699.0,
+   "t": 1798482627.79922,
+   "asin": "B0FQJSCHCY"
+  },
+  "B0CKFFXL28": {
+   "tokens": [
+    "شاحن",
+    "من",
+    "ويدبليويو",
+    "بمنفذ",
+    "usb",
+    "متوافق",
+    "مع",
+    "ايفون",
+    "وهواتف",
+    "اندرويد",
+    "منفذ",
+    "واحد",
+    "20",
+    "واط",
+    "شحن",
+    "سريع",
+    "مع",
+    "حمايه",
+    "ذكيه",
+    "وتصميم",
+    "مدمج"
+   ],
+   "price": 159.0,
+   "t": 1798482627.79922,
+   "asin": "B0CKFFXL28"
   }
  },
  "price_history": {
