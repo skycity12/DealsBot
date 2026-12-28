@@ -14195,6 +14195,10 @@
   "B0DWLZ36R2": {
    "price": 30.0,
    "t": 1798468850.1122763
+  },
+  "B08WJLB7GP": {
+   "price": 40.0,
+   "t": 1798469439.9586065
   }
  },
  "fps": {
@@ -17352,12 +17356,11 @@
   "مزيل عرق سايل من يوليشس برايحه لاكتيك اسيد|123.00": 1798467944.3931768,
   "جل الصبار من امتنان، 140 مل|67.00": 1798467944.3931768,
   "لعبه مطابقه اشكال والوان البيض للاطفال الصغار، العاب|112.00": 1798468247.2941017,
-  "ديفا سايل الاستحمام 250 مل عطر الطبيعه|30.00": 1798468843.601182
+  "ديفا سايل الاستحمام 250 مل عطر الطبيعه|30.00": 1798468843.601182,
+  "منظف ارضيات ماكسيل ماجيك 1 لتر|40.00": 1798469431.3526094
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19756": 1798210228.9756222,
-   "EgyDiscounts/14514": 1798210228.9756222,
    "EgyDiscounts/14515": 1798210531.605791,
    "Deals3alMashy/19757": 1798210827.7809553,
    "Deals3alMashy/19758": 1798210827.7809553,
@@ -17984,7 +17987,8 @@
    "AmazonEgyptOffers/24657": 1798468534.2791784,
    "AmazonEgyptOffers/24658": 1798468534.2791784,
    "AmazonEgyptOffers/24659": 1798468843.601182,
-   "AmazonEgyptOffers/24660": 1798468843.601182
+   "AmazonEgyptOffers/24660": 1798468843.601182,
+   "EgyDiscounts/14648": 1798469431.3526094
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19999,21 +20003,21 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 4100,
+    "lead_read.Mego_Reviews": 4120,
     "lead_new.Mego_Reviews": 41,
-    "lead_read.Deals3alMashy": 4240,
+    "lead_read.Deals3alMashy": 4260,
     "lead_new.Deals3alMashy": 40,
-    "lead_read.EgyDiscounts": 2264,
-    "lead_new.EgyDiscounts": 20,
-    "direct_split": 46,
+    "lead_read.EgyDiscounts": 2280,
+    "lead_new.EgyDiscounts": 21,
+    "direct_split": 51,
     "skip_on_channel": 57,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 4100,
+    "lead_read.AmazonEgyptOffers": 4120,
     "lead_new.AmazonEgyptOffers": 66,
     "direct_skip_review": 15,
-    "direct_image_source_split": 8,
-    "lead_published.EgyDiscounts": 4,
-    "direct_single": 55,
+    "direct_image_source_split": 9,
+    "lead_published.EgyDiscounts": 5,
+    "direct_single": 56,
     "fb_skipped_cap": 61,
     "direct_image_source": 56,
     "lead_published.Mego_Reviews": 20,
@@ -20026,18 +20030,24 @@
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
     "lead_published.Deals3alMashy": 21,
-    "direct_skip_no_product": 1
+    "direct_skip_no_product": 1,
+    "direct_skip_duplicate_caption": 4
    }
   },
   "last_run": {
-   "at": "2026-12-28T16:45:35+02:00",
+   "at": "2026-12-28T16:51:21+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 5,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "direct_skip_duplicate_caption": 4,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -28435,6 +28445,10 @@
    "AmazonEgyptOffers/24660": {
     "h": "54d80c0b552553a7",
     "t": 1798468843.601182
+   },
+   "EgyDiscounts/14648": {
+    "h": "0140c339a84251ad",
+    "t": 1798469431.3526094
    }
   },
   "done": {
@@ -40438,6 +40452,31 @@
       "price": 27.0
      }
     }
+   },
+   "EgyDiscounts/14648": {
+    "t": 1798469431.3526094,
+    "deals": {
+     "B08WJLB7GP": {
+      "seg": "a6c8799a812bf6a0",
+      "price": 40.0
+     },
+     "B08WJJFCMW": {
+      "seg": "2f644af79c945026",
+      "price": 40.0
+     },
+     "B08WJMVT9Y": {
+      "seg": "5dc3c2ad27674123",
+      "price": 40.0
+     },
+     "B0B6WT66H8": {
+      "seg": "8a100002916825b2",
+      "price": 40.0
+     },
+     "B08WJMKDFH": {
+      "seg": "64eb93af1d83456d",
+      "price": 40.0
+     }
+    }
    }
   },
   "repairs": {
@@ -40465,17 +40504,6 @@
    }
   },
   "published": {
-   "3905": {
-    "fp": "كريم اساس سايل سوبر ستاي من ميبلين نيويورك،|453.00",
-    "hash": "19829ce5b09a81b3",
-    "t": 1798153829.7267227,
-    "asin": "B0D8JFL1ZB",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D8JFL1ZB?tag=offershunte0f-21",
-    "price": 453.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3906": {
     "fp": "احمر شفاه ستاي تيدي تينت نود من مايبيلين|385.00",
     "hash": "790615c39bc2a937",
@@ -45962,6 +45990,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DWLZ36R2?tag=offershunte0f-21",
     "price": 30.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4405": {
+    "fp": "منظف ارضيات ماكسيل ماجيك 1 لتر|40.00",
+    "hash": "81384863a3ac0ccc",
+    "t": 1798469431.3526094,
+    "asin": "B08WJLB7GP",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B08WJLB7GP?th=1&tag=offershunte0f-21",
+    "price": 40.0,
     "list_price": null,
     "disc": 0
    }
@@ -59168,6 +59207,18 @@
    "price": 30.0,
    "t": 1798468843.601182,
    "asin": "B0DWLZ36R2"
+  },
+  "B08WJLB7GP": {
+   "tokens": [
+    "منظف",
+    "ارضيات",
+    "ماكسيل",
+    "ماجيك",
+    "لتر"
+   ],
+   "price": 40.0,
+   "t": 1798469431.3526094,
+   "asin": "B08WJLB7GP"
   }
  },
  "price_history": {
