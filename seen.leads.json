@@ -12490,7 +12490,7 @@
   },
   "grp:f2549cf41cf8671c": {
    "price": 1.0,
-   "t": 1798128055.4362237
+   "t": 1798501246.0033782
   },
   "B0BSXT4X3G": {
    "price": 89.0,
@@ -18162,7 +18162,8 @@
    "Deals3alMashy/20025": 1798500028.1305282,
    "AmazonEgyptOffers/24681": 1798500331.4617155,
    "AmazonEgyptOffers/24682": 1798500331.4617155,
-   "AmazonEgyptOffers/24683": 1798500331.4617155
+   "AmazonEgyptOffers/24683": 1798500331.4617155,
+   "Deals3alMashy/20026": 1798501239.2703133
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20188,33 +20189,37 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 400,
+    "lead_read.Mego_Reviews": 420,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 400,
-    "lead_new.Deals3alMashy": 16,
-    "lead_read.EgyDiscounts": 261,
+    "lead_read.Deals3alMashy": 420,
+    "lead_new.Deals3alMashy": 17,
+    "lead_read.EgyDiscounts": 274,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 400,
+    "lead_read.AmazonEgyptOffers": 420,
     "lead_new.AmazonEgyptOffers": 18,
     "skip_on_channel": 6,
-    "direct_image_source": 17,
-    "lead_published.Deals3alMashy": 11,
+    "direct_image_source": 18,
+    "lead_published.Deals3alMashy": 12,
     "direct_single": 16,
-    "fb_skipped_cap": 17,
+    "fb_skipped_cap": 18,
     "direct_deferred_run_cap": 10,
     "lead_published.AmazonEgyptOffers": 6,
-    "direct_grouped": 1,
+    "direct_grouped": 2,
     "direct_skip_review": 1,
     "direct_skip_no_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-29T01:35:40+02:00",
+   "at": "2026-12-29T01:40:53+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 13,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -28974,6 +28979,10 @@
    "AmazonEgyptOffers/24683": {
     "h": "6951ecd7c3405869",
     "t": 1798500331.4617155
+   },
+   "Deals3alMashy/20026": {
+    "h": "4beecfc9e3734efd",
+    "t": 1798501239.2703133
    }
   },
   "done": {
@@ -41866,6 +41875,15 @@
       "price": 28698.81
      }
     }
+   },
+   "Deals3alMashy/20026": {
+    "t": 1798501239.2703133,
+    "deals": {
+     "grp:f2549cf41cf8671c": {
+      "seg": "e1d314698ffff5a2",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -41899,17 +41917,6 @@
    }
   },
   "published": {
-   "3970": {
-    "fp": "ده متوفر بنصف|845.00",
-    "hash": "faca171dc6c2d1f9",
-    "t": 1798210531.605791,
-    "asin": "B0H7SRH9XD",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H7SRH9XD?tag=offershunte0f-21",
-    "price": 845.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3971": {
     "fp": "مكواه بخار للملابس من بلاك اند ديكر، 2|6477.00",
     "hash": "6410ccfaddbf2c14",
@@ -47396,6 +47403,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CN4VLLRD?tag=offershunte0f-21",
     "price": 28698.81,
+    "list_price": null,
+    "disc": 0
+   },
+   "4470": {
+    "fp": null,
+    "hash": "45da23628b425b1e",
+    "t": 1798501239.2703133,
+    "asin": "grp:f2549cf41cf8671c",
+    "img": "source",
+    "link": "https://www.amazon.eg/promotion/psp/A2D00MJCYQYL9Y?tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
