@@ -14327,6 +14327,10 @@
   "B0DWMG8F8D": {
    "price": 60.0,
    "t": 1798497354.3056867
+  },
+  "B0DYZS7XZ7": {
+   "price": 114.0,
+   "t": 1798497644.0814173
   }
  },
  "fps": {
@@ -17530,7 +17534,8 @@
   "طقم ملابس داخليه لوسي مكون من توب بنصف|123.05": 1798496742.8133218,
   "حلو الشام ام علي بالمكسرات 150 جم|49.50": 1798496742.8133218,
   "سالوبيت بكباسين باكمام طويله للاولاد من جوكي ام|201.31": 1798497027.7788587,
-  "ديفا ميني منظف رغوي 480 مل رايحه بابلي|60.00": 1798497345.596401
+  "ديفا ميني منظف رغوي 480 مل رايحه بابلي|60.00": 1798497345.596401,
+  "كريم تبييض وندرلاست من هيرباميد 50 مل|114.00": 1798497637.3905134
  },
  "leads": {
   "posts": {
@@ -18118,7 +18123,8 @@
    "AmazonEgyptOffers/24677": 1798497027.7788587,
    "AmazonEgyptOffers/24678": 1798497027.7788587,
    "AmazonEgyptOffers/24679": 1798497027.7788587,
-   "AmazonEgyptOffers/24680": 1798497345.596401
+   "AmazonEgyptOffers/24680": 1798497345.596401,
+   "Deals3alMashy/20015": 1798497637.3905134
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20144,39 +20150,39 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 160,
+    "lead_read.Mego_Reviews": 180,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 160,
-    "lead_new.Deals3alMashy": 5,
-    "lead_read.EgyDiscounts": 105,
+    "lead_read.Deals3alMashy": 180,
+    "lead_new.Deals3alMashy": 6,
+    "lead_read.EgyDiscounts": 118,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 160,
+    "lead_read.AmazonEgyptOffers": 180,
     "lead_new.AmazonEgyptOffers": 15,
     "skip_on_channel": 4,
-    "direct_image_source": 7,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 6,
-    "fb_skipped_cap": 7,
+    "direct_image_source": 8,
+    "lead_published.Deals3alMashy": 3,
+    "direct_single": 7,
+    "fb_skipped_cap": 8,
     "direct_deferred_run_cap": 10,
     "lead_published.AmazonEgyptOffers": 5,
     "direct_grouped": 1
    }
   },
   "last_run": {
-   "at": "2026-12-29T00:36:03+02:00",
+   "at": "2026-12-29T00:40:54+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 13,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -28876,6 +28882,10 @@
    "AmazonEgyptOffers/24680": {
     "h": "2f48685f7f2985b9",
     "t": 1798497345.596401
+   },
+   "Deals3alMashy/20015": {
+    "h": "9887be9a2891a573",
+    "t": 1798497637.3905134
    }
   },
   "done": {
@@ -41651,6 +41661,15 @@
       "price": 60.0
      }
     }
+   },
+   "Deals3alMashy/20015": {
+    "t": 1798497637.3905134,
+    "deals": {
+     "B0DYZS7XZ7": {
+      "seg": "57212678e3b4e512",
+      "price": 114.0
+     }
+    }
    }
   },
   "repairs": {
@@ -41684,17 +41703,6 @@
    }
   },
   "published": {
-   "3960": {
-    "fp": "اكسترا هايجين مناديل مبلله ماييه للاطفال اكسترا ترطيب|122.00",
-    "hash": "568e1b0ff853f44f",
-    "t": 1798208130.8063092,
-    "asin": "B0HLM36L49",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HLM36L49?th=1&psc=1&tag=offershunte0f-21",
-    "price": 122.0,
-    "list_price": 159.0,
-    "disc": 23
-   },
    "3961": {
     "fp": "ماكينه تحضير القهوه التركيه بقدره 600 وات وسعه|765.00",
     "hash": "c682e8d60c746aaa",
@@ -47183,6 +47191,17 @@
     "price": 60.0,
     "list_price": null,
     "disc": 0
+   },
+   "4460": {
+    "fp": "كريم تبييض وندرلاست من هيرباميد 50 مل|114.00",
+    "hash": "0ed508db368139e2",
+    "t": 1798497637.3905134,
+    "asin": "B0DYZS7XZ7",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DYZS7XZ7?tag=offershunte0f-21",
+    "price": 114.0,
+    "list_price": 212.0,
+    "disc": 46
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -61145,6 +61164,20 @@
    "price": 60.0,
    "t": 1798497345.596401,
    "asin": "B0DWMG8F8D"
+  },
+  "B0DYZS7XZ7": {
+   "tokens": [
+    "كريم",
+    "تبييض",
+    "وندرلاست",
+    "من",
+    "هيرباميد",
+    "50",
+    "مل"
+   ],
+   "price": 114.0,
+   "t": 1798497637.3905134,
+   "asin": "B0DYZS7XZ7"
   }
  },
  "price_history": {
