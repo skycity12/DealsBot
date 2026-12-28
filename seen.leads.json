@@ -14095,6 +14095,10 @@
   "B08WJLBSD8": {
    "price": 260.0,
    "t": 1798458659.1129034
+  },
+  "B08DJMJQSQ": {
+   "price": 841.0,
+   "t": 1798459251.4572341
   }
  },
  "fps": {
@@ -17232,7 +17236,8 @@
   "2 مزيل عرق سايل من بوديليشس برايحه وردي|65.00": 1798457137.709976,
   "حزام رجالي تكتيكي من قماش مقاس موحد قابل|120.00": 1798457429.7783368,
   "دفايه رجالي من دايس|340.00": 1798458641.461455,
-  "30 قرص غسالات اطباق maxell magic 30|260.00": 1798458641.461455
+  "30 قرص غسالات اطباق maxell magic 30|260.00": 1798458641.461455,
+  "ماكينه حلاقه الانف والاذن المقاومه للماء سلسله 3000|841.00": 1798459245.845466
  },
  "leads": {
   "posts": {
@@ -17853,7 +17858,8 @@
    "Deals3alMashy/19952": 1798458936.163341,
    "Deals3alMashy/19953": 1798458936.163341,
    "Deals3alMashy/19954": 1798458936.163341,
-   "EgyDiscounts/14638": 1798458936.163341
+   "EgyDiscounts/14638": 1798458936.163341,
+   "Deals3alMashy/19955": 1798459245.845466
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19868,23 +19874,23 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 3420,
+    "lead_read.Mego_Reviews": 3440,
     "lead_new.Mego_Reviews": 31,
-    "lead_read.Deals3alMashy": 3420,
-    "lead_new.Deals3alMashy": 12,
-    "lead_read.EgyDiscounts": 1748,
+    "lead_read.Deals3alMashy": 3440,
+    "lead_new.Deals3alMashy": 13,
+    "lead_read.EgyDiscounts": 1762,
     "lead_new.EgyDiscounts": 14,
     "direct_split": 33,
     "skip_on_channel": 29,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 3420,
+    "lead_read.AmazonEgyptOffers": 3440,
     "lead_new.AmazonEgyptOffers": 36,
     "direct_skip_review": 7,
     "direct_image_source_split": 8,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 33,
-    "fb_skipped_cap": 34,
-    "direct_image_source": 27,
+    "direct_single": 34,
+    "fb_skipped_cap": 35,
+    "direct_image_source": 28,
     "lead_published.Mego_Reviews": 17,
     "direct_grouped": 3,
     "lead_published.AmazonEgyptOffers": 11,
@@ -19894,21 +19900,23 @@
     "direct_skip_duplicate_product": 9,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
-    "lead_published.Deals3alMashy": 4,
+    "lead_published.Deals3alMashy": 5,
     "direct_skip_no_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-28T13:55:41+02:00",
+   "at": "2026-12-28T14:01:00+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
-    "skip_on_channel": 3,
-    "direct_skip_no_product": 1,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 14,
-    "lead_new.EgyDiscounts": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -28058,6 +28066,10 @@
    "EgyDiscounts/14638": {
     "h": "68b7b55ce5ec5cbf",
     "t": 1798458936.163341
+   },
+   "Deals3alMashy/19955": {
+    "h": "1a33c5acae47a641",
+    "t": 1798459245.845466
    }
   },
   "done": {
@@ -39475,6 +39487,15 @@
       "price": 260.0
      }
     }
+   },
+   "Deals3alMashy/19955": {
+    "t": 1798459245.845466,
+    "deals": {
+     "B08DJMJQSQ": {
+      "seg": "b24bb38186f7c9e9",
+      "price": 841.0
+     }
+    }
    }
   },
   "repairs": {
@@ -39502,17 +39523,6 @@
    }
   },
   "published": {
-   "3877": {
-    "fp": "ليب جلوس لونا، رقم 49|99.00",
-    "hash": "4087ee5de18df8b7",
-    "t": 1798145727.7388096,
-    "asin": "B0FG38HCTY",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0FG38HCTY?tag=offershunte0f-21",
-    "price": 99.0,
-    "list_price": 255.0,
-    "disc": 61
-   },
    "3878": {
     "fp": null,
     "hash": "7da447a55272844a",
@@ -45001,6 +45011,17 @@
     "price": 260.0,
     "list_price": null,
     "disc": 0
+   },
+   "4377": {
+    "fp": "ماكينه حلاقه الانف والاذن المقاومه للماء سلسله 3000|841.00",
+    "hash": "6efc177b88d333a0",
+    "t": 1798459245.845466,
+    "asin": "B08DJMJQSQ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08DJMJQSQ?tag=offershunte0f-21",
+    "price": 841.0,
+    "list_price": 1737.0,
+    "disc": 51
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -57854,6 +57875,25 @@
    "price": 260.0,
    "t": 1798458641.461455,
    "asin": "B08WJLBSD8"
+  },
+  "B08DJMJQSQ": {
+   "tokens": [
+    "ماكينه",
+    "حلاقه",
+    "الانف",
+    "والاذن",
+    "المقاومه",
+    "للماء",
+    "سلسله",
+    "3000",
+    "من",
+    "فيليبس",
+    "nt3650",
+    "16"
+   ],
+   "price": 841.0,
+   "t": 1798459245.845466,
+   "asin": "B08DJMJQSQ"
   }
  },
  "price_history": {
