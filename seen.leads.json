@@ -18013,7 +18013,9 @@
    "Mego_Reviews/35139": 1798474864.9908953,
    "Mego_Reviews/35140": 1798474864.9908953,
    "EgyDiscounts/14652": 1798474864.9908953,
-   "Deals3alMashy/19991": 1798475427.3684456
+   "Deals3alMashy/19991": 1798475427.3684456,
+   "AmazonEgyptOffers/24662": 1798476932.2818053,
+   "AmazonEgyptOffers/24663": 1798476932.2818053
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20028,17 +20030,17 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 4600,
+    "lead_read.Mego_Reviews": 4620,
     "lead_new.Mego_Reviews": 44,
-    "lead_read.Deals3alMashy": 4740,
+    "lead_read.Deals3alMashy": 4760,
     "lead_new.Deals3alMashy": 51,
-    "lead_read.EgyDiscounts": 2664,
+    "lead_read.EgyDiscounts": 2680,
     "lead_new.EgyDiscounts": 29,
     "direct_split": 67,
-    "skip_on_channel": 70,
+    "skip_on_channel": 72,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 4600,
-    "lead_new.AmazonEgyptOffers": 67,
+    "lead_read.AmazonEgyptOffers": 4620,
+    "lead_new.AmazonEgyptOffers": 69,
     "direct_skip_review": 15,
     "direct_image_source_split": 11,
     "lead_published.EgyDiscounts": 7,
@@ -20060,7 +20062,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T18:50:33+02:00",
+   "at": "2026-12-28T18:55:36+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -20069,7 +20071,8 @@
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2,
+    "skip_on_channel": 2
    }
   },
   "block_log": [
@@ -28541,6 +28544,14 @@
    "Deals3alMashy/19991": {
     "h": "0e6dab9fd7a07549",
     "t": 1798475427.3684456
+   },
+   "AmazonEgyptOffers/24662": {
+    "h": "289b6191d8e82c30",
+    "t": 1798476932.2818053
+   },
+   "AmazonEgyptOffers/24663": {
+    "h": "954e7eb42ff57725",
+    "t": 1798476932.2818053
    }
   },
   "done": {
@@ -40740,6 +40751,24 @@
     "deals": {
      "B0CV13QPST": {
       "seg": "4fef1fbaeeb1171d",
+      "price": 3199.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24662": {
+    "t": 1798476932.2818053,
+    "deals": {
+     "B00MTCORQU": {
+      "seg": "1be3890a32cb4a70",
+      "price": 5499.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24663": {
+    "t": 1798476932.2818053,
+    "deals": {
+     "B0CV13QPST": {
+      "seg": "9ec67fe399da60a8",
       "price": 3199.0
      }
     }
