@@ -14087,6 +14087,10 @@
   "B0DJFMDC45": {
    "price": 65.0,
    "t": 1798457155.908281
+  },
+  "B0FHG9Y4R3": {
+   "price": 120.0,
+   "t": 1798457438.0737479
   }
  },
  "fps": {
@@ -17221,7 +17225,8 @@
   "مناديل بيضاء فليكسي عبوه من 3 قطع 500|72.00": 1798456529.8870592,
   "زيت عباد الشمس عافيه 2 2 لتر عبوه|203.00": 1798456827.7277203,
   "مكرونه سباجيتي ايطاليانو 400 جرام|16.00": 1798456827.7277203,
-  "2 مزيل عرق سايل من بوديليشس برايحه وردي|65.00": 1798457137.709976
+  "2 مزيل عرق سايل من بوديليشس برايحه وردي|65.00": 1798457137.709976,
+  "حزام رجالي تكتيكي من قماش مقاس موحد قابل|120.00": 1798457429.7783368
  },
  "leads": {
   "posts": {
@@ -17840,7 +17845,10 @@
    "AmazonEgyptOffers/24635": 1798456827.7277203,
    "AmazonEgyptOffers/24636": 1798456827.7277203,
    "Deals3alMashy/19950": 1798457137.709976,
-   "AmazonEgyptOffers/24637": 1798457137.709976
+   "AmazonEgyptOffers/24637": 1798457137.709976,
+   "Deals3alMashy/19951": 1798457429.7783368,
+   "AmazonEgyptOffers/24638": 1798457429.7783368,
+   "AmazonEgyptOffers/24639": 1798457429.7783368
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19855,26 +19863,26 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 3300,
+    "lead_read.Mego_Reviews": 3320,
     "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 3300,
-    "lead_new.Deals3alMashy": 7,
-    "lead_read.EgyDiscounts": 1669,
+    "lead_read.Deals3alMashy": 3320,
+    "lead_new.Deals3alMashy": 8,
+    "lead_read.EgyDiscounts": 1681,
     "lead_new.EgyDiscounts": 11,
     "direct_split": 31,
-    "skip_on_channel": 25,
+    "skip_on_channel": 26,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 3300,
-    "lead_new.AmazonEgyptOffers": 34,
-    "direct_skip_review": 4,
+    "lead_read.AmazonEgyptOffers": 3320,
+    "lead_new.AmazonEgyptOffers": 36,
+    "direct_skip_review": 5,
     "direct_image_source_split": 8,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 30,
-    "fb_skipped_cap": 31,
-    "direct_image_source": 24,
+    "direct_single": 31,
+    "fb_skipped_cap": 32,
+    "direct_image_source": 25,
     "lead_published.Mego_Reviews": 15,
     "direct_grouped": 3,
-    "lead_published.AmazonEgyptOffers": 10,
+    "lead_published.AmazonEgyptOffers": 11,
     "direct_deferred_run_cap": 16,
     "direct_edited_reprocess": 9,
     "direct_skip_old": 1,
@@ -19885,25 +19893,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T13:26:04+02:00",
+   "at": "2026-12-28T13:30:46+02:00",
    "stats": {
-    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
-    "direct_grouped": 1,
-    "fb_skipped_cap": 2,
+    "direct_skip_review": 1,
     "lead_read.EgyDiscounts": 12,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
+    "lead_new.AmazonEgyptOffers": 2,
+    "skip_on_channel": 1,
+    "direct_image_source": 1,
     "lead_published.AmazonEgyptOffers": 1,
     "direct_single": 1,
-    "direct_deferred_run_cap": 2
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -28011,6 +28016,18 @@
    "AmazonEgyptOffers/24637": {
     "h": "a539d3d57faa72e6",
     "t": 1798457137.709976
+   },
+   "Deals3alMashy/19951": {
+    "h": "ddaa5df39dcc8321",
+    "t": 1798457429.7783368
+   },
+   "AmazonEgyptOffers/24638": {
+    "h": "46cf42fc25eba99e",
+    "t": 1798457429.7783368
+   },
+   "AmazonEgyptOffers/24639": {
+    "h": "87ae399629e446e6",
+    "t": 1798457429.7783368
    }
   },
   "done": {
@@ -39343,6 +39360,33 @@
       "price": 65.0
      }
     }
+   },
+   "Deals3alMashy/19951": {
+    "t": 1798457429.7783368,
+    "deals": {
+     "B0DTK97XVL": {
+      "seg": "aa78de5e55b545ec",
+      "price": 8.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24638": {
+    "t": 1798457429.7783368,
+    "deals": {
+     "B0D967CXLX": {
+      "seg": "57626f83318933f1",
+      "price": 81.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24639": {
+    "t": 1798457429.7783368,
+    "deals": {
+     "B0FHG9Y4R3": {
+      "seg": "fa76147800732bf4",
+      "price": 120.0
+     }
+    }
    }
   },
   "repairs": {
@@ -39370,17 +39414,6 @@
    }
   },
   "published": {
-   "3874": {
-    "fp": "قلم احمر شفاه ديزاير من سيبيل، راسبيري 04|114.00",
-    "hash": "20a8d5a9283c0fee",
-    "t": 1798145525.9625962,
-    "asin": "B09CNQ8NZ8",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B09CNQ8NZ8?th=1&tag=offershunte0f-21",
-    "price": 114.0,
-    "list_price": 250.0,
-    "disc": 54
-   },
    "3875": {
     "fp": "احمر شفاه لونا الكريمي غير اللامع رقم 959|107.00",
     "hash": "9dfa3c7153325251",
@@ -44867,6 +44900,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DJFMDC45?tag=offershunte0f-21",
     "price": 65.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4374": {
+    "fp": "حزام رجالي تكتيكي من قماش مقاس موحد قابل|120.00",
+    "hash": "48c27d55bc66f2c3",
+    "t": 1798457429.7783368,
+    "asin": "B0FHG9Y4R3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FHG9Y4R3?th=1&tag=offershunte0f-21",
+    "price": 120.0,
     "list_price": null,
     "disc": 0
    }
@@ -57679,6 +57723,24 @@
    "price": 65.0,
    "t": 1798457137.709976,
    "asin": "B0DJFMDC45"
+  },
+  "B0FHG9Y4R3": {
+   "tokens": [
+    "حزام",
+    "رجالي",
+    "تكتيكي",
+    "من",
+    "قماش",
+    "مقاس",
+    "موحد",
+    "قابل",
+    "للتعديل",
+    "من",
+    "motevia"
+   ],
+   "price": 120.0,
+   "t": 1798457429.7783368,
+   "asin": "B0FHG9Y4R3"
   }
  },
  "price_history": {
