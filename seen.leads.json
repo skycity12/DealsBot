@@ -14263,6 +14263,10 @@
   "B0FQJSCHCY": {
    "price": 1699.0,
    "t": 1798482634.6657393
+  },
+  "B096R3VF9N": {
+   "price": 106.0,
+   "t": 1798482936.533247
   }
  },
  "fps": {
@@ -17443,13 +17447,11 @@
   "ساعه للنساء من دانيال كلاين|848.00": 1798481128.3684795,
   "مقاس 3xl|340.00": 1798481128.3684795,
   "هايكفيجين كاميرا شبكه ثابته ds 2cd1027g2h liuf sl|1699.00": 1798482627.79922,
-  "شاحن من ويدبليويو بمنفذ usb متوافق مع ايفون|159.00": 1798482627.79922
+  "شاحن من ويدبليويو بمنفذ usb متوافق مع ايفون|159.00": 1798482627.79922,
+  "مجموعه شنط تخزين للسفر مكونه من 6 قطع|106.00": 1798482929.7083652
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35009": 1798223744.262781,
-   "Deals3alMashy/19782": 1798223744.262781,
-   "AmazonEgyptOffers/24488": 1798223744.262781,
    "Deals3alMashy/19783": 1798224026.4170403,
    "Deals3alMashy/19784": 1798224026.4170403,
    "AmazonEgyptOffers/24489": 1798224026.4170403,
@@ -18060,7 +18062,8 @@
    "AmazonEgyptOffers/24666": 1798481431.3063278,
    "Mego_Reviews/35146": 1798481748.0109453,
    "Deals3alMashy/20000": 1798482627.79922,
-   "Deals3alMashy/20001": 1798482627.79922
+   "Deals3alMashy/20001": 1798482627.79922,
+   "Deals3alMashy/20002": 1798482929.7083652
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20075,23 +20078,23 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 5000,
+    "lead_read.Mego_Reviews": 5020,
     "lead_new.Mego_Reviews": 51,
-    "lead_read.Deals3alMashy": 5140,
-    "lead_new.Deals3alMashy": 61,
-    "lead_read.EgyDiscounts": 2978,
+    "lead_read.Deals3alMashy": 5160,
+    "lead_new.Deals3alMashy": 62,
+    "lead_read.EgyDiscounts": 2992,
     "lead_new.EgyDiscounts": 32,
     "direct_split": 80,
     "skip_on_channel": 80,
     "direct_skip_fingerprint": 2,
-    "lead_read.AmazonEgyptOffers": 5000,
+    "lead_read.AmazonEgyptOffers": 5020,
     "lead_new.AmazonEgyptOffers": 73,
     "direct_skip_review": 18,
     "direct_image_source_split": 13,
     "lead_published.EgyDiscounts": 9,
-    "direct_single": 80,
-    "fb_skipped_cap": 85,
-    "direct_image_source": 78,
+    "direct_single": 81,
+    "fb_skipped_cap": 86,
+    "direct_image_source": 79,
     "lead_published.Mego_Reviews": 27,
     "direct_grouped": 11,
     "lead_published.AmazonEgyptOffers": 21,
@@ -20101,7 +20104,7 @@
     "direct_skip_duplicate_product": 19,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
-    "lead_published.Deals3alMashy": 34,
+    "lead_published.Deals3alMashy": 35,
     "direct_skip_no_product": 1,
     "direct_skip_duplicate_caption": 4,
     "direct_image_none": 1,
@@ -20109,16 +20112,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T20:30:55+02:00",
+   "at": "2026-12-28T20:35:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 14,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -28678,6 +28681,10 @@
    "Deals3alMashy/20001": {
     "h": "bfe981e3f46bd578",
     "t": 1798482627.79922
+   },
+   "Deals3alMashy/20002": {
+    "h": "ebf3fab4d5afbbce",
+    "t": 1798482929.7083652
    }
   },
   "done": {
@@ -41101,6 +41108,15 @@
       "price": 159.0
      }
     }
+   },
+   "Deals3alMashy/20002": {
+    "t": 1798482929.7083652,
+    "deals": {
+     "B096R3VF9N": {
+      "seg": "d88edb289d593666",
+      "price": 106.0
+     }
+    }
    }
   },
   "repairs": {
@@ -41134,17 +41150,6 @@
    }
   },
   "published": {
-   "3932": {
-    "fp": "شريط قياس فولاذي توتال tmt126351 متر، مقاس 5|132.00",
-    "hash": "e9a81f7fe570877e",
-    "t": 1798195528.63941,
-    "asin": "B0CMXS7RJH",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CMXS7RJH?psc=1&tag=offershunte0f-21",
-    "price": 132.0,
-    "list_price": 174.0,
-    "disc": 24
-   },
    "3933": {
     "fp": "مفرمه 1 5 لتر من فريش، موديل ch|985.00",
     "hash": "c07a4ab524d7f3d2",
@@ -46633,6 +46638,17 @@
     "price": 159.0,
     "list_price": 275.0,
     "disc": 42
+   },
+   "4432": {
+    "fp": "مجموعه شنط تخزين للسفر مكونه من 6 قطع|106.00",
+    "hash": "4a9c54f89461d364",
+    "t": 1798482929.7083652,
+    "asin": "B096R3VF9N",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B096R3VF9N?th=1&tag=offershunte0f-21",
+    "price": 106.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -60200,6 +60216,30 @@
    "price": 159.0,
    "t": 1798482627.79922,
    "asin": "B0CKFFXL28"
+  },
+  "B096R3VF9N": {
+   "tokens": [
+    "مجموعه",
+    "شنط",
+    "تخزين",
+    "للسفر",
+    "مكونه",
+    "من",
+    "قطع",
+    "منظم",
+    "لتغليف",
+    "الملابس",
+    "قماش",
+    "شبكيه",
+    "نايلون",
+    "مقاومه",
+    "للماء",
+    "شفافه",
+    "ازرق"
+   ],
+   "price": 106.0,
+   "t": 1798482929.7083652,
+   "asin": "B096R3VF9N"
   }
  },
  "price_history": {
