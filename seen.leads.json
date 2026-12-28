@@ -14291,6 +14291,14 @@
   "B0922ZC1NZ": {
    "price": 1316.9,
    "t": 1798487456.5717494
+  },
+  "B0998JC3XR": {
+   "price": 121.9,
+   "t": 1798487735.8729138
+  },
+  "B0FKK54DTQ": {
+   "price": 17.98,
+   "t": 1798487748.2439058
   }
  },
  "fps": {
@@ -17479,11 +17487,12 @@
   "طقم نسايي كاجوال من ريد سيركل يتكون من|311.00": 1798484129.705519,
   "او دو بارفان فريشي انفيكتوس جولد r146 للرجال|412.00": 1798484442.1523705,
   "نفس الطقم السابق بدون كبه|2155.00": 1798486532.6465433,
-  "مكواه بخار للملابس سويفت من سوكاني|1316.90": 1798487433.0081913
+  "مكواه بخار للملابس سويفت من سوكاني|1316.90": 1798487433.0081913,
+  "حبوب قمح الشيكولاته شوكابيك من نستله 375 جم|121.90": 1798487725.807379,
+  "شاي اسود من العروسه 40 جم عبوه من|17.98": 1798487725.807379
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35012": 1798228526.6133301,
    "Mego_Reviews/35013": 1798229128.114309,
    "EgyDiscounts/14532": 1798228830.792368,
    "AmazonEgyptOffers/24497": 1798228830.792368,
@@ -18078,7 +18087,9 @@
    "Deals3alMashy/20005": 1798484442.1523705,
    "EgyDiscounts/14660": 1798486532.6465433,
    "AmazonEgyptOffers/24668": 1798487433.0081913,
-   "AmazonEgyptOffers/24669": 1798487433.0081913
+   "AmazonEgyptOffers/24669": 1798487433.0081913,
+   "AmazonEgyptOffers/24670": 1798487725.807379,
+   "AmazonEgyptOffers/24671": 1798487725.807379
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20093,27 +20104,27 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 5320,
+    "lead_read.Mego_Reviews": 5340,
     "lead_new.Mego_Reviews": 56,
-    "lead_read.Deals3alMashy": 5460,
+    "lead_read.Deals3alMashy": 5480,
     "lead_new.Deals3alMashy": 65,
-    "lead_read.EgyDiscounts": 3202,
+    "lead_read.EgyDiscounts": 3216,
     "lead_new.EgyDiscounts": 34,
     "direct_split": 92,
     "skip_on_channel": 84,
     "direct_skip_fingerprint": 2,
-    "lead_read.AmazonEgyptOffers": 5320,
-    "lead_new.AmazonEgyptOffers": 78,
+    "lead_read.AmazonEgyptOffers": 5340,
+    "lead_new.AmazonEgyptOffers": 81,
     "direct_skip_review": 23,
     "direct_image_source_split": 16,
     "lead_published.EgyDiscounts": 11,
-    "direct_single": 90,
-    "fb_skipped_cap": 96,
-    "direct_image_source": 86,
+    "direct_single": 92,
+    "fb_skipped_cap": 98,
+    "direct_image_source": 88,
     "lead_published.Mego_Reviews": 30,
     "direct_grouped": 12,
-    "lead_published.AmazonEgyptOffers": 24,
-    "direct_deferred_run_cap": 38,
+    "lead_published.AmazonEgyptOffers": 26,
+    "direct_deferred_run_cap": 39,
     "direct_edited_reprocess": 13,
     "direct_skip_old": 1,
     "direct_skip_duplicate_product": 19,
@@ -20127,7 +20138,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T21:51:09+02:00",
+   "at": "2026-12-28T21:55:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -20136,13 +20147,12 @@
     "lead_read.EgyDiscounts": 14,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4,
+    "lead_new.AmazonEgyptOffers": 3,
     "direct_image_source": 2,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_grouped": 1,
+    "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_single": 1,
-    "direct_deferred_run_cap": 2
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -28746,6 +28756,14 @@
    "AmazonEgyptOffers/24669": {
     "h": "c9cc498c888302f7",
     "t": 1798487433.0081913
+   },
+   "AmazonEgyptOffers/24670": {
+    "h": "4862a307d723c228",
+    "t": 1798487725.807379
+   },
+   "AmazonEgyptOffers/24671": {
+    "h": "0bbea1c90e787046",
+    "t": 1798487725.807379
    }
   },
   "done": {
@@ -41293,6 +41311,24 @@
       "price": 1316.9
      }
     }
+   },
+   "AmazonEgyptOffers/24670": {
+    "t": 1798487725.807379,
+    "deals": {
+     "B0998JC3XR": {
+      "seg": "fd204e00e136532c",
+      "price": 121.9
+     }
+    }
+   },
+   "AmazonEgyptOffers/24671": {
+    "t": 1798487725.807379,
+    "deals": {
+     "B0FKK54DTQ": {
+      "seg": "90a5df51dc29cd84",
+      "price": 17.98
+     }
+    }
    }
   },
   "repairs": {
@@ -41326,28 +41362,6 @@
    }
   },
   "published": {
-   "3943": {
-    "fp": "صويا صوص من ثمار 250 مل|31.00",
-    "hash": "4084d5c186c10e3e",
-    "t": 1798201231.0872371,
-    "asin": "B0D1LQF89M",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0D1LQF89M?tag=offershunte0f-21",
-    "price": 31.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3944": {
-    "fp": "ببلاش هوم جيني اكياس قمامه للمطبخ مضاده للجراثيم|11.00",
-    "hash": "c734f5d4e5656065",
-    "t": 1798201542.4221027,
-    "asin": "B0GK2B7YWC",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GK2B7YWC?tag=offershunte0f-21",
-    "price": 11.0,
-    "list_price": 70.0,
-    "disc": 84
-   },
    "3945": {
     "fp": "سخان سيراميك كهربايي بقدره 1500 وات، بترموستات وقاعده|1193.00",
     "hash": "d30648c10eeed255",
@@ -46823,6 +46837,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0922ZC1NZ?tag=offershunte0f-21",
     "price": 1316.9,
+    "list_price": null,
+    "disc": 0
+   },
+   "4443": {
+    "fp": "حبوب قمح الشيكولاته شوكابيك من نستله 375 جم|121.90",
+    "hash": "5f5a72676277e226",
+    "t": 1798487725.807379,
+    "asin": "B0998JC3XR",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0998JC3XR?tag=offershunte0f-21",
+    "price": 121.9,
+    "list_price": null,
+    "disc": 0
+   },
+   "4444": {
+    "fp": "شاي اسود من العروسه 40 جم عبوه من|17.98",
+    "hash": "4c6f081f4d6f7ce6",
+    "t": 1798487725.807379,
+    "asin": "B0FKK54DTQ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FKK54DTQ?tag=offershunte0f-21",
+    "price": 17.98,
     "list_price": null,
     "disc": 0
    }
@@ -60532,6 +60568,37 @@
    "price": 1316.9,
    "t": 1798487433.0081913,
    "asin": "B0922ZC1NZ"
+  },
+  "B0998JC3XR": {
+   "tokens": [
+    "حبوب",
+    "قمح",
+    "الشيكولاته",
+    "شوكابيك",
+    "من",
+    "نستله",
+    "375",
+    "جم"
+   ],
+   "price": 121.9,
+   "t": 1798487725.807379,
+   "asin": "B0998JC3XR"
+  },
+  "B0FKK54DTQ": {
+   "tokens": [
+    "شاي",
+    "اسود",
+    "من",
+    "العروسه",
+    "40",
+    "جم",
+    "عبوه",
+    "من",
+    "قطعه"
+   ],
+   "price": 17.98,
+   "t": 1798487725.807379,
+   "asin": "B0FKK54DTQ"
   }
  },
  "price_history": {
