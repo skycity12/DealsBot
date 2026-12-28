@@ -1053,8 +1053,8 @@
    "t": 1795459106.1879025
   },
   "B0CFW9SYG1": {
-   "price": 384.0,
-   "t": 1795459146.6237211
+   "price": 412.0,
+   "t": 1798484449.5696208
   },
   "B08YNPLDH7": {
    "price": 36.0,
@@ -17468,11 +17468,11 @@
   "صابون القرطم 90 جرام من حاج عرفه|56.00": 1798483231.5821097,
   "مبيض اوريجينال من كلوريل، 2 كجم مع منظف|123.00": 1798483831.0519624,
   "2 توب حريمي من سيلفي|77.00": 1798484129.705519,
-  "طقم نسايي كاجوال من ريد سيركل يتكون من|311.00": 1798484129.705519
+  "طقم نسايي كاجوال من ريد سيركل يتكون من|311.00": 1798484129.705519,
+  "او دو بارفان فريشي انفيكتوس جولد r146 للرجال|412.00": 1798484442.1523705
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35010": 1798225227.8679516,
    "Deals3alMashy/19787": 1798225530.017951,
    "EgyDiscounts/14530": 1798225530.017951,
    "Deals3alMashy/19788": 1798225826.5447948,
@@ -18082,7 +18082,9 @@
    "Mego_Reviews/35147": 1798483831.0519624,
    "Mego_Reviews/35148": 1798484129.705519,
    "Mego_Reviews/35149": 1798484129.705519,
-   "Deals3alMashy/20003": 1798484129.705519
+   "Deals3alMashy/20003": 1798484129.705519,
+   "Deals3alMashy/20004": 1798484442.1523705,
+   "Deals3alMashy/20005": 1798484442.1523705
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20097,23 +20099,23 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 5100,
+    "lead_read.Mego_Reviews": 5120,
     "lead_new.Mego_Reviews": 55,
-    "lead_read.Deals3alMashy": 5240,
-    "lead_new.Deals3alMashy": 63,
-    "lead_read.EgyDiscounts": 3048,
+    "lead_read.Deals3alMashy": 5260,
+    "lead_new.Deals3alMashy": 65,
+    "lead_read.EgyDiscounts": 3062,
     "lead_new.EgyDiscounts": 33,
     "direct_split": 86,
-    "skip_on_channel": 81,
+    "skip_on_channel": 82,
     "direct_skip_fingerprint": 2,
-    "lead_read.AmazonEgyptOffers": 5100,
+    "lead_read.AmazonEgyptOffers": 5120,
     "lead_new.AmazonEgyptOffers": 74,
     "direct_skip_review": 21,
     "direct_image_source_split": 14,
     "lead_published.EgyDiscounts": 9,
-    "direct_single": 86,
-    "fb_skipped_cap": 91,
-    "direct_image_source": 83,
+    "direct_single": 87,
+    "fb_skipped_cap": 92,
+    "direct_image_source": 84,
     "lead_published.Mego_Reviews": 30,
     "direct_grouped": 11,
     "lead_published.AmazonEgyptOffers": 22,
@@ -20123,7 +20125,7 @@
     "direct_skip_duplicate_product": 19,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
-    "lead_published.Deals3alMashy": 36,
+    "lead_published.Deals3alMashy": 37,
     "direct_skip_no_product": 1,
     "direct_skip_duplicate_caption": 4,
     "direct_image_none": 1,
@@ -20131,20 +20133,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T20:56:01+02:00",
+   "at": "2026-12-28T21:01:00+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 2,
-    "direct_split": 3,
-    "skip_on_channel": 1,
-    "direct_skip_review": 2,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 1,
     "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 14,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -28732,6 +28731,14 @@
    "Deals3alMashy/20003": {
     "h": "166eefbd6a99ae00",
     "t": 1798484129.705519
+   },
+   "Deals3alMashy/20004": {
+    "h": "9b53bd51fb463afa",
+    "t": 1798484442.1523705
+   },
+   "Deals3alMashy/20005": {
+    "h": "5c58d0e8a3fd3311",
+    "t": 1798484442.1523705
    }
   },
   "done": {
@@ -41226,6 +41233,24 @@
       "price": 311.0
      }
     }
+   },
+   "Deals3alMashy/20004": {
+    "t": 1798484442.1523705,
+    "deals": {
+     "B0CFW9SYG1": {
+      "seg": "70f74f4e58f1f5af",
+      "price": 412.0
+     }
+    }
+   },
+   "Deals3alMashy/20005": {
+    "t": 1798484442.1523705,
+    "deals": {
+     "B08BWW5BVP": {
+      "seg": "7b25338fc4699a72",
+      "price": 77.0
+     }
+    }
    }
   },
   "repairs": {
@@ -41259,17 +41284,6 @@
    }
   },
   "published": {
-   "3938": {
-    "fp": null,
-    "hash": "45da23628b425b1e",
-    "t": 1798198530.6066186,
-    "asin": "grp:f6a4e9dcb5589a94",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=Imtenan&rh=p_n_deal_type%3A26901035031%2Cp_6%3AA1ZVRGNO5AYLOV&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "3939": {
     "fp": "موبايل samsung galaxy a18 4g مساحه 128 رام|13999.00",
     "hash": "c9014bc85a63d91a",
@@ -46758,6 +46772,17 @@
     "price": 311.0,
     "list_price": null,
     "disc": 0
+   },
+   "4438": {
+    "fp": "او دو بارفان فريشي انفيكتوس جولد r146 للرجال|412.00",
+    "hash": "d7f142ad541152f1",
+    "t": 1798484442.1523705,
+    "asin": "B0CFW9SYG1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CFW9SYG1?tag=offershunte0f-21",
+    "price": 412.0,
+    "list_price": 550.0,
+    "disc": 25
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -60420,6 +60445,26 @@
    "price": 311.0,
    "t": 1798484129.705519,
    "asin": "B0GRYZ92SL"
+  },
+  "B0CFW9SYG1": {
+   "tokens": [
+    "او",
+    "دو",
+    "بارفان",
+    "فريشي",
+    "انفيكتوس",
+    "جولد",
+    "r146",
+    "للرجال",
+    "من",
+    "ماء",
+    "الذهب",
+    "50",
+    "ملل"
+   ],
+   "price": 412.0,
+   "t": 1798484442.1523705,
+   "asin": "B0CFW9SYG1"
   }
  },
  "price_history": {
