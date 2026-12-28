@@ -14131,6 +14131,10 @@
   "B0C547P5LJ": {
    "price": 53499.0,
    "t": 1798463456.205114
+  },
+  "B0CJRQPTST": {
+   "price": 805.0,
+   "t": 1798464337.68062
   }
  },
  "fps": {
@@ -17274,15 +17278,11 @@
   "حذاء جلد كلاسيكي للجنسين من ريبوك|1874.00": 1798462227.7840521,
   "قلايه هواييه 4 5 لتر af4500 b5 بشاشه|4888.00": 1798462527.6051877,
   "بعد الخصم تطبيق الكوبون اسفل المنتج|535.00": 1798462830.9530356,
-  "ثلاجه بفريزر سفلي سلسله 6 قايمه بذاتها kgn56lb3e9|53499.00": 1798463449.4287531
+  "ثلاجه بفريزر سفلي سلسله 6 قايمه بذاتها kgn56lb3e9|53499.00": 1798463449.4287531,
+  "كونتيجو مج حراري بايرون 2 0 للبالغين من،|805.00": 1798464332.3497846
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19744": 1798204840.5540524,
-   "Deals3alMashy/19745": 1798204840.5540524,
-   "Deals3alMashy/19746": 1798204840.5540524,
-   "Mego_Reviews/35001": 1798205128.2914648,
-   "EgyDiscounts/14499": 1798205128.2914648,
    "Deals3alMashy/19747": 1798205429.4997616,
    "Deals3alMashy/19748": 1798206042.1165426,
    "AmazonEgyptOffers/24465": 1798205731.9420774,
@@ -17905,7 +17905,9 @@
    "Deals3alMashy/19962": 1798463449.4287531,
    "Deals3alMashy/19963": 1798463731.909059,
    "Deals3alMashy/19964": 1798463731.909059,
-   "Mego_Reviews/35134": 1798464028.1419356
+   "Mego_Reviews/35134": 1798464332.3497846,
+   "Mego_Reviews/35135": 1798464332.3497846,
+   "Deals3alMashy/19965": 1798464332.3497846
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19920,28 +19922,28 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 3760,
-    "lead_new.Mego_Reviews": 37,
-    "lead_read.Deals3alMashy": 3760,
-    "lead_new.Deals3alMashy": 22,
-    "lead_read.EgyDiscounts": 1995,
+    "lead_read.Mego_Reviews": 3780,
+    "lead_new.Mego_Reviews": 39,
+    "lead_read.Deals3alMashy": 3780,
+    "lead_new.Deals3alMashy": 23,
+    "lead_read.EgyDiscounts": 2010,
     "lead_new.EgyDiscounts": 19,
-    "direct_split": 40,
-    "skip_on_channel": 41,
+    "direct_split": 42,
+    "skip_on_channel": 44,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 3760,
+    "lead_read.AmazonEgyptOffers": 3780,
     "lead_new.AmazonEgyptOffers": 41,
     "direct_skip_review": 12,
     "direct_image_source_split": 8,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 39,
-    "fb_skipped_cap": 42,
-    "direct_image_source": 36,
-    "lead_published.Mego_Reviews": 18,
+    "direct_single": 40,
+    "fb_skipped_cap": 43,
+    "direct_image_source": 37,
+    "lead_published.Mego_Reviews": 19,
     "direct_grouped": 6,
     "lead_published.AmazonEgyptOffers": 12,
     "direct_deferred_run_cap": 19,
-    "direct_edited_reprocess": 9,
+    "direct_edited_reprocess": 10,
     "direct_skip_old": 1,
     "direct_skip_duplicate_product": 11,
     "direct_skip_quiet": 11,
@@ -19951,13 +19953,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T15:20:32+02:00",
+   "at": "2026-12-28T15:25:49+02:00",
    "stats": {
+    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 2,
+    "direct_split": 2,
+    "skip_on_channel": 3,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
     "lead_read.EgyDiscounts": 15,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -28207,8 +28215,16 @@
     "t": 1798463731.909059
    },
    "Mego_Reviews/35134": {
-    "h": "471addc0d3cdb5f4",
-    "t": 1798464028.1419356
+    "h": "4c0664abc37e6c30",
+    "t": 1798464332.3497846
+   },
+   "Mego_Reviews/35135": {
+    "h": "230d4d0ef28e11c6",
+    "t": 1798464332.3497846
+   },
+   "Deals3alMashy/19965": {
+    "h": "d23c1ff338dd8d90",
+    "t": 1798464332.3497846
    }
   },
   "done": {
@@ -39856,11 +39872,33 @@
     }
    },
    "Mego_Reviews/35134": {
-    "t": 1798464028.1419356,
+    "t": 1798464332.3497846,
     "deals": {
      "B07FZPPXHQ": {
-      "seg": "15b318489aff8e39",
+      "seg": "6c19a33670132418",
       "price": 250.0
+     },
+     "B07G88JZ8L": {
+      "seg": "50d99e5e4c55ba46",
+      "price": 66.0
+     }
+    }
+   },
+   "Mego_Reviews/35135": {
+    "t": 1798464332.3497846,
+    "deals": {
+     "B0CJRQPTST": {
+      "seg": "02754ce20c426098",
+      "price": 805.0
+     }
+    }
+   },
+   "Deals3alMashy/19965": {
+    "t": 1798464332.3497846,
+    "deals": {
+     "B0CJRQPTST": {
+      "seg": "987760dcf057413a",
+      "price": 805.0
      }
     }
    }
@@ -39890,17 +39928,6 @@
    }
   },
   "published": {
-   "3886": {
-    "fp": "توتال زراديه قطع قطريه tht130606p 160 ملم|100.00",
-    "hash": "9c18ac3fb5b306a7",
-    "t": 1798147228.3302493,
-    "asin": "B07QXC7CBB",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07QXC7CBB?tag=offershunte0f-21",
-    "price": 100.0,
-    "list_price": 115.0,
-    "disc": 13
-   },
    "3887": {
     "fp": null,
     "hash": "8ddd73a1ec26211a",
@@ -45389,6 +45416,17 @@
     "price": 53499.0,
     "list_price": 73918.0,
     "disc": 27
+   },
+   "4386": {
+    "fp": "كونتيجو مج حراري بايرون 2 0 للبالغين من،|805.00",
+    "hash": "e529ddc1b524dd98",
+    "t": 1798464332.3497846,
+    "asin": "B0CJRQPTST",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CJRQPTST?th=1&tag=offershunte0f-21",
+    "price": 805.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -58363,6 +58401,21 @@
    "price": 53499.0,
    "t": 1798463449.4287531,
    "asin": "B0C547P5LJ"
+  },
+  "B0CJRQPTST": {
+   "tokens": [
+    "كونتيجو",
+    "مج",
+    "حراري",
+    "بايرون",
+    "للبالغين",
+    "من",
+    "470",
+    "مل"
+   ],
+   "price": 805.0,
+   "t": 1798464332.3497846,
+   "asin": "B0CJRQPTST"
   }
  },
  "price_history": {
