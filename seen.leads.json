@@ -12722,7 +12722,7 @@
   },
   "B0HCZY3M4Z": {
    "price": 350.0,
-   "t": 1798146064.696318
+   "t": 1798502148.187636
   },
   "B07D68XTBK": {
    "price": 169.0,
@@ -17081,7 +17081,7 @@
   "احمر شفاه لونا الكريمي غير اللامع رقم 959|107.00": 1798145525.9625962,
   "بخاخ نانو ماسل ريلاكس مع المغنيسيوم واوميغا 3|197.00": 1798145727.7388096,
   "ليب جلوس لونا، رقم 49|99.00": 1798145727.7388096,
-  "علكه اشواغاندا من سويت دوز، 500 ملغ لكل|350.00": 1798146042.805128,
+  "علكه اشواغاندا من سويت دوز، 500 ملغ لكل|350.00": 1798502142.0930047,
   "صن سكرين للاطفال بمعامل حمايه 50 بحجم 130|169.00": 1798146325.4355516,
   "ايفا كريم استحمام للعنايه بالبشره باشن 250 مل|110.00": 1798146325.4355516,
   "مقشر القدمين من ايفا، للجنسين، 60 غرامات|37.50": 1798146630.7449152,
@@ -18181,7 +18181,11 @@
    "Deals3alMashy/20027": 1798501528.5046158,
    "Deals3alMashy/20028": 1798501528.5046158,
    "Deals3alMashy/20029": 1798501828.4853635,
-   "AmazonEgyptOffers/24684": 1798501828.4853635
+   "AmazonEgyptOffers/24684": 1798501828.4853635,
+   "Deals3alMashy/20030": 1798502142.0930047,
+   "Deals3alMashy/20031": 1798502142.0930047,
+   "Deals3alMashy/20032": 1798502142.0930047,
+   "Deals3alMashy/20033": 1798502142.0930047
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20207,42 +20211,43 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 460,
+    "lead_read.Mego_Reviews": 480,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 460,
-    "lead_new.Deals3alMashy": 20,
-    "lead_read.EgyDiscounts": 300,
+    "lead_read.Deals3alMashy": 480,
+    "lead_new.Deals3alMashy": 24,
+    "lead_read.EgyDiscounts": 313,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 460,
+    "lead_read.AmazonEgyptOffers": 480,
     "lead_new.AmazonEgyptOffers": 19,
-    "skip_on_channel": 7,
-    "direct_image_source": 21,
-    "lead_published.Deals3alMashy": 14,
-    "direct_single": 19,
-    "fb_skipped_cap": 21,
+    "skip_on_channel": 9,
+    "direct_image_source": 22,
+    "lead_published.Deals3alMashy": 15,
+    "direct_single": 20,
+    "fb_skipped_cap": 22,
     "direct_deferred_run_cap": 10,
     "lead_published.AmazonEgyptOffers": 7,
     "direct_grouped": 2,
     "direct_skip_review": 1,
-    "direct_skip_no_product": 1
+    "direct_skip_no_product": 2
    }
   },
   "last_run": {
-   "at": "2026-12-29T01:50:49+02:00",
+   "at": "2026-12-29T01:55:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "skip_on_channel": 1,
+    "lead_new.Deals3alMashy": 4,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "direct_skip_no_product": 1,
+    "skip_on_channel": 2,
     "lead_read.EgyDiscounts": 13,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -29018,6 +29023,22 @@
    "AmazonEgyptOffers/24684": {
     "h": "634afe46e403974b",
     "t": 1798501828.4853635
+   },
+   "Deals3alMashy/20030": {
+    "h": "d0a38e46e03dc387",
+    "t": 1798502142.0930047
+   },
+   "Deals3alMashy/20031": {
+    "h": "681943fb51a51c1b",
+    "t": 1798502142.0930047
+   },
+   "Deals3alMashy/20032": {
+    "h": "69386b46b416e8a1",
+    "t": 1798502142.0930047
+   },
+   "Deals3alMashy/20033": {
+    "h": "d79337af8cb025c0",
+    "t": 1798502142.0930047
    }
   },
   "done": {
@@ -41955,6 +41976,33 @@
       "price": 287.97
      }
     }
+   },
+   "Deals3alMashy/20030": {
+    "t": 1798502142.0930047,
+    "deals": {
+     "B0HCZY3M4Z": {
+      "seg": "37e197697ce7d18b",
+      "price": 350.0
+     }
+    }
+   },
+   "Deals3alMashy/20032": {
+    "t": 1798502142.0930047,
+    "deals": {
+     "grp:49c441c9ea018dc3": {
+      "seg": "730699ad48217a47",
+      "price": null
+     }
+    }
+   },
+   "Deals3alMashy/20033": {
+    "t": 1798502142.0930047,
+    "deals": {
+     "B0D6RY1XGN": {
+      "seg": "0d006ffbfb900a69",
+      "price": 16222.0
+     }
+    }
    }
   },
   "repairs": {
@@ -41988,17 +42036,6 @@
    }
   },
   "published": {
-   "3974": {
-    "fp": "ارز مصري من المطبخ 1 كيلو|32.79",
-    "hash": "03e769f9413c0024",
-    "t": 1798211734.3625734,
-    "asin": "B07DVGGMCL",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07DVGGMCL?th=1&tag=offershunte0f-21",
-    "price": 32.79,
-    "list_price": null,
-    "disc": 0
-   },
    "3975": {
     "fp": "والطقم ده|1800.00",
     "hash": "454b13d3a158d631",
@@ -47487,6 +47524,17 @@
     "price": 287.97,
     "list_price": null,
     "disc": 0
+   },
+   "4474": {
+    "fp": "علكه اشواغاندا من سويت دوز، 500 ملغ لكل|350.00",
+    "hash": "487f20004e254f30",
+    "t": 1798502142.0930047,
+    "asin": "B0HCZY3M4Z",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HCZY3M4Z?tag=offershunte0f-21",
+    "price": 350.0,
+    "list_price": 599.0,
+    "disc": 41
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -53453,7 +53501,7 @@
     "علكه"
    ],
    "price": 350.0,
-   "t": 1798146042.805128,
+   "t": 1798502142.0930047,
    "asin": "B0HCZY3M4Z"
   },
   "B07D68XTBK": {
