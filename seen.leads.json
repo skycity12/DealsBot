@@ -14103,6 +14103,14 @@
   "B0CKBX33SW": {
    "price": 51.0,
    "t": 1798461041.88047
+  },
+  "grp:7d10d5fd0b5bc75e": {
+   "price": 1.0,
+   "t": 1798462236.7741628
+  },
+  "B0CQSRWGX3": {
+   "price": 1874.0,
+   "t": 1798462276.5265017
   }
  },
  "fps": {
@@ -17242,7 +17250,8 @@
   "دفايه رجالي من دايس|340.00": 1798458641.461455,
   "30 قرص غسالات اطباق maxell magic 30|260.00": 1798458641.461455,
   "ماكينه حلاقه الانف والاذن المقاومه للماء سلسله 3000|841.00": 1798459245.845466,
-  "منظف التواليت من بريكس، 450 ملليلتر، ازرق|51.00": 1798461035.1347697
+  "منظف التواليت من بريكس، 450 ملليلتر، ازرق|51.00": 1798461035.1347697,
+  "حذاء جلد كلاسيكي للجنسين من ريبوك|1874.00": 1798462227.7840521
  },
  "leads": {
   "posts": {
@@ -17865,7 +17874,9 @@
    "Mego_Reviews/35131": 1798461327.5302138,
    "Mego_Reviews/35132": 1798461631.5852942,
    "EgyDiscounts/14641": 1798461631.5852942,
-   "EgyDiscounts/14642": 1798461932.0999484
+   "EgyDiscounts/14642": 1798461932.0999484,
+   "Mego_Reviews/35133": 1798462227.7840521,
+   "Deals3alMashy/19956": 1798462227.7840521
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -19880,25 +19891,25 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 3620,
-    "lead_new.Mego_Reviews": 35,
-    "lead_read.Deals3alMashy": 3620,
-    "lead_new.Deals3alMashy": 13,
-    "lead_read.EgyDiscounts": 1890,
+    "lead_read.Mego_Reviews": 3640,
+    "lead_new.Mego_Reviews": 36,
+    "lead_read.Deals3alMashy": 3640,
+    "lead_new.Deals3alMashy": 14,
+    "lead_read.EgyDiscounts": 1905,
     "lead_new.EgyDiscounts": 17,
     "direct_split": 36,
     "skip_on_channel": 38,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 3620,
+    "lead_read.AmazonEgyptOffers": 3640,
     "lead_new.AmazonEgyptOffers": 41,
     "direct_skip_review": 9,
     "direct_image_source_split": 8,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 35,
-    "fb_skipped_cap": 36,
-    "direct_image_source": 29,
-    "lead_published.Mego_Reviews": 17,
-    "direct_grouped": 3,
+    "direct_single": 36,
+    "fb_skipped_cap": 37,
+    "direct_image_source": 31,
+    "lead_published.Mego_Reviews": 18,
+    "direct_grouped": 4,
     "lead_published.AmazonEgyptOffers": 12,
     "direct_deferred_run_cap": 18,
     "direct_edited_reprocess": 9,
@@ -19906,21 +19917,25 @@
     "direct_skip_duplicate_product": 11,
     "direct_skip_quiet": 11,
     "direct_image_ok": 1,
-    "lead_published.Deals3alMashy": 5,
+    "lead_published.Deals3alMashy": 6,
     "direct_skip_no_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-28T14:45:37+02:00",
+   "at": "2026-12-28T14:51:25+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_grouped": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 15,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 3,
-    "skip_on_channel": 3,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -28122,6 +28137,14 @@
    "EgyDiscounts/14642": {
     "h": "cb68859153d9a6f9",
     "t": 1798461932.0999484
+   },
+   "Mego_Reviews/35133": {
+    "h": "7fd8a2e50864b531",
+    "t": 1798462227.7840521
+   },
+   "Deals3alMashy/19956": {
+    "h": "c7a98833d3ebb3e7",
+    "t": 1798462227.7840521
    }
   },
   "done": {
@@ -39664,6 +39687,24 @@
       "price": 35.0
      }
     }
+   },
+   "Mego_Reviews/35133": {
+    "t": 1798462227.7840521,
+    "deals": {
+     "grp:7d10d5fd0b5bc75e": {
+      "seg": "3eaae34a268b0340",
+      "price": null
+     }
+    }
+   },
+   "Deals3alMashy/19956": {
+    "t": 1798462227.7840521,
+    "deals": {
+     "B0CQSRWGX3": {
+      "seg": "bcf504ae96e9dc29",
+      "price": 1874.0
+     }
+    }
    }
   },
   "repairs": {
@@ -39691,28 +39732,6 @@
    }
   },
   "published": {
-   "3879": {
-    "fp": "علكه اشواغاندا من سويت دوز، 500 ملغ لكل|350.00",
-    "hash": "487f20004e254f30",
-    "t": 1798146042.805128,
-    "asin": "B0HCZY3M4Z",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HCZY3M4Z?tag=offershunte0f-21",
-    "price": 350.0,
-    "list_price": 599.0,
-    "disc": 41
-   },
-   "3880": {
-    "fp": "صن سكرين للاطفال بمعامل حمايه 50 بحجم 130|169.00",
-    "hash": "0b1c58b800ab7fb3",
-    "t": 1798146325.4355516,
-    "asin": "B07D68XTBK",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B07D68XTBK?th=1&tag=offershunte0f-21",
-    "price": 169.0,
-    "list_price": 303.0,
-    "disc": 44
-   },
    "3881": {
     "fp": "ايفا كريم استحمام للعنايه بالبشره باشن 250 مل|110.00",
     "hash": "5214049d5d19a613",
@@ -45188,6 +45207,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CKBX33SW?tag=offershunte0f-21",
     "price": 51.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4379": {
+    "fp": null,
+    "hash": "74e958b4f3b67bd0",
+    "t": 1798462227.7840521,
+    "asin": "grp:7d10d5fd0b5bc75e",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=B07CF4CKSH%7CB07BYDJ3L6%7CB0HP2581QK%7CB018QZ9HHM%7CB0DTKB1JYN&rh=p_6%3AA1ZVRGNO5AYLOV&s=relevanceblender&hidden-keywords=B07CF4CKSH%7CB07BYDJ3L6%7CB0HP2581QK%7CB018QZ9HHM%7CB0DTKB1JYN&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4380": {
+    "fp": "حذاء جلد كلاسيكي للجنسين من ريبوك|1874.00",
+    "hash": "7bbedcb1dbb93f7d",
+    "t": 1798462227.7840521,
+    "asin": "B0CQSRWGX3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CQSRWGX3?th=1&psc=1&tag=offershunte0f-21",
+    "price": 1874.0,
     "list_price": null,
     "disc": 0
    }
@@ -58076,6 +58117,19 @@
    "price": 51.0,
    "t": 1798461035.1347697,
    "asin": "B0CKBX33SW"
+  },
+  "B0CQSRWGX3": {
+   "tokens": [
+    "حذاء",
+    "جلد",
+    "كلاسيكي",
+    "للجنسين",
+    "من",
+    "ريبوك"
+   ],
+   "price": 1874.0,
+   "t": 1798462227.7840521,
+   "asin": "B0CQSRWGX3"
   }
  },
  "price_history": {
