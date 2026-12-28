@@ -14191,6 +14191,10 @@
   "grp:001ce8f9c4d4a1b2": {
    "price": 1.0,
    "t": 1798468553.38528
+  },
+  "B0DWLZ36R2": {
+   "price": 30.0,
+   "t": 1798468850.1122763
   }
  },
  "fps": {
@@ -17347,14 +17351,11 @@
   "بخاخ كوردو بلس لتهديه البشره، 60 مل|70.00": 1798467645.9358015,
   "مزيل عرق سايل من يوليشس برايحه لاكتيك اسيد|123.00": 1798467944.3931768,
   "جل الصبار من امتنان، 140 مل|67.00": 1798467944.3931768,
-  "لعبه مطابقه اشكال والوان البيض للاطفال الصغار، العاب|112.00": 1798468247.2941017
+  "لعبه مطابقه اشكال والوان البيض للاطفال الصغار، العاب|112.00": 1798468247.2941017,
+  "ديفا سايل الاستحمام 250 مل عطر الطبيعه|30.00": 1798468843.601182
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14506": 1798209636.0809186,
-   "EgyDiscounts/14507": 1798209636.0809186,
-   "AmazonEgyptOffers/24472": 1798209636.0809186,
-   "AmazonEgyptOffers/24473": 1798209636.0809186,
    "Deals3alMashy/19755": 1798209928.022812,
    "EgyDiscounts/14509": 1798209928.022812,
    "EgyDiscounts/14510": 1798209928.022812,
@@ -17987,7 +17988,9 @@
    "AmazonEgyptOffers/24656": 1798468247.2941017,
    "Mego_Reviews/35137": 1798468534.2791784,
    "AmazonEgyptOffers/24657": 1798468534.2791784,
-   "AmazonEgyptOffers/24658": 1798468534.2791784
+   "AmazonEgyptOffers/24658": 1798468534.2791784,
+   "AmazonEgyptOffers/24659": 1798468843.601182,
+   "AmazonEgyptOffers/24660": 1798468843.601182
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20002,26 +20005,26 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 4060,
+    "lead_read.Mego_Reviews": 4080,
     "lead_new.Mego_Reviews": 41,
-    "lead_read.Deals3alMashy": 4200,
+    "lead_read.Deals3alMashy": 4220,
     "lead_new.Deals3alMashy": 40,
-    "lead_read.EgyDiscounts": 2232,
+    "lead_read.EgyDiscounts": 2248,
     "lead_new.EgyDiscounts": 20,
     "direct_split": 46,
-    "skip_on_channel": 56,
+    "skip_on_channel": 57,
     "direct_skip_fingerprint": 1,
-    "lead_read.AmazonEgyptOffers": 4060,
-    "lead_new.AmazonEgyptOffers": 64,
+    "lead_read.AmazonEgyptOffers": 4080,
+    "lead_new.AmazonEgyptOffers": 66,
     "direct_skip_review": 15,
     "direct_image_source_split": 8,
     "lead_published.EgyDiscounts": 4,
-    "direct_single": 54,
-    "fb_skipped_cap": 60,
-    "direct_image_source": 55,
+    "direct_single": 55,
+    "fb_skipped_cap": 61,
+    "direct_image_source": 56,
     "lead_published.Mego_Reviews": 20,
     "direct_grouped": 9,
-    "lead_published.AmazonEgyptOffers": 18,
+    "lead_published.AmazonEgyptOffers": 19,
     "direct_deferred_run_cap": 28,
     "direct_edited_reprocess": 10,
     "direct_skip_old": 1,
@@ -20033,23 +20036,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T16:36:01+02:00",
+   "at": "2026-12-28T16:40:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_grouped": 2,
-    "fb_skipped_cap": 2,
-    "lead_read.Deals3alMashy": 40,
+    "lead_new.Mego_Reviews": 0,
+    "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
-    "skip_on_channel": 1,
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 1,
     "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 1
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "skip_on_channel": 1
    }
   },
   "block_log": [
@@ -28437,6 +28438,14 @@
    "AmazonEgyptOffers/24658": {
     "h": "c2ec7df652cdae99",
     "t": 1798468534.2791784
+   },
+   "AmazonEgyptOffers/24659": {
+    "h": "6990aab6cba184c4",
+    "t": 1798468843.601182
+   },
+   "AmazonEgyptOffers/24660": {
+    "h": "54d80c0b552553a7",
+    "t": 1798468843.601182
    }
   },
   "done": {
@@ -40422,6 +40431,24 @@
       "price": null
      }
     }
+   },
+   "AmazonEgyptOffers/24659": {
+    "t": 1798468843.601182,
+    "deals": {
+     "B0DWLZ36R2": {
+      "seg": "ed970f8d786d9ba8",
+      "price": 30.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24660": {
+    "t": 1798468843.601182,
+    "deals": {
+     "B0D1LC4SHC": {
+      "seg": "0ec6c335a7162a4b",
+      "price": 27.0
+     }
+    }
    }
   },
   "repairs": {
@@ -40449,17 +40476,6 @@
    }
   },
   "published": {
-   "3904": {
-    "fp": "بروتين فول الصويا امتنان 250 جم|210.27",
-    "hash": "632d0721fcc295c8",
-    "t": 1798153533.1246004,
-    "asin": "B0BRY8DLNL",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BRY8DLNL?tag=offershunte0f-21",
-    "price": 210.27,
-    "list_price": null,
-    "disc": 0
-   },
    "3905": {
     "fp": "كريم اساس سايل سوبر ستاي من ميبلين نيويورك،|453.00",
     "hash": "19829ce5b09a81b3",
@@ -45946,6 +45962,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/-/en/promotion/psp/A1CU1R6U6CJZ9?tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4404": {
+    "fp": "ديفا سايل الاستحمام 250 مل عطر الطبيعه|30.00",
+    "hash": "833c0ec960b29c04",
+    "t": 1798468843.601182,
+    "asin": "B0DWLZ36R2",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DWLZ36R2?tag=offershunte0f-21",
+    "price": 30.0,
     "list_price": null,
     "disc": 0
    }
@@ -59138,6 +59165,20 @@
    "price": 67.0,
    "t": 1798467944.3931768,
    "asin": "B085PYR91M"
+  },
+  "B0DWLZ36R2": {
+   "tokens": [
+    "ديفا",
+    "سايل",
+    "الاستحمام",
+    "250",
+    "مل",
+    "عطر",
+    "الطبيعه"
+   ],
+   "price": 30.0,
+   "t": 1798468843.601182,
+   "asin": "B0DWLZ36R2"
   }
  },
  "price_history": {
