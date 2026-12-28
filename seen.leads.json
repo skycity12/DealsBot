@@ -9842,7 +9842,7 @@
   },
   "B0HM1XWT9V": {
    "price": 247.0,
-   "t": 1798187145.130849
+   "t": 1798483848.3047986
   },
   "B0F3327NFR": {
    "price": 1605.0,
@@ -14271,6 +14271,10 @@
   "B0CK2PT27Q": {
    "price": 56.0,
    "t": 1798483240.8193984
+  },
+  "B08YY2GZLS": {
+   "price": 123.0,
+   "t": 1798483836.2572005
   }
  },
  "fps": {
@@ -17013,7 +17017,7 @@
   "اوكسي 8 كجم 1 كجم|449.00": 1798183229.0105617,
   "شوكولاته داكنه بالبندق الفرعوني من ايفري مومنت|37.00": 1798185645.510418,
   "شاشه 43 بوصه led سمارت موديل h43k75ffx من|10999.00": 1798185928.8236141,
-  "اقراص غساله الاطباق لودفيك الكل في واحد ماكس|247.00": 1798187140.00968,
+  "اقراص غساله الاطباق لودفيك الكل في واحد ماكس|247.00": 1798483831.0519624,
   "فيبا نزلت|67.00": 1798188041.2331963,
   "خزنه معدنيه كبيره cb 2 مع قفل ولوحه|1756.00": 1798189528.8584535,
   "جل ملابس ملون من فيلفيتا 3 لتر|120.00": 1798191328.5572748,
@@ -17453,12 +17457,11 @@
   "هايكفيجين كاميرا شبكه ثابته ds 2cd1027g2h liuf sl|1699.00": 1798482627.79922,
   "شاحن من ويدبليويو بمنفذ usb متوافق مع ايفون|159.00": 1798482627.79922,
   "مجموعه شنط تخزين للسفر مكونه من 6 قطع|106.00": 1798482929.7083652,
-  "صابون القرطم 90 جرام من حاج عرفه|56.00": 1798483231.5821097
+  "صابون القرطم 90 جرام من حاج عرفه|56.00": 1798483231.5821097,
+  "مبيض اوريجينال من كلوريل، 2 كجم مع منظف|123.00": 1798483831.0519624
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19785": 1798224346.864129,
-   "Deals3alMashy/19786": 1798224346.864129,
    "EgyDiscounts/14528": 1798224929.5353942,
    "EgyDiscounts/14529": 1798224929.5353942,
    "Mego_Reviews/35010": 1798225227.8679516,
@@ -18067,7 +18070,8 @@
    "Deals3alMashy/20001": 1798482627.79922,
    "Deals3alMashy/20002": 1798482929.7083652,
    "AmazonEgyptOffers/24667": 1798483231.5821097,
-   "EgyDiscounts/14659": 1798483530.7546327
+   "EgyDiscounts/14659": 1798483530.7546327,
+   "Mego_Reviews/35147": 1798483831.0519624
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20082,27 +20086,27 @@
     "direct_skip_no_title": 1
    },
    "2026-12-28": {
-    "lead_read.Mego_Reviews": 5060,
-    "lead_new.Mego_Reviews": 51,
-    "lead_read.Deals3alMashy": 5200,
+    "lead_read.Mego_Reviews": 5080,
+    "lead_new.Mego_Reviews": 53,
+    "lead_read.Deals3alMashy": 5220,
     "lead_new.Deals3alMashy": 62,
-    "lead_read.EgyDiscounts": 3020,
+    "lead_read.EgyDiscounts": 3034,
     "lead_new.EgyDiscounts": 33,
-    "direct_split": 80,
+    "direct_split": 83,
     "skip_on_channel": 80,
     "direct_skip_fingerprint": 2,
-    "lead_read.AmazonEgyptOffers": 5060,
+    "lead_read.AmazonEgyptOffers": 5080,
     "lead_new.AmazonEgyptOffers": 74,
     "direct_skip_review": 19,
-    "direct_image_source_split": 13,
+    "direct_image_source_split": 14,
     "lead_published.EgyDiscounts": 9,
-    "direct_single": 82,
-    "fb_skipped_cap": 87,
-    "direct_image_source": 80,
-    "lead_published.Mego_Reviews": 27,
+    "direct_single": 84,
+    "fb_skipped_cap": 89,
+    "direct_image_source": 81,
+    "lead_published.Mego_Reviews": 29,
     "direct_grouped": 11,
     "lead_published.AmazonEgyptOffers": 22,
-    "direct_deferred_run_cap": 35,
+    "direct_deferred_run_cap": 36,
     "direct_edited_reprocess": 12,
     "direct_skip_old": 1,
     "direct_skip_duplicate_product": 19,
@@ -20116,15 +20120,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-28T20:45:36+02:00",
+   "at": "2026-12-28T20:50:56+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_split": 3,
+    "direct_image_source_split": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 14,
-    "lead_new.EgyDiscounts": 1,
-    "direct_skip_review": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -28694,6 +28704,10 @@
    "EgyDiscounts/14659": {
     "h": "7994804b1acb28b5",
     "t": 1798483530.7546327
+   },
+   "Mego_Reviews/35147": {
+    "h": "e8ea70116e38018a",
+    "t": 1798483831.0519624
    }
   },
   "done": {
@@ -41144,6 +41158,24 @@
       "price": 274.0
      }
     }
+   },
+   "Mego_Reviews/35147": {
+    "t": 1798483831.0519624,
+    "deals": {
+     "B08YY2GZLS": {
+      "seg": "20f020ba32c57bbc",
+      "price": 123.0
+     }
+    }
+   },
+   "Mego_Reviews/35148": {
+    "t": 1798483831.0519624,
+    "deals": {
+     "B0HM1XWT9V": {
+      "seg": "533183ef9291e4eb",
+      "price": 247.0
+     }
+    }
    }
   },
   "repairs": {
@@ -41177,28 +41209,6 @@
    }
   },
   "published": {
-   "3934": {
-    "fp": "لو كاريتيه جل استحمام مرطب 500 مل غني|70.00",
-    "hash": "20f3230c737a56e8",
-    "t": 1798195824.4104853,
-    "asin": "B0DMT418T9",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DMT418T9?th=1&psc=1&tag=offershunte0f-21",
-    "price": 70.0,
-    "list_price": 117.0,
-    "disc": 40
-   },
-   "3935": {
-    "fp": "قطاعه خضروات احترافيه متعدده الوظايف 16 في 1،|195.00",
-    "hash": "c2f60def25fe36cf",
-    "t": 1798195824.4104853,
-    "asin": "B0B41NL1JC",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0B41NL1JC?tag=offershunte0f-21",
-    "price": 195.0,
-    "list_price": 259.0,
-    "disc": 24
-   },
    "3936": {
     "fp": "شوكولاته داكنه بطعم الاسبريسو من ايون 90 جم|159.00",
     "hash": "b41ab0e974713058",
@@ -46676,6 +46686,28 @@
     "price": 56.0,
     "list_price": null,
     "disc": 0
+   },
+   "4434": {
+    "fp": "مبيض اوريجينال من كلوريل، 2 كجم مع منظف|123.00",
+    "hash": "db1e9c9e617cbe7b",
+    "t": 1798483831.0519624,
+    "asin": "B08YY2GZLS",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08YY2GZLS?tag=offershunte0f-21",
+    "price": 123.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4435": {
+    "fp": "اقراص غساله الاطباق لودفيك الكل في واحد ماكس|247.00",
+    "hash": "361a65f0214fd504",
+    "t": 1798483831.0519624,
+    "asin": "B0HM1XWT9V",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0HM1XWT9V?psc=1&tag=offershunte0f-21",
+    "price": 247.0,
+    "list_price": 432.0,
+    "disc": 42
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -47004,10 +47036,12 @@
     "واحد",
     "ماكس",
     "باور",
-    "بلس"
+    "بلس",
+    "30",
+    "قرص"
    ],
    "price": 247.0,
-   "t": 1798187140.00968,
+   "t": 1798483831.0519624,
    "asin": "B0HM1XWT9V"
   },
   "B0FGJ2KXH5": {
@@ -60281,6 +60315,26 @@
    "price": 56.0,
    "t": 1798483231.5821097,
    "asin": "B0CK2PT27Q"
+  },
+  "B08YY2GZLS": {
+   "tokens": [
+    "مبيض",
+    "اوريجينال",
+    "من",
+    "كلوريل",
+    "كجم",
+    "مع",
+    "منظف",
+    "للعنايه",
+    "بالملابس",
+    "الملونه",
+    "من",
+    "كلوريل",
+    "كجم"
+   ],
+   "price": 123.0,
+   "t": 1798483831.0519624,
+   "asin": "B08YY2GZLS"
   }
  },
  "price_history": {
