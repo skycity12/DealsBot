@@ -14411,6 +14411,10 @@
   "B0D1YJL38W": {
    "price": 12.0,
    "t": 1798545642.5211475
+  },
+  "B0G6GCYLHF": {
+   "price": 161.0,
+   "t": 1798546239.9905229
   }
  },
  "fps": {
@@ -17637,7 +17641,8 @@
   "طاسه قلي الومنيوم بقطر 20 سم من بيدريني|1100.00": 1798545039.6369774,
   "وحده تخزين تحت الحوض متعدده الوظايف من الستانلس|238.00": 1798545329.9385033,
   "شامبو وبلسم من تريسيميه للتحكم بالتجعد لمده 72|343.00": 1798545329.9385033,
-  "نسكافيه لاتيه مثلج، 220 ملليلتر|12.00": 1798545633.0913682
+  "نسكافيه لاتيه مثلج، 220 ملليلتر|12.00": 1798545633.0913682,
+  "سويت شيرت للاولاد من اندورا|161.00": 1798546234.471415
  },
  "leads": {
   "posts": {
@@ -18222,7 +18227,8 @@
    "Deals3alMashy/20038": 1798545329.9385033,
    "Deals3alMashy/20039": 1798545329.9385033,
    "AmazonEgyptOffers/24688": 1798545633.0913682,
-   "AmazonEgyptOffers/24689": 1798545633.0913682
+   "AmazonEgyptOffers/24689": 1798545633.0913682,
+   "Mego_Reviews/35167": 1798546234.471415
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20248,19 +20254,19 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 3200,
-    "lead_new.Mego_Reviews": 15,
-    "lead_read.Deals3alMashy": 3240,
+    "lead_read.Mego_Reviews": 3220,
+    "lead_new.Mego_Reviews": 16,
+    "lead_read.Deals3alMashy": 3260,
     "lead_new.Deals3alMashy": 30,
-    "lead_read.EgyDiscounts": 2079,
+    "lead_read.EgyDiscounts": 2091,
     "lead_new.EgyDiscounts": 7,
-    "lead_read.AmazonEgyptOffers": 3200,
+    "lead_read.AmazonEgyptOffers": 3220,
     "lead_new.AmazonEgyptOffers": 26,
     "skip_on_channel": 19,
-    "direct_image_source": 35,
+    "direct_image_source": 36,
     "lead_published.Deals3alMashy": 18,
-    "direct_single": 31,
-    "fb_skipped_cap": 35,
+    "direct_single": 32,
+    "fb_skipped_cap": 36,
     "direct_deferred_run_cap": 12,
     "lead_published.AmazonEgyptOffers": 10,
     "direct_grouped": 6,
@@ -20269,16 +20275,20 @@
     "direct_skip_quiet": 7,
     "direct_split": 10,
     "direct_image_source_split": 2,
-    "lead_published.Mego_Reviews": 6,
+    "lead_published.Mego_Reviews": 7,
     "direct_edited_reprocess": 2,
     "lead_published.EgyDiscounts": 3
    }
   },
   "last_run": {
-   "at": "2026-12-29T14:05:30+02:00",
+   "at": "2026-12-29T14:10:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 12,
@@ -29196,6 +29206,10 @@
    "AmazonEgyptOffers/24689": {
     "h": "84bdfb0f1b36a996",
     "t": 1798545633.0913682
+   },
+   "Mego_Reviews/35167": {
+    "h": "10b592ec0fd00b10",
+    "t": 1798546234.471415
    }
   },
   "done": {
@@ -42383,6 +42397,15 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35167": {
+    "t": 1798546234.471415,
+    "deals": {
+     "B0G6GCYLHF": {
+      "seg": "8c26cda83115240d",
+      "price": 161.0
+     }
+    }
    }
   },
   "repairs": {
@@ -42416,17 +42439,6 @@
    }
   },
   "published": {
-   "3990": {
-    "fp": "هوم جيني اكياس قمامه للغرف نظافه 15 كيس|25.00",
-    "hash": "fe9fa691e2c1a35e",
-    "t": 1798215930.102681,
-    "asin": "B0HF5PPP21",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0HF5PPP21?psc=1&tag=offershunte0f-21",
-    "price": 25.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3991": {
     "fp": "منظف ارضيات ماجيك برايحه جليد الشتاء من ماكسيل|45.00",
     "hash": "74143ce5cdc1978f",
@@ -47913,6 +47925,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/s?k=B0BLLXC7GX%7CB0CLDWVKZY%7CB0CLDWWZ27%7CB0CLDYDY7B%7CB0FLB37HLS%7CB0FLBB4L1X&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&hidden-keywords=B0BLLXC7GX%7CB0CLDWVKZY%7CB0CLDWWZ27%7CB0CLDYDY7B%7CB0FLB37HLS%7CB0FLBB4L1X&tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4490": {
+    "fp": "سويت شيرت للاولاد من اندورا|161.00",
+    "hash": "28f8e607d25baeeb",
+    "t": 1798546234.471415,
+    "asin": "B0G6GCYLHF",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0G6GCYLHF?th=1&psc=1&tag=offershunte0f-21",
+    "price": 161.0,
     "list_price": null,
     "disc": 0
    }
@@ -62251,6 +62274,18 @@
    "price": 12.0,
    "t": 1798545633.0913682,
    "asin": "B0D1YJL38W"
+  },
+  "B0G6GCYLHF": {
+   "tokens": [
+    "سويت",
+    "شيرت",
+    "للاولاد",
+    "من",
+    "اندورا"
+   ],
+   "price": 161.0,
+   "t": 1798546234.471415,
+   "asin": "B0G6GCYLHF"
   }
  },
  "price_history": {
