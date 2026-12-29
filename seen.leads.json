@@ -14671,6 +14671,14 @@
   "B0FJ8V93V1": {
    "price": 363.0,
    "t": 1798572037.8130927
+  },
+  "grp:47ca0336aa9fb194": {
+   "price": 1.0,
+   "t": 1798572338.978238
+  },
+  "B0114E4SW6": {
+   "price": 48.0,
+   "t": 1798572349.6535492
   }
  },
  "fps": {
@@ -17995,11 +18003,11 @@
   "طقم طاسات قلي تفلون من تروفال 4 قطع،|731.00": 1798571433.6353428,
   "مسحوق تنظيف 2000 لافندر من باهي|145.00": 1798571731.0488865,
   "سروال جينز للنساء من كوتون، عبوه من قطعه|363.00": 1798572030.4877527,
-  "تمر صحاري بالشوكولاته الغمقه ومحشي باللوز من ابو|173.00": 1798572030.4877527
+  "تمر صحاري بالشوكولاته الغمقه ومحشي باللوز من ابو|173.00": 1798572030.4877527,
+  "صابون بوبانا المغربي بزيت الزيتون الطبيعي 500 جرام|48.00": 1798572331.533795
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19854": 1798313128.3688002,
    "AmazonEgyptOffers/24567": 1798313425.7981007,
    "AmazonEgyptOffers/24568": 1798313425.7981007,
    "AmazonEgyptOffers/24569": 1798313425.7981007,
@@ -18618,7 +18626,9 @@
    "AmazonEgyptOffers/24727": 1798571731.0488865,
    "AmazonEgyptOffers/24728": 1798571731.0488865,
    "AmazonEgyptOffers/24729": 1798572030.4877527,
-   "AmazonEgyptOffers/24730": 1798572030.4877527
+   "AmazonEgyptOffers/24730": 1798572030.4877527,
+   "AmazonEgyptOffers/24731": 1798572331.533795,
+   "AmazonEgyptOffers/24732": 1798572331.533795
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20644,22 +20654,22 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4940,
+    "lead_read.Mego_Reviews": 4960,
     "lead_new.Mego_Reviews": 34,
-    "lead_read.Deals3alMashy": 5200,
+    "lead_read.Deals3alMashy": 5220,
     "lead_new.Deals3alMashy": 125,
-    "lead_read.EgyDiscounts": 3345,
+    "lead_read.EgyDiscounts": 3362,
     "lead_new.EgyDiscounts": 44,
-    "lead_read.AmazonEgyptOffers": 4980,
-    "lead_new.AmazonEgyptOffers": 199,
+    "lead_read.AmazonEgyptOffers": 5020,
+    "lead_new.AmazonEgyptOffers": 202,
     "skip_on_channel": 62,
-    "direct_image_source": 130,
+    "direct_image_source": 132,
     "lead_published.Deals3alMashy": 75,
-    "direct_single": 136,
-    "fb_skipped_cap": 143,
-    "direct_deferred_run_cap": 184,
-    "lead_published.AmazonEgyptOffers": 37,
-    "direct_grouped": 12,
+    "direct_single": 137,
+    "fb_skipped_cap": 145,
+    "direct_deferred_run_cap": 185,
+    "lead_published.AmazonEgyptOffers": 39,
+    "direct_grouped": 13,
     "direct_skip_review": 20,
     "direct_skip_no_product": 6,
     "direct_skip_quiet": 7,
@@ -20676,7 +20686,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T21:20:59+02:00",
+   "at": "2026-12-29T21:25:57+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -20685,12 +20695,13 @@
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 40,
-    "lead_new.AmazonEgyptOffers": 5,
+    "lead_new.AmazonEgyptOffers": 3,
     "direct_image_source": 2,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
+    "direct_grouped": 1,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 3
+    "direct_single": 1,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -30174,6 +30185,14 @@
    "AmazonEgyptOffers/24730": {
     "h": "2ec83871d0fb51af",
     "t": 1798572030.4877527
+   },
+   "AmazonEgyptOffers/24731": {
+    "h": "c4beb9f3573393f7",
+    "t": 1798572331.533795
+   },
+   "AmazonEgyptOffers/24732": {
+    "h": "7907a00ced675c7f",
+    "t": 1798572331.533795
    }
   },
   "done": {
@@ -44732,6 +44751,24 @@
       "price": 173.0
      }
     }
+   },
+   "AmazonEgyptOffers/24731": {
+    "t": 1798572331.533795,
+    "deals": {
+     "grp:47ca0336aa9fb194": {
+      "seg": "892a9c68ba468123",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24732": {
+    "t": 1798572331.533795,
+    "deals": {
+     "B0114E4SW6": {
+      "seg": "6ef53f310f3b0190",
+      "price": 48.0
+     }
+    }
    }
   },
   "repairs": {
@@ -44765,28 +44802,6 @@
    }
   },
   "published": {
-   "4101": {
-    "fp": "قهوه العبد محوجه داكنه، 100 غرام|90.00",
-    "hash": "7384b3e1237c7077",
-    "t": 1798284627.0577366,
-    "asin": "B0GY91NC94",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GY91NC94?tag=offershunte0f-21",
-    "price": 90.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4102": {
-    "fp": null,
-    "hash": "4880bdd4ca8d6d63",
-    "t": 1798284627.0577366,
-    "asin": "grp:934c637b14f2ac36",
-    "img": "source",
-    "link": "https://www.amazon.eg/-/ar/promotion/psp/A36MMNWILEI6RH?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4103": {
     "fp": "شاشه حمايه من الزجاج المقوي من نيو سي،|268.00",
     "hash": "750a188e7a811de4",
@@ -50262,6 +50277,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0F3XMB9XF?tag=offershunte0f-21",
     "price": 173.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4601": {
+    "fp": null,
+    "hash": "45da23628b425b1e",
+    "t": 1798572331.533795,
+    "asin": "grp:47ca0336aa9fb194",
+    "img": "source",
+    "link": "https://www.amazon.eg/-/en/promotion/psp/A36MMNWILEI6RH?tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4602": {
+    "fp": "صابون بوبانا المغربي بزيت الزيتون الطبيعي 500 جرام|48.00",
+    "hash": "0209baea1bb0f6d1",
+    "t": 1798572331.533795,
+    "asin": "B0114E4SW6",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0114E4SW6?th=1&tag=offershunte0f-21",
+    "price": 48.0,
     "list_price": null,
     "disc": 0
    }
@@ -66329,6 +66366,21 @@
    "price": 173.0,
    "t": 1798572030.4877527,
    "asin": "B0F3XMB9XF"
+  },
+  "B0114E4SW6": {
+   "tokens": [
+    "صابون",
+    "بوبانا",
+    "المغربي",
+    "بزيت",
+    "الزيتون",
+    "الطبيعي",
+    "500",
+    "جرام"
+   ],
+   "price": 48.0,
+   "t": 1798572331.533795,
+   "asin": "B0114E4SW6"
   }
  },
  "price_history": {
