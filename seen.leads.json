@@ -14511,6 +14511,10 @@
   "B0FKK4S7W4": {
    "price": 762.0,
    "t": 1798557653.0263941
+  },
+  "B091NZ57J9": {
+   "price": 13821.0,
+   "t": 1798559435.57189
   }
  },
  "fps": {
@@ -17779,7 +17783,8 @@
   "معطر جو ماجيك ماكسيل|36.00": 1798556130.1484077,
   "ساعه جست كافالي الاصليه ستانلس ستيل للنساء موديل|8209.00": 1798557342.5896199,
   "زيت الطهي من حلوا، زيت نباتي مخلوط في|762.00": 1798557644.394542,
-  "6 منهم aa|116.00": 1798559128.239079
+  "6 منهم aa|116.00": 1798559128.239079,
+  "بوتاجاز فريش بروفيشنال كنترول 4 شعله مقاس 65|13821.00": 1798559428.528431
  },
  "leads": {
   "posts": {
@@ -18367,7 +18372,8 @@
    "EgyDiscounts/14678": 1798557030.352088,
    "EgyDiscounts/14679": 1798557342.5896199,
    "AmazonEgyptOffers/24705": 1798557644.394542,
-   "Mego_Reviews/35173": 1798559128.239079
+   "Mego_Reviews/35173": 1798559128.239079,
+   "EgyDiscounts/14680": 1798559428.528431
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20393,19 +20399,19 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4080,
+    "lead_read.Mego_Reviews": 4100,
     "lead_new.Mego_Reviews": 23,
-    "lead_read.Deals3alMashy": 4120,
+    "lead_read.Deals3alMashy": 4140,
     "lead_new.Deals3alMashy": 72,
-    "lead_read.EgyDiscounts": 2649,
-    "lead_new.EgyDiscounts": 18,
-    "lead_read.AmazonEgyptOffers": 4080,
+    "lead_read.EgyDiscounts": 2664,
+    "lead_new.EgyDiscounts": 19,
+    "lead_read.AmazonEgyptOffers": 4100,
     "lead_new.AmazonEgyptOffers": 83,
     "skip_on_channel": 36,
-    "direct_image_source": 76,
+    "direct_image_source": 77,
     "lead_published.Deals3alMashy": 41,
-    "direct_single": 77,
-    "fb_skipped_cap": 80,
+    "direct_single": 78,
+    "fb_skipped_cap": 81,
     "direct_deferred_run_cap": 69,
     "lead_published.AmazonEgyptOffers": 19,
     "direct_grouped": 7,
@@ -20416,23 +20422,23 @@
     "direct_image_source_split": 10,
     "lead_published.Mego_Reviews": 11,
     "direct_edited_reprocess": 4,
-    "lead_published.EgyDiscounts": 13,
+    "lead_published.EgyDiscounts": 14,
     "direct_skip_duplicate_product": 3
    }
   },
   "last_run": {
-   "at": "2026-12-29T17:45:53+02:00",
+   "at": "2026-12-29T17:50:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 15,
     "lead_new.EgyDiscounts": 1,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -29574,6 +29580,10 @@
    "Mego_Reviews/35173": {
     "h": "bbda268ba251b3d7",
     "t": 1798559128.239079
+   },
+   "EgyDiscounts/14680": {
+    "h": "6c8ede12a6ccc22d",
+    "t": 1798559428.528431
    }
   },
   "done": {
@@ -43299,6 +43309,15 @@
       "price": 116.0
      }
     }
+   },
+   "EgyDiscounts/14680": {
+    "t": 1798559428.528431,
+    "deals": {
+     "B091NZ57J9": {
+      "seg": "15fcf00ec4a4c36e",
+      "price": 13821.0
+     }
+    }
    }
   },
   "repairs": {
@@ -43332,17 +43351,6 @@
    }
   },
   "published": {
-   "4037": {
-    "fp": "بلوزه كاجوال انيقه علويه من نسيج محبوك بقصه|238.00",
-    "hash": "0ee9806fb1c92368",
-    "t": 1798227633.2427816,
-    "asin": "B07X7RK9GD",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07X7RK9GD?tag=offershunte0f-21",
-    "price": 238.0,
-    "list_price": 317.0,
-    "disc": 24
-   },
    "4038": {
     "fp": "مسحوق غسيل اوتوماتيك 9 كيلو من باهي|321.00",
     "hash": "89ea689ae7be2517",
@@ -48829,6 +48837,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FXH9N788?tag=offershunte0f-21",
     "price": 116.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4537": {
+    "fp": "بوتاجاز فريش بروفيشنال كنترول 4 شعله مقاس 65|13821.00",
+    "hash": "adbfe64a6f780946",
+    "t": 1798559428.528431,
+    "asin": "B091NZ57J9",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B091NZ57J9?tag=offershunte0f-21",
+    "price": 13821.0,
     "list_price": null,
     "disc": 0
    }
@@ -63854,6 +63873,23 @@
    "price": 762.0,
    "t": 1798557644.394542,
    "asin": "B0FKK4S7W4"
+  },
+  "B091NZ57J9": {
+   "tokens": [
+    "بوتاجاز",
+    "فريش",
+    "بروفيشنال",
+    "كنترول",
+    "شعله",
+    "مقاس",
+    "65",
+    "60",
+    "موديل",
+    "500002450"
+   ],
+   "price": 13821.0,
+   "t": 1798559428.528431,
+   "asin": "B091NZ57J9"
   }
  },
  "price_history": {
