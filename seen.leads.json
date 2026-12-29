@@ -14491,6 +14491,10 @@
   "B0DQ5N493R": {
    "price": 265.05,
    "t": 1798552849.9415584
+  },
+  "B0BST6NH3K": {
+   "price": 182.0,
+   "t": 1798553434.33445
   }
  },
  "fps": {
@@ -17745,13 +17749,11 @@
   "غساله اطباق فريش 60 سم 13 فرد موديل|669.00": 1798552831.3535643,
   "دفايه كهرباييه كوارتز بمقبض سهل الحمل من فيرست،|265.05": 1798552831.3535643,
   "ماكينه صنع القهوه ديكا ستايل موديل ec 685|8399.00": 1798553128.6802483,
-  "واقي شمس من ميلاتايم بعامل حمايه 50 بتركيبه|149.00": 1798553128.6802483
+  "واقي شمس من ميلاتايم بعامل حمايه 50 بتركيبه|149.00": 1798553128.6802483,
+  "توب طبقه اساسيه سيلينا للنساء من سيلفي celina|182.00": 1798553429.0531256
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19840": 1798294228.159414,
-   "AmazonEgyptOffers/24524": 1798294228.159414,
-   "AmazonEgyptOffers/24525": 1798294228.159414,
    "AmazonEgyptOffers/24526": 1798294529.3614273,
    "AmazonEgyptOffers/24527": 1798294829.2007725,
    "AmazonEgyptOffers/24528": 1798294829.2007725,
@@ -18342,7 +18344,10 @@
    "EgyDiscounts/14676": 1798552831.3535643,
    "AmazonEgyptOffers/24700": 1798552831.3535643,
    "Deals3alMashy/20058": 1798553128.6802483,
-   "AmazonEgyptOffers/24701": 1798553128.6802483
+   "AmazonEgyptOffers/24701": 1798553128.6802483,
+   "Deals3alMashy/20059": 1798553429.0531256,
+   "AmazonEgyptOffers/24702": 1798553429.0531256,
+   "AmazonEgyptOffers/24703": 1798553429.0531256
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20368,19 +20373,19 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 3680,
+    "lead_read.Mego_Reviews": 3700,
     "lead_new.Mego_Reviews": 19,
-    "lead_read.Deals3alMashy": 3720,
-    "lead_new.Deals3alMashy": 61,
-    "lead_read.EgyDiscounts": 2368,
+    "lead_read.Deals3alMashy": 3740,
+    "lead_new.Deals3alMashy": 62,
+    "lead_read.EgyDiscounts": 2381,
     "lead_new.EgyDiscounts": 12,
-    "lead_read.AmazonEgyptOffers": 3680,
-    "lead_new.AmazonEgyptOffers": 79,
-    "skip_on_channel": 29,
-    "direct_image_source": 65,
-    "lead_published.Deals3alMashy": 36,
-    "direct_single": 63,
-    "fb_skipped_cap": 67,
+    "lead_read.AmazonEgyptOffers": 3700,
+    "lead_new.AmazonEgyptOffers": 81,
+    "skip_on_channel": 31,
+    "direct_image_source": 66,
+    "lead_published.Deals3alMashy": 37,
+    "direct_single": 64,
+    "fb_skipped_cap": 68,
     "direct_deferred_run_cap": 64,
     "lead_published.AmazonEgyptOffers": 17,
     "direct_grouped": 7,
@@ -20396,22 +20401,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T16:05:59+02:00",
+   "at": "2026-12-29T16:10:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 2,
+    "direct_image_source": 1,
     "lead_published.Deals3alMashy": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 13,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 2
+    "lead_new.AmazonEgyptOffers": 2,
+    "skip_on_channel": 2
    }
   },
   "block_log": [
@@ -29479,6 +29483,18 @@
    "AmazonEgyptOffers/24701": {
     "h": "4ae331b147137b3b",
     "t": 1798553128.6802483
+   },
+   "Deals3alMashy/20059": {
+    "h": "ad139cb4e53c44a7",
+    "t": 1798553429.0531256
+   },
+   "AmazonEgyptOffers/24702": {
+    "h": "7ee3c8ce751cd87e",
+    "t": 1798553429.0531256
+   },
+   "AmazonEgyptOffers/24703": {
+    "h": "099c237b635898a6",
+    "t": 1798553429.0531256
    }
   },
   "done": {
@@ -43032,6 +43048,33 @@
       "price": 149.0
      }
     }
+   },
+   "Deals3alMashy/20059": {
+    "t": 1798553429.0531256,
+    "deals": {
+     "B0BST6NH3K": {
+      "seg": "0892cb6fc0652446",
+      "price": 182.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24702": {
+    "t": 1798553429.0531256,
+    "deals": {
+     "B0DJFMDC45": {
+      "seg": "bb8717fa89d683d3",
+      "price": 65.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24703": {
+    "t": 1798553429.0531256,
+    "deals": {
+     "grp:034c77ff5d2f1c10": {
+      "seg": "d42bba04a0012081",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -43065,17 +43108,6 @@
    }
   },
   "published": {
-   "4023": {
-    "fp": "تيشيرت بولو للرجال من ترنديول|215.00",
-    "hash": "c181c831308f2308",
-    "t": 1798225227.8679516,
-    "asin": "B09RB9C46B",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09RB9C46B?tag=offershunte0f-21",
-    "price": 215.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4024": {
     "fp": "قلايه هواييه كبيره سعه 3 8 لتر1 74|3918.00",
     "hash": "6eadce4e6548c1b0",
@@ -48564,6 +48596,17 @@
     "price": 149.0,
     "list_price": null,
     "disc": 0
+   },
+   "4523": {
+    "fp": "توب طبقه اساسيه سيلينا للنساء من سيلفي celina|182.00",
+    "hash": "6a348536b08580d6",
+    "t": 1798553429.0531256,
+    "asin": "B0BST6NH3K",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BST6NH3K?th=1&psc=1&tag=offershunte0f-21",
+    "price": 182.0,
+    "list_price": 305.0,
+    "disc": 40
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -63372,6 +63415,21 @@
    "price": 149.0,
    "t": 1798553128.6802483,
    "asin": "B0FNKMJ2GC"
+  },
+  "B0BST6NH3K": {
+   "tokens": [
+    "توب",
+    "طبقه",
+    "اساسيه",
+    "سيلينا",
+    "للنساء",
+    "من",
+    "سيلفي",
+    "celina"
+   ],
+   "price": 182.0,
+   "t": 1798553429.0531256,
+   "asin": "B0BST6NH3K"
   }
  },
  "price_history": {
