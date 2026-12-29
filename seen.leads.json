@@ -10197,8 +10197,8 @@
    "t": 1797611441.0574675
   },
   "B0FXH9N788": {
-   "price": 139.0,
-   "t": 1798039841.3000226
+   "price": 116.0,
+   "t": 1798559137.7895002
   },
   "B06XW6VMS1": {
    "price": 463.0,
@@ -17778,14 +17778,11 @@
   "شاور جل نيتشر من ديفا 2 لتر|126.00": 1798556130.1484077,
   "معطر جو ماجيك ماكسيل|36.00": 1798556130.1484077,
   "ساعه جست كافالي الاصليه ستانلس ستيل للنساء موديل|8209.00": 1798557342.5896199,
-  "زيت الطهي من حلوا، زيت نباتي مخلوط في|762.00": 1798557644.394542
+  "زيت الطهي من حلوا، زيت نباتي مخلوط في|762.00": 1798557644.394542,
+  "6 منهم aa|116.00": 1798559128.239079
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35040": 1798299650.1479902,
-   "Deals3alMashy/19841": 1798299650.1479902,
-   "Deals3alMashy/19842": 1798299930.479408,
-   "Deals3alMashy/19843": 1798299930.479408,
    "Mego_Reviews/35041": 1798300533.6725488,
    "Deals3alMashy/19844": 1798300827.0407953,
    "AmazonEgyptOffers/24543": 1798300827.0407953,
@@ -18369,7 +18366,8 @@
    "Mego_Reviews/35172": 1798556442.6298094,
    "EgyDiscounts/14678": 1798557030.352088,
    "EgyDiscounts/14679": 1798557342.5896199,
-   "AmazonEgyptOffers/24705": 1798557644.394542
+   "AmazonEgyptOffers/24705": 1798557644.394542,
+   "Mego_Reviews/35173": 1798559128.239079
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20395,19 +20393,19 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4060,
-    "lead_new.Mego_Reviews": 22,
-    "lead_read.Deals3alMashy": 4100,
+    "lead_read.Mego_Reviews": 4080,
+    "lead_new.Mego_Reviews": 23,
+    "lead_read.Deals3alMashy": 4120,
     "lead_new.Deals3alMashy": 72,
-    "lead_read.EgyDiscounts": 2634,
-    "lead_new.EgyDiscounts": 17,
-    "lead_read.AmazonEgyptOffers": 4060,
+    "lead_read.EgyDiscounts": 2649,
+    "lead_new.EgyDiscounts": 18,
+    "lead_read.AmazonEgyptOffers": 4080,
     "lead_new.AmazonEgyptOffers": 83,
     "skip_on_channel": 36,
-    "direct_image_source": 74,
+    "direct_image_source": 76,
     "lead_published.Deals3alMashy": 41,
-    "direct_single": 76,
-    "fb_skipped_cap": 79,
+    "direct_single": 77,
+    "fb_skipped_cap": 80,
     "direct_deferred_run_cap": 69,
     "lead_published.AmazonEgyptOffers": 19,
     "direct_grouped": 7,
@@ -20416,21 +20414,25 @@
     "direct_skip_quiet": 7,
     "direct_split": 38,
     "direct_image_source_split": 10,
-    "lead_published.Mego_Reviews": 10,
+    "lead_published.Mego_Reviews": 11,
     "direct_edited_reprocess": 4,
     "lead_published.EgyDiscounts": 13,
     "direct_skip_duplicate_product": 3
    }
   },
   "last_run": {
-   "at": "2026-12-29T17:40:32+02:00",
+   "at": "2026-12-29T17:45:53+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 15,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -29568,6 +29570,10 @@
    "AmazonEgyptOffers/24705": {
     "h": "8c583b40e6113048",
     "t": 1798557644.394542
+   },
+   "Mego_Reviews/35173": {
+    "h": "bbda268ba251b3d7",
+    "t": 1798559128.239079
    }
   },
   "done": {
@@ -43284,6 +43290,15 @@
       "price": 762.0
      }
     }
+   },
+   "Mego_Reviews/35173": {
+    "t": 1798559128.239079,
+    "deals": {
+     "B0FXH9N788": {
+      "seg": "d7caee86ba50273e",
+      "price": 116.0
+     }
+    }
    }
   },
   "repairs": {
@@ -43317,17 +43332,6 @@
    }
   },
   "published": {
-   "4036": {
-    "fp": "موقد مسطح ستانلس ستيل بلت ان من فريش|9500.00",
-    "hash": "dc583e64925b3924",
-    "t": 1798227330.083646,
-    "asin": "B01KXFLJM4",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B01KXFLJM4?th=1&psc=1&tag=offershunte0f-21",
-    "price": 9500.0,
-    "list_price": 11880.0,
-    "disc": 20
-   },
    "4037": {
     "fp": "بلوزه كاجوال انيقه علويه من نسيج محبوك بقصه|238.00",
     "hash": "0ee9806fb1c92368",
@@ -48816,6 +48820,17 @@
     "price": 762.0,
     "list_price": null,
     "disc": 0
+   },
+   "4536": {
+    "fp": "6 منهم aa|116.00",
+    "hash": "d8b98b21391056ca",
+    "t": 1798559128.239079,
+    "asin": "B0FXH9N788",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FXH9N788?tag=offershunte0f-21",
+    "price": 116.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -50660,8 +50675,8 @@
     "منهم",
     "aa"
    ],
-   "price": 139.0,
-   "t": 1798039834.1258278,
+   "price": 116.0,
+   "t": 1798559128.239079,
    "asin": "B0FXH9N788"
   },
   "B0DYZ3GNCL": {
