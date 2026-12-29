@@ -4774,7 +4774,7 @@
   },
   "B0FXB7GZ9L": {
    "price": 10999.0,
-   "t": 1798185933.560734
+   "t": 1798565436.4091983
   },
   "B0DS156DXM": {
    "price": 59.0,
@@ -10045,8 +10045,8 @@
    "t": 1797539145.1895707
   },
   "B0GK2B7YWC": {
-   "price": 11.0,
-   "t": 1798201548.2075608
+   "price": 12.0,
+   "t": 1798565449.7712831
   },
   "B08VG77R5B": {
    "price": 95.0,
@@ -17866,11 +17866,12 @@
   "تونيك باكمام طويله وقصه فضفاضه تقليديه وياقه قميص|364.00": 1798564837.7353265,
   "كارينا طقم بيجامه للنساء بحواف من الدانتيل|728.00": 1798564837.7353265,
   "بطاقه ذاكره d1 128gb مايكرو sd عاليه السرعه|999.00": 1798565143.7667387,
-  "سماعات راس لاسلكيه فوق الاذن لايف 770nc من|6400.00": 1798565143.7667387
+  "سماعات راس لاسلكيه فوق الاذن لايف 770nc من|6400.00": 1798565143.7667387,
+  "تلفزيون ذكي جوجل تي في h43k75ffx بدقه fhd،|10999.00": 1798565431.3061182,
+  "هوم جيني اكياس قمامه للمطبخ مضاده للجراثيم 15|12.00": 1798565431.3061182
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24555": 1798306228.6621263,
    "EgyDiscounts/14569": 1798306527.4285548,
    "AmazonEgyptOffers/24556": 1798307443.442637,
    "AmazonEgyptOffers/24557": 1798307728.336092,
@@ -18455,7 +18456,9 @@
    "Deals3alMashy/20081": 1798564837.7353265,
    "Deals3alMashy/20082": 1798565143.7667387,
    "Deals3alMashy/20083": 1798565143.7667387,
-   "Deals3alMashy/20084": 1798565143.7667387
+   "Deals3alMashy/20084": 1798565143.7667387,
+   "Deals3alMashy/20085": 1798565431.3061182,
+   "AmazonEgyptOffers/24708": 1798565431.3061182
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20481,21 +20484,21 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4480,
+    "lead_read.Mego_Reviews": 4500,
     "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 4520,
-    "lead_new.Deals3alMashy": 97,
-    "lead_read.EgyDiscounts": 2964,
+    "lead_read.Deals3alMashy": 4540,
+    "lead_new.Deals3alMashy": 98,
+    "lead_read.EgyDiscounts": 2980,
     "lead_new.EgyDiscounts": 35,
-    "lead_read.AmazonEgyptOffers": 4480,
-    "lead_new.AmazonEgyptOffers": 93,
+    "lead_read.AmazonEgyptOffers": 4500,
+    "lead_new.AmazonEgyptOffers": 97,
     "skip_on_channel": 47,
-    "direct_image_source": 95,
-    "lead_published.Deals3alMashy": 57,
-    "direct_single": 101,
-    "fb_skipped_cap": 104,
-    "direct_deferred_run_cap": 91,
-    "lead_published.AmazonEgyptOffers": 21,
+    "direct_image_source": 97,
+    "lead_published.Deals3alMashy": 58,
+    "direct_single": 103,
+    "fb_skipped_cap": 106,
+    "direct_deferred_run_cap": 94,
+    "lead_published.AmazonEgyptOffers": 22,
     "direct_grouped": 8,
     "direct_skip_review": 16,
     "direct_skip_no_product": 6,
@@ -20511,21 +20514,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T19:26:12+02:00",
+   "at": "2026-12-29T19:31:00+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
+    "lead_new.Deals3alMashy": 1,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
+    "lead_published.Deals3alMashy": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
+    "lead_new.AmazonEgyptOffers": 4,
+    "lead_published.AmazonEgyptOffers": 1,
     "direct_deferred_run_cap": 3
    }
   },
@@ -29790,6 +29793,14 @@
    "Deals3alMashy/20084": {
     "h": "9754dfed7ce79949",
     "t": 1798565143.7667387
+   },
+   "Deals3alMashy/20085": {
+    "h": "e9e7b133a85bb9d6",
+    "t": 1798565431.3061182
+   },
+   "AmazonEgyptOffers/24708": {
+    "h": "68a612455388cdad",
+    "t": 1798565431.3061182
    }
   },
   "done": {
@@ -43833,6 +43844,24 @@
       "price": 6400.0
      }
     }
+   },
+   "Deals3alMashy/20085": {
+    "t": 1798565431.3061182,
+    "deals": {
+     "B0FXB7GZ9L": {
+      "seg": "d51f2998449e2c23",
+      "price": 10999.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24708": {
+    "t": 1798565431.3061182,
+    "deals": {
+     "B0GK2B7YWC": {
+      "seg": "1d3f884ecb0054c0",
+      "price": 12.0
+     }
+    }
    }
   },
   "repairs": {
@@ -43866,28 +43895,6 @@
    }
   },
   "published": {
-   "4062": {
-    "fp": "لابتوب اعمال حديث 15 f1mg، معالج انتل كور|26782.66",
-    "hash": "bcc2f6fdf6a8fab4",
-    "t": 1798235134.1821237,
-    "asin": "B0H2JH8ZRV",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H2JH8ZRV?tag=offershunte0f-21",
-    "price": 26782.66,
-    "list_price": null,
-    "disc": 0
-   },
-   "4063": {
-    "fp": "فالكيري قلم تحديد ثنايي الراس رفيع وازميل عريض|183.00",
-    "hash": "8fb95a997c541cdb",
-    "t": 1798235428.8687372,
-    "asin": "B09Z5YTC7Z",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09Z5YTC7Z?th=1&tag=offershunte0f-21",
-    "price": 183.0,
-    "list_price": 276.0,
-    "disc": 33
-   },
    "4064": {
     "fp": "ابل ايفون air 256 جيجابايت ابيض سحابي مع|67116.00",
     "hash": "ed439bc1640d8577",
@@ -49365,6 +49372,28 @@
     "price": 6400.0,
     "list_price": 9599.0,
     "disc": 33
+   },
+   "4562": {
+    "fp": "تلفزيون ذكي جوجل تي في h43k75ffx بدقه fhd،|10999.00",
+    "hash": "9941c494f16c0c15",
+    "t": 1798565431.3061182,
+    "asin": "B0FXB7GZ9L",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FXB7GZ9L?th=1&psc=1&tag=offershunte0f-21",
+    "price": 10999.0,
+    "list_price": 13999.0,
+    "disc": 21
+   },
+   "4563": {
+    "fp": "هوم جيني اكياس قمامه للمطبخ مضاده للجراثيم 15|12.00",
+    "hash": "b85d55d7e517e597",
+    "t": 1798565431.3061182,
+    "asin": "B0GK2B7YWC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GK2B7YWC?tag=offershunte0f-21",
+    "price": 12.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -55893,18 +55922,36 @@
   },
   "B0FXB7GZ9L": {
    "tokens": [
-    "شاشه",
-    "43",
-    "بوصه",
-    "led",
-    "سمارت",
-    "موديل",
+    "تلفزيون",
+    "ذكي",
+    "جوجل",
+    "تي",
+    "في",
     "h43k75ffx",
+    "بدقه",
+    "fhd",
+    "بتقنيه",
+    "hlg",
+    "ودولبي",
+    "ديجيتال",
+    "وواي",
+    "فاي",
+    "ثنايي",
+    "النطاق",
+    "وبلوتوث",
+    "ونتفليكس",
+    "يوتيوب",
+    "عربي",
+    "انجليزي",
+    "نسخه",
+    "مصر",
     "من",
-    "هاير"
+    "هاير",
+    "43",
+    "بوصه"
    ],
    "price": 10999.0,
-   "t": 1798185928.8236141,
+   "t": 1798565431.3061182,
    "asin": "B0FXB7GZ9L"
   },
   "B08WJJP9N3": {
@@ -56243,7 +56290,6 @@
   },
   "B0GK2B7YWC": {
    "tokens": [
-    "ببلاش",
     "هوم",
     "جيني",
     "اكياس",
@@ -56255,8 +56301,8 @@
     "كيس",
     "110x80"
    ],
-   "price": 11.0,
-   "t": 1798201542.4221027,
+   "price": 12.0,
+   "t": 1798565431.3061182,
    "asin": "B0GK2B7YWC"
   },
   "B0BMYLRTDZ": {
