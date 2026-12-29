@@ -13450,7 +13450,7 @@
   },
   "B0F7GDVVFP": {
    "price": 88.0,
-   "t": 1798295441.424066
+   "t": 1798560044.5746517
   },
   "grp:9315810092aa9931": {
    "price": 1.0,
@@ -14523,6 +14523,10 @@
   "B0FFN1D61Y": {
    "price": 305.0,
    "t": 1798559745.5780728
+  },
+  "B0F7GG8F9C": {
+   "price": 88.0,
+   "t": 1798560057.5825331
   }
  },
  "fps": {
@@ -17794,12 +17798,12 @@
   "6 منهم aa|116.00": 1798559128.239079,
   "بوتاجاز فريش بروفيشنال كنترول 4 شعله مقاس 65|13821.00": 1798559428.528431,
   "ديفاكتو بنطلون تشينو بقصه عاديه وجيوب وارجل مستقيمه|499.00": 1798559729.8061674,
-  "تيشيرت بولو من قماش منسوج للرجال، تيشيرت كاجوال|305.00": 1798559729.8061674
+  "تيشيرت بولو من قماش منسوج للرجال، تيشيرت كاجوال|305.00": 1798559729.8061674,
+  "شاور كريم|88.00": 1798560036.1058457,
+  "للبشره الحساسه برايحه الفانيليا|88.00": 1798560036.1058457
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19844": 1798300827.0407953,
-   "AmazonEgyptOffers/24543": 1798300827.0407953,
    "EgyDiscounts/14566": 1798301131.7466137,
    "AmazonEgyptOffers/24544": 1798301131.7466137,
    "AmazonEgyptOffers/24545": 1798301131.7466137,
@@ -20410,46 +20414,48 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4120,
+    "lead_read.Mego_Reviews": 4140,
     "lead_new.Mego_Reviews": 23,
-    "lead_read.Deals3alMashy": 4160,
+    "lead_read.Deals3alMashy": 4180,
     "lead_new.Deals3alMashy": 74,
-    "lead_read.EgyDiscounts": 2679,
-    "lead_new.EgyDiscounts": 19,
-    "lead_read.AmazonEgyptOffers": 4120,
+    "lead_read.EgyDiscounts": 2694,
+    "lead_new.EgyDiscounts": 20,
+    "lead_read.AmazonEgyptOffers": 4140,
     "lead_new.AmazonEgyptOffers": 83,
     "skip_on_channel": 36,
     "direct_image_source": 79,
     "lead_published.Deals3alMashy": 43,
-    "direct_single": 80,
-    "fb_skipped_cap": 83,
-    "direct_deferred_run_cap": 69,
+    "direct_single": 82,
+    "fb_skipped_cap": 85,
+    "direct_deferred_run_cap": 70,
     "lead_published.AmazonEgyptOffers": 19,
     "direct_grouped": 7,
     "direct_skip_review": 10,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 7,
-    "direct_split": 38,
-    "direct_image_source_split": 10,
+    "direct_split": 41,
+    "direct_image_source_split": 12,
     "lead_published.Mego_Reviews": 11,
     "direct_edited_reprocess": 4,
-    "lead_published.EgyDiscounts": 14,
+    "lead_published.EgyDiscounts": 16,
     "direct_skip_duplicate_product": 3
    }
   },
   "last_run": {
-   "at": "2026-12-29T17:55:53+02:00",
+   "at": "2026-12-29T18:01:06+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
+    "lead_new.Deals3alMashy": 0,
+    "lead_read.EgyDiscounts": 15,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 3,
+    "direct_image_source_split": 2,
+    "lead_published.EgyDiscounts": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "lead_read.EgyDiscounts": 15,
-    "lead_new.EgyDiscounts": 0,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -43355,6 +43361,19 @@
       "price": 305.0
      }
     }
+   },
+   "EgyDiscounts/14681": {
+    "t": 1798560036.1058457,
+    "deals": {
+     "B0F7GDVVFP": {
+      "seg": "a01c1cd8448a52be",
+      "price": 88.0
+     },
+     "B0F7GG8F9C": {
+      "seg": "d7061421a1c6dc5c",
+      "price": 88.0
+     }
+    }
    }
   },
   "repairs": {
@@ -43388,28 +43407,6 @@
    }
   },
   "published": {
-   "4040": {
-    "fp": "ايكوماتيك شفاط فرن بحامل يثبت علي الحايط 90|4475.00",
-    "hash": "80d445f76ad4f61d",
-    "t": 1798227926.3635464,
-    "asin": "B08WJN33RF",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJN33RF?th=1&psc=1&tag=offershunte0f-21",
-    "price": 4475.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4041": {
-    "fp": "زيت ما قبل النوم للاطفال من جونسون 200|99.00",
-    "hash": "c09f5f070f946caf",
-    "t": 1798228243.9559364,
-    "asin": "B07F3QHP22",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07F3QHP22?th=1&tag=offershunte0f-21",
-    "price": 99.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4042": {
     "fp": "عطر ريلمان سينت بيور وود من فوج، 100|255.00",
     "hash": "785deef055c185d4",
@@ -48885,6 +48882,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FFN1D61Y?th=1&psc=1&tag=offershunte0f-21",
     "price": 305.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4540": {
+    "fp": "شاور كريم|88.00",
+    "hash": "9e4dc1ae7d67fd10",
+    "t": 1798560036.1058457,
+    "asin": "B0F7GDVVFP",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0F7GDVVFP?tag=offershunte0f-21",
+    "price": 88.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4541": {
+    "fp": "للبشره الحساسه برايحه الفانيليا|88.00",
+    "hash": "09ca20a100010792",
+    "t": 1798560036.1058457,
+    "asin": "B0F7GG8F9C",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0F7GG8F9C?tag=offershunte0f-21",
+    "price": 88.0,
     "list_price": null,
     "disc": 0
    }
@@ -58485,24 +58504,11 @@
   },
   "B0F7GDVVFP": {
    "tokens": [
-    "كريم",
-    "استحمام",
-    "منعش",
-    "اوبتيموم",
-    "كير",
-    "ريسيبي",
-    "للبشره",
-    "الجافه",
-    "برايحه",
-    "الخوخ",
-    "من",
-    "ايفا",
-    "سعه",
-    "370",
-    "مل"
+    "شاور",
+    "كريم"
    ],
    "price": 88.0,
-   "t": 1798295430.2443287,
+   "t": 1798560036.1058457,
    "asin": "B0F7GDVVFP"
   },
   "B0BT245TKR": {
@@ -63965,6 +63971,17 @@
    "price": 305.0,
    "t": 1798559729.8061674,
    "asin": "B0FFN1D61Y"
+  },
+  "B0F7GG8F9C": {
+   "tokens": [
+    "للبشره",
+    "الحساسه",
+    "برايحه",
+    "الفانيليا"
+   ],
+   "price": 88.0,
+   "t": 1798560036.1058457,
+   "asin": "B0F7GG8F9C"
   }
  },
  "price_history": {
