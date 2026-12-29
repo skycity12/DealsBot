@@ -14587,6 +14587,10 @@
   "B0FJM3GNML": {
    "price": 249.0,
    "t": 1798566040.215946
+  },
+  "B09SF313HZ": {
+   "price": 3900.0,
+   "t": 1798566338.0473914
   }
  },
  "fps": {
@@ -17883,7 +17887,8 @@
   "هوم جيني اكياس قمامه للمطبخ مضاده للجراثيم 15|12.00": 1798565431.3061182,
   "شاحن سياره ldnio c106 بقوه 30 وات|162.00": 1798565733.8099146,
   "حفاضات اطفال من مولفيكس، 60 قطعه، مقاس 2|300.00": 1798565733.8099146,
-  "مكواه فرد الشعر بحراره عاليه 245 ميويه|249.00": 1798566031.211544
+  "مكواه فرد الشعر بحراره عاليه 245 ميويه|249.00": 1798566031.211544,
+  "محضر طعام سلسله 5000 750 وات، سعه بوله|3900.00": 1798566330.7807586
  },
  "leads": {
   "posts": {
@@ -18480,7 +18485,10 @@
    "Mego_Reviews/35180": 1798566031.211544,
    "Deals3alMashy/20087": 1798566031.211544,
    "Deals3alMashy/20088": 1798566031.211544,
-   "AmazonEgyptOffers/24711": 1798566031.211544
+   "AmazonEgyptOffers/24711": 1798566031.211544,
+   "Mego_Reviews/35181": 1798566330.7807586,
+   "Deals3alMashy/20089": 1798566330.7807586,
+   "AmazonEgyptOffers/24712": 1798566330.7807586
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20506,19 +20514,19 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4540,
-    "lead_new.Mego_Reviews": 31,
-    "lead_read.Deals3alMashy": 4580,
-    "lead_new.Deals3alMashy": 101,
-    "lead_read.EgyDiscounts": 3012,
+    "lead_read.Mego_Reviews": 4560,
+    "lead_new.Mego_Reviews": 32,
+    "lead_read.Deals3alMashy": 4600,
+    "lead_new.Deals3alMashy": 102,
+    "lead_read.EgyDiscounts": 3028,
     "lead_new.EgyDiscounts": 35,
-    "lead_read.AmazonEgyptOffers": 4540,
-    "lead_new.AmazonEgyptOffers": 101,
-    "skip_on_channel": 50,
-    "direct_image_source": 100,
-    "lead_published.Deals3alMashy": 58,
-    "direct_single": 106,
-    "fb_skipped_cap": 109,
+    "lead_read.AmazonEgyptOffers": 4560,
+    "lead_new.AmazonEgyptOffers": 102,
+    "skip_on_channel": 52,
+    "direct_image_source": 101,
+    "lead_published.Deals3alMashy": 59,
+    "direct_single": 107,
+    "fb_skipped_cap": 110,
     "direct_deferred_run_cap": 95,
     "lead_published.AmazonEgyptOffers": 24,
     "direct_grouped": 8,
@@ -20537,23 +20545,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T19:40:48+02:00",
+   "at": "2026-12-29T19:45:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "direct_skip_duplicate_product": 1,
+    "skip_on_channel": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_skip_no_title": 1,
-    "skip_on_channel": 1,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1
+    "lead_new.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -29857,6 +29863,18 @@
    "AmazonEgyptOffers/24711": {
     "h": "759d7da4ddd65137",
     "t": 1798566031.211544
+   },
+   "Mego_Reviews/35181": {
+    "h": "666ca21ad2e811d3",
+    "t": 1798566330.7807586
+   },
+   "Deals3alMashy/20089": {
+    "h": "0ca31012905af0bf",
+    "t": 1798566330.7807586
+   },
+   "AmazonEgyptOffers/24712": {
+    "h": "7ee3c8ce751cd87e",
+    "t": 1798566330.7807586
    }
   },
   "done": {
@@ -43990,6 +44008,33 @@
       "price": 249.0
      }
     }
+   },
+   "Mego_Reviews/35181": {
+    "t": 1798566330.7807586,
+    "deals": {
+     "B0DJFMDC45": {
+      "seg": "440e6fb810fc8607",
+      "price": 65.0
+     }
+    }
+   },
+   "Deals3alMashy/20089": {
+    "t": 1798566330.7807586,
+    "deals": {
+     "B09SF313HZ": {
+      "seg": "e8c440858daa7d40",
+      "price": 3900.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24712": {
+    "t": 1798566330.7807586,
+    "deals": {
+     "B0DJFMDC45": {
+      "seg": "7139001a33477b6d",
+      "price": 65.0
+     }
+    }
    }
   },
   "repairs": {
@@ -44023,17 +44068,6 @@
    }
   },
   "published": {
-   "4067": {
-    "fp": "عربه اطفال من تيكنوم|3959.00",
-    "hash": "6c5a4c28e3a5bfa9",
-    "t": 1798236029.5719013,
-    "asin": "B08T7BGSR3",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08T7BGSR3?psc=1&tag=offershunte0f-21",
-    "price": 3959.0,
-    "list_price": 6579.0,
-    "disc": 39
-   },
    "4068": {
     "fp": "حافظه اجهزه اللاب توب مقاس 15 6 بوصه|151.00",
     "hash": "ff2120a4dc34435b",
@@ -49522,6 +49556,17 @@
     "price": 249.0,
     "list_price": null,
     "disc": 0
+   },
+   "4567": {
+    "fp": "محضر طعام سلسله 5000 750 وات، سعه بوله|3900.00",
+    "hash": "e36aa71902308016",
+    "t": 1798566330.7807586,
+    "asin": "B09SF313HZ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09SF313HZ?th=1&psc=1&tag=offershunte0f-21",
+    "price": 3900.0,
+    "list_price": 8862.0,
+    "disc": 55
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -65005,6 +65050,29 @@
    "price": 249.0,
    "t": 1798566031.211544,
    "asin": "B0FJM3GNML"
+  },
+  "B09SF313HZ": {
+   "tokens": [
+    "محضر",
+    "طعام",
+    "سلسله",
+    "5000",
+    "750",
+    "وات",
+    "سعه",
+    "بوله",
+    "لتر",
+    "اكسسوارات",
+    "سرعتان",
+    "hr7302",
+    "90",
+    "اسود",
+    "من",
+    "فيليبس"
+   ],
+   "price": 3900.0,
+   "t": 1798566330.7807586,
+   "asin": "B09SF313HZ"
   }
  },
  "price_history": {
