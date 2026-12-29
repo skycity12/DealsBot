@@ -14835,6 +14835,14 @@
   "B0GGJ714Q1": {
    "price": 129.0,
    "t": 1798581948.506608
+  },
+  "B0DSM226DF": {
+   "price": 1780.0,
+   "t": 1798582239.8083627
+  },
+  "B0DSVBF3S6": {
+   "price": 1051.7,
+   "t": 1798582256.3267007
   }
  },
  "fps": {
@@ -18210,11 +18218,12 @@
   "مروحه ستاند من كاسل من كاسل، لون ابيض،|1318.00": 1798581329.5622501,
   "بنص سعرها|768.00": 1798581644.4263368,
   "جل لتغذيه وتهديه البشره من جلامور 50 جرام|77.00": 1798581931.0447054,
-  "جيلي للجسم من سويت اوبال 150 جرام|129.00": 1798581931.0447054
+  "جيلي للجسم من سويت اوبال 150 جرام|129.00": 1798581931.0447054,
+  "مرتبه ارضيه قابله للطي، سرير ضيوف مدمج ومحمول|1780.00": 1798582233.4021544,
+  "خلاط احترافي مع مطحنه، سرعه 600 وات، سعه|1051.70": 1798582233.4021544
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24581": 1798323031.5962448,
    "EgyDiscounts/14579": 1798323628.9103806,
    "Mego_Reviews/35058": 1798324543.0502572,
    "Deals3alMashy/19869": 1798324543.0502572,
@@ -18860,7 +18869,11 @@
    "Mego_Reviews/35201": 1798581329.5622501,
    "Mego_Reviews/35202": 1798581931.0447054,
    "AmazonEgyptOffers/24742": 1798581644.4263368,
-   "Mego_Reviews/35203": 1798581931.0447054
+   "Mego_Reviews/35203": 1798581931.0447054,
+   "Deals3alMashy/20139": 1798582233.4021544,
+   "Deals3alMashy/20140": 1798582233.4021544,
+   "Deals3alMashy/20141": 1798582233.4021544,
+   "AmazonEgyptOffers/24743": 1798582233.4021544
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20886,45 +20899,45 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 38,
+    "lead_read.Mego_Reviews": 57,
     "lead_new.Mego_Reviews": 3,
-    "direct_image_source": 2,
+    "direct_image_source": 4,
     "lead_published.Mego_Reviews": 3,
-    "direct_single": 4,
-    "fb_skipped_cap": 4,
-    "lead_read.Deals3alMashy": 38,
-    "lead_new.Deals3alMashy": 2,
-    "lead_read.EgyDiscounts": 34,
+    "direct_single": 6,
+    "fb_skipped_cap": 6,
+    "lead_read.Deals3alMashy": 57,
+    "lead_new.Deals3alMashy": 5,
+    "lead_read.EgyDiscounts": 51,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 40,
-    "lead_new.AmazonEgyptOffers": 14,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 15,
+    "lead_read.AmazonEgyptOffers": 60,
+    "lead_new.AmazonEgyptOffers": 21,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_deferred_run_cap": 21,
     "direct_edited_reprocess": 1,
-    "skip_on_channel": 1,
+    "skip_on_channel": 3,
     "direct_split": 2,
-    "direct_image_source_split": 2
+    "direct_image_source_split": 2,
+    "lead_published.Deals3alMashy": 1
    }
   },
   "last_run": {
-   "at": "2026-12-30T00:06:08+02:00",
+   "at": "2026-12-30T00:11:13+02:00",
    "stats": {
-    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 2,
-    "skip_on_channel": 1,
-    "direct_split": 2,
-    "direct_image_source_split": 2,
-    "lead_published.Mego_Reviews": 2,
+    "lead_new.Mego_Reviews": 0,
+    "lead_read.Deals3alMashy": 19,
+    "lead_new.Deals3alMashy": 3,
+    "skip_on_channel": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "lead_read.Deals3alMashy": 19,
-    "lead_new.Deals3alMashy": 2,
-    "direct_deferred_run_cap": 9,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 7
+    "lead_new.AmazonEgyptOffers": 7,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 6
    }
   },
   "block_log": [
@@ -30656,6 +30669,22 @@
    "Mego_Reviews/35203": {
     "h": "0774bb0421d717ed",
     "t": 1798581931.0447054
+   },
+   "Deals3alMashy/20139": {
+    "h": "733c7042b60a3a48",
+    "t": 1798582233.4021544
+   },
+   "Deals3alMashy/20140": {
+    "h": "bb04427bc7a82143",
+    "t": 1798582233.4021544
+   },
+   "Deals3alMashy/20141": {
+    "h": "5611e0646b8bd999",
+    "t": 1798582233.4021544
+   },
+   "AmazonEgyptOffers/24743": {
+    "h": "4a88261b408be23b",
+    "t": 1798582233.4021544
    }
   },
   "done": {
@@ -45846,6 +45875,42 @@
       "price": 129.0
      }
     }
+   },
+   "Deals3alMashy/20139": {
+    "t": 1798582233.4021544,
+    "deals": {
+     "grp:49c441c9ea018dc3": {
+      "seg": "799c4b1b569b1d65",
+      "price": null
+     }
+    }
+   },
+   "Deals3alMashy/20140": {
+    "t": 1798582233.4021544,
+    "deals": {
+     "B0096MMOZM": {
+      "seg": "e6367d0f5b49496b",
+      "price": 891.0
+     }
+    }
+   },
+   "Deals3alMashy/20141": {
+    "t": 1798582233.4021544,
+    "deals": {
+     "B0DSM226DF": {
+      "seg": "29740b40eb7ec831",
+      "price": 1780.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24743": {
+    "t": 1798582233.4021544,
+    "deals": {
+     "B0DSVBF3S6": {
+      "seg": "896865ca76afa276",
+      "price": 1051.7
+     }
+    }
    }
   },
   "repairs": {
@@ -45879,28 +45944,6 @@
    }
   },
   "published": {
-   "4157": {
-    "fp": "خليط حلوي توفيكس الناعمه توداي من الفان، 650|114.00",
-    "hash": "f993a3076880516f",
-    "t": 1798304425.5602813,
-    "asin": "B077RHB5GN",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B077RHB5GN?tag=offershunte0f-21",
-    "price": 114.0,
-    "list_price": 151.0,
-    "disc": 24
-   },
-   "4158": {
-    "fp": "مناديل مبلله طبيعيه لتنظيف الاحذيه 80 منديل|29.00",
-    "hash": "f643c8c153abc16e",
-    "t": 1798304425.5602813,
-    "asin": "B0BMZCZTYK",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BMZCZTYK?tag=offershunte0f-21",
-    "price": 29.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4159": {
     "fp": "منتج سايل للعنايه بلون الغسيل للتحميل الامامي من|88.00",
     "hash": "8a7475295dfbbd9b",
@@ -51378,6 +51421,28 @@
     "price": 129.0,
     "list_price": 475.0,
     "disc": 72
+   },
+   "4657": {
+    "fp": "مرتبه ارضيه قابله للطي، سرير ضيوف مدمج ومحمول|1780.00",
+    "hash": "9e26162d001e4985",
+    "t": 1798582233.4021544,
+    "asin": "B0DSM226DF",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DSM226DF?th=1&tag=offershunte0f-21",
+    "price": 1780.0,
+    "list_price": 2399.0,
+    "disc": 25
+   },
+   "4658": {
+    "fp": "خلاط احترافي مع مطحنه، سرعه 600 وات، سعه|1051.70",
+    "hash": "f214ab78f2363124",
+    "t": 1798582233.4021544,
+    "asin": "B0DSVBF3S6",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DSVBF3S6?tag=offershunte0f-21",
+    "price": 1051.7,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -68261,6 +68326,60 @@
    "price": 129.0,
    "t": 1798581931.0447054,
    "asin": "B0GGJ714Q1"
+  },
+  "B0DSM226DF": {
+   "tokens": [
+    "مرتبه",
+    "ارضيه",
+    "قابله",
+    "للطي",
+    "سرير",
+    "ضيوف",
+    "مدمج",
+    "ومحمول",
+    "للمنزل",
+    "والسفر",
+    "والتخييم",
+    "تصميم",
+    "من",
+    "الواح",
+    "متر",
+    "60",
+    "سم",
+    "10",
+    "سم",
+    "موفره",
+    "للمساحه",
+    "ومريحه",
+    "وسهله",
+    "التخزين",
+    "مفرش",
+    "نوم"
+   ],
+   "price": 1780.0,
+   "t": 1798582233.4021544,
+   "asin": "B0DSM226DF"
+  },
+  "B0DSVBF3S6": {
+   "tokens": [
+    "خلاط",
+    "احترافي",
+    "مع",
+    "مطحنه",
+    "سرعه",
+    "600",
+    "وات",
+    "سعه",
+    "75",
+    "لتر",
+    "اسود",
+    "من",
+    "ون",
+    "لايف"
+   ],
+   "price": 1051.7,
+   "t": 1798582233.4021544,
+   "asin": "B0DSVBF3S6"
   }
  },
  "price_history": {
