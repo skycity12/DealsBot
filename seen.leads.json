@@ -14819,6 +14819,14 @@
   "grp:521681db3d8766cf": {
    "price": 1.0,
    "t": 1798581045.992385
+  },
+  "B0FRN772YC": {
+   "price": 368.0,
+   "t": 1798581336.5067246
+  },
+  "B091DJ8LC5": {
+   "price": 1318.0,
+   "t": 1798581347.419994
   }
  },
  "fps": {
@@ -18189,7 +18197,9 @@
   "حامل ثلاثي متوافق مع كاميرا رقميه و كاميرا|499.00": 1798580437.325357,
   "نظام مراقبه نسبه الجلوكوز في الدم الترا لايف|177.93": 1798580744.680678,
   "دقيق فول سوداني عضوي من ايزيس، وزن 500|35.97": 1798580744.680678,
-  "ارز مصري من المطبخ 1 كيلو جرام|32.79": 1798581041.1788054
+  "ارز مصري من المطبخ 1 كيلو جرام|32.79": 1798581041.1788054,
+  "طقم عشاء مصنوع من الزجاج يتضمن كوبين و3|368.00": 1798581329.5622501,
+  "مروحه ستاند من كاسل من كاسل، لون ابيض،|1318.00": 1798581329.5622501
  },
  "leads": {
   "posts": {
@@ -18836,7 +18846,8 @@
    "AmazonEgyptOffers/24739": 1798580744.680678,
    "Mego_Reviews/35200": 1798581041.1788054,
    "AmazonEgyptOffers/24740": 1798581041.1788054,
-   "AmazonEgyptOffers/24741": 1798581041.1788054
+   "AmazonEgyptOffers/24741": 1798581041.1788054,
+   "Mego_Reviews/35201": 1798581329.5622501
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20862,28 +20873,28 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 5535,
-    "lead_new.Mego_Reviews": 51,
-    "lead_read.Deals3alMashy": 6069,
+    "lead_read.Mego_Reviews": 5554,
+    "lead_new.Mego_Reviews": 52,
+    "lead_read.Deals3alMashy": 6088,
     "lead_new.Deals3alMashy": 166,
-    "lead_read.EgyDiscounts": 3855,
+    "lead_read.EgyDiscounts": 3872,
     "lead_new.EgyDiscounts": 52,
-    "lead_read.AmazonEgyptOffers": 5660,
-    "lead_new.AmazonEgyptOffers": 232,
+    "lead_read.AmazonEgyptOffers": 5680,
+    "lead_new.AmazonEgyptOffers": 234,
     "skip_on_channel": 83,
     "direct_image_source": 172,
     "lead_published.Deals3alMashy": 97,
-    "direct_single": 183,
-    "fb_skipped_cap": 193,
-    "direct_deferred_run_cap": 224,
+    "direct_single": 185,
+    "fb_skipped_cap": 195,
+    "direct_deferred_run_cap": 226,
     "lead_published.AmazonEgyptOffers": 46,
     "direct_grouped": 15,
     "direct_skip_review": 37,
     "direct_skip_no_product": 8,
     "direct_skip_quiet": 7,
-    "direct_split": 168,
-    "direct_image_source_split": 27,
-    "lead_published.Mego_Reviews": 30,
+    "direct_split": 170,
+    "direct_image_source_split": 29,
+    "lead_published.Mego_Reviews": 32,
     "direct_edited_reprocess": 10,
     "lead_published.EgyDiscounts": 25,
     "direct_skip_duplicate_product": 11,
@@ -20895,23 +20906,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T23:51:10+02:00",
+   "at": "2026-12-29T23:56:01+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_grouped": 1,
+    "direct_split": 2,
+    "direct_image_source_split": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
     "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 19,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4,
-    "skip_on_channel": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
+    "lead_new.AmazonEgyptOffers": 2,
     "direct_deferred_run_cap": 2
    }
   },
@@ -30628,6 +30637,10 @@
    "AmazonEgyptOffers/24741": {
     "h": "dff298221163ed69",
     "t": 1798581041.1788054
+   },
+   "Mego_Reviews/35201": {
+    "h": "96b1cff630b65c34",
+    "t": 1798581329.5622501
    }
   },
   "done": {
@@ -45774,6 +45787,19 @@
       "price": 32.79
      }
     }
+   },
+   "Mego_Reviews/35201": {
+    "t": 1798581329.5622501,
+    "deals": {
+     "B0FRN772YC": {
+      "seg": "5cd971be3197f118",
+      "price": 368.0
+     },
+     "B091DJ8LC5": {
+      "seg": "3efffb9a6ad5c4d4",
+      "price": 1318.0
+     }
+    }
    }
   },
   "repairs": {
@@ -45807,28 +45833,6 @@
    }
   },
   "published": {
-   "4151": {
-    "fp": "ارز ابيض مصري من الساعه 1 كجم|35.00",
-    "hash": "4ce3d892398b906f",
-    "t": 1798303540.0965729,
-    "asin": "B0B34QF2S2",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0B34QF2S2?th=1&tag=offershunte0f-21",
-    "price": 35.0,
-    "list_price": 42.0,
-    "disc": 16
-   },
-   "4152": {
-    "fp": "لبن جهينه خالي الدسم 1 5 لتر|65.00",
-    "hash": "79ed3e2bc0d26d0b",
-    "t": 1798303540.0965729,
-    "asin": "B08WJS8BD1",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJS8BD1?th=1&tag=offershunte0f-21",
-    "price": 65.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4153": {
     "fp": "4 علب فول مدمس ساده من هارفست، 400|63.00",
     "hash": "faa4cb8446258079",
@@ -51304,6 +51308,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B07DVGGMCL?tag=offershunte0f-21",
     "price": 32.79,
+    "list_price": null,
+    "disc": 0
+   },
+   "4651": {
+    "fp": "طقم عشاء مصنوع من الزجاج يتضمن كوبين و3|368.00",
+    "hash": "58bf642dd19a3815",
+    "t": 1798581329.5622501,
+    "asin": "B0FRN772YC",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FRN772YC?tag=offershunte0f-21",
+    "price": 368.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4652": {
+    "fp": "مروحه ستاند من كاسل من كاسل، لون ابيض،|1318.00",
+    "hash": "ec208a51aeae44a4",
+    "t": 1798581329.5622501,
+    "asin": "B091DJ8LC5",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B091DJ8LC5?tag=offershunte0f-21",
+    "price": 1318.0,
     "list_price": null,
     "disc": 0
    }
@@ -68129,6 +68155,45 @@
    "price": 35.97,
    "t": 1798580744.680678,
    "asin": "B0FZ4VFLP4"
+  },
+  "B0FRN772YC": {
+   "tokens": [
+    "طقم",
+    "عشاء",
+    "مصنوع",
+    "من",
+    "الزجاج",
+    "يتضمن",
+    "كوبين",
+    "و3",
+    "اطباق",
+    "من",
+    "جلوك",
+    "ازرق",
+    "شفاف",
+    "موديل",
+    "gg",
+    "1076"
+   ],
+   "price": 368.0,
+   "t": 1798581329.5622501,
+   "asin": "B0FRN772YC"
+  },
+  "B091DJ8LC5": {
+   "tokens": [
+    "مروحه",
+    "ستاند",
+    "من",
+    "كاسل",
+    "من",
+    "كاسل",
+    "لون",
+    "ابيض",
+    "fas2218"
+   ],
+   "price": 1318.0,
+   "t": 1798581329.5622501,
+   "asin": "B091DJ8LC5"
   }
  },
  "price_history": {
