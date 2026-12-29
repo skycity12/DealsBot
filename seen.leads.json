@@ -14507,6 +14507,10 @@
   "B08WBRBPQL": {
    "price": 8209.0,
    "t": 1798557349.2328727
+  },
+  "B0FKK4S7W4": {
+   "price": 762.0,
+   "t": 1798557653.0263941
   }
  },
  "fps": {
@@ -17773,7 +17777,8 @@
   "توت ب 189ج|189.00": 1798555840.9923897,
   "شاور جل نيتشر من ديفا 2 لتر|126.00": 1798556130.1484077,
   "معطر جو ماجيك ماكسيل|36.00": 1798556130.1484077,
-  "ساعه جست كافالي الاصليه ستانلس ستيل للنساء موديل|8209.00": 1798557342.5896199
+  "ساعه جست كافالي الاصليه ستانلس ستيل للنساء موديل|8209.00": 1798557342.5896199,
+  "زيت الطهي من حلوا، زيت نباتي مخلوط في|762.00": 1798557644.394542
  },
  "leads": {
   "posts": {
@@ -18368,7 +18373,8 @@
    "EgyDiscounts/14677": 1798556130.1484077,
    "Mego_Reviews/35172": 1798556442.6298094,
    "EgyDiscounts/14678": 1798557030.352088,
-   "EgyDiscounts/14679": 1798557342.5896199
+   "EgyDiscounts/14679": 1798557342.5896199,
+   "AmazonEgyptOffers/24705": 1798557644.394542
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20394,21 +20400,21 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 3960,
+    "lead_read.Mego_Reviews": 3980,
     "lead_new.Mego_Reviews": 22,
-    "lead_read.Deals3alMashy": 4000,
+    "lead_read.Deals3alMashy": 4020,
     "lead_new.Deals3alMashy": 72,
-    "lead_read.EgyDiscounts": 2559,
+    "lead_read.EgyDiscounts": 2574,
     "lead_new.EgyDiscounts": 17,
-    "lead_read.AmazonEgyptOffers": 3960,
-    "lead_new.AmazonEgyptOffers": 82,
+    "lead_read.AmazonEgyptOffers": 3980,
+    "lead_new.AmazonEgyptOffers": 83,
     "skip_on_channel": 36,
-    "direct_image_source": 73,
+    "direct_image_source": 74,
     "lead_published.Deals3alMashy": 41,
-    "direct_single": 75,
+    "direct_single": 76,
     "fb_skipped_cap": 79,
     "direct_deferred_run_cap": 69,
-    "lead_published.AmazonEgyptOffers": 18,
+    "lead_published.AmazonEgyptOffers": 19,
     "direct_grouped": 7,
     "direct_skip_review": 10,
     "direct_skip_no_product": 5,
@@ -20422,20 +20428,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T17:16:00+02:00",
+   "at": "2026-12-29T17:21:30+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 15,
-    "lead_new.EgyDiscounts": 1,
-    "direct_image_source": 1,
-    "lead_published.EgyDiscounts": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1
    }
   },
   "block_log": [
@@ -29567,6 +29572,10 @@
    "EgyDiscounts/14679": {
     "h": "d8212ef1e76abd77",
     "t": 1798557342.5896199
+   },
+   "AmazonEgyptOffers/24705": {
+    "h": "8c583b40e6113048",
+    "t": 1798557644.394542
    }
   },
   "done": {
@@ -43274,6 +43283,15 @@
       "price": 8209.0
      }
     }
+   },
+   "AmazonEgyptOffers/24705": {
+    "t": 1798557644.394542,
+    "deals": {
+     "B0FKK4S7W4": {
+      "seg": "a4d60bd479b174e7",
+      "price": 762.0
+     }
+    }
    }
   },
   "repairs": {
@@ -43307,17 +43325,6 @@
    }
   },
   "published": {
-   "4035": {
-    "fp": "فرن غاز مدمج 60 سم مع شوايه غاز|13030.00",
-    "hash": "8618d2553c2210f4",
-    "t": 1798227330.083646,
-    "asin": "B0DY68K43T",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DY68K43T?th=1&psc=1&tag=offershunte0f-21",
-    "price": 13030.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4036": {
     "fp": "موقد مسطح ستانلس ستيل بلت ان من فريش|9500.00",
     "hash": "dc583e64925b3924",
@@ -48804,6 +48811,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08WBRBPQL?tag=offershunte0f-21",
     "price": 8209.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4535": {
+    "fp": "زيت الطهي من حلوا، زيت نباتي مخلوط في|762.00",
+    "hash": "d343937bd563a50f",
+    "t": 1798557644.394542,
+    "asin": "B0FKK4S7W4",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FKK4S7W4?tag=offershunte0f-21",
+    "price": 762.0,
     "list_price": null,
     "disc": 0
    }
@@ -63810,6 +63828,25 @@
    "price": 8209.0,
    "t": 1798557342.5896199,
    "asin": "B08WBRBPQL"
+  },
+  "B0FKK4S7W4": {
+   "tokens": [
+    "زيت",
+    "الطهي",
+    "من",
+    "حلوا",
+    "زيت",
+    "نباتي",
+    "مخلوط",
+    "في",
+    "حاله",
+    "سايله",
+    "متعدد",
+    "الاستخدامات"
+   ],
+   "price": 762.0,
+   "t": 1798557644.394542,
+   "asin": "B0FKK4S7W4"
   }
  },
  "price_history": {
