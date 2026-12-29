@@ -14763,6 +14763,14 @@
   "B0CL7YVJPC": {
    "price": 285.0,
    "t": 1798578642.6195025
+  },
+  "B0H4S3Y9X4": {
+   "price": 632.0,
+   "t": 1798578933.454358
+  },
+  "B0D2HY731Y": {
+   "price": 6890.84,
+   "t": 1798578946.5290413
   }
  },
  "fps": {
@@ -18118,7 +18126,9 @@
   "ساعه جيمي للرجال بسوار باللون الاسود مصنوع من|4746.00": 1798578336.196913,
   "شاور جل مرطب 500 مل ومقشر مرطب ومقشر|157.00": 1798578336.196913,
   "تكييف فريش سمارت سبليت انفرتر بارد وساخن 1|21303.00": 1798578626.3254588,
-  "جاك اند جونز تي شيرت رجالي عصري برقبه|285.00": 1798578626.3254588
+  "جاك اند جونز تي شيرت رجالي عصري برقبه|285.00": 1798578626.3254588,
+  "مجموعه من 3 تيشرتات مريحه بلون عاجي ديون|632.00": 1798578927.9565141,
+  "دراجه سترادا 500 باطار الومنيوم|6890.84": 1798578927.9565141
  },
  "leads": {
   "posts": {
@@ -18751,7 +18761,9 @@
    "Deals3alMashy/20132": 1798578336.196913,
    "EgyDiscounts/14692": 1798578336.196913,
    "Mego_Reviews/35188": 1798578626.3254588,
-   "Deals3alMashy/20135": 1798578626.3254588
+   "Deals3alMashy/20135": 1798578626.3254588,
+   "Deals3alMashy/20136": 1798578927.9565141,
+   "AmazonEgyptOffers/24734": 1798578927.9565141
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20777,21 +20789,21 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 5380,
+    "lead_read.Mego_Reviews": 5400,
     "lead_new.Mego_Reviews": 39,
-    "lead_read.Deals3alMashy": 5877,
-    "lead_new.Deals3alMashy": 160,
-    "lead_read.EgyDiscounts": 3719,
+    "lead_read.Deals3alMashy": 5916,
+    "lead_new.Deals3alMashy": 161,
+    "lead_read.EgyDiscounts": 3736,
     "lead_new.EgyDiscounts": 52,
-    "lead_read.AmazonEgyptOffers": 5500,
-    "lead_new.AmazonEgyptOffers": 205,
+    "lead_read.AmazonEgyptOffers": 5520,
+    "lead_new.AmazonEgyptOffers": 206,
     "skip_on_channel": 79,
-    "direct_image_source": 156,
-    "lead_published.Deals3alMashy": 95,
-    "direct_single": 168,
-    "fb_skipped_cap": 177,
+    "direct_image_source": 158,
+    "lead_published.Deals3alMashy": 96,
+    "direct_single": 170,
+    "fb_skipped_cap": 179,
     "direct_deferred_run_cap": 202,
-    "lead_published.AmazonEgyptOffers": 40,
+    "lead_published.AmazonEgyptOffers": 41,
     "direct_grouped": 14,
     "direct_skip_review": 25,
     "direct_skip_no_product": 8,
@@ -20810,22 +20822,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T23:10:54+02:00",
+   "at": "2026-12-29T23:15:54+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 39,
     "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 2,
     "lead_published.Deals3alMashy": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 1
+    "lead_published.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -30453,6 +30464,14 @@
    "Deals3alMashy/20135": {
     "h": "5326613c34b186a5",
     "t": 1798578626.3254588
+   },
+   "Deals3alMashy/20136": {
+    "h": "0009077cd56e4d7c",
+    "t": 1798578927.9565141
+   },
+   "AmazonEgyptOffers/24734": {
+    "h": "1e705668d9cc2e1b",
+    "t": 1798578927.9565141
    }
   },
   "done": {
@@ -45353,6 +45372,24 @@
       "price": 285.0
      }
     }
+   },
+   "Deals3alMashy/20136": {
+    "t": 1798578927.9565141,
+    "deals": {
+     "B0H4S3Y9X4": {
+      "seg": "cbe82a07e3d38ae9",
+      "price": 632.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24734": {
+    "t": 1798578927.9565141,
+    "deals": {
+     "B0D2HY731Y": {
+      "seg": "fa2b534a6218b4a0",
+      "price": 6890.84
+     }
+    }
    }
   },
   "repairs": {
@@ -45386,28 +45423,6 @@
    }
   },
   "published": {
-   "4135": {
-    "fp": "مقشر ذهبي من بوبانا، 300 جرام|44.00",
-    "hash": "388acc4d28afe0e2",
-    "t": 1798298739.6864989,
-    "asin": "B0114D5VW8",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0114D5VW8?tag=offershunte0f-21",
-    "price": 44.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4136": {
-    "fp": "قاطع يدوي متعدد الاستخدامات من بلاستيك abs بدون|29.00",
-    "hash": "ee952d8d242980db",
-    "t": 1798299049.2255964,
-    "asin": "B0G34JTS94",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0G34JTS94?tag=offershunte0f-21",
-    "price": 29.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4137": {
     "fp": "كوكيز تويست من العبد|10.00",
     "hash": "79964d7c86cdbbe8",
@@ -50883,6 +50898,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CL7YVJPC?th=1&psc=1&tag=offershunte0f-21",
     "price": 285.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4635": {
+    "fp": "مجموعه من 3 تيشرتات مريحه بلون عاجي ديون|632.00",
+    "hash": "22c2d7712c1cbe60",
+    "t": 1798578927.9565141,
+    "asin": "B0H4S3Y9X4",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H4S3Y9X4?th=1&psc=1&tag=offershunte0f-21",
+    "price": 632.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4636": {
+    "fp": "دراجه سترادا 500 باطار الومنيوم|6890.84",
+    "hash": "4f94bc619b8af5db",
+    "t": 1798578927.9565141,
+    "asin": "B0D2HY731Y",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D2HY731Y?tag=offershunte0f-21",
+    "price": 6890.84,
     "list_price": null,
     "disc": 0
    }
@@ -67508,6 +67545,35 @@
    "price": 285.0,
    "t": 1798578626.3254588,
    "asin": "B0CL7YVJPC"
+  },
+  "B0H4S3Y9X4": {
+   "tokens": [
+    "مجموعه",
+    "من",
+    "تيشرتات",
+    "مريحه",
+    "بلون",
+    "عاجي",
+    "ديون",
+    "من",
+    "ريد",
+    "سيركل"
+   ],
+   "price": 632.0,
+   "t": 1798578927.9565141,
+   "asin": "B0H4S3Y9X4"
+  },
+  "B0D2HY731Y": {
+   "tokens": [
+    "دراجه",
+    "سترادا",
+    "500",
+    "باطار",
+    "الومنيوم"
+   ],
+   "price": 6890.84,
+   "t": 1798578927.9565141,
+   "asin": "B0D2HY731Y"
   }
  },
  "price_history": {
