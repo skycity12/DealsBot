@@ -18177,7 +18177,8 @@
    "AmazonEgyptOffers/24686": 1798505439.0108147,
    "Mego_Reviews/35155": 1798506335.6864867,
    "Mego_Reviews/35156": 1798518028.7961206,
-   "Mego_Reviews/35157": 1798519829.537668
+   "Mego_Reviews/35157": 1798519829.537668,
+   "Deals3alMashy/20035": 1798520434.05012
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20203,15 +20204,15 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 1560,
+    "lead_read.Mego_Reviews": 1580,
     "lead_new.Mego_Reviews": 5,
-    "lead_read.Deals3alMashy": 1600,
-    "lead_new.Deals3alMashy": 25,
-    "lead_read.EgyDiscounts": 1015,
+    "lead_read.Deals3alMashy": 1620,
+    "lead_new.Deals3alMashy": 26,
+    "lead_read.EgyDiscounts": 1028,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 1560,
+    "lead_read.AmazonEgyptOffers": 1580,
     "lead_new.AmazonEgyptOffers": 21,
-    "skip_on_channel": 9,
+    "skip_on_channel": 10,
     "direct_image_source": 22,
     "lead_published.Deals3alMashy": 15,
     "direct_single": 20,
@@ -20225,12 +20226,13 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T06:55:30+02:00",
+   "at": "2026-12-29T07:00:38+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 13,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -29054,6 +29056,10 @@
    "Mego_Reviews/35157": {
     "h": "f7651517798a0ddd",
     "t": 1798519829.537668
+   },
+   "Deals3alMashy/20035": {
+    "h": "5423a35afc608b8e",
+    "t": 1798520434.05012
    }
   },
   "done": {
@@ -42016,6 +42022,15 @@
      "B0D6RY1XGN": {
       "seg": "0d006ffbfb900a69",
       "price": 16222.0
+     }
+    }
+   },
+   "Deals3alMashy/20035": {
+    "t": 1798520434.05012,
+    "deals": {
+     "grp:c9b48ecb4422f415": {
+      "seg": "944257ee09dca45d",
+      "price": null
      }
     }
    }
