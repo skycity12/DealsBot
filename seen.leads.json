@@ -14383,6 +14383,10 @@
   "grp:eeaaa7736a396b06": {
    "price": 1.0,
    "t": 1798539352.1326494
+  },
+  "B09ZYB8S31": {
+   "price": 357.0,
+   "t": 1798539633.6980243
   }
  },
  "fps": {
@@ -17599,7 +17603,8 @@
   "قميص كاجوال بقصه عاديه منسوج برقبه بولو واكمام|417.00": 1798501528.5046158,
   "ديفاكتو تيشرت بولو كاجوال للرجال بقصه عاديه ورقبه|437.00": 1798501528.5046158,
   "بن العبد ساده فاتح، 40 جرام|287.97": 1798501828.4853635,
-  "بنص السعر شوكلت كادبوري 160 جم ب 89|160.00": 1798525532.3273602
+  "بنص السعر شوكلت كادبوري 160 جم ب 89|160.00": 1798525532.3273602,
+  "سيروم ذا نياسيناميد لكل انواع البشره ، 15|357.00": 1798539627.9718523
  },
  "leads": {
   "posts": {
@@ -18185,7 +18190,8 @@
    "Deals3alMashy/20036": 1798527931.305027,
    "Mego_Reviews/35159": 1798535129.6185694,
    "Mego_Reviews/35160": 1798536929.39508,
-   "Mego_Reviews/35161": 1798539344.1695302
+   "Mego_Reviews/35161": 1798539344.1695302,
+   "Mego_Reviews/35162": 1798539627.9718523
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20211,19 +20217,19 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 2740,
-    "lead_new.Mego_Reviews": 9,
-    "lead_read.Deals3alMashy": 2780,
+    "lead_read.Mego_Reviews": 2760,
+    "lead_new.Mego_Reviews": 10,
+    "lead_read.Deals3alMashy": 2800,
     "lead_new.Deals3alMashy": 27,
-    "lead_read.EgyDiscounts": 1782,
+    "lead_read.EgyDiscounts": 1795,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 2740,
+    "lead_read.AmazonEgyptOffers": 2760,
     "lead_new.AmazonEgyptOffers": 21,
     "skip_on_channel": 11,
-    "direct_image_source": 25,
+    "direct_image_source": 26,
     "lead_published.Deals3alMashy": 15,
-    "direct_single": 21,
-    "fb_skipped_cap": 25,
+    "direct_single": 22,
+    "fb_skipped_cap": 26,
     "direct_deferred_run_cap": 10,
     "lead_published.AmazonEgyptOffers": 7,
     "direct_grouped": 5,
@@ -20232,17 +20238,17 @@
     "direct_skip_quiet": 7,
     "direct_split": 2,
     "direct_image_source_split": 1,
-    "lead_published.Mego_Reviews": 4
+    "lead_published.Mego_Reviews": 5
    }
   },
   "last_run": {
-   "at": "2026-12-29T12:16:03+02:00",
+   "at": "2026-12-29T12:20:42+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
     "direct_image_source": 1,
     "lead_published.Mego_Reviews": 1,
-    "direct_grouped": 1,
+    "direct_single": 1,
     "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
@@ -29093,6 +29099,10 @@
    "Mego_Reviews/35161": {
     "h": "0b051281dc53bd44",
     "t": 1798539344.1695302
+   },
+   "Mego_Reviews/35162": {
+    "h": "59d6fb07230f240e",
+    "t": 1798539627.9718523
    }
   },
   "done": {
@@ -42115,6 +42125,15 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35162": {
+    "t": 1798539627.9718523,
+    "deals": {
+     "B09ZYB8S31": {
+      "seg": "9a4ba60b6e56e015",
+      "price": 357.0
+     }
+    }
    }
   },
   "repairs": {
@@ -42148,17 +42167,6 @@
    }
   },
   "published": {
-   "3979": {
-    "fp": "جل غسيل الملابس الملونه من فيلفيتا، 1 5|100.00",
-    "hash": "4e0f3db31094ad26",
-    "t": 1798213826.952032,
-    "asin": "B08WJN9Z6P",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJN9Z6P?psc=1&tag=offershunte0f-21",
-    "price": 100.0,
-    "list_price": 147.0,
-    "disc": 31
-   },
    "3980": {
     "fp": "مقاس xxl|303.00",
     "hash": "431c5bf72adf6448",
@@ -47647,6 +47655,17 @@
     "price": null,
     "list_price": null,
     "disc": 0
+   },
+   "4479": {
+    "fp": "سيروم ذا نياسيناميد لكل انواع البشره ، 15|357.00",
+    "hash": "7d674b89daa2c8cb",
+    "t": 1798539627.9718523,
+    "asin": "B09ZYB8S31",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09ZYB8S31?tag=offershunte0f-21",
+    "price": 357.0,
+    "list_price": 1200.0,
+    "disc": 70
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -61817,6 +61836,23 @@
    "price": 160.0,
    "t": 1798525532.3273602,
    "asin": "B0FSKZ78BL"
+  },
+  "B09ZYB8S31": {
+   "tokens": [
+    "سيروم",
+    "ذا",
+    "نياسيناميد",
+    "لكل",
+    "انواع",
+    "البشره",
+    "15",
+    "مل",
+    "من",
+    "كوزراكس"
+   ],
+   "price": 357.0,
+   "t": 1798539627.9718523,
+   "asin": "B09ZYB8S31"
   }
  },
  "price_history": {
