@@ -9106,7 +9106,7 @@
   },
   "B0BDXM4VP7": {
    "price": 3301.0,
-   "t": 1798216552.3661652
+   "t": 1798549840.3531601
   },
   "B0DY52K7LS": {
    "price": 887.0,
@@ -17267,7 +17267,7 @@
   "منظف ارضيات ماجيك برايحه جليد الشتاء من ماكسيل|45.00": 1798216231.1495755,
   "زينا مناديل وجه كلاسيكيه كولورز، ورق، عبوه من|85.00": 1798216231.1495755,
   "ماكينه سلق البيض 280 واط من بلاك اند|967.00": 1798216530.6517985,
-  "طقم حلل واواني طهي متكامل 19 قطعه من|3301.00": 1798216530.6517985,
+  "طقم حلل واواني طهي متكامل 19 قطعه من|3301.00": 1798549830.4463534,
   "تايد 8 كجم قطعتين|809.00": 1798395331.4161325,
   "ال 8 كيلو|404.00": 1798395331.4161325,
   "غطاء سياره ووتربروف اوبل جراند لاند|674.86": 1798217128.390885,
@@ -17709,8 +17709,6 @@
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19829": 1798290646.128235,
-   "EgyDiscounts/14561": 1798290646.128235,
    "Deals3alMashy/19830": 1798290932.0355973,
    "Mego_Reviews/35036": 1798291229.3310483,
    "Deals3alMashy/19831": 1798291229.3310483,
@@ -18302,7 +18300,11 @@
    "AmazonEgyptOffers/24693": 1798549249.0897229,
    "Deals3alMashy/20051": 1798549531.3706138,
    "AmazonEgyptOffers/24694": 1798549531.3706138,
-   "AmazonEgyptOffers/24695": 1798549531.3706138
+   "AmazonEgyptOffers/24695": 1798549531.3706138,
+   "EgyDiscounts/14672": 1798549830.4463534,
+   "AmazonEgyptOffers/24696": 1798549830.4463534,
+   "AmazonEgyptOffers/24698": 1798549830.4463534,
+   "AmazonEgyptOffers/24699": 1798549830.4463534
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20328,51 +20330,51 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 3440,
+    "lead_read.Mego_Reviews": 3460,
     "lead_new.Mego_Reviews": 18,
-    "lead_read.Deals3alMashy": 3480,
+    "lead_read.Deals3alMashy": 3500,
     "lead_new.Deals3alMashy": 52,
-    "lead_read.EgyDiscounts": 2223,
-    "lead_new.EgyDiscounts": 7,
-    "lead_read.AmazonEgyptOffers": 3440,
-    "lead_new.AmazonEgyptOffers": 72,
-    "skip_on_channel": 21,
+    "lead_read.EgyDiscounts": 2235,
+    "lead_new.EgyDiscounts": 8,
+    "lead_read.AmazonEgyptOffers": 3460,
+    "lead_new.AmazonEgyptOffers": 75,
+    "skip_on_channel": 26,
     "direct_image_source": 54,
     "lead_published.Deals3alMashy": 29,
-    "direct_single": 50,
-    "fb_skipped_cap": 53,
+    "direct_single": 51,
+    "fb_skipped_cap": 54,
     "direct_deferred_run_cap": 60,
     "lead_published.AmazonEgyptOffers": 15,
     "direct_grouped": 6,
     "direct_skip_review": 6,
     "direct_skip_no_product": 3,
     "direct_skip_quiet": 7,
-    "direct_split": 12,
-    "direct_image_source_split": 3,
+    "direct_split": 16,
+    "direct_image_source_split": 4,
     "lead_published.Mego_Reviews": 9,
     "direct_edited_reprocess": 2,
-    "lead_published.EgyDiscounts": 3,
-    "direct_skip_duplicate_product": 1
+    "lead_published.EgyDiscounts": 4,
+    "direct_skip_duplicate_product": 2
    }
   },
   "last_run": {
-   "at": "2026-12-29T15:06:09+02:00",
+   "at": "2026-12-29T15:10:54+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 12,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 4,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "skip_on_channel": 5,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 5,
-    "skip_on_channel": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 3
+    "lead_new.AmazonEgyptOffers": 3,
+    "direct_skip_duplicate_product": 1
    }
   },
   "block_log": [
@@ -29372,6 +29374,22 @@
    "AmazonEgyptOffers/24695": {
     "h": "602882a8668700d5",
     "t": 1798549531.3706138
+   },
+   "EgyDiscounts/14672": {
+    "h": "6923f12cc0663c74",
+    "t": 1798549830.4463534
+   },
+   "AmazonEgyptOffers/24696": {
+    "h": "0478bfb4ee9421a9",
+    "t": 1798549830.4463534
+   },
+   "AmazonEgyptOffers/24698": {
+    "h": "078b837dfcf5bb06",
+    "t": 1798549830.4463534
+   },
+   "AmazonEgyptOffers/24699": {
+    "h": "57460e73b237f0a2",
+    "t": 1798549830.4463534
    }
   },
   "done": {
@@ -42752,6 +42770,54 @@
       "price": 2799.0
      }
     }
+   },
+   "EgyDiscounts/14672": {
+    "t": 1798549830.4463534,
+    "deals": {
+     "B0BDXM4VP7": {
+      "seg": "e16636e11dcc482d",
+      "price": 3301.0
+     },
+     "B0G3PKR64N": {
+      "seg": "3e90ad6d6d506112",
+      "price": 2799.0
+     },
+     "B0FK55DQ3P": {
+      "seg": "b027d9de877c9efa",
+      "price": 2155.0
+     },
+     "B0FPBH8S71": {
+      "seg": "61000cbc732ab602",
+      "price": 2082.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24696": {
+    "t": 1798549830.4463534,
+    "deals": {
+     "B0FKKK4199": {
+      "seg": "b3532fb34809af79",
+      "price": 808.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24698": {
+    "t": 1798549830.4463534,
+    "deals": {
+     "B091NYFVWK": {
+      "seg": "2a16e73f9628a3bd",
+      "price": 70.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24699": {
+    "t": 1798549830.4463534,
+    "deals": {
+     "B0FKHPTJ8P": {
+      "seg": "a994d9856b233075",
+      "price": 249.0
+     }
+    }
    }
   },
   "repairs": {
@@ -42785,17 +42851,6 @@
    }
   },
   "published": {
-   "4009": {
-    "fp": "راس دش من ديمياويكينغ|54.00",
-    "hash": "891f522c0ff22bc9",
-    "t": 1798221329.0397718,
-    "asin": "B0B9RMCXZC",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0B9RMCXZC?tag=offershunte0f-21",
-    "price": 54.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4010": {
     "fp": "طقم سكاكين من ايكيا، 3 قطع|299.00",
     "hash": "fadbbf674e1f8c03",
@@ -48282,6 +48337,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0G3PKR64N?tag=offershunte0f-21",
     "price": 2799.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4509": {
+    "fp": "طقم حلل واواني طهي متكامل 19 قطعه من|3301.00",
+    "hash": "c6e25b10a079dc87",
+    "t": 1798549830.4463534,
+    "asin": "B0BDXM4VP7",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0BDXM4VP7?th=1&tag=offershunte0f-21",
+    "price": 3301.0,
     "list_price": null,
     "disc": 0
    }
@@ -55909,7 +55975,7 @@
     "mu19r"
    ],
    "price": 3301.0,
-   "t": 1798216530.6517985,
+   "t": 1798549830.4463534,
    "asin": "B0BDXM4VP7"
   },
   "B0FKKRVV9V": {
