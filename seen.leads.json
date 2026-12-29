@@ -18688,7 +18688,8 @@
    "Deals3alMashy/20121": 1798574742.9293256,
    "Deals3alMashy/20122": 1798575030.87469,
    "Deals3alMashy/20123": 1798575329.6244044,
-   "Mego_Reviews/35184": 1798575643.4243605
+   "Mego_Reviews/35184": 1798575643.4243605,
+   "Deals3alMashy/20124": 1798575944.2395282
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20714,15 +20715,15 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 5180,
+    "lead_read.Mego_Reviews": 5200,
     "lead_new.Mego_Reviews": 35,
-    "lead_read.Deals3alMashy": 5500,
-    "lead_new.Deals3alMashy": 145,
-    "lead_read.EgyDiscounts": 3549,
+    "lead_read.Deals3alMashy": 5520,
+    "lead_new.Deals3alMashy": 146,
+    "lead_read.EgyDiscounts": 3566,
     "lead_new.EgyDiscounts": 45,
-    "lead_read.AmazonEgyptOffers": 5300,
+    "lead_read.AmazonEgyptOffers": 5320,
     "lead_new.AmazonEgyptOffers": 204,
-    "skip_on_channel": 66,
+    "skip_on_channel": 67,
     "direct_image_source": 144,
     "lead_published.Deals3alMashy": 87,
     "direct_single": 151,
@@ -20747,16 +20748,13 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T22:20:57+02:00",
+   "at": "2026-12-29T22:25:48+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -30324,6 +30322,10 @@
    "Mego_Reviews/35184": {
     "h": "e79bf7180999a811",
     "t": 1798575643.4243605
+   },
+   "Deals3alMashy/20124": {
+    "h": "81af762a7d8ac5fc",
+    "t": 1798575944.2395282
    }
   },
   "done": {
@@ -45063,6 +45065,15 @@
      "B0DVZQCKCS": {
       "seg": "0d4b778c16c01050",
       "price": 4508.0
+     }
+    }
+   },
+   "Deals3alMashy/20124": {
+    "t": 1798575944.2395282,
+    "deals": {
+     "B0CV13QPST": {
+      "seg": "26c695684d43a0f6",
+      "price": 3199.0
      }
     }
    }
