@@ -14683,6 +14683,10 @@
   "B0CTKFNLL9": {
    "price": 75.0,
    "t": 1798572662.627792
+  },
+  "B091J6LNKM": {
+   "price": 116.0,
+   "t": 1798572969.7125685
   }
  },
  "fps": {
@@ -18010,7 +18014,8 @@
   "تمر صحاري بالشوكولاته الغمقه ومحشي باللوز من ابو|173.00": 1798572030.4877527,
   "صابون بوبانا المغربي بزيت الزيتون الطبيعي 500 جرام|48.00": 1798572331.533795,
   "مقلاه هواييه محموله كريسبي، 3 8 لتر، 4|11399.00": 1798572642.1820147,
-  "ولاعه ميكانيكيه من سبيلويش مصنوعه من المعدن بتصميم|75.00": 1798572642.1820147
+  "ولاعه ميكانيكيه من سبيلويش مصنوعه من المعدن بتصميم|75.00": 1798572642.1820147,
+  "حلقه موس من الفولاذ المقاوم للصدا لتقطيع طبقات|116.00": 1798572959.4750738
  },
  "leads": {
   "posts": {
@@ -18633,7 +18638,9 @@
    "AmazonEgyptOffers/24731": 1798572331.533795,
    "AmazonEgyptOffers/24732": 1798572331.533795,
    "Deals3alMashy/20109": 1798572642.1820147,
-   "Deals3alMashy/20110": 1798572642.1820147
+   "Deals3alMashy/20110": 1798572642.1820147,
+   "EgyDiscounts/14690": 1798572959.4750738,
+   "AmazonEgyptOffers/24733": 1798572959.4750738
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20659,24 +20666,24 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4980,
+    "lead_read.Mego_Reviews": 5000,
     "lead_new.Mego_Reviews": 34,
-    "lead_read.Deals3alMashy": 5240,
+    "lead_read.Deals3alMashy": 5260,
     "lead_new.Deals3alMashy": 127,
-    "lead_read.EgyDiscounts": 3379,
-    "lead_new.EgyDiscounts": 44,
-    "lead_read.AmazonEgyptOffers": 5060,
-    "lead_new.AmazonEgyptOffers": 203,
+    "lead_read.EgyDiscounts": 3396,
+    "lead_new.EgyDiscounts": 45,
+    "lead_read.AmazonEgyptOffers": 5100,
+    "lead_new.AmazonEgyptOffers": 204,
     "skip_on_channel": 62,
-    "direct_image_source": 134,
+    "direct_image_source": 135,
     "lead_published.Deals3alMashy": 77,
-    "direct_single": 139,
-    "fb_skipped_cap": 147,
+    "direct_single": 140,
+    "fb_skipped_cap": 148,
     "direct_deferred_run_cap": 186,
-    "lead_published.AmazonEgyptOffers": 39,
+    "lead_published.AmazonEgyptOffers": 40,
     "direct_grouped": 13,
     "direct_skip_review": 20,
-    "direct_skip_no_product": 6,
+    "direct_skip_no_product": 7,
     "direct_skip_quiet": 7,
     "direct_split": 88,
     "direct_image_source_split": 19,
@@ -20691,21 +20698,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T21:31:11+02:00",
+   "at": "2026-12-29T21:36:17+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_skip_no_product": 1,
     "lead_read.AmazonEgyptOffers": 40,
     "lead_new.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 1
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -30205,6 +30212,14 @@
    "Deals3alMashy/20110": {
     "h": "a09f0e6c791e8ad1",
     "t": 1798572642.1820147
+   },
+   "EgyDiscounts/14690": {
+    "h": "b5d7da7d0b931c87",
+    "t": 1798572959.4750738
+   },
+   "AmazonEgyptOffers/24733": {
+    "h": "f37a8e31a2058fb1",
+    "t": 1798572959.4750738
    }
   },
   "done": {
@@ -44799,6 +44814,15 @@
       "price": 75.0
      }
     }
+   },
+   "AmazonEgyptOffers/24733": {
+    "t": 1798572959.4750738,
+    "deals": {
+     "B091J6LNKM": {
+      "seg": "c8844d6fd5be4176",
+      "price": 116.0
+     }
+    }
    }
   },
   "repairs": {
@@ -44832,17 +44856,6 @@
    }
   },
   "published": {
-   "4105": {
-    "fp": "طقم بيجامه تي شيرت باكمام قصيره ورقبه دايريه|246.00",
-    "hash": "90adc623a98e591f",
-    "t": 1798286126.753447,
-    "asin": "B0GS9TP3MD",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GS9TP3MD?tag=offershunte0f-21",
-    "price": 246.0,
-    "list_price": 399.0,
-    "disc": 38
-   },
    "4106": {
     "fp": "شاحن من جي باور بتقنيه usb، متوافق مع|199.00",
     "hash": "c7523442ce66dd5c",
@@ -50331,6 +50344,17 @@
     "price": 75.0,
     "list_price": 191.0,
     "disc": 60
+   },
+   "4605": {
+    "fp": "حلقه موس من الفولاذ المقاوم للصدا لتقطيع طبقات|116.00",
+    "hash": "8cfa126ae00c4dd0",
+    "t": 1798572959.4750738,
+    "asin": "B091J6LNKM",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B091J6LNKM?tag=offershunte0f-21",
+    "price": 116.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -66467,6 +66491,25 @@
    "price": 75.0,
    "t": 1798572642.1820147,
    "asin": "B0CTKFNLL9"
+  },
+  "B091J6LNKM": {
+   "tokens": [
+    "حلقه",
+    "موس",
+    "من",
+    "الفولاذ",
+    "المقاوم",
+    "للصدا",
+    "لتقطيع",
+    "طبقات",
+    "الكيك",
+    "بقطر",
+    "30",
+    "سم"
+   ],
+   "price": 116.0,
+   "t": 1798572959.4750738,
+   "asin": "B091J6LNKM"
   }
  },
  "price_history": {
