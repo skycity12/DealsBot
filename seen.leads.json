@@ -13534,7 +13534,7 @@
   },
   "B0H5XGBYFL": {
    "price": 273.0,
-   "t": 1798304136.6130302
+   "t": 1798547438.3210392
   },
   "B0D9TF1P3S": {
    "price": 4870.0,
@@ -14423,6 +14423,10 @@
   "B0DR7Y6B8C": {
    "price": 517.0,
    "t": 1798547150.7754593
+  },
+  "B08WJLG52N": {
+   "price": 353.0,
+   "t": 1798547447.8839252
   }
  },
  "fps": {
@@ -17374,7 +17378,7 @@
   "لبن جهينه خالي الدسم 1 5 لتر|65.00": 1798303540.0965729,
   "4 علب فول مدمس ساده من هارفست، 400|63.00": 1798303841.8606117,
   "لو معانا شوجر دادي|3303.00": 1798303841.8606117,
-  "سكين مطبخ بشفره من الفولاذ المقاوم للصدا ومقبض|273.00": 1798304130.801325,
+  "سكين مطبخ بشفره من الفولاذ المقاوم للصدا ومقبض|273.00": 1798547433.3092208,
   "حذاء لاكوست موديل l003 2k24 مقاس 41 eu|4870.00": 1798304130.801325,
   "خليط حلوي توفيكس الناعمه توداي من الفان، 650|114.00": 1798304425.5602813,
   "مناديل مبلله طبيعيه لتنظيف الاحذيه 80 منديل|29.00": 1798304425.5602813,
@@ -17652,7 +17656,8 @@
   "نسكافيه لاتيه مثلج، 220 ملليلتر|12.00": 1798545633.0913682,
   "سويت شيرت للاولاد من اندورا|161.00": 1798546234.471415,
   "قهوه تركي وسط بالحبهان من توركيش كوفي، حجم|145.00": 1798547131.278424,
-  "سويت شيرت بغطاء للراس للنساء من كوتون مقاس|517.00": 1798547131.278424
+  "سويت شيرت بغطاء للراس للنساء من كوتون مقاس|517.00": 1798547131.278424,
+  "منظف متعدد الاغراض اكوا من ديتول، 1 3|353.00": 1798547433.3092208
  },
  "leads": {
   "posts": {
@@ -18237,7 +18242,9 @@
    "AmazonEgyptOffers/24689": 1798545633.0913682,
    "Mego_Reviews/35167": 1798546234.471415,
    "Deals3alMashy/20040": 1798547131.278424,
-   "Deals3alMashy/20041": 1798547131.278424
+   "Deals3alMashy/20041": 1798547131.278424,
+   "Deals3alMashy/20042": 1798547433.3092208,
+   "Deals3alMashy/20043": 1798547433.3092208
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20263,20 +20270,20 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 3280,
+    "lead_read.Mego_Reviews": 3300,
     "lead_new.Mego_Reviews": 16,
-    "lead_read.Deals3alMashy": 3320,
-    "lead_new.Deals3alMashy": 32,
-    "lead_read.EgyDiscounts": 2127,
+    "lead_read.Deals3alMashy": 3340,
+    "lead_new.Deals3alMashy": 34,
+    "lead_read.EgyDiscounts": 2139,
     "lead_new.EgyDiscounts": 7,
-    "lead_read.AmazonEgyptOffers": 3280,
-    "lead_new.AmazonEgyptOffers": 26,
+    "lead_read.AmazonEgyptOffers": 3300,
+    "lead_new.AmazonEgyptOffers": 27,
     "skip_on_channel": 19,
-    "direct_image_source": 38,
-    "lead_published.Deals3alMashy": 20,
-    "direct_single": 34,
-    "fb_skipped_cap": 38,
-    "direct_deferred_run_cap": 12,
+    "direct_image_source": 40,
+    "lead_published.Deals3alMashy": 22,
+    "direct_single": 36,
+    "fb_skipped_cap": 40,
+    "direct_deferred_run_cap": 13,
     "lead_published.AmazonEgyptOffers": 10,
     "direct_grouped": 6,
     "direct_skip_review": 6,
@@ -20290,7 +20297,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T14:26:00+02:00",
+   "at": "2026-12-29T14:30:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -20303,7 +20310,8 @@
     "lead_read.EgyDiscounts": 12,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -29227,6 +29235,14 @@
    "Deals3alMashy/20041": {
     "h": "01ac83fd4e6f4314",
     "t": 1798547131.278424
+   },
+   "Deals3alMashy/20042": {
+    "h": "a1b847b26b914417",
+    "t": 1798547433.3092208
+   },
+   "Deals3alMashy/20043": {
+    "h": "f51d97f5a654ec87",
+    "t": 1798547433.3092208
    }
   },
   "done": {
@@ -42441,6 +42457,24 @@
       "price": 517.0
      }
     }
+   },
+   "Deals3alMashy/20042": {
+    "t": 1798547433.3092208,
+    "deals": {
+     "B0H5XGBYFL": {
+      "seg": "af389c97d3ec617d",
+      "price": 273.0
+     }
+    }
+   },
+   "Deals3alMashy/20043": {
+    "t": 1798547433.3092208,
+    "deals": {
+     "B08WJLG52N": {
+      "seg": "cfee6ce80686917c",
+      "price": 353.0
+     }
+    }
    }
   },
   "repairs": {
@@ -42474,28 +42508,6 @@
    }
   },
   "published": {
-   "3993": {
-    "fp": "ماكينه سلق البيض 280 واط من بلاك اند|967.00",
-    "hash": "983ec9d4f6d4d8b6",
-    "t": 1798216530.6517985,
-    "asin": "B01E085NS6",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B01E085NS6?tag=offershunte0f-21",
-    "price": 967.0,
-    "list_price": 1400.0,
-    "disc": 30
-   },
-   "3994": {
-    "fp": "طقم حلل واواني طهي متكامل 19 قطعه من|3301.00",
-    "hash": "accd27cb8763ff09",
-    "t": 1798216530.6517985,
-    "asin": "B0BDXM4VP7",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BDXM4VP7?th=1&tag=offershunte0f-21",
-    "price": 3301.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3995": {
     "fp": "تايد 8 كجم قطعتين|809.00",
     "hash": "3491b90a920ae6bc",
@@ -47973,6 +47985,28 @@
     "price": 517.0,
     "list_price": null,
     "disc": 0
+   },
+   "4493": {
+    "fp": "سكين مطبخ بشفره من الفولاذ المقاوم للصدا ومقبض|273.00",
+    "hash": "7d9ebae1e9cc869f",
+    "t": 1798547433.3092208,
+    "asin": "B0H5XGBYFL",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H5XGBYFL?tag=offershunte0f-21",
+    "price": 273.0,
+    "list_price": 320.0,
+    "disc": 14
+   },
+   "4494": {
+    "fp": "منظف متعدد الاغراض اكوا من ديتول، 1 3|353.00",
+    "hash": "942f73f31d70b9af",
+    "t": 1798547433.3092208,
+    "asin": "B08WJLG52N",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJLG52N?tag=offershunte0f-21",
+    "price": 353.0,
+    "list_price": 460.0,
+    "disc": 23
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -57966,7 +58000,7 @@
     "وبني"
    ],
    "price": 273.0,
-   "t": 1798304130.801325,
+   "t": 1798547433.3092208,
    "asin": "B0H5XGBYFL"
   },
   "B0D9TF1P3S": {
@@ -62354,6 +62388,21 @@
    "price": 517.0,
    "t": 1798547131.278424,
    "asin": "B0DR7Y6B8C"
+  },
+  "B08WJLG52N": {
+   "tokens": [
+    "منظف",
+    "متعدد",
+    "الاغراض",
+    "اكوا",
+    "من",
+    "ديتول",
+    "لتر",
+    "قطعتين"
+   ],
+   "price": 353.0,
+   "t": 1798547433.3092208,
+   "asin": "B08WJLG52N"
   }
  },
  "price_history": {
