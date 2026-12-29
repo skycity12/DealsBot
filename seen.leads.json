@@ -14687,6 +14687,14 @@
   "B091J6LNKM": {
    "price": 116.0,
    "t": 1798572969.7125685
+  },
+  "B0CG6BWJFC": {
+   "price": 1018.0,
+   "t": 1798573233.3149498
+  },
+  "B0FS23FDBX": {
+   "price": 222.0,
+   "t": 1798573245.0027897
   }
  },
  "fps": {
@@ -18015,12 +18023,12 @@
   "صابون بوبانا المغربي بزيت الزيتون الطبيعي 500 جرام|48.00": 1798572331.533795,
   "مقلاه هواييه محموله كريسبي، 3 8 لتر، 4|11399.00": 1798572642.1820147,
   "ولاعه ميكانيكيه من سبيلويش مصنوعه من المعدن بتصميم|75.00": 1798572642.1820147,
-  "حلقه موس من الفولاذ المقاوم للصدا لتقطيع طبقات|116.00": 1798572959.4750738
+  "حلقه موس من الفولاذ المقاوم للصدا لتقطيع طبقات|116.00": 1798572959.4750738,
+  "طاوله جانبيه متحركه 80 سم من كارل هوم،|1018.00": 1798573227.7946086,
+  "حذاء باليه فلات 1123 للنساء من فورتين|222.00": 1798573227.7946086
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19855": 1798314037.8467374,
-   "Deals3alMashy/19856": 1798314037.8467374,
    "Deals3alMashy/19857": 1798314352.8085754,
    "Deals3alMashy/19858": 1798314352.8085754,
    "Deals3alMashy/19859": 1798314352.8085754,
@@ -18640,7 +18648,9 @@
    "Deals3alMashy/20109": 1798572642.1820147,
    "Deals3alMashy/20110": 1798572642.1820147,
    "EgyDiscounts/14690": 1798572959.4750738,
-   "AmazonEgyptOffers/24733": 1798572959.4750738
+   "AmazonEgyptOffers/24733": 1798572959.4750738,
+   "Deals3alMashy/20111": 1798573227.7946086,
+   "Deals3alMashy/20112": 1798573227.7946086
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20666,20 +20676,20 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 5000,
+    "lead_read.Mego_Reviews": 5020,
     "lead_new.Mego_Reviews": 34,
-    "lead_read.Deals3alMashy": 5260,
-    "lead_new.Deals3alMashy": 127,
-    "lead_read.EgyDiscounts": 3396,
+    "lead_read.Deals3alMashy": 5280,
+    "lead_new.Deals3alMashy": 130,
+    "lead_read.EgyDiscounts": 3413,
     "lead_new.EgyDiscounts": 45,
-    "lead_read.AmazonEgyptOffers": 5100,
+    "lead_read.AmazonEgyptOffers": 5140,
     "lead_new.AmazonEgyptOffers": 204,
     "skip_on_channel": 62,
-    "direct_image_source": 135,
-    "lead_published.Deals3alMashy": 77,
-    "direct_single": 140,
-    "fb_skipped_cap": 148,
-    "direct_deferred_run_cap": 186,
+    "direct_image_source": 137,
+    "lead_published.Deals3alMashy": 79,
+    "direct_single": 142,
+    "fb_skipped_cap": 150,
+    "direct_deferred_run_cap": 187,
     "lead_published.AmazonEgyptOffers": 40,
     "direct_grouped": 13,
     "direct_skip_review": 20,
@@ -20698,21 +20708,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T21:36:17+02:00",
+   "at": "2026-12-29T21:40:54+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 1,
-    "direct_skip_no_product": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 40,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -30220,6 +30230,14 @@
    "AmazonEgyptOffers/24733": {
     "h": "f37a8e31a2058fb1",
     "t": 1798572959.4750738
+   },
+   "Deals3alMashy/20111": {
+    "h": "46c7614157174df2",
+    "t": 1798573227.7946086
+   },
+   "Deals3alMashy/20112": {
+    "h": "579b89248779c94a",
+    "t": 1798573227.7946086
    }
   },
   "done": {
@@ -44823,6 +44841,24 @@
       "price": 116.0
      }
     }
+   },
+   "Deals3alMashy/20111": {
+    "t": 1798573227.7946086,
+    "deals": {
+     "B0CG6BWJFC": {
+      "seg": "39e3695f1195bcbf",
+      "price": 1018.0
+     }
+    }
+   },
+   "Deals3alMashy/20112": {
+    "t": 1798573227.7946086,
+    "deals": {
+     "B0FS23FDBX": {
+      "seg": "8c326751522c3b5e",
+      "price": 222.0
+     }
+    }
    }
   },
   "repairs": {
@@ -44856,28 +44892,6 @@
    }
   },
   "published": {
-   "4106": {
-    "fp": "شاحن من جي باور بتقنيه usb، متوافق مع|199.00",
-    "hash": "c7523442ce66dd5c",
-    "t": 1798286126.753447,
-    "asin": "B0D9HM1BGS",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D9HM1BGS?tag=offershunte0f-21",
-    "price": 199.0,
-    "list_price": 416.0,
-    "disc": 52
-   },
-   "4107": {
-    "fp": "قهوه من نسكافيه سايله بعلبه قهوه فوريه بالتحميص|18.00",
-    "hash": "1ba82553a5f95e71",
-    "t": 1798286729.101642,
-    "asin": "B0D1YJZ2N3",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D1YJZ2N3?tag=offershunte0f-21",
-    "price": 18.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4108": {
     "fp": "ايرفراير من بلاك اند ديكر 220 فولت 50|4299.00",
     "hash": "c197210b40539a17",
@@ -50355,6 +50369,28 @@
     "price": 116.0,
     "list_price": null,
     "disc": 0
+   },
+   "4606": {
+    "fp": "طاوله جانبيه متحركه 80 سم من كارل هوم،|1018.00",
+    "hash": "baa99aedf653f3b2",
+    "t": 1798573227.7946086,
+    "asin": "B0CG6BWJFC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CG6BWJFC?th=1&tag=offershunte0f-21",
+    "price": 1018.0,
+    "list_price": 1574.0,
+    "disc": 35
+   },
+   "4607": {
+    "fp": "حذاء باليه فلات 1123 للنساء من فورتين|222.00",
+    "hash": "540d1efa67a99c8a",
+    "t": 1798573227.7946086,
+    "asin": "B0FS23FDBX",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FS23FDBX?th=1&psc=1&tag=offershunte0f-21",
+    "price": 222.0,
+    "list_price": 650.0,
+    "disc": 65
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -66510,6 +66546,57 @@
    "price": 116.0,
    "t": 1798572959.4750738,
    "asin": "B091J6LNKM"
+  },
+  "B0CG6BWJFC": {
+   "tokens": [
+    "طاوله",
+    "جانبيه",
+    "متحركه",
+    "80",
+    "سم",
+    "من",
+    "كارل",
+    "هوم",
+    "مكتب",
+    "كمبيوتر",
+    "بعجلات",
+    "بارتفاع",
+    "قابل",
+    "للتعديل",
+    "طاوله",
+    "لاب",
+    "توب",
+    "متحركه",
+    "ترابيزه",
+    "جانبيه",
+    "علي",
+    "شكل",
+    "حرف",
+    "بفرامل",
+    "لغرفه",
+    "المعيشه",
+    "وغرفه",
+    "النوم",
+    "بني",
+    "ريفي"
+   ],
+   "price": 1018.0,
+   "t": 1798573227.7946086,
+   "asin": "B0CG6BWJFC"
+  },
+  "B0FS23FDBX": {
+   "tokens": [
+    "حذاء",
+    "باليه",
+    "فلات",
+    "1123",
+    "للنساء",
+    "من",
+    "فورتين"
+   ],
+   "price": 222.0,
+   "t": 1798573227.7946086,
+   "asin": "B0FS23FDBX"
   }
  },
  "price_history": {
