@@ -14783,6 +14783,14 @@
   "B0F2B7GQJK": {
    "price": 1806.0,
    "t": 1798579553.3041797
+  },
+  "B0096MMOZM": {
+   "price": 891.48,
+   "t": 1798579840.4769187
+  },
+  "B0DVT5QFW5": {
+   "price": 572.45,
+   "t": 1798579856.6001348
   }
  },
  "fps": {
@@ -18144,7 +18152,9 @@
   "مبرد مايي 360mm موديل ccw 3014 من redragon|2918.00": 1798579230.7252104,
   "حلمه رضاعه مضاده للمغص بتدفق t4 للاطفال بعمر|182.00": 1798579230.7252104,
   "بوتجاز غاز مسطح built in مقاس 90 سم|13139.00": 1798579533.9714105,
-  "لايت شفت من اديداس|1806.00": 1798579533.9714105
+  "لايت شفت من اديداس|1806.00": 1798579533.9714105,
+  "مضخه ثدي يدويه كلاسيكيه من شيكو|891.48": 1798579829.6240332,
+  "ماكينه صنع الساندويتشات من ويننج ستار، st 9302|572.45": 1798579829.6240332
  },
  "leads": {
   "posts": {
@@ -18779,7 +18789,13 @@
    "Mego_Reviews/35189": 1798579230.7252104,
    "Mego_Reviews/35190": 1798579230.7252104,
    "Mego_Reviews/35191": 1798579533.9714105,
-   "Mego_Reviews/35192": 1798579533.9714105
+   "Mego_Reviews/35192": 1798579533.9714105,
+   "Mego_Reviews/35193": 1798579829.6240332,
+   "Mego_Reviews/35194": 1798579829.6240332,
+   "Deals3alMashy/20137": 1798579829.6240332,
+   "AmazonEgyptOffers/24735": 1798579829.6240332,
+   "AmazonEgyptOffers/24736": 1798579829.6240332,
+   "AmazonEgyptOffers/24737": 1798579829.6240332
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20805,31 +20821,31 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 5440,
-    "lead_new.Mego_Reviews": 43,
-    "lead_read.Deals3alMashy": 5974,
-    "lead_new.Deals3alMashy": 163,
-    "lead_read.EgyDiscounts": 3770,
+    "lead_read.Mego_Reviews": 5459,
+    "lead_new.Mego_Reviews": 45,
+    "lead_read.Deals3alMashy": 5993,
+    "lead_new.Deals3alMashy": 164,
+    "lead_read.EgyDiscounts": 3787,
     "lead_new.EgyDiscounts": 52,
-    "lead_read.AmazonEgyptOffers": 5560,
-    "lead_new.AmazonEgyptOffers": 213,
-    "skip_on_channel": 79,
-    "direct_image_source": 162,
+    "lead_read.AmazonEgyptOffers": 5580,
+    "lead_new.AmazonEgyptOffers": 218,
+    "skip_on_channel": 81,
+    "direct_image_source": 164,
     "lead_published.Deals3alMashy": 96,
-    "direct_single": 174,
-    "fb_skipped_cap": 183,
-    "direct_deferred_run_cap": 211,
-    "lead_published.AmazonEgyptOffers": 41,
+    "direct_single": 176,
+    "fb_skipped_cap": 185,
+    "direct_deferred_run_cap": 213,
+    "lead_published.AmazonEgyptOffers": 43,
     "direct_grouped": 14,
-    "direct_skip_review": 25,
+    "direct_skip_review": 32,
     "direct_skip_no_product": 8,
     "direct_skip_quiet": 7,
-    "direct_split": 151,
+    "direct_split": 160,
     "direct_image_source_split": 27,
     "lead_published.Mego_Reviews": 26,
     "direct_edited_reprocess": 9,
     "lead_published.EgyDiscounts": 25,
-    "direct_skip_duplicate_product": 10,
+    "direct_skip_duplicate_product": 11,
     "direct_skip_duplicate_caption": 3,
     "direct_skip_old": 1,
     "direct_skip_no_title": 2,
@@ -20838,22 +20854,25 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T23:26:15+02:00",
+   "at": "2026-12-29T23:31:10+02:00",
    "stats": {
-    "lead_read.Mego_Reviews": 20,
+    "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 2,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "direct_split": 9,
+    "direct_skip_review": 7,
     "lead_read.Deals3alMashy": 19,
     "lead_new.Deals3alMashy": 1,
-    "direct_split": 2,
-    "direct_deferred_run_cap": 6,
+    "skip_on_channel": 2,
+    "direct_skip_duplicate_product": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 5
+    "lead_new.AmazonEgyptOffers": 5,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -30505,6 +30524,30 @@
    "Mego_Reviews/35192": {
     "h": "9fea8d35157469b4",
     "t": 1798579533.9714105
+   },
+   "Mego_Reviews/35193": {
+    "h": "390479309edf069f",
+    "t": 1798579829.6240332
+   },
+   "Mego_Reviews/35194": {
+    "h": "1e7a1c4d39264660",
+    "t": 1798579829.6240332
+   },
+   "Deals3alMashy/20137": {
+    "h": "37edeb900ae8b723",
+    "t": 1798579829.6240332
+   },
+   "AmazonEgyptOffers/24735": {
+    "h": "4cf3d04a15943fa3",
+    "t": 1798579829.6240332
+   },
+   "AmazonEgyptOffers/24736": {
+    "h": "d1102fdd592b03f4",
+    "t": 1798579829.6240332
+   },
+   "AmazonEgyptOffers/24737": {
+    "h": "8b4452b8af4156a8",
+    "t": 1798579829.6240332
    }
   },
   "done": {
@@ -45459,6 +45502,84 @@
       "price": 1806.0
      }
     }
+   },
+   "Mego_Reviews/35193": {
+    "t": 1798579829.6240332,
+    "deals": {
+     "B0H4RQFDHK": {
+      "seg": "e36d237b7fdeb71b",
+      "price": 177.0
+     },
+     "B0FZ4VFLP4": {
+      "seg": "028906b6dc19910d",
+      "price": 177.0
+     },
+     "B09SPXJQYY": {
+      "seg": "a704f8a6e1ccdf33",
+      "price": 177.0
+     },
+     "B0096MMOZM": {
+      "seg": "62a058f9ef271a0c",
+      "price": 177.0
+     },
+     "B0DVT5QFW5": {
+      "seg": "65c2b2e706b0a663",
+      "price": 177.0
+     }
+    }
+   },
+   "Mego_Reviews/35194": {
+    "t": 1798579829.6240332,
+    "deals": {
+     "B0DX27C8ZW": {
+      "seg": "877c2dffab5eb73b",
+      "price": 44.3
+     },
+     "B09R4T2K6J": {
+      "seg": "a6d2cace504f6e49",
+      "price": 44.3
+     }
+    }
+   },
+   "Deals3alMashy/20137": {
+    "t": 1798579829.6240332,
+    "deals": {
+     "B00FFE8TDG": {
+      "seg": "5d9d372b15548ce2",
+      "price": 35.0
+     },
+     "B0B34QF2S2": {
+      "seg": "c64aab5c4d17d838",
+      "price": 35.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24735": {
+    "t": 1798579829.6240332,
+    "deals": {
+     "B0096MMOZM": {
+      "seg": "00ed8bf100ace65e",
+      "price": 891.48
+     }
+    }
+   },
+   "AmazonEgyptOffers/24736": {
+    "t": 1798579829.6240332,
+    "deals": {
+     "B0CKRTQPKH": {
+      "seg": "901ddd28bbf0dd8a",
+      "price": 182.32
+     }
+    }
+   },
+   "AmazonEgyptOffers/24737": {
+    "t": 1798579829.6240332,
+    "deals": {
+     "B0DVT5QFW5": {
+      "seg": "ed9834f48cc49142",
+      "price": 572.45
+     }
+    }
    }
   },
   "repairs": {
@@ -45492,28 +45613,6 @@
    }
   },
   "published": {
-   "4141": {
-    "fp": "لمبه فانوس خلفي ذكيه للحمايه والسلامه للدراجه الجبليه|92.00",
-    "hash": "458a68292df169e0",
-    "t": 1798299650.1479902,
-    "asin": "B08KZNVB88",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08KZNVB88?tag=offershunte0f-21",
-    "price": 92.0,
-    "list_price": 295.0,
-    "disc": 68
-   },
-   "4142": {
-    "fp": "قميص كاجوال عصري منسوج بقصه عاديه ورقبه قميص|240.00",
-    "hash": "21d71d34e25281df",
-    "t": 1798299930.479408,
-    "asin": "B0FKHFNP7F",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FKHFNP7F?tag=offershunte0f-21",
-    "price": 240.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4143": {
     "fp": "بسكويت بيسكو مصر سوبر لوكس بالطعم الساده، 12|44.00",
     "hash": "17d17f21cfa19896",
@@ -50991,6 +51090,28 @@
     "price": 1806.0,
     "list_price": 7999.0,
     "disc": 77
+   },
+   "4641": {
+    "fp": "مضخه ثدي يدويه كلاسيكيه من شيكو|891.48",
+    "hash": "8c213aca7921eb30",
+    "t": 1798579829.6240332,
+    "asin": "B0096MMOZM",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0096MMOZM?tag=offershunte0f-21",
+    "price": 891.48,
+    "list_price": null,
+    "disc": 0
+   },
+   "4642": {
+    "fp": "ماكينه صنع الساندويتشات من ويننج ستار، st 9302|572.45",
+    "hash": "27eef637c645e993",
+    "t": 1798579829.6240332,
+    "asin": "B0DVT5QFW5",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DVT5QFW5?tag=offershunte0f-21",
+    "price": 572.45,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -67699,6 +67820,34 @@
    "price": 1806.0,
    "t": 1798579533.9714105,
    "asin": "B0F2B7GQJK"
+  },
+  "B0096MMOZM": {
+   "tokens": [
+    "مضخه",
+    "ثدي",
+    "يدويه",
+    "كلاسيكيه",
+    "من",
+    "شيكو"
+   ],
+   "price": 891.48,
+   "t": 1798579829.6240332,
+   "asin": "B0096MMOZM"
+  },
+  "B0DVT5QFW5": {
+   "tokens": [
+    "ماكينه",
+    "صنع",
+    "الساندويتشات",
+    "من",
+    "ويننج",
+    "ستار",
+    "st",
+    "9302"
+   ],
+   "price": 572.45,
+   "t": 1798579829.6240332,
+   "asin": "B0DVT5QFW5"
   }
  },
  "price_history": {
