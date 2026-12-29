@@ -14539,6 +14539,10 @@
   "B0FWRQ55YV": {
    "price": 774.0,
    "t": 1798560954.9438682
+  },
+  "B0F7GDW45Q": {
+   "price": 88.0,
+   "t": 1798561236.1250603
   }
  },
  "fps": {
@@ -17818,7 +17822,8 @@
   "فرشاه اسنان كهرباييه سونيك نيكومي usb قابله لاعاده|182.00": 1798560628.615548,
   "اقراص تنظيف عميق 12 قرص منظف غساله بمكونات|30.00": 1798560628.615548,
   "بنطلون جينز طراز e9122ax بارجل واسعه بنمط التسعينيات|774.00": 1798560948.289965,
-  "جل باور بالاكسجين من فيلفيتا، وزن 1 5|100.00": 1798560948.289965
+  "جل باور بالاكسجين من فيلفيتا، وزن 1 5|100.00": 1798560948.289965,
+  "للبشره العاديه برايحه مارشملو|88.00": 1798561228.2072227
  },
  "leads": {
   "posts": {
@@ -18404,7 +18409,10 @@
    "Deals3alMashy/20069": 1798560628.615548,
    "Deals3alMashy/20070": 1798560628.615548,
    "Deals3alMashy/20071": 1798560948.289965,
-   "Deals3alMashy/20072": 1798560948.289965
+   "Deals3alMashy/20072": 1798560948.289965,
+   "Mego_Reviews/35175": 1798561228.2072227,
+   "EgyDiscounts/14681": 1798561228.2072227,
+   "EgyDiscounts/14682": 1798561228.2072227
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20430,48 +20438,49 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4200,
-    "lead_new.Mego_Reviews": 25,
-    "lead_read.Deals3alMashy": 4240,
+    "lead_read.Mego_Reviews": 4220,
+    "lead_new.Mego_Reviews": 26,
+    "lead_read.Deals3alMashy": 4260,
     "lead_new.Deals3alMashy": 80,
-    "lead_read.EgyDiscounts": 2740,
-    "lead_new.EgyDiscounts": 24,
-    "lead_read.AmazonEgyptOffers": 4200,
+    "lead_read.EgyDiscounts": 2756,
+    "lead_new.EgyDiscounts": 26,
+    "lead_read.AmazonEgyptOffers": 4220,
     "lead_new.AmazonEgyptOffers": 83,
-    "skip_on_channel": 37,
+    "skip_on_channel": 40,
     "direct_image_source": 83,
     "lead_published.Deals3alMashy": 47,
-    "direct_single": 88,
-    "fb_skipped_cap": 91,
+    "direct_single": 89,
+    "fb_skipped_cap": 92,
     "direct_deferred_run_cap": 76,
     "lead_published.AmazonEgyptOffers": 19,
     "direct_grouped": 7,
-    "direct_skip_review": 10,
+    "direct_skip_review": 13,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 7,
-    "direct_split": 54,
-    "direct_image_source_split": 14,
+    "direct_split": 61,
+    "direct_image_source_split": 15,
     "lead_published.Mego_Reviews": 13,
     "direct_edited_reprocess": 5,
-    "lead_published.EgyDiscounts": 16,
+    "lead_published.EgyDiscounts": 17,
     "direct_skip_duplicate_product": 3
    }
   },
   "last_run": {
-   "at": "2026-12-29T18:16:17+02:00",
+   "at": "2026-12-29T18:20:44+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_split": 7,
+    "skip_on_channel": 3,
+    "direct_skip_review": 3,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 2,
-    "direct_split": 5,
-    "direct_deferred_run_cap": 2,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -29645,6 +29654,18 @@
    "Deals3alMashy/20072": {
     "h": "58990c6cfb664d31",
     "t": 1798560948.289965
+   },
+   "Mego_Reviews/35175": {
+    "h": "50971c5e4de7f3ea",
+    "t": 1798561228.2072227
+   },
+   "EgyDiscounts/14681": {
+    "h": "a5c0d410c133104e",
+    "t": 1798561228.2072227
+   },
+   "EgyDiscounts/14682": {
+    "h": "6e06220d96c9b556",
+    "t": 1798561228.2072227
    }
   },
   "done": {
@@ -43399,14 +43420,18 @@
     }
    },
    "EgyDiscounts/14681": {
-    "t": 1798560036.1058457,
+    "t": 1798561228.2072227,
     "deals": {
      "B0F7GDVVFP": {
-      "seg": "a01c1cd8448a52be",
+      "seg": "5330ea2219aaed94",
       "price": 88.0
      },
      "B0F7GG8F9C": {
-      "seg": "d7061421a1c6dc5c",
+      "seg": "9b79454b8302fc5f",
+      "price": 88.0
+     },
+     "B0F7GDW45Q": {
+      "seg": "811ee06cf81eb750",
       "price": 88.0
      }
     }
@@ -43459,6 +43484,32 @@
       "price": 100.0
      }
     }
+   },
+   "Mego_Reviews/35175": {
+    "t": 1798561228.2072227,
+    "deals": {
+     "B0BGJGH7BF": {
+      "seg": "19e0e4d631b5edc3",
+      "price": 271.0
+     },
+     "B07QJ7SWHN": {
+      "seg": "a25e24f62df4ac5c",
+      "price": 271.0
+     }
+    }
+   },
+   "EgyDiscounts/14682": {
+    "t": 1798561228.2072227,
+    "deals": {
+     "B08WJN3RXQ": {
+      "seg": "78f4839aea46889d",
+      "price": 57.0
+     },
+     "B00JFSP2YW": {
+      "seg": "7f68cbd2702e9b56",
+      "price": 57.0
+     }
+    }
    }
   },
   "repairs": {
@@ -43492,17 +43543,6 @@
    }
   },
   "published": {
-   "4048": {
-    "fp": "سيروم جوز الهند والصبار من افريل|252.00",
-    "hash": "a552c8b62a9871c9",
-    "t": 1798229435.2636795,
-    "asin": "B0CMR1MTZS",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CMR1MTZS?th=1&psc=1&tag=offershunte0f-21",
-    "price": 252.0,
-    "list_price": 395.0,
-    "disc": 36
-   },
    "4049": {
     "fp": "ساعه يد للرجال، لون اسود، طراز 144bk من|594.89",
     "hash": "0a6e5a52959a4a7b",
@@ -48989,6 +49029,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08WJLF4L1?tag=offershunte0f-21",
     "price": 100.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4548": {
+    "fp": "للبشره العاديه برايحه مارشملو|88.00",
+    "hash": "69bd6d0484a22274",
+    "t": 1798561228.2072227,
+    "asin": "B0F7GDW45Q",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0F7GDW45Q?tag=offershunte0f-21",
+    "price": 88.0,
     "list_price": null,
     "disc": 0
    }
@@ -64155,6 +64206,17 @@
    "price": 100.0,
    "t": 1798560948.289965,
    "asin": "B08WJLF4L1"
+  },
+  "B0F7GDW45Q": {
+   "tokens": [
+    "للبشره",
+    "العاديه",
+    "برايحه",
+    "مارشملو"
+   ],
+   "price": 88.0,
+   "t": 1798561228.2072227,
+   "asin": "B0F7GDW45Q"
   }
  },
  "price_history": {
