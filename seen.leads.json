@@ -14647,6 +14647,14 @@
   "B0GF231XY5": {
    "price": 45.0,
    "t": 1798570250.475029
+  },
+  "B0H6JRV63L": {
+   "price": 49999.0,
+   "t": 1798570537.5079086
+  },
+  "B07QY946ZZ": {
+   "price": 4377.0,
+   "t": 1798570551.3112257
   }
  },
  "fps": {
@@ -17962,11 +17970,12 @@
   "شامبو بندولي 65 مل|48.00": 1798569627.948154,
   "بلاور هواء ومكنسه كهرباييه 2 في 1 من|1275.66": 1798569935.4309459,
   "راوتر لاسلكي هالو h30g شبكي ac1300 للمنزل بالكامل|1700.00": 1798570228.3613145,
-  "ايسيس شاي عشبي طبيعي بالكركم 20 ظرف|45.00": 1798570228.3613145
+  "ايسيس شاي عشبي طبيعي بالكركم 20 ظرف|45.00": 1798570228.3613145,
+  "جهاز اومني بوك 5 جيل مقبل من الذكاء|49999.00": 1798570530.394422,
+  "مكنسه كهرباييه بقوه 2000 وات من توتال، موديل|4377.00": 1798570530.394422
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24566": 1798311328.6522362,
    "Mego_Reviews/35053": 1798312225.109495,
    "Deals3alMashy/19854": 1798313128.3688002,
    "AmazonEgyptOffers/24567": 1798313425.7981007,
@@ -18572,7 +18581,9 @@
    "AmazonEgyptOffers/24717": 1798569935.4309459,
    "Deals3alMashy/20105": 1798570228.3613145,
    "AmazonEgyptOffers/24718": 1798570228.3613145,
-   "AmazonEgyptOffers/24719": 1798570228.3613145
+   "AmazonEgyptOffers/24719": 1798570228.3613145,
+   "Deals3alMashy/20106": 1798570530.394422,
+   "Deals3alMashy/20107": 1798570530.394422
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20598,20 +20609,20 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4820,
+    "lead_read.Mego_Reviews": 4840,
     "lead_new.Mego_Reviews": 34,
-    "lead_read.Deals3alMashy": 5000,
-    "lead_new.Deals3alMashy": 121,
-    "lead_read.EgyDiscounts": 3243,
+    "lead_read.Deals3alMashy": 5040,
+    "lead_new.Deals3alMashy": 124,
+    "lead_read.EgyDiscounts": 3260,
     "lead_new.EgyDiscounts": 43,
-    "lead_read.AmazonEgyptOffers": 4820,
-    "lead_new.AmazonEgyptOffers": 157,
+    "lead_read.AmazonEgyptOffers": 4840,
+    "lead_new.AmazonEgyptOffers": 164,
     "skip_on_channel": 60,
-    "direct_image_source": 118,
-    "lead_published.Deals3alMashy": 72,
-    "direct_single": 126,
-    "fb_skipped_cap": 131,
-    "direct_deferred_run_cap": 152,
+    "direct_image_source": 120,
+    "lead_published.Deals3alMashy": 74,
+    "direct_single": 128,
+    "fb_skipped_cap": 133,
+    "direct_deferred_run_cap": 160,
     "lead_published.AmazonEgyptOffers": 28,
     "direct_grouped": 10,
     "direct_skip_review": 17,
@@ -20630,23 +20641,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T20:51:02+02:00",
+   "at": "2026-12-29T20:56:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 40,
-    "lead_new.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 3,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
+    "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 8,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 9,
-    "skip_on_channel": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 7
+    "lead_new.AmazonEgyptOffers": 7
    }
   },
   "block_log": [
@@ -30070,6 +30079,14 @@
    "AmazonEgyptOffers/24719": {
     "h": "b91f60c31cc36d1c",
     "t": 1798570228.3613145
+   },
+   "Deals3alMashy/20106": {
+    "h": "898a51c2f45cc3c8",
+    "t": 1798570530.394422
+   },
+   "Deals3alMashy/20107": {
+    "h": "b1b891f6367455ac",
+    "t": 1798570530.394422
    }
   },
   "done": {
@@ -44485,6 +44502,24 @@
       "price": 45.0
      }
     }
+   },
+   "Deals3alMashy/20106": {
+    "t": 1798570530.394422,
+    "deals": {
+     "B0H6JRV63L": {
+      "seg": "6d2eb2f7bb99165c",
+      "price": 49999.0
+     }
+    }
+   },
+   "Deals3alMashy/20107": {
+    "t": 1798570530.394422,
+    "deals": {
+     "B07QY946ZZ": {
+      "seg": "2bff0f625db61d64",
+      "price": 4377.0
+     }
+    }
    }
   },
   "repairs": {
@@ -44518,28 +44553,6 @@
    }
   },
   "published": {
-   "4089": {
-    "fp": "طقم عشاء تريومف بينشو لومينارك، 46 قطعه|3271.00",
-    "hash": "e470fcdb6cfefaeb",
-    "t": 1798279530.8637142,
-    "asin": "B08NK3HQG4",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08NK3HQG4?tag=offershunte0f-21",
-    "price": 3271.0,
-    "list_price": 6890.0,
-    "disc": 52
-   },
-   "4090": {
-    "fp": "تجميعه عروض الكاميرات واسبابك موجوده|1399.00",
-    "hash": "4654c6a6929b69b3",
-    "t": 1798280425.3456874,
-    "asin": "B0DNMWHNM6",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0DNMWHNM6?tag=offershunte0f-21",
-    "price": 1399.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4091": {
     "fp": "كاميرا مراقبه tp link c250 dome 2 8mm|1888.00",
     "hash": "79c6acfc5b8755b2",
@@ -50017,6 +50030,28 @@
     "price": 45.0,
     "list_price": null,
     "disc": 0
+   },
+   "4589": {
+    "fp": "جهاز اومني بوك 5 جيل مقبل من الذكاء|49999.00",
+    "hash": "bc7957d15ba84f27",
+    "t": 1798570530.394422,
+    "asin": "B0H6JRV63L",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H6JRV63L?th=1&tag=offershunte0f-21",
+    "price": 49999.0,
+    "list_price": 61999.0,
+    "disc": 19
+   },
+   "4590": {
+    "fp": "مكنسه كهرباييه بقوه 2000 وات من توتال، موديل|4377.00",
+    "hash": "e049dd136625c3a1",
+    "t": 1798570530.394422,
+    "asin": "B07QY946ZZ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07QY946ZZ?th=1&psc=1&tag=offershunte0f-21",
+    "price": 4377.0,
+    "list_price": 5198.0,
+    "disc": 15
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -65897,6 +65932,66 @@
    "price": 45.0,
    "t": 1798570228.3613145,
    "asin": "B0GF231XY5"
+  },
+  "B0H6JRV63L": {
+   "tokens": [
+    "جهاز",
+    "اومني",
+    "بوك",
+    "جيل",
+    "مقبل",
+    "من",
+    "الذكاء",
+    "الاصطناعي",
+    "14",
+    "he0005ne",
+    "من",
+    "اتش",
+    "بي",
+    "سناب",
+    "دراجون",
+    "x1",
+    "26",
+    "100",
+    "16",
+    "جيجا",
+    "ssd",
+    "تيرا",
+    "معالج",
+    "رسوميات",
+    "كوالكوم",
+    "ادرينو",
+    "مدمج",
+    "14",
+    "بوصه",
+    "2k",
+    "بطاريه",
+    "34",
+    "ساعه",
+    "ويندوز",
+    "11",
+    "لون",
+    "فضي"
+   ],
+   "price": 49999.0,
+   "t": 1798570530.394422,
+   "asin": "B0H6JRV63L"
+  },
+  "B07QY946ZZ": {
+   "tokens": [
+    "مكنسه",
+    "كهرباييه",
+    "بقوه",
+    "2000",
+    "وات",
+    "من",
+    "توتال",
+    "موديل",
+    "tvc20258"
+   ],
+   "price": 4377.0,
+   "t": 1798570530.394422,
+   "asin": "B07QY946ZZ"
   }
  },
  "price_history": {
