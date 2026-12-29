@@ -14387,6 +14387,10 @@
   "B09ZYB8S31": {
    "price": 357.0,
    "t": 1798539633.6980243
+  },
+  "B09QMQ7778": {
+   "price": 4999.0,
+   "t": 1798544736.4399064
   }
  },
  "fps": {
@@ -17607,11 +17611,11 @@
   "سيروم ذا نياسيناميد لكل انواع البشره ، 15|357.00": 1798539627.9718523,
   "هارد ssd خارجي هيك فيجن 512 جيجا type|3260.00": 1798541731.2503986,
   "غلايه كهرباييه زجاجيه 2 لتر 1500 واط من|399.00": 1798542648.121917,
-  "ربع كيلو شاي ناعم العروسه|51.00": 1798543528.7785735
+  "ربع كيلو شاي ناعم العروسه|51.00": 1798543528.7785735,
+  "طقم اكل الصيني من تيفال مقاس 18 20|4999.00": 1798544728.8782008
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35032": 1798285525.827026,
    "Deals3alMashy/19820": 1798286126.753447,
    "Deals3alMashy/19821": 1798286126.753447,
    "Deals3alMashy/19822": 1798286126.753447,
@@ -18189,7 +18193,9 @@
    "Mego_Reviews/35165": 1798543528.7785735,
    "EgyDiscounts/14666": 1798543528.7785735,
    "EgyDiscounts/14667": 1798543528.7785735,
-   "Mego_Reviews/35166": 1798544430.1017277
+   "Mego_Reviews/35166": 1798544430.1017277,
+   "Deals3alMashy/20037": 1798544728.8782008,
+   "EgyDiscounts/14668": 1798544728.8782008
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20215,26 +20221,26 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 3100,
+    "lead_read.Mego_Reviews": 3120,
     "lead_new.Mego_Reviews": 15,
-    "lead_read.Deals3alMashy": 3140,
-    "lead_new.Deals3alMashy": 27,
-    "lead_read.EgyDiscounts": 2018,
-    "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 3100,
+    "lead_read.Deals3alMashy": 3160,
+    "lead_new.Deals3alMashy": 28,
+    "lead_read.EgyDiscounts": 2031,
+    "lead_new.EgyDiscounts": 5,
+    "lead_read.AmazonEgyptOffers": 3120,
     "lead_new.AmazonEgyptOffers": 21,
     "skip_on_channel": 18,
-    "direct_image_source": 29,
-    "lead_published.Deals3alMashy": 15,
-    "direct_single": 25,
-    "fb_skipped_cap": 28,
+    "direct_image_source": 30,
+    "lead_published.Deals3alMashy": 16,
+    "direct_single": 26,
+    "fb_skipped_cap": 29,
     "direct_deferred_run_cap": 10,
     "lead_published.AmazonEgyptOffers": 7,
     "direct_grouped": 5,
-    "direct_skip_review": 2,
+    "direct_skip_review": 4,
     "direct_skip_no_product": 2,
     "direct_skip_quiet": 7,
-    "direct_split": 4,
+    "direct_split": 6,
     "direct_image_source_split": 1,
     "lead_published.Mego_Reviews": 6,
     "direct_edited_reprocess": 1,
@@ -20242,15 +20248,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T13:40:33+02:00",
+   "at": "2026-12-29T13:45:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 14,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "lead_read.EgyDiscounts": 13,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
+    "direct_skip_review": 2,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -29132,6 +29143,14 @@
    "Mego_Reviews/35166": {
     "h": "7d29f9c6e766c37d",
     "t": 1798544430.1017277
+   },
+   "Deals3alMashy/20037": {
+    "h": "d91b84844824c26c",
+    "t": 1798544728.8782008
+   },
+   "EgyDiscounts/14668": {
+    "h": "f0176150ea36874a",
+    "t": 1798544728.8782008
    }
   },
   "done": {
@@ -42239,6 +42258,28 @@
       "price": 155.0
      }
     }
+   },
+   "Deals3alMashy/20037": {
+    "t": 1798544728.8782008,
+    "deals": {
+     "B09QMQ7778": {
+      "seg": "cad7a1573c0beb13",
+      "price": 4999.0
+     }
+    }
+   },
+   "EgyDiscounts/14668": {
+    "t": 1798544728.8782008,
+    "deals": {
+     "B07NDN8TWW": {
+      "seg": "666b81c4e6d7d577",
+      "price": 2.0
+     },
+     "B0B6RRP6Z8": {
+      "seg": "0ce0a7f33b084635",
+      "price": 2.0
+     }
+    }
    }
   },
   "repairs": {
@@ -42272,17 +42313,6 @@
    }
   },
   "published": {
-   "3983": {
-    "fp": "نفس عرض كارفور 317ج|317.00",
-    "hash": "e80800bcc8b84a18",
-    "t": 1798214725.748768,
-    "asin": "B08MVSFDMY",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08MVSFDMY?tag=offershunte0f-21",
-    "price": 317.0,
-    "list_price": 528.0,
-    "disc": 39
-   },
    "3984": {
     "fp": "كبسولات غسيل اطباق دايموند لغساله الاطباق من اسبيروكس|429.00",
     "hash": "0dfcc76291e0be34",
@@ -47771,6 +47801,17 @@
     "price": 51.0,
     "list_price": null,
     "disc": 0
+   },
+   "4483": {
+    "fp": "طقم اكل الصيني من تيفال مقاس 18 20|4999.00",
+    "hash": "24abee2169961eb8",
+    "t": 1798544728.8782008,
+    "asin": "B09QMQ7778",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09QMQ7778?th=1&tag=offershunte0f-21",
+    "price": 4999.0,
+    "list_price": 6499.0,
+    "disc": 23
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -62004,6 +62045,28 @@
    "price": 51.0,
    "t": 1798543528.7785735,
    "asin": "B087TTC9SN"
+  },
+  "B09QMQ7778": {
+   "tokens": [
+    "طقم",
+    "اكل",
+    "الصيني",
+    "من",
+    "تيفال",
+    "مقاس",
+    "18",
+    "20",
+    "24",
+    "26fp20",
+    "22wp28",
+    "ft",
+    "رمادي",
+    "لا",
+    "يلتصق"
+   ],
+   "price": 4999.0,
+   "t": 1798544728.8782008,
+   "asin": "B09QMQ7778"
   }
  },
  "price_history": {
