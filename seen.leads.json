@@ -14391,6 +14391,14 @@
   "B09QMQ7778": {
    "price": 4999.0,
    "t": 1798544736.4399064
+  },
+  "B09W2N774C": {
+   "price": 1550.0,
+   "t": 1798545045.3776615
+  },
+  "B0CY2QHQQP": {
+   "price": 1100.0,
+   "t": 1798545058.5744526
   }
  },
  "fps": {
@@ -17612,7 +17620,9 @@
   "هارد ssd خارجي هيك فيجن 512 جيجا type|3260.00": 1798541731.2503986,
   "غلايه كهرباييه زجاجيه 2 لتر 1500 واط من|399.00": 1798542648.121917,
   "ربع كيلو شاي ناعم العروسه|51.00": 1798543528.7785735,
-  "طقم اكل الصيني من تيفال مقاس 18 20|4999.00": 1798544728.8782008
+  "طقم اكل الصيني من تيفال مقاس 18 20|4999.00": 1798544728.8782008,
+  "ب تقنيات ganprime pd poweriq 4 0 activeshield|1550.00": 1798545039.6369774,
+  "طاسه قلي الومنيوم بقطر 20 سم من بيدريني|1100.00": 1798545039.6369774
  },
  "leads": {
   "posts": {
@@ -18195,7 +18205,9 @@
    "EgyDiscounts/14667": 1798543528.7785735,
    "Mego_Reviews/35166": 1798544430.1017277,
    "Deals3alMashy/20037": 1798544728.8782008,
-   "EgyDiscounts/14668": 1798544728.8782008
+   "EgyDiscounts/14668": 1798545039.6369774,
+   "EgyDiscounts/14670": 1798545039.6369774,
+   "AmazonEgyptOffers/24687": 1798545039.6369774
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20221,49 +20233,53 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 3120,
+    "lead_read.Mego_Reviews": 3140,
     "lead_new.Mego_Reviews": 15,
-    "lead_read.Deals3alMashy": 3160,
+    "lead_read.Deals3alMashy": 3180,
     "lead_new.Deals3alMashy": 28,
-    "lead_read.EgyDiscounts": 2031,
-    "lead_new.EgyDiscounts": 5,
-    "lead_read.AmazonEgyptOffers": 3120,
-    "lead_new.AmazonEgyptOffers": 21,
-    "skip_on_channel": 18,
-    "direct_image_source": 30,
+    "lead_read.EgyDiscounts": 2043,
+    "lead_new.EgyDiscounts": 7,
+    "lead_read.AmazonEgyptOffers": 3140,
+    "lead_new.AmazonEgyptOffers": 22,
+    "skip_on_channel": 19,
+    "direct_image_source": 31,
     "lead_published.Deals3alMashy": 16,
-    "direct_single": 26,
-    "fb_skipped_cap": 29,
+    "direct_single": 28,
+    "fb_skipped_cap": 31,
     "direct_deferred_run_cap": 10,
-    "lead_published.AmazonEgyptOffers": 7,
+    "lead_published.AmazonEgyptOffers": 8,
     "direct_grouped": 5,
-    "direct_skip_review": 4,
+    "direct_skip_review": 6,
     "direct_skip_no_product": 2,
     "direct_skip_quiet": 7,
-    "direct_split": 6,
-    "direct_image_source_split": 1,
+    "direct_split": 10,
+    "direct_image_source_split": 2,
     "lead_published.Mego_Reviews": 6,
-    "direct_edited_reprocess": 1,
-    "lead_published.EgyDiscounts": 2
+    "direct_edited_reprocess": 2,
+    "lead_published.EgyDiscounts": 3
    }
   },
   "last_run": {
-   "at": "2026-12-29T13:45:47+02:00",
+   "at": "2026-12-29T13:51:06+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
-    "lead_read.EgyDiscounts": 13,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 2,
+    "lead_new.Deals3alMashy": 0,
+    "direct_edited_reprocess": 1,
+    "lead_read.EgyDiscounts": 12,
+    "lead_new.EgyDiscounts": 2,
+    "direct_split": 4,
     "direct_skip_review": 2,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "skip_on_channel": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -29149,8 +29165,16 @@
     "t": 1798544728.8782008
    },
    "EgyDiscounts/14668": {
-    "h": "f0176150ea36874a",
-    "t": 1798544728.8782008
+    "h": "03601a32c8851367",
+    "t": 1798545039.6369774
+   },
+   "EgyDiscounts/14670": {
+    "h": "4acc24223100eb6f",
+    "t": 1798545039.6369774
+   },
+   "AmazonEgyptOffers/24687": {
+    "h": "6111974ff05db293",
+    "t": 1798545039.6369774
    }
   },
   "done": {
@@ -42269,15 +42293,37 @@
     }
    },
    "EgyDiscounts/14668": {
-    "t": 1798544728.8782008,
+    "t": 1798545039.6369774,
     "deals": {
      "B07NDN8TWW": {
-      "seg": "666b81c4e6d7d577",
+      "seg": "b37c32c8c2a84de4",
       "price": 2.0
      },
      "B0B6RRP6Z8": {
-      "seg": "0ce0a7f33b084635",
+      "seg": "855e06f3d1b260c5",
       "price": 2.0
+     }
+    }
+   },
+   "EgyDiscounts/14670": {
+    "t": 1798545039.6369774,
+    "deals": {
+     "B09W2N774C": {
+      "seg": "d36ac74f5dd301da",
+      "price": 1550.0
+     },
+     "B0CYY61S2V": {
+      "seg": "62c575ebc120904f",
+      "price": 1799.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24687": {
+    "t": 1798545039.6369774,
+    "deals": {
+     "B0CY2QHQQP": {
+      "seg": "fa8f027ff042ec7d",
+      "price": 1100.0
      }
     }
    }
@@ -42313,28 +42359,6 @@
    }
   },
   "published": {
-   "3984": {
-    "fp": "كبسولات غسيل اطباق دايموند لغساله الاطباق من اسبيروكس|429.00",
-    "hash": "0dfcc76291e0be34",
-    "t": 1798214725.748768,
-    "asin": "B08MVSZ79P",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08MVSZ79P?tag=offershunte0f-21",
-    "price": 429.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3985": {
-    "fp": "ساعه ذكيه للاطفال مع كاميرا hd مقاومه للماء|900.00",
-    "hash": "108a35898b9940b5",
-    "t": 1798215030.5520551,
-    "asin": "B0HLZBTQY2",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HLZBTQY2?tag=offershunte0f-21",
-    "price": 900.0,
-    "list_price": 1050.0,
-    "disc": 14
-   },
    "3986": {
     "fp": "شهد ناجتس دجاج مجمد 1000 جرام|200.00",
     "hash": "6ead232f65dadd52",
@@ -47812,6 +47836,28 @@
     "price": 4999.0,
     "list_price": 6499.0,
     "disc": 23
+   },
+   "4484": {
+    "fp": "ب تقنيات ganprime pd poweriq 4 0 activeshield|1550.00",
+    "hash": "4e594f9d92102ebd",
+    "t": 1798545039.6369774,
+    "asin": "B09W2N774C",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B09W2N774C?tag=offershunte0f-21",
+    "price": 1550.0,
+    "list_price": 2900.0,
+    "disc": 46
+   },
+   "4485": {
+    "fp": "طاسه قلي الومنيوم بقطر 20 سم من بيدريني|1100.00",
+    "hash": "ed1a26c7a19b0483",
+    "t": 1798545039.6369774,
+    "asin": "B0CY2QHQQP",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CY2QHQQP?tag=offershunte0f-21",
+    "price": 1100.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -62067,6 +62113,34 @@
    "price": 4999.0,
    "t": 1798544728.8782008,
    "asin": "B09QMQ7778"
+  },
+  "B09W2N774C": {
+   "tokens": [
+    "تقنيات",
+    "ganprime",
+    "pd",
+    "poweriq",
+    "activeshield",
+    "pps"
+   ],
+   "price": 1550.0,
+   "t": 1798545039.6369774,
+   "asin": "B09W2N774C"
+  },
+  "B0CY2QHQQP": {
+   "tokens": [
+    "طاسه",
+    "قلي",
+    "الومنيوم",
+    "بقطر",
+    "20",
+    "سم",
+    "من",
+    "بيدريني"
+   ],
+   "price": 1100.0,
+   "t": 1798545039.6369774,
+   "asin": "B0CY2QHQQP"
   }
  },
  "price_history": {
