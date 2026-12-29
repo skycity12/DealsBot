@@ -18935,7 +18935,8 @@
    "AmazonEgyptOffers/24753": 1798586145.6834445,
    "Deals3alMashy/20149": 1798586428.401751,
    "Deals3alMashy/20150": 1798586746.9290092,
-   "Deals3alMashy/20151": 1798586746.9290092
+   "Deals3alMashy/20151": 1798586746.9290092,
+   "Deals3alMashy/20152": 1798587944.664975
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20961,17 +20962,17 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 399,
+    "lead_read.Mego_Reviews": 418,
     "lead_new.Mego_Reviews": 6,
     "direct_image_source": 20,
     "lead_published.Mego_Reviews": 3,
     "direct_single": 19,
     "fb_skipped_cap": 22,
-    "lead_read.Deals3alMashy": 399,
-    "lead_new.Deals3alMashy": 15,
-    "lead_read.EgyDiscounts": 374,
+    "lead_read.Deals3alMashy": 418,
+    "lead_new.Deals3alMashy": 16,
+    "lead_read.EgyDiscounts": 392,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 420,
+    "lead_read.AmazonEgyptOffers": 440,
     "lead_new.AmazonEgyptOffers": 50,
     "lead_published.AmazonEgyptOffers": 10,
     "direct_deferred_run_cap": 40,
@@ -20982,16 +20983,18 @@
     "lead_published.Deals3alMashy": 9,
     "direct_grouped": 3,
     "direct_skip_review": 1,
-    "direct_skip_old": 2
+    "direct_skip_old": 2,
+    "direct_skip_duplicate_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-30T01:40:32+02:00",
+   "at": "2026-12-30T01:45:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 19,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_skip_duplicate_product": 1,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -30831,6 +30834,10 @@
    "Deals3alMashy/20151": {
     "h": "23186c03e36af4f1",
     "t": 1798586746.9290092
+   },
+   "Deals3alMashy/20152": {
+    "h": "74d5fe1a262cade2",
+    "t": 1798587944.664975
    }
   },
   "done": {
@@ -46257,6 +46264,15 @@
      "B0GBXHMMNR": {
       "seg": "031bceeb45d8e2c8",
       "price": 171.0
+     }
+    }
+   },
+   "Deals3alMashy/20152": {
+    "t": 1798587944.664975,
+    "deals": {
+     "B0GK2R9F45": {
+      "seg": "02eb412da660d43d",
+      "price": 587.0
      }
     }
    }
