@@ -14611,6 +14611,14 @@
   "B0HJWQW71C": {
    "price": 299.0,
    "t": 1798567849.7562947
+  },
+  "B0CK72V25C": {
+   "price": 26063.0,
+   "t": 1798568150.7940688
+  },
+  "B0CVNH19PJ": {
+   "price": 2999.0,
+   "t": 1798568160.845288
   }
  },
  "fps": {
@@ -17913,14 +17921,12 @@
   "تيشرت رياضي بلون اسود للنساء من اديداس|560.00": 1798566943.9842346,
   "طقم ملابس داخليه طويله من القطن الستريتش للنساء،|399.00": 1798567232.7933278,
   "طقم فانلات بدون اكمام من قطونيل، 6 قطع،|694.00": 1798567830.5859797,
-  "دندونه لعبه موسيقيه تفاعليه باللمس للاطفال والكبار من|299.00": 1798567830.5859797
+  "دندونه لعبه موسيقيه تفاعليه باللمس للاطفال والكبار من|299.00": 1798567830.5859797,
+  "مكيف هواء اس بلس للتدفيه والتبريد مزود بضاغط|26063.00": 1798568145.7615921,
+  "طاسه قلي هواييه ميكانيكيه من ميديا، سعه 4|2999.00": 1798568145.7615921
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14570": 1798308926.1194544,
-   "Mego_Reviews/35050": 1798308926.1194544,
-   "AmazonEgyptOffers/24562": 1798308926.1194544,
-   "AmazonEgyptOffers/24563": 1798308926.1194544,
    "Deals3alMashy/19853": 1798309227.3160584,
    "Mego_Reviews/35051": 1798309847.175195,
    "AmazonEgyptOffers/24564": 1798310429.1074505,
@@ -18511,7 +18517,9 @@
    "Deals3alMashy/20092": 1798567232.7933278,
    "AmazonEgyptOffers/24713": 1798567546.4226627,
    "Deals3alMashy/20093": 1798567830.5859797,
-   "Deals3alMashy/20094": 1798567830.5859797
+   "Deals3alMashy/20094": 1798567830.5859797,
+   "Deals3alMashy/20095": 1798568145.7615921,
+   "Deals3alMashy/20096": 1798568145.7615921
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20537,26 +20545,26 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4660,
+    "lead_read.Mego_Reviews": 4680,
     "lead_new.Mego_Reviews": 32,
-    "lead_read.Deals3alMashy": 4700,
-    "lead_new.Deals3alMashy": 109,
-    "lead_read.EgyDiscounts": 3108,
-    "lead_new.EgyDiscounts": 36,
-    "lead_read.AmazonEgyptOffers": 4660,
-    "lead_new.AmazonEgyptOffers": 103,
+    "lead_read.Deals3alMashy": 4720,
+    "lead_new.Deals3alMashy": 111,
+    "lead_read.EgyDiscounts": 3124,
+    "lead_new.EgyDiscounts": 37,
+    "lead_read.AmazonEgyptOffers": 4680,
+    "lead_new.AmazonEgyptOffers": 105,
     "skip_on_channel": 53,
-    "direct_image_source": 106,
-    "lead_published.Deals3alMashy": 64,
-    "direct_single": 112,
-    "fb_skipped_cap": 115,
-    "direct_deferred_run_cap": 98,
+    "direct_image_source": 108,
+    "lead_published.Deals3alMashy": 66,
+    "direct_single": 114,
+    "fb_skipped_cap": 117,
+    "direct_deferred_run_cap": 101,
     "lead_published.AmazonEgyptOffers": 24,
     "direct_grouped": 8,
     "direct_skip_review": 16,
     "direct_skip_no_product": 6,
     "direct_skip_quiet": 7,
-    "direct_split": 75,
+    "direct_split": 77,
     "direct_image_source_split": 16,
     "lead_published.Mego_Reviews": 15,
     "direct_edited_reprocess": 9,
@@ -20568,22 +20576,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T20:11:01+02:00",
+   "at": "2026-12-29T20:16:12+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 4,
+    "lead_new.Deals3alMashy": 2,
     "direct_image_source": 2,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 3,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 1,
     "direct_split": 2,
+    "direct_deferred_run_cap": 3,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2
    }
   },
   "block_log": [
@@ -29923,6 +29931,14 @@
    "Deals3alMashy/20094": {
     "h": "6bf951cb0ab02306",
     "t": 1798567830.5859797
+   },
+   "Deals3alMashy/20095": {
+    "h": "fe2d07bf9d937974",
+    "t": 1798568145.7615921
+   },
+   "Deals3alMashy/20096": {
+    "h": "9ce70c5d74938102",
+    "t": 1798568145.7615921
    }
   },
   "done": {
@@ -44137,6 +44153,24 @@
       "price": 299.0
      }
     }
+   },
+   "Deals3alMashy/20095": {
+    "t": 1798568145.7615921,
+    "deals": {
+     "B0CK72V25C": {
+      "seg": "4bf0a989c4cfec1f",
+      "price": 26063.0
+     }
+    }
+   },
+   "Deals3alMashy/20096": {
+    "t": 1798568145.7615921,
+    "deals": {
+     "B0CVNH19PJ": {
+      "seg": "bef63b768cfa450d",
+      "price": 2999.0
+     }
+    }
    }
   },
   "repairs": {
@@ -44170,28 +44204,6 @@
    }
   },
   "published": {
-   "4073": {
-    "fp": "موزع اسود pd002، 3 عروات 109 سم مع|4568.38",
-    "hash": "797ea91a2c298104",
-    "t": 1798239341.7238936,
-    "asin": "B0FRN787QX",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FRN787QX?tag=offershunte0f-21",
-    "price": 4568.38,
-    "list_price": null,
-    "disc": 0
-   },
-   "4074": {
-    "fp": null,
-    "hash": "290992f07d570270",
-    "t": 1798239627.3263726,
-    "asin": "grp:f75664dc75a18008",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=luna+body+splash&rh=p_6%3AA1ZVRGNO5AYLOV%2Cp_36%3A6600-7800&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4075": {
     "fp": null,
     "hash": "45da23628b425b1e",
@@ -49669,6 +49681,28 @@
     "price": 299.0,
     "list_price": 649.0,
     "disc": 53
+   },
+   "4573": {
+    "fp": "مكيف هواء اس بلس للتدفيه والتبريد مزود بضاغط|26063.00",
+    "hash": "b1355cc73df97b00",
+    "t": 1798568145.7615921,
+    "asin": "B0CK72V25C",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CK72V25C?th=1&tag=offershunte0f-21",
+    "price": 26063.0,
+    "list_price": 39437.0,
+    "disc": 33
+   },
+   "4574": {
+    "fp": "طاسه قلي هواييه ميكانيكيه من ميديا، سعه 4|2999.00",
+    "hash": "1cd0b7e37af816f9",
+    "t": 1798568145.7615921,
+    "asin": "B0CVNH19PJ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CVNH19PJ?th=1&psc=1&tag=offershunte0f-21",
+    "price": 2999.0,
+    "list_price": 4999.0,
+    "disc": 40
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -65283,6 +65317,57 @@
    "price": 299.0,
    "t": 1798567830.5859797,
    "asin": "B0HJWQW71C"
+  },
+  "B0CK72V25C": {
+   "tokens": [
+    "مكيف",
+    "هواء",
+    "اس",
+    "بلس",
+    "للتدفيه",
+    "والتبريد",
+    "مزود",
+    "بضاغط",
+    "عاكس",
+    "دوال",
+    "كول",
+    "موفر",
+    "للطاقه",
+    "بخاصيه",
+    "تبريد",
+    "سريع",
+    "بتقنيه",
+    "يو",
+    "في",
+    "نانو",
+    "حصان",
+    "من",
+    "ال",
+    "جي"
+   ],
+   "price": 26063.0,
+   "t": 1798568145.7615921,
+   "asin": "B0CK72V25C"
+  },
+  "B0CVNH19PJ": {
+   "tokens": [
+    "طاسه",
+    "قلي",
+    "هواييه",
+    "ميكانيكيه",
+    "من",
+    "ميديا",
+    "سعه",
+    "لتر",
+    "اسود",
+    "mf",
+    "tn40d2",
+    "100",
+    "واط"
+   ],
+   "price": 2999.0,
+   "t": 1798568145.7615921,
+   "asin": "B0CVNH19PJ"
   }
  },
  "price_history": {
