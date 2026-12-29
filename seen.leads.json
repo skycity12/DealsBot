@@ -14871,6 +14871,10 @@
   "B09N7DMJJS": {
    "price": 163.87,
    "t": 1798584054.6808965
+  },
+  "B09XFCLFXN": {
+   "price": 7549.0,
+   "t": 1798585837.3194773
   }
  },
  "fps": {
@@ -18257,7 +18261,8 @@
   "شوكولاته بالحليب نابوليتين من اولكر 33 جرام|156.00": 1798583727.3342202,
   "دراجه تمرين هادور mk b001 من ديربي سبورت|4276.00": 1798583727.3342202,
   "جلامور دي نور تونر بفيتامين سي 220 مل|127.31": 1798584030.7209375,
-  "شنطه تبريد صغيره قابله للطي للجنسين من مينترا،|163.87": 1798584030.7209375
+  "شنطه تبريد صغيره قابله للطي للجنسين من مينترا،|163.87": 1798584030.7209375,
+  "معقم ببرونات معياري مع وظيفه تجفيف من شيكو|7549.00": 1798585828.069131
  },
  "leads": {
   "posts": {
@@ -18918,7 +18923,10 @@
    "Deals3alMashy/20147": 1798583727.3342202,
    "AmazonEgyptOffers/24748": 1798584030.7209375,
    "AmazonEgyptOffers/24749": 1798584030.7209375,
-   "AmazonEgyptOffers/24750": 1798584030.7209375
+   "AmazonEgyptOffers/24750": 1798584030.7209375,
+   "Deals3alMashy/20148": 1798585828.069131,
+   "AmazonEgyptOffers/24751": 1798585828.069131,
+   "AmazonEgyptOffers/24752": 1798585828.069131
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20944,39 +20952,45 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 266,
+    "lead_read.Mego_Reviews": 285,
     "lead_new.Mego_Reviews": 3,
-    "direct_image_source": 16,
+    "direct_image_source": 17,
     "lead_published.Mego_Reviews": 3,
-    "direct_single": 15,
-    "fb_skipped_cap": 18,
-    "lead_read.Deals3alMashy": 266,
-    "lead_new.Deals3alMashy": 11,
-    "lead_read.EgyDiscounts": 248,
+    "direct_single": 16,
+    "fb_skipped_cap": 19,
+    "lead_read.Deals3alMashy": 285,
+    "lead_new.Deals3alMashy": 12,
+    "lead_read.EgyDiscounts": 266,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 280,
-    "lead_new.AmazonEgyptOffers": 47,
-    "lead_published.AmazonEgyptOffers": 8,
+    "lead_read.AmazonEgyptOffers": 300,
+    "lead_new.AmazonEgyptOffers": 49,
+    "lead_published.AmazonEgyptOffers": 9,
     "direct_deferred_run_cap": 40,
     "direct_edited_reprocess": 1,
-    "skip_on_channel": 5,
-    "direct_split": 2,
+    "skip_on_channel": 8,
+    "direct_split": 4,
     "direct_image_source_split": 2,
     "lead_published.Deals3alMashy": 7,
     "direct_grouped": 3
    }
   },
   "last_run": {
-   "at": "2026-12-30T01:05:33+02:00",
+   "at": "2026-12-30T01:10:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 19,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_split": 2,
+    "skip_on_channel": 3,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -30780,6 +30794,18 @@
    "AmazonEgyptOffers/24750": {
     "h": "3a01249c424e94b1",
     "t": 1798584030.7209375
+   },
+   "Deals3alMashy/20148": {
+    "h": "60dc2d248e3da9e3",
+    "t": 1798585828.069131
+   },
+   "AmazonEgyptOffers/24751": {
+    "h": "1ddfdf1daa3c792f",
+    "t": 1798585828.069131
+   },
+   "AmazonEgyptOffers/24752": {
+    "h": "10d8027d12c9857d",
+    "t": 1798585828.069131
    }
   },
   "done": {
@@ -46132,6 +46158,37 @@
       "price": 163.87
      }
     }
+   },
+   "Deals3alMashy/20148": {
+    "t": 1798585828.069131,
+    "deals": {
+     "B0FK55DQ3P": {
+      "seg": "0760c247cf7501eb",
+      "price": 2155.0
+     },
+     "B0G3PKR64N": {
+      "seg": "7fb5b94ee3170d98",
+      "price": 2799.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24751": {
+    "t": 1798585828.069131,
+    "deals": {
+     "B09W2N774C": {
+      "seg": "7ab8dfff258d79c1",
+      "price": 1395.24
+     }
+    }
+   },
+   "AmazonEgyptOffers/24752": {
+    "t": 1798585828.069131,
+    "deals": {
+     "B09XFCLFXN": {
+      "seg": "49c9c00005c3f5ae",
+      "price": 7549.0
+     }
+    }
    }
   },
   "repairs": {
@@ -46165,17 +46222,6 @@
    }
   },
   "published": {
-   "4171": {
-    "fp": "20 بطاريه كاميليون aa|99.00",
-    "hash": "fa6a9207f9a4112e",
-    "t": 1798308625.9889235,
-    "asin": "B0DRDPYXM4",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DRDPYXM4?tag=offershunte0f-21",
-    "price": 99.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4172": {
     "fp": "سنتروم سيلفر، 30 قرص|272.00",
     "hash": "f2b36817a9381752",
@@ -51662,6 +51708,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B09N7DMJJS?tag=offershunte0f-21",
     "price": 163.87,
+    "list_price": null,
+    "disc": 0
+   },
+   "4671": {
+    "fp": "معقم ببرونات معياري مع وظيفه تجفيف من شيكو|7549.00",
+    "hash": "a62aaf69300dfe7c",
+    "t": 1798585828.069131,
+    "asin": "B09XFCLFXN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09XFCLFXN?tag=offershunte0f-21",
+    "price": 7549.0,
     "list_price": null,
     "disc": 0
    }
@@ -68747,6 +68804,31 @@
    "price": 163.87,
    "t": 1798584030.7209375,
    "asin": "B09N7DMJJS"
+  },
+  "B09XFCLFXN": {
+   "tokens": [
+    "معقم",
+    "ببرونات",
+    "معياري",
+    "مع",
+    "وظيفه",
+    "تجفيف",
+    "من",
+    "شيكو",
+    "ببرونه",
+    "اطفال",
+    "بالبخار",
+    "قابل",
+    "للتعديل",
+    "لببرونات",
+    "الاطفال",
+    "والميكروويف",
+    "تكوينين",
+    "ابيض"
+   ],
+   "price": 7549.0,
+   "t": 1798585828.069131,
+   "asin": "B09XFCLFXN"
   }
  },
  "price_history": {
