@@ -5357,8 +5357,8 @@
    "t": 1796565802.9822652
   },
   "B018QZ9HHM": {
-   "price": 33.95,
-   "t": 1798389340.4449742
+   "price": 29.0,
+   "t": 1798560354.7440302
   },
   "B08YN6HRGJ": {
    "price": 312.0,
@@ -10377,8 +10377,8 @@
    "t": 1797681336.6835043
   },
   "B00XHWTK36": {
-   "price": 179.95,
-   "t": 1798242638.4243937
+   "price": 152.0,
+   "t": 1798560342.0755527
   },
   "B07MX94W2X": {
    "price": 200.0,
@@ -17800,15 +17800,12 @@
   "ديفاكتو بنطلون تشينو بقصه عاديه وجيوب وارجل مستقيمه|499.00": 1798559729.8061674,
   "تيشيرت بولو من قماش منسوج للرجال، تيشيرت كاجوال|305.00": 1798559729.8061674,
   "شاور كريم|88.00": 1798560036.1058457,
-  "للبشره الحساسه برايحه الفانيليا|88.00": 1798560036.1058457
+  "للبشره الحساسه برايحه الفانيليا|88.00": 1798560036.1058457,
+  "5 كيلو من رز الضحي|152.00": 1798560334.0185893,
+  "كيلو سكر زمزم|29.00": 1798560334.0185893
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14566": 1798301131.7466137,
-   "AmazonEgyptOffers/24544": 1798301131.7466137,
-   "AmazonEgyptOffers/24545": 1798301131.7466137,
-   "AmazonEgyptOffers/24546": 1798301131.7466137,
-   "AmazonEgyptOffers/24547": 1798301131.7466137,
    "Mego_Reviews/35042": 1798301429.1939301,
    "Mego_Reviews/35043": 1798301429.1939301,
    "AmazonEgyptOffers/24548": 1798302327.965635,
@@ -18388,7 +18385,8 @@
    "Mego_Reviews/35173": 1798559128.239079,
    "EgyDiscounts/14680": 1798559428.528431,
    "Deals3alMashy/20067": 1798559729.8061674,
-   "Deals3alMashy/20068": 1798559729.8061674
+   "Deals3alMashy/20068": 1798559729.8061674,
+   "Mego_Reviews/35174": 1798560334.0185893
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20414,47 +20412,47 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4140,
-    "lead_new.Mego_Reviews": 23,
-    "lead_read.Deals3alMashy": 4180,
+    "lead_read.Mego_Reviews": 4160,
+    "lead_new.Mego_Reviews": 24,
+    "lead_read.Deals3alMashy": 4200,
     "lead_new.Deals3alMashy": 74,
-    "lead_read.EgyDiscounts": 2694,
-    "lead_new.EgyDiscounts": 20,
-    "lead_read.AmazonEgyptOffers": 4140,
+    "lead_read.EgyDiscounts": 2709,
+    "lead_new.EgyDiscounts": 21,
+    "lead_read.AmazonEgyptOffers": 4160,
     "lead_new.AmazonEgyptOffers": 83,
     "skip_on_channel": 36,
     "direct_image_source": 79,
     "lead_published.Deals3alMashy": 43,
-    "direct_single": 82,
-    "fb_skipped_cap": 85,
-    "direct_deferred_run_cap": 70,
+    "direct_single": 84,
+    "fb_skipped_cap": 87,
+    "direct_deferred_run_cap": 71,
     "lead_published.AmazonEgyptOffers": 19,
     "direct_grouped": 7,
     "direct_skip_review": 10,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 7,
-    "direct_split": 41,
-    "direct_image_source_split": 12,
-    "lead_published.Mego_Reviews": 11,
+    "direct_split": 46,
+    "direct_image_source_split": 14,
+    "lead_published.Mego_Reviews": 13,
     "direct_edited_reprocess": 4,
     "lead_published.EgyDiscounts": 16,
     "direct_skip_duplicate_product": 3
    }
   },
   "last_run": {
-   "at": "2026-12-29T18:01:06+02:00",
+   "at": "2026-12-29T18:06:08+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_split": 5,
+    "direct_image_source_split": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 15,
     "lead_new.EgyDiscounts": 1,
-    "direct_split": 3,
-    "direct_image_source_split": 2,
-    "lead_published.EgyDiscounts": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
     "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
@@ -29609,6 +29607,10 @@
    "Deals3alMashy/20068": {
     "h": "574b4db160fa529d",
     "t": 1798559729.8061674
+   },
+   "Mego_Reviews/35174": {
+    "h": "79ff0a394ebc8877",
+    "t": 1798560334.0185893
    }
   },
   "done": {
@@ -43374,6 +43376,19 @@
       "price": 88.0
      }
     }
+   },
+   "Mego_Reviews/35174": {
+    "t": 1798560334.0185893,
+    "deals": {
+     "B00XHWTK36": {
+      "seg": "c0f093481f6abf5c",
+      "price": 152.0
+     },
+     "B018QZ9HHM": {
+      "seg": "329bf711157678b2",
+      "price": 29.0
+     }
+    }
    }
   },
   "repairs": {
@@ -43407,28 +43422,6 @@
    }
   },
   "published": {
-   "4042": {
-    "fp": "عطر ريلمان سينت بيور وود من فوج، 100|255.00",
-    "hash": "785deef055c185d4",
-    "t": 1798228243.9559364,
-    "asin": "B0B6RRP6Z8",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0B6RRP6Z8?th=1&tag=offershunte0f-21",
-    "price": 255.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4043": {
-    "fp": "بلوزه للنساء من ليفايس|213.00",
-    "hash": "aed965897e29c88b",
-    "t": 1798228526.6133301,
-    "asin": "B0DBGB4CT7",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DBGB4CT7?tag=offershunte0f-21",
-    "price": 213.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4044": {
     "fp": "قطع تونه من صن شاين سهله الفتح 185|66.00",
     "hash": "ddfd043dbb5aae15",
@@ -48904,6 +48897,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0F7GG8F9C?tag=offershunte0f-21",
     "price": 88.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4542": {
+    "fp": "5 كيلو من رز الضحي|152.00",
+    "hash": "b9307082fdd3e40e",
+    "t": 1798560334.0185893,
+    "asin": "B00XHWTK36",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B00XHWTK36?th=1&tag=offershunte0f-21",
+    "price": 152.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4543": {
+    "fp": "كيلو سكر زمزم|29.00",
+    "hash": "70c925c91f851907",
+    "t": 1798560334.0185893,
+    "asin": "B018QZ9HHM",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B018QZ9HHM?th=1&tag=offershunte0f-21",
+    "price": 29.0,
     "list_price": null,
     "disc": 0
    }
@@ -57779,18 +57794,13 @@
   },
   "B00XHWTK36": {
    "tokens": [
-    "ارز",
-    "مصري",
+    "كيلو",
     "من",
-    "الضحي",
-    "كجم",
-    "عبوه",
-    "من",
-    "قطعه",
-    "واحده"
+    "رز",
+    "الضحي"
    ],
-   "price": 179.95,
-   "t": 1798242629.4130616,
+   "price": 152.0,
+   "t": 1798560334.0185893,
    "asin": "B00XHWTK36"
   },
   "B07F5VJQJ4": {
@@ -60667,12 +60677,12 @@
   },
   "B018QZ9HHM": {
    "tokens": [
+    "كيلو",
     "سكر",
-    "زمزم",
-    "كجم"
+    "زمزم"
    ],
-   "price": 33.95,
-   "t": 1798389330.1445527,
+   "price": 29.0,
+   "t": 1798560334.0185893,
    "asin": "B018QZ9HHM"
   },
   "B07PY522MP": {
