@@ -7681,8 +7681,8 @@
    "t": 1796919626.8191416
   },
   "B00M3IFUMK": {
-   "price": 1432.8,
-   "t": 1797099816.0683339
+   "price": 1432.0,
+   "t": 1798561869.08634
   },
   "B0GDF8W3XL": {
    "price": 8798.4,
@@ -14543,6 +14543,10 @@
   "B0F7GDW45Q": {
    "price": 88.0,
    "t": 1798561236.1250603
+  },
+  "B0FPFSK7P5": {
+   "price": 16099.0,
+   "t": 1798561857.389098
   }
  },
  "fps": {
@@ -17823,7 +17827,9 @@
   "اقراص تنظيف عميق 12 قرص منظف غساله بمكونات|30.00": 1798560628.615548,
   "بنطلون جينز طراز e9122ax بارجل واسعه بنمط التسعينيات|774.00": 1798560948.289965,
   "جل باور بالاكسجين من فيلفيتا، وزن 1 5|100.00": 1798560948.289965,
-  "للبشره العاديه برايحه مارشملو|88.00": 1798561228.2072227
+  "للبشره العاديه برايحه مارشملو|88.00": 1798561228.2072227,
+  "غساله اوتوماتيك بيرلاماكس ، تحميل امامي، الاصدار الجديد،|16099.00": 1798561850.8578966,
+  "عطر كلوب دي نوي انتنس للرجال من ارماف|1432.00": 1798561850.8578966
  },
  "leads": {
   "posts": {
@@ -18411,7 +18417,9 @@
    "Deals3alMashy/20072": 1798560948.289965,
    "Mego_Reviews/35175": 1798561228.2072227,
    "EgyDiscounts/14681": 1798561228.2072227,
-   "EgyDiscounts/14682": 1798561228.2072227
+   "EgyDiscounts/14682": 1798561228.2072227,
+   "Deals3alMashy/20073": 1798561850.8578966,
+   "Deals3alMashy/20074": 1798561850.8578966
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20437,20 +20445,20 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4240,
+    "lead_read.Mego_Reviews": 4260,
     "lead_new.Mego_Reviews": 26,
-    "lead_read.Deals3alMashy": 4280,
-    "lead_new.Deals3alMashy": 80,
-    "lead_read.EgyDiscounts": 2772,
-    "lead_new.EgyDiscounts": 26,
-    "lead_read.AmazonEgyptOffers": 4240,
+    "lead_read.Deals3alMashy": 4300,
+    "lead_new.Deals3alMashy": 84,
+    "lead_read.EgyDiscounts": 2788,
+    "lead_new.EgyDiscounts": 27,
+    "lead_read.AmazonEgyptOffers": 4260,
     "lead_new.AmazonEgyptOffers": 83,
     "skip_on_channel": 40,
-    "direct_image_source": 83,
-    "lead_published.Deals3alMashy": 47,
-    "direct_single": 89,
-    "fb_skipped_cap": 92,
-    "direct_deferred_run_cap": 76,
+    "direct_image_source": 85,
+    "lead_published.Deals3alMashy": 49,
+    "direct_single": 91,
+    "fb_skipped_cap": 94,
+    "direct_deferred_run_cap": 79,
     "lead_published.AmazonEgyptOffers": 19,
     "direct_grouped": 7,
     "direct_skip_review": 13,
@@ -20465,14 +20473,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T18:25:36+02:00",
+   "at": "2026-12-29T18:31:20+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 4,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 3,
     "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -29658,6 +29671,14 @@
    "EgyDiscounts/14682": {
     "h": "6e06220d96c9b556",
     "t": 1798561228.2072227
+   },
+   "Deals3alMashy/20073": {
+    "h": "5852e7bffab0d2f6",
+    "t": 1798561850.8578966
+   },
+   "Deals3alMashy/20074": {
+    "h": "616825f4ca787860",
+    "t": 1798561850.8578966
    }
   },
   "done": {
@@ -43502,6 +43523,24 @@
       "price": 57.0
      }
     }
+   },
+   "Deals3alMashy/20073": {
+    "t": 1798561850.8578966,
+    "deals": {
+     "B0FPFSK7P5": {
+      "seg": "0b3be9a332677353",
+      "price": 16099.0
+     }
+    }
+   },
+   "Deals3alMashy/20074": {
+    "t": 1798561850.8578966,
+    "deals": {
+     "B00M3IFUMK": {
+      "seg": "28de70fa7e280fbc",
+      "price": 1432.0
+     }
+    }
    }
   },
   "repairs": {
@@ -43535,28 +43574,6 @@
    }
   },
   "published": {
-   "4049": {
-    "fp": "ساعه يد للرجال، لون اسود، طراز 144bk من|594.89",
-    "hash": "0a6e5a52959a4a7b",
-    "t": 1798229727.9495718,
-    "asin": "B0D5YR7H1W",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D5YR7H1W?tag=offershunte0f-21",
-    "price": 594.89,
-    "list_price": null,
-    "disc": 0
-   },
-   "4050": {
-    "fp": "بكره اسلاك نحاسيه كهرباييه مجدوله من السويدي، 2|2331.00",
-    "hash": "4a06adeabbca15b7",
-    "t": 1798229727.9495718,
-    "asin": "B0CZ4C89X8",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CZ4C89X8?tag=offershunte0f-21",
-    "price": 2331.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4051": {
     "fp": "تيشرت كلاسيك للرجال برسومات من ليفايس|382.49",
     "hash": "b180aef5b12fa625",
@@ -49034,6 +49051,28 @@
     "price": 88.0,
     "list_price": null,
     "disc": 0
+   },
+   "4549": {
+    "fp": "غساله اوتوماتيك بيرلاماكس ، تحميل امامي، الاصدار الجديد،|16099.00",
+    "hash": "fbd1d09c300e0dd5",
+    "t": 1798561850.8578966,
+    "asin": "B0FPFSK7P5",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FPFSK7P5?tag=offershunte0f-21",
+    "price": 16099.0,
+    "list_price": 18052.0,
+    "disc": 10
+   },
+   "4550": {
+    "fp": "عطر كلوب دي نوي انتنس للرجال من ارماف|1432.00",
+    "hash": "fa180e0d3abc37f3",
+    "t": 1798561850.8578966,
+    "asin": "B00M3IFUMK",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B00M3IFUMK?tag=offershunte0f-21",
+    "price": 1432.0,
+    "list_price": 2240.0,
+    "disc": 36
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -64209,6 +64248,53 @@
    "price": 88.0,
    "t": 1798561228.2072227,
    "asin": "B0F7GDW45Q"
+  },
+  "B0FPFSK7P5": {
+   "tokens": [
+    "غساله",
+    "اوتوماتيك",
+    "بيرلاماكس",
+    "تحميل",
+    "امامي",
+    "الاصدار",
+    "الجديد",
+    "برامج",
+    "رقميه",
+    "متعدده",
+    "بخار",
+    "بتقنيه",
+    "برو",
+    "وايت",
+    "سعه",
+    "كجم",
+    "لون",
+    "فضي",
+    "مع",
+    "باب",
+    "رمادي",
+    "موديل",
+    "zwf8240sv5"
+   ],
+   "price": 16099.0,
+   "t": 1798561850.8578966,
+   "asin": "B0FPFSK7P5"
+  },
+  "B00M3IFUMK": {
+   "tokens": [
+    "عطر",
+    "كلوب",
+    "دي",
+    "نوي",
+    "انتنس",
+    "للرجال",
+    "من",
+    "ارماف",
+    "105",
+    "مل"
+   ],
+   "price": 1432.0,
+   "t": 1798561850.8578966,
+   "asin": "B00M3IFUMK"
   }
  },
  "price_history": {
