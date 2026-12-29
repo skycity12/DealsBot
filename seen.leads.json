@@ -3101,8 +3101,8 @@
    "t": 1796277919.948743
   },
   "B0F99K7DS9": {
-   "price": 12000.0,
-   "t": 1796277946.237588
+   "price": 11399.0,
+   "t": 1798572649.6704276
   },
   "B0DC5F7P3N": {
    "price": 246.58,
@@ -14679,6 +14679,10 @@
   "B0114E4SW6": {
    "price": 48.0,
    "t": 1798572349.6535492
+  },
+  "B0CTKFNLL9": {
+   "price": 75.0,
+   "t": 1798572662.627792
   }
  },
  "fps": {
@@ -18004,13 +18008,12 @@
   "مسحوق تنظيف 2000 لافندر من باهي|145.00": 1798571731.0488865,
   "سروال جينز للنساء من كوتون، عبوه من قطعه|363.00": 1798572030.4877527,
   "تمر صحاري بالشوكولاته الغمقه ومحشي باللوز من ابو|173.00": 1798572030.4877527,
-  "صابون بوبانا المغربي بزيت الزيتون الطبيعي 500 جرام|48.00": 1798572331.533795
+  "صابون بوبانا المغربي بزيت الزيتون الطبيعي 500 جرام|48.00": 1798572331.533795,
+  "مقلاه هواييه محموله كريسبي، 3 8 لتر، 4|11399.00": 1798572642.1820147,
+  "ولاعه ميكانيكيه من سبيلويش مصنوعه من المعدن بتصميم|75.00": 1798572642.1820147
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24567": 1798313425.7981007,
-   "AmazonEgyptOffers/24568": 1798313425.7981007,
-   "AmazonEgyptOffers/24569": 1798313425.7981007,
    "Deals3alMashy/19855": 1798314037.8467374,
    "Deals3alMashy/19856": 1798314037.8467374,
    "Deals3alMashy/19857": 1798314352.8085754,
@@ -18628,7 +18631,9 @@
    "AmazonEgyptOffers/24729": 1798572030.4877527,
    "AmazonEgyptOffers/24730": 1798572030.4877527,
    "AmazonEgyptOffers/24731": 1798572331.533795,
-   "AmazonEgyptOffers/24732": 1798572331.533795
+   "AmazonEgyptOffers/24732": 1798572331.533795,
+   "Deals3alMashy/20109": 1798572642.1820147,
+   "Deals3alMashy/20110": 1798572642.1820147
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20654,20 +20659,20 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4960,
+    "lead_read.Mego_Reviews": 4980,
     "lead_new.Mego_Reviews": 34,
-    "lead_read.Deals3alMashy": 5220,
-    "lead_new.Deals3alMashy": 125,
-    "lead_read.EgyDiscounts": 3362,
+    "lead_read.Deals3alMashy": 5240,
+    "lead_new.Deals3alMashy": 127,
+    "lead_read.EgyDiscounts": 3379,
     "lead_new.EgyDiscounts": 44,
-    "lead_read.AmazonEgyptOffers": 5020,
-    "lead_new.AmazonEgyptOffers": 202,
+    "lead_read.AmazonEgyptOffers": 5060,
+    "lead_new.AmazonEgyptOffers": 203,
     "skip_on_channel": 62,
-    "direct_image_source": 132,
-    "lead_published.Deals3alMashy": 75,
-    "direct_single": 137,
-    "fb_skipped_cap": 145,
-    "direct_deferred_run_cap": 185,
+    "direct_image_source": 134,
+    "lead_published.Deals3alMashy": 77,
+    "direct_single": 139,
+    "fb_skipped_cap": 147,
+    "direct_deferred_run_cap": 186,
     "lead_published.AmazonEgyptOffers": 39,
     "direct_grouped": 13,
     "direct_skip_review": 20,
@@ -20686,21 +20691,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T21:25:57+02:00",
+   "at": "2026-12-29T21:31:11+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 40,
-    "lead_new.AmazonEgyptOffers": 3,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_grouped": 1,
-    "fb_skipped_cap": 2,
-    "direct_single": 1,
+    "lead_new.AmazonEgyptOffers": 1,
     "direct_deferred_run_cap": 1
    }
   },
@@ -30193,6 +30197,14 @@
    "AmazonEgyptOffers/24732": {
     "h": "7907a00ced675c7f",
     "t": 1798572331.533795
+   },
+   "Deals3alMashy/20109": {
+    "h": "805146f28b64b33b",
+    "t": 1798572642.1820147
+   },
+   "Deals3alMashy/20110": {
+    "h": "a09f0e6c791e8ad1",
+    "t": 1798572642.1820147
    }
   },
   "done": {
@@ -44769,6 +44781,24 @@
       "price": 48.0
      }
     }
+   },
+   "Deals3alMashy/20109": {
+    "t": 1798572642.1820147,
+    "deals": {
+     "B0F99K7DS9": {
+      "seg": "a3ea76b3a394ac84",
+      "price": 11399.0
+     }
+    }
+   },
+   "Deals3alMashy/20110": {
+    "t": 1798572642.1820147,
+    "deals": {
+     "B0CTKFNLL9": {
+      "seg": "6201ed80d13ffec1",
+      "price": 75.0
+     }
+    }
    }
   },
   "repairs": {
@@ -44802,28 +44832,6 @@
    }
   },
   "published": {
-   "4103": {
-    "fp": "شاشه حمايه من الزجاج المقوي من نيو سي،|268.00",
-    "hash": "750a188e7a811de4",
-    "t": 1798285226.7212408,
-    "asin": "B0D8LB2W7T",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D8LB2W7T?th=1&tag=offershunte0f-21",
-    "price": 268.0,
-    "list_price": 950.0,
-    "disc": 71
-   },
-   "4104": {
-    "fp": "حفاضات اطفال بانتس من بامبرز 64 قطعه مقاس|405.00",
-    "hash": "09c27e914b10fd63",
-    "t": 1798285525.827026,
-    "asin": "B0FL9PXH7D",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FL9PXH7D?tag=offershunte0f-21",
-    "price": 405.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4105": {
     "fp": "طقم بيجامه تي شيرت باكمام قصيره ورقبه دايريه|246.00",
     "hash": "90adc623a98e591f",
@@ -50301,6 +50309,28 @@
     "price": 48.0,
     "list_price": null,
     "disc": 0
+   },
+   "4603": {
+    "fp": "مقلاه هواييه محموله كريسبي، 3 8 لتر، 4|11399.00",
+    "hash": "976d9df88e09db09",
+    "t": 1798572642.1820147,
+    "asin": "B0F99K7DS9",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F99K7DS9?tag=offershunte0f-21",
+    "price": 11399.0,
+    "list_price": 19717.0,
+    "disc": 42
+   },
+   "4604": {
+    "fp": "ولاعه ميكانيكيه من سبيلويش مصنوعه من المعدن بتصميم|75.00",
+    "hash": "43bab6668a8a65c5",
+    "t": 1798572642.1820147,
+    "asin": "B0CTKFNLL9",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CTKFNLL9?tag=offershunte0f-21",
+    "price": 75.0,
+    "list_price": 191.0,
+    "disc": 60
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -66381,6 +66411,62 @@
    "price": 48.0,
    "t": 1798572331.533795,
    "asin": "B0114E4SW6"
+  },
+  "B0F99K7DS9": {
+   "tokens": [
+    "مقلاه",
+    "هواييه",
+    "محموله",
+    "كريسبي",
+    "لتر",
+    "في",
+    "قلايه",
+    "هواييه",
+    "ومحمصه",
+    "تحفظ",
+    "حراره",
+    "الطعام",
+    "وتعيد",
+    "التسخين",
+    "مع",
+    "الحفاظ",
+    "علي",
+    "القرمشه",
+    "بتصميم",
+    "موفر",
+    "للمساحه",
+    "و2",
+    "صينيه",
+    "زجاجيه",
+    "باغطيه",
+    "1700",
+    "واط",
+    "من",
+    "نينجا",
+    "fn101eugy",
+    "رمادي"
+   ],
+   "price": 11399.0,
+   "t": 1798572642.1820147,
+   "asin": "B0F99K7DS9"
+  },
+  "B0CTKFNLL9": {
+   "tokens": [
+    "ولاعه",
+    "ميكانيكيه",
+    "من",
+    "سبيلويش",
+    "مصنوعه",
+    "من",
+    "المعدن",
+    "بتصميم",
+    "حديث",
+    "متعدده",
+    "الالوان"
+   ],
+   "price": 75.0,
+   "t": 1798572642.1820147,
+   "asin": "B0CTKFNLL9"
   }
  },
  "price_history": {
