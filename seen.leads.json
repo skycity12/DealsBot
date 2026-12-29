@@ -7545,8 +7545,8 @@
    "t": 1796899301.368779
   },
   "B0FHQH4PLD": {
-   "price": 65.0,
-   "t": 1798323041.4754558
+   "price": 76.0,
+   "t": 1798551650.2399929
   },
   "B0838VQ3XZ": {
    "price": 555.0,
@@ -10121,8 +10121,8 @@
    "t": 1797585944.428608
   },
   "B08WJMQCW2": {
-   "price": 128.0,
-   "t": 1797585954.528386
+   "price": 115.0,
+   "t": 1798551637.3424692
   },
   "B0FX38XKLD": {
    "price": 1554.44,
@@ -17730,12 +17730,12 @@
   "هودي بغطاء للراس مغلق من الامام للرجال من|308.00": 1798550129.0931797,
   "تكييف تورنيدو اسبليت 1 5 حصان بارد ساخن|19199.00": 1798550430.2889504,
   "بسكويت نوتيلا بنكهه النوتيلا، وزن 5 6 اونصه|368.00": 1798550430.2889504,
-  "مغرفه قهوه 7 بوصه مع مشبك كيس، قياس|199.00": 1798550729.4582477
+  "مغرفه قهوه 7 بوصه مع مشبك كيس، قياس|199.00": 1798550729.4582477,
+  "منظف ارضيات مع بقوه الاكسجين ومنظف الملابس ضد|115.00": 1798551630.7966907,
+  "جل غسيل من فيلفيتا للملابس الرياضيه 1 5|76.00": 1798551630.7966907
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19833": 1798292132.2219212,
-   "EgyDiscounts/14563": 1798292132.2219212,
    "Mego_Reviews/35037": 1798293631.2331343,
    "Deals3alMashy/19834": 1798293027.7991998,
    "Deals3alMashy/19835": 1798293339.3487027,
@@ -18330,7 +18330,8 @@
    "Deals3alMashy/20054": 1798550430.2889504,
    "Deals3alMashy/20055": 1798550430.2889504,
    "Mego_Reviews/35170": 1798550729.4582477,
-   "Deals3alMashy/20056": 1798550729.4582477
+   "Deals3alMashy/20056": 1798550729.4582477,
+   "EgyDiscounts/14673": 1798551630.7966907
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20356,42 +20357,48 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 3560,
+    "lead_read.Mego_Reviews": 3580,
     "lead_new.Mego_Reviews": 19,
-    "lead_read.Deals3alMashy": 3600,
+    "lead_read.Deals3alMashy": 3620,
     "lead_new.Deals3alMashy": 59,
-    "lead_read.EgyDiscounts": 2295,
-    "lead_new.EgyDiscounts": 8,
-    "lead_read.AmazonEgyptOffers": 3560,
+    "lead_read.EgyDiscounts": 2306,
+    "lead_new.EgyDiscounts": 9,
+    "lead_read.AmazonEgyptOffers": 3580,
     "lead_new.AmazonEgyptOffers": 75,
-    "skip_on_channel": 27,
+    "skip_on_channel": 28,
     "direct_image_source": 59,
     "lead_published.Deals3alMashy": 34,
-    "direct_single": 56,
-    "fb_skipped_cap": 59,
+    "direct_single": 58,
+    "fb_skipped_cap": 61,
     "direct_deferred_run_cap": 62,
     "lead_published.AmazonEgyptOffers": 15,
     "direct_grouped": 6,
     "direct_skip_review": 6,
     "direct_skip_no_product": 3,
     "direct_skip_quiet": 7,
-    "direct_split": 16,
-    "direct_image_source_split": 4,
+    "direct_split": 19,
+    "direct_image_source_split": 6,
     "lead_published.Mego_Reviews": 9,
     "direct_edited_reprocess": 2,
-    "lead_published.EgyDiscounts": 4,
+    "lead_published.EgyDiscounts": 6,
     "direct_skip_duplicate_product": 2
    }
   },
   "last_run": {
-   "at": "2026-12-29T15:35:30+02:00",
+   "at": "2026-12-29T15:40:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 12,
-    "lead_new.EgyDiscounts": 0,
+    "lead_read.EgyDiscounts": 11,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 3,
+    "direct_image_source_split": 2,
+    "lead_published.EgyDiscounts": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "skip_on_channel": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -29433,6 +29440,10 @@
    "Deals3alMashy/20056": {
     "h": "c8b7d8c14485461b",
     "t": 1798550729.4582477
+   },
+   "EgyDiscounts/14673": {
+    "h": "4cfb4de8335c6d21",
+    "t": 1798551630.7966907
    }
   },
   "done": {
@@ -42915,6 +42926,23 @@
       "price": 199.0
      }
     }
+   },
+   "EgyDiscounts/14673": {
+    "t": 1798551630.7966907,
+    "deals": {
+     "B08WJMQCW2": {
+      "seg": "283df462f3e293fe",
+      "price": 115.0
+     },
+     "B08YY2GZLS": {
+      "seg": "07779f442abfd3ab",
+      "price": 130.0
+     },
+     "B0FHQH4PLD": {
+      "seg": "40c4e243094ea2f2",
+      "price": 76.0
+     }
+    }
    }
   },
   "repairs": {
@@ -42948,28 +42976,6 @@
    }
   },
   "published": {
-   "4015": {
-    "fp": "تيشرت للاولاد من اكتيف|164.00",
-    "hash": "2e386a9d37a81941",
-    "t": 1798223427.5799768,
-    "asin": "B0GVNX5KSH",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GVNX5KSH?th=1&psc=1&tag=offershunte0f-21",
-    "price": 164.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4016": {
-    "fp": "حليب كامل الدسم من جهينه، 1 5 لتر|64.00",
-    "hash": "920c457f9db89c2c",
-    "t": 1798223427.5799768,
-    "asin": "B08WJSC7BB",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJSC7BB?th=1&tag=offershunte0f-21",
-    "price": 64.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4017": {
     "fp": null,
     "hash": "45da23628b425b1e",
@@ -48447,6 +48453,28 @@
     "price": 199.0,
     "list_price": 295.0,
     "disc": 32
+   },
+   "4515": {
+    "fp": "منظف ارضيات مع بقوه الاكسجين ومنظف الملابس ضد|115.00",
+    "hash": "4ef9ac855224efc4",
+    "t": 1798551630.7966907,
+    "asin": "B08WJMQCW2",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B08WJMQCW2?tag=offershunte0f-21",
+    "price": 115.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4516": {
+    "fp": "جل غسيل من فيلفيتا للملابس الرياضيه 1 5|76.00",
+    "hash": "878b3090894aa1f8",
+    "t": 1798551630.7966907,
+    "asin": "B0FHQH4PLD",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FHQH4PLD?tag=offershunte0f-21",
+    "price": 76.0,
+    "list_price": 150.0,
+    "disc": 49
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -53010,14 +53038,16 @@
   },
   "B0FHQH4PLD": {
    "tokens": [
-    "مسحوق",
-    "غسيل",
     "جل",
+    "غسيل",
+    "من",
     "فيلفيتا",
+    "للملابس",
+    "الرياضيه",
     "كجم"
    ],
-   "price": 65.0,
-   "t": 1798323031.5962448,
+   "price": 76.0,
+   "t": 1798551630.7966907,
    "asin": "B0FHQH4PLD"
   },
   "B08WJLG1P7": {
@@ -63162,6 +63192,25 @@
    "price": 199.0,
    "t": 1798550729.4582477,
    "asin": "B086GK6WGC"
+  },
+  "B08WJMQCW2": {
+   "tokens": [
+    "منظف",
+    "ارضيات",
+    "مع",
+    "بقوه",
+    "الاكسجين",
+    "ومنظف",
+    "الملابس",
+    "ضد",
+    "للبكتيريا",
+    "من",
+    "كلوريل",
+    "قطع"
+   ],
+   "price": 115.0,
+   "t": 1798551630.7966907,
+   "asin": "B08WJMQCW2"
   }
  },
  "price_history": {
