@@ -11598,7 +11598,7 @@
   },
   "grp:034c77ff5d2f1c10": {
    "price": 1.0,
-   "t": 1798223748.8352194
+   "t": 1798535135.6891239
   },
   "B0BYZVWMPF": {
    "price": 20.0,
@@ -17595,7 +17595,6 @@
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35024": 1798275934.8851786,
    "Mego_Reviews/35025": 1798276241.9617393,
    "Mego_Reviews/35026": 1798276546.3601577,
    "EgyDiscounts/14550": 1798277726.1371682,
@@ -18183,7 +18182,8 @@
    "Mego_Reviews/35157": 1798519829.537668,
    "Deals3alMashy/20035": 1798520434.05012,
    "Mego_Reviews/35158": 1798525532.3273602,
-   "Deals3alMashy/20036": 1798527931.305027
+   "Deals3alMashy/20036": 1798527931.305027,
+   "Mego_Reviews/35159": 1798535129.6185694
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20209,35 +20209,38 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 2480,
-    "lead_new.Mego_Reviews": 6,
-    "lead_read.Deals3alMashy": 2520,
+    "lead_read.Mego_Reviews": 2500,
+    "lead_new.Mego_Reviews": 7,
+    "lead_read.Deals3alMashy": 2540,
     "lead_new.Deals3alMashy": 27,
-    "lead_read.EgyDiscounts": 1613,
+    "lead_read.EgyDiscounts": 1626,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 2480,
+    "lead_read.AmazonEgyptOffers": 2500,
     "lead_new.AmazonEgyptOffers": 21,
     "skip_on_channel": 11,
-    "direct_image_source": 22,
+    "direct_image_source": 23,
     "lead_published.Deals3alMashy": 15,
     "direct_single": 21,
     "fb_skipped_cap": 23,
     "direct_deferred_run_cap": 10,
     "lead_published.AmazonEgyptOffers": 7,
-    "direct_grouped": 2,
+    "direct_grouped": 3,
     "direct_skip_review": 2,
     "direct_skip_no_product": 2,
     "direct_skip_quiet": 7,
     "direct_split": 2,
     "direct_image_source_split": 1,
-    "lead_published.Mego_Reviews": 1
+    "lead_published.Mego_Reviews": 2
    }
   },
   "last_run": {
-   "at": "2026-12-29T11:00:33+02:00",
+   "at": "2026-12-29T11:06:08+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_grouped": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 13,
@@ -29075,6 +29078,10 @@
    "Deals3alMashy/20036": {
     "h": "2a19cd30e23faf30",
     "t": 1798527931.305027
+   },
+   "Mego_Reviews/35159": {
+    "h": "1fba016666f10062",
+    "t": 1798535129.6185694
    }
   },
   "done": {
@@ -42070,6 +42077,15 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35159": {
+    "t": 1798535129.6185694,
+    "deals": {
+     "grp:034c77ff5d2f1c10": {
+      "seg": "705e0d67c91ebcb1",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -42103,17 +42119,6 @@
    }
   },
   "published": {
-   "3976": {
-    "fp": "سويت شيرت للنساء من كوتون|283.00",
-    "hash": "21e6df9a816ebbbc",
-    "t": 1798213229.0851269,
-    "asin": "B0CSXGDM5W",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CSXGDM5W?tag=offershunte0f-21",
-    "price": 283.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3977": {
     "fp": "بلوفر محبوك للرجال من كوتون|304.00",
     "hash": "3ca36a4c78adaa77",
@@ -47600,6 +47605,17 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0FSKZ78BL?tag=offershunte0f-21",
     "price": 160.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4476": {
+    "fp": null,
+    "hash": "45da23628b425b1e",
+    "t": 1798535129.6185694,
+    "asin": "grp:034c77ff5d2f1c10",
+    "img": "source",
+    "link": "https://www.amazon.eg/gp/goldbox?tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
