@@ -14399,6 +14399,14 @@
   "B0CY2QHQQP": {
    "price": 1100.0,
    "t": 1798545058.5744526
+  },
+  "B099G9QQ2T": {
+   "price": 238.0,
+   "t": 1798545335.6598117
+  },
+  "B09FP18F2F": {
+   "price": 343.0,
+   "t": 1798545346.6883485
   }
  },
  "fps": {
@@ -17622,13 +17630,12 @@
   "ربع كيلو شاي ناعم العروسه|51.00": 1798543528.7785735,
   "طقم اكل الصيني من تيفال مقاس 18 20|4999.00": 1798544728.8782008,
   "ب تقنيات ganprime pd poweriq 4 0 activeshield|1550.00": 1798545039.6369774,
-  "طاسه قلي الومنيوم بقطر 20 سم من بيدريني|1100.00": 1798545039.6369774
+  "طاسه قلي الومنيوم بقطر 20 سم من بيدريني|1100.00": 1798545039.6369774,
+  "وحده تخزين تحت الحوض متعدده الوظايف من الستانلس|238.00": 1798545329.9385033,
+  "شامبو وبلسم من تريسيميه للتحكم بالتجعد لمده 72|343.00": 1798545329.9385033
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19820": 1798286126.753447,
-   "Deals3alMashy/19821": 1798286126.753447,
-   "Deals3alMashy/19822": 1798286126.753447,
    "Mego_Reviews/35033": 1798286729.101642,
    "Mego_Reviews/35034": 1798287326.4475522,
    "Deals3alMashy/19823": 1798287624.8629053,
@@ -18207,7 +18214,9 @@
    "Deals3alMashy/20037": 1798544728.8782008,
    "EgyDiscounts/14668": 1798545039.6369774,
    "EgyDiscounts/14670": 1798545039.6369774,
-   "AmazonEgyptOffers/24687": 1798545039.6369774
+   "AmazonEgyptOffers/24687": 1798545039.6369774,
+   "Deals3alMashy/20038": 1798545329.9385033,
+   "Deals3alMashy/20039": 1798545329.9385033
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20233,20 +20242,20 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 3140,
+    "lead_read.Mego_Reviews": 3160,
     "lead_new.Mego_Reviews": 15,
-    "lead_read.Deals3alMashy": 3180,
-    "lead_new.Deals3alMashy": 28,
-    "lead_read.EgyDiscounts": 2043,
+    "lead_read.Deals3alMashy": 3200,
+    "lead_new.Deals3alMashy": 30,
+    "lead_read.EgyDiscounts": 2055,
     "lead_new.EgyDiscounts": 7,
-    "lead_read.AmazonEgyptOffers": 3140,
-    "lead_new.AmazonEgyptOffers": 22,
+    "lead_read.AmazonEgyptOffers": 3160,
+    "lead_new.AmazonEgyptOffers": 24,
     "skip_on_channel": 19,
-    "direct_image_source": 31,
-    "lead_published.Deals3alMashy": 16,
-    "direct_single": 28,
-    "fb_skipped_cap": 31,
-    "direct_deferred_run_cap": 10,
+    "direct_image_source": 33,
+    "lead_published.Deals3alMashy": 18,
+    "direct_single": 30,
+    "fb_skipped_cap": 33,
+    "direct_deferred_run_cap": 12,
     "lead_published.AmazonEgyptOffers": 8,
     "direct_grouped": 5,
     "direct_skip_review": 6,
@@ -20260,26 +20269,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T13:51:06+02:00",
+   "at": "2026-12-29T13:56:01+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
-    "direct_edited_reprocess": 1,
-    "lead_read.EgyDiscounts": 12,
-    "lead_new.EgyDiscounts": 2,
-    "direct_split": 4,
-    "direct_skip_review": 2,
-    "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 1,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "skip_on_channel": 1,
+    "lead_read.EgyDiscounts": 12,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -29175,6 +29179,14 @@
    "AmazonEgyptOffers/24687": {
     "h": "6111974ff05db293",
     "t": 1798545039.6369774
+   },
+   "Deals3alMashy/20038": {
+    "h": "493eb867a09d3703",
+    "t": 1798545329.9385033
+   },
+   "Deals3alMashy/20039": {
+    "h": "78def7d4fa226cff",
+    "t": 1798545329.9385033
    }
   },
   "done": {
@@ -42326,6 +42338,24 @@
       "price": 1100.0
      }
     }
+   },
+   "Deals3alMashy/20038": {
+    "t": 1798545329.9385033,
+    "deals": {
+     "B099G9QQ2T": {
+      "seg": "a56932f57f4e2d5d",
+      "price": 238.0
+     }
+    }
+   },
+   "Deals3alMashy/20039": {
+    "t": 1798545329.9385033,
+    "deals": {
+     "B09FP18F2F": {
+      "seg": "a01efea301d493fa",
+      "price": 343.0
+     }
+    }
    }
   },
   "repairs": {
@@ -42359,28 +42389,6 @@
    }
   },
   "published": {
-   "3986": {
-    "fp": "شهد ناجتس دجاج مجمد 1000 جرام|200.00",
-    "hash": "6ead232f65dadd52",
-    "t": 1798215030.5520551,
-    "asin": "B0FWK68KPR",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FWK68KPR?tag=offershunte0f-21",
-    "price": 200.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "3987": {
-    "fp": "سيروم شعر بزيت الجوجوبا من بوبانا، 100 مل|108.00",
-    "hash": "2ec40178832d9f68",
-    "t": 1798215645.522092,
-    "asin": "B0114C7JQU",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0114C7JQU?tag=offershunte0f-21",
-    "price": 108.0,
-    "list_price": 234.0,
-    "disc": 53
-   },
    "3988": {
     "fp": "كابتشينو فانيليا من بونجورنو، 12 كيس كل منها|191.00",
     "hash": "ea80126924a9a341",
@@ -47858,6 +47866,28 @@
     "price": 1100.0,
     "list_price": null,
     "disc": 0
+   },
+   "4486": {
+    "fp": "وحده تخزين تحت الحوض متعدده الوظايف من الستانلس|238.00",
+    "hash": "067daed0d6a80c30",
+    "t": 1798545329.9385033,
+    "asin": "B099G9QQ2T",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B099G9QQ2T?th=1&psc=1&tag=offershunte0f-21",
+    "price": 238.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4487": {
+    "fp": "شامبو وبلسم من تريسيميه للتحكم بالتجعد لمده 72|343.00",
+    "hash": "404678becebab1f0",
+    "t": 1798545329.9385033,
+    "asin": "B09FP18F2F",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09FP18F2F?psc=1&tag=offershunte0f-21",
+    "price": 343.0,
+    "list_price": 493.0,
+    "disc": 30
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -62141,6 +62171,47 @@
    "price": 1100.0,
    "t": 1798545039.6369774,
    "asin": "B0CY2QHQQP"
+  },
+  "B099G9QQ2T": {
+   "tokens": [
+    "وحده",
+    "تخزين",
+    "تحت",
+    "الحوض",
+    "متعدده",
+    "الوظايف",
+    "من",
+    "الستانلس",
+    "ستيل",
+    "قابله",
+    "للتعديل",
+    "كيه",
+    "اتش",
+    "دي",
+    "منظم",
+    "رف"
+   ],
+   "price": 238.0,
+   "t": 1798545329.9385033,
+   "asin": "B099G9QQ2T"
+  },
+  "B09FP18F2F": {
+   "tokens": [
+    "شامبو",
+    "وبلسم",
+    "من",
+    "تريسيميه",
+    "للتحكم",
+    "بالتجعد",
+    "لمده",
+    "72",
+    "ساعه",
+    "400",
+    "مليلتر"
+   ],
+   "price": 343.0,
+   "t": 1798545329.9385033,
+   "asin": "B09FP18F2F"
   }
  },
  "price_history": {
