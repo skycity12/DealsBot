@@ -9061,8 +9061,8 @@
    "t": 1797317438.614596
   },
   "B0CWV5LG6M": {
-   "price": 2300.0,
-   "t": 1798055439.6500204
+   "price": 2249.0,
+   "t": 1798576238.2652552
   },
   "B0HCZQBT3S": {
    "price": 1523.0,
@@ -14723,6 +14723,10 @@
   "B0DVZQCKCS": {
    "price": 4508.0,
    "t": 1798575648.3911972
+  },
+  "B0CRPT6YVT": {
+   "price": 340.0,
+   "t": 1798576251.3048098
   }
  },
  "fps": {
@@ -18062,7 +18066,9 @@
   "صندوق موسيقي مزخرف بنمط ماكينه خياطه كلاسيكيه معتقه|459.00": 1798574431.8570163,
   "بلوفر للرجال باكمام قصيره وياقه مرتفعه من اندورا|204.00": 1798574742.9293256,
   "سيروم من ناينتايمز لعلاج البشره الجافه وتوفير ترطيب|219.00": 1798574742.9293256,
-  "مبرد مياه، 3 حنفيات، ساخن بارد عادي موديل|4508.00": 1798575643.4243605
+  "مبرد مياه، 3 حنفيات، ساخن بارد عادي موديل|4508.00": 1798575643.4243605,
+  "سماعات للراس لاسلكيه تدعم خاصيه الغاء الضوضاء الفايقه|2249.00": 1798576231.2507374,
+  "طقم ملابس داخليه حراريه للبنات الصغار والرضع من|340.00": 1798576231.2507374
  },
  "leads": {
   "posts": {
@@ -18689,7 +18695,9 @@
    "Deals3alMashy/20122": 1798575030.87469,
    "Deals3alMashy/20123": 1798575329.6244044,
    "Mego_Reviews/35184": 1798575643.4243605,
-   "Deals3alMashy/20124": 1798575944.2395282
+   "Deals3alMashy/20124": 1798575944.2395282,
+   "Deals3alMashy/20125": 1798576231.2507374,
+   "Deals3alMashy/20126": 1798576231.2507374
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20715,20 +20723,20 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 5200,
+    "lead_read.Mego_Reviews": 5220,
     "lead_new.Mego_Reviews": 35,
-    "lead_read.Deals3alMashy": 5520,
-    "lead_new.Deals3alMashy": 146,
-    "lead_read.EgyDiscounts": 3566,
+    "lead_read.Deals3alMashy": 5560,
+    "lead_new.Deals3alMashy": 150,
+    "lead_read.EgyDiscounts": 3583,
     "lead_new.EgyDiscounts": 45,
-    "lead_read.AmazonEgyptOffers": 5320,
+    "lead_read.AmazonEgyptOffers": 5340,
     "lead_new.AmazonEgyptOffers": 204,
     "skip_on_channel": 67,
-    "direct_image_source": 144,
-    "lead_published.Deals3alMashy": 87,
-    "direct_single": 151,
-    "fb_skipped_cap": 159,
-    "direct_deferred_run_cap": 191,
+    "direct_image_source": 146,
+    "lead_published.Deals3alMashy": 89,
+    "direct_single": 153,
+    "fb_skipped_cap": 161,
+    "direct_deferred_run_cap": 193,
     "lead_published.AmazonEgyptOffers": 40,
     "direct_grouped": 13,
     "direct_skip_review": 21,
@@ -20748,13 +20756,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T22:25:48+02:00",
+   "at": "2026-12-29T22:31:00+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "skip_on_channel": 1,
+    "lead_read.Deals3alMashy": 40,
+    "lead_new.Deals3alMashy": 4,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 2,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -30326,6 +30338,14 @@
    "Deals3alMashy/20124": {
     "h": "81af762a7d8ac5fc",
     "t": 1798575944.2395282
+   },
+   "Deals3alMashy/20125": {
+    "h": "7808ee64c6761539",
+    "t": 1798576231.2507374
+   },
+   "Deals3alMashy/20126": {
+    "h": "a51da5cf8719fc01",
+    "t": 1798576231.2507374
    }
   },
   "done": {
@@ -45076,6 +45096,24 @@
       "price": 3199.0
      }
     }
+   },
+   "Deals3alMashy/20125": {
+    "t": 1798576231.2507374,
+    "deals": {
+     "B0CWV5LG6M": {
+      "seg": "116e2652cacc3507",
+      "price": 2249.0
+     }
+    }
+   },
+   "Deals3alMashy/20126": {
+    "t": 1798576231.2507374,
+    "deals": {
+     "B0CRPT6YVT": {
+      "seg": "51e96e30dcac1f85",
+      "price": 340.0
+     }
+    }
    }
   },
   "repairs": {
@@ -45109,28 +45147,6 @@
    }
   },
   "published": {
-   "4117": {
-    "fp": "جيلي كريم بالكولاجين والنياسيناميد لمكافحه الشيخوخه من ميديكيوب|799.00",
-    "hash": "8c95571eb7e07f0e",
-    "t": 1798292132.2219212,
-    "asin": "B0DGPSZVW3",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DGPSZVW3?tag=offershunte0f-21",
-    "price": 799.0,
-    "list_price": 1417.0,
-    "disc": 43
-   },
-   "4118": {
-    "fp": "لب بذور اليقطين من ابو عوف، 450 جرام|189.00",
-    "hash": "7f563ddfe3da0c1e",
-    "t": 1798293027.7991998,
-    "asin": "B08WJNNS2Q",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJNNS2Q?tag=offershunte0f-21",
-    "price": 189.0,
-    "list_price": 270.0,
-    "disc": 30
-   },
    "4119": {
     "fp": "ال سي وايكيكي بوكسر قطن بقصه منتظمه للرجال،|299.00",
     "hash": "fbc0999acbd12b7a",
@@ -50608,6 +50624,28 @@
     "price": 4508.0,
     "list_price": null,
     "disc": 0
+   },
+   "4617": {
+    "fp": "سماعات للراس لاسلكيه تدعم خاصيه الغاء الضوضاء الفايقه|2249.00",
+    "hash": "4cef0271760bc85d",
+    "t": 1798576231.2507374,
+    "asin": "B0CWV5LG6M",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CWV5LG6M?th=1&tag=offershunte0f-21",
+    "price": 2249.0,
+    "list_price": 3998.0,
+    "disc": 43
+   },
+   "4618": {
+    "fp": "طقم ملابس داخليه حراريه للبنات الصغار والرضع من|340.00",
+    "hash": "d3f47332c9680502",
+    "t": 1798576231.2507374,
+    "asin": "B0CRPT6YVT",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CRPT6YVT?th=1&psc=1&tag=offershunte0f-21",
+    "price": 340.0,
+    "list_price": 850.0,
+    "disc": 60
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -53366,8 +53404,8 @@
     "يوجرين",
     "اسود"
    ],
-   "price": 2300.0,
-   "t": 1798055430.79437,
+   "price": 2249.0,
+   "t": 1798576231.2507374,
    "asin": "B0CWV5LG6M"
   },
   "B0CWV4ZG6H": {
@@ -67025,6 +67063,22 @@
    "price": 4508.0,
    "t": 1798575643.4243605,
    "asin": "B0DVZQCKCS"
+  },
+  "B0CRPT6YVT": {
+   "tokens": [
+    "طقم",
+    "ملابس",
+    "داخليه",
+    "حراريه",
+    "للبنات",
+    "الصغار",
+    "والرضع",
+    "من",
+    "جونيور"
+   ],
+   "price": 340.0,
+   "t": 1798576231.2507374,
+   "asin": "B0CRPT6YVT"
   }
  },
  "price_history": {
