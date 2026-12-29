@@ -13010,7 +13010,7 @@
   },
   "B07DVGGMCL": {
    "price": 32.79,
-   "t": 1798211741.3246224
+   "t": 1798581062.7834926
   },
   "B0H9YTKYHH": {
    "price": 1800.0,
@@ -14815,6 +14815,10 @@
   "B0FZ4VFLP4": {
    "price": 35.97,
    "t": 1798580771.3746583
+  },
+  "grp:521681db3d8766cf": {
+   "price": 1.0,
+   "t": 1798581045.992385
   }
  },
  "fps": {
@@ -18184,12 +18188,11 @@
   "3 بوكسرات من كوتون|273.00": 1798580437.325357,
   "حامل ثلاثي متوافق مع كاميرا رقميه و كاميرا|499.00": 1798580437.325357,
   "نظام مراقبه نسبه الجلوكوز في الدم الترا لايف|177.93": 1798580744.680678,
-  "دقيق فول سوداني عضوي من ايزيس، وزن 500|35.97": 1798580744.680678
+  "دقيق فول سوداني عضوي من ايزيس، وزن 500|35.97": 1798580744.680678,
+  "ارز مصري من المطبخ 1 كيلو جرام|32.79": 1798581041.1788054
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35057": 1798321833.7446084,
-   "EgyDiscounts/14572": 1798321833.7446084,
    "AmazonEgyptOffers/24580": 1798322729.8597856,
    "AmazonEgyptOffers/24581": 1798323031.5962448,
    "EgyDiscounts/14579": 1798323628.9103806,
@@ -18830,7 +18833,10 @@
    "Deals3alMashy/20138": 1798580437.325357,
    "Mego_Reviews/35199": 1798580744.680678,
    "AmazonEgyptOffers/24738": 1798580744.680678,
-   "AmazonEgyptOffers/24739": 1798580744.680678
+   "AmazonEgyptOffers/24739": 1798580744.680678,
+   "Mego_Reviews/35200": 1798581041.1788054,
+   "AmazonEgyptOffers/24740": 1798581041.1788054,
+   "AmazonEgyptOffers/24741": 1798581041.1788054
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20856,28 +20862,28 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 5516,
-    "lead_new.Mego_Reviews": 50,
-    "lead_read.Deals3alMashy": 6050,
+    "lead_read.Mego_Reviews": 5535,
+    "lead_new.Mego_Reviews": 51,
+    "lead_read.Deals3alMashy": 6069,
     "lead_new.Deals3alMashy": 166,
-    "lead_read.EgyDiscounts": 3838,
+    "lead_read.EgyDiscounts": 3855,
     "lead_new.EgyDiscounts": 52,
-    "lead_read.AmazonEgyptOffers": 5640,
-    "lead_new.AmazonEgyptOffers": 228,
-    "skip_on_channel": 82,
-    "direct_image_source": 170,
+    "lead_read.AmazonEgyptOffers": 5660,
+    "lead_new.AmazonEgyptOffers": 232,
+    "skip_on_channel": 83,
+    "direct_image_source": 172,
     "lead_published.Deals3alMashy": 97,
-    "direct_single": 182,
-    "fb_skipped_cap": 191,
-    "direct_deferred_run_cap": 222,
-    "lead_published.AmazonEgyptOffers": 45,
-    "direct_grouped": 14,
+    "direct_single": 183,
+    "fb_skipped_cap": 193,
+    "direct_deferred_run_cap": 224,
+    "lead_published.AmazonEgyptOffers": 46,
+    "direct_grouped": 15,
     "direct_skip_review": 37,
     "direct_skip_no_product": 8,
     "direct_skip_quiet": 7,
     "direct_split": 168,
     "direct_image_source_split": 27,
-    "lead_published.Mego_Reviews": 29,
+    "lead_published.Mego_Reviews": 30,
     "direct_edited_reprocess": 10,
     "lead_published.EgyDiscounts": 25,
     "direct_skip_duplicate_product": 11,
@@ -20889,25 +20895,23 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T23:46:23+02:00",
+   "at": "2026-12-29T23:51:10+02:00",
    "stats": {
-    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 2,
-    "direct_split": 8,
-    "skip_on_channel": 1,
-    "direct_skip_fingerprint": 2,
-    "direct_skip_review": 5,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 19,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 4,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "skip_on_channel": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
     "direct_deferred_run_cap": 2
    }
   },
@@ -30612,6 +30616,18 @@
    "AmazonEgyptOffers/24739": {
     "h": "a5b38e31e6b28c36",
     "t": 1798580744.680678
+   },
+   "Mego_Reviews/35200": {
+    "h": "9a9ee11e5dadfa0e",
+    "t": 1798581041.1788054
+   },
+   "AmazonEgyptOffers/24740": {
+    "h": "e7ccfc3303ed7cd5",
+    "t": 1798581041.1788054
+   },
+   "AmazonEgyptOffers/24741": {
+    "h": "dff298221163ed69",
+    "t": 1798581041.1788054
    }
   },
   "done": {
@@ -45731,6 +45747,33 @@
       "price": 35.97
      }
     }
+   },
+   "Mego_Reviews/35200": {
+    "t": 1798581041.1788054,
+    "deals": {
+     "grp:521681db3d8766cf": {
+      "seg": "05d3e0df81e8db6c",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24740": {
+    "t": 1798581041.1788054,
+    "deals": {
+     "B0CQYTWW7B": {
+      "seg": "87593aa1bfbe27e1",
+      "price": 192.1
+     }
+    }
+   },
+   "AmazonEgyptOffers/24741": {
+    "t": 1798581041.1788054,
+    "deals": {
+     "B07DVGGMCL": {
+      "seg": "17599d50e1d24d5f",
+      "price": 32.79
+     }
+    }
    }
   },
   "repairs": {
@@ -45764,28 +45807,6 @@
    }
   },
   "published": {
-   "4149": {
-    "fp": "قلم تحديد الشفاه مات كومفورت 8 ساعات 02|190.00",
-    "hash": "30b352282b791332",
-    "t": 1798302327.965635,
-    "asin": "B09YRQJ9ZK",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09YRQJ9ZK?tag=offershunte0f-21",
-    "price": 190.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4150": {
-    "fp": null,
-    "hash": "45da23628b425b1e",
-    "t": 1798303228.03548,
-    "asin": "grp:8254b6ead3c868fd",
-    "img": "source",
-    "link": "https://www.amazon.eg/-/en/promotion/psp/A2KCNKM8H4ZMRK?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4151": {
     "fp": "ارز ابيض مصري من الساعه 1 كجم|35.00",
     "hash": "4ce3d892398b906f",
@@ -51261,6 +51282,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FZ4VFLP4?tag=offershunte0f-21",
     "price": 35.97,
+    "list_price": null,
+    "disc": 0
+   },
+   "4649": {
+    "fp": null,
+    "hash": "e2aa30c7f1056e0a",
+    "t": 1798581041.1788054,
+    "asin": "grp:521681db3d8766cf",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=B0CK7DHM7D%7CB0CK7DVCS6%7CB0DYPC4WTL%7CB0F3HXHW8K%7CB0GYNNV1G6%7CB0C8YM4XYD%7CB0F63PVSTL&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&hidden-keywords=B0CK7DHM7D%7CB0CK7DVCS6%7CB0DYPC4WTL%7CB0F3HXHW8K%7CB0GYNNV1G6%7CB0C8YM4XYD%7CB0F63PVSTL&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4650": {
+    "fp": "ارز مصري من المطبخ 1 كيلو جرام|32.79",
+    "hash": "15d23b686f12fe95",
+    "t": 1798581041.1788054,
+    "asin": "B07DVGGMCL",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07DVGGMCL?tag=offershunte0f-21",
+    "price": 32.79,
     "list_price": null,
     "disc": 0
    }
@@ -58587,10 +58630,11 @@
     "مصري",
     "من",
     "المطبخ",
-    "كيلو"
+    "كيلو",
+    "جرام"
    ],
    "price": 32.79,
-   "t": 1798211734.3625734,
+   "t": 1798581041.1788054,
    "asin": "B07DVGGMCL"
   },
   "B0H9YTKYHH": {
