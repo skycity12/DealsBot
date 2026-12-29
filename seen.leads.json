@@ -14563,6 +14563,14 @@
   "B06Y15D1LH": {
    "price": 612.0,
    "t": 1798564533.3607032
+  },
+  "B0DWSRGNCF": {
+   "price": 364.0,
+   "t": 1798564842.3858323
+  },
+  "B0GNMVV27Y": {
+   "price": 728.0,
+   "t": 1798564881.9508
   }
  },
  "fps": {
@@ -17850,7 +17858,9 @@
   "سوار من الستانلس ستيل المطلي بالذهب عيار 18|58.00": 1798562130.6589572,
   "سالوبيت باكمام طويله مطبوع للجنسين من جونيور 6213|315.00": 1798562430.494075,
   "سكين1004 سيروم للوجه سينتيلا اسياتيكا من مدغشقر، 3|612.00": 1798564528.1065562,
-  "مجموعه ادوات مطبخ سيليكون مكونه من ملعقه سباتولا|250.00": 1798564528.1065562
+  "مجموعه ادوات مطبخ سيليكون مكونه من ملعقه سباتولا|250.00": 1798564528.1065562,
+  "تونيك باكمام طويله وقصه فضفاضه تقليديه وياقه قميص|364.00": 1798564837.7353265,
+  "كارينا طقم بيجامه للنساء بحواف من الدانتيل|728.00": 1798564837.7353265
  },
  "leads": {
   "posts": {
@@ -18436,7 +18446,9 @@
    "AmazonEgyptOffers/24706": 1798564233.1231937,
    "AmazonEgyptOffers/24707": 1798564233.1231937,
    "Deals3alMashy/20078": 1798564528.1065562,
-   "Deals3alMashy/20079": 1798564528.1065562
+   "Deals3alMashy/20079": 1798564528.1065562,
+   "Deals3alMashy/20080": 1798564837.7353265,
+   "Deals3alMashy/20081": 1798564837.7353265
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20462,20 +20474,20 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4440,
+    "lead_read.Mego_Reviews": 4460,
     "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 4480,
-    "lead_new.Deals3alMashy": 91,
-    "lead_read.EgyDiscounts": 2932,
+    "lead_read.Deals3alMashy": 4500,
+    "lead_new.Deals3alMashy": 94,
+    "lead_read.EgyDiscounts": 2948,
     "lead_new.EgyDiscounts": 35,
-    "lead_read.AmazonEgyptOffers": 4440,
-    "lead_new.AmazonEgyptOffers": 88,
+    "lead_read.AmazonEgyptOffers": 4460,
+    "lead_new.AmazonEgyptOffers": 90,
     "skip_on_channel": 46,
-    "direct_image_source": 91,
-    "lead_published.Deals3alMashy": 53,
-    "direct_single": 97,
-    "fb_skipped_cap": 101,
-    "direct_deferred_run_cap": 85,
+    "direct_image_source": 93,
+    "lead_published.Deals3alMashy": 55,
+    "direct_single": 99,
+    "fb_skipped_cap": 102,
+    "direct_deferred_run_cap": 88,
     "lead_published.AmazonEgyptOffers": 21,
     "direct_grouped": 8,
     "direct_skip_review": 16,
@@ -20492,21 +20504,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T19:15:57+02:00",
+   "at": "2026-12-29T19:21:32+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
+    "lead_new.Deals3alMashy": 3,
     "direct_image_source": 2,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "fb_skipped_cap": 1,
+    "direct_deferred_run_cap": 3,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "direct_deferred_run_cap": 2
+    "lead_new.AmazonEgyptOffers": 2
    }
   },
   "block_log": [
@@ -29750,6 +29762,14 @@
    "Deals3alMashy/20079": {
     "h": "1eeb189d7c0ce77e",
     "t": 1798564528.1065562
+   },
+   "Deals3alMashy/20080": {
+    "h": "bd5b088d6fe8be37",
+    "t": 1798564837.7353265
+   },
+   "Deals3alMashy/20081": {
+    "h": "aeac7c7e945211c2",
+    "t": 1798564837.7353265
    }
   },
   "done": {
@@ -43748,6 +43768,24 @@
       "price": 250.0
      }
     }
+   },
+   "Deals3alMashy/20080": {
+    "t": 1798564837.7353265,
+    "deals": {
+     "B0DWSRGNCF": {
+      "seg": "e157a5d2cefbbb9a",
+      "price": 364.0
+     }
+    }
+   },
+   "Deals3alMashy/20081": {
+    "t": 1798564837.7353265,
+    "deals": {
+     "B0GNMVV27Y": {
+      "seg": "d599d03af3b4e25e",
+      "price": 728.0
+     }
+    }
    }
   },
   "repairs": {
@@ -43781,28 +43819,6 @@
    }
   },
   "published": {
-   "4058": {
-    "fp": "معطر جو سبرايز برايحه الرومبا من ماكسيل ماجيك|40.00",
-    "hash": "6402380f98e2cbac",
-    "t": 1798234529.4290793,
-    "asin": "B08WJPYF9B",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B08WJPYF9B?tag=offershunte0f-21",
-    "price": 40.0,
-    "list_price": 70.0,
-    "disc": 42
-   },
-   "4059": {
-    "fp": "هيرمان كاتشب بارد 340 جرام|48.00",
-    "hash": "11ebef30d8781eff",
-    "t": 1798234829.799395,
-    "asin": "B0FV4B9FD2",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FV4B9FD2?tag=offershunte0f-21",
-    "price": 48.0,
-    "list_price": 65.0,
-    "disc": 26
-   },
    "4060": {
     "fp": "تيشرت بيسيك عصري للرجال من كوتون|190.00",
     "hash": "70322f79d315ae93",
@@ -49280,6 +49296,28 @@
     "price": 250.0,
     "list_price": 901.0,
     "disc": 72
+   },
+   "4558": {
+    "fp": "تونيك باكمام طويله وقصه فضفاضه تقليديه وياقه قميص|364.00",
+    "hash": "aed3d16ee47c3111",
+    "t": 1798564837.7353265,
+    "asin": "B0DWSRGNCF",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DWSRGNCF?th=1&psc=1&tag=offershunte0f-21",
+    "price": 364.0,
+    "list_price": 979.0,
+    "disc": 62
+   },
+   "4559": {
+    "fp": "كارينا طقم بيجامه للنساء بحواف من الدانتيل|728.00",
+    "hash": "06134e5b3869ed23",
+    "t": 1798564837.7353265,
+    "asin": "B0GNMVV27Y",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GNMVV27Y?th=1&psc=1&tag=offershunte0f-21",
+    "price": 728.0,
+    "list_price": 1699.0,
+    "disc": 57
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -64623,6 +64661,42 @@
    "price": 250.0,
    "t": 1798564528.1065562,
    "asin": "B08CVSN8T1"
+  },
+  "B0DWSRGNCF": {
+   "tokens": [
+    "تونيك",
+    "باكمام",
+    "طويله",
+    "وقصه",
+    "فضفاضه",
+    "تقليديه",
+    "وياقه",
+    "قميص",
+    "للنساء",
+    "من",
+    "ديفاكتو",
+    "عبوه",
+    "من",
+    "قطعه",
+    "واحده"
+   ],
+   "price": 364.0,
+   "t": 1798564837.7353265,
+   "asin": "B0DWSRGNCF"
+  },
+  "B0GNMVV27Y": {
+   "tokens": [
+    "كارينا",
+    "طقم",
+    "بيجامه",
+    "للنساء",
+    "بحواف",
+    "من",
+    "الدانتيل"
+   ],
+   "price": 728.0,
+   "t": 1798564837.7353265,
+   "asin": "B0GNMVV27Y"
   }
  },
  "price_history": {
