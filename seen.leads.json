@@ -12610,7 +12610,7 @@
   },
   "B0C8NV1365": {
    "price": 6199.0,
-   "t": 1798136735.8510692
+   "t": 1798548654.924892
   },
   "B0HFQB47J1": {
    "price": 478.0,
@@ -14447,6 +14447,10 @@
   "B07XJBDNY6": {
    "price": 240.0,
    "t": 1798548332.9746437
+  },
+  "B0CCRJG6QJ": {
+   "price": 521.64,
+   "t": 1798548702.6493888
   }
  },
  "fps": {
@@ -17124,7 +17128,7 @@
   "حفاضات اطفال من بامبرز، 70 قطعه، مقاس 5|449.00": 1798135527.6171703,
   "قهوه تركيه ساده داكنه من العبد، 100 جرام|69.00": 1798135527.6171703,
   "بن تركي وسط ساده من نوريكا 100 جرام|114.35": 1798136428.3125272,
-  "قلايه هواييه رقميه 3000 سلسله xl بنافذه عرض|6199.00": 1798136729.1043832,
+  "قلايه هواييه رقميه 3000 سلسله xl بنافذه عرض|6199.00": 1798548648.4188235,
   "lc waikiki تيشيرت رياضي رجالي بياقه بولو|478.00": 1798137028.5933619,
   "جيبه جينز بقصه عاديه للنساء، من ال سي|349.00": 1798137350.0408418,
   "قميص عصري بتصميم رقبه نصف ايطاليه للرجال من|324.00": 1798137350.0408418,
@@ -17683,7 +17687,8 @@
   "جل ملابس اول رينول 2 كجم|99.00": 1798548028.9094253,
   "ايفلين كوزمتيكس كريم مرطب احترافي للوجه بعامل حمايه|239.00": 1798548028.9094253,
   "ديفاكتو تيشرت بولو كاجوال للنساء بقصه ضيقه واكمام|240.00": 1798548324.8497667,
-  "تايد مسحوق غسيل اوتوماتيك برايحه اللافندر 6 كجم|328.00": 1798548324.8497667
+  "تايد مسحوق غسيل اوتوماتيك برايحه اللافندر 6 كجم|328.00": 1798548324.8497667,
+  "مقعد تدريب علي استخدام المرحاض مع سلم من|521.64": 1798548648.4188235
  },
  "leads": {
   "posts": {
@@ -18275,7 +18280,11 @@
    "Mego_Reviews/35168": 1798548028.9094253,
    "Deals3alMashy/20046": 1798548028.9094253,
    "Deals3alMashy/20047": 1798548324.8497667,
-   "Deals3alMashy/20048": 1798548324.8497667
+   "Deals3alMashy/20048": 1798548324.8497667,
+   "Deals3alMashy/20049": 1798548648.4188235,
+   "Deals3alMashy/20050": 1798548648.4188235,
+   "AmazonEgyptOffers/24690": 1798548648.4188235,
+   "AmazonEgyptOffers/24697": 1798548648.4188235
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20301,24 +20310,24 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 3360,
+    "lead_read.Mego_Reviews": 3380,
     "lead_new.Mego_Reviews": 17,
-    "lead_read.Deals3alMashy": 3400,
-    "lead_new.Deals3alMashy": 48,
-    "lead_read.EgyDiscounts": 2175,
+    "lead_read.Deals3alMashy": 3420,
+    "lead_new.Deals3alMashy": 50,
+    "lead_read.EgyDiscounts": 2187,
     "lead_new.EgyDiscounts": 7,
-    "lead_read.AmazonEgyptOffers": 3360,
-    "lead_new.AmazonEgyptOffers": 45,
-    "skip_on_channel": 19,
-    "direct_image_source": 45,
-    "lead_published.Deals3alMashy": 27,
-    "direct_single": 42,
-    "fb_skipped_cap": 46,
-    "direct_deferred_run_cap": 40,
-    "lead_published.AmazonEgyptOffers": 10,
+    "lead_read.AmazonEgyptOffers": 3380,
+    "lead_new.AmazonEgyptOffers": 54,
+    "skip_on_channel": 20,
+    "direct_image_source": 47,
+    "lead_published.Deals3alMashy": 28,
+    "direct_single": 44,
+    "fb_skipped_cap": 47,
+    "direct_deferred_run_cap": 47,
+    "lead_published.AmazonEgyptOffers": 11,
     "direct_grouped": 6,
     "direct_skip_review": 6,
-    "direct_skip_no_product": 2,
+    "direct_skip_no_product": 3,
     "direct_skip_quiet": 7,
     "direct_split": 12,
     "direct_image_source_split": 3,
@@ -20329,21 +20338,24 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T14:46:08+02:00",
+   "at": "2026-12-29T14:51:57+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 4,
+    "lead_new.Deals3alMashy": 2,
+    "skip_on_channel": 1,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
+    "lead_published.Deals3alMashy": 1,
     "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 9,
     "lead_read.EgyDiscounts": 12,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 7
+    "lead_new.AmazonEgyptOffers": 9,
+    "lead_published.AmazonEgyptOffers": 1,
+    "fb_skipped_cap": 1,
+    "direct_deferred_run_cap": 7,
+    "direct_skip_no_product": 1
    }
   },
   "block_log": [
@@ -29299,6 +29311,22 @@
    "Deals3alMashy/20048": {
     "h": "212229642f59adc9",
     "t": 1798548324.8497667
+   },
+   "Deals3alMashy/20049": {
+    "h": "48fe90717435128f",
+    "t": 1798548648.4188235
+   },
+   "Deals3alMashy/20050": {
+    "h": "7acc33a03bb530ed",
+    "t": 1798548648.4188235
+   },
+   "AmazonEgyptOffers/24690": {
+    "h": "fa709259b0b1847f",
+    "t": 1798548648.4188235
+   },
+   "AmazonEgyptOffers/24697": {
+    "h": "c7f110277383ced0",
+    "t": 1798548648.4188235
    }
   },
   "done": {
@@ -42589,6 +42617,33 @@
       "price": 328.0
      }
     }
+   },
+   "Deals3alMashy/20049": {
+    "t": 1798548648.4188235,
+    "deals": {
+     "B0GSRM9LQN": {
+      "seg": "3ae9293026a8ef54",
+      "price": 399.0
+     }
+    }
+   },
+   "Deals3alMashy/20050": {
+    "t": 1798548648.4188235,
+    "deals": {
+     "B0C8NV1365": {
+      "seg": "c26bfc86489cf7c7",
+      "price": 6199.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24690": {
+    "t": 1798548648.4188235,
+    "deals": {
+     "B0CCRJG6QJ": {
+      "seg": "b8c54b6c466bae38",
+      "price": 521.64
+     }
+    }
    }
   },
   "repairs": {
@@ -42622,28 +42677,6 @@
    }
   },
   "published": {
-   "4001": {
-    "fp": "كريم بالجلسرين من ايفا سكين كير، 170 جم|67.50",
-    "hash": "67220010d8dfce61",
-    "t": 1798217740.1626377,
-    "asin": "B00GKRTM38",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B00GKRTM38?tag=offershunte0f-21",
-    "price": 67.5,
-    "list_price": null,
-    "disc": 0
-   },
-   "4002": {
-    "fp": null,
-    "hash": "adaf00ff2a595926",
-    "t": 1798217740.1626377,
-    "asin": "grp:69da3295db0ae9ba",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=force+bag&i=fashion&rh=n%3A18018165031%2Cp_123%3A6465687%2Cp_n_deal_type%3A26901035031&s=price-asc-rank&dc=&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4003": {
     "fp": "مروحه حايط ميديا تك 18 بوصه 75w، 6|1439.00",
     "hash": "d2f804bc7a9053c5",
@@ -48121,6 +48154,28 @@
     "price": 328.0,
     "list_price": 476.0,
     "disc": 31
+   },
+   "4501": {
+    "fp": "قلايه هواييه رقميه 3000 سلسله xl بنافذه عرض|6199.00",
+    "hash": "b45708252d5eb52e",
+    "t": 1798548648.4188235,
+    "asin": "B0C8NV1365",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0C8NV1365?tag=offershunte0f-21",
+    "price": 6199.0,
+    "list_price": 8521.0,
+    "disc": 27
+   },
+   "4502": {
+    "fp": "مقعد تدريب علي استخدام المرحاض مع سلم من|521.64",
+    "hash": "a668ca41e3e6779e",
+    "t": 1798548648.4188235,
+    "asin": "B0CCRJG6QJ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CCRJG6QJ?tag=offershunte0f-21",
+    "price": 521.64,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -53540,7 +53595,7 @@
     "كيلوجرام"
    ],
    "price": 6199.0,
-   "t": 1798136729.1043832,
+   "t": 1798548648.4188235,
    "asin": "B0C8NV1365"
   },
   "B0HFQB47J1": {
@@ -62627,6 +62682,33 @@
    "price": 328.0,
    "t": 1798548324.8497667,
    "asin": "B0DBR5D8VS"
+  },
+  "B0CCRJG6QJ": {
+   "tokens": [
+    "مقعد",
+    "تدريب",
+    "علي",
+    "استخدام",
+    "المرحاض",
+    "مع",
+    "سلم",
+    "من",
+    "ليتل",
+    "اوليف",
+    "للاطفال",
+    "من",
+    "عمر",
+    "سنه",
+    "فاكثر",
+    "مناسب",
+    "للاولاد",
+    "والبنات",
+    "متعدد",
+    "الالوان"
+   ],
+   "price": 521.64,
+   "t": 1798548648.4188235,
+   "asin": "B0CCRJG6QJ"
   }
  },
  "price_history": {
