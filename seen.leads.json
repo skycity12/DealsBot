@@ -14855,6 +14855,14 @@
   "B0CGFMJ7N2": {
    "price": 63.0,
    "t": 1798583448.656751
+  },
+  "B07FTKKZKR": {
+   "price": 156.0,
+   "t": 1798583732.5983937
+  },
+  "B0H1J6RYZR": {
+   "price": 4276.0,
+   "t": 1798583743.4088533
   }
  },
  "fps": {
@@ -18237,12 +18245,12 @@
   "سماعه راس لاسلكيه sd 1102 من سودو تعمل|499.00": 1798582548.3494766,
   "عين الجمل 120 جرام، مكسرات طبيعيه من اوسكار|128.00": 1798583131.3851857,
   "جل استحمام برايحه جوز الهند، 3 لتر|170.10": 1798583428.6839058,
-  "جل استحمام ديفا بيوتي 1 لتر|63.00": 1798583428.6839058
+  "جل استحمام ديفا بيوتي 1 لتر|63.00": 1798583428.6839058,
+  "شوكولاته بالحليب نابوليتين من اولكر 33 جرام|156.00": 1798583727.3342202,
+  "دراجه تمرين هادور mk b001 من ديربي سبورت|4276.00": 1798583727.3342202
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35058": 1798324543.0502572,
-   "Deals3alMashy/19869": 1798324543.0502572,
    "Mego_Reviews/35059": 1798324829.601539,
    "Deals3alMashy/19870": 1798325146.4616866,
    "Deals3alMashy/19871": 1798326330.1759188,
@@ -18898,7 +18906,9 @@
    "Deals3alMashy/20145": 1798583131.3851857,
    "AmazonEgyptOffers/24745": 1798583131.3851857,
    "AmazonEgyptOffers/24746": 1798583428.6839058,
-   "AmazonEgyptOffers/24747": 1798583428.6839058
+   "AmazonEgyptOffers/24747": 1798583428.6839058,
+   "Deals3alMashy/20146": 1798583727.3342202,
+   "Deals3alMashy/20147": 1798583727.3342202
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20924,43 +20934,43 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 133,
+    "lead_read.Mego_Reviews": 152,
     "lead_new.Mego_Reviews": 3,
-    "direct_image_source": 12,
+    "direct_image_source": 14,
     "lead_published.Mego_Reviews": 3,
-    "direct_single": 11,
-    "fb_skipped_cap": 14,
-    "lead_read.Deals3alMashy": 133,
-    "lead_new.Deals3alMashy": 9,
-    "lead_read.EgyDiscounts": 122,
+    "direct_single": 13,
+    "fb_skipped_cap": 16,
+    "lead_read.Deals3alMashy": 152,
+    "lead_new.Deals3alMashy": 11,
+    "lead_read.EgyDiscounts": 140,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 140,
-    "lead_new.AmazonEgyptOffers": 42,
+    "lead_read.AmazonEgyptOffers": 160,
+    "lead_new.AmazonEgyptOffers": 44,
     "lead_published.AmazonEgyptOffers": 6,
-    "direct_deferred_run_cap": 38,
+    "direct_deferred_run_cap": 40,
     "direct_edited_reprocess": 1,
     "skip_on_channel": 4,
     "direct_split": 2,
     "direct_image_source_split": 2,
-    "lead_published.Deals3alMashy": 5,
+    "lead_published.Deals3alMashy": 7,
     "direct_grouped": 3
    }
   },
   "last_run": {
-   "at": "2026-12-30T00:30:59+02:00",
+   "at": "2026-12-30T00:35:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 19,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.AmazonEgyptOffers": 2,
     "direct_deferred_run_cap": 2
    }
   },
@@ -30745,6 +30755,14 @@
    "AmazonEgyptOffers/24747": {
     "h": "2f1187444ed57234",
     "t": 1798583428.6839058
+   },
+   "Deals3alMashy/20146": {
+    "h": "cb5f0d1b793fc33f",
+    "t": 1798583727.3342202
+   },
+   "Deals3alMashy/20147": {
+    "h": "88e599ba2732167d",
+    "t": 1798583727.3342202
    }
   },
   "done": {
@@ -46052,6 +46070,24 @@
       "price": 63.0
      }
     }
+   },
+   "Deals3alMashy/20146": {
+    "t": 1798583727.3342202,
+    "deals": {
+     "B07FTKKZKR": {
+      "seg": "3a5bda0a51051fa6",
+      "price": 156.0
+     }
+    }
+   },
+   "Deals3alMashy/20147": {
+    "t": 1798583727.3342202,
+    "deals": {
+     "B0H1J6RYZR": {
+      "seg": "dcdf3169a85c961b",
+      "price": 4276.0
+     }
+    }
    }
   },
   "repairs": {
@@ -46085,28 +46121,6 @@
    }
   },
   "published": {
-   "4167": {
-    "fp": "حذاء جري علي الطرق للجنسين نايت رانر v3|1807.00",
-    "hash": "70ff36d4a81a39dd",
-    "t": 1798307728.336092,
-    "asin": "B0CKJB7RX1",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CKJB7RX1?th=1&psc=1&tag=offershunte0f-21",
-    "price": 1807.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4168": {
-    "fp": "مبيض اصلي من كلوريل، 1 كجم مع غسول|60.00",
-    "hash": "56129825e4b1a5ee",
-    "t": 1798308034.3927548,
-    "asin": "B08WJMZB2C",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJMZB2C?tag=offershunte0f-21",
-    "price": 60.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4169": {
     "fp": "لعبه للاطفال بخامات محترمه وعربيه معنديه|208.00",
     "hash": "79e96b285312ff64",
@@ -51582,6 +51596,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CGFMJ7N2?tag=offershunte0f-21",
     "price": 63.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4667": {
+    "fp": "شوكولاته بالحليب نابوليتين من اولكر 33 جرام|156.00",
+    "hash": "811ee63eaeef4015",
+    "t": 1798583727.3342202,
+    "asin": "B07FTKKZKR",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07FTKKZKR?tag=offershunte0f-21",
+    "price": 156.0,
+    "list_price": 470.0,
+    "disc": 66
+   },
+   "4668": {
+    "fp": "دراجه تمرين هادور mk b001 من ديربي سبورت|4276.00",
+    "hash": "6f11cf5dba0d338e",
+    "t": 1798583727.3342202,
+    "asin": "B0H1J6RYZR",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H1J6RYZR?tag=offershunte0f-21",
+    "price": 4276.0,
     "list_price": null,
     "disc": 0
    }
@@ -68591,6 +68627,45 @@
    "price": 63.0,
    "t": 1798583428.6839058,
    "asin": "B0CGFMJ7N2"
+  },
+  "B07FTKKZKR": {
+   "tokens": [
+    "شوكولاته",
+    "بالحليب",
+    "نابوليتين",
+    "من",
+    "اولكر",
+    "33",
+    "جرام"
+   ],
+   "price": 156.0,
+   "t": 1798583727.3342202,
+   "asin": "B07FTKKZKR"
+  },
+  "B0H1J6RYZR": {
+   "tokens": [
+    "دراجه",
+    "تمرين",
+    "هادور",
+    "mk",
+    "b001",
+    "من",
+    "ديربي",
+    "سبورت",
+    "مع",
+    "شاشه",
+    "و8",
+    "مستويات",
+    "مقاومه",
+    "لتمارين",
+    "الكارديو",
+    "المنزليه",
+    "لون",
+    "ابيض"
+   ],
+   "price": 4276.0,
+   "t": 1798583727.3342202,
+   "asin": "B0H1J6RYZR"
   }
  },
  "price_history": {
