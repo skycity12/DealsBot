@@ -857,8 +857,8 @@
    "t": 1796584813.6497107
   },
   "B0FJRSK81N": {
-   "price": 82.5,
-   "t": 1795364129.6178346
+   "price": 86.0,
+   "t": 1798576851.2188172
   },
   "B0DD2LKJ64": {
    "price": 40.67,
@@ -2357,8 +2357,8 @@
    "t": 1796051441.1291091
   },
   "B0F7XVKLFH": {
-   "price": 75.82,
-   "t": 1796053111.2118382
+   "price": 79.0,
+   "t": 1798576840.395777
   },
   "B08WJPS81Y": {
    "price": 49.99,
@@ -18074,12 +18074,12 @@
   "سماعات للراس لاسلكيه تدعم خاصيه الغاء الضوضاء الفايقه|2249.00": 1798576231.2507374,
   "طقم ملابس داخليه حراريه للبنات الصغار والرضع من|340.00": 1798576231.2507374,
   "موزع مياه pd001 مع 3 حنفيات وثلاجه مدمجه|5499.00": 1798576535.227846,
-  "تيشرت محاك بقصه واسعه ورقبه دايريه واكمام قصيره|157.00": 1798576535.227846
+  "تيشرت محاك بقصه واسعه ورقبه دايريه واكمام قصيره|157.00": 1798576535.227846,
+  "ل ترطيب الجسم بزبده الشيا 200 مل|79.00": 1798576829.0942628,
+  "ل تقشير وتنعيم وترطيب الجسم بزبده الشيا 225|86.00": 1798576829.0942628
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24577": 1798317641.6312559,
-   "AmazonEgyptOffers/24578": 1798317641.6312559,
    "EgyDiscounts/14571": 1798318829.3859107,
    "Deals3alMashy/19860": 1798319129.0613694,
    "Deals3alMashy/19861": 1798319129.0613694,
@@ -20729,30 +20729,30 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 5240,
+    "lead_read.Mego_Reviews": 5260,
     "lead_new.Mego_Reviews": 35,
-    "lead_read.Deals3alMashy": 5600,
+    "lead_read.Deals3alMashy": 5640,
     "lead_new.Deals3alMashy": 152,
-    "lead_read.EgyDiscounts": 3600,
-    "lead_new.EgyDiscounts": 46,
-    "lead_read.AmazonEgyptOffers": 5360,
+    "lead_read.EgyDiscounts": 3617,
+    "lead_new.EgyDiscounts": 47,
+    "lead_read.AmazonEgyptOffers": 5380,
     "lead_new.AmazonEgyptOffers": 204,
     "skip_on_channel": 67,
     "direct_image_source": 148,
     "lead_published.Deals3alMashy": 91,
-    "direct_single": 155,
-    "fb_skipped_cap": 163,
-    "direct_deferred_run_cap": 194,
+    "direct_single": 157,
+    "fb_skipped_cap": 165,
+    "direct_deferred_run_cap": 195,
     "lead_published.AmazonEgyptOffers": 40,
     "direct_grouped": 13,
-    "direct_skip_review": 21,
+    "direct_skip_review": 22,
     "direct_skip_no_product": 7,
     "direct_skip_quiet": 7,
-    "direct_split": 105,
-    "direct_image_source_split": 21,
+    "direct_split": 112,
+    "direct_image_source_split": 23,
     "lead_published.Mego_Reviews": 18,
     "direct_edited_reprocess": 9,
-    "lead_published.EgyDiscounts": 19,
+    "lead_published.EgyDiscounts": 21,
     "direct_skip_duplicate_product": 10,
     "direct_skip_duplicate_caption": 3,
     "direct_skip_old": 1,
@@ -20762,19 +20762,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T22:36:06+02:00",
+   "at": "2026-12-29T22:40:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 40,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 1,
     "direct_split": 7,
+    "direct_skip_review": 1,
+    "direct_image_source_split": 2,
+    "lead_published.EgyDiscounts": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
@@ -45147,6 +45148,23 @@
       "price": 157.0
      }
     }
+   },
+   "EgyDiscounts/14692": {
+    "t": 1798576829.0942628,
+    "deals": {
+     "B0FM8GDXKW": {
+      "seg": "a6a7e6ce0bb02cff",
+      "price": 155.0
+     },
+     "B0F7XVKLFH": {
+      "seg": "2ff2e1dde37aa1dd",
+      "price": 79.0
+     },
+     "B0FJRSK81N": {
+      "seg": "37d4d412f8ae9798",
+      "price": 86.0
+     }
+    }
    }
   },
   "repairs": {
@@ -45180,28 +45198,6 @@
    }
   },
   "published": {
-   "4121": {
-    "fp": "شرابات قصيره للرجال ديفاكتو فيت من القطن، طقم|99.00",
-    "hash": "cf1b4b98da556d72",
-    "t": 1798293631.2331343,
-    "asin": "B0HL5BS5R5",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HL5BS5R5?th=1&psc=1&tag=offershunte0f-21",
-    "price": 99.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4122": {
-    "fp": "مطحنه توابل خشبيه 16 5 سم بيج|151.00",
-    "hash": "5da772da773fc501",
-    "t": 1798293928.5988262,
-    "asin": "B0DH8FB37Q",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DH8FB37Q?th=1&psc=1&tag=offershunte0f-21",
-    "price": 151.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4123": {
     "fp": "مكمل غذايي ماجبليند خليط مغنيسيوم 5 في 1|175.00",
     "hash": "7073bf6214786bed",
@@ -50679,6 +50675,28 @@
     "price": 157.0,
     "list_price": 479.0,
     "disc": 67
+   },
+   "4621": {
+    "fp": "ل ترطيب الجسم بزبده الشيا 200 مل|79.00",
+    "hash": "ef44d7d7ae4038bb",
+    "t": 1798576829.0942628,
+    "asin": "B0F7XVKLFH",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0F7XVKLFH?tag=offershunte0f-21",
+    "price": 79.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4622": {
+    "fp": "ل تقشير وتنعيم وترطيب الجسم بزبده الشيا 225|86.00",
+    "hash": "5904ca3a12c9baa9",
+    "t": 1798576829.0942628,
+    "asin": "B0FJRSK81N",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FJRSK81N?tag=offershunte0f-21",
+    "price": 86.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -67136,6 +67154,34 @@
    "price": 157.0,
    "t": 1798576535.227846,
    "asin": "B07X5XNVKP"
+  },
+  "B0F7XVKLFH": {
+   "tokens": [
+    "ترطيب",
+    "الجسم",
+    "بزبده",
+    "الشيا",
+    "200",
+    "مل"
+   ],
+   "price": 79.0,
+   "t": 1798576829.0942628,
+   "asin": "B0F7XVKLFH"
+  },
+  "B0FJRSK81N": {
+   "tokens": [
+    "تقشير",
+    "وتنعيم",
+    "وترطيب",
+    "الجسم",
+    "بزبده",
+    "الشيا",
+    "225",
+    "مل"
+   ],
+   "price": 86.0,
+   "t": 1798576829.0942628,
+   "asin": "B0FJRSK81N"
   }
  },
  "price_history": {
