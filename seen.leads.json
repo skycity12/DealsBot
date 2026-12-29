@@ -5501,8 +5501,8 @@
    "t": 1796575883.8849738
   },
   "B0H9Z17SBP": {
-   "price": 16299.0,
-   "t": 1798059667.2656446
+   "price": 669.0,
+   "t": 1798552838.3595924
   },
   "B091J2XWNG": {
    "price": 217.27,
@@ -14487,6 +14487,10 @@
   "B0DT1MT4Q7": {
    "price": 28.0,
    "t": 1798552544.3448834
+  },
+  "B0DQ5N493R": {
+   "price": 265.05,
+   "t": 1798552849.9415584
   }
  },
  "fps": {
@@ -17737,14 +17741,12 @@
   "مغرفه قهوه 7 بوصه مع مشبك كيس، قياس|199.00": 1798550729.4582477,
   "منظف ارضيات مع بقوه الاكسجين ومنظف الملابس ضد|115.00": 1798551630.7966907,
   "جل غسيل من فيلفيتا للملابس الرياضيه 1 5|76.00": 1798551630.7966907,
-  "طقم 5 اقلام بسن رفيع بريما برونزو ،|28.00": 1798552539.69712
+  "طقم 5 اقلام بسن رفيع بريما برونزو ،|28.00": 1798552539.69712,
+  "غساله اطباق فريش 60 سم 13 فرد موديل|669.00": 1798552831.3535643,
+  "دفايه كهرباييه كوارتز بمقبض سهل الحمل من فيرست،|265.05": 1798552831.3535643
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35037": 1798293631.2331343,
-   "Deals3alMashy/19836": 1798293631.2331343,
-   "Deals3alMashy/19837": 1798293631.2331343,
-   "Deals3alMashy/19838": 1798293631.2331343,
    "Deals3alMashy/19839": 1798293928.5988262,
    "EgyDiscounts/14564": 1798293928.5988262,
    "Deals3alMashy/19840": 1798294228.159414,
@@ -18336,7 +18338,9 @@
    "Deals3alMashy/20056": 1798550729.4582477,
    "EgyDiscounts/14673": 1798551630.7966907,
    "EgyDiscounts/14675": 1798552237.2305243,
-   "Deals3alMashy/20057": 1798552539.69712
+   "Deals3alMashy/20057": 1798552539.69712,
+   "EgyDiscounts/14676": 1798552831.3535643,
+   "AmazonEgyptOffers/24700": 1798552831.3535643
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20362,21 +20366,21 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 3640,
+    "lead_read.Mego_Reviews": 3660,
     "lead_new.Mego_Reviews": 19,
-    "lead_read.Deals3alMashy": 3680,
+    "lead_read.Deals3alMashy": 3700,
     "lead_new.Deals3alMashy": 60,
-    "lead_read.EgyDiscounts": 2342,
-    "lead_new.EgyDiscounts": 11,
-    "lead_read.AmazonEgyptOffers": 3640,
-    "lead_new.AmazonEgyptOffers": 75,
+    "lead_read.EgyDiscounts": 2355,
+    "lead_new.EgyDiscounts": 12,
+    "lead_read.AmazonEgyptOffers": 3660,
+    "lead_new.AmazonEgyptOffers": 76,
     "skip_on_channel": 29,
-    "direct_image_source": 61,
+    "direct_image_source": 63,
     "lead_published.Deals3alMashy": 35,
-    "direct_single": 59,
-    "fb_skipped_cap": 63,
+    "direct_single": 61,
+    "fb_skipped_cap": 65,
     "direct_deferred_run_cap": 62,
-    "lead_published.AmazonEgyptOffers": 15,
+    "lead_published.AmazonEgyptOffers": 16,
     "direct_grouped": 7,
     "direct_skip_review": 6,
     "direct_skip_no_product": 3,
@@ -20385,25 +20389,26 @@
     "direct_image_source_split": 6,
     "lead_published.Mego_Reviews": 9,
     "direct_edited_reprocess": 3,
-    "lead_published.EgyDiscounts": 7,
+    "lead_published.EgyDiscounts": 8,
     "direct_skip_duplicate_product": 2
    }
   },
   "last_run": {
-   "at": "2026-12-29T15:55:54+02:00",
+   "at": "2026-12-29T16:00:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
-    "lead_read.EgyDiscounts": 12,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.Deals3alMashy": 0,
+    "lead_read.EgyDiscounts": 13,
+    "lead_new.EgyDiscounts": 1,
+    "direct_image_source": 2,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "lead_published.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -29455,6 +29460,14 @@
    "Deals3alMashy/20057": {
     "h": "b6ac5e3fecde8360",
     "t": 1798552539.69712
+   },
+   "EgyDiscounts/14676": {
+    "h": "ae47336d07b4e4d5",
+    "t": 1798552831.3535643
+   },
+   "AmazonEgyptOffers/24700": {
+    "h": "945af5649bbcc10d",
+    "t": 1798552831.3535643
    }
   },
   "done": {
@@ -42972,6 +42985,24 @@
       "price": 28.0
      }
     }
+   },
+   "EgyDiscounts/14676": {
+    "t": 1798552831.3535643,
+    "deals": {
+     "B0H9Z17SBP": {
+      "seg": "3d9ea8a82d0ecf75",
+      "price": 669.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24700": {
+    "t": 1798552831.3535643,
+    "deals": {
+     "B0DQ5N493R": {
+      "seg": "aa9fb1cce553732d",
+      "price": 265.05
+     }
+    }
    }
   },
   "repairs": {
@@ -43005,28 +43036,6 @@
    }
   },
   "published": {
-   "4019": {
-    "fp": "لوح تقطيع من نوجين مصنوع من ستانلس ستيل|273.00",
-    "hash": "d55fb2db36586764",
-    "t": 1798224026.4170403,
-    "asin": "B0GZVSDC58",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GZVSDC58?th=1&psc=1&tag=offershunte0f-21",
-    "price": 273.0,
-    "list_price": 400.0,
-    "disc": 31
-   },
-   "4020": {
-    "fp": "صينيه تخزين طعام من ويجيتكس، مصنوعه من البلاستيك،|200.00",
-    "hash": "5381d0cebacca4e0",
-    "t": 1798224346.864129,
-    "asin": "B0D31545P3",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D31545P3?th=1&tag=offershunte0f-21",
-    "price": 200.0,
-    "list_price": 341.0,
-    "disc": 41
-   },
    "4021": {
     "fp": "علبه لتخزين الاعشاب والبقدونس والكزبره والنعناع والهليون والخضروات|145.00",
     "hash": "3dea0c0f81847df5",
@@ -48504,6 +48513,28 @@
     "price": 28.0,
     "list_price": 59.0,
     "disc": 52
+   },
+   "4519": {
+    "fp": "غساله اطباق فريش 60 سم 13 فرد موديل|669.00",
+    "hash": "20a0c4e7d9cfbd21",
+    "t": 1798552831.3535643,
+    "asin": "B0H9Z17SBP",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H9Z17SBP?tag=offershunte0f-21",
+    "price": 669.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4520": {
+    "fp": "دفايه كهرباييه كوارتز بمقبض سهل الحمل من فيرست،|265.05",
+    "hash": "63a8a6441e6e5274",
+    "t": 1798552831.3535643,
+    "asin": "B0DQ5N493R",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DQ5N493R?tag=offershunte0f-21",
+    "price": 265.05,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -51543,21 +51574,18 @@
   },
   "B0H9Z17SBP": {
    "tokens": [
-    "فريش",
     "غساله",
-    "صحون",
+    "اطباق",
+    "فريش",
     "60",
     "سم",
     "13",
-    "اعداد",
-    "تحكم",
-    "رقمي",
-    "ستانلس",
-    "ستيل",
+    "فرد",
+    "موديل",
     "500022229"
    ],
-   "price": 16299.0,
-   "t": 1798059631.3608503,
+   "price": 669.0,
+   "t": 1798552831.3535643,
    "asin": "B0H9Z17SBP"
   },
   "B0H8SM29M8": {
@@ -63256,6 +63284,26 @@
    "price": 28.0,
    "t": 1798552539.69712,
    "asin": "B0DT1MT4Q7"
+  },
+  "B0DQ5N493R": {
+   "tokens": [
+    "دفايه",
+    "كهرباييه",
+    "كوارتز",
+    "بمقبض",
+    "سهل",
+    "الحمل",
+    "من",
+    "فيرست",
+    "600",
+    "وات",
+    "شمعتين",
+    "ومفتاح",
+    "امان"
+   ],
+   "price": 265.05,
+   "t": 1798552831.3535643,
+   "asin": "B0DQ5N493R"
   }
  },
  "price_history": {
