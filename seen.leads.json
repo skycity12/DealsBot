@@ -4386,7 +4386,7 @@
   },
   "B0F3XMB9XF": {
    "price": 173.0,
-   "t": 1797681637.3917658
+   "t": 1798572049.7800508
   },
   "B0CSJXSWS8": {
    "price": 65.0,
@@ -14667,6 +14667,10 @@
   "grp:111b8f38436e6061": {
    "price": 1.0,
    "t": 1798571748.0445106
+  },
+  "B0FJ8V93V1": {
+   "price": 363.0,
+   "t": 1798572037.8130927
   }
  },
  "fps": {
@@ -17989,7 +17993,9 @@
   "جالون مياه شرب طبيعيه 18 9 لتر، من|115.00": 1798570839.4837115,
   "ساعه هواوي باند 10 الذكيه، اسود|1499.00": 1798571152.7771802,
   "طقم طاسات قلي تفلون من تروفال 4 قطع،|731.00": 1798571433.6353428,
-  "مسحوق تنظيف 2000 لافندر من باهي|145.00": 1798571731.0488865
+  "مسحوق تنظيف 2000 لافندر من باهي|145.00": 1798571731.0488865,
+  "سروال جينز للنساء من كوتون، عبوه من قطعه|363.00": 1798572030.4877527,
+  "تمر صحاري بالشوكولاته الغمقه ومحشي باللوز من ابو|173.00": 1798572030.4877527
  },
  "leads": {
   "posts": {
@@ -18610,7 +18616,9 @@
    "AmazonEgyptOffers/24725": 1798571433.6353428,
    "AmazonEgyptOffers/24726": 1798571433.6353428,
    "AmazonEgyptOffers/24727": 1798571731.0488865,
-   "AmazonEgyptOffers/24728": 1798571731.0488865
+   "AmazonEgyptOffers/24728": 1798571731.0488865,
+   "AmazonEgyptOffers/24729": 1798572030.4877527,
+   "AmazonEgyptOffers/24730": 1798572030.4877527
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20636,21 +20644,21 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4920,
+    "lead_read.Mego_Reviews": 4940,
     "lead_new.Mego_Reviews": 34,
-    "lead_read.Deals3alMashy": 5180,
+    "lead_read.Deals3alMashy": 5200,
     "lead_new.Deals3alMashy": 125,
-    "lead_read.EgyDiscounts": 3328,
+    "lead_read.EgyDiscounts": 3345,
     "lead_new.EgyDiscounts": 44,
-    "lead_read.AmazonEgyptOffers": 4940,
-    "lead_new.AmazonEgyptOffers": 194,
+    "lead_read.AmazonEgyptOffers": 4980,
+    "lead_new.AmazonEgyptOffers": 199,
     "skip_on_channel": 62,
-    "direct_image_source": 128,
+    "direct_image_source": 130,
     "lead_published.Deals3alMashy": 75,
-    "direct_single": 134,
-    "fb_skipped_cap": 141,
-    "direct_deferred_run_cap": 181,
-    "lead_published.AmazonEgyptOffers": 35,
+    "direct_single": 136,
+    "fb_skipped_cap": 143,
+    "direct_deferred_run_cap": 184,
+    "lead_published.AmazonEgyptOffers": 37,
     "direct_grouped": 12,
     "direct_skip_review": 20,
     "direct_skip_no_product": 6,
@@ -20668,7 +20676,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T21:15:58+02:00",
+   "at": "2026-12-29T21:20:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -20677,13 +20685,12 @@
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 40,
-    "lead_new.AmazonEgyptOffers": 6,
+    "lead_new.AmazonEgyptOffers": 5,
     "direct_image_source": 2,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 1,
+    "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_grouped": 1,
-    "direct_deferred_run_cap": 4
+    "direct_deferred_run_cap": 3
    }
   },
   "block_log": [
@@ -30159,6 +30166,14 @@
    "AmazonEgyptOffers/24728": {
     "h": "bc9f4c06283ca15d",
     "t": 1798571731.0488865
+   },
+   "AmazonEgyptOffers/24729": {
+    "h": "858a6ff98a678541",
+    "t": 1798572030.4877527
+   },
+   "AmazonEgyptOffers/24730": {
+    "h": "2ec83871d0fb51af",
+    "t": 1798572030.4877527
    }
   },
   "done": {
@@ -44699,6 +44714,24 @@
       "price": null
      }
     }
+   },
+   "AmazonEgyptOffers/24729": {
+    "t": 1798572030.4877527,
+    "deals": {
+     "B0FJ8V93V1": {
+      "seg": "221d3492ffef5e72",
+      "price": 363.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24730": {
+    "t": 1798572030.4877527,
+    "deals": {
+     "B0F3XMB9XF": {
+      "seg": "fb247dc28dae1e48",
+      "price": 173.0
+     }
+    }
    }
   },
   "repairs": {
@@ -44732,28 +44765,6 @@
    }
   },
   "published": {
-   "4099": {
-    "fp": "طقم ملابس داخليه حراريه انترلوك زغب داخلي للرجال|384.00",
-    "hash": "fdb749e9decd93d4",
-    "t": 1798283730.4615893,
-    "asin": "B0FXC75SJC",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FXC75SJC?th=1&psc=1&tag=offershunte0f-21",
-    "price": 384.0,
-    "list_price": 618.0,
-    "disc": 37
-   },
-   "4100": {
-    "fp": "تونر مقشر بحمض الجليكوليك 200 مل مقشر يومي|237.00",
-    "hash": "b96fbed7affe6a08",
-    "t": 1798283730.4615893,
-    "asin": "B0H9YVYCC3",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H9YVYCC3?tag=offershunte0f-21",
-    "price": 237.0,
-    "list_price": 475.0,
-    "disc": 50
-   },
    "4101": {
     "fp": "قهوه العبد محوجه داكنه، 100 غرام|90.00",
     "hash": "7384b3e1237c7077",
@@ -50229,6 +50240,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/s?k=Ludwik&rh=p_n_deal_type%3A26901035031%2Cp_6%3AA1ZVRGNO5AYLOV&tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4599": {
+    "fp": "سروال جينز للنساء من كوتون، عبوه من قطعه|363.00",
+    "hash": "b47324febb6a8943",
+    "t": 1798572030.4877527,
+    "asin": "B0FJ8V93V1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FJ8V93V1?th=1&psc=1&tag=offershunte0f-21",
+    "price": 363.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4600": {
+    "fp": "تمر صحاري بالشوكولاته الغمقه ومحشي باللوز من ابو|173.00",
+    "hash": "5d55be03bd60ead0",
+    "t": 1798572030.4877527,
+    "asin": "B0F3XMB9XF",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F3XMB9XF?tag=offershunte0f-21",
+    "price": 173.0,
     "list_price": null,
     "disc": 0
    }
@@ -66262,6 +66295,40 @@
    "price": 145.0,
    "t": 1798571731.0488865,
    "asin": "B0F54FCJC8"
+  },
+  "B0FJ8V93V1": {
+   "tokens": [
+    "سروال",
+    "جينز",
+    "للنساء",
+    "من",
+    "كوتون",
+    "عبوه",
+    "من",
+    "قطعه",
+    "واحده"
+   ],
+   "price": 363.0,
+   "t": 1798572030.4877527,
+   "asin": "B0FJ8V93V1"
+  },
+  "B0F3XMB9XF": {
+   "tokens": [
+    "تمر",
+    "صحاري",
+    "بالشوكولاته",
+    "الغمقه",
+    "ومحشي",
+    "باللوز",
+    "من",
+    "ابو",
+    "عوف",
+    "300",
+    "جرام"
+   ],
+   "price": 173.0,
+   "t": 1798572030.4877527,
+   "asin": "B0F3XMB9XF"
   }
  },
  "price_history": {
