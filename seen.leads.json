@@ -14635,6 +14635,14 @@
   "B0BSH33PW7": {
    "price": 107.0,
    "t": 1798569634.9374588
+  },
+  "B08G8MJY42": {
+   "price": 1275.66,
+   "t": 1798569946.192717
+  },
+  "grp:2a5bf87b4f00cae6": {
+   "price": 1.0,
+   "t": 1798569959.0635834
   }
  },
  "fps": {
@@ -17947,7 +17955,8 @@
   "منظم حمام معدني اسود، رف تخزين للتثبيت علي|183.00": 1798569031.9974613,
   "جهاز كاريوكي صغير للاطفال بمكبر صوت محمول من|216.00": 1798569326.6390226,
   "كريم مضاد للقشره من بندولين 150 مل|107.00": 1798569627.948154,
-  "شامبو بندولي 65 مل|48.00": 1798569627.948154
+  "شامبو بندولي 65 مل|48.00": 1798569627.948154,
+  "بلاور هواء ومكنسه كهرباييه 2 في 1 من|1275.66": 1798569935.4309459
  },
  "leads": {
   "posts": {
@@ -18551,7 +18560,12 @@
    "Deals3alMashy/20102": 1798569326.6390226,
    "EgyDiscounts/14688": 1798569326.6390226,
    "AmazonEgyptOffers/24714": 1798569326.6390226,
-   "Mego_Reviews/35183": 1798569627.948154
+   "Mego_Reviews/35183": 1798569627.948154,
+   "Deals3alMashy/20103": 1798569935.4309459,
+   "Deals3alMashy/20104": 1798569935.4309459,
+   "AmazonEgyptOffers/24715": 1798569935.4309459,
+   "AmazonEgyptOffers/24716": 1798569935.4309459,
+   "AmazonEgyptOffers/24717": 1798569935.4309459
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20577,31 +20591,31 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4780,
+    "lead_read.Mego_Reviews": 4800,
     "lead_new.Mego_Reviews": 34,
-    "lead_read.Deals3alMashy": 4920,
-    "lead_new.Deals3alMashy": 118,
-    "lead_read.EgyDiscounts": 3209,
+    "lead_read.Deals3alMashy": 4960,
+    "lead_new.Deals3alMashy": 120,
+    "lead_read.EgyDiscounts": 3226,
     "lead_new.EgyDiscounts": 43,
-    "lead_read.AmazonEgyptOffers": 4780,
-    "lead_new.AmazonEgyptOffers": 136,
-    "skip_on_channel": 57,
-    "direct_image_source": 114,
+    "lead_read.AmazonEgyptOffers": 4800,
+    "lead_new.AmazonEgyptOffers": 148,
+    "skip_on_channel": 59,
+    "direct_image_source": 116,
     "lead_published.Deals3alMashy": 71,
-    "direct_single": 123,
-    "fb_skipped_cap": 127,
-    "direct_deferred_run_cap": 136,
-    "lead_published.AmazonEgyptOffers": 25,
-    "direct_grouped": 9,
-    "direct_skip_review": 16,
+    "direct_single": 124,
+    "fb_skipped_cap": 129,
+    "direct_deferred_run_cap": 145,
+    "lead_published.AmazonEgyptOffers": 27,
+    "direct_grouped": 10,
+    "direct_skip_review": 17,
     "direct_skip_no_product": 6,
     "direct_skip_quiet": 7,
-    "direct_split": 83,
+    "direct_split": 85,
     "direct_image_source_split": 19,
     "lead_published.Mego_Reviews": 17,
     "direct_edited_reprocess": 9,
     "lead_published.EgyDiscounts": 19,
-    "direct_skip_duplicate_product": 8,
+    "direct_skip_duplicate_product": 9,
     "direct_skip_duplicate_caption": 3,
     "direct_skip_old": 1,
     "direct_skip_no_title": 1,
@@ -20609,22 +20623,26 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T20:41:02+02:00",
+   "at": "2026-12-29T20:46:08+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_split": 2,
-    "direct_image_source_split": 2,
-    "lead_published.Mego_Reviews": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 40,
-    "lead_new.Deals3alMashy": 1,
-    "direct_deferred_run_cap": 10,
+    "lead_new.Deals3alMashy": 2,
+    "direct_skip_duplicate_product": 1,
+    "direct_split": 2,
+    "skip_on_channel": 2,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 9
+    "lead_new.AmazonEgyptOffers": 12,
+    "direct_skip_review": 1,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 1,
+    "fb_skipped_cap": 2,
+    "direct_grouped": 1,
+    "direct_deferred_run_cap": 9
    }
   },
   "block_log": [
@@ -30016,6 +30034,26 @@
    "Mego_Reviews/35183": {
     "h": "5489d269fd7e63cc",
     "t": 1798569627.948154
+   },
+   "Deals3alMashy/20103": {
+    "h": "f4402965ccc0855a",
+    "t": 1798569935.4309459
+   },
+   "Deals3alMashy/20104": {
+    "h": "60dc2d248e3da9e3",
+    "t": 1798569935.4309459
+   },
+   "AmazonEgyptOffers/24715": {
+    "h": "f66d253f4916b0fe",
+    "t": 1798569935.4309459
+   },
+   "AmazonEgyptOffers/24716": {
+    "h": "f63185afe470a5a6",
+    "t": 1798569935.4309459
+   },
+   "AmazonEgyptOffers/24717": {
+    "h": "f4e9a492b5320058",
+    "t": 1798569935.4309459
    }
   },
   "done": {
@@ -44355,6 +44393,55 @@
       "price": 48.0
      }
     }
+   },
+   "Deals3alMashy/20103": {
+    "t": 1798569935.4309459,
+    "deals": {
+     "B08WJN9Z6P": {
+      "seg": "ecbc5363dd484e88",
+      "price": 100.0
+     }
+    }
+   },
+   "Deals3alMashy/20104": {
+    "t": 1798569935.4309459,
+    "deals": {
+     "B0FK55DQ3P": {
+      "seg": "5c40af5c8c824578",
+      "price": 2155.0
+     },
+     "B0G3PKR64N": {
+      "seg": "820bed59d2fb076b",
+      "price": 2799.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24715": {
+    "t": 1798569935.4309459,
+    "deals": {
+     "B0GVLK4GSB": {
+      "seg": "d166d3ca345678bc",
+      "price": 7.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24716": {
+    "t": 1798569935.4309459,
+    "deals": {
+     "B08G8MJY42": {
+      "seg": "8226528287320262",
+      "price": 1275.66
+     }
+    }
+   },
+   "AmazonEgyptOffers/24717": {
+    "t": 1798569935.4309459,
+    "deals": {
+     "grp:2a5bf87b4f00cae6": {
+      "seg": "7f963a39a74de34c",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -44388,28 +44475,6 @@
    }
   },
   "published": {
-   "4085": {
-    "fp": "طقم دفايه للبنات من قطونيل|267.00",
-    "hash": "2afeb6f2056ccafd",
-    "t": 1798276546.3601577,
-    "asin": "B0DFG9437H",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DFG9437H?th=1&psc=1&tag=offershunte0f-21",
-    "price": 267.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4086": {
-    "fp": "جل تنظيف الوجه وازاله المكياج من ريف دي|422.00",
-    "hash": "4ac004169b9d5a48",
-    "t": 1798278024.3847952,
-    "asin": "B00BLNOUMO",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B00BLNOUMO?tag=offershunte0f-21",
-    "price": 422.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4087": {
     "fp": "مكمل غذايي premium v bulk للضخامه العضليه بنكهه|1660.00",
     "hash": "e101487276206233",
@@ -49887,6 +49952,28 @@
     "price": 48.0,
     "list_price": 85.0,
     "disc": 43
+   },
+   "4585": {
+    "fp": "بلاور هواء ومكنسه كهرباييه 2 في 1 من|1275.66",
+    "hash": "85f54bd645f2e848",
+    "t": 1798569935.4309459,
+    "asin": "B08G8MJY42",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08G8MJY42?tag=offershunte0f-21",
+    "price": 1275.66,
+    "list_price": null,
+    "disc": 0
+   },
+   "4586": {
+    "fp": null,
+    "hash": "385eb2b9468c9621",
+    "t": 1798569935.4309459,
+    "asin": "grp:2a5bf87b4f00cae6",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=Nibbles&rh=p_36%3A7200-7300&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -65702,6 +65789,20 @@
    "price": 48.0,
    "t": 1798569627.948154,
    "asin": "B0HQFV5CQJ"
+  },
+  "B08G8MJY42": {
+   "tokens": [
+    "بلاور",
+    "هواء",
+    "ومكنسه",
+    "كهرباييه",
+    "في",
+    "من",
+    "تولسن"
+   ],
+   "price": 1275.66,
+   "t": 1798569935.4309459,
+   "asin": "B08G8MJY42"
   }
  },
  "price_history": {
