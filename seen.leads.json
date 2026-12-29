@@ -1721,8 +1721,8 @@
    "t": 1795828175.4825602
   },
   "B0BYJW6FH3": {
-   "price": 443.0,
-   "t": 1795828208.1342652
+   "price": 452.68,
+   "t": 1798548937.9245384
   },
   "B01JG5UG1W": {
    "price": 5888.0,
@@ -14451,6 +14451,10 @@
   "B0CCRJG6QJ": {
    "price": 521.64,
    "t": 1798548702.6493888
+  },
+  "B0BGJGH7BF": {
+   "price": 319.0,
+   "t": 1798548948.4244862
   }
  },
  "fps": {
@@ -17688,11 +17692,12 @@
   "ايفلين كوزمتيكس كريم مرطب احترافي للوجه بعامل حمايه|239.00": 1798548028.9094253,
   "ديفاكتو تيشرت بولو كاجوال للنساء بقصه ضيقه واكمام|240.00": 1798548324.8497667,
   "تايد مسحوق غسيل اوتوماتيك برايحه اللافندر 6 كجم|328.00": 1798548324.8497667,
-  "مقعد تدريب علي استخدام المرحاض مع سلم من|521.64": 1798548648.4188235
+  "مقعد تدريب علي استخدام المرحاض مع سلم من|521.64": 1798548648.4188235,
+  "حذاء المشي سي ايه اي واير للرجال من|452.68": 1798548928.6944015,
+  "كرياتين بدون نكهه 150 جم قد يختلف تصميم|319.00": 1798548928.6944015
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14559": 1798289726.4496949,
    "Deals3alMashy/19825": 1798290043.1564612,
    "Deals3alMashy/19826": 1798290043.1564612,
    "Deals3alMashy/19827": 1798290334.5534403,
@@ -18284,7 +18289,9 @@
    "Deals3alMashy/20049": 1798548648.4188235,
    "Deals3alMashy/20050": 1798548648.4188235,
    "AmazonEgyptOffers/24690": 1798548648.4188235,
-   "AmazonEgyptOffers/24697": 1798548648.4188235
+   "AmazonEgyptOffers/24697": 1798548648.4188235,
+   "AmazonEgyptOffers/24691": 1798548928.6944015,
+   "AmazonEgyptOffers/24692": 1798548928.6944015
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20310,21 +20317,21 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 3380,
+    "lead_read.Mego_Reviews": 3400,
     "lead_new.Mego_Reviews": 17,
-    "lead_read.Deals3alMashy": 3420,
+    "lead_read.Deals3alMashy": 3440,
     "lead_new.Deals3alMashy": 50,
-    "lead_read.EgyDiscounts": 2187,
+    "lead_read.EgyDiscounts": 2199,
     "lead_new.EgyDiscounts": 7,
-    "lead_read.AmazonEgyptOffers": 3380,
-    "lead_new.AmazonEgyptOffers": 54,
+    "lead_read.AmazonEgyptOffers": 3400,
+    "lead_new.AmazonEgyptOffers": 61,
     "skip_on_channel": 20,
-    "direct_image_source": 47,
+    "direct_image_source": 49,
     "lead_published.Deals3alMashy": 28,
-    "direct_single": 44,
-    "fb_skipped_cap": 47,
-    "direct_deferred_run_cap": 47,
-    "lead_published.AmazonEgyptOffers": 11,
+    "direct_single": 46,
+    "fb_skipped_cap": 49,
+    "direct_deferred_run_cap": 52,
+    "lead_published.AmazonEgyptOffers": 13,
     "direct_grouped": 6,
     "direct_skip_review": 6,
     "direct_skip_no_product": 3,
@@ -20338,24 +20345,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T14:51:57+02:00",
+   "at": "2026-12-29T14:56:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "skip_on_channel": 1,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 2,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 12,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 9,
-    "lead_published.AmazonEgyptOffers": 1,
-    "fb_skipped_cap": 1,
-    "direct_deferred_run_cap": 7,
-    "direct_skip_no_product": 1
+    "lead_new.AmazonEgyptOffers": 7,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 5
    }
   },
   "block_log": [
@@ -29327,6 +29331,14 @@
    "AmazonEgyptOffers/24697": {
     "h": "c7f110277383ced0",
     "t": 1798548648.4188235
+   },
+   "AmazonEgyptOffers/24691": {
+    "h": "835a958a43fec6f7",
+    "t": 1798548928.6944015
+   },
+   "AmazonEgyptOffers/24692": {
+    "h": "01faf880606f56cb",
+    "t": 1798548928.6944015
    }
   },
   "done": {
@@ -42644,6 +42656,24 @@
       "price": 521.64
      }
     }
+   },
+   "AmazonEgyptOffers/24691": {
+    "t": 1798548928.6944015,
+    "deals": {
+     "B0BYJW6FH3": {
+      "seg": "9663ab3fab49b882",
+      "price": 452.68
+     }
+    }
+   },
+   "AmazonEgyptOffers/24692": {
+    "t": 1798548928.6944015,
+    "deals": {
+     "B0BGJGH7BF": {
+      "seg": "df718194d874c105",
+      "price": 319.0
+     }
+    }
    }
   },
   "repairs": {
@@ -42677,28 +42707,6 @@
    }
   },
   "published": {
-   "4003": {
-    "fp": "مروحه حايط ميديا تك 18 بوصه 75w، 6|1439.00",
-    "hash": "d2f804bc7a9053c5",
-    "t": 1798219229.2495952,
-    "asin": "B0H2J1XPYG",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H2J1XPYG?tag=offershunte0f-21",
-    "price": 1439.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4004": {
-    "fp": null,
-    "hash": "c9c07a880032b0a5",
-    "t": 1798219527.235258,
-    "asin": "grp:ead1acc1771d943f",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=Diva+Shower+Gel+4+Liter&rh=p_36%3A26000-26500%2Cp_123%3A18619658&dc=&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4005": {
     "fp": "طقم طاسات هايبرد الومنيوم نقي كلاسيك بمقابض ستانلس|575.00",
     "hash": "dec817afb359225c",
@@ -48174,6 +48182,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CCRJG6QJ?tag=offershunte0f-21",
     "price": 521.64,
+    "list_price": null,
+    "disc": 0
+   },
+   "4503": {
+    "fp": "حذاء المشي سي ايه اي واير للرجال من|452.68",
+    "hash": "3a1dfafd7edf8c16",
+    "t": 1798548928.6944015,
+    "asin": "B0BYJW6FH3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BYJW6FH3?tag=offershunte0f-21",
+    "price": 452.68,
+    "list_price": null,
+    "disc": 0
+   },
+   "4504": {
+    "fp": "كرياتين بدون نكهه 150 جم قد يختلف تصميم|319.00",
+    "hash": "04e1a797f9d04dd6",
+    "t": 1798548928.6944015,
+    "asin": "B0BGJGH7BF",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BGJGH7BF?tag=offershunte0f-21",
+    "price": 319.0,
     "list_price": null,
     "disc": 0
    }
@@ -62709,6 +62739,43 @@
    "price": 521.64,
    "t": 1798548648.4188235,
    "asin": "B0CCRJG6QJ"
+  },
+  "B0BYJW6FH3": {
+   "tokens": [
+    "حذاء",
+    "المشي",
+    "سي",
+    "ايه",
+    "اي",
+    "واير",
+    "للرجال",
+    "من",
+    "مينترا",
+    "مقاس",
+    "41"
+   ],
+   "price": 452.68,
+   "t": 1798548928.6944015,
+   "asin": "B0BYJW6FH3"
+  },
+  "B0BGJGH7BF": {
+   "tokens": [
+    "كرياتين",
+    "بدون",
+    "نكهه",
+    "150",
+    "جم",
+    "قد",
+    "يختلف",
+    "تصميم",
+    "العبوه",
+    "من",
+    "تشالنجر",
+    "نيوترشن"
+   ],
+   "price": 319.0,
+   "t": 1798548928.6944015,
+   "asin": "B0BGJGH7BF"
   }
  },
  "price_history": {
