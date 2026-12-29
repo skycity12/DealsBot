@@ -14711,6 +14711,14 @@
   "B01NBZRYGE": {
    "price": 459.0,
    "t": 1798574448.3561113
+  },
+  "B0FMQ3KNTF": {
+   "price": 204.0,
+   "t": 1798574749.9610407
+  },
+  "B0F1V543YJ": {
+   "price": 219.0,
+   "t": 1798574765.3310833
   }
  },
  "fps": {
@@ -18047,11 +18055,12 @@
   "بابيليس مكواه فرد الشعر سليك كنترول للنساء بتقنيه|3008.00": 1798573828.7122772,
   "صحن عميق مصنوع من ستانلس ستيل بتصميم حديث|396.00": 1798573828.7122772,
   "كابل من انكر بطول 900 مليمتر نوع usb|179.00": 1798574431.8570163,
-  "صندوق موسيقي مزخرف بنمط ماكينه خياطه كلاسيكيه معتقه|459.00": 1798574431.8570163
+  "صندوق موسيقي مزخرف بنمط ماكينه خياطه كلاسيكيه معتقه|459.00": 1798574431.8570163,
+  "بلوفر للرجال باكمام قصيره وياقه مرتفعه من اندورا|204.00": 1798574742.9293256,
+  "سيروم من ناينتايمز لعلاج البشره الجافه وتوفير ترطيب|219.00": 1798574742.9293256
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24573": 1798315543.7319665,
    "AmazonEgyptOffers/24574": 1798315826.9598777,
    "AmazonEgyptOffers/24575": 1798315826.9598777,
    "AmazonEgyptOffers/24576": 1798315826.9598777,
@@ -18673,7 +18682,8 @@
    "Deals3alMashy/20117": 1798574132.228771,
    "Deals3alMashy/20118": 1798574132.228771,
    "Deals3alMashy/20119": 1798574431.8570163,
-   "Deals3alMashy/20120": 1798574431.8570163
+   "Deals3alMashy/20120": 1798574431.8570163,
+   "Deals3alMashy/20121": 1798574742.9293256
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20699,27 +20709,27 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 5100,
+    "lead_read.Mego_Reviews": 5120,
     "lead_new.Mego_Reviews": 34,
-    "lead_read.Deals3alMashy": 5400,
-    "lead_new.Deals3alMashy": 141,
-    "lead_read.EgyDiscounts": 3481,
+    "lead_read.Deals3alMashy": 5440,
+    "lead_new.Deals3alMashy": 143,
+    "lead_read.EgyDiscounts": 3498,
     "lead_new.EgyDiscounts": 45,
-    "lead_read.AmazonEgyptOffers": 5220,
+    "lead_read.AmazonEgyptOffers": 5240,
     "lead_new.AmazonEgyptOffers": 204,
     "skip_on_channel": 64,
-    "direct_image_source": 142,
-    "lead_published.Deals3alMashy": 85,
-    "direct_single": 148,
-    "fb_skipped_cap": 156,
-    "direct_deferred_run_cap": 190,
+    "direct_image_source": 143,
+    "lead_published.Deals3alMashy": 87,
+    "direct_single": 150,
+    "fb_skipped_cap": 158,
+    "direct_deferred_run_cap": 191,
     "lead_published.AmazonEgyptOffers": 40,
     "direct_grouped": 13,
     "direct_skip_review": 20,
     "direct_skip_no_product": 7,
     "direct_skip_quiet": 7,
-    "direct_split": 92,
-    "direct_image_source_split": 20,
+    "direct_split": 95,
+    "direct_image_source_split": 21,
     "lead_published.Mego_Reviews": 17,
     "direct_edited_reprocess": 9,
     "lead_published.EgyDiscounts": 19,
@@ -20731,16 +20741,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T22:00:57+02:00",
+   "at": "2026-12-29T22:06:16+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 40,
-    "lead_new.Deals3alMashy": 3,
-    "direct_image_source": 2,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 1,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
+    "direct_split": 3,
+    "direct_image_source_split": 1,
     "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
@@ -30293,6 +30305,10 @@
    "Deals3alMashy/20120": {
     "h": "1f945c517674b48a",
     "t": 1798574431.8570163
+   },
+   "Deals3alMashy/20121": {
+    "h": "b98e4fbb163818ac",
+    "t": 1798574742.9293256
    }
   },
   "done": {
@@ -44990,6 +45006,24 @@
       "price": 459.0
      }
     }
+   },
+   "Deals3alMashy/20121": {
+    "t": 1798574742.9293256,
+    "deals": {
+     "B0FMQ3KNTF": {
+      "seg": "348e3b42ec52a39f",
+      "price": 204.0
+     }
+    }
+   },
+   "Deals3alMashy/20122": {
+    "t": 1798574742.9293256,
+    "deals": {
+     "B0F1V543YJ": {
+      "seg": "f20441960407bfb8",
+      "price": 219.0
+     }
+    }
    }
   },
   "repairs": {
@@ -45023,28 +45057,6 @@
    }
   },
   "published": {
-   "4114": {
-    "fp": "ب اقل من ثلث|73.00",
-    "hash": "aebd87055dab0ebd",
-    "t": 1798290646.128235,
-    "asin": "B0DD3DZ5MB",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DD3DZ5MB?tag=offershunte0f-21",
-    "price": 73.0,
-    "list_price": 225.0,
-    "disc": 67
-   },
-   "4115": {
-    "fp": "bobs bake سكيني بار بروتين شوكولاته بالحليب 6|225.00",
-    "hash": "5a95d9902a32872a",
-    "t": 1798291833.5459604,
-    "asin": "B0FV33G4BX",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FV33G4BX?psc=1&tag=offershunte0f-21",
-    "price": 225.0,
-    "list_price": 336.0,
-    "disc": 33
-   },
    "4116": {
     "fp": "ميني بليندر كوب عصير المنزليه المحموله خلاط لاسلكي|450.00",
     "hash": "14f2a16e236f0173",
@@ -50522,6 +50534,28 @@
     "price": 459.0,
     "list_price": 699.0,
     "disc": 34
+   },
+   "4614": {
+    "fp": "بلوفر للرجال باكمام قصيره وياقه مرتفعه من اندورا|204.00",
+    "hash": "5633a899da606034",
+    "t": 1798574742.9293256,
+    "asin": "B0FMQ3KNTF",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FMQ3KNTF?tag=offershunte0f-21",
+    "price": 204.0,
+    "list_price": 379.0,
+    "disc": 46
+   },
+   "4615": {
+    "fp": "سيروم من ناينتايمز لعلاج البشره الجافه وتوفير ترطيب|219.00",
+    "hash": "027adcd656e85e68",
+    "t": 1798574742.9293256,
+    "asin": "B0F1V543YJ",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0F1V543YJ?tag=offershunte0f-21",
+    "price": 219.0,
+    "list_price": 429.0,
+    "disc": 48
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -66875,6 +66909,48 @@
    "price": 459.0,
    "t": 1798574431.8570163,
    "asin": "B01NBZRYGE"
+  },
+  "B0FMQ3KNTF": {
+   "tokens": [
+    "بلوفر",
+    "للرجال",
+    "باكمام",
+    "قصيره",
+    "وياقه",
+    "مرتفعه",
+    "من",
+    "اندورا"
+   ],
+   "price": 204.0,
+   "t": 1798574742.9293256,
+   "asin": "B0FMQ3KNTF"
+  },
+  "B0F1V543YJ": {
+   "tokens": [
+    "سيروم",
+    "من",
+    "ناينتايمز",
+    "لعلاج",
+    "البشره",
+    "الجافه",
+    "وتوفير",
+    "ترطيب",
+    "لمده",
+    "72",
+    "ساعه",
+    "مع",
+    "تقليل",
+    "التجاعيد",
+    "والخطوط",
+    "الدقيقه",
+    "للبشره",
+    "الجافه",
+    "30",
+    "مل"
+   ],
+   "price": 219.0,
+   "t": 1798574742.9293256,
+   "asin": "B0F1V543YJ"
   }
  },
  "price_history": {
