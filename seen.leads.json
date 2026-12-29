@@ -14603,6 +14603,14 @@
   "B0HRSB3QH1": {
    "price": 399.0,
    "t": 1798567239.9706204
+  },
+  "B09LMNRMB5": {
+   "price": 694.0,
+   "t": 1798567838.1202664
+  },
+  "B0HJWQW71C": {
+   "price": 299.0,
+   "t": 1798567849.7562947
   }
  },
  "fps": {
@@ -17903,14 +17911,13 @@
   "محضر طعام سلسله 5000 750 وات، سعه بوله|3900.00": 1798566330.7807586,
   "ارفف تخزين قابله للطي من 5 طبقات ،|1394.00": 1798566632.711948,
   "تيشرت رياضي بلون اسود للنساء من اديداس|560.00": 1798566943.9842346,
-  "طقم ملابس داخليه طويله من القطن الستريتش للنساء،|399.00": 1798567232.7933278
+  "طقم ملابس داخليه طويله من القطن الستريتش للنساء،|399.00": 1798567232.7933278,
+  "طقم فانلات بدون اكمام من قطونيل، 6 قطع،|694.00": 1798567830.5859797,
+  "دندونه لعبه موسيقيه تفاعليه باللمس للاطفال والكبار من|299.00": 1798567830.5859797
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35047": 1798308625.9889235,
-   "Mego_Reviews/35049": 1798308625.9889235,
    "EgyDiscounts/14570": 1798308926.1194544,
-   "AmazonEgyptOffers/24561": 1798308625.9889235,
    "Mego_Reviews/35050": 1798308926.1194544,
    "AmazonEgyptOffers/24562": 1798308926.1194544,
    "AmazonEgyptOffers/24563": 1798308926.1194544,
@@ -18502,7 +18509,9 @@
    "Deals3alMashy/20090": 1798566632.711948,
    "Deals3alMashy/20091": 1798566943.9842346,
    "Deals3alMashy/20092": 1798567232.7933278,
-   "AmazonEgyptOffers/24713": 1798567546.4226627
+   "AmazonEgyptOffers/24713": 1798567546.4226627,
+   "Deals3alMashy/20093": 1798567830.5859797,
+   "Deals3alMashy/20094": 1798567830.5859797
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20528,26 +20537,26 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4640,
+    "lead_read.Mego_Reviews": 4660,
     "lead_new.Mego_Reviews": 32,
-    "lead_read.Deals3alMashy": 4680,
-    "lead_new.Deals3alMashy": 105,
-    "lead_read.EgyDiscounts": 3092,
-    "lead_new.EgyDiscounts": 35,
-    "lead_read.AmazonEgyptOffers": 4640,
+    "lead_read.Deals3alMashy": 4700,
+    "lead_new.Deals3alMashy": 109,
+    "lead_read.EgyDiscounts": 3108,
+    "lead_new.EgyDiscounts": 36,
+    "lead_read.AmazonEgyptOffers": 4660,
     "lead_new.AmazonEgyptOffers": 103,
     "skip_on_channel": 53,
-    "direct_image_source": 104,
-    "lead_published.Deals3alMashy": 62,
-    "direct_single": 110,
-    "fb_skipped_cap": 113,
-    "direct_deferred_run_cap": 95,
+    "direct_image_source": 106,
+    "lead_published.Deals3alMashy": 64,
+    "direct_single": 112,
+    "fb_skipped_cap": 115,
+    "direct_deferred_run_cap": 98,
     "lead_published.AmazonEgyptOffers": 24,
     "direct_grouped": 8,
     "direct_skip_review": 16,
     "direct_skip_no_product": 6,
     "direct_skip_quiet": 7,
-    "direct_split": 73,
+    "direct_split": 75,
     "direct_image_source_split": 16,
     "lead_published.Mego_Reviews": 15,
     "direct_edited_reprocess": 9,
@@ -20559,17 +20568,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T20:05:50+02:00",
+   "at": "2026-12-29T20:11:01+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 4,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 3,
     "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "skip_on_channel": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -29901,6 +29915,14 @@
    "AmazonEgyptOffers/24713": {
     "h": "2a255639fb38f7a4",
     "t": 1798567546.4226627
+   },
+   "Deals3alMashy/20093": {
+    "h": "c418dd8c9e03e802",
+    "t": 1798567830.5859797
+   },
+   "Deals3alMashy/20094": {
+    "h": "6bf951cb0ab02306",
+    "t": 1798567830.5859797
    }
   },
   "done": {
@@ -44097,6 +44119,24 @@
       "price": 162.0
      }
     }
+   },
+   "Deals3alMashy/20093": {
+    "t": 1798567830.5859797,
+    "deals": {
+     "B09LMNRMB5": {
+      "seg": "ef681cf0b5c0048c",
+      "price": 694.0
+     }
+    }
+   },
+   "Deals3alMashy/20094": {
+    "t": 1798567830.5859797,
+    "deals": {
+     "B0HJWQW71C": {
+      "seg": "7dc46b4e82f7cd18",
+      "price": 299.0
+     }
+    }
    }
   },
   "repairs": {
@@ -44130,28 +44170,6 @@
    }
   },
   "published": {
-   "4071": {
-    "fp": "زجاجه مياه معزوله بالتفريغ من الفولاذ المقاوم للصدا|198.00",
-    "hash": "216e62378a164009",
-    "t": 1798236631.0466073,
-    "asin": "B0HJ6Q1HVW",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HJ6Q1HVW?th=1&psc=1&tag=offershunte0f-21",
-    "price": 198.0,
-    "list_price": 350.0,
-    "disc": 43
-   },
-   "4072": {
-    "fp": "للسيدات فقط ب ربع|107.00",
-    "hash": "9cdb535985d1bc98",
-    "t": 1798239029.2257347,
-    "asin": "B0FX5FCR2H",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FX5FCR2H?th=1&psc=1&tag=offershunte0f-21",
-    "price": 107.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4073": {
     "fp": "موزع اسود pd002، 3 عروات 109 سم مع|4568.38",
     "hash": "797ea91a2c298104",
@@ -49629,6 +49647,28 @@
     "price": 399.0,
     "list_price": 586.0,
     "disc": 31
+   },
+   "4571": {
+    "fp": "طقم فانلات بدون اكمام من قطونيل، 6 قطع،|694.00",
+    "hash": "0f0c01de904ea3c0",
+    "t": 1798567830.5859797,
+    "asin": "B09LMNRMB5",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09LMNRMB5?th=1&psc=1&tag=offershunte0f-21",
+    "price": 694.0,
+    "list_price": 1182.0,
+    "disc": 41
+   },
+   "4572": {
+    "fp": "دندونه لعبه موسيقيه تفاعليه باللمس للاطفال والكبار من|299.00",
+    "hash": "0cf0663942257942",
+    "t": 1798567830.5859797,
+    "asin": "B0HJWQW71C",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HJWQW71C?th=1&psc=1&tag=offershunte0f-21",
+    "price": 299.0,
+    "list_price": 649.0,
+    "disc": 53
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -65201,6 +65241,48 @@
    "price": 399.0,
    "t": 1798567232.7933278,
    "asin": "B0HRSB3QH1"
+  },
+  "B09LMNRMB5": {
+   "tokens": [
+    "طقم",
+    "فانلات",
+    "بدون",
+    "اكمام",
+    "من",
+    "قطونيل",
+    "قطع",
+    "متعدد",
+    "الالوان"
+   ],
+   "price": 694.0,
+   "t": 1798567830.5859797,
+   "asin": "B09LMNRMB5"
+  },
+  "B0HJWQW71C": {
+   "tokens": [
+    "دندونه",
+    "لعبه",
+    "موسيقيه",
+    "تفاعليه",
+    "باللمس",
+    "للاطفال",
+    "والكبار",
+    "من",
+    "asfour",
+    "store",
+    "دميه",
+    "فلافي",
+    "محشوه",
+    "تصدر",
+    "موسيقي",
+    "عند",
+    "لمس",
+    "شخصين",
+    "معا"
+   ],
+   "price": 299.0,
+   "t": 1798567830.5859797,
+   "asin": "B0HJWQW71C"
   }
  },
  "price_history": {
