@@ -14807,6 +14807,14 @@
   "B09237817C": {
    "price": 499.0,
    "t": 1798580458.7126572
+  },
+  "B0H4RQFDHK": {
+   "price": 177.93,
+   "t": 1798580757.13862
+  },
+  "B0FZ4VFLP4": {
+   "price": 35.97,
+   "t": 1798580771.3746583
   }
  },
  "fps": {
@@ -18174,7 +18182,9 @@
   "محضر طعام سوكاني ديجيتال 7 1 1500وات 2لتر|2706.00": 1798580129.601733,
   "مكواه شعر سوكاني sk 1932 باللون الازرق|192.00": 1798580129.601733,
   "3 بوكسرات من كوتون|273.00": 1798580437.325357,
-  "حامل ثلاثي متوافق مع كاميرا رقميه و كاميرا|499.00": 1798580437.325357
+  "حامل ثلاثي متوافق مع كاميرا رقميه و كاميرا|499.00": 1798580437.325357,
+  "نظام مراقبه نسبه الجلوكوز في الدم الترا لايف|177.93": 1798580744.680678,
+  "دقيق فول سوداني عضوي من ايزيس، وزن 500|35.97": 1798580744.680678
  },
  "leads": {
   "posts": {
@@ -18816,8 +18826,11 @@
    "AmazonEgyptOffers/24737": 1798579829.6240332,
    "Mego_Reviews/35196": 1798580129.601733,
    "Mego_Reviews/35197": 1798580129.601733,
-   "Mego_Reviews/35198": 1798580437.325357,
-   "Deals3alMashy/20138": 1798580437.325357
+   "Mego_Reviews/35198": 1798580744.680678,
+   "Deals3alMashy/20138": 1798580437.325357,
+   "Mego_Reviews/35199": 1798580744.680678,
+   "AmazonEgyptOffers/24738": 1798580744.680678,
+   "AmazonEgyptOffers/24739": 1798580744.680678
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20843,55 +20856,59 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 5497,
-    "lead_new.Mego_Reviews": 48,
-    "lead_read.Deals3alMashy": 6031,
+    "lead_read.Mego_Reviews": 5516,
+    "lead_new.Mego_Reviews": 50,
+    "lead_read.Deals3alMashy": 6050,
     "lead_new.Deals3alMashy": 166,
-    "lead_read.EgyDiscounts": 3821,
+    "lead_read.EgyDiscounts": 3838,
     "lead_new.EgyDiscounts": 52,
-    "lead_read.AmazonEgyptOffers": 5620,
-    "lead_new.AmazonEgyptOffers": 224,
-    "skip_on_channel": 81,
-    "direct_image_source": 168,
+    "lead_read.AmazonEgyptOffers": 5640,
+    "lead_new.AmazonEgyptOffers": 228,
+    "skip_on_channel": 82,
+    "direct_image_source": 170,
     "lead_published.Deals3alMashy": 97,
-    "direct_single": 180,
-    "fb_skipped_cap": 189,
-    "direct_deferred_run_cap": 220,
-    "lead_published.AmazonEgyptOffers": 43,
+    "direct_single": 182,
+    "fb_skipped_cap": 191,
+    "direct_deferred_run_cap": 222,
+    "lead_published.AmazonEgyptOffers": 45,
     "direct_grouped": 14,
-    "direct_skip_review": 32,
+    "direct_skip_review": 37,
     "direct_skip_no_product": 8,
     "direct_skip_quiet": 7,
-    "direct_split": 160,
+    "direct_split": 168,
     "direct_image_source_split": 27,
     "lead_published.Mego_Reviews": 29,
-    "direct_edited_reprocess": 9,
+    "direct_edited_reprocess": 10,
     "lead_published.EgyDiscounts": 25,
     "direct_skip_duplicate_product": 11,
     "direct_skip_duplicate_caption": 3,
     "direct_skip_old": 1,
     "direct_skip_no_title": 2,
     "direct_image_ok": 1,
-    "direct_skip_fingerprint": 1
+    "direct_skip_fingerprint": 3
    }
   },
   "last_run": {
-   "at": "2026-12-29T23:41:16+02:00",
+   "at": "2026-12-29T23:46:23+02:00",
    "stats": {
+    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 2,
+    "direct_split": 8,
+    "skip_on_channel": 1,
+    "direct_skip_fingerprint": 2,
+    "direct_skip_review": 5,
     "lead_read.Deals3alMashy": 19,
-    "lead_new.Deals3alMashy": 1,
-    "lead_published.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
-    "direct_deferred_run_cap": 3
+    "lead_new.AmazonEgyptOffers": 4,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -30577,12 +30594,24 @@
     "t": 1798580129.601733
    },
    "Mego_Reviews/35198": {
-    "h": "d6934d3d60f46fa0",
-    "t": 1798580437.325357
+    "h": "30d723ec13413ec2",
+    "t": 1798580744.680678
    },
    "Deals3alMashy/20138": {
     "h": "e7a3ace06e9aac27",
     "t": 1798580437.325357
+   },
+   "Mego_Reviews/35199": {
+    "h": "88b1ba107c817b40",
+    "t": 1798580744.680678
+   },
+   "AmazonEgyptOffers/24738": {
+    "h": "e0bdcb5fd17878d0",
+    "t": 1798580744.680678
+   },
+   "AmazonEgyptOffers/24739": {
+    "h": "a5b38e31e6b28c36",
+    "t": 1798580744.680678
    }
   },
   "done": {
@@ -45635,10 +45664,18 @@
     }
    },
    "Mego_Reviews/35198": {
-    "t": 1798580437.325357,
+    "t": 1798580744.680678,
     "deals": {
      "B0DJ97RG8Y": {
-      "seg": "43b65d718694024a",
+      "seg": "45b408556fff5e3d",
+      "price": 273.0
+     },
+     "B0DTB3ZLX2": {
+      "seg": "33ca7c54e41f591a",
+      "price": 273.0
+     },
+     "B0DTFKMZ2X": {
+      "seg": "4a5a851b0f01234d",
       "price": 273.0
      }
     }
@@ -45649,6 +45686,49 @@
      "B09237817C": {
       "seg": "c5db44b4ee9296ee",
       "price": 499.0
+     }
+    }
+   },
+   "Mego_Reviews/35199": {
+    "t": 1798580744.680678,
+    "deals": {
+     "B07DVGGMCL": {
+      "seg": "b9b680ca8212fed0",
+      "price": 32.0
+     },
+     "B0FVY7SV7K": {
+      "seg": "dd9cc8882ecd9e07",
+      "price": 32.0
+     },
+     "B0DWT11JJH": {
+      "seg": "5171677c93e5f8e7",
+      "price": 32.0
+     },
+     "B08WJQ6T5K": {
+      "seg": "2981bf1d0250fadc",
+      "price": 32.0
+     },
+     "B08WJNP63Q": {
+      "seg": "62e08872fe302102",
+      "price": 32.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24738": {
+    "t": 1798580744.680678,
+    "deals": {
+     "B0H4RQFDHK": {
+      "seg": "378b37bddd778f11",
+      "price": 177.93
+     }
+    }
+   },
+   "AmazonEgyptOffers/24739": {
+    "t": 1798580744.680678,
+    "deals": {
+     "B0FZ4VFLP4": {
+      "seg": "6ff6e365e2c5f942",
+      "price": 35.97
      }
     }
    }
@@ -45684,28 +45764,6 @@
    }
   },
   "published": {
-   "4147": {
-    "fp": "حليب التمر من سيريلاك، 125 جرام|54.00",
-    "hash": "b9edc4a165124b9c",
-    "t": 1798301131.7466137,
-    "asin": "B08WJJJ9GT",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJJJ9GT?tag=offershunte0f-21",
-    "price": 54.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4148": {
-    "fp": "اوكسي 8 كجم 1 كجم|404.00",
-    "hash": "faba9821ee2918a0",
-    "t": 1798301429.1939301,
-    "asin": "B0B433G4MV",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0B433G4MV?tag=offershunte0f-21",
-    "price": 404.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4149": {
     "fp": "قلم تحديد الشفاه مات كومفورت 8 ساعات 02|190.00",
     "hash": "30b352282b791332",
@@ -51181,6 +51239,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B09237817C?th=1&psc=1&tag=offershunte0f-21",
     "price": 499.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4647": {
+    "fp": "نظام مراقبه نسبه الجلوكوز في الدم الترا لايف|177.93",
+    "hash": "9e18afffc0918fa0",
+    "t": 1798580744.680678,
+    "asin": "B0H4RQFDHK",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H4RQFDHK?tag=offershunte0f-21",
+    "price": 177.93,
+    "list_price": null,
+    "disc": 0
+   },
+   "4648": {
+    "fp": "دقيق فول سوداني عضوي من ايزيس، وزن 500|35.97",
+    "hash": "5609643cc8a58e52",
+    "t": 1798580744.680678,
+    "asin": "B0FZ4VFLP4",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FZ4VFLP4?tag=offershunte0f-21",
+    "price": 35.97,
     "list_price": null,
     "disc": 0
    }
@@ -67973,6 +68053,38 @@
    "price": 499.0,
    "t": 1798580437.325357,
    "asin": "B09237817C"
+  },
+  "B0H4RQFDHK": {
+   "tokens": [
+    "نظام",
+    "مراقبه",
+    "نسبه",
+    "الجلوكوز",
+    "في",
+    "الدم",
+    "الترا",
+    "لايف",
+    "جو"
+   ],
+   "price": 177.93,
+   "t": 1798580744.680678,
+   "asin": "B0H4RQFDHK"
+  },
+  "B0FZ4VFLP4": {
+   "tokens": [
+    "دقيق",
+    "فول",
+    "سوداني",
+    "عضوي",
+    "من",
+    "ايزيس",
+    "وزن",
+    "500",
+    "جم"
+   ],
+   "price": 35.97,
+   "t": 1798580744.680678,
+   "asin": "B0FZ4VFLP4"
   }
  },
  "price_history": {
