@@ -9241,8 +9241,8 @@
    "t": 1797333027.9746163
   },
   "B0G6RQHPC5": {
-   "price": 189.0,
-   "t": 1797679011.7178817
+   "price": 170.1,
+   "t": 1798583436.9286304
   },
   "B0CHZ2H3TC": {
    "price": 1231.0,
@@ -14851,6 +14851,10 @@
   "B09VZB8BDV": {
    "price": 128.0,
    "t": 1798583138.3843799
+  },
+  "B0CGFMJ7N2": {
+   "price": 63.0,
+   "t": 1798583448.656751
   }
  },
  "fps": {
@@ -18231,7 +18235,9 @@
   "خلاط احترافي مع مطحنه، سرعه 600 وات، سعه|1051.70": 1798582233.4021544,
   "غساله اطباق تكفي 15 شخص من هوفر، 60|33599.00": 1798582548.3494766,
   "سماعه راس لاسلكيه sd 1102 من سودو تعمل|499.00": 1798582548.3494766,
-  "عين الجمل 120 جرام، مكسرات طبيعيه من اوسكار|128.00": 1798583131.3851857
+  "عين الجمل 120 جرام، مكسرات طبيعيه من اوسكار|128.00": 1798583131.3851857,
+  "جل استحمام برايحه جوز الهند، 3 لتر|170.10": 1798583428.6839058,
+  "جل استحمام ديفا بيوتي 1 لتر|63.00": 1798583428.6839058
  },
  "leads": {
   "posts": {
@@ -18890,7 +18896,9 @@
    "EgyDiscounts/14693": 1798582831.0124834,
    "AmazonEgyptOffers/24744": 1798582831.0124834,
    "Deals3alMashy/20145": 1798583131.3851857,
-   "AmazonEgyptOffers/24745": 1798583131.3851857
+   "AmazonEgyptOffers/24745": 1798583131.3851857,
+   "AmazonEgyptOffers/24746": 1798583428.6839058,
+   "AmazonEgyptOffers/24747": 1798583428.6839058
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20916,20 +20924,20 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 114,
+    "lead_read.Mego_Reviews": 133,
     "lead_new.Mego_Reviews": 3,
-    "direct_image_source": 10,
+    "direct_image_source": 12,
     "lead_published.Mego_Reviews": 3,
-    "direct_single": 9,
-    "fb_skipped_cap": 12,
-    "lead_read.Deals3alMashy": 114,
+    "direct_single": 11,
+    "fb_skipped_cap": 14,
+    "lead_read.Deals3alMashy": 133,
     "lead_new.Deals3alMashy": 9,
-    "lead_read.EgyDiscounts": 104,
+    "lead_read.EgyDiscounts": 122,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 120,
-    "lead_new.AmazonEgyptOffers": 38,
-    "lead_published.AmazonEgyptOffers": 4,
-    "direct_deferred_run_cap": 36,
+    "lead_read.AmazonEgyptOffers": 140,
+    "lead_new.AmazonEgyptOffers": 42,
+    "lead_published.AmazonEgyptOffers": 6,
+    "direct_deferred_run_cap": 38,
     "direct_edited_reprocess": 1,
     "skip_on_channel": 4,
     "direct_split": 2,
@@ -20939,23 +20947,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T00:26:11+02:00",
+   "at": "2026-12-30T00:30:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 19,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 5,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_grouped": 1,
-    "direct_deferred_run_cap": 4
+    "lead_new.AmazonEgyptOffers": 4,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -30731,6 +30737,14 @@
    "AmazonEgyptOffers/24745": {
     "h": "1cb95f65ff7d0ed7",
     "t": 1798583131.3851857
+   },
+   "AmazonEgyptOffers/24746": {
+    "h": "a1f7dd9401085d8e",
+    "t": 1798583428.6839058
+   },
+   "AmazonEgyptOffers/24747": {
+    "h": "2f1187444ed57234",
+    "t": 1798583428.6839058
    }
   },
   "done": {
@@ -46020,6 +46034,24 @@
       "price": null
      }
     }
+   },
+   "AmazonEgyptOffers/24746": {
+    "t": 1798583428.6839058,
+    "deals": {
+     "B0G6RQHPC5": {
+      "seg": "9d851ca8e30f0d0a",
+      "price": 170.1
+     }
+    }
+   },
+   "AmazonEgyptOffers/24747": {
+    "t": 1798583428.6839058,
+    "deals": {
+     "B0CGFMJ7N2": {
+      "seg": "960d4d6a2998e4f1",
+      "price": 63.0
+     }
+    }
    }
   },
   "repairs": {
@@ -46053,28 +46085,6 @@
    }
   },
   "published": {
-   "4165": {
-    "fp": "صينيه فرن من مارينكس بسعه 5 لتر مصنوعه|399.00",
-    "hash": "bfd658b243d205b0",
-    "t": 1798307443.442637,
-    "asin": "B07YCWG4V3",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07YCWG4V3?th=1&psc=1&tag=offershunte0f-21",
-    "price": 399.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4166": {
-    "fp": "مكرونه سباجيتي من الضحي 400 جرام|21.00",
-    "hash": "eb0227d68a5e1b65",
-    "t": 1798307728.336092,
-    "asin": "B07CF4CKSH",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07CF4CKSH?th=1&tag=offershunte0f-21",
-    "price": 21.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4167": {
     "fp": "حذاء جري علي الطرق للجنسين نايت رانر v3|1807.00",
     "hash": "70ff36d4a81a39dd",
@@ -51550,6 +51560,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/s?k=diva+shower+gel+2+liter&rh=p_36%3A12000-15000%2Cp_6%3AA1ZVRGNO5AYLOV%2Cp_123%3A18619658&dc=&tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4665": {
+    "fp": "جل استحمام برايحه جوز الهند، 3 لتر|170.10",
+    "hash": "6b545bd953db9a14",
+    "t": 1798583428.6839058,
+    "asin": "B0G6RQHPC5",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0G6RQHPC5?tag=offershunte0f-21",
+    "price": 170.1,
+    "list_price": null,
+    "disc": 0
+   },
+   "4666": {
+    "fp": "جل استحمام ديفا بيوتي 1 لتر|63.00",
+    "hash": "1d80501d5a49e6cc",
+    "t": 1798583428.6839058,
+    "asin": "B0CGFMJ7N2",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CGFMJ7N2?tag=offershunte0f-21",
+    "price": 63.0,
     "list_price": null,
     "disc": 0
    }
@@ -68534,6 +68566,31 @@
    "price": 128.0,
    "t": 1798583131.3851857,
    "asin": "B09VZB8BDV"
+  },
+  "B0G6RQHPC5": {
+   "tokens": [
+    "جل",
+    "استحمام",
+    "برايحه",
+    "جوز",
+    "الهند",
+    "لتر"
+   ],
+   "price": 170.1,
+   "t": 1798583428.6839058,
+   "asin": "B0G6RQHPC5"
+  },
+  "B0CGFMJ7N2": {
+   "tokens": [
+    "جل",
+    "استحمام",
+    "ديفا",
+    "بيوتي",
+    "لتر"
+   ],
+   "price": 63.0,
+   "t": 1798583428.6839058,
+   "asin": "B0CGFMJ7N2"
   }
  },
  "price_history": {
