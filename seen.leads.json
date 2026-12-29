@@ -489,8 +489,8 @@
    "t": 1797113431.82257
   },
   "B0CHMMVHQL": {
-   "price": 4605.98,
-   "t": 1797537051.9946332
+   "price": 6400.0,
+   "t": 1798565162.355294
   },
   "B0CJRRDF22": {
    "price": 2218.24,
@@ -14571,6 +14571,10 @@
   "B0GNMVV27Y": {
    "price": 728.0,
    "t": 1798564881.9508
+  },
+  "B0BN66KLQY": {
+   "price": 999.0,
+   "t": 1798565149.9161403
   }
  },
  "fps": {
@@ -17860,12 +17864,12 @@
   "سكين1004 سيروم للوجه سينتيلا اسياتيكا من مدغشقر، 3|612.00": 1798564528.1065562,
   "مجموعه ادوات مطبخ سيليكون مكونه من ملعقه سباتولا|250.00": 1798564528.1065562,
   "تونيك باكمام طويله وقصه فضفاضه تقليديه وياقه قميص|364.00": 1798564837.7353265,
-  "كارينا طقم بيجامه للنساء بحواف من الدانتيل|728.00": 1798564837.7353265
+  "كارينا طقم بيجامه للنساء بحواف من الدانتيل|728.00": 1798564837.7353265,
+  "بطاقه ذاكره d1 128gb مايكرو sd عاليه السرعه|999.00": 1798565143.7667387,
+  "سماعات راس لاسلكيه فوق الاذن لايف 770nc من|6400.00": 1798565143.7667387
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19852": 1798305928.289645,
-   "AmazonEgyptOffers/24554": 1798305928.289645,
    "AmazonEgyptOffers/24555": 1798306228.6621263,
    "EgyDiscounts/14569": 1798306527.4285548,
    "AmazonEgyptOffers/24556": 1798307443.442637,
@@ -18448,7 +18452,10 @@
    "Deals3alMashy/20078": 1798564528.1065562,
    "Deals3alMashy/20079": 1798564528.1065562,
    "Deals3alMashy/20080": 1798564837.7353265,
-   "Deals3alMashy/20081": 1798564837.7353265
+   "Deals3alMashy/20081": 1798564837.7353265,
+   "Deals3alMashy/20082": 1798565143.7667387,
+   "Deals3alMashy/20083": 1798565143.7667387,
+   "Deals3alMashy/20084": 1798565143.7667387
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20474,20 +20481,20 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4460,
+    "lead_read.Mego_Reviews": 4480,
     "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 4500,
-    "lead_new.Deals3alMashy": 94,
-    "lead_read.EgyDiscounts": 2948,
+    "lead_read.Deals3alMashy": 4520,
+    "lead_new.Deals3alMashy": 97,
+    "lead_read.EgyDiscounts": 2964,
     "lead_new.EgyDiscounts": 35,
-    "lead_read.AmazonEgyptOffers": 4460,
-    "lead_new.AmazonEgyptOffers": 90,
-    "skip_on_channel": 46,
-    "direct_image_source": 93,
-    "lead_published.Deals3alMashy": 55,
-    "direct_single": 99,
-    "fb_skipped_cap": 102,
-    "direct_deferred_run_cap": 88,
+    "lead_read.AmazonEgyptOffers": 4480,
+    "lead_new.AmazonEgyptOffers": 93,
+    "skip_on_channel": 47,
+    "direct_image_source": 95,
+    "lead_published.Deals3alMashy": 57,
+    "direct_single": 101,
+    "fb_skipped_cap": 104,
+    "direct_deferred_run_cap": 91,
     "lead_published.AmazonEgyptOffers": 21,
     "direct_grouped": 8,
     "direct_skip_review": 16,
@@ -20504,7 +20511,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T19:21:32+02:00",
+   "at": "2026-12-29T19:26:12+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -20513,12 +20520,13 @@
     "direct_image_source": 2,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
-    "fb_skipped_cap": 1,
-    "direct_deferred_run_cap": 3,
+    "fb_skipped_cap": 2,
+    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2
+    "lead_new.AmazonEgyptOffers": 3,
+    "direct_deferred_run_cap": 3
    }
   },
   "block_log": [
@@ -29770,6 +29778,18 @@
    "Deals3alMashy/20081": {
     "h": "aeac7c7e945211c2",
     "t": 1798564837.7353265
+   },
+   "Deals3alMashy/20082": {
+    "h": "dc87a9c3ccab4d97",
+    "t": 1798565143.7667387
+   },
+   "Deals3alMashy/20083": {
+    "h": "f119b2efc9963bb7",
+    "t": 1798565143.7667387
+   },
+   "Deals3alMashy/20084": {
+    "h": "9754dfed7ce79949",
+    "t": 1798565143.7667387
    }
   },
   "done": {
@@ -43786,6 +43806,33 @@
       "price": 728.0
      }
     }
+   },
+   "Deals3alMashy/20082": {
+    "t": 1798565143.7667387,
+    "deals": {
+     "B0BN66KLQY": {
+      "seg": "7464030e631ab129",
+      "price": 999.0
+     }
+    }
+   },
+   "Deals3alMashy/20083": {
+    "t": 1798565143.7667387,
+    "deals": {
+     "B0FKHPTJ8P": {
+      "seg": "79974da8c25659a5",
+      "price": 249.0
+     }
+    }
+   },
+   "Deals3alMashy/20084": {
+    "t": 1798565143.7667387,
+    "deals": {
+     "B0CHMMVHQL": {
+      "seg": "5018954cca000f9c",
+      "price": 6400.0
+     }
+    }
    }
   },
   "repairs": {
@@ -43819,28 +43866,6 @@
    }
   },
   "published": {
-   "4060": {
-    "fp": "تيشرت بيسيك عصري للرجال من كوتون|190.00",
-    "hash": "70322f79d315ae93",
-    "t": 1798234829.799395,
-    "asin": "B0DT6DY8VS",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DT6DY8VS?th=1&psc=1&tag=offershunte0f-21",
-    "price": 190.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4061": {
-    "fp": "شويبس اناناس، 320 مل|11.00",
-    "hash": "b2630787bbd9c9a7",
-    "t": 1798235134.1821237,
-    "asin": "B0H7QD8YCQ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H7QD8YCQ?tag=offershunte0f-21",
-    "price": 11.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4062": {
     "fp": "لابتوب اعمال حديث 15 f1mg، معالج انتل كور|26782.66",
     "hash": "bcc2f6fdf6a8fab4",
@@ -49318,6 +49343,28 @@
     "price": 728.0,
     "list_price": 1699.0,
     "disc": 57
+   },
+   "4560": {
+    "fp": "بطاقه ذاكره d1 128gb مايكرو sd عاليه السرعه|999.00",
+    "hash": "39067237db7c63df",
+    "t": 1798565143.7667387,
+    "asin": "B0BN66KLQY",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BN66KLQY?tag=offershunte0f-21",
+    "price": 999.0,
+    "list_price": 1749.0,
+    "disc": 42
+   },
+   "4561": {
+    "fp": "سماعات راس لاسلكيه فوق الاذن لايف 770nc من|6400.00",
+    "hash": "a26d6105fdb7052b",
+    "t": 1798565143.7667387,
+    "asin": "B0CHMMVHQL",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CHMMVHQL?th=1&tag=offershunte0f-21",
+    "price": 6400.0,
+    "list_price": 9599.0,
+    "disc": 33
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -64697,6 +64744,51 @@
    "price": 728.0,
    "t": 1798564837.7353265,
    "asin": "B0GNMVV27Y"
+  },
+  "B0BN66KLQY": {
+   "tokens": [
+    "بطاقه",
+    "ذاكره",
+    "d1",
+    "128gb",
+    "مايكرو",
+    "sd",
+    "عاليه",
+    "السرعه",
+    "لكاميرا",
+    "واي",
+    "فاي",
+    "من",
+    "هيكسيمي"
+   ],
+   "price": 999.0,
+   "t": 1798565143.7667387,
+   "asin": "B0BN66KLQY"
+  },
+  "B0CHMMVHQL": {
+   "tokens": [
+    "سماعات",
+    "راس",
+    "لاسلكيه",
+    "فوق",
+    "الاذن",
+    "لايف",
+    "770nc",
+    "من",
+    "جيه",
+    "بي",
+    "ال",
+    "مع",
+    "خاصيه",
+    "الغاء",
+    "الضوضاء",
+    "التكيفيه",
+    "يقيه",
+    "ازرق"
+   ],
+   "price": 6400.0,
+   "t": 1798565143.7667387,
+   "asin": "B0CHMMVHQL"
   }
  },
  "price_history": {
