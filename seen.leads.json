@@ -4398,7 +4398,7 @@
   },
   "B00FFE8TDG": {
    "price": 35.0,
-   "t": 1798022756.913886
+   "t": 1798564254.1872287
   },
   "B07XD4H5MP": {
    "price": 163.43,
@@ -14555,6 +14555,10 @@
   "B0DHSGHBM1": {
    "price": 315.0,
    "t": 1798562438.2461033
+  },
+  "grp:c54369648563fc2f": {
+   "price": 1.0,
+   "t": 1798564240.7464664
   }
  },
  "fps": {
@@ -16980,7 +16984,7 @@
   "ضمان سنتين 360 درجه رويه ليليه 12 متر|1399.00": 1798022427.738996,
   "ايرفراير بقدره 1400 واط بسعه 8 لتر من|2649.00": 1798022725.1316328,
   "hfx10b03 lb|2149.00": 1798022725.1316328,
-  "ارز مصري من الضحي 1 كجم|35.00": 1798022725.1316328,
+  "ارز مصري من الضحي 1 كجم|35.00": 1798564233.1231937,
   "بنص سعرها|890.00": 1798023329.181818,
   "دراجه m8 gb للاطفال بعمر 10 سنوات، مقاس|2857.45": 1798023329.181818,
   "شوايه كهرباييه من اي هوم kb 6000 اسود|499.00": 1798023631.4695785,
@@ -17844,9 +17848,6 @@
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19851": 1798305026.2174115,
-   "AmazonEgyptOffers/24552": 1798305026.2174115,
-   "AmazonEgyptOffers/24553": 1798305026.2174115,
    "Deals3alMashy/19852": 1798305928.289645,
    "AmazonEgyptOffers/24554": 1798305928.289645,
    "AmazonEgyptOffers/24555": 1798306228.6621263,
@@ -18424,8 +18425,10 @@
    "EgyDiscounts/14684": 1798562430.494075,
    "Mego_Reviews/35177": 1798563325.994069,
    "EgyDiscounts/14685": 1798563629.1887312,
-   "EgyDiscounts/14686": 1798563947.217013,
-   "Mego_Reviews/35178": 1798563947.217013
+   "EgyDiscounts/14686": 1798564233.1231937,
+   "Mego_Reviews/35178": 1798563947.217013,
+   "AmazonEgyptOffers/24706": 1798564233.1231937,
+   "AmazonEgyptOffers/24707": 1798564233.1231937
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20451,29 +20454,29 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4400,
+    "lead_read.Mego_Reviews": 4420,
     "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 4440,
+    "lead_read.Deals3alMashy": 4460,
     "lead_new.Deals3alMashy": 89,
-    "lead_read.EgyDiscounts": 2900,
-    "lead_new.EgyDiscounts": 34,
-    "lead_read.AmazonEgyptOffers": 4400,
-    "lead_new.AmazonEgyptOffers": 83,
+    "lead_read.EgyDiscounts": 2916,
+    "lead_new.EgyDiscounts": 35,
+    "lead_read.AmazonEgyptOffers": 4420,
+    "lead_new.AmazonEgyptOffers": 86,
     "skip_on_channel": 46,
-    "direct_image_source": 87,
+    "direct_image_source": 89,
     "lead_published.Deals3alMashy": 51,
-    "direct_single": 94,
-    "fb_skipped_cap": 97,
-    "direct_deferred_run_cap": 82,
-    "lead_published.AmazonEgyptOffers": 19,
-    "direct_grouped": 7,
-    "direct_skip_review": 15,
+    "direct_single": 95,
+    "fb_skipped_cap": 99,
+    "direct_deferred_run_cap": 83,
+    "lead_published.AmazonEgyptOffers": 21,
+    "direct_grouped": 8,
+    "direct_skip_review": 16,
     "direct_skip_no_product": 6,
     "direct_skip_quiet": 7,
     "direct_split": 73,
     "direct_image_source_split": 16,
     "lead_published.Mego_Reviews": 14,
-    "direct_edited_reprocess": 8,
+    "direct_edited_reprocess": 9,
     "lead_published.EgyDiscounts": 17,
     "direct_skip_duplicate_product": 7,
     "direct_skip_duplicate_caption": 3,
@@ -20481,11 +20484,10 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T19:05:52+02:00",
+   "at": "2026-12-29T19:11:03+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_skip_no_product": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "direct_edited_reprocess": 1,
@@ -20493,7 +20495,13 @@
     "lead_new.EgyDiscounts": 1,
     "direct_skip_review": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 3,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 2,
+    "direct_single": 1,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -29715,12 +29723,20 @@
     "t": 1798563629.1887312
    },
    "EgyDiscounts/14686": {
-    "h": "38d9ad5e97b3339f",
-    "t": 1798563947.217013
+    "h": "ab92eded891ecfcb",
+    "t": 1798564233.1231937
    },
    "Mego_Reviews/35178": {
     "h": "cd2e9dd76c98a49d",
     "t": 1798563947.217013
+   },
+   "AmazonEgyptOffers/24706": {
+    "h": "e966276110cebb63",
+    "t": 1798564233.1231937
+   },
+   "AmazonEgyptOffers/24707": {
+    "h": "6d98a497f2073975",
+    "t": 1798564233.1231937
    }
   },
   "done": {
@@ -43676,11 +43692,29 @@
     }
    },
    "EgyDiscounts/14686": {
-    "t": 1798563947.217013,
+    "t": 1798564233.1231937,
     "deals": {
      "B0DJFMDC45": {
-      "seg": "ce54b4b42cecdc92",
+      "seg": "872b4dfc8fc340c3",
       "price": 1.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24706": {
+    "t": 1798564233.1231937,
+    "deals": {
+     "grp:c54369648563fc2f": {
+      "seg": "f65559f6771aa74e",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24707": {
+    "t": 1798564233.1231937,
+    "deals": {
+     "B00FFE8TDG": {
+      "seg": "3a7906011f766e11",
+      "price": 35.0
      }
     }
    }
@@ -43716,28 +43750,6 @@
    }
   },
   "published": {
-   "4054": {
-    "fp": "مجموعه لوحه مفاتيح وماوس لاسلكيين تشمل لوحه مفاتيح|699.00",
-    "hash": "342c22ebcbcf6ff3",
-    "t": 1798232730.0061002,
-    "asin": "B0G1YS2Q8B",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0G1YS2Q8B?tag=offershunte0f-21",
-    "price": 699.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4055": {
-    "fp": "2 توب حريمي من سيلفي|72.00",
-    "hash": "e3bd41b86bd82060",
-    "t": 1798233026.0309172,
-    "asin": "B08BWWGZPT",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08BWWGZPT?tag=offershunte0f-21",
-    "price": 72.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4056": {
     "fp": "سبراي معطر للجو من ماكسيل، رفاهيه 475 مل|40.00",
     "hash": "7ab541798845c31a",
@@ -49215,6 +49227,28 @@
     "price": 315.0,
     "list_price": 399.0,
     "disc": 21
+   },
+   "4554": {
+    "fp": null,
+    "hash": "1eddcdc61e0c250b",
+    "t": 1798564233.1231937,
+    "asin": "grp:c54369648563fc2f",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=Diva+Shower+Gel+4+Liter&rh=p_36%3A26000-26500%2Cp_123%3A18619658%2Cp_6%3AA1ZVRGNO5AYLOV&dc=&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4555": {
+    "fp": "ارز مصري من الضحي 1 كجم|35.00",
+    "hash": "7f621433309a905f",
+    "t": 1798564233.1231937,
+    "asin": "B00FFE8TDG",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B00FFE8TDG?th=1&tag=offershunte0f-21",
+    "price": 35.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -50106,7 +50140,7 @@
     "كجم"
    ],
    "price": 35.0,
-   "t": 1798022725.1316328,
+   "t": 1798564233.1231937,
    "asin": "B00FFE8TDG"
   },
   "B0CZS3K762": {
