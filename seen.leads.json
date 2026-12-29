@@ -4813,8 +4813,8 @@
    "t": 1796485072.952497
   },
   "B08WJN65HC": {
-   "price": 40.0,
-   "t": 1797588654.4321737
+   "price": 36.0,
+   "t": 1798556153.6212015
   },
   "B09PKGXG88": {
    "price": 71.26,
@@ -14499,6 +14499,10 @@
   "B09L7VZTSD": {
    "price": 64.0,
    "t": 1798555538.977222
+  },
+  "B0CGFBPSZL": {
+   "price": 126.0,
+   "t": 1798556140.233375
   }
  },
  "fps": {
@@ -17762,11 +17766,12 @@
   "غطاء مقبض باب سيليكون بقاعده لاصقه، واقي مقبض|64.00": 1798555533.9153461,
   "لوحه مفاتيح وماوس العاب سلكيه s101 باضاءه خلفيه|1199.00": 1798555533.9153461,
   "منظف ومطهر ارضيات فريدا 4 لتر|188.00": 1798555840.9923897,
-  "توت ب 189ج|189.00": 1798555840.9923897
+  "توت ب 189ج|189.00": 1798555840.9923897,
+  "شاور جل نيتشر من ديفا 2 لتر|126.00": 1798556130.1484077,
+  "معطر جو ماجيك ماكسيل|36.00": 1798556130.1484077
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24537": 1798296937.389305,
    "EgyDiscounts/14565": 1798297229.703427,
    "AmazonEgyptOffers/24538": 1798298739.6864989,
    "AmazonEgyptOffers/24539": 1798299049.2255964,
@@ -18355,7 +18360,8 @@
    "Deals3alMashy/20063": 1798555229.2447555,
    "Deals3alMashy/20064": 1798555533.9153461,
    "Deals3alMashy/20065": 1798555533.9153461,
-   "Deals3alMashy/20066": 1798555533.9153461
+   "Deals3alMashy/20066": 1798555533.9153461,
+   "EgyDiscounts/14677": 1798556130.1484077
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20381,50 +20387,49 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 3860,
+    "lead_read.Mego_Reviews": 3880,
     "lead_new.Mego_Reviews": 21,
-    "lead_read.Deals3alMashy": 3900,
+    "lead_read.Deals3alMashy": 3920,
     "lead_new.Deals3alMashy": 72,
-    "lead_read.EgyDiscounts": 2487,
-    "lead_new.EgyDiscounts": 14,
-    "lead_read.AmazonEgyptOffers": 3860,
+    "lead_read.EgyDiscounts": 2501,
+    "lead_new.EgyDiscounts": 15,
+    "lead_read.AmazonEgyptOffers": 3880,
     "lead_new.AmazonEgyptOffers": 82,
-    "skip_on_channel": 34,
+    "skip_on_channel": 36,
     "direct_image_source": 72,
     "lead_published.Deals3alMashy": 41,
-    "direct_single": 72,
-    "fb_skipped_cap": 76,
+    "direct_single": 74,
+    "fb_skipped_cap": 78,
     "direct_deferred_run_cap": 69,
     "lead_published.AmazonEgyptOffers": 18,
     "direct_grouped": 7,
     "direct_skip_review": 10,
     "direct_skip_no_product": 3,
     "direct_skip_quiet": 7,
-    "direct_split": 33,
-    "direct_image_source_split": 8,
+    "direct_split": 38,
+    "direct_image_source_split": 10,
     "lead_published.Mego_Reviews": 10,
     "direct_edited_reprocess": 4,
-    "lead_published.EgyDiscounts": 10,
-    "direct_skip_duplicate_product": 2
+    "lead_published.EgyDiscounts": 12,
+    "direct_skip_duplicate_product": 3
    }
   },
   "last_run": {
-   "at": "2026-12-29T16:51:06+02:00",
+   "at": "2026-12-29T16:56:02+02:00",
    "stats": {
-    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 14,
     "lead_new.EgyDiscounts": 1,
     "direct_split": 5,
+    "skip_on_channel": 2,
+    "direct_skip_duplicate_product": 1,
     "direct_image_source_split": 2,
     "lead_published.EgyDiscounts": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -29542,6 +29547,10 @@
    "Deals3alMashy/20066": {
     "h": "047b6359be1d2464",
     "t": 1798555533.9153461
+   },
+   "EgyDiscounts/14677": {
+    "h": "3b2e42155c5b5fb6",
+    "t": 1798556130.1484077
    }
   },
   "done": {
@@ -43217,15 +43226,27 @@
     }
    },
    "EgyDiscounts/14677": {
-    "t": 1798555840.9923897,
+    "t": 1798556130.1484077,
     "deals": {
      "B08YY1F31V": {
-      "seg": "554ba5c1395b18a8",
+      "seg": "d775b9e2a693bb8e",
       "price": 188.0
      },
      "B08WJMJMVW": {
-      "seg": "981490f4bc432f6e",
+      "seg": "7b0e637063b78276",
       "price": 189.0
+     },
+     "B0CGF9ZR53": {
+      "seg": "a18d16002976971f",
+      "price": 234.0
+     },
+     "B0CGFBPSZL": {
+      "seg": "16b7089830c315e7",
+      "price": 126.0
+     },
+     "B08WJN65HC": {
+      "seg": "ad9f4fb18d821e50",
+      "price": 36.0
      }
     }
    }
@@ -43261,28 +43282,6 @@
    }
   },
   "published": {
-   "4032": {
-    "fp": "سمسم محمص 450 جرام بجوده ممتازه، محمص بعنايه|195.00",
-    "hash": "3b9ab2b9a384f8e3",
-    "t": 1798226728.1185496,
-    "asin": "B0G6Y87KSV",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0G6Y87KSV?tag=offershunte0f-21",
-    "price": 195.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4033": {
-    "fp": "مروحه عموديه محموله هاديه بدون شفرات لتكييف الهواء|780.00",
-    "hash": "e50f0eff50eece45",
-    "t": 1798227039.1904218,
-    "asin": "B092MHBYBN",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B092MHBYBN?th=1&psc=1&tag=offershunte0f-21",
-    "price": 780.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4034": {
     "fp": "جل استحمام نيتشر من ديفا، 4 لتر|234.00",
     "hash": "71dacf8f5a865169",
@@ -48758,6 +48757,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B08WJMJMVW?th=1&tag=offershunte0f-21",
     "price": 189.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4532": {
+    "fp": "شاور جل نيتشر من ديفا 2 لتر|126.00",
+    "hash": "7f3eaf9101e01bdd",
+    "t": 1798556130.1484077,
+    "asin": "B0CGFBPSZL",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0CGFBPSZL?tag=offershunte0f-21",
+    "price": 126.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4533": {
+    "fp": "معطر جو ماجيك ماكسيل|36.00",
+    "hash": "40570b975b223d29",
+    "t": 1798556130.1484077,
+    "asin": "B08WJN65HC",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B08WJN65HC?tag=offershunte0f-21",
+    "price": 36.0,
     "list_price": null,
     "disc": 0
    }
@@ -63724,6 +63745,30 @@
    "price": 189.0,
    "t": 1798555840.9923897,
    "asin": "B08WJMJMVW"
+  },
+  "B0CGFBPSZL": {
+   "tokens": [
+    "شاور",
+    "جل",
+    "نيتشر",
+    "من",
+    "ديفا",
+    "لتر"
+   ],
+   "price": 126.0,
+   "t": 1798556130.1484077,
+   "asin": "B0CGFBPSZL"
+  },
+  "B08WJN65HC": {
+   "tokens": [
+    "معطر",
+    "جو",
+    "ماجيك",
+    "ماكسيل"
+   ],
+   "price": 36.0,
+   "t": 1798556130.1484077,
+   "asin": "B08WJN65HC"
   }
  },
  "price_history": {
