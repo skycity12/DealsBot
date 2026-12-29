@@ -11282,7 +11282,7 @@
   },
   "B0GSRM9LQN": {
    "price": 399.0,
-   "t": 1797945345.723567
+   "t": 1798542655.7330265
   },
   "B084H379N4": {
    "price": 1250.0,
@@ -17605,11 +17605,11 @@
   "بن العبد ساده فاتح، 40 جرام|287.97": 1798501828.4853635,
   "بنص السعر شوكلت كادبوري 160 جم ب 89|160.00": 1798525532.3273602,
   "سيروم ذا نياسيناميد لكل انواع البشره ، 15|357.00": 1798539627.9718523,
-  "هارد ssd خارجي هيك فيجن 512 جيجا type|3260.00": 1798541731.2503986
+  "هارد ssd خارجي هيك فيجن 512 جيجا type|3260.00": 1798541731.2503986,
+  "غلايه كهرباييه زجاجيه 2 لتر 1500 واط من|399.00": 1798542648.121917
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19816": 1798283426.3592982,
    "Deals3alMashy/19817": 1798283730.4615893,
    "Deals3alMashy/19818": 1798283730.4615893,
    "Mego_Reviews/35031": 1798284627.0577366,
@@ -18187,7 +18187,8 @@
    "Mego_Reviews/35161": 1798539344.1695302,
    "Mego_Reviews/35162": 1798539955.2710874,
    "Mego_Reviews/35163": 1798539955.2710874,
-   "EgyDiscounts/14664": 1798541731.2503986
+   "EgyDiscounts/14664": 1798541731.2503986,
+   "EgyDiscounts/14665": 1798542648.121917
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20213,19 +20214,19 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 2940,
+    "lead_read.Mego_Reviews": 2960,
     "lead_new.Mego_Reviews": 12,
-    "lead_read.Deals3alMashy": 2980,
+    "lead_read.Deals3alMashy": 3000,
     "lead_new.Deals3alMashy": 27,
-    "lead_read.EgyDiscounts": 1909,
-    "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 2940,
+    "lead_read.EgyDiscounts": 1922,
+    "lead_new.EgyDiscounts": 2,
+    "lead_read.AmazonEgyptOffers": 2960,
     "lead_new.AmazonEgyptOffers": 21,
     "skip_on_channel": 13,
-    "direct_image_source": 27,
+    "direct_image_source": 28,
     "lead_published.Deals3alMashy": 15,
-    "direct_single": 23,
-    "fb_skipped_cap": 27,
+    "direct_single": 24,
+    "fb_skipped_cap": 28,
     "direct_deferred_run_cap": 10,
     "lead_published.AmazonEgyptOffers": 7,
     "direct_grouped": 5,
@@ -20236,18 +20237,22 @@
     "direct_image_source_split": 1,
     "lead_published.Mego_Reviews": 5,
     "direct_edited_reprocess": 1,
-    "lead_published.EgyDiscounts": 1
+    "lead_published.EgyDiscounts": 2
    }
   },
   "last_run": {
-   "at": "2026-12-29T13:05:36+02:00",
+   "at": "2026-12-29T13:11:04+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 12,
-    "lead_new.EgyDiscounts": 0,
+    "lead_read.EgyDiscounts": 13,
+    "lead_new.EgyDiscounts": 1,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -29105,6 +29110,10 @@
    "EgyDiscounts/14664": {
     "h": "0dd2d2d59345fabd",
     "t": 1798541731.2503986
+   },
+   "EgyDiscounts/14665": {
+    "h": "373b99f5e8064a00",
+    "t": 1798542648.121917
    }
   },
   "done": {
@@ -42154,6 +42163,15 @@
       "price": 3260.0
      }
     }
+   },
+   "EgyDiscounts/14665": {
+    "t": 1798542648.121917,
+    "deals": {
+     "B0GSRM9LQN": {
+      "seg": "ba5b6381bb342043",
+      "price": 399.0
+     }
+    }
    }
   },
   "repairs": {
@@ -42187,17 +42205,6 @@
    }
   },
   "published": {
-   "3981": {
-    "fp": "حذاء بارك st 2 0 للنساء من اديداس|1722.00",
-    "hash": "0770bb03d5884b77",
-    "t": 1798214135.1513479,
-    "asin": "B0DL7CKB9B",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DL7CKB9B?th=1&psc=1&tag=offershunte0f-21",
-    "price": 1722.0,
-    "list_price": 4049.0,
-    "disc": 57
-   },
    "3982": {
     "fp": "شهد ناجتس علي شكل ديناصور مجمد، 400 جرام|122.00",
     "hash": "cb59b334783ab041",
@@ -47684,6 +47691,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08T713Y58?tag=offershunte0f-21",
     "price": 3260.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4481": {
+    "fp": "غلايه كهرباييه زجاجيه 2 لتر 1500 واط من|399.00",
+    "hash": "0130828b555f078c",
+    "t": 1798542648.121917,
+    "asin": "B0GSRM9LQN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GSRM9LQN?tag=offershunte0f-21",
+    "price": 399.0,
     "list_price": null,
     "disc": 0
    }
@@ -61891,6 +61909,22 @@
    "price": 3260.0,
    "t": 1798541731.2503986,
    "asin": "B08T713Y58"
+  },
+  "B0GSRM9LQN": {
+   "tokens": [
+    "غلايه",
+    "كهرباييه",
+    "زجاجيه",
+    "لتر",
+    "1500",
+    "واط",
+    "من",
+    "برايم",
+    "تك"
+   ],
+   "price": 399.0,
+   "t": 1798542648.121917,
+   "asin": "B0GSRM9LQN"
   }
  },
  "price_history": {
