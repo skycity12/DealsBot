@@ -261,8 +261,8 @@
    "t": 1795452341.0967126
   },
   "B08CVSN8T1": {
-   "price": 395.22,
-   "t": 1795239436.1066203
+   "price": 250.0,
+   "t": 1798564545.6995425
   },
   "B0G2YB63SG": {
    "price": 1880.45,
@@ -14559,6 +14559,10 @@
   "grp:c54369648563fc2f": {
    "price": 1.0,
    "t": 1798564240.7464664
+  },
+  "B06Y15D1LH": {
+   "price": 612.0,
+   "t": 1798564533.3607032
   }
  },
  "fps": {
@@ -17844,7 +17848,9 @@
   "عطر كلوب دي نوي انتنس للرجال من ارماف|1432.00": 1798561850.8578966,
   "ارز بسمتي ابيض طويل الحبه 500 جرام من|61.00": 1798562130.6589572,
   "سوار من الستانلس ستيل المطلي بالذهب عيار 18|58.00": 1798562130.6589572,
-  "سالوبيت باكمام طويله مطبوع للجنسين من جونيور 6213|315.00": 1798562430.494075
+  "سالوبيت باكمام طويله مطبوع للجنسين من جونيور 6213|315.00": 1798562430.494075,
+  "سكين1004 سيروم للوجه سينتيلا اسياتيكا من مدغشقر، 3|612.00": 1798564528.1065562,
+  "مجموعه ادوات مطبخ سيليكون مكونه من ملعقه سباتولا|250.00": 1798564528.1065562
  },
  "leads": {
   "posts": {
@@ -18428,7 +18434,9 @@
    "EgyDiscounts/14686": 1798564233.1231937,
    "Mego_Reviews/35178": 1798563947.217013,
    "AmazonEgyptOffers/24706": 1798564233.1231937,
-   "AmazonEgyptOffers/24707": 1798564233.1231937
+   "AmazonEgyptOffers/24707": 1798564233.1231937,
+   "Deals3alMashy/20078": 1798564528.1065562,
+   "Deals3alMashy/20079": 1798564528.1065562
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20454,20 +20462,20 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4420,
+    "lead_read.Mego_Reviews": 4440,
     "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 4460,
-    "lead_new.Deals3alMashy": 89,
-    "lead_read.EgyDiscounts": 2916,
+    "lead_read.Deals3alMashy": 4480,
+    "lead_new.Deals3alMashy": 91,
+    "lead_read.EgyDiscounts": 2932,
     "lead_new.EgyDiscounts": 35,
-    "lead_read.AmazonEgyptOffers": 4420,
-    "lead_new.AmazonEgyptOffers": 86,
+    "lead_read.AmazonEgyptOffers": 4440,
+    "lead_new.AmazonEgyptOffers": 88,
     "skip_on_channel": 46,
-    "direct_image_source": 89,
-    "lead_published.Deals3alMashy": 51,
-    "direct_single": 95,
-    "fb_skipped_cap": 99,
-    "direct_deferred_run_cap": 83,
+    "direct_image_source": 91,
+    "lead_published.Deals3alMashy": 53,
+    "direct_single": 97,
+    "fb_skipped_cap": 101,
+    "direct_deferred_run_cap": 85,
     "lead_published.AmazonEgyptOffers": 21,
     "direct_grouped": 8,
     "direct_skip_review": 16,
@@ -20484,24 +20492,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T19:11:03+02:00",
+   "at": "2026-12-29T19:15:57+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
-    "direct_edited_reprocess": 1,
-    "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 1,
-    "direct_skip_review": 1,
-    "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
+    "lead_new.Deals3alMashy": 2,
     "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_grouped": 1,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_single": 1,
-    "direct_deferred_run_cap": 1
+    "lead_read.EgyDiscounts": 16,
+    "lead_new.EgyDiscounts": 0,
+    "lead_read.AmazonEgyptOffers": 20,
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -29737,6 +29742,14 @@
    "AmazonEgyptOffers/24707": {
     "h": "6d98a497f2073975",
     "t": 1798564233.1231937
+   },
+   "Deals3alMashy/20078": {
+    "h": "60f75d2e412644bb",
+    "t": 1798564528.1065562
+   },
+   "Deals3alMashy/20079": {
+    "h": "1eeb189d7c0ce77e",
+    "t": 1798564528.1065562
    }
   },
   "done": {
@@ -43717,6 +43730,24 @@
       "price": 35.0
      }
     }
+   },
+   "Deals3alMashy/20078": {
+    "t": 1798564528.1065562,
+    "deals": {
+     "B06Y15D1LH": {
+      "seg": "902ea5d4984e5756",
+      "price": 612.0
+     }
+    }
+   },
+   "Deals3alMashy/20079": {
+    "t": 1798564528.1065562,
+    "deals": {
+     "B08CVSN8T1": {
+      "seg": "ea2bb2dde9fceb51",
+      "price": 250.0
+     }
+    }
    }
   },
   "repairs": {
@@ -43750,28 +43781,6 @@
    }
   },
   "published": {
-   "4056": {
-    "fp": "سبراي معطر للجو من ماكسيل، رفاهيه 475 مل|40.00",
-    "hash": "7ab541798845c31a",
-    "t": 1798234226.566442,
-    "asin": "B08X65P9S4",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B08X65P9S4?tag=offershunte0f-21",
-    "price": 40.0,
-    "list_price": 70.0,
-    "disc": 42
-   },
-   "4057": {
-    "fp": "معطر للجو والاقمشه برايحه الفانيليا من موشن، 400|54.00",
-    "hash": "cdb4443ba38dc69c",
-    "t": 1798234226.566442,
-    "asin": "B0DCZG9WPN",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0DCZG9WPN?th=1&tag=offershunte0f-21",
-    "price": 54.0,
-    "list_price": 69.0,
-    "disc": 21
-   },
    "4058": {
     "fp": "معطر جو سبرايز برايحه الرومبا من ماكسيل ماجيك|40.00",
     "hash": "6402380f98e2cbac",
@@ -49249,6 +49258,28 @@
     "price": 35.0,
     "list_price": null,
     "disc": 0
+   },
+   "4556": {
+    "fp": "سكين1004 سيروم للوجه سينتيلا اسياتيكا من مدغشقر، 3|612.00",
+    "hash": "fe083877f818200f",
+    "t": 1798564528.1065562,
+    "asin": "B06Y15D1LH",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B06Y15D1LH?th=1&tag=offershunte0f-21",
+    "price": 612.0,
+    "list_price": 1755.0,
+    "disc": 65
+   },
+   "4557": {
+    "fp": "مجموعه ادوات مطبخ سيليكون مكونه من ملعقه سباتولا|250.00",
+    "hash": "420bb5da169d6292",
+    "t": 1798564528.1065562,
+    "asin": "B08CVSN8T1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08CVSN8T1?th=1&tag=offershunte0f-21",
+    "price": 250.0,
+    "list_price": 901.0,
+    "disc": 72
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -64546,6 +64577,52 @@
    "price": 315.0,
    "t": 1798562430.494075,
    "asin": "B0DHSGHBM1"
+  },
+  "B06Y15D1LH": {
+   "tokens": [
+    "سكين1004",
+    "سيروم",
+    "للوجه",
+    "سينتيلا",
+    "اسياتيكا",
+    "من",
+    "مدغشقر",
+    "38",
+    "اونصه",
+    "سايله",
+    "100",
+    "مل"
+   ],
+   "price": 612.0,
+   "t": 1798564528.1065562,
+   "asin": "B06Y15D1LH"
+  },
+  "B08CVSN8T1": {
+   "tokens": [
+    "مجموعه",
+    "ادوات",
+    "مطبخ",
+    "سيليكون",
+    "مكونه",
+    "من",
+    "ملعقه",
+    "سباتولا",
+    "مقاومه",
+    "للحراره",
+    "ومعالق",
+    "خشبيه",
+    "واواني",
+    "طهي",
+    "غير",
+    "لاصقه",
+    "بالوان",
+    "متنوعه",
+    "12",
+    "قطعه"
+   ],
+   "price": 250.0,
+   "t": 1798564528.1065562,
+   "asin": "B08CVSN8T1"
   }
  },
  "price_history": {
