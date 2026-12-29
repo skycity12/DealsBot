@@ -14599,6 +14599,10 @@
   "B0CZP3Y351": {
    "price": 560.0,
    "t": 1798566951.0741951
+  },
+  "B0HRSB3QH1": {
+   "price": 399.0,
+   "t": 1798567239.9706204
   }
  },
  "fps": {
@@ -17898,11 +17902,11 @@
   "مكواه فرد الشعر بحراره عاليه 245 ميويه|249.00": 1798566031.211544,
   "محضر طعام سلسله 5000 750 وات، سعه بوله|3900.00": 1798566330.7807586,
   "ارفف تخزين قابله للطي من 5 طبقات ،|1394.00": 1798566632.711948,
-  "تيشرت رياضي بلون اسود للنساء من اديداس|560.00": 1798566943.9842346
+  "تيشرت رياضي بلون اسود للنساء من اديداس|560.00": 1798566943.9842346,
+  "طقم ملابس داخليه طويله من القطن الستريتش للنساء،|399.00": 1798567232.7933278
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24559": 1798308034.3927548,
    "Mego_Reviews/35047": 1798308625.9889235,
    "AmazonEgyptOffers/24560": 1798308329.347536,
    "Mego_Reviews/35049": 1798308625.9889235,
@@ -18497,7 +18501,8 @@
    "Deals3alMashy/20089": 1798566330.7807586,
    "AmazonEgyptOffers/24712": 1798566330.7807586,
    "Deals3alMashy/20090": 1798566632.711948,
-   "Deals3alMashy/20091": 1798566943.9842346
+   "Deals3alMashy/20091": 1798566943.9842346,
+   "Deals3alMashy/20092": 1798567232.7933278
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20523,19 +20528,19 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4600,
+    "lead_read.Mego_Reviews": 4620,
     "lead_new.Mego_Reviews": 32,
-    "lead_read.Deals3alMashy": 4640,
-    "lead_new.Deals3alMashy": 104,
-    "lead_read.EgyDiscounts": 3060,
+    "lead_read.Deals3alMashy": 4660,
+    "lead_new.Deals3alMashy": 105,
+    "lead_read.EgyDiscounts": 3076,
     "lead_new.EgyDiscounts": 35,
-    "lead_read.AmazonEgyptOffers": 4600,
+    "lead_read.AmazonEgyptOffers": 4620,
     "lead_new.AmazonEgyptOffers": 102,
     "skip_on_channel": 52,
-    "direct_image_source": 103,
-    "lead_published.Deals3alMashy": 61,
-    "direct_single": 109,
-    "fb_skipped_cap": 112,
+    "direct_image_source": 104,
+    "lead_published.Deals3alMashy": 62,
+    "direct_single": 110,
+    "fb_skipped_cap": 113,
     "direct_deferred_run_cap": 95,
     "lead_published.AmazonEgyptOffers": 24,
     "direct_grouped": 8,
@@ -20554,7 +20559,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T19:55:59+02:00",
+   "at": "2026-12-29T20:00:48+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -29891,6 +29896,10 @@
    "Deals3alMashy/20091": {
     "h": "0a4aff05a59824f5",
     "t": 1798566943.9842346
+   },
+   "Deals3alMashy/20092": {
+    "h": "035d74a107e466fe",
+    "t": 1798567232.7933278
    }
   },
   "done": {
@@ -44069,6 +44078,15 @@
       "price": 560.0
      }
     }
+   },
+   "Deals3alMashy/20092": {
+    "t": 1798567232.7933278,
+    "deals": {
+     "B0HRSB3QH1": {
+      "seg": "b9a86e5350cfabec",
+      "price": 399.0
+     }
+    }
    }
   },
   "repairs": {
@@ -44102,17 +44120,6 @@
    }
   },
   "published": {
-   "4070": {
-    "fp": "حلاوه طحينيه من الميزان، 900 جرام|129.99",
-    "hash": "8a06b6b2c53e3b12",
-    "t": 1798236334.6993585,
-    "asin": "B0BTMJ6S8J",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BTMJ6S8J?tag=offershunte0f-21",
-    "price": 129.99,
-    "list_price": null,
-    "disc": 0
-   },
    "4071": {
     "fp": "زجاجه مياه معزوله بالتفريغ من الفولاذ المقاوم للصدا|198.00",
     "hash": "216e62378a164009",
@@ -49601,6 +49608,17 @@
     "price": 560.0,
     "list_price": 1999.0,
     "disc": 71
+   },
+   "4570": {
+    "fp": "طقم ملابس داخليه طويله من القطن الستريتش للنساء،|399.00",
+    "hash": "db0eb5ef261e9095",
+    "t": 1798567232.7933278,
+    "asin": "B0HRSB3QH1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HRSB3QH1?th=1&psc=1&tag=offershunte0f-21",
+    "price": 399.0,
+    "list_price": 586.0,
+    "disc": 31
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -65155,6 +65173,24 @@
    "price": 560.0,
    "t": 1798566943.9842346,
    "asin": "B0CZP3Y351"
+  },
+  "B0HRSB3QH1": {
+   "tokens": [
+    "طقم",
+    "ملابس",
+    "داخليه",
+    "طويله",
+    "من",
+    "القطن",
+    "الستريتش",
+    "للنساء",
+    "طبقه",
+    "اساسيه",
+    "للشتاء"
+   ],
+   "price": 399.0,
+   "t": 1798567232.7933278,
+   "asin": "B0HRSB3QH1"
   }
  },
  "price_history": {
