@@ -14863,6 +14863,14 @@
   "B0H1J6RYZR": {
    "price": 4276.0,
    "t": 1798583743.4088533
+  },
+  "B0GGJHGJZF": {
+   "price": 127.31,
+   "t": 1798584038.576435
+  },
+  "B09N7DMJJS": {
+   "price": 163.87,
+   "t": 1798584054.6808965
   }
  },
  "fps": {
@@ -18247,11 +18255,12 @@
   "جل استحمام برايحه جوز الهند، 3 لتر|170.10": 1798583428.6839058,
   "جل استحمام ديفا بيوتي 1 لتر|63.00": 1798583428.6839058,
   "شوكولاته بالحليب نابوليتين من اولكر 33 جرام|156.00": 1798583727.3342202,
-  "دراجه تمرين هادور mk b001 من ديربي سبورت|4276.00": 1798583727.3342202
+  "دراجه تمرين هادور mk b001 من ديربي سبورت|4276.00": 1798583727.3342202,
+  "جلامور دي نور تونر بفيتامين سي 220 مل|127.31": 1798584030.7209375,
+  "شنطه تبريد صغيره قابله للطي للجنسين من مينترا،|163.87": 1798584030.7209375
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35059": 1798324829.601539,
    "Deals3alMashy/19870": 1798325146.4616866,
    "Deals3alMashy/19871": 1798326330.1759188,
    "Mego_Reviews/35060": 1798326927.257648,
@@ -18908,7 +18917,10 @@
    "AmazonEgyptOffers/24746": 1798583428.6839058,
    "AmazonEgyptOffers/24747": 1798583428.6839058,
    "Deals3alMashy/20146": 1798583727.3342202,
-   "Deals3alMashy/20147": 1798583727.3342202
+   "Deals3alMashy/20147": 1798583727.3342202,
+   "AmazonEgyptOffers/24748": 1798584030.7209375,
+   "AmazonEgyptOffers/24749": 1798584030.7209375,
+   "AmazonEgyptOffers/24750": 1798584030.7209375
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20934,22 +20946,22 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 152,
+    "lead_read.Mego_Reviews": 171,
     "lead_new.Mego_Reviews": 3,
-    "direct_image_source": 14,
+    "direct_image_source": 16,
     "lead_published.Mego_Reviews": 3,
-    "direct_single": 13,
-    "fb_skipped_cap": 16,
-    "lead_read.Deals3alMashy": 152,
+    "direct_single": 15,
+    "fb_skipped_cap": 18,
+    "lead_read.Deals3alMashy": 171,
     "lead_new.Deals3alMashy": 11,
-    "lead_read.EgyDiscounts": 140,
+    "lead_read.EgyDiscounts": 158,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 160,
-    "lead_new.AmazonEgyptOffers": 44,
-    "lead_published.AmazonEgyptOffers": 6,
+    "lead_read.AmazonEgyptOffers": 180,
+    "lead_new.AmazonEgyptOffers": 47,
+    "lead_published.AmazonEgyptOffers": 8,
     "direct_deferred_run_cap": 40,
     "direct_edited_reprocess": 1,
-    "skip_on_channel": 4,
+    "skip_on_channel": 5,
     "direct_split": 2,
     "direct_image_source_split": 2,
     "lead_published.Deals3alMashy": 7,
@@ -20957,21 +20969,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T00:35:59+02:00",
+   "at": "2026-12-30T00:41:01+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 19,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "direct_deferred_run_cap": 2
+    "lead_new.AmazonEgyptOffers": 3,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "skip_on_channel": 1
    }
   },
   "block_log": [
@@ -30763,6 +30775,18 @@
    "Deals3alMashy/20147": {
     "h": "88e599ba2732167d",
     "t": 1798583727.3342202
+   },
+   "AmazonEgyptOffers/24748": {
+    "h": "1c3effaac730ef48",
+    "t": 1798584030.7209375
+   },
+   "AmazonEgyptOffers/24749": {
+    "h": "51658bfeb598efc7",
+    "t": 1798584030.7209375
+   },
+   "AmazonEgyptOffers/24750": {
+    "h": "3a01249c424e94b1",
+    "t": 1798584030.7209375
    }
   },
   "done": {
@@ -46088,6 +46112,33 @@
       "price": 4276.0
      }
     }
+   },
+   "AmazonEgyptOffers/24748": {
+    "t": 1798584030.7209375,
+    "deals": {
+     "B0GGJHGJZF": {
+      "seg": "1d5f9ae754cdaa7a",
+      "price": 127.31
+     }
+    }
+   },
+   "AmazonEgyptOffers/24749": {
+    "t": 1798584030.7209375,
+    "deals": {
+     "B083B5P2X7": {
+      "seg": "e8f933ef7287a440",
+      "price": 768.14
+     }
+    }
+   },
+   "AmazonEgyptOffers/24750": {
+    "t": 1798584030.7209375,
+    "deals": {
+     "B09N7DMJJS": {
+      "seg": "debe9fab19eede77",
+      "price": 163.87
+     }
+    }
    }
   },
   "repairs": {
@@ -46121,28 +46172,6 @@
    }
   },
   "published": {
-   "4169": {
-    "fp": "لعبه للاطفال بخامات محترمه وعربيه معنديه|208.00",
-    "hash": "79e96b285312ff64",
-    "t": 1798308329.347536,
-    "asin": "B09YV7YHGV",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09YV7YHGV?tag=offershunte0f-21",
-    "price": 208.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4170": {
-    "fp": "منظف الوجه المايي ومزيل المكياج اليومي ميسيلار من|246.00",
-    "hash": "7010e12a20e0d92b",
-    "t": 1798308329.347536,
-    "asin": "B07BXZSCRL",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07BXZSCRL?th=1&tag=offershunte0f-21",
-    "price": 246.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4171": {
     "fp": "20 بطاريه كاميليون aa|99.00",
     "hash": "fa6a9207f9a4112e",
@@ -51618,6 +51647,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0H1J6RYZR?tag=offershunte0f-21",
     "price": 4276.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4669": {
+    "fp": "جلامور دي نور تونر بفيتامين سي 220 مل|127.31",
+    "hash": "7927ef506fe3da61",
+    "t": 1798584030.7209375,
+    "asin": "B0GGJHGJZF",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GGJHGJZF?tag=offershunte0f-21",
+    "price": 127.31,
+    "list_price": null,
+    "disc": 0
+   },
+   "4670": {
+    "fp": "شنطه تبريد صغيره قابله للطي للجنسين من مينترا،|163.87",
+    "hash": "7bec497c1dbb98b1",
+    "t": 1798584030.7209375,
+    "asin": "B09N7DMJJS",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09N7DMJJS?tag=offershunte0f-21",
+    "price": 163.87,
     "list_price": null,
     "disc": 0
    }
@@ -68666,6 +68717,43 @@
    "price": 4276.0,
    "t": 1798583727.3342202,
    "asin": "B0H1J6RYZR"
+  },
+  "B0GGJHGJZF": {
+   "tokens": [
+    "جلامور",
+    "دي",
+    "نور",
+    "تونر",
+    "بفيتامين",
+    "سي",
+    "220",
+    "مل"
+   ],
+   "price": 127.31,
+   "t": 1798584030.7209375,
+   "asin": "B0GGJHGJZF"
+  },
+  "B09N7DMJJS": {
+   "tokens": [
+    "شنطه",
+    "تبريد",
+    "صغيره",
+    "قابله",
+    "للطي",
+    "للجنسين",
+    "من",
+    "مينترا",
+    "لون",
+    "ازرق",
+    "مقاس",
+    "26",
+    "17x",
+    "16",
+    "سم"
+   ],
+   "price": 163.87,
+   "t": 1798584030.7209375,
+   "asin": "B09N7DMJJS"
   }
  },
  "price_history": {
