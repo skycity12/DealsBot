@@ -14719,6 +14719,10 @@
   "B0F1V543YJ": {
    "price": 219.0,
    "t": 1798574765.3310833
+  },
+  "B0DVZQCKCS": {
+   "price": 4508.0,
+   "t": 1798575648.3911972
   }
  },
  "fps": {
@@ -18057,7 +18061,8 @@
   "كابل من انكر بطول 900 مليمتر نوع usb|179.00": 1798574431.8570163,
   "صندوق موسيقي مزخرف بنمط ماكينه خياطه كلاسيكيه معتقه|459.00": 1798574431.8570163,
   "بلوفر للرجال باكمام قصيره وياقه مرتفعه من اندورا|204.00": 1798574742.9293256,
-  "سيروم من ناينتايمز لعلاج البشره الجافه وتوفير ترطيب|219.00": 1798574742.9293256
+  "سيروم من ناينتايمز لعلاج البشره الجافه وتوفير ترطيب|219.00": 1798574742.9293256,
+  "مبرد مياه، 3 حنفيات، ساخن بارد عادي موديل|4508.00": 1798575643.4243605
  },
  "leads": {
   "posts": {
@@ -18682,7 +18687,8 @@
    "Deals3alMashy/20120": 1798574431.8570163,
    "Deals3alMashy/20121": 1798574742.9293256,
    "Deals3alMashy/20122": 1798575030.87469,
-   "Deals3alMashy/20123": 1798575329.6244044
+   "Deals3alMashy/20123": 1798575329.6244044,
+   "Mego_Reviews/35184": 1798575643.4243605
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20708,19 +20714,19 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 5160,
-    "lead_new.Mego_Reviews": 34,
-    "lead_read.Deals3alMashy": 5480,
+    "lead_read.Mego_Reviews": 5180,
+    "lead_new.Mego_Reviews": 35,
+    "lead_read.Deals3alMashy": 5500,
     "lead_new.Deals3alMashy": 145,
-    "lead_read.EgyDiscounts": 3532,
+    "lead_read.EgyDiscounts": 3549,
     "lead_new.EgyDiscounts": 45,
-    "lead_read.AmazonEgyptOffers": 5280,
+    "lead_read.AmazonEgyptOffers": 5300,
     "lead_new.AmazonEgyptOffers": 204,
     "skip_on_channel": 66,
-    "direct_image_source": 143,
+    "direct_image_source": 144,
     "lead_published.Deals3alMashy": 87,
-    "direct_single": 150,
-    "fb_skipped_cap": 158,
+    "direct_single": 151,
+    "fb_skipped_cap": 159,
     "direct_deferred_run_cap": 191,
     "lead_published.AmazonEgyptOffers": 40,
     "direct_grouped": 13,
@@ -20729,7 +20735,7 @@
     "direct_skip_quiet": 7,
     "direct_split": 98,
     "direct_image_source_split": 21,
-    "lead_published.Mego_Reviews": 17,
+    "lead_published.Mego_Reviews": 18,
     "direct_edited_reprocess": 9,
     "lead_published.EgyDiscounts": 19,
     "direct_skip_duplicate_product": 10,
@@ -20741,13 +20747,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T22:15:33+02:00",
+   "at": "2026-12-29T22:20:57+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_skip_review": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -30311,6 +30320,10 @@
    "Deals3alMashy/20123": {
     "h": "eccfaa04d72ce3f3",
     "t": 1798575329.6244044
+   },
+   "Mego_Reviews/35184": {
+    "h": "e79bf7180999a811",
+    "t": 1798575643.4243605
    }
   },
   "done": {
@@ -45043,6 +45056,15 @@
       "price": 1093.0
      }
     }
+   },
+   "Mego_Reviews/35184": {
+    "t": 1798575643.4243605,
+    "deals": {
+     "B0DVZQCKCS": {
+      "seg": "0d4b778c16c01050",
+      "price": 4508.0
+     }
+    }
    }
   },
   "repairs": {
@@ -45076,17 +45098,6 @@
    }
   },
   "published": {
-   "4116": {
-    "fp": "ميني بليندر كوب عصير المنزليه المحموله خلاط لاسلكي|450.00",
-    "hash": "14f2a16e236f0173",
-    "t": 1798292132.2219212,
-    "asin": "B0CD39DYGX",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CD39DYGX?tag=offershunte0f-21",
-    "price": 450.0,
-    "list_price": 700.0,
-    "disc": 35
-   },
    "4117": {
     "fp": "جيلي كريم بالكولاجين والنياسيناميد لمكافحه الشيخوخه من ميديكيوب|799.00",
     "hash": "8c95571eb7e07f0e",
@@ -50575,6 +50586,17 @@
     "price": 219.0,
     "list_price": 429.0,
     "disc": 48
+   },
+   "4616": {
+    "fp": "مبرد مياه، 3 حنفيات، ساخن بارد عادي موديل|4508.00",
+    "hash": "8af882121ae458a7",
+    "t": 1798575643.4243605,
+    "asin": "B0DVZQCKCS",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DVZQCKCS?psc=1&tag=offershunte0f-21",
+    "price": 4508.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -66970,6 +66992,28 @@
    "price": 219.0,
    "t": 1798574742.9293256,
    "asin": "B0F1V543YJ"
+  },
+  "B0DVZQCKCS": {
+   "tokens": [
+    "مبرد",
+    "مياه",
+    "حنفيات",
+    "ساخن",
+    "بارد",
+    "عادي",
+    "موديل",
+    "st",
+    "6505",
+    "hs",
+    "من",
+    "winning",
+    "star",
+    "كباس",
+    "فرنسي"
+   ],
+   "price": 4508.0,
+   "t": 1798575643.4243605,
+   "asin": "B0DVZQCKCS"
   }
  },
  "price_history": {
