@@ -5369,8 +5369,8 @@
    "t": 1796567497.756177
   },
   "B087TTC9SN": {
-   "price": 51.99,
-   "t": 1797963648.6677911
+   "price": 51.0,
+   "t": 1798543536.245552
   },
   "B07F5ZTB58": {
    "price": 159.0,
@@ -17606,7 +17606,8 @@
   "بنص السعر شوكلت كادبوري 160 جم ب 89|160.00": 1798525532.3273602,
   "سيروم ذا نياسيناميد لكل انواع البشره ، 15|357.00": 1798539627.9718523,
   "هارد ssd خارجي هيك فيجن 512 جيجا type|3260.00": 1798541731.2503986,
-  "غلايه كهرباييه زجاجيه 2 لتر 1500 واط من|399.00": 1798542648.121917
+  "غلايه كهرباييه زجاجيه 2 لتر 1500 واط من|399.00": 1798542648.121917,
+  "ربع كيلو شاي ناعم العروسه|51.00": 1798543528.7785735
  },
  "leads": {
   "posts": {
@@ -18186,7 +18187,11 @@
    "Mego_Reviews/35162": 1798539955.2710874,
    "Mego_Reviews/35163": 1798539955.2710874,
    "EgyDiscounts/14664": 1798541731.2503986,
-   "EgyDiscounts/14665": 1798542648.121917
+   "EgyDiscounts/14665": 1798542648.121917,
+   "Mego_Reviews/35164": 1798543528.7785735,
+   "Mego_Reviews/35165": 1798543528.7785735,
+   "EgyDiscounts/14666": 1798543528.7785735,
+   "EgyDiscounts/14667": 1798543528.7785735
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20212,18 +20217,18 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 3000,
-    "lead_new.Mego_Reviews": 12,
-    "lead_read.Deals3alMashy": 3040,
+    "lead_read.Mego_Reviews": 3020,
+    "lead_new.Mego_Reviews": 14,
+    "lead_read.Deals3alMashy": 3060,
     "lead_new.Deals3alMashy": 27,
-    "lead_read.EgyDiscounts": 1948,
-    "lead_new.EgyDiscounts": 2,
-    "lead_read.AmazonEgyptOffers": 3000,
+    "lead_read.EgyDiscounts": 1962,
+    "lead_new.EgyDiscounts": 4,
+    "lead_read.AmazonEgyptOffers": 3020,
     "lead_new.AmazonEgyptOffers": 21,
-    "skip_on_channel": 13,
-    "direct_image_source": 28,
+    "skip_on_channel": 17,
+    "direct_image_source": 29,
     "lead_published.Deals3alMashy": 15,
-    "direct_single": 24,
+    "direct_single": 25,
     "fb_skipped_cap": 28,
     "direct_deferred_run_cap": 10,
     "lead_published.AmazonEgyptOffers": 7,
@@ -20231,22 +20236,27 @@
     "direct_skip_review": 2,
     "direct_skip_no_product": 2,
     "direct_skip_quiet": 7,
-    "direct_split": 2,
+    "direct_split": 4,
     "direct_image_source_split": 1,
-    "lead_published.Mego_Reviews": 5,
+    "lead_published.Mego_Reviews": 6,
     "direct_edited_reprocess": 1,
     "lead_published.EgyDiscounts": 2
    }
   },
   "last_run": {
-   "at": "2026-12-29T13:20:33+02:00",
+   "at": "2026-12-29T13:26:10+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "skip_on_channel": 4,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 13,
-    "lead_new.EgyDiscounts": 0,
+    "lead_read.EgyDiscounts": 14,
+    "lead_new.EgyDiscounts": 2,
+    "direct_split": 2,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -29108,6 +29118,22 @@
    "EgyDiscounts/14665": {
     "h": "373b99f5e8064a00",
     "t": 1798542648.121917
+   },
+   "Mego_Reviews/35164": {
+    "h": "1704fb8b0cbdd8ef",
+    "t": 1798543528.7785735
+   },
+   "Mego_Reviews/35165": {
+    "h": "70be3d0a8511e7f4",
+    "t": 1798543528.7785735
+   },
+   "EgyDiscounts/14666": {
+    "h": "75363b2d1b151f9c",
+    "t": 1798543528.7785735
+   },
+   "EgyDiscounts/14667": {
+    "h": "060f3ea2d1c335d3",
+    "t": 1798543528.7785735
    }
   },
   "done": {
@@ -42166,6 +42192,46 @@
       "price": 399.0
      }
     }
+   },
+   "Mego_Reviews/35164": {
+    "t": 1798543528.7785735,
+    "deals": {
+     "B087TTC9SN": {
+      "seg": "ba90ca32a17ffd5b",
+      "price": 51.0
+     }
+    }
+   },
+   "Mego_Reviews/35165": {
+    "t": 1798543528.7785735,
+    "deals": {
+     "B0FKKK4199": {
+      "seg": "27389187e616bf3d",
+      "price": 808.0
+     }
+    }
+   },
+   "EgyDiscounts/14666": {
+    "t": 1798543528.7785735,
+    "deals": {
+     "B0FKKRVV9V": {
+      "seg": "80f259b48345a67b",
+      "price": 809.0
+     },
+     "B0FKKK4199": {
+      "seg": "355472cde50974be",
+      "price": 404.0
+     }
+    }
+   },
+   "EgyDiscounts/14667": {
+    "t": 1798543528.7785735,
+    "deals": {
+     "B075FR8B68": {
+      "seg": "fabefc119ff7e38c",
+      "price": 155.0
+     }
+    }
    }
   },
   "repairs": {
@@ -42199,17 +42265,6 @@
    }
   },
   "published": {
-   "3982": {
-    "fp": "شهد ناجتس علي شكل ديناصور مجمد، 400 جرام|122.00",
-    "hash": "cb59b334783ab041",
-    "t": 1798214431.3498075,
-    "asin": "B0FWK7216C",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FWK7216C?tag=offershunte0f-21",
-    "price": 122.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3983": {
     "fp": "نفس عرض كارفور 317ج|317.00",
     "hash": "e80800bcc8b84a18",
@@ -47696,6 +47751,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0GSRM9LQN?tag=offershunte0f-21",
     "price": 399.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4482": {
+    "fp": "ربع كيلو شاي ناعم العروسه|51.00",
+    "hash": "b81058995c69ad40",
+    "t": 1798543528.7785735,
+    "asin": "B087TTC9SN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B087TTC9SN?th=1&tag=offershunte0f-21",
+    "price": 51.0,
     "list_price": null,
     "disc": 0
    }
@@ -61919,6 +61985,18 @@
    "price": 399.0,
    "t": 1798542648.121917,
    "asin": "B0GSRM9LQN"
+  },
+  "B087TTC9SN": {
+   "tokens": [
+    "ربع",
+    "كيلو",
+    "شاي",
+    "ناعم",
+    "العروسه"
+   ],
+   "price": 51.0,
+   "t": 1798543528.7785735,
+   "asin": "B087TTC9SN"
   }
  },
  "price_history": {
