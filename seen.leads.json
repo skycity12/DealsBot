@@ -14435,6 +14435,14 @@
   "B0BCYYW5LN": {
    "price": 299.0,
    "t": 1798547759.43342
+  },
+  "B09TPZ29YR": {
+   "price": 99.0,
+   "t": 1798548034.6302848
+  },
+  "B0D6724631": {
+   "price": 239.0,
+   "t": 1798548046.4213188
   }
  },
  "fps": {
@@ -17667,7 +17675,9 @@
   "سويت شيرت بغطاء للراس للنساء من كوتون مقاس|517.00": 1798547131.278424,
   "منظف متعدد الاغراض اكوا من ديتول، 1 3|353.00": 1798547433.3092208,
   "شريط اضاءه led من اكسوافا، مع مقبس كهربايي|197.00": 1798547742.3399804,
-  "بلوفر بيسيك برقبه دايريه وقصه عادي ه للرجال|299.00": 1798547742.3399804
+  "بلوفر بيسيك برقبه دايريه وقصه عادي ه للرجال|299.00": 1798547742.3399804,
+  "جل ملابس اول رينول 2 كجم|99.00": 1798548028.9094253,
+  "ايفلين كوزمتيكس كريم مرطب احترافي للوجه بعامل حمايه|239.00": 1798548028.9094253
  },
  "leads": {
   "posts": {
@@ -18256,7 +18266,9 @@
    "Deals3alMashy/20042": 1798547433.3092208,
    "Deals3alMashy/20043": 1798547433.3092208,
    "Deals3alMashy/20044": 1798547742.3399804,
-   "Deals3alMashy/20045": 1798547742.3399804
+   "Deals3alMashy/20045": 1798547742.3399804,
+   "Mego_Reviews/35168": 1798548028.9094253,
+   "Deals3alMashy/20046": 1798548028.9094253
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20282,48 +20294,53 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 3320,
-    "lead_new.Mego_Reviews": 16,
-    "lead_read.Deals3alMashy": 3360,
-    "lead_new.Deals3alMashy": 39,
-    "lead_read.EgyDiscounts": 2151,
+    "lead_read.Mego_Reviews": 3340,
+    "lead_new.Mego_Reviews": 17,
+    "lead_read.Deals3alMashy": 3380,
+    "lead_new.Deals3alMashy": 44,
+    "lead_read.EgyDiscounts": 2163,
     "lead_new.EgyDiscounts": 7,
-    "lead_read.AmazonEgyptOffers": 3320,
-    "lead_new.AmazonEgyptOffers": 32,
+    "lead_read.AmazonEgyptOffers": 3340,
+    "lead_new.AmazonEgyptOffers": 38,
     "skip_on_channel": 19,
-    "direct_image_source": 42,
-    "lead_published.Deals3alMashy": 24,
-    "direct_single": 38,
-    "fb_skipped_cap": 42,
-    "direct_deferred_run_cap": 21,
+    "direct_image_source": 43,
+    "lead_published.Deals3alMashy": 25,
+    "direct_single": 40,
+    "fb_skipped_cap": 44,
+    "direct_deferred_run_cap": 31,
     "lead_published.AmazonEgyptOffers": 10,
     "direct_grouped": 6,
     "direct_skip_review": 6,
     "direct_skip_no_product": 2,
     "direct_skip_quiet": 7,
-    "direct_split": 10,
-    "direct_image_source_split": 2,
-    "lead_published.Mego_Reviews": 7,
+    "direct_split": 12,
+    "direct_image_source_split": 3,
+    "lead_published.Mego_Reviews": 8,
     "direct_edited_reprocess": 2,
-    "lead_published.EgyDiscounts": 3
+    "lead_published.EgyDiscounts": 3,
+    "direct_skip_duplicate_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-29T14:36:10+02:00",
+   "at": "2026-12-29T14:41:08+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 5,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
+    "lead_new.Mego_Reviews": 1,
+    "direct_split": 2,
+    "direct_image_source_split": 1,
+    "lead_published.Mego_Reviews": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 8,
+    "direct_skip_duplicate_product": 1,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 5,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_deferred_run_cap": 10,
     "lead_read.EgyDiscounts": 12,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 5
+    "lead_new.AmazonEgyptOffers": 6
    }
   },
   "block_log": [
@@ -29263,6 +29280,14 @@
    "Deals3alMashy/20045": {
     "h": "0ad70498abcd1d99",
     "t": 1798547742.3399804
+   },
+   "Mego_Reviews/35168": {
+    "h": "0f89e5720c31cf96",
+    "t": 1798548028.9094253
+   },
+   "Deals3alMashy/20046": {
+    "h": "6620690fd7e43743",
+    "t": 1798548028.9094253
    }
   },
   "done": {
@@ -42513,6 +42538,28 @@
       "price": 299.0
      }
     }
+   },
+   "Mego_Reviews/35168": {
+    "t": 1798548028.9094253,
+    "deals": {
+     "B09TPZ29YR": {
+      "seg": "5d91d12d9fed7b1f",
+      "price": 99.0
+     },
+     "B091NYFVWK": {
+      "seg": "a8ad2ef60610a8ab",
+      "price": 70.0
+     }
+    }
+   },
+   "Deals3alMashy/20046": {
+    "t": 1798548028.9094253,
+    "deals": {
+     "B0D6724631": {
+      "seg": "eab929cdb667e066",
+      "price": 239.0
+     }
+    }
    }
   },
   "repairs": {
@@ -42546,28 +42593,6 @@
    }
   },
   "published": {
-   "3997": {
-    "fp": "غطاء سياره ووتربروف اوبل جراند لاند|674.86",
-    "hash": "89478057b0f11ab1",
-    "t": 1798217128.390885,
-    "asin": "B091FC97TD",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B091FC97TD?tag=offershunte0f-21",
-    "price": 674.86,
-    "list_price": null,
-    "disc": 0
-   },
-   "3998": {
-    "fp": "بلوفر برقبه v من اندورا للرجال|240.00",
-    "hash": "ff55b87402bf0db5",
-    "t": 1798217128.390885,
-    "asin": "B0DHRXGGJ4",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DHRXGGJ4?th=1&psc=1&tag=offershunte0f-21",
-    "price": 240.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3999": {
     "fp": "قطعه لصاحب النصيب امازون عماله تنقط العروض واحده|148.00",
     "hash": "a2954c946fe32119",
@@ -48045,6 +48070,28 @@
     "price": 299.0,
     "list_price": 520.0,
     "disc": 42
+   },
+   "4497": {
+    "fp": "جل ملابس اول رينول 2 كجم|99.00",
+    "hash": "883c6c56472ed14a",
+    "t": 1798548028.9094253,
+    "asin": "B09TPZ29YR",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B09TPZ29YR?tag=offershunte0f-21",
+    "price": 99.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4498": {
+    "fp": "ايفلين كوزمتيكس كريم مرطب احترافي للوجه بعامل حمايه|239.00",
+    "hash": "37d295694300f5af",
+    "t": 1798548028.9094253,
+    "asin": "B0D6724631",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D6724631?tag=offershunte0f-21",
+    "price": 239.0,
+    "list_price": 499.0,
+    "disc": 52
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -62478,6 +62525,42 @@
    "price": 299.0,
    "t": 1798547742.3399804,
    "asin": "B0BCYYW5LN"
+  },
+  "B09TPZ29YR": {
+   "tokens": [
+    "جل",
+    "ملابس",
+    "اول",
+    "رينول",
+    "كجم"
+   ],
+   "price": 99.0,
+   "t": 1798548028.9094253,
+   "asin": "B09TPZ29YR"
+  },
+  "B0D6724631": {
+   "tokens": [
+    "ايفلين",
+    "كوزمتيكس",
+    "كريم",
+    "مرطب",
+    "احترافي",
+    "للوجه",
+    "بعامل",
+    "حمايه",
+    "من",
+    "الشمس",
+    "50",
+    "مع",
+    "حمض",
+    "الهيالورونيك",
+    "والصبار",
+    "30",
+    "ملليلتر"
+   ],
+   "price": 239.0,
+   "t": 1798548028.9094253,
+   "asin": "B0D6724631"
   }
  },
  "price_history": {
