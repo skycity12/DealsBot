@@ -14791,6 +14791,14 @@
   "B0DVT5QFW5": {
    "price": 572.45,
    "t": 1798579856.6001348
+  },
+  "B0G49CPFHJ": {
+   "price": 2706.0,
+   "t": 1798580134.3287904
+  },
+  "B0CQYTWW7B": {
+   "price": 192.0,
+   "t": 1798580145.4071343
   }
  },
  "fps": {
@@ -18154,12 +18162,12 @@
   "بوتجاز غاز مسطح built in مقاس 90 سم|13139.00": 1798579533.9714105,
   "لايت شفت من اديداس|1806.00": 1798579533.9714105,
   "مضخه ثدي يدويه كلاسيكيه من شيكو|891.48": 1798579829.6240332,
-  "ماكينه صنع الساندويتشات من ويننج ستار، st 9302|572.45": 1798579829.6240332
+  "ماكينه صنع الساندويتشات من ويننج ستار، st 9302|572.45": 1798579829.6240332,
+  "محضر طعام سوكاني ديجيتال 7 1 1500وات 2لتر|2706.00": 1798580129.601733,
+  "مكواه شعر سوكاني sk 1932 باللون الازرق|192.00": 1798580129.601733
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19867": 1798320929.114036,
-   "Deals3alMashy/19868": 1798320929.114036,
    "Mego_Reviews/35057": 1798321833.7446084,
    "EgyDiscounts/14572": 1798321833.7446084,
    "AmazonEgyptOffers/24580": 1798322729.8597856,
@@ -18795,7 +18803,9 @@
    "Deals3alMashy/20137": 1798579829.6240332,
    "AmazonEgyptOffers/24735": 1798579829.6240332,
    "AmazonEgyptOffers/24736": 1798579829.6240332,
-   "AmazonEgyptOffers/24737": 1798579829.6240332
+   "AmazonEgyptOffers/24737": 1798579829.6240332,
+   "Mego_Reviews/35196": 1798580129.601733,
+   "Mego_Reviews/35197": 1798580129.601733
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20821,20 +20831,20 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 5459,
-    "lead_new.Mego_Reviews": 45,
-    "lead_read.Deals3alMashy": 5993,
-    "lead_new.Deals3alMashy": 164,
-    "lead_read.EgyDiscounts": 3787,
+    "lead_read.Mego_Reviews": 5478,
+    "lead_new.Mego_Reviews": 47,
+    "lead_read.Deals3alMashy": 6012,
+    "lead_new.Deals3alMashy": 165,
+    "lead_read.EgyDiscounts": 3804,
     "lead_new.EgyDiscounts": 52,
-    "lead_read.AmazonEgyptOffers": 5580,
-    "lead_new.AmazonEgyptOffers": 218,
+    "lead_read.AmazonEgyptOffers": 5600,
+    "lead_new.AmazonEgyptOffers": 221,
     "skip_on_channel": 81,
-    "direct_image_source": 164,
+    "direct_image_source": 166,
     "lead_published.Deals3alMashy": 96,
-    "direct_single": 176,
-    "fb_skipped_cap": 185,
-    "direct_deferred_run_cap": 213,
+    "direct_single": 178,
+    "fb_skipped_cap": 187,
+    "direct_deferred_run_cap": 217,
     "lead_published.AmazonEgyptOffers": 43,
     "direct_grouped": 14,
     "direct_skip_review": 32,
@@ -20842,7 +20852,7 @@
     "direct_skip_quiet": 7,
     "direct_split": 160,
     "direct_image_source_split": 27,
-    "lead_published.Mego_Reviews": 26,
+    "lead_published.Mego_Reviews": 28,
     "direct_edited_reprocess": 9,
     "lead_published.EgyDiscounts": 25,
     "direct_skip_duplicate_product": 11,
@@ -20854,25 +20864,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T23:31:10+02:00",
+   "at": "2026-12-29T23:36:03+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 2,
-    "direct_split": 9,
-    "direct_skip_review": 7,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 19,
     "lead_new.Deals3alMashy": 1,
-    "skip_on_channel": 2,
-    "direct_skip_duplicate_product": 1,
+    "direct_deferred_run_cap": 4,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 5,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 2
+    "lead_new.AmazonEgyptOffers": 3
    }
   },
   "block_log": [
@@ -30548,6 +30554,14 @@
    "AmazonEgyptOffers/24737": {
     "h": "8b4452b8af4156a8",
     "t": 1798579829.6240332
+   },
+   "Mego_Reviews/35196": {
+    "h": "339d39fb3247def6",
+    "t": 1798580129.601733
+   },
+   "Mego_Reviews/35197": {
+    "h": "e054524da7e35456",
+    "t": 1798580129.601733
    }
   },
   "done": {
@@ -45580,6 +45594,24 @@
       "price": 572.45
      }
     }
+   },
+   "Mego_Reviews/35196": {
+    "t": 1798580129.601733,
+    "deals": {
+     "B0G49CPFHJ": {
+      "seg": "883ada52be6ecbfb",
+      "price": 2706.0
+     }
+    }
+   },
+   "Mego_Reviews/35197": {
+    "t": 1798580129.601733,
+    "deals": {
+     "B0CQYTWW7B": {
+      "seg": "75f08c6c4db6425c",
+      "price": 192.0
+     }
+    }
    }
   },
   "repairs": {
@@ -45613,28 +45645,6 @@
    }
   },
   "published": {
-   "4143": {
-    "fp": "بسكويت بيسكو مصر سوبر لوكس بالطعم الساده، 12|44.00",
-    "hash": "17d17f21cfa19896",
-    "t": 1798300533.6725488,
-    "asin": "B08WJMRLWL",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJMRLWL?tag=offershunte0f-21",
-    "price": 44.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4144": {
-    "fp": "شامبو هيد اند شولدرز smooth silky، 1000 مل|349.00",
-    "hash": "10338e76e7ad222e",
-    "t": 1798300827.0407953,
-    "asin": "B07BPLFNM8",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07BPLFNM8?th=1&tag=offershunte0f-21",
-    "price": 349.0,
-    "list_price": 500.0,
-    "disc": 30
-   },
    "4145": {
     "fp": "قاري بطاقات متعدد البطاقات 3 في 1 بواجهه|966.00",
     "hash": "19ebd4158025437b",
@@ -51112,6 +51122,28 @@
     "price": 572.45,
     "list_price": null,
     "disc": 0
+   },
+   "4643": {
+    "fp": "محضر طعام سوكاني ديجيتال 7 1 1500وات 2لتر|2706.00",
+    "hash": "e008968e661af64b",
+    "t": 1798580129.601733,
+    "asin": "B0G49CPFHJ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0G49CPFHJ?tag=offershunte0f-21",
+    "price": 2706.0,
+    "list_price": 4500.0,
+    "disc": 39
+   },
+   "4644": {
+    "fp": "مكواه شعر سوكاني sk 1932 باللون الازرق|192.00",
+    "hash": "313c35a9ad7331ac",
+    "t": 1798580129.601733,
+    "asin": "B0CQYTWW7B",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CQYTWW7B?tag=offershunte0f-21",
+    "price": 192.0,
+    "list_price": 486.0,
+    "disc": 60
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -67848,6 +67880,35 @@
    "price": 572.45,
    "t": 1798579829.6240332,
    "asin": "B0DVT5QFW5"
+  },
+  "B0G49CPFHJ": {
+   "tokens": [
+    "محضر",
+    "طعام",
+    "سوكاني",
+    "ديجيتال",
+    "1500وات",
+    "2لتر",
+    "موديلsk",
+    "03063"
+   ],
+   "price": 2706.0,
+   "t": 1798580129.601733,
+   "asin": "B0G49CPFHJ"
+  },
+  "B0CQYTWW7B": {
+   "tokens": [
+    "مكواه",
+    "شعر",
+    "سوكاني",
+    "sk",
+    "1932",
+    "باللون",
+    "الازرق"
+   ],
+   "price": 192.0,
+   "t": 1798580129.601733,
+   "asin": "B0CQYTWW7B"
   }
  },
  "price_history": {
