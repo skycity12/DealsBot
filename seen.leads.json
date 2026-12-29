@@ -14775,6 +14775,14 @@
   "B0CKRTQPKH": {
    "price": 182.0,
    "t": 1798579245.5000267
+  },
+  "B0DPDLXT1W": {
+   "price": 13139.0,
+   "t": 1798579539.9959998
+  },
+  "B0F2B7GQJK": {
+   "price": 1806.0,
+   "t": 1798579553.3041797
   }
  },
  "fps": {
@@ -18134,11 +18142,12 @@
   "مجموعه من 3 تيشرتات مريحه بلون عاجي ديون|632.00": 1798578927.9565141,
   "دراجه سترادا 500 باطار الومنيوم|6890.84": 1798578927.9565141,
   "مبرد مايي 360mm موديل ccw 3014 من redragon|2918.00": 1798579230.7252104,
-  "حلمه رضاعه مضاده للمغص بتدفق t4 للاطفال بعمر|182.00": 1798579230.7252104
+  "حلمه رضاعه مضاده للمغص بتدفق t4 للاطفال بعمر|182.00": 1798579230.7252104,
+  "بوتجاز غاز مسطح built in مقاس 90 سم|13139.00": 1798579533.9714105,
+  "لايت شفت من اديداس|1806.00": 1798579533.9714105
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24579": 1798320331.439608,
    "Deals3alMashy/19867": 1798320929.114036,
    "Deals3alMashy/19868": 1798320929.114036,
    "Mego_Reviews/35057": 1798321833.7446084,
@@ -18768,7 +18777,9 @@
    "Deals3alMashy/20136": 1798578927.9565141,
    "AmazonEgyptOffers/24734": 1798578927.9565141,
    "Mego_Reviews/35189": 1798579230.7252104,
-   "Mego_Reviews/35190": 1798579230.7252104
+   "Mego_Reviews/35190": 1798579230.7252104,
+   "Mego_Reviews/35191": 1798579533.9714105,
+   "Mego_Reviews/35192": 1798579533.9714105
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20794,28 +20805,28 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 5420,
-    "lead_new.Mego_Reviews": 41,
-    "lead_read.Deals3alMashy": 5955,
-    "lead_new.Deals3alMashy": 162,
-    "lead_read.EgyDiscounts": 3753,
+    "lead_read.Mego_Reviews": 5440,
+    "lead_new.Mego_Reviews": 43,
+    "lead_read.Deals3alMashy": 5974,
+    "lead_new.Deals3alMashy": 163,
+    "lead_read.EgyDiscounts": 3770,
     "lead_new.EgyDiscounts": 52,
-    "lead_read.AmazonEgyptOffers": 5540,
-    "lead_new.AmazonEgyptOffers": 208,
+    "lead_read.AmazonEgyptOffers": 5560,
+    "lead_new.AmazonEgyptOffers": 213,
     "skip_on_channel": 79,
-    "direct_image_source": 160,
+    "direct_image_source": 162,
     "lead_published.Deals3alMashy": 96,
-    "direct_single": 172,
-    "fb_skipped_cap": 181,
-    "direct_deferred_run_cap": 205,
+    "direct_single": 174,
+    "fb_skipped_cap": 183,
+    "direct_deferred_run_cap": 211,
     "lead_published.AmazonEgyptOffers": 41,
     "direct_grouped": 14,
     "direct_skip_review": 25,
     "direct_skip_no_product": 8,
     "direct_skip_quiet": 7,
-    "direct_split": 149,
+    "direct_split": 151,
     "direct_image_source_split": 27,
-    "lead_published.Mego_Reviews": 24,
+    "lead_published.Mego_Reviews": 26,
     "direct_edited_reprocess": 9,
     "lead_published.EgyDiscounts": 25,
     "direct_skip_duplicate_product": 10,
@@ -20827,7 +20838,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T23:21:00+02:00",
+   "at": "2026-12-29T23:26:15+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 2,
@@ -20835,14 +20846,14 @@
     "lead_published.Mego_Reviews": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "lead_read.Deals3alMashy": 39,
+    "lead_read.Deals3alMashy": 19,
     "lead_new.Deals3alMashy": 1,
     "direct_split": 2,
-    "direct_deferred_run_cap": 3,
+    "direct_deferred_run_cap": 6,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2
+    "lead_new.AmazonEgyptOffers": 5
    }
   },
   "block_log": [
@@ -30486,6 +30497,14 @@
    "Mego_Reviews/35190": {
     "h": "3f1aebc94e63b9d6",
     "t": 1798579230.7252104
+   },
+   "Mego_Reviews/35191": {
+    "h": "3c9ac28fdc0629e0",
+    "t": 1798579533.9714105
+   },
+   "Mego_Reviews/35192": {
+    "h": "9fea8d35157469b4",
+    "t": 1798579533.9714105
    }
   },
   "done": {
@@ -45422,6 +45441,24 @@
       "price": 182.0
      }
     }
+   },
+   "Mego_Reviews/35191": {
+    "t": 1798579533.9714105,
+    "deals": {
+     "B0DPDLXT1W": {
+      "seg": "3e2f0ed9457d8184",
+      "price": 13139.0
+     }
+    }
+   },
+   "Mego_Reviews/35192": {
+    "t": 1798579533.9714105,
+    "deals": {
+     "B0F2B7GQJK": {
+      "seg": "83d8868cf90c6775",
+      "price": 1806.0
+     }
+    }
    }
   },
   "repairs": {
@@ -45455,28 +45492,6 @@
    }
   },
   "published": {
-   "4139": {
-    "fp": "دباسه من حايط خشب سيمبا اسود موديل ts13h|284.00",
-    "hash": "84644c10d416bf99",
-    "t": 1798299331.3787465,
-    "asin": "B0B1LH5YGK",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0B1LH5YGK?tag=offershunte0f-21",
-    "price": 284.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4140": {
-    "fp": "3 ماكينات حلاقه فلامينجو للنساء من ايليت|19.00",
-    "hash": "53cf960adc897293",
-    "t": 1798299650.1479902,
-    "asin": "B0DYZ3GNCL",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DYZ3GNCL?tag=offershunte0f-21",
-    "price": 19.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4141": {
     "fp": "لمبه فانوس خلفي ذكيه للحمايه والسلامه للدراجه الجبليه|92.00",
     "hash": "458a68292df169e0",
@@ -50954,6 +50969,28 @@
     "price": 182.0,
     "list_price": null,
     "disc": 0
+   },
+   "4639": {
+    "fp": "بوتجاز غاز مسطح built in مقاس 90 سم|13139.00",
+    "hash": "2801e9ff40367b33",
+    "t": 1798579533.9714105,
+    "asin": "B0DPDLXT1W",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DPDLXT1W?tag=offershunte0f-21",
+    "price": 13139.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4640": {
+    "fp": "لايت شفت من اديداس|1806.00",
+    "hash": "7609d51c46a390a9",
+    "t": 1798579533.9714105,
+    "asin": "B0F2B7GQJK",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F2B7GQJK?th=1&psc=1&tag=offershunte0f-21",
+    "price": 1806.0,
+    "list_price": 7999.0,
+    "disc": 77
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -67631,6 +67668,37 @@
    "price": 182.0,
    "t": 1798579230.7252104,
    "asin": "B0CKRTQPKH"
+  },
+  "B0DPDLXT1W": {
+   "tokens": [
+    "بوتجاز",
+    "غاز",
+    "مسطح",
+    "built",
+    "in",
+    "مقاس",
+    "90",
+    "سم",
+    "شعله",
+    "موديل",
+    "hhu90gass01",
+    "من",
+    "hisense"
+   ],
+   "price": 13139.0,
+   "t": 1798579533.9714105,
+   "asin": "B0DPDLXT1W"
+  },
+  "B0F2B7GQJK": {
+   "tokens": [
+    "لايت",
+    "شفت",
+    "من",
+    "اديداس"
+   ],
+   "price": 1806.0,
+   "t": 1798579533.9714105,
+   "asin": "B0F2B7GQJK"
   }
  },
  "price_history": {
