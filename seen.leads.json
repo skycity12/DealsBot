@@ -1862,7 +1862,7 @@
   },
   "B0DMT418T9": {
    "price": 70.0,
-   "t": 1798195830.0567112
+   "t": 1798577153.2454484
   },
   "B07MV12R61": {
    "price": 68.0,
@@ -14731,6 +14731,10 @@
   "B07X5XNVKP": {
    "price": 157.0,
    "t": 1798576552.9246562
+  },
+  "B0F7XS13P4": {
+   "price": 91.0,
+   "t": 1798577141.8692086
   }
  },
  "fps": {
@@ -18076,7 +18080,9 @@
   "موزع مياه pd001 مع 3 حنفيات وثلاجه مدمجه|5499.00": 1798576535.227846,
   "تيشرت محاك بقصه واسعه ورقبه دايريه واكمام قصيره|157.00": 1798576535.227846,
   "ل ترطيب الجسم بزبده الشيا 200 مل|79.00": 1798576829.0942628,
-  "ل تقشير وتنعيم وترطيب الجسم بزبده الشيا 225|86.00": 1798576829.0942628
+  "ل تقشير وتنعيم وترطيب الجسم بزبده الشيا 225|86.00": 1798576829.0942628,
+  "ل ترطيب عميق واشراقه للجسم بزبده الشيا 250|91.00": 1798577130.2393699,
+  "مرطب للجسم بزبده الشيا والجلسرين|70.00": 1798577130.2393699
  },
  "leads": {
   "posts": {
@@ -20729,30 +20735,30 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 5260,
+    "lead_read.Mego_Reviews": 5280,
     "lead_new.Mego_Reviews": 35,
-    "lead_read.Deals3alMashy": 5640,
+    "lead_read.Deals3alMashy": 5680,
     "lead_new.Deals3alMashy": 152,
-    "lead_read.EgyDiscounts": 3617,
-    "lead_new.EgyDiscounts": 47,
-    "lead_read.AmazonEgyptOffers": 5380,
+    "lead_read.EgyDiscounts": 3634,
+    "lead_new.EgyDiscounts": 48,
+    "lead_read.AmazonEgyptOffers": 5400,
     "lead_new.AmazonEgyptOffers": 204,
-    "skip_on_channel": 67,
+    "skip_on_channel": 69,
     "direct_image_source": 148,
     "lead_published.Deals3alMashy": 91,
-    "direct_single": 157,
-    "fb_skipped_cap": 165,
-    "direct_deferred_run_cap": 195,
+    "direct_single": 159,
+    "fb_skipped_cap": 167,
+    "direct_deferred_run_cap": 196,
     "lead_published.AmazonEgyptOffers": 40,
     "direct_grouped": 13,
-    "direct_skip_review": 22,
+    "direct_skip_review": 23,
     "direct_skip_no_product": 7,
     "direct_skip_quiet": 7,
-    "direct_split": 112,
-    "direct_image_source_split": 23,
+    "direct_split": 119,
+    "direct_image_source_split": 25,
     "lead_published.Mego_Reviews": 18,
     "direct_edited_reprocess": 9,
-    "lead_published.EgyDiscounts": 21,
+    "lead_published.EgyDiscounts": 23,
     "direct_skip_duplicate_product": 10,
     "direct_skip_duplicate_caption": 3,
     "direct_skip_old": 1,
@@ -20762,7 +20768,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T22:40:58+02:00",
+   "at": "2026-12-29T22:46:00+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -20772,6 +20778,7 @@
     "lead_new.EgyDiscounts": 1,
     "direct_split": 7,
     "direct_skip_review": 1,
+    "skip_on_channel": 2,
     "direct_image_source_split": 2,
     "lead_published.EgyDiscounts": 2,
     "direct_single": 2,
@@ -45150,19 +45157,27 @@
     }
    },
    "EgyDiscounts/14692": {
-    "t": 1798576829.0942628,
+    "t": 1798577130.2393699,
     "deals": {
      "B0FM8GDXKW": {
-      "seg": "a6a7e6ce0bb02cff",
+      "seg": "eb5f914fb83338e0",
       "price": 155.0
      },
      "B0F7XVKLFH": {
-      "seg": "2ff2e1dde37aa1dd",
+      "seg": "38d6530d4ccd4146",
       "price": 79.0
      },
      "B0FJRSK81N": {
-      "seg": "37d4d412f8ae9798",
+      "seg": "18190845206163e5",
       "price": 86.0
+     },
+     "B0F7XS13P4": {
+      "seg": "e9d331b512f49bd7",
+      "price": 91.0
+     },
+     "B0DMT418T9": {
+      "seg": "85b82c0581e8479b",
+      "price": 70.0
      }
     }
    }
@@ -45198,28 +45213,6 @@
    }
   },
   "published": {
-   "4123": {
-    "fp": "مكمل غذايي ماجبليند خليط مغنيسيوم 5 في 1|175.00",
-    "hash": "7073bf6214786bed",
-    "t": 1798293928.5988262,
-    "asin": "B0GCX1KPYW",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GCX1KPYW?tag=offershunte0f-21",
-    "price": 175.0,
-    "list_price": 250.0,
-    "disc": 30
-   },
-   "4124": {
-    "fp": "تيشرت مخطط بتصميم حديث للرجال من كوتون|234.00",
-    "hash": "5f94f024266ed729",
-    "t": 1798294228.159414,
-    "asin": "B0DT5HGZJQ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DT5HGZJQ?th=1&psc=1&tag=offershunte0f-21",
-    "price": 234.0,
-    "list_price": 382.0,
-    "disc": 38
-   },
    "4125": {
     "fp": "ريحانه ارز مصري ابيض 5 kg|169.99",
     "hash": "a054c5b111eba6bd",
@@ -50697,6 +50690,28 @@
     "price": 86.0,
     "list_price": null,
     "disc": 0
+   },
+   "4623": {
+    "fp": "ل ترطيب عميق واشراقه للجسم بزبده الشيا 250|91.00",
+    "hash": "68ab0cb9376d9126",
+    "t": 1798577130.2393699,
+    "asin": "B0F7XS13P4",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0F7XS13P4?tag=offershunte0f-21",
+    "price": 91.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4624": {
+    "fp": "مرطب للجسم بزبده الشيا والجلسرين|70.00",
+    "hash": "50e6f3693495b4eb",
+    "t": 1798577130.2393699,
+    "asin": "B0DMT418T9",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0DMT418T9?tag=offershunte0f-21",
+    "price": 70.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -51157,27 +51172,14 @@
   },
   "B0DMT418T9": {
    "tokens": [
-    "لو",
-    "كاريتيه",
-    "جل",
-    "استحمام",
     "مرطب",
-    "500",
-    "مل",
-    "غني",
+    "للجسم",
     "بزبده",
     "الشيا",
-    "والجلسرين",
-    "خالي",
-    "من",
-    "البارابين",
-    "للبشره",
-    "الجافه",
-    "نعومه",
-    "فايقه"
+    "والجلسرين"
    ],
    "price": 70.0,
-   "t": 1798195824.4104853,
+   "t": 1798577130.2393699,
    "asin": "B0DMT418T9"
   },
   "B0CCPDF31L": {
@@ -67182,6 +67184,21 @@
    "price": 86.0,
    "t": 1798576829.0942628,
    "asin": "B0FJRSK81N"
+  },
+  "B0F7XS13P4": {
+   "tokens": [
+    "ترطيب",
+    "عميق",
+    "واشراقه",
+    "للجسم",
+    "بزبده",
+    "الشيا",
+    "250",
+    "مل"
+   ],
+   "price": 91.0,
+   "t": 1798577130.2393699,
+   "asin": "B0F7XS13P4"
   }
  },
  "price_history": {
