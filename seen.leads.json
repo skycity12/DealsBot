@@ -14527,6 +14527,14 @@
   "B0F7GG8F9C": {
    "price": 88.0,
    "t": 1798560057.5825331
+  },
+  "B0CRTVKTGZ": {
+   "price": 182.0,
+   "t": 1798560634.8918855
+  },
+  "B0DY239W59": {
+   "price": 30.0,
+   "t": 1798560645.8834047
   }
  },
  "fps": {
@@ -17802,12 +17810,12 @@
   "شاور كريم|88.00": 1798560036.1058457,
   "للبشره الحساسه برايحه الفانيليا|88.00": 1798560036.1058457,
   "5 كيلو من رز الضحي|152.00": 1798560334.0185893,
-  "كيلو سكر زمزم|29.00": 1798560334.0185893
+  "كيلو سكر زمزم|29.00": 1798560334.0185893,
+  "فرشاه اسنان كهرباييه سونيك نيكومي usb قابله لاعاده|182.00": 1798560628.615548,
+  "اقراص تنظيف عميق 12 قرص منظف غساله بمكونات|30.00": 1798560628.615548
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35042": 1798301429.1939301,
-   "Mego_Reviews/35043": 1798301429.1939301,
    "AmazonEgyptOffers/24548": 1798302327.965635,
    "Mego_Reviews/35044": 1798303228.03548,
    "AmazonEgyptOffers/24549": 1798303228.03548,
@@ -18382,11 +18390,13 @@
    "EgyDiscounts/14678": 1798557030.352088,
    "EgyDiscounts/14679": 1798557342.5896199,
    "AmazonEgyptOffers/24705": 1798557644.394542,
-   "Mego_Reviews/35173": 1798559128.239079,
+   "Mego_Reviews/35173": 1798560628.615548,
    "EgyDiscounts/14680": 1798559428.528431,
    "Deals3alMashy/20067": 1798559729.8061674,
    "Deals3alMashy/20068": 1798559729.8061674,
-   "Mego_Reviews/35174": 1798560334.0185893
+   "Mego_Reviews/35174": 1798560334.0185893,
+   "Deals3alMashy/20069": 1798560628.615548,
+   "Deals3alMashy/20070": 1798560628.615548
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20412,48 +20422,50 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4160,
-    "lead_new.Mego_Reviews": 24,
-    "lead_read.Deals3alMashy": 4200,
-    "lead_new.Deals3alMashy": 74,
-    "lead_read.EgyDiscounts": 2709,
-    "lead_new.EgyDiscounts": 21,
-    "lead_read.AmazonEgyptOffers": 4160,
+    "lead_read.Mego_Reviews": 4180,
+    "lead_new.Mego_Reviews": 25,
+    "lead_read.Deals3alMashy": 4220,
+    "lead_new.Deals3alMashy": 78,
+    "lead_read.EgyDiscounts": 2724,
+    "lead_new.EgyDiscounts": 22,
+    "lead_read.AmazonEgyptOffers": 4180,
     "lead_new.AmazonEgyptOffers": 83,
-    "skip_on_channel": 36,
-    "direct_image_source": 79,
-    "lead_published.Deals3alMashy": 43,
-    "direct_single": 84,
-    "fb_skipped_cap": 87,
-    "direct_deferred_run_cap": 71,
+    "skip_on_channel": 37,
+    "direct_image_source": 81,
+    "lead_published.Deals3alMashy": 45,
+    "direct_single": 86,
+    "fb_skipped_cap": 89,
+    "direct_deferred_run_cap": 74,
     "lead_published.AmazonEgyptOffers": 19,
     "direct_grouped": 7,
     "direct_skip_review": 10,
     "direct_skip_no_product": 5,
     "direct_skip_quiet": 7,
-    "direct_split": 46,
+    "direct_split": 49,
     "direct_image_source_split": 14,
     "lead_published.Mego_Reviews": 13,
-    "direct_edited_reprocess": 4,
+    "direct_edited_reprocess": 5,
     "lead_published.EgyDiscounts": 16,
     "direct_skip_duplicate_product": 3
    }
   },
   "last_run": {
-   "at": "2026-12-29T18:06:08+02:00",
+   "at": "2026-12-29T18:10:58+02:00",
    "stats": {
+    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "direct_split": 5,
-    "direct_image_source_split": 2,
-    "lead_published.Mego_Reviews": 2,
+    "skip_on_channel": 1,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 4,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "direct_deferred_run_cap": 3,
     "lead_read.EgyDiscounts": 15,
     "lead_new.EgyDiscounts": 1,
-    "direct_deferred_run_cap": 1,
+    "direct_split": 3,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -29593,8 +29605,8 @@
     "t": 1798557644.394542
    },
    "Mego_Reviews/35173": {
-    "h": "bbda268ba251b3d7",
-    "t": 1798559128.239079
+    "h": "eda7a872470f0f02",
+    "t": 1798560628.615548
    },
    "EgyDiscounts/14680": {
     "h": "6c8ede12a6ccc22d",
@@ -29611,6 +29623,14 @@
    "Mego_Reviews/35174": {
     "h": "79ff0a394ebc8877",
     "t": 1798560334.0185893
+   },
+   "Deals3alMashy/20069": {
+    "h": "413ebfb6c0a54d0c",
+    "t": 1798560628.615548
+   },
+   "Deals3alMashy/20070": {
+    "h": "864dd6f5f806b3a3",
+    "t": 1798560628.615548
    }
   },
   "done": {
@@ -43329,10 +43349,10 @@
     }
    },
    "Mego_Reviews/35173": {
-    "t": 1798559128.239079,
+    "t": 1798560628.615548,
     "deals": {
      "B0FXH9N788": {
-      "seg": "d7caee86ba50273e",
+      "seg": "6ed63d262fcc188a",
       "price": 116.0
      }
     }
@@ -43389,6 +43409,24 @@
       "price": 29.0
      }
     }
+   },
+   "Deals3alMashy/20069": {
+    "t": 1798560628.615548,
+    "deals": {
+     "B0CRTVKTGZ": {
+      "seg": "2433ef59bb2cede1",
+      "price": 182.0
+     }
+    }
+   },
+   "Deals3alMashy/20070": {
+    "t": 1798560628.615548,
+    "deals": {
+     "B0DY239W59": {
+      "seg": "a5542e01d4a2bf2e",
+      "price": 30.0
+     }
+    }
    }
   },
   "repairs": {
@@ -43422,28 +43460,6 @@
    }
   },
   "published": {
-   "4044": {
-    "fp": "قطع تونه من صن شاين سهله الفتح 185|66.00",
-    "hash": "ddfd043dbb5aae15",
-    "t": 1798228526.6133301,
-    "asin": "B07M6HLBG8",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07M6HLBG8?th=1&tag=offershunte0f-21",
-    "price": 66.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4045": {
-    "fp": "بوتاجاز هوفر بلت ان 90 60 5 شعله|15199.00",
-    "hash": "9748da27fca38dae",
-    "t": 1798228830.792368,
-    "asin": "B0GMCLT976",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0GMCLT976?tag=offershunte0f-21",
-    "price": 15199.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4046": {
     "fp": "شامبو الو ايفا لتقويه الشعر بالصبار وزيت الارجان|57.00",
     "hash": "f10f8158de193d5c",
@@ -48921,6 +48937,28 @@
     "price": 29.0,
     "list_price": null,
     "disc": 0
+   },
+   "4544": {
+    "fp": "فرشاه اسنان كهرباييه سونيك نيكومي usb قابله لاعاده|182.00",
+    "hash": "b3ab8829f351932c",
+    "t": 1798560628.615548,
+    "asin": "B0CRTVKTGZ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CRTVKTGZ?tag=offershunte0f-21",
+    "price": 182.0,
+    "list_price": 230.0,
+    "disc": 20
+   },
+   "4545": {
+    "fp": "اقراص تنظيف عميق 12 قرص منظف غساله بمكونات|30.00",
+    "hash": "8ebcdfa84afcb80e",
+    "t": 1798560628.615548,
+    "asin": "B0DY239W59",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DY239W59?tag=offershunte0f-21",
+    "price": 30.0,
+    "list_price": 57.0,
+    "disc": 47
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -63992,6 +64030,64 @@
    "price": 88.0,
    "t": 1798560036.1058457,
    "asin": "B0F7GG8F9C"
+  },
+  "B0CRTVKTGZ": {
+   "tokens": [
+    "فرشاه",
+    "اسنان",
+    "كهرباييه",
+    "سونيك",
+    "نيكومي",
+    "usb",
+    "قابله",
+    "لاعاده",
+    "الشحن",
+    "بالموجات",
+    "فوق",
+    "الصوتيه",
+    "مع",
+    "رووس",
+    "و6",
+    "اوضاع",
+    "تنظيف",
+    "وموقت",
+    "ذكي",
+    "للتنظيف",
+    "مقاومه",
+    "للماء",
+    "بدرجه",
+    "ipx7",
+    "للبالغين",
+    "والاطفال",
+    "زهري"
+   ],
+   "price": 182.0,
+   "t": 1798560628.615548,
+   "asin": "B0CRTVKTGZ"
+  },
+  "B0DY239W59": {
+   "tokens": [
+    "اقراص",
+    "تنظيف",
+    "عميق",
+    "12",
+    "قرص",
+    "منظف",
+    "غساله",
+    "بمكونات",
+    "طبيعيه",
+    "ازاله",
+    "ثلاثيه",
+    "للملوثات",
+    "لجميع",
+    "الغسالات",
+    "عبوه",
+    "اقتصاديه",
+    "مرفقه"
+   ],
+   "price": 30.0,
+   "t": 1798560628.615548,
+   "asin": "B0DY239W59"
   }
  },
  "price_history": {
