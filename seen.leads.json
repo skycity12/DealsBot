@@ -5285,8 +5285,8 @@
    "t": 1796560304.4249368
   },
   "B0DBR5D8VS": {
-   "price": 305.0,
-   "t": 1796560329.1586869
+   "price": 328.0,
+   "t": 1798548345.465008
   },
   "B0BHBT3FVP": {
    "price": 204.0,
@@ -14443,6 +14443,10 @@
   "B0D6724631": {
    "price": 239.0,
    "t": 1798548046.4213188
+  },
+  "B07XJBDNY6": {
+   "price": 240.0,
+   "t": 1798548332.9746437
   }
  },
  "fps": {
@@ -17677,11 +17681,12 @@
   "شريط اضاءه led من اكسوافا، مع مقبس كهربايي|197.00": 1798547742.3399804,
   "بلوفر بيسيك برقبه دايريه وقصه عادي ه للرجال|299.00": 1798547742.3399804,
   "جل ملابس اول رينول 2 كجم|99.00": 1798548028.9094253,
-  "ايفلين كوزمتيكس كريم مرطب احترافي للوجه بعامل حمايه|239.00": 1798548028.9094253
+  "ايفلين كوزمتيكس كريم مرطب احترافي للوجه بعامل حمايه|239.00": 1798548028.9094253,
+  "ديفاكتو تيشرت بولو كاجوال للنساء بقصه ضيقه واكمام|240.00": 1798548324.8497667,
+  "تايد مسحوق غسيل اوتوماتيك برايحه اللافندر 6 كجم|328.00": 1798548324.8497667
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19824": 1798289124.308488,
    "EgyDiscounts/14559": 1798289726.4496949,
    "Deals3alMashy/19825": 1798290043.1564612,
    "Deals3alMashy/19826": 1798290043.1564612,
@@ -18268,7 +18273,9 @@
    "Deals3alMashy/20044": 1798547742.3399804,
    "Deals3alMashy/20045": 1798547742.3399804,
    "Mego_Reviews/35168": 1798548028.9094253,
-   "Deals3alMashy/20046": 1798548028.9094253
+   "Deals3alMashy/20046": 1798548028.9094253,
+   "Deals3alMashy/20047": 1798548324.8497667,
+   "Deals3alMashy/20048": 1798548324.8497667
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20294,20 +20301,20 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 3340,
+    "lead_read.Mego_Reviews": 3360,
     "lead_new.Mego_Reviews": 17,
-    "lead_read.Deals3alMashy": 3380,
-    "lead_new.Deals3alMashy": 44,
-    "lead_read.EgyDiscounts": 2163,
+    "lead_read.Deals3alMashy": 3400,
+    "lead_new.Deals3alMashy": 48,
+    "lead_read.EgyDiscounts": 2175,
     "lead_new.EgyDiscounts": 7,
-    "lead_read.AmazonEgyptOffers": 3340,
-    "lead_new.AmazonEgyptOffers": 38,
+    "lead_read.AmazonEgyptOffers": 3360,
+    "lead_new.AmazonEgyptOffers": 45,
     "skip_on_channel": 19,
-    "direct_image_source": 43,
-    "lead_published.Deals3alMashy": 25,
-    "direct_single": 40,
-    "fb_skipped_cap": 44,
-    "direct_deferred_run_cap": 31,
+    "direct_image_source": 45,
+    "lead_published.Deals3alMashy": 27,
+    "direct_single": 42,
+    "fb_skipped_cap": 46,
+    "direct_deferred_run_cap": 40,
     "lead_published.AmazonEgyptOffers": 10,
     "direct_grouped": 6,
     "direct_skip_review": 6,
@@ -20322,25 +20329,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T14:41:08+02:00",
+   "at": "2026-12-29T14:46:08+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_split": 2,
-    "direct_image_source_split": 1,
-    "lead_published.Mego_Reviews": 1,
+    "lead_new.Mego_Reviews": 0,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 4,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_skip_duplicate_product": 1,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 5,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_deferred_run_cap": 10,
+    "direct_deferred_run_cap": 9,
     "lead_read.EgyDiscounts": 12,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 6
+    "lead_new.AmazonEgyptOffers": 7
    }
   },
   "block_log": [
@@ -29288,6 +29291,14 @@
    "Deals3alMashy/20046": {
     "h": "6620690fd7e43743",
     "t": 1798548028.9094253
+   },
+   "Deals3alMashy/20047": {
+    "h": "939b06c451b1b308",
+    "t": 1798548324.8497667
+   },
+   "Deals3alMashy/20048": {
+    "h": "212229642f59adc9",
+    "t": 1798548324.8497667
    }
   },
   "done": {
@@ -42560,6 +42571,24 @@
       "price": 239.0
      }
     }
+   },
+   "Deals3alMashy/20047": {
+    "t": 1798548324.8497667,
+    "deals": {
+     "B07XJBDNY6": {
+      "seg": "685e46eefe947712",
+      "price": 240.0
+     }
+    }
+   },
+   "Deals3alMashy/20048": {
+    "t": 1798548324.8497667,
+    "deals": {
+     "B0DBR5D8VS": {
+      "seg": "09606930036b7903",
+      "price": 328.0
+     }
+    }
    }
   },
   "repairs": {
@@ -42593,28 +42622,6 @@
    }
   },
   "published": {
-   "3999": {
-    "fp": "قطعه لصاحب النصيب امازون عماله تنقط العروض واحده|148.00",
-    "hash": "a2954c946fe32119",
-    "t": 1798217430.8685038,
-    "asin": "B0GTHZRVCG",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GTHZRVCG?tag=offershunte0f-21",
-    "price": 148.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4000": {
-    "fp": null,
-    "hash": "578a7a78ecc3544e",
-    "t": 1798217430.8685038,
-    "asin": "grp:34830e755aa4ebdf",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=B07NDN8TWW%7CB0B5VBGCBL%7CB0B6HV8G94%7CB0B6LYW2VV%7CB0B6MH7S5R%7CB0B6RRP6Z8%7CB0BHRFXFVK%7CB0BHRFYDYR%7CB0BHRHKR45%7CB0BHRHXDKP%7CB0BHRHY9D2%7CB0BHRJPT6F%7CB0BHRK94DL&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&hidden-keywords=B07NDN8TWW%7CB0B5VBGCBL%7CB0B6HV8G94%7CB0B6LYW2VV%7CB0B6MH7S5R%7CB0B6RRP6Z8%7CB0BHRFXFVK%7CB0BHRFYDYR%7CB0BHRHKR45%7CB0BHRHXDKP%7CB0BHRHY9D2%7CB0BHRJPT6F%7CB0BHRK94DL&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4001": {
     "fp": "كريم بالجلسرين من ايفا سكين كير، 170 جم|67.50",
     "hash": "67220010d8dfce61",
@@ -48092,6 +48099,28 @@
     "price": 239.0,
     "list_price": 499.0,
     "disc": 52
+   },
+   "4499": {
+    "fp": "ديفاكتو تيشرت بولو كاجوال للنساء بقصه ضيقه واكمام|240.00",
+    "hash": "2299113a19e5e2fa",
+    "t": 1798548324.8497667,
+    "asin": "B07XJBDNY6",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07XJBDNY6?tag=offershunte0f-21",
+    "price": 240.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4500": {
+    "fp": "تايد مسحوق غسيل اوتوماتيك برايحه اللافندر 6 كجم|328.00",
+    "hash": "6b47eafa3164f0ae",
+    "t": 1798548324.8497667,
+    "asin": "B0DBR5D8VS",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DBR5D8VS?tag=offershunte0f-21",
+    "price": 328.0,
+    "list_price": 476.0,
+    "disc": 31
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -62561,6 +62590,43 @@
    "price": 239.0,
    "t": 1798548028.9094253,
    "asin": "B0D6724631"
+  },
+  "B07XJBDNY6": {
+   "tokens": [
+    "ديفاكتو",
+    "تيشرت",
+    "بولو",
+    "كاجوال",
+    "للنساء",
+    "بقصه",
+    "ضيقه",
+    "واكمام",
+    "قصيره",
+    "ورقبه",
+    "بولو",
+    "e5403ax",
+    "لون",
+    "ستون",
+    "مقاس",
+    "xl"
+   ],
+   "price": 240.0,
+   "t": 1798548324.8497667,
+   "asin": "B07XJBDNY6"
+  },
+  "B0DBR5D8VS": {
+   "tokens": [
+    "تايد",
+    "مسحوق",
+    "غسيل",
+    "اوتوماتيك",
+    "برايحه",
+    "اللافندر",
+    "كجم"
+   ],
+   "price": 328.0,
+   "t": 1798548324.8497667,
+   "asin": "B0DBR5D8VS"
   }
  },
  "price_history": {
