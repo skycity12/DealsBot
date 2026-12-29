@@ -14371,6 +14371,10 @@
   "B0GY9DW49L": {
    "price": 287.97,
    "t": 1798501840.4362857
+  },
+  "B0FSKZ78BL": {
+   "price": 160.0,
+   "t": 1798525538.499083
   }
  },
  "fps": {
@@ -17586,7 +17590,8 @@
   "تكييف هايسنس اسبليت 2 25 حصان بارد ساخن|28698.81": 1798500331.4617155,
   "قميص كاجوال بقصه عاديه منسوج برقبه بولو واكمام|417.00": 1798501528.5046158,
   "ديفاكتو تيشرت بولو كاجوال للرجال بقصه عاديه ورقبه|437.00": 1798501528.5046158,
-  "بن العبد ساده فاتح، 40 جرام|287.97": 1798501828.4853635
+  "بن العبد ساده فاتح، 40 جرام|287.97": 1798501828.4853635,
+  "بنص السعر شوكلت كادبوري 160 جم ب 89|160.00": 1798525532.3273602
  },
  "leads": {
   "posts": {
@@ -18178,7 +18183,8 @@
    "Mego_Reviews/35155": 1798506335.6864867,
    "Mego_Reviews/35156": 1798518028.7961206,
    "Mego_Reviews/35157": 1798519829.537668,
-   "Deals3alMashy/20035": 1798520434.05012
+   "Deals3alMashy/20035": 1798520434.05012,
+   "Mego_Reviews/35158": 1798525532.3273602
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20204,32 +20210,41 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 1880,
-    "lead_new.Mego_Reviews": 5,
-    "lead_read.Deals3alMashy": 1920,
+    "lead_read.Mego_Reviews": 1900,
+    "lead_new.Mego_Reviews": 6,
+    "lead_read.Deals3alMashy": 1940,
     "lead_new.Deals3alMashy": 26,
-    "lead_read.EgyDiscounts": 1223,
+    "lead_read.EgyDiscounts": 1236,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 1880,
+    "lead_read.AmazonEgyptOffers": 1900,
     "lead_new.AmazonEgyptOffers": 21,
     "skip_on_channel": 10,
     "direct_image_source": 22,
     "lead_published.Deals3alMashy": 15,
-    "direct_single": 20,
-    "fb_skipped_cap": 22,
+    "direct_single": 21,
+    "fb_skipped_cap": 23,
     "direct_deferred_run_cap": 10,
     "lead_published.AmazonEgyptOffers": 7,
     "direct_grouped": 2,
-    "direct_skip_review": 1,
+    "direct_skip_review": 2,
     "direct_skip_no_product": 2,
-    "direct_skip_quiet": 7
+    "direct_skip_quiet": 7,
+    "direct_split": 2,
+    "direct_image_source_split": 1,
+    "lead_published.Mego_Reviews": 1
    }
   },
   "last_run": {
-   "at": "2026-12-29T08:21:36+02:00",
+   "at": "2026-12-29T08:25:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_split": 2,
+    "direct_image_source_split": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "direct_skip_review": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 13,
@@ -29059,6 +29074,10 @@
    "Deals3alMashy/20035": {
     "h": "5423a35afc608b8e",
     "t": 1798520434.05012
+   },
+   "Mego_Reviews/35158": {
+    "h": "b4fa24a251ea76fe",
+    "t": 1798525532.3273602
    }
   },
   "done": {
@@ -42032,6 +42051,19 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35158": {
+    "t": 1798525532.3273602,
+    "deals": {
+     "B0FSKZ78BL": {
+      "seg": "00e66f5c0693192d",
+      "price": 160.0
+     },
+     "B0FSKXJ1FM": {
+      "seg": "875b6e94e0011b41",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -42065,17 +42097,6 @@
    }
   },
   "published": {
-   "3975": {
-    "fp": "والطقم ده|1800.00",
-    "hash": "454b13d3a158d631",
-    "t": 1798212632.1031203,
-    "asin": "B0H9YTKYHH",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H9YTKYHH?tag=offershunte0f-21",
-    "price": 1800.0,
-    "list_price": null,
-    "disc": 0
-   },
    "3976": {
     "fp": "سويت شيرت للنساء من كوتون|283.00",
     "hash": "21e6df9a816ebbbc",
@@ -47564,6 +47585,17 @@
     "price": 350.0,
     "list_price": 599.0,
     "disc": 41
+   },
+   "4475": {
+    "fp": "بنص السعر شوكلت كادبوري 160 جم ب 89|160.00",
+    "hash": "994adc1b73f3dc12",
+    "t": 1798525532.3273602,
+    "asin": "B0FSKZ78BL",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FSKZ78BL?tag=offershunte0f-21",
+    "price": 160.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -61719,6 +61751,21 @@
    "price": 287.97,
    "t": 1798501828.4853635,
    "asin": "B0GY9DW49L"
+  },
+  "B0FSKZ78BL": {
+   "tokens": [
+    "بنص",
+    "السعر",
+    "شوكلت",
+    "كادبوري",
+    "160",
+    "جم",
+    "89",
+    "بس"
+   ],
+   "price": 160.0,
+   "t": 1798525532.3273602,
+   "asin": "B0FSKZ78BL"
   }
  },
  "price_history": {
