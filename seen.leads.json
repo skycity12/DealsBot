@@ -14479,6 +14479,10 @@
   "B089VXX4JX": {
    "price": 368.0,
    "t": 1798550450.7022328
+  },
+  "B086GK6WGC": {
+   "price": 199.0,
+   "t": 1798550736.3062773
   }
  },
  "fps": {
@@ -17725,7 +17729,8 @@
   "ميكروويف جاك اسود بسعه 25 لتر|4393.00": 1798550129.0931797,
   "هودي بغطاء للراس مغلق من الامام للرجال من|308.00": 1798550129.0931797,
   "تكييف تورنيدو اسبليت 1 5 حصان بارد ساخن|19199.00": 1798550430.2889504,
-  "بسكويت نوتيلا بنكهه النوتيلا، وزن 5 6 اونصه|368.00": 1798550430.2889504
+  "بسكويت نوتيلا بنكهه النوتيلا، وزن 5 6 اونصه|368.00": 1798550430.2889504,
+  "مغرفه قهوه 7 بوصه مع مشبك كيس، قياس|199.00": 1798550729.4582477
  },
  "leads": {
   "posts": {
@@ -18324,7 +18329,9 @@
    "Deals3alMashy/20052": 1798550129.0931797,
    "Deals3alMashy/20053": 1798550129.0931797,
    "Deals3alMashy/20054": 1798550430.2889504,
-   "Deals3alMashy/20055": 1798550430.2889504
+   "Deals3alMashy/20055": 1798550430.2889504,
+   "Mego_Reviews/35170": 1798550729.4582477,
+   "Deals3alMashy/20056": 1798550729.4582477
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20350,19 +20357,19 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 3500,
-    "lead_new.Mego_Reviews": 18,
-    "lead_read.Deals3alMashy": 3540,
-    "lead_new.Deals3alMashy": 58,
-    "lead_read.EgyDiscounts": 2259,
+    "lead_read.Mego_Reviews": 3520,
+    "lead_new.Mego_Reviews": 19,
+    "lead_read.Deals3alMashy": 3560,
+    "lead_new.Deals3alMashy": 59,
+    "lead_read.EgyDiscounts": 2271,
     "lead_new.EgyDiscounts": 8,
-    "lead_read.AmazonEgyptOffers": 3500,
+    "lead_read.AmazonEgyptOffers": 3520,
     "lead_new.AmazonEgyptOffers": 75,
-    "skip_on_channel": 26,
-    "direct_image_source": 58,
-    "lead_published.Deals3alMashy": 33,
-    "direct_single": 55,
-    "fb_skipped_cap": 58,
+    "skip_on_channel": 27,
+    "direct_image_source": 59,
+    "lead_published.Deals3alMashy": 34,
+    "direct_single": 56,
+    "fb_skipped_cap": 59,
     "direct_deferred_run_cap": 62,
     "lead_published.AmazonEgyptOffers": 15,
     "direct_grouped": 6,
@@ -20378,16 +20385,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T15:20:58+02:00",
+   "at": "2026-12-29T15:25:44+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "skip_on_channel": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 12,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -29423,6 +29431,14 @@
    "Deals3alMashy/20055": {
     "h": "eb5a448ba2ef36a6",
     "t": 1798550430.2889504
+   },
+   "Mego_Reviews/35170": {
+    "h": "c9256991b21ae4a4",
+    "t": 1798550729.4582477
+   },
+   "Deals3alMashy/20056": {
+    "h": "c8b7d8c14485461b",
+    "t": 1798550729.4582477
    }
   },
   "done": {
@@ -42887,6 +42903,24 @@
       "price": 368.0
      }
     }
+   },
+   "Mego_Reviews/35170": {
+    "t": 1798550729.4582477,
+    "deals": {
+     "B0D6724631": {
+      "seg": "c1166b1657b5151f",
+      "price": 208.0
+     }
+    }
+   },
+   "Deals3alMashy/20056": {
+    "t": 1798550729.4582477,
+    "deals": {
+     "B086GK6WGC": {
+      "seg": "655ce31d274b1b98",
+      "price": 199.0
+     }
+    }
    }
   },
   "repairs": {
@@ -42920,17 +42954,6 @@
    }
   },
   "published": {
-   "4014": {
-    "fp": null,
-    "hash": "7ae6f0fefde3c251",
-    "t": 1798223133.9636374,
-    "asin": "grp:415602e747eabf62",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=6140130077%7C9779626115%7C9384370312%7C977697256X%7C2075094381%7C9777811543&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4015": {
     "fp": "تيشرت للاولاد من اكتيف|164.00",
     "hash": "2e386a9d37a81941",
@@ -48419,6 +48442,17 @@
     "price": 368.0,
     "list_price": 435.0,
     "disc": 15
+   },
+   "4514": {
+    "fp": "مغرفه قهوه 7 بوصه مع مشبك كيس، قياس|199.00",
+    "hash": "6801501adb7fa54d",
+    "t": 1798550729.4582477,
+    "asin": "B086GK6WGC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B086GK6WGC?psc=1&tag=offershunte0f-21",
+    "price": 199.0,
+    "list_price": 295.0,
+    "disc": 32
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -63113,6 +63147,27 @@
    "price": 368.0,
    "t": 1798550430.2889504,
    "asin": "B089VXX4JX"
+  },
+  "B086GK6WGC": {
+   "tokens": [
+    "مغرفه",
+    "قهوه",
+    "بوصه",
+    "مع",
+    "مشبك",
+    "كيس",
+    "قياس",
+    "ملعقه",
+    "قهوه",
+    "للبن",
+    "المطحون",
+    "والحبوب",
+    "ستانلس",
+    "ستيل"
+   ],
+   "price": 199.0,
+   "t": 1798550729.4582477,
+   "asin": "B086GK6WGC"
   }
  },
  "price_history": {
