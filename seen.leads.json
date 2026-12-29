@@ -12082,7 +12082,7 @@
   },
   "B0DFYJKVXC": {
    "price": 33599.0,
-   "t": 1798049136.5064285
+   "t": 1798582555.882339
   },
   "B0H9Z8ZGZH": {
    "price": 61467.0,
@@ -14843,6 +14843,10 @@
   "B0DSVBF3S6": {
    "price": 1051.7,
    "t": 1798582256.3267007
+  },
+  "B0D6WJDSDW": {
+   "price": 499.0,
+   "t": 1798582568.9895306
   }
  },
  "fps": {
@@ -18220,7 +18224,9 @@
   "جل لتغذيه وتهديه البشره من جلامور 50 جرام|77.00": 1798581931.0447054,
   "جيلي للجسم من سويت اوبال 150 جرام|129.00": 1798581931.0447054,
   "مرتبه ارضيه قابله للطي، سرير ضيوف مدمج ومحمول|1780.00": 1798582233.4021544,
-  "خلاط احترافي مع مطحنه، سرعه 600 وات، سعه|1051.70": 1798582233.4021544
+  "خلاط احترافي مع مطحنه، سرعه 600 وات، سعه|1051.70": 1798582233.4021544,
+  "غساله اطباق تكفي 15 شخص من هوفر، 60|33599.00": 1798582548.3494766,
+  "سماعه راس لاسلكيه sd 1102 من سودو تعمل|499.00": 1798582548.3494766
  },
  "leads": {
   "posts": {
@@ -18873,7 +18879,9 @@
    "Deals3alMashy/20139": 1798582233.4021544,
    "Deals3alMashy/20140": 1798582233.4021544,
    "Deals3alMashy/20141": 1798582233.4021544,
-   "AmazonEgyptOffers/24743": 1798582233.4021544
+   "AmazonEgyptOffers/24743": 1798582233.4021544,
+   "Deals3alMashy/20142": 1798582548.3494766,
+   "Deals3alMashy/20143": 1798582548.3494766
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20899,44 +20907,42 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 57,
+    "lead_read.Mego_Reviews": 76,
     "lead_new.Mego_Reviews": 3,
-    "direct_image_source": 4,
+    "direct_image_source": 6,
     "lead_published.Mego_Reviews": 3,
-    "direct_single": 6,
-    "fb_skipped_cap": 6,
-    "lead_read.Deals3alMashy": 57,
-    "lead_new.Deals3alMashy": 5,
-    "lead_read.EgyDiscounts": 51,
+    "direct_single": 8,
+    "fb_skipped_cap": 8,
+    "lead_read.Deals3alMashy": 76,
+    "lead_new.Deals3alMashy": 7,
+    "lead_read.EgyDiscounts": 68,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 60,
-    "lead_new.AmazonEgyptOffers": 21,
+    "lead_read.AmazonEgyptOffers": 80,
+    "lead_new.AmazonEgyptOffers": 27,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_deferred_run_cap": 21,
+    "direct_deferred_run_cap": 27,
     "direct_edited_reprocess": 1,
     "skip_on_channel": 3,
     "direct_split": 2,
     "direct_image_source_split": 2,
-    "lead_published.Deals3alMashy": 1
+    "lead_published.Deals3alMashy": 3
    }
   },
   "last_run": {
-   "at": "2026-12-30T00:11:13+02:00",
+   "at": "2026-12-30T00:16:24+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 19,
-    "lead_new.Deals3alMashy": 3,
-    "skip_on_channel": 2,
+    "lead_new.Deals3alMashy": 2,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
+    "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 7,
-    "lead_published.AmazonEgyptOffers": 1,
+    "lead_new.AmazonEgyptOffers": 6,
     "direct_deferred_run_cap": 6
    }
   },
@@ -30685,6 +30691,14 @@
    "AmazonEgyptOffers/24743": {
     "h": "4a88261b408be23b",
     "t": 1798582233.4021544
+   },
+   "Deals3alMashy/20142": {
+    "h": "6c552818687d0ef2",
+    "t": 1798582548.3494766
+   },
+   "Deals3alMashy/20143": {
+    "h": "1cfd557358b03a32",
+    "t": 1798582548.3494766
    }
   },
   "done": {
@@ -45911,6 +45925,24 @@
       "price": 1051.7
      }
     }
+   },
+   "Deals3alMashy/20142": {
+    "t": 1798582548.3494766,
+    "deals": {
+     "B0DFYJKVXC": {
+      "seg": "6e64873430143f4f",
+      "price": 33599.0
+     }
+    }
+   },
+   "Deals3alMashy/20143": {
+    "t": 1798582548.3494766,
+    "deals": {
+     "B0D6WJDSDW": {
+      "seg": "bd3c3ae03b9a616c",
+      "price": 499.0
+     }
+    }
    }
   },
   "repairs": {
@@ -45944,28 +45976,6 @@
    }
   },
   "published": {
-   "4159": {
-    "fp": "منتج سايل للعنايه بلون الغسيل للتحميل الامامي من|88.00",
-    "hash": "8a7475295dfbbd9b",
-    "t": 1798304740.666758,
-    "asin": "B08WJN4W3F",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJN4W3F?th=1&tag=offershunte0f-21",
-    "price": 88.0,
-    "list_price": 114.0,
-    "disc": 22
-   },
-   "4160": {
-    "fp": "عطر ريل مان فريش اكتيف بخاخ 150 مل|79.00",
-    "hash": "34306c49a57af128",
-    "t": 1798304740.666758,
-    "asin": "B0CR57SMSG",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CR57SMSG?tag=offershunte0f-21",
-    "price": 79.0,
-    "list_price": 100.0,
-    "disc": 20
-   },
    "4161": {
     "fp": "تونيك باكمام طويله وقصه فضفاضه تقليديه وياقه قميص|270.00",
     "hash": "8277b538567c67b5",
@@ -51443,6 +51453,28 @@
     "price": 1051.7,
     "list_price": null,
     "disc": 0
+   },
+   "4659": {
+    "fp": "غساله اطباق تكفي 15 شخص من هوفر، 60|33599.00",
+    "hash": "fa78b3241d49f0bc",
+    "t": 1798582548.3494766,
+    "asin": "B0DFYJKVXC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DFYJKVXC?th=1&psc=1&tag=offershunte0f-21",
+    "price": 33599.0,
+    "list_price": 47089.0,
+    "disc": 28
+   },
+   "4660": {
+    "fp": "سماعه راس لاسلكيه sd 1102 من سودو تعمل|499.00",
+    "hash": "bea5215bf76df635",
+    "t": 1798582548.3494766,
+    "asin": "B0D6WJDSDW",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D6WJDSDW?th=1&tag=offershunte0f-21",
+    "price": 499.0,
+    "list_price": 599.0,
+    "disc": 16
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -53729,19 +53761,22 @@
    "tokens": [
     "غساله",
     "اطباق",
-    "هوفر",
+    "تكفي",
     "15",
-    "فرد",
+    "شخص",
+    "من",
+    "هوفر",
     "60",
     "سم",
-    "انفرتر",
-    "شاشه",
-    "ديجيتال",
+    "عاكس",
+    "رقمي",
+    "برامج",
+    "اسود",
     "hf5c7f1pb",
     "eg"
    ],
    "price": 33599.0,
-   "t": 1798049129.6848426,
+   "t": 1798582548.3494766,
    "asin": "B0DFYJKVXC"
   },
   "B0H9Z8ZGZH": {
@@ -68380,6 +68415,33 @@
    "price": 1051.7,
    "t": 1798582233.4021544,
    "asin": "B0DSVBF3S6"
+  },
+  "B0D6WJDSDW": {
+   "tokens": [
+    "سماعه",
+    "راس",
+    "لاسلكيه",
+    "sd",
+    "1102",
+    "من",
+    "سودو",
+    "تعمل",
+    "بتقنيه",
+    "بلوتوث",
+    "مع",
+    "ميكروفون",
+    "خارجي",
+    "وتدعم",
+    "بطاقه",
+    "sd",
+    "بلون",
+    "بيج",
+    "فوق",
+    "الاذن"
+   ],
+   "price": 499.0,
+   "t": 1798582548.3494766,
+   "asin": "B0D6WJDSDW"
   }
  },
  "price_history": {
