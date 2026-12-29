@@ -17611,7 +17611,6 @@
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19819": 1798285226.7212408,
    "Mego_Reviews/35032": 1798285525.827026,
    "Deals3alMashy/19820": 1798286126.753447,
    "Deals3alMashy/19821": 1798286126.753447,
@@ -18189,7 +18188,8 @@
    "Mego_Reviews/35164": 1798543528.7785735,
    "Mego_Reviews/35165": 1798543528.7785735,
    "EgyDiscounts/14666": 1798543528.7785735,
-   "EgyDiscounts/14667": 1798543528.7785735
+   "EgyDiscounts/14667": 1798543528.7785735,
+   "Mego_Reviews/35166": 1798544430.1017277
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20215,15 +20215,15 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 3080,
-    "lead_new.Mego_Reviews": 14,
-    "lead_read.Deals3alMashy": 3120,
+    "lead_read.Mego_Reviews": 3100,
+    "lead_new.Mego_Reviews": 15,
+    "lead_read.Deals3alMashy": 3140,
     "lead_new.Deals3alMashy": 27,
-    "lead_read.EgyDiscounts": 2004,
+    "lead_read.EgyDiscounts": 2018,
     "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 3080,
+    "lead_read.AmazonEgyptOffers": 3100,
     "lead_new.AmazonEgyptOffers": 21,
-    "skip_on_channel": 17,
+    "skip_on_channel": 18,
     "direct_image_source": 29,
     "lead_published.Deals3alMashy": 15,
     "direct_single": 25,
@@ -20242,10 +20242,11 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T13:37:11+02:00",
+   "at": "2026-12-29T13:40:33+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "skip_on_channel": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 14,
@@ -29127,6 +29128,10 @@
    "EgyDiscounts/14667": {
     "h": "060f3ea2d1c335d3",
     "t": 1798543528.7785735
+   },
+   "Mego_Reviews/35166": {
+    "h": "7d29f9c6e766c37d",
+    "t": 1798544430.1017277
    }
   },
   "done": {
@@ -42222,6 +42227,15 @@
     "deals": {
      "B075FR8B68": {
       "seg": "fabefc119ff7e38c",
+      "price": 155.0
+     }
+    }
+   },
+   "Mego_Reviews/35166": {
+    "t": 1798544430.1017277,
+    "deals": {
+     "B075FR8B68": {
+      "seg": "4809d2bb3094e754",
       "price": 155.0
      }
     }
