@@ -14591,6 +14591,10 @@
   "B09SF313HZ": {
    "price": 3900.0,
    "t": 1798566338.0473914
+  },
+  "B09K79F9XZ": {
+   "price": 1394.0,
+   "t": 1798566639.5205548
   }
  },
  "fps": {
@@ -17888,11 +17892,11 @@
   "شاحن سياره ldnio c106 بقوه 30 وات|162.00": 1798565733.8099146,
   "حفاضات اطفال من مولفيكس، 60 قطعه، مقاس 2|300.00": 1798565733.8099146,
   "مكواه فرد الشعر بحراره عاليه 245 ميويه|249.00": 1798566031.211544,
-  "محضر طعام سلسله 5000 750 وات، سعه بوله|3900.00": 1798566330.7807586
+  "محضر طعام سلسله 5000 750 وات، سعه بوله|3900.00": 1798566330.7807586,
+  "ارفف تخزين قابله للطي من 5 طبقات ،|1394.00": 1798566632.711948
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24556": 1798307443.442637,
    "AmazonEgyptOffers/24557": 1798307728.336092,
    "AmazonEgyptOffers/24558": 1798307728.336092,
    "AmazonEgyptOffers/24559": 1798308034.3927548,
@@ -18488,7 +18492,8 @@
    "AmazonEgyptOffers/24711": 1798566031.211544,
    "Mego_Reviews/35181": 1798566330.7807586,
    "Deals3alMashy/20089": 1798566330.7807586,
-   "AmazonEgyptOffers/24712": 1798566330.7807586
+   "AmazonEgyptOffers/24712": 1798566330.7807586,
+   "Deals3alMashy/20090": 1798566632.711948
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20514,19 +20519,19 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4560,
+    "lead_read.Mego_Reviews": 4580,
     "lead_new.Mego_Reviews": 32,
-    "lead_read.Deals3alMashy": 4600,
-    "lead_new.Deals3alMashy": 102,
-    "lead_read.EgyDiscounts": 3028,
+    "lead_read.Deals3alMashy": 4620,
+    "lead_new.Deals3alMashy": 103,
+    "lead_read.EgyDiscounts": 3044,
     "lead_new.EgyDiscounts": 35,
-    "lead_read.AmazonEgyptOffers": 4560,
+    "lead_read.AmazonEgyptOffers": 4580,
     "lead_new.AmazonEgyptOffers": 102,
     "skip_on_channel": 52,
-    "direct_image_source": 101,
-    "lead_published.Deals3alMashy": 59,
-    "direct_single": 107,
-    "fb_skipped_cap": 110,
+    "direct_image_source": 102,
+    "lead_published.Deals3alMashy": 60,
+    "direct_single": 108,
+    "fb_skipped_cap": 111,
     "direct_deferred_run_cap": 95,
     "lead_published.AmazonEgyptOffers": 24,
     "direct_grouped": 8,
@@ -20545,11 +20550,10 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T19:45:51+02:00",
+   "at": "2026-12-29T19:50:50+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
     "direct_image_source": 1,
@@ -20559,7 +20563,7 @@
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -29875,6 +29879,10 @@
    "AmazonEgyptOffers/24712": {
     "h": "7ee3c8ce751cd87e",
     "t": 1798566330.7807586
+   },
+   "Deals3alMashy/20090": {
+    "h": "f25077913cb03ef9",
+    "t": 1798566632.711948
    }
   },
   "done": {
@@ -44035,6 +44043,15 @@
       "price": 65.0
      }
     }
+   },
+   "Deals3alMashy/20090": {
+    "t": 1798566632.711948,
+    "deals": {
+     "B09K79F9XZ": {
+      "seg": "a9800683a245aada",
+      "price": 1394.0
+     }
+    }
    }
   },
   "repairs": {
@@ -44068,17 +44085,6 @@
    }
   },
   "published": {
-   "4068": {
-    "fp": "حافظه اجهزه اللاب توب مقاس 15 6 بوصه|151.00",
-    "hash": "ff2120a4dc34435b",
-    "t": 1798236029.5719013,
-    "asin": "B0C5MV7JG6",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0C5MV7JG6?th=1&tag=offershunte0f-21",
-    "price": 151.0,
-    "list_price": 210.0,
-    "disc": 28
-   },
    "4069": {
     "fp": "طقم مفك براغي 24 قطعه|134.00",
     "hash": "c835e06f0c87a3b0",
@@ -49567,6 +49573,17 @@
     "price": 3900.0,
     "list_price": 8862.0,
     "disc": 55
+   },
+   "4568": {
+    "fp": "ارفف تخزين قابله للطي من 5 طبقات ،|1394.00",
+    "hash": "25d517418d900c73",
+    "t": 1798566632.711948,
+    "asin": "B09K79F9XZ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09K79F9XZ?th=1&tag=offershunte0f-21",
+    "price": 1394.0,
+    "list_price": 3317.0,
+    "disc": 57
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -65073,6 +65090,40 @@
    "price": 3900.0,
    "t": 1798566330.7807586,
    "asin": "B09SF313HZ"
+  },
+  "B09K79F9XZ": {
+   "tokens": [
+    "ارفف",
+    "تخزين",
+    "قابله",
+    "للطي",
+    "من",
+    "طبقات",
+    "رف",
+    "مع",
+    "حامل",
+    "فرن",
+    "الميكروويف",
+    "معدنيه",
+    "عجلات",
+    "رفوف",
+    "جراج",
+    "لا",
+    "تحتاج",
+    "للتركيب",
+    "للمطبخ",
+    "ولغرفه",
+    "المعيشه",
+    "النوم",
+    "وخزانه",
+    "الخباز",
+    "اسود",
+    "مفروك",
+    "بالزيت"
+   ],
+   "price": 1394.0,
+   "t": 1798566632.711948,
+   "asin": "B09K79F9XZ"
   }
  },
  "price_history": {
