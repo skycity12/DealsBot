@@ -14575,6 +14575,14 @@
   "B0BN66KLQY": {
    "price": 999.0,
    "t": 1798565149.9161403
+  },
+  "B0FH5BFB2L": {
+   "price": 162.0,
+   "t": 1798565739.4138956
+  },
+  "B073V39K2Q": {
+   "price": 300.0,
+   "t": 1798565752.8868947
   }
  },
  "fps": {
@@ -17868,11 +17876,12 @@
   "بطاقه ذاكره d1 128gb مايكرو sd عاليه السرعه|999.00": 1798565143.7667387,
   "سماعات راس لاسلكيه فوق الاذن لايف 770nc من|6400.00": 1798565143.7667387,
   "تلفزيون ذكي جوجل تي في h43k75ffx بدقه fhd،|10999.00": 1798565431.3061182,
-  "هوم جيني اكياس قمامه للمطبخ مضاده للجراثيم 15|12.00": 1798565431.3061182
+  "هوم جيني اكياس قمامه للمطبخ مضاده للجراثيم 15|12.00": 1798565431.3061182,
+  "شاحن سياره ldnio c106 بقوه 30 وات|162.00": 1798565733.8099146,
+  "حفاضات اطفال من مولفيكس، 60 قطعه، مقاس 2|300.00": 1798565733.8099146
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14569": 1798306527.4285548,
    "AmazonEgyptOffers/24556": 1798307443.442637,
    "AmazonEgyptOffers/24557": 1798307728.336092,
    "AmazonEgyptOffers/24558": 1798307728.336092,
@@ -18458,7 +18467,11 @@
    "Deals3alMashy/20083": 1798565143.7667387,
    "Deals3alMashy/20084": 1798565143.7667387,
    "Deals3alMashy/20085": 1798565431.3061182,
-   "AmazonEgyptOffers/24708": 1798565431.3061182
+   "AmazonEgyptOffers/24708": 1798565431.3061182,
+   "Mego_Reviews/35179": 1798565733.8099146,
+   "Deals3alMashy/20086": 1798565733.8099146,
+   "AmazonEgyptOffers/24709": 1798565733.8099146,
+   "AmazonEgyptOffers/24710": 1798565733.8099146
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20484,28 +20497,28 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4500,
-    "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 4540,
-    "lead_new.Deals3alMashy": 98,
-    "lead_read.EgyDiscounts": 2980,
+    "lead_read.Mego_Reviews": 4520,
+    "lead_new.Mego_Reviews": 30,
+    "lead_read.Deals3alMashy": 4560,
+    "lead_new.Deals3alMashy": 99,
+    "lead_read.EgyDiscounts": 2996,
     "lead_new.EgyDiscounts": 35,
-    "lead_read.AmazonEgyptOffers": 4500,
-    "lead_new.AmazonEgyptOffers": 97,
-    "skip_on_channel": 47,
-    "direct_image_source": 97,
+    "lead_read.AmazonEgyptOffers": 4520,
+    "lead_new.AmazonEgyptOffers": 100,
+    "skip_on_channel": 49,
+    "direct_image_source": 99,
     "lead_published.Deals3alMashy": 58,
-    "direct_single": 103,
-    "fb_skipped_cap": 106,
-    "direct_deferred_run_cap": 94,
-    "lead_published.AmazonEgyptOffers": 22,
+    "direct_single": 105,
+    "fb_skipped_cap": 108,
+    "direct_deferred_run_cap": 95,
+    "lead_published.AmazonEgyptOffers": 23,
     "direct_grouped": 8,
     "direct_skip_review": 16,
     "direct_skip_no_product": 6,
     "direct_skip_quiet": 7,
     "direct_split": 73,
     "direct_image_source_split": 16,
-    "lead_published.Mego_Reviews": 14,
+    "lead_published.Mego_Reviews": 15,
     "direct_edited_reprocess": 9,
     "lead_published.EgyDiscounts": 17,
     "direct_skip_duplicate_product": 7,
@@ -20514,22 +20527,23 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T19:31:00+02:00",
+   "at": "2026-12-29T19:35:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
+    "lead_new.Mego_Reviews": 1,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
+    "lead_published.Mego_Reviews": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 1,
+    "skip_on_channel": 2,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4,
+    "lead_new.AmazonEgyptOffers": 3,
     "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 3
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -29801,6 +29815,22 @@
    "AmazonEgyptOffers/24708": {
     "h": "68a612455388cdad",
     "t": 1798565431.3061182
+   },
+   "Mego_Reviews/35179": {
+    "h": "8feac898fa82e9d9",
+    "t": 1798565733.8099146
+   },
+   "Deals3alMashy/20086": {
+    "h": "bfa5c6c32194c0fa",
+    "t": 1798565733.8099146
+   },
+   "AmazonEgyptOffers/24709": {
+    "h": "f4b429e566ff94b5",
+    "t": 1798565733.8099146
+   },
+   "AmazonEgyptOffers/24710": {
+    "h": "9489f922091b4ca1",
+    "t": 1798565733.8099146
    }
   },
   "done": {
@@ -43862,6 +43892,42 @@
       "price": 12.0
      }
     }
+   },
+   "Mego_Reviews/35179": {
+    "t": 1798565733.8099146,
+    "deals": {
+     "B0FH5BFB2L": {
+      "seg": "7f5c088cb49b1807",
+      "price": 162.0
+     }
+    }
+   },
+   "Deals3alMashy/20086": {
+    "t": 1798565733.8099146,
+    "deals": {
+     "B0BDXM4VP7": {
+      "seg": "194de54b394e8b10",
+      "price": 3301.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24709": {
+    "t": 1798565733.8099146,
+    "deals": {
+     "B08WJMM3N2": {
+      "seg": "3c20ad6f53cfb108",
+      "price": 120.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24710": {
+    "t": 1798565733.8099146,
+    "deals": {
+     "B073V39K2Q": {
+      "seg": "fd754156a565367a",
+      "price": 300.0
+     }
+    }
    }
   },
   "repairs": {
@@ -43895,28 +43961,6 @@
    }
   },
   "published": {
-   "4064": {
-    "fp": "ابل ايفون air 256 جيجابايت ابيض سحابي مع|67116.00",
-    "hash": "ed439bc1640d8577",
-    "t": 1798235428.8687372,
-    "asin": "B0FQFJJTHG",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FQFJJTHG?tag=offershunte0f-21",
-    "price": 67116.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4065": {
-    "fp": "شاحن سياره بمنفذ usb متوافق مع ايفون واندرويد،|480.00",
-    "hash": "0e5345c07022efcf",
-    "t": 1798235736.9665484,
-    "asin": "B0GVBHGSXW",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GVBHGSXW?th=1&tag=offershunte0f-21",
-    "price": 480.0,
-    "list_price": 600.0,
-    "disc": 19
-   },
    "4066": {
     "fp": null,
     "hash": "874c14cac13f29dd",
@@ -49392,6 +49436,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0GK2B7YWC?tag=offershunte0f-21",
     "price": 12.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4564": {
+    "fp": "شاحن سياره ldnio c106 بقوه 30 وات|162.00",
+    "hash": "70e82c919922683d",
+    "t": 1798565733.8099146,
+    "asin": "B0FH5BFB2L",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FH5BFB2L?th=1&tag=offershunte0f-21",
+    "price": 162.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4565": {
+    "fp": "حفاضات اطفال من مولفيكس، 60 قطعه، مقاس 2|300.00",
+    "hash": "fa45fdc058c6a145",
+    "t": 1798565733.8099146,
+    "asin": "B073V39K2Q",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B073V39K2Q?th=1&tag=offershunte0f-21",
+    "price": 300.0,
     "list_price": null,
     "disc": 0
    }
@@ -64835,6 +64901,34 @@
    "price": 6400.0,
    "t": 1798565143.7667387,
    "asin": "B0CHMMVHQL"
+  },
+  "B0FH5BFB2L": {
+   "tokens": [
+    "شاحن",
+    "سياره",
+    "ldnio",
+    "c106",
+    "بقوه",
+    "30",
+    "وات"
+   ],
+   "price": 162.0,
+   "t": 1798565733.8099146,
+   "asin": "B0FH5BFB2L"
+  },
+  "B073V39K2Q": {
+   "tokens": [
+    "حفاضات",
+    "اطفال",
+    "من",
+    "مولفيكس",
+    "60",
+    "قطعه",
+    "مقاس"
+   ],
+   "price": 300.0,
+   "t": 1798565733.8099146,
+   "asin": "B073V39K2Q"
   }
  },
  "price_history": {
