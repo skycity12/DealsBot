@@ -9318,7 +9318,7 @@
   },
   "B0CD7YXKBR": {
    "price": 179.0,
-   "t": 1797340542.841725
+   "t": 1798574438.4602318
   },
   "B0CLDMWX4G": {
    "price": 120.0,
@@ -14707,6 +14707,10 @@
   "B0H83DC2T1": {
    "price": 396.0,
    "t": 1798573846.302086
+  },
+  "B01NBZRYGE": {
+   "price": 459.0,
+   "t": 1798574448.3561113
   }
  },
  "fps": {
@@ -18041,7 +18045,9 @@
   "غسول الشعر والجسم فارما للرجال من انفينيتي كلينك،|199.00": 1798573547.3421245,
   "مولفيكس بريميوم حفاضات اطفال عبوه ميجا اكس لارج|440.00": 1798573547.3421245,
   "بابيليس مكواه فرد الشعر سليك كنترول للنساء بتقنيه|3008.00": 1798573828.7122772,
-  "صحن عميق مصنوع من ستانلس ستيل بتصميم حديث|396.00": 1798573828.7122772
+  "صحن عميق مصنوع من ستانلس ستيل بتصميم حديث|396.00": 1798573828.7122772,
+  "كابل من انكر بطول 900 مليمتر نوع usb|179.00": 1798574431.8570163,
+  "صندوق موسيقي مزخرف بنمط ماكينه خياطه كلاسيكيه معتقه|459.00": 1798574431.8570163
  },
  "leads": {
   "posts": {
@@ -18665,7 +18671,9 @@
    "Deals3alMashy/20115": 1798573828.7122772,
    "Deals3alMashy/20116": 1798573828.7122772,
    "Deals3alMashy/20117": 1798574132.228771,
-   "Deals3alMashy/20118": 1798574132.228771
+   "Deals3alMashy/20118": 1798574132.228771,
+   "Deals3alMashy/20119": 1798574431.8570163,
+   "Deals3alMashy/20120": 1798574431.8570163
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20691,20 +20699,20 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 5080,
+    "lead_read.Mego_Reviews": 5100,
     "lead_new.Mego_Reviews": 34,
-    "lead_read.Deals3alMashy": 5360,
-    "lead_new.Deals3alMashy": 138,
-    "lead_read.EgyDiscounts": 3464,
+    "lead_read.Deals3alMashy": 5400,
+    "lead_new.Deals3alMashy": 141,
+    "lead_read.EgyDiscounts": 3481,
     "lead_new.EgyDiscounts": 45,
-    "lead_read.AmazonEgyptOffers": 5200,
+    "lead_read.AmazonEgyptOffers": 5220,
     "lead_new.AmazonEgyptOffers": 204,
     "skip_on_channel": 64,
-    "direct_image_source": 140,
-    "lead_published.Deals3alMashy": 83,
-    "direct_single": 146,
-    "fb_skipped_cap": 154,
-    "direct_deferred_run_cap": 189,
+    "direct_image_source": 142,
+    "lead_published.Deals3alMashy": 85,
+    "direct_single": 148,
+    "fb_skipped_cap": 156,
+    "direct_deferred_run_cap": 190,
     "lead_published.AmazonEgyptOffers": 40,
     "direct_grouped": 13,
     "direct_skip_review": 20,
@@ -20723,14 +20731,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T21:55:37+02:00",
+   "at": "2026-12-29T22:00:57+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 40,
-    "lead_new.Deals3alMashy": 2,
-    "skip_on_channel": 1,
-    "direct_skip_no_title": 1,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -30274,6 +30285,14 @@
    "Deals3alMashy/20118": {
     "h": "b06fd9190f1c3be9",
     "t": 1798574132.228771
+   },
+   "Deals3alMashy/20119": {
+    "h": "aa0db19e4b72e9c9",
+    "t": 1798574431.8570163
+   },
+   "Deals3alMashy/20120": {
+    "h": "1f945c517674b48a",
+    "t": 1798574431.8570163
    }
   },
   "done": {
@@ -44953,6 +44972,24 @@
       "price": 304.0
      }
     }
+   },
+   "Deals3alMashy/20119": {
+    "t": 1798574431.8570163,
+    "deals": {
+     "B0CD7YXKBR": {
+      "seg": "1a4e596e4b3246dc",
+      "price": 179.0
+     }
+    }
+   },
+   "Deals3alMashy/20120": {
+    "t": 1798574431.8570163,
+    "deals": {
+     "B01NBZRYGE": {
+      "seg": "49e442bc77c57a5d",
+      "price": 459.0
+     }
+    }
    }
   },
   "repairs": {
@@ -44986,28 +45023,6 @@
    }
   },
   "published": {
-   "4112": {
-    "fp": "محدد عيون جل طراز rb 0922، مقاوم للماء|99.00",
-    "hash": "fa6f724275aeaa54",
-    "t": 1798290043.1564612,
-    "asin": "B0HFG5F7X9",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0HFG5F7X9?th=1&tag=offershunte0f-21",
-    "price": 99.0,
-    "list_price": 167.0,
-    "disc": 40
-   },
-   "4113": {
-    "fp": "الوطنيه برايم دولاب ميني ايليت 5 دور ابيض|1969.00",
-    "hash": "f52e66f68b6534d0",
-    "t": 1798290646.128235,
-    "asin": "B0D4ZH85YW",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D4ZH85YW?th=1&tag=offershunte0f-21",
-    "price": 1969.0,
-    "list_price": 2906.0,
-    "disc": 32
-   },
    "4114": {
     "fp": "ب اقل من ثلث|73.00",
     "hash": "aebd87055dab0ebd",
@@ -50485,6 +50500,28 @@
     "price": 396.0,
     "list_price": 585.0,
     "disc": 32
+   },
+   "4612": {
+    "fp": "كابل من انكر بطول 900 مليمتر نوع usb|179.00",
+    "hash": "4c653c37096104ce",
+    "t": 1798574431.8570163,
+    "asin": "B0CD7YXKBR",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CD7YXKBR?tag=offershunte0f-21",
+    "price": 179.0,
+    "list_price": 250.0,
+    "disc": 28
+   },
+   "4613": {
+    "fp": "صندوق موسيقي مزخرف بنمط ماكينه خياطه كلاسيكيه معتقه|459.00",
+    "hash": "333e7db6cafe033c",
+    "t": 1798574431.8570163,
+    "asin": "B01NBZRYGE",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B01NBZRYGE?tag=offershunte0f-21",
+    "price": 459.0,
+    "list_price": 699.0,
+    "disc": 34
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -66792,6 +66829,52 @@
    "price": 396.0,
    "t": 1798573828.7122772,
    "asin": "B0H83DC2T1"
+  },
+  "B0CD7YXKBR": {
+   "tokens": [
+    "كابل",
+    "من",
+    "انكر",
+    "بطول",
+    "900",
+    "مليمتر",
+    "نوع",
+    "usb",
+    "متوافق",
+    "مع",
+    "سمارتفون"
+   ],
+   "price": 179.0,
+   "t": 1798574431.8570163,
+   "asin": "B0CD7YXKBR"
+  },
+  "B01NBZRYGE": {
+   "tokens": [
+    "صندوق",
+    "موسيقي",
+    "مزخرف",
+    "بنمط",
+    "ماكينه",
+    "خياطه",
+    "كلاسيكيه",
+    "معتقه",
+    "مع",
+    "قماش",
+    "ومقص",
+    "ودواسه",
+    "يعزف",
+    "اغنيه",
+    "فيور",
+    "اليز",
+    "من",
+    "كوليكشنز",
+    "ايتس",
+    "متعدد",
+    "الالوان"
+   ],
+   "price": 459.0,
+   "t": 1798574431.8570163,
+   "asin": "B01NBZRYGE"
   }
  },
  "price_history": {
