@@ -14483,6 +14483,10 @@
   "B086GK6WGC": {
    "price": 199.0,
    "t": 1798550736.3062773
+  },
+  "B0DT1MT4Q7": {
+   "price": 28.0,
+   "t": 1798552544.3448834
   }
  },
  "fps": {
@@ -17732,12 +17736,12 @@
   "بسكويت نوتيلا بنكهه النوتيلا، وزن 5 6 اونصه|368.00": 1798550430.2889504,
   "مغرفه قهوه 7 بوصه مع مشبك كيس، قياس|199.00": 1798550729.4582477,
   "منظف ارضيات مع بقوه الاكسجين ومنظف الملابس ضد|115.00": 1798551630.7966907,
-  "جل غسيل من فيلفيتا للملابس الرياضيه 1 5|76.00": 1798551630.7966907
+  "جل غسيل من فيلفيتا للملابس الرياضيه 1 5|76.00": 1798551630.7966907,
+  "طقم 5 اقلام بسن رفيع بريما برونزو ،|28.00": 1798552539.69712
  },
  "leads": {
   "posts": {
    "Mego_Reviews/35037": 1798293631.2331343,
-   "Deals3alMashy/19835": 1798293339.3487027,
    "Deals3alMashy/19836": 1798293631.2331343,
    "Deals3alMashy/19837": 1798293631.2331343,
    "Deals3alMashy/19838": 1798293631.2331343,
@@ -18331,7 +18335,8 @@
    "Mego_Reviews/35170": 1798550729.4582477,
    "Deals3alMashy/20056": 1798550729.4582477,
    "EgyDiscounts/14673": 1798551630.7966907,
-   "EgyDiscounts/14675": 1798552237.2305243
+   "EgyDiscounts/14675": 1798552237.2305243,
+   "Deals3alMashy/20057": 1798552539.69712
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20357,19 +20362,19 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 3620,
+    "lead_read.Mego_Reviews": 3640,
     "lead_new.Mego_Reviews": 19,
-    "lead_read.Deals3alMashy": 3660,
-    "lead_new.Deals3alMashy": 59,
-    "lead_read.EgyDiscounts": 2330,
+    "lead_read.Deals3alMashy": 3680,
+    "lead_new.Deals3alMashy": 60,
+    "lead_read.EgyDiscounts": 2342,
     "lead_new.EgyDiscounts": 11,
-    "lead_read.AmazonEgyptOffers": 3620,
+    "lead_read.AmazonEgyptOffers": 3640,
     "lead_new.AmazonEgyptOffers": 75,
     "skip_on_channel": 29,
-    "direct_image_source": 60,
-    "lead_published.Deals3alMashy": 34,
-    "direct_single": 58,
-    "fb_skipped_cap": 62,
+    "direct_image_source": 61,
+    "lead_published.Deals3alMashy": 35,
+    "direct_single": 59,
+    "fb_skipped_cap": 63,
     "direct_deferred_run_cap": 62,
     "lead_published.AmazonEgyptOffers": 15,
     "direct_grouped": 7,
@@ -20385,16 +20390,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T15:50:41+02:00",
+   "at": "2026-12-29T15:55:54+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
-    "direct_edited_reprocess": 1,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 12,
-    "lead_new.EgyDiscounts": 1,
-    "skip_on_channel": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -29444,6 +29451,10 @@
    "EgyDiscounts/14675": {
     "h": "83fa8cbc6e75a2b4",
     "t": 1798552237.2305243
+   },
+   "Deals3alMashy/20057": {
+    "h": "b6ac5e3fecde8360",
+    "t": 1798552539.69712
    }
   },
   "done": {
@@ -42952,6 +42963,15 @@
       "price": null
      }
     }
+   },
+   "Deals3alMashy/20057": {
+    "t": 1798552539.69712,
+    "deals": {
+     "B0DT1MT4Q7": {
+      "seg": "926e848ecc46a7bb",
+      "price": 28.0
+     }
+    }
    }
   },
   "repairs": {
@@ -42985,17 +43005,6 @@
    }
   },
   "published": {
-   "4018": {
-    "fp": "اقراص فينيش باوربول لغسالات الاطباق الكل في واحد|700.00",
-    "hash": "4201a2820d7cff75",
-    "t": 1798223744.262781,
-    "asin": "B0B1D3D6F3",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0B1D3D6F3?th=1&tag=offershunte0f-21",
-    "price": 700.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4019": {
     "fp": "لوح تقطيع من نوجين مصنوع من ستانلس ستيل|273.00",
     "hash": "d55fb2db36586764",
@@ -48484,6 +48493,17 @@
     "price": null,
     "list_price": null,
     "disc": 0
+   },
+   "4518": {
+    "fp": "طقم 5 اقلام بسن رفيع بريما برونزو ،|28.00",
+    "hash": "3896b41747add7bf",
+    "t": 1798552539.69712,
+    "asin": "B0DT1MT4Q7",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DT1MT4Q7?tag=offershunte0f-21",
+    "price": 28.0,
+    "list_price": 59.0,
+    "disc": 52
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -63220,6 +63240,22 @@
    "price": 115.0,
    "t": 1798551630.7966907,
    "asin": "B08WJMQCW2"
+  },
+  "B0DT1MT4Q7": {
+   "tokens": [
+    "طقم",
+    "اقلام",
+    "بسن",
+    "رفيع",
+    "بريما",
+    "برونزو",
+    "ازرق",
+    "اسود",
+    "احمر"
+   ],
+   "price": 28.0,
+   "t": 1798552539.69712,
+   "asin": "B0DT1MT4Q7"
   }
  },
  "price_history": {
