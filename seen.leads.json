@@ -4309,8 +4309,8 @@
    "t": 1796394672.8537765
   },
   "B0GKCXJ337": {
-   "price": 14170.0,
-   "t": 1796397815.0634801
+   "price": 14155.0,
+   "t": 1798570846.7327561
   },
   "B08WJMZMJN": {
    "price": 88.0,
@@ -14655,6 +14655,10 @@
   "B07QY946ZZ": {
    "price": 4377.0,
    "t": 1798570551.3112257
+  },
+  "B08Z48211M": {
+   "price": 115.0,
+   "t": 1798570865.35574
   }
  },
  "fps": {
@@ -17972,7 +17976,9 @@
   "راوتر لاسلكي هالو h30g شبكي ac1300 للمنزل بالكامل|1700.00": 1798570228.3613145,
   "ايسيس شاي عشبي طبيعي بالكركم 20 ظرف|45.00": 1798570228.3613145,
   "جهاز اومني بوك 5 جيل مقبل من الذكاء|49999.00": 1798570530.394422,
-  "مكنسه كهرباييه بقوه 2000 وات من توتال، موديل|4377.00": 1798570530.394422
+  "مكنسه كهرباييه بقوه 2000 وات من توتال، موديل|4377.00": 1798570530.394422,
+  "غساله اطباق 13 فرد من ليفون سيلفر مع|14155.00": 1798570839.4837115,
+  "جالون مياه شرب طبيعيه 18 9 لتر، من|115.00": 1798570839.4837115
  },
  "leads": {
   "posts": {
@@ -18583,7 +18589,9 @@
    "AmazonEgyptOffers/24718": 1798570228.3613145,
    "AmazonEgyptOffers/24719": 1798570228.3613145,
    "Deals3alMashy/20106": 1798570530.394422,
-   "Deals3alMashy/20107": 1798570530.394422
+   "Deals3alMashy/20107": 1798570530.394422,
+   "Deals3alMashy/20108": 1798570839.4837115,
+   "AmazonEgyptOffers/24720": 1798570839.4837115
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20609,21 +20617,21 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4840,
+    "lead_read.Mego_Reviews": 4860,
     "lead_new.Mego_Reviews": 34,
-    "lead_read.Deals3alMashy": 5040,
-    "lead_new.Deals3alMashy": 124,
-    "lead_read.EgyDiscounts": 3260,
+    "lead_read.Deals3alMashy": 5080,
+    "lead_new.Deals3alMashy": 125,
+    "lead_read.EgyDiscounts": 3277,
     "lead_new.EgyDiscounts": 43,
-    "lead_read.AmazonEgyptOffers": 4840,
-    "lead_new.AmazonEgyptOffers": 164,
+    "lead_read.AmazonEgyptOffers": 4860,
+    "lead_new.AmazonEgyptOffers": 173,
     "skip_on_channel": 60,
-    "direct_image_source": 120,
-    "lead_published.Deals3alMashy": 74,
-    "direct_single": 128,
-    "fb_skipped_cap": 133,
-    "direct_deferred_run_cap": 160,
-    "lead_published.AmazonEgyptOffers": 28,
+    "direct_image_source": 122,
+    "lead_published.Deals3alMashy": 75,
+    "direct_single": 130,
+    "fb_skipped_cap": 135,
+    "direct_deferred_run_cap": 168,
+    "lead_published.AmazonEgyptOffers": 29,
     "direct_grouped": 10,
     "direct_skip_review": 17,
     "direct_skip_no_product": 6,
@@ -20641,21 +20649,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T20:56:02+02:00",
+   "at": "2026-12-29T21:01:13+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 40,
-    "lead_new.Deals3alMashy": 3,
+    "lead_new.Deals3alMashy": 1,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
+    "lead_published.Deals3alMashy": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 8,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 7
+    "lead_new.AmazonEgyptOffers": 9,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 8
    }
   },
   "block_log": [
@@ -30087,6 +30096,14 @@
    "Deals3alMashy/20107": {
     "h": "b1b891f6367455ac",
     "t": 1798570530.394422
+   },
+   "Deals3alMashy/20108": {
+    "h": "69b7171f99433049",
+    "t": 1798570839.4837115
+   },
+   "AmazonEgyptOffers/24720": {
+    "h": "7ab70a4d498a6134",
+    "t": 1798570839.4837115
    }
   },
   "done": {
@@ -44520,6 +44537,24 @@
       "price": 4377.0
      }
     }
+   },
+   "Deals3alMashy/20108": {
+    "t": 1798570839.4837115,
+    "deals": {
+     "B0GKCXJ337": {
+      "seg": "218e4733773cdf15",
+      "price": 14155.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24720": {
+    "t": 1798570839.4837115,
+    "deals": {
+     "B08Z48211M": {
+      "seg": "35cb24696e98dddf",
+      "price": 115.0
+     }
+    }
    }
   },
   "repairs": {
@@ -44553,28 +44588,6 @@
    }
   },
   "published": {
-   "4091": {
-    "fp": "كاميرا مراقبه tp link c250 dome 2 8mm|1888.00",
-    "hash": "79c6acfc5b8755b2",
-    "t": 1798280425.3456874,
-    "asin": "B0CSSS1LH8",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0CSSS1LH8?th=1&tag=offershunte0f-21",
-    "price": 1888.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4092": {
-    "fp": "كاميرا مراقبه خارجيه ip بدقه 2mp موديل vigi|699.00",
-    "hash": "bafee0e983bddd77",
-    "t": 1798280728.7021298,
-    "asin": "B0GY3QF68B",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0GY3QF68B?tag=offershunte0f-21",
-    "price": 699.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4093": {
     "fp": "لعبه مطابقه اشكال والوان البيض للاطفال من ناودونجلي|112.00",
     "hash": "085adfae0ed5587a",
@@ -50052,6 +50065,28 @@
     "price": 4377.0,
     "list_price": 5198.0,
     "disc": 15
+   },
+   "4591": {
+    "fp": "غساله اطباق 13 فرد من ليفون سيلفر مع|14155.00",
+    "hash": "dbda992bd32fc850",
+    "t": 1798570839.4837115,
+    "asin": "B0GKCXJ337",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GKCXJ337?th=1&psc=1&tag=offershunte0f-21",
+    "price": 14155.0,
+    "list_price": 17899.0,
+    "disc": 20
+   },
+   "4592": {
+    "fp": "جالون مياه شرب طبيعيه 18 9 لتر، من|115.00",
+    "hash": "d12e052452395394",
+    "t": 1798570839.4837115,
+    "asin": "B08Z48211M",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08Z48211M?th=1&tag=offershunte0f-21",
+    "price": 115.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -65992,6 +66027,50 @@
    "price": 4377.0,
    "t": 1798570530.394422,
    "asin": "B07QY946ZZ"
+  },
+  "B0GKCXJ337": {
+   "tokens": [
+    "غساله",
+    "اطباق",
+    "13",
+    "فرد",
+    "من",
+    "ليفون",
+    "سيلفر",
+    "مع",
+    "موقت",
+    "ثلاثي",
+    "المراحل",
+    "قفل",
+    "امان",
+    "للاطفال",
+    "ديجيتال",
+    "مع",
+    "برامج",
+    "شامله",
+    "موديل",
+    "lv",
+    "dwed3rc",
+    "s13"
+   ],
+   "price": 14155.0,
+   "t": 1798570839.4837115,
+   "asin": "B0GKCXJ337"
+  },
+  "B08Z48211M": {
+   "tokens": [
+    "جالون",
+    "مياه",
+    "شرب",
+    "طبيعيه",
+    "18",
+    "لتر",
+    "من",
+    "ايلانو"
+   ],
+   "price": 115.0,
+   "t": 1798570839.4837115,
+   "asin": "B08Z48211M"
   }
  },
  "price_history": {
