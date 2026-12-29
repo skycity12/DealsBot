@@ -11213,8 +11213,8 @@
    "t": 1797937544.0260155
   },
   "B0HQFV5CQJ": {
-   "price": 54.0,
-   "t": 1797938141.2536926
+   "price": 48.0,
+   "t": 1798569646.519777
   },
   "B0D873C5HR": {
    "price": 177.0,
@@ -14631,6 +14631,10 @@
   "grp:b1e5be4e995ff907": {
    "price": 1.0,
    "t": 1798569348.3853848
+  },
+  "B0BSH33PW7": {
+   "price": 107.0,
+   "t": 1798569634.9374588
   }
  },
  "fps": {
@@ -17941,11 +17945,12 @@
   "سامسونج جالكسي a07s lte، نظام اندرويد، 64 جيجابايت،|7999.00": 1798568728.7804673,
   "مزيل وبر كهربايي من الملابس من سوكاني sk|249.00": 1798569031.9974613,
   "منظم حمام معدني اسود، رف تخزين للتثبيت علي|183.00": 1798569031.9974613,
-  "جهاز كاريوكي صغير للاطفال بمكبر صوت محمول من|216.00": 1798569326.6390226
+  "جهاز كاريوكي صغير للاطفال بمكبر صوت محمول من|216.00": 1798569326.6390226,
+  "كريم مضاد للقشره من بندولين 150 مل|107.00": 1798569627.948154,
+  "شامبو بندولي 65 مل|48.00": 1798569627.948154
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24564": 1798310429.1074505,
    "Mego_Reviews/35052": 1798311030.3535087,
    "AmazonEgyptOffers/24565": 1798311030.3535087,
    "AmazonEgyptOffers/24566": 1798311328.6522362,
@@ -18545,7 +18550,8 @@
    "Deals3alMashy/20101": 1798569031.9974613,
    "Deals3alMashy/20102": 1798569326.6390226,
    "EgyDiscounts/14688": 1798569326.6390226,
-   "AmazonEgyptOffers/24714": 1798569326.6390226
+   "AmazonEgyptOffers/24714": 1798569326.6390226,
+   "Mego_Reviews/35183": 1798569627.948154
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20571,28 +20577,28 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 4760,
-    "lead_new.Mego_Reviews": 33,
-    "lead_read.Deals3alMashy": 4880,
-    "lead_new.Deals3alMashy": 117,
-    "lead_read.EgyDiscounts": 3192,
+    "lead_read.Mego_Reviews": 4780,
+    "lead_new.Mego_Reviews": 34,
+    "lead_read.Deals3alMashy": 4920,
+    "lead_new.Deals3alMashy": 118,
+    "lead_read.EgyDiscounts": 3209,
     "lead_new.EgyDiscounts": 43,
-    "lead_read.AmazonEgyptOffers": 4760,
-    "lead_new.AmazonEgyptOffers": 127,
+    "lead_read.AmazonEgyptOffers": 4780,
+    "lead_new.AmazonEgyptOffers": 136,
     "skip_on_channel": 57,
     "direct_image_source": 114,
     "lead_published.Deals3alMashy": 71,
-    "direct_single": 121,
-    "fb_skipped_cap": 125,
-    "direct_deferred_run_cap": 126,
+    "direct_single": 123,
+    "fb_skipped_cap": 127,
+    "direct_deferred_run_cap": 136,
     "lead_published.AmazonEgyptOffers": 25,
     "direct_grouped": 9,
     "direct_skip_review": 16,
     "direct_skip_no_product": 6,
     "direct_skip_quiet": 7,
-    "direct_split": 81,
-    "direct_image_source_split": 17,
-    "lead_published.Mego_Reviews": 15,
+    "direct_split": 83,
+    "direct_image_source_split": 19,
+    "lead_published.Mego_Reviews": 17,
     "direct_edited_reprocess": 9,
     "lead_published.EgyDiscounts": 19,
     "direct_skip_duplicate_product": 8,
@@ -20603,24 +20609,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T20:36:00+02:00",
+   "at": "2026-12-29T20:41:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_split": 2,
+    "direct_image_source_split": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 40,
     "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 10,
     "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 1,
-    "skip_on_channel": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 8,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_grouped": 1,
-    "direct_deferred_run_cap": 7
+    "lead_new.AmazonEgyptOffers": 9
    }
   },
   "block_log": [
@@ -30008,6 +30012,10 @@
    "AmazonEgyptOffers/24714": {
     "h": "ec8c34d8015003db",
     "t": 1798569326.6390226
+   },
+   "Mego_Reviews/35183": {
+    "h": "5489d269fd7e63cc",
+    "t": 1798569627.948154
    }
   },
   "done": {
@@ -44334,6 +44342,19 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35183": {
+    "t": 1798569627.948154,
+    "deals": {
+     "B0BSH33PW7": {
+      "seg": "39c1a922dcdf71b0",
+      "price": 107.0
+     },
+     "B0HQFV5CQJ": {
+      "seg": "5206712759e4bcf0",
+      "price": 48.0
+     }
+    }
    }
   },
   "repairs": {
@@ -44367,28 +44388,6 @@
    }
   },
   "published": {
-   "4083": {
-    "fp": "موبايل nothing phone 3a pro 256 12gb|31935.00",
-    "hash": "d0170b83bf889646",
-    "t": 1798275934.8851786,
-    "asin": "B0DZCNB596",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DZCNB596?th=1&psc=1&tag=offershunte0f-21",
-    "price": 31935.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4084": {
-    "fp": "الكيلو واقف بحوالي 49 جنيه وفر في اكبر|49.00",
-    "hash": "da443cf50c490d1c",
-    "t": 1798276241.9617393,
-    "asin": "B0HMRLKC7S",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HMRLKC7S?th=1&tag=offershunte0f-21",
-    "price": 49.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4085": {
     "fp": "طقم دفايه للبنات من قطونيل|267.00",
     "hash": "2afeb6f2056ccafd",
@@ -49866,6 +49865,28 @@
     "price": null,
     "list_price": null,
     "disc": 0
+   },
+   "4583": {
+    "fp": "كريم مضاد للقشره من بندولين 150 مل|107.00",
+    "hash": "e1fdf3c112883b98",
+    "t": 1798569627.948154,
+    "asin": "B0BSH33PW7",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0BSH33PW7?tag=offershunte0f-21",
+    "price": 107.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4584": {
+    "fp": "شامبو بندولي 65 مل|48.00",
+    "hash": "c5e00116be68f342",
+    "t": 1798569627.948154,
+    "asin": "B0HQFV5CQJ",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0HQFV5CQJ?tag=offershunte0f-21",
+    "price": 48.0,
+    "list_price": 85.0,
+    "disc": 43
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -65656,6 +65677,31 @@
    "price": 216.0,
    "t": 1798569326.6390226,
    "asin": "B0CNT5T94S"
+  },
+  "B0BSH33PW7": {
+   "tokens": [
+    "كريم",
+    "مضاد",
+    "للقشره",
+    "من",
+    "بندولين",
+    "150",
+    "مل"
+   ],
+   "price": 107.0,
+   "t": 1798569627.948154,
+   "asin": "B0BSH33PW7"
+  },
+  "B0HQFV5CQJ": {
+   "tokens": [
+    "شامبو",
+    "بندولي",
+    "65",
+    "مل"
+   ],
+   "price": 48.0,
+   "t": 1798569627.948154,
+   "asin": "B0HQFV5CQJ"
   }
  },
  "price_history": {
