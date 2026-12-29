@@ -6838,7 +6838,7 @@
   },
   "B0FNKMJ2GC": {
    "price": 149.0,
-   "t": 1796764251.5098572
+   "t": 1798553146.3778832
   },
   "B0D6TJ3RXL": {
    "price": 96.0,
@@ -7569,8 +7569,8 @@
    "t": 1796902642.3481646
   },
   "B0915K949D": {
-   "price": 8159.0,
-   "t": 1797161229.514891
+   "price": 8399.0,
+   "t": 1798553133.8668475
   },
   "B06XHPMN71": {
    "price": 150.0,
@@ -17743,12 +17743,12 @@
   "جل غسيل من فيلفيتا للملابس الرياضيه 1 5|76.00": 1798551630.7966907,
   "طقم 5 اقلام بسن رفيع بريما برونزو ،|28.00": 1798552539.69712,
   "غساله اطباق فريش 60 سم 13 فرد موديل|669.00": 1798552831.3535643,
-  "دفايه كهرباييه كوارتز بمقبض سهل الحمل من فيرست،|265.05": 1798552831.3535643
+  "دفايه كهرباييه كوارتز بمقبض سهل الحمل من فيرست،|265.05": 1798552831.3535643,
+  "ماكينه صنع القهوه ديكا ستايل موديل ec 685|8399.00": 1798553128.6802483,
+  "واقي شمس من ميلاتايم بعامل حمايه 50 بتركيبه|149.00": 1798553128.6802483
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19839": 1798293928.5988262,
-   "EgyDiscounts/14564": 1798293928.5988262,
    "Deals3alMashy/19840": 1798294228.159414,
    "AmazonEgyptOffers/24524": 1798294228.159414,
    "AmazonEgyptOffers/24525": 1798294228.159414,
@@ -18340,7 +18340,9 @@
    "EgyDiscounts/14675": 1798552237.2305243,
    "Deals3alMashy/20057": 1798552539.69712,
    "EgyDiscounts/14676": 1798552831.3535643,
-   "AmazonEgyptOffers/24700": 1798552831.3535643
+   "AmazonEgyptOffers/24700": 1798552831.3535643,
+   "Deals3alMashy/20058": 1798553128.6802483,
+   "AmazonEgyptOffers/24701": 1798553128.6802483
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20366,21 +20368,21 @@
     "direct_skip_no_title": 1
    },
    "2026-12-29": {
-    "lead_read.Mego_Reviews": 3660,
+    "lead_read.Mego_Reviews": 3680,
     "lead_new.Mego_Reviews": 19,
-    "lead_read.Deals3alMashy": 3700,
-    "lead_new.Deals3alMashy": 60,
-    "lead_read.EgyDiscounts": 2355,
+    "lead_read.Deals3alMashy": 3720,
+    "lead_new.Deals3alMashy": 61,
+    "lead_read.EgyDiscounts": 2368,
     "lead_new.EgyDiscounts": 12,
-    "lead_read.AmazonEgyptOffers": 3660,
-    "lead_new.AmazonEgyptOffers": 76,
+    "lead_read.AmazonEgyptOffers": 3680,
+    "lead_new.AmazonEgyptOffers": 79,
     "skip_on_channel": 29,
-    "direct_image_source": 63,
-    "lead_published.Deals3alMashy": 35,
-    "direct_single": 61,
-    "fb_skipped_cap": 65,
-    "direct_deferred_run_cap": 62,
-    "lead_published.AmazonEgyptOffers": 16,
+    "direct_image_source": 65,
+    "lead_published.Deals3alMashy": 36,
+    "direct_single": 63,
+    "fb_skipped_cap": 67,
+    "direct_deferred_run_cap": 64,
+    "lead_published.AmazonEgyptOffers": 17,
     "direct_grouped": 7,
     "direct_skip_review": 6,
     "direct_skip_no_product": 3,
@@ -20394,21 +20396,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-29T16:00:59+02:00",
+   "at": "2026-12-29T16:05:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 13,
-    "lead_new.EgyDiscounts": 1,
+    "lead_new.Deals3alMashy": 1,
     "direct_image_source": 2,
-    "lead_published.EgyDiscounts": 1,
+    "lead_published.Deals3alMashy": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
+    "lead_read.EgyDiscounts": 13,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "lead_published.AmazonEgyptOffers": 1
+    "lead_new.AmazonEgyptOffers": 3,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -29468,6 +29471,14 @@
    "AmazonEgyptOffers/24700": {
     "h": "945af5649bbcc10d",
     "t": 1798552831.3535643
+   },
+   "Deals3alMashy/20058": {
+    "h": "65638352a2c87d91",
+    "t": 1798553128.6802483
+   },
+   "AmazonEgyptOffers/24701": {
+    "h": "4ae331b147137b3b",
+    "t": 1798553128.6802483
    }
   },
   "done": {
@@ -43003,6 +43014,24 @@
       "price": 265.05
      }
     }
+   },
+   "Deals3alMashy/20058": {
+    "t": 1798553128.6802483,
+    "deals": {
+     "B0915K949D": {
+      "seg": "dff898c00b5618d0",
+      "price": 8399.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24701": {
+    "t": 1798553128.6802483,
+    "deals": {
+     "B0FNKMJ2GC": {
+      "seg": "7201cc5fa42e4fb8",
+      "price": 149.0
+     }
+    }
    }
   },
   "repairs": {
@@ -43036,28 +43065,6 @@
    }
   },
   "published": {
-   "4021": {
-    "fp": "علبه لتخزين الاعشاب والبقدونس والكزبره والنعناع والهليون والخضروات|145.00",
-    "hash": "3dea0c0f81847df5",
-    "t": 1798224346.864129,
-    "asin": "B0B51RLTTG",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0B51RLTTG?th=1&psc=1&tag=offershunte0f-21",
-    "price": 145.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4022": {
-    "fp": "طقم حلل صحي كلاسيك الومنيوم نقي 8 قطع|755.00",
-    "hash": "c2020f3649d1ffe9",
-    "t": 1798224629.7002163,
-    "asin": "B0HL6Q3VB7",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HL6Q3VB7?th=1&tag=offershunte0f-21",
-    "price": 755.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4023": {
     "fp": "تيشيرت بولو للرجال من ترنديول|215.00",
     "hash": "c181c831308f2308",
@@ -48533,6 +48540,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DQ5N493R?tag=offershunte0f-21",
     "price": 265.05,
+    "list_price": null,
+    "disc": 0
+   },
+   "4521": {
+    "fp": "ماكينه صنع القهوه ديكا ستايل موديل ec 685|8399.00",
+    "hash": "90f3079744b53066",
+    "t": 1798553128.6802483,
+    "asin": "B0915K949D",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0915K949D?tag=offershunte0f-21",
+    "price": 8399.0,
+    "list_price": 14499.0,
+    "disc": 42
+   },
+   "4522": {
+    "fp": "واقي شمس من ميلاتايم بعامل حمايه 50 بتركيبه|149.00",
+    "hash": "c6ccac52d69c38fc",
+    "t": 1798553128.6802483,
+    "asin": "B0FNKMJ2GC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FNKMJ2GC?tag=offershunte0f-21",
+    "price": 149.0,
     "list_price": null,
     "disc": 0
    }
@@ -63304,6 +63333,45 @@
    "price": 265.05,
    "t": 1798552831.3535643,
    "asin": "B0DQ5N493R"
+  },
+  "B0915K949D": {
+   "tokens": [
+    "ماكينه",
+    "صنع",
+    "القهوه",
+    "ديكا",
+    "ستايل",
+    "موديل",
+    "ec",
+    "685",
+    "من",
+    "ديلونجي"
+   ],
+   "price": 8399.0,
+   "t": 1798553128.6802483,
+   "asin": "B0915K949D"
+  },
+  "B0FNKMJ2GC": {
+   "tokens": [
+    "واقي",
+    "شمس",
+    "من",
+    "ميلاتايم",
+    "بعامل",
+    "حمايه",
+    "50",
+    "بتركيبه",
+    "بخاخ",
+    "للجسم",
+    "لجميع",
+    "انواع",
+    "البشره",
+    "150",
+    "مليلتر"
+   ],
+   "price": 149.0,
+   "t": 1798553128.6802483,
+   "asin": "B0FNKMJ2GC"
   }
  },
  "price_history": {
