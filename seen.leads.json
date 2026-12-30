@@ -12274,7 +12274,7 @@
   },
   "B0BD9J465K": {
    "price": 81.0,
-   "t": 1798106730.524801
+   "t": 1798635042.3750873
   },
   "B0GXBX7X9V": {
    "price": 199.0,
@@ -17546,7 +17546,7 @@
   "منشر تجفيف من جوهار، معدن، احمر واصفر، للملابس،|849.00": 1798398930.4066355,
   "بادي سبلاش للجسم والشعر فورايفريونج 100مل من ماء|93.00": 1798106137.5045733,
   "هاير تلفزيون 55 بوصه بنظام تشغيل جوجل qled|21160.00": 1798106137.5045733,
-  "كريم مرطب ومغدي للشعر بانثينول من هيبتا 100|81.00": 1798106725.2181017,
+  "كريم مرطب ومغدي للشعر بانثينول من هيبتا 100|81.00": 1798635032.8588333,
   "defacto تي شيرت اساسي من القطن 100 بقصه|199.00": 1798106725.2181017,
   "بذور الكتان من ابو عوف، 450 جرام|70.00": 1798107352.6848671,
   "طقم ادوات فيليبس ناتشورال ريسبونس مصممه بعنايه لتلبيه|1330.00": 1798107352.6848671,
@@ -18393,10 +18393,6 @@
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19893": 1798375841.7331262,
-   "Deals3alMashy/19894": 1798375841.7331262,
-   "EgyDiscounts/14601": 1798375841.7331262,
-   "EgyDiscounts/14603": 1798375841.7331262,
    "EgyDiscounts/14604": 1798376129.8076386,
    "Mego_Reviews/35077": 1798376431.6567488,
    "EgyDiscounts/14605": 1798376431.6567488,
@@ -19048,7 +19044,11 @@
    "EgyDiscounts/14703": 1798634429.2866302,
    "AmazonEgyptOffers/24760": 1798634429.2866302,
    "Deals3alMashy/20166": 1798634724.7370677,
-   "Deals3alMashy/20167": 1798634724.7370677
+   "Deals3alMashy/20167": 1798634724.7370677,
+   "Deals3alMashy/20168": 1798635032.8588333,
+   "EgyDiscounts/14700": 1798635032.8588333,
+   "EgyDiscounts/14704": 1798635032.8588333,
+   "AmazonEgyptOffers/24761": 1798635032.8588333
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21074,53 +21074,54 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3457,
+    "lead_read.Mego_Reviews": 3477,
     "lead_new.Mego_Reviews": 22,
     "direct_image_source": 49,
     "lead_published.Mego_Reviews": 15,
-    "direct_single": 54,
-    "fb_skipped_cap": 55,
-    "lead_read.Deals3alMashy": 3445,
-    "lead_new.Deals3alMashy": 32,
-    "lead_read.EgyDiscounts": 3179,
-    "lead_new.EgyDiscounts": 14,
-    "lead_read.AmazonEgyptOffers": 3600,
-    "lead_new.AmazonEgyptOffers": 58,
+    "direct_single": 55,
+    "fb_skipped_cap": 56,
+    "lead_read.Deals3alMashy": 3465,
+    "lead_new.Deals3alMashy": 33,
+    "lead_read.EgyDiscounts": 3195,
+    "lead_new.EgyDiscounts": 16,
+    "lead_read.AmazonEgyptOffers": 3620,
+    "lead_new.AmazonEgyptOffers": 59,
     "lead_published.AmazonEgyptOffers": 11,
     "direct_deferred_run_cap": 45,
     "direct_edited_reprocess": 6,
-    "skip_on_channel": 28,
-    "direct_split": 46,
-    "direct_image_source_split": 8,
+    "skip_on_channel": 33,
+    "direct_split": 52,
+    "direct_image_source_split": 9,
     "lead_published.Deals3alMashy": 23,
     "direct_grouped": 4,
-    "direct_skip_review": 9,
+    "direct_skip_review": 10,
     "direct_skip_old": 2,
-    "direct_skip_duplicate_product": 3,
+    "direct_skip_duplicate_product": 4,
     "direct_skip_quiet": 3,
     "direct_image_ok": 1,
-    "lead_published.EgyDiscounts": 9,
+    "lead_published.EgyDiscounts": 10,
     "direct_skip_duplicate_caption": 4
    }
   },
   "last_run": {
-   "at": "2026-12-30T14:45:52+02:00",
+   "at": "2026-12-30T14:50:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 2,
-    "direct_edited_reprocess": 1,
-    "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 4,
+    "lead_new.Deals3alMashy": 1,
+    "skip_on_channel": 5,
+    "lead_read.EgyDiscounts": 16,
+    "lead_new.EgyDiscounts": 2,
+    "direct_split": 6,
+    "direct_skip_duplicate_product": 1,
+    "direct_skip_review": 1,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -31098,8 +31099,8 @@
     "t": 1798632029.0296683
    },
    "EgyDiscounts/14700": {
-    "h": "cf0e3026dd0f695e",
-    "t": 1798632329.200002
+    "h": "83339d6b8c5442b1",
+    "t": 1798635032.8588333
    },
    "AmazonEgyptOffers/24756": {
     "h": "8c51b0384b99ebe1",
@@ -31144,6 +31145,18 @@
    "Deals3alMashy/20167": {
     "h": "7a9cd21410a0eb64",
     "t": 1798634724.7370677
+   },
+   "Deals3alMashy/20168": {
+    "h": "e5ff67467bd41c90",
+    "t": 1798635032.8588333
+   },
+   "EgyDiscounts/14704": {
+    "h": "70fc348887fa65cd",
+    "t": 1798635032.8588333
+   },
+   "AmazonEgyptOffers/24761": {
+    "h": "52f6754c9b616004",
+    "t": 1798635032.8588333
    }
   },
   "done": {
@@ -46890,19 +46903,23 @@
     }
    },
    "EgyDiscounts/14700": {
-    "t": 1798632329.200002,
+    "t": 1798635032.8588333,
     "deals": {
      "B08WJJJ8H4": {
-      "seg": "32cda2c4dd64ae1f",
+      "seg": "a9b9d0cbe60ac5fd",
       "price": 135.0
      },
      "B0CGF9ZR53": {
-      "seg": "440a0cdcc0bcb222",
+      "seg": "52a547e23c1a8988",
       "price": 234.0
      },
      "B0CGFBPSZL": {
-      "seg": "12f8a1f8e7efa8f9",
+      "seg": "515f32b4c59bf101",
       "price": 126.0
+     },
+     "B0CGFC26WN": {
+      "seg": "e8ba673b540dfac2",
+      "price": null
      }
     }
    },
@@ -47052,6 +47069,37 @@
       "price": 95.0
      }
     }
+   },
+   "Deals3alMashy/20168": {
+    "t": 1798635032.8588333,
+    "deals": {
+     "B00MTCORQU": {
+      "seg": "6f7570133c1a56b3",
+      "price": 5499.0
+     }
+    }
+   },
+   "EgyDiscounts/14704": {
+    "t": 1798635032.8588333,
+    "deals": {
+     "B0BD9J465K": {
+      "seg": "8dff7b3e581f51a2",
+      "price": 81.0
+     },
+     "B0DYZS7XZ7": {
+      "seg": "5d24ff270f2fa6c6",
+      "price": 114.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24761": {
+    "t": 1798635032.8588333,
+    "deals": {
+     "grp:034c77ff5d2f1c10": {
+      "seg": "665c079be8c79b77",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -47085,17 +47133,6 @@
    }
   },
   "published": {
-   "4211": {
-    "fp": "مخلل مشكل من العجيبي 1 كيلو|34.00",
-    "hash": "328005598cadc2da",
-    "t": 1798326330.1759188,
-    "asin": "B0CL5M64CR",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0CL5M64CR?tag=offershunte0f-21",
-    "price": 34.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4212": {
     "fp": "دقيق الضحي كامل الحبه 1 كيلو|35.00",
     "hash": "30d77a9e49d074c3",
@@ -52584,6 +52621,17 @@
     "price": 95.0,
     "list_price": 135.0,
     "disc": 29
+   },
+   "4711": {
+    "fp": "كريم مرطب ومغدي للشعر بانثينول من هيبتا 100|81.00",
+    "hash": "40eb8c14556dafe7",
+    "t": 1798635032.8588333,
+    "asin": "B0BD9J465K",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0BD9J465K?th=1&tag=offershunte0f-21",
+    "price": 81.0,
+    "list_price": 195.0,
+    "disc": 58
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -56084,7 +56132,7 @@
     "جرام"
    ],
    "price": 81.0,
-   "t": 1798106725.2181017,
+   "t": 1798635032.8588333,
    "asin": "B0BD9J465K"
   },
   "B0GXBX7X9V": {
