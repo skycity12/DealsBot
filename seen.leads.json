@@ -15015,6 +15015,14 @@
   "grp:b065820192146a22": {
    "price": 1.0,
    "t": 1798638035.3527293
+  },
+  "B0CYLVY99Y": {
+   "price": 1892.0,
+   "t": 1798638337.3481054
+  },
+  "B0GVKNMTJW": {
+   "price": 4854.0,
+   "t": 1798638349.2839644
   }
  },
  "fps": {
@@ -18445,13 +18453,12 @@
   "مبيض اصلي من كلوريل 1 كجم مع غسول|54.00": 1798636839.761437,
   "جل غسيل اوتوماتيك برايحه اللافندر من فيلفيت، 1|100.00": 1798637129.7065897,
   "قلم تحديد شفاه من روز بيري 117 blush|145.00": 1798637728.7023842,
-  "جل حلاقه فوم للنساء من ميس جي لو،|166.00": 1798637728.7023842
+  "جل حلاقه فوم للنساء من ميس جي لو،|166.00": 1798637728.7023842,
+  "كوتشي التيميت شو ultimashow من اديداس|1892.00": 1798638331.0493004,
+  "طقم اواني طهي تركي جرانيت متكامل مكون من|4854.00": 1798638331.0493004
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19900": 1798379128.8464758,
-   "Deals3alMashy/19901": 1798379128.8464758,
-   "Deals3alMashy/19902": 1798379128.8464758,
    "Deals3alMashy/19903": 1798379423.813017,
    "Deals3alMashy/19904": 1798379423.813017,
    "Deals3alMashy/19905": 1798379728.4075692,
@@ -19112,7 +19119,9 @@
    "Deals3alMashy/20177": 1798637728.7023842,
    "Deals3alMashy/20178": 1798638028.5471332,
    "AmazonEgyptOffers/24767": 1798638028.5471332,
-   "AmazonEgyptOffers/24768": 1798638028.5471332
+   "AmazonEgyptOffers/24768": 1798638028.5471332,
+   "Mego_Reviews/35224": 1798638331.0493004,
+   "Deals3alMashy/20180": 1798638331.0493004
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21138,17 +21147,17 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3677,
-    "lead_new.Mego_Reviews": 25,
-    "direct_image_source": 59,
-    "lead_published.Mego_Reviews": 18,
-    "direct_single": 67,
-    "fb_skipped_cap": 69,
-    "lead_read.Deals3alMashy": 3665,
-    "lead_new.Deals3alMashy": 45,
-    "lead_read.EgyDiscounts": 3355,
+    "lead_read.Mego_Reviews": 3697,
+    "lead_new.Mego_Reviews": 26,
+    "direct_image_source": 61,
+    "lead_published.Mego_Reviews": 19,
+    "direct_single": 69,
+    "fb_skipped_cap": 71,
+    "lead_read.Deals3alMashy": 3685,
+    "lead_new.Deals3alMashy": 46,
+    "lead_read.EgyDiscounts": 3371,
     "lead_new.EgyDiscounts": 18,
-    "lead_read.AmazonEgyptOffers": 3820,
+    "lead_read.AmazonEgyptOffers": 3840,
     "lead_new.AmazonEgyptOffers": 70,
     "lead_published.AmazonEgyptOffers": 15,
     "direct_deferred_run_cap": 52,
@@ -21156,7 +21165,7 @@
     "skip_on_channel": 50,
     "direct_split": 70,
     "direct_image_source_split": 12,
-    "lead_published.Deals3alMashy": 29,
+    "lead_published.Deals3alMashy": 30,
     "direct_grouped": 6,
     "direct_skip_review": 11,
     "direct_skip_old": 2,
@@ -21168,21 +21177,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T15:40:45+02:00",
+   "at": "2026-12-30T15:45:57+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "skip_on_channel": 2,
+    "lead_published.Deals3alMashy": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_grouped": 1,
-    "fb_skipped_cap": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -31302,6 +31311,14 @@
    "AmazonEgyptOffers/24768": {
     "h": "55a7b37518dd06d3",
     "t": 1798638028.5471332
+   },
+   "Mego_Reviews/35224": {
+    "h": "f3b9484fdf319794",
+    "t": 1798638331.0493004
+   },
+   "Deals3alMashy/20180": {
+    "h": "22578eb2a0a55274",
+    "t": 1798638331.0493004
    }
   },
   "done": {
@@ -47474,6 +47491,24 @@
       "price": 54.0
      }
     }
+   },
+   "Mego_Reviews/35224": {
+    "t": 1798638331.0493004,
+    "deals": {
+     "B0CYLVY99Y": {
+      "seg": "48fcfa04da2d821f",
+      "price": 1892.0
+     }
+    }
+   },
+   "Deals3alMashy/20180": {
+    "t": 1798638331.0493004,
+    "deals": {
+     "B0GVKNMTJW": {
+      "seg": "4d2f3caa5200eac3",
+      "price": 4854.0
+     }
+    }
    }
   },
   "repairs": {
@@ -47507,28 +47542,6 @@
    }
   },
   "published": {
-   "4226": {
-    "fp": "حفاضات هاجيز مقاس 2 ، 21 حفاضه|105.00",
-    "hash": "e10f38dbb5776ea3",
-    "t": 1798361726.0806222,
-    "asin": "B07MTW7CFW",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07MTW7CFW?th=1&tag=offershunte0f-21",
-    "price": 105.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4227": {
-    "fp": "ملقط قمامه بمقبض طويل، اداه مخلبيه، بطول 83|199.00",
-    "hash": "a49870ea08bcb89a",
-    "t": 1798365329.0517275,
-    "asin": "B0BM72HMBC",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BM72HMBC?tag=offershunte0f-21",
-    "price": 199.0,
-    "list_price": 322.0,
-    "disc": 38
-   },
    "4228": {
     "fp": "كريم من سكينسايد مرطب يومي بحمض الهيالورونيك، مناسب|90.00",
     "hash": "b120400658e25f52",
@@ -53004,6 +53017,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/s?k=top+chef+granite+cookware+set+12&rh=p_6%3AA1ZVRGNO5AYLOV%2Cp_123%3A1000751%2Cp_36%3A740000-800000&dc=&tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4726": {
+    "fp": "كوتشي التيميت شو ultimashow من اديداس|1892.00",
+    "hash": "174f7a3a0679f719",
+    "t": 1798638331.0493004,
+    "asin": "B0CYLVY99Y",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CYLVY99Y?th=1&psc=1&tag=offershunte0f-21",
+    "price": 1892.0,
+    "list_price": 4999.0,
+    "disc": 62
+   },
+   "4727": {
+    "fp": "طقم اواني طهي تركي جرانيت متكامل مكون من|4854.00",
+    "hash": "f94a23acdd17fa16",
+    "t": 1798638331.0493004,
+    "asin": "B0GVKNMTJW",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GVKNMTJW?th=1&psc=1&tag=offershunte0f-21",
+    "price": 4854.0,
     "list_price": null,
     "disc": 0
    }
@@ -70706,6 +70741,53 @@
    "price": 166.0,
    "t": 1798637728.7023842,
    "asin": "B0GKVVF5C4"
+  },
+  "B0CYLVY99Y": {
+   "tokens": [
+    "كوتشي",
+    "التيميت",
+    "شو",
+    "ultimashow",
+    "من",
+    "اديداس"
+   ],
+   "price": 1892.0,
+   "t": 1798638331.0493004,
+   "asin": "B0CYLVY99Y"
+  },
+  "B0GVKNMTJW": {
+   "tokens": [
+    "طقم",
+    "اواني",
+    "طهي",
+    "تركي",
+    "جرانيت",
+    "متكامل",
+    "مكون",
+    "من",
+    "10",
+    "قطع",
+    "يضم",
+    "اواني",
+    "ومقالي",
+    "متينه",
+    "بطبقه",
+    "غير",
+    "لاصقه",
+    "مع",
+    "اغطيه",
+    "للطهي",
+    "اليومي",
+    "وتحضير",
+    "الاطباق",
+    "الفاخره",
+    "من",
+    "كوين",
+    "ايجيبت"
+   ],
+   "price": 4854.0,
+   "t": 1798638331.0493004,
+   "asin": "B0GVKNMTJW"
   }
  },
  "price_history": {
