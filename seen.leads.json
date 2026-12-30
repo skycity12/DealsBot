@@ -18887,7 +18887,6 @@
  "leads": {
   "posts": {
    "EgyDiscounts/14622": 1798415136.269829,
-   "EgyDiscounts/14628": 1798409126.4308083,
    "EgyDiscounts/14629": 1798409727.035025,
    "EgyDiscounts/14630": 1798410934.135092,
    "Mego_Reviews/35105": 1798412430.2839773,
@@ -19581,7 +19580,8 @@
    "Mego_Reviews/35251": 1798667430.0985088,
    "Mego_Reviews/35252": 1798667430.0985088,
    "EgyDiscounts/14727": 1798667729.101678,
-   "Mego_Reviews/35253": 1798668036.9421144
+   "Mego_Reviews/35253": 1798668036.9421144,
+   "Mego_Reviews/35254": 1798668330.2324615
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21609,23 +21609,24 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
+    "lead_read.Mego_Reviews": 40,
+    "lead_new.Mego_Reviews": 2,
     "skip_on_channel": 1,
-    "lead_read.Deals3alMashy": 20,
+    "lead_read.Deals3alMashy": 40,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 18,
+    "lead_read.EgyDiscounts": 36,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_read.AmazonEgyptOffers": 40,
+    "lead_new.AmazonEgyptOffers": 0,
+    "direct_skip_duplicate_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-31T00:00:39+02:00",
+   "at": "2026-12-31T00:05:35+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "direct_skip_duplicate_product": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
@@ -32303,6 +32304,10 @@
    "Mego_Reviews/35253": {
     "h": "258cb912dd5afde5",
     "t": 1798668036.9421144
+   },
+   "Mego_Reviews/35254": {
+    "h": "e88fa7217de6576b",
+    "t": 1798668330.2324615
    }
   },
   "done": {
@@ -49850,6 +49855,15 @@
      "B00GFBDEWE": {
       "seg": "3d967803c1595a6f",
       "price": 700.0
+     }
+    }
+   },
+   "Mego_Reviews/35254": {
+    "t": 1798668330.2324615,
+    "deals": {
+     "B0GGJ6B8R4": {
+      "seg": "e3cb42a78c285127",
+      "price": 105.0
      }
     }
    }
