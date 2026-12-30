@@ -1929,8 +1929,8 @@
    "t": 1796013997.5054414
   },
   "B07TKKDYN3": {
-   "price": 2937.0,
-   "t": 1798057546.1466143
+   "price": 2881.0,
+   "t": 1798663241.0944893
   },
   "B0GGJ1T6WK": {
    "price": 1,
@@ -15287,6 +15287,10 @@
   "B0CXZBB9Q8": {
    "price": 251.22,
    "t": 1798662933.487377
+  },
+  "B0CL35ZLYR": {
+   "price": 45.0,
+   "t": 1798663257.8555892
   }
  },
  "fps": {
@@ -18797,13 +18801,13 @@
   "كريم تفتيح وترطيب للعيون من ايفا للتوهج الطبيعي،|30.00": 1798662330.681208,
   "بروتين مصل اللبن من تشالنجر نيوتريشن فراوله 850|1118.00": 1798662629.7243338,
   "الو ايفا كيس ماسك للشعر بخلاصه الالوفيرا 250|47.00": 1798662629.7243338,
-  "بره ب 650 3ج بدل 765ج|251.22": 1798662928.635047
+  "بره ب 650 3ج بدل 765ج|251.22": 1798662928.635047,
+  "ماكينه صنع القهوه قابله للبرمجه بشاشه ال سي|2881.00": 1798663233.4652011,
+  "كريم ليلي ناتشورال جلو من ايفا للعنايه بالبشره،|45.00": 1798663233.4652011
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14622": 1798415136.269829,
-   "AmazonEgyptOffers/24608": 1798404030.2707384,
-   "AmazonEgyptOffers/24609": 1798404030.2707384,
    "Mego_Reviews/35102": 1798405842.4347298,
    "Mego_Reviews/35103": 1798406425.6228027,
    "AmazonEgyptOffers/24610": 1798407041.9282668,
@@ -19488,7 +19492,9 @@
    "Deals3alMashy/20230": 1798662629.7243338,
    "EgyDiscounts/14719": 1798662629.7243338,
    "Mego_Reviews/35245": 1798662928.635047,
-   "Deals3alMashy/20231": 1798662928.635047
+   "Deals3alMashy/20231": 1798662928.635047,
+   "Deals3alMashy/20232": 1798663233.4652011,
+   "AmazonEgyptOffers/24798": 1798663233.4652011
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21514,25 +21520,25 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 5357,
+    "lead_read.Mego_Reviews": 5377,
     "lead_new.Mego_Reviews": 48,
-    "direct_image_source": 125,
+    "direct_image_source": 127,
     "lead_published.Mego_Reviews": 36,
-    "direct_single": 149,
-    "fb_skipped_cap": 151,
-    "lead_read.Deals3alMashy": 5485,
-    "lead_new.Deals3alMashy": 111,
-    "lead_read.EgyDiscounts": 4730,
+    "direct_single": 151,
+    "fb_skipped_cap": 153,
+    "lead_read.Deals3alMashy": 5505,
+    "lead_new.Deals3alMashy": 112,
+    "lead_read.EgyDiscounts": 4747,
     "lead_new.EgyDiscounts": 43,
-    "lead_read.AmazonEgyptOffers": 5500,
-    "lead_new.AmazonEgyptOffers": 121,
-    "lead_published.AmazonEgyptOffers": 34,
+    "lead_read.AmazonEgyptOffers": 5520,
+    "lead_new.AmazonEgyptOffers": 122,
+    "lead_published.AmazonEgyptOffers": 35,
     "direct_deferred_run_cap": 93,
     "direct_edited_reprocess": 13,
     "skip_on_channel": 103,
     "direct_split": 143,
     "direct_image_source_split": 32,
-    "lead_published.Deals3alMashy": 64,
+    "lead_published.Deals3alMashy": 65,
     "direct_grouped": 8,
     "direct_skip_review": 25,
     "direct_skip_old": 2,
@@ -21546,22 +21552,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T22:35:57+02:00",
+   "at": "2026-12-30T22:41:07+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
+    "lead_new.Mego_Reviews": 0,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 1,
     "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
+    "lead_published.Deals3alMashy": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "lead_published.Deals3alMashy": 1,
-    "direct_deferred_run_cap": 2,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1
+    "lead_new.AmazonEgyptOffers": 1,
+    "lead_published.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -32137,6 +32142,14 @@
    "Deals3alMashy/20231": {
     "h": "4339a0cb10cea005",
     "t": 1798662928.635047
+   },
+   "Deals3alMashy/20232": {
+    "h": "a3297386ef7075e0",
+    "t": 1798663233.4652011
+   },
+   "AmazonEgyptOffers/24798": {
+    "h": "41d8322e0a1524cd",
+    "t": 1798663233.4652011
    }
   },
   "done": {
@@ -49442,6 +49455,24 @@
       "price": 10999.0
      }
     }
+   },
+   "Deals3alMashy/20232": {
+    "t": 1798663233.4652011,
+    "deals": {
+     "B07TKKDYN3": {
+      "seg": "2f4d5d5a1f30e9c6",
+      "price": 2881.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24798": {
+    "t": 1798663233.4652011,
+    "deals": {
+     "B0CL35ZLYR": {
+      "seg": "5623e1575a4169fb",
+      "price": 45.0
+     }
+    }
    }
   },
   "repairs": {
@@ -49481,28 +49512,6 @@
    }
   },
   "published": {
-   "4310": {
-    "fp": "كابل usb من يوجرين بطول 1 متر متوافق|169.00",
-    "hash": "6a2e803b8f77685f",
-    "t": 1798395932.8758888,
-    "asin": "B07PLSDPYN",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07PLSDPYN?th=1&tag=offershunte0f-21",
-    "price": 169.0,
-    "list_price": 289.0,
-    "disc": 41
-   },
-   "4311": {
-    "fp": "جل حلاقه فوم بالنعناع للبشره العاديه ايس كول|31.00",
-    "hash": "c4a6cfc9323b9c1f",
-    "t": 1798396228.5877128,
-    "asin": "B07W5G1Z4K",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07W5G1Z4K?tag=offershunte0f-21",
-    "price": 31.0,
-    "list_price": 68.0,
-    "disc": 54
-   },
    "4312": {
     "fp": "تابو كاميرا مراقبه c245d بعدسه مزدوجه قابله للدوران|2163.00",
     "hash": "0b97a295724e1349",
@@ -54980,6 +54989,28 @@
     "price": 10999.0,
     "list_price": 13299.0,
     "disc": 17
+   },
+   "4810": {
+    "fp": "ماكينه صنع القهوه قابله للبرمجه بشاشه ال سي|2881.00",
+    "hash": "4b74a4a33e66e70d",
+    "t": 1798663233.4652011,
+    "asin": "B07TKKDYN3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07TKKDYN3?th=1&tag=offershunte0f-21",
+    "price": 2881.0,
+    "list_price": 4998.0,
+    "disc": 42
+   },
+   "4811": {
+    "fp": "كريم ليلي ناتشورال جلو من ايفا للعنايه بالبشره،|45.00",
+    "hash": "76dfa8984cd933bf",
+    "t": 1798663233.4652011,
+    "asin": "B0CL35ZLYR",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CL35ZLYR?tag=offershunte0f-21",
+    "price": 45.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -57865,8 +57896,8 @@
     "ماده",
     "صناعيه"
    ],
-   "price": 2937.0,
-   "t": 1798057530.971518,
+   "price": 2881.0,
+   "t": 1798663233.4652011,
    "asin": "B07TKKDYN3"
   },
   "B0FWCV42VT": {
@@ -73949,6 +73980,23 @@
    "price": 251.22,
    "t": 1798662928.635047,
    "asin": "B0CXZBB9Q8"
+  },
+  "B0CL35ZLYR": {
+   "tokens": [
+    "كريم",
+    "ليلي",
+    "ناتشورال",
+    "جلو",
+    "من",
+    "ايفا",
+    "للعنايه",
+    "بالبشره",
+    "50",
+    "جم"
+   ],
+   "price": 45.0,
+   "t": 1798663233.4652011,
+   "asin": "B0CL35ZLYR"
   }
  },
  "price_history": {
