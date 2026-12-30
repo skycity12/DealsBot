@@ -5133,8 +5133,8 @@
    "t": 1796548900.610512
   },
   "B00KK6QFTE": {
-   "price": 71.5,
-   "t": 1796549181.2501519
+   "price": 71.0,
+   "t": 1798634730.1318643
   },
   "B0DV5LWSFQ": {
    "price": 65.5,
@@ -14967,6 +14967,10 @@
   "B0H8ZRRZXV": {
    "price": 44.65,
    "t": 1798632937.4082432
+  },
+  "B0F6NC5TGM": {
+   "price": 95.0,
+   "t": 1798634739.7210474
   }
  },
  "fps": {
@@ -18383,12 +18387,12 @@
   "فيبا نزلت|112.00": 1798632029.0296683,
   "صابون تنظيف فيبا 2 كجم برايحه تفاح اخضر|135.00": 1798632029.0296683,
   "حليب كومبي من بيتي، 900 مل|44.65": 1798632929.4977126,
-  "الحق توفر من جديد|86.00": 1798633531.352164
+  "الحق توفر من جديد|86.00": 1798633531.352164,
+  "كوفي ميكس 2 1 من بونجورنو، علبه 12|71.00": 1798634724.7370677,
+  "ديدوس كوكيز الفواكه بالشوفان 16 قطعه|95.00": 1798634724.7370677
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19891": 1798375527.534959,
-   "Deals3alMashy/19892": 1798375527.534959,
    "Deals3alMashy/19893": 1798375841.7331262,
    "Deals3alMashy/19894": 1798375841.7331262,
    "EgyDiscounts/14601": 1798375841.7331262,
@@ -19034,7 +19038,6 @@
    "Deals3alMashy/20165": 1798631729.051903,
    "AmazonEgyptOffers/24755": 1798631729.051903,
    "Mego_Reviews/35219": 1798632029.0296683,
-   "EgyDiscounts/14700": 1798632329.200002,
    "AmazonEgyptOffers/24756": 1798632329.200002,
    "Mego_Reviews/35220": 1798632640.1920948,
    "AmazonEgyptOffers/24757": 1798632929.4977126,
@@ -19043,7 +19046,9 @@
    "EgyDiscounts/14702": 1798633531.352164,
    "AmazonEgyptOffers/24759": 1798633828.1041143,
    "EgyDiscounts/14703": 1798634429.2866302,
-   "AmazonEgyptOffers/24760": 1798634429.2866302
+   "AmazonEgyptOffers/24760": 1798634429.2866302,
+   "Deals3alMashy/20166": 1798634724.7370677,
+   "Deals3alMashy/20167": 1798634724.7370677
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21069,25 +21074,25 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3437,
+    "lead_read.Mego_Reviews": 3457,
     "lead_new.Mego_Reviews": 22,
-    "direct_image_source": 47,
+    "direct_image_source": 49,
     "lead_published.Mego_Reviews": 15,
-    "direct_single": 52,
-    "fb_skipped_cap": 53,
-    "lead_read.Deals3alMashy": 3425,
-    "lead_new.Deals3alMashy": 29,
-    "lead_read.EgyDiscounts": 3162,
-    "lead_new.EgyDiscounts": 13,
-    "lead_read.AmazonEgyptOffers": 3580,
+    "direct_single": 54,
+    "fb_skipped_cap": 55,
+    "lead_read.Deals3alMashy": 3445,
+    "lead_new.Deals3alMashy": 32,
+    "lead_read.EgyDiscounts": 3179,
+    "lead_new.EgyDiscounts": 14,
+    "lead_read.AmazonEgyptOffers": 3600,
     "lead_new.AmazonEgyptOffers": 58,
     "lead_published.AmazonEgyptOffers": 11,
-    "direct_deferred_run_cap": 43,
-    "direct_edited_reprocess": 5,
+    "direct_deferred_run_cap": 45,
+    "direct_edited_reprocess": 6,
     "skip_on_channel": 28,
-    "direct_split": 42,
+    "direct_split": 46,
     "direct_image_source_split": 8,
-    "lead_published.Deals3alMashy": 21,
+    "lead_published.Deals3alMashy": 23,
     "direct_grouped": 4,
     "direct_skip_review": 9,
     "direct_skip_old": 2,
@@ -21099,19 +21104,23 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T14:40:35+02:00",
+   "at": "2026-12-30T14:45:52+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 2,
+    "direct_edited_reprocess": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 1,
-    "skip_on_channel": 1,
-    "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
     "direct_split": 4,
-    "direct_skip_review": 4
+    "lead_read.AmazonEgyptOffers": 20,
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -31127,6 +31136,14 @@
    "AmazonEgyptOffers/24760": {
     "h": "0d3b0939ce3e0069",
     "t": 1798634429.2866302
+   },
+   "Deals3alMashy/20166": {
+    "h": "be3ff879b7fff222",
+    "t": 1798634724.7370677
+   },
+   "Deals3alMashy/20167": {
+    "h": "7a9cd21410a0eb64",
+    "t": 1798634724.7370677
    }
   },
   "done": {
@@ -47017,6 +47034,24 @@
       "price": 26.5
      }
     }
+   },
+   "Deals3alMashy/20166": {
+    "t": 1798634724.7370677,
+    "deals": {
+     "B00KK6QFTE": {
+      "seg": "c6db7a1305dfb012",
+      "price": 71.0
+     }
+    }
+   },
+   "Deals3alMashy/20167": {
+    "t": 1798634724.7370677,
+    "deals": {
+     "B0F6NC5TGM": {
+      "seg": "ed26f276ca86f407",
+      "price": 95.0
+     }
+    }
    }
   },
   "repairs": {
@@ -47050,28 +47085,6 @@
    }
   },
   "published": {
-   "4209": {
-    "fp": "جهاز مشي محمول 3 في 1 للاستخدام تحت|9689.00",
-    "hash": "73225d09595bc9ee",
-    "t": 1798325146.4616866,
-    "asin": "B0DFMDWBSZ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DFMDWBSZ?th=1&psc=1&tag=offershunte0f-21",
-    "price": 9689.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4210": {
-    "fp": "سنبو عصاره sj 3143|1272.00",
-    "hash": "3c66755e2ac457f1",
-    "t": 1798326330.1759188,
-    "asin": "B06XFT52JC",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B06XFT52JC?th=1&psc=1&tag=offershunte0f-21",
-    "price": 1272.0,
-    "list_price": 1899.0,
-    "disc": 33
-   },
    "4211": {
     "fp": "مخلل مشكل من العجيبي 1 كيلو|34.00",
     "hash": "328005598cadc2da",
@@ -52549,6 +52562,28 @@
     "price": 86.0,
     "list_price": 285.0,
     "disc": 69
+   },
+   "4709": {
+    "fp": "كوفي ميكس 2 1 من بونجورنو، علبه 12|71.00",
+    "hash": "d254212194cd0d6b",
+    "t": 1798634724.7370677,
+    "asin": "B00KK6QFTE",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B00KK6QFTE?tag=offershunte0f-21",
+    "price": 71.0,
+    "list_price": 84.0,
+    "disc": 15
+   },
+   "4710": {
+    "fp": "ديدوس كوكيز الفواكه بالشوفان 16 قطعه|95.00",
+    "hash": "312277e634307191",
+    "t": 1798634724.7370677,
+    "asin": "B0F6NC5TGM",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F6NC5TGM?tag=offershunte0f-21",
+    "price": 95.0,
+    "list_price": 135.0,
+    "disc": 29
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -70053,6 +70088,35 @@
    "price": 44.65,
    "t": 1798632929.4977126,
    "asin": "B0H8ZRRZXV"
+  },
+  "B00KK6QFTE": {
+   "tokens": [
+    "كوفي",
+    "ميكس",
+    "من",
+    "بونجورنو",
+    "علبه",
+    "12",
+    "كيس",
+    "غير",
+    "منكه"
+   ],
+   "price": 71.0,
+   "t": 1798634724.7370677,
+   "asin": "B00KK6QFTE"
+  },
+  "B0F6NC5TGM": {
+   "tokens": [
+    "ديدوس",
+    "كوكيز",
+    "الفواكه",
+    "بالشوفان",
+    "16",
+    "قطعه"
+   ],
+   "price": 95.0,
+   "t": 1798634724.7370677,
+   "asin": "B0F6NC5TGM"
   }
  },
  "price_history": {
