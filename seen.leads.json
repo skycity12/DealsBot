@@ -15383,6 +15383,14 @@
   "B011IY4MVY": {
    "price": 6677.86,
    "t": 1798671045.8899207
+  },
+  "B0FGXX144N": {
+   "price": 76.88,
+   "t": 1798671339.5168862
+  },
+  "B0H9Y62FM3": {
+   "price": 465.93,
+   "t": 1798671350.9168224
   }
  },
  "fps": {
@@ -18919,14 +18927,14 @@
   "لاكي براند بنطلون جينز 181 بقصه مستقيمه مريحه|1582.14": 1798670422.8651576,
   "كولومبيا قميص باكمام طويله للرجال من بي اف|852.90": 1798670726.2306826,
   "مسحوق غسيل برسيل يونيفرسال جل 35 غسله ،|280.70": 1798670726.2306826,
-  "نيسبريسو ماكينه تحضير القهوه d40 من انيسيا بلون|6677.86": 1798671026.209371
+  "نيسبريسو ماكينه تحضير القهوه d40 من انيسيا بلون|6677.86": 1798671026.209371,
+  "وعاء تيلز لون بيج سعه 5 لتر من|76.88": 1798671332.3114078,
+  "مقلاه جرانيت فلاور من ماستر الزينوكي، مقاس 26|465.93": 1798671332.3114078
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14622": 1798415136.269829,
    "Mego_Reviews/35105": 1798412430.2839773,
-   "AmazonEgyptOffers/24618": 1798412131.7711725,
-   "AmazonEgyptOffers/24619": 1798412131.7711725,
    "AmazonEgyptOffers/24620": 1798412253.6148114,
    "AmazonEgyptOffers/24621": 1798412253.6148114,
    "Mego_Reviews/35106": 1798413030.6719604,
@@ -19627,7 +19635,9 @@
    "AmazonEgyptOffers/24804": 1798670726.2306826,
    "AmazonEgyptOffers/24805": 1798670726.2306826,
    "AmazonEgyptOffers/24806": 1798671026.209371,
-   "AmazonEgyptOffers/24807": 1798671026.209371
+   "AmazonEgyptOffers/24807": 1798671026.209371,
+   "AmazonEgyptOffers/24808": 1798671332.3114078,
+   "AmazonEgyptOffers/24809": 1798671332.3114078
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21655,28 +21665,28 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 220,
+    "lead_read.Mego_Reviews": 240,
     "lead_new.Mego_Reviews": 2,
     "skip_on_channel": 2,
-    "lead_read.Deals3alMashy": 220,
+    "lead_read.Deals3alMashy": 240,
     "lead_new.Deals3alMashy": 5,
-    "lead_read.EgyDiscounts": 191,
+    "lead_read.EgyDiscounts": 208,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 220,
-    "lead_new.AmazonEgyptOffers": 18,
+    "lead_read.AmazonEgyptOffers": 240,
+    "lead_new.AmazonEgyptOffers": 21,
     "direct_skip_duplicate_product": 10,
     "direct_split": 10,
-    "direct_image_source": 10,
+    "direct_image_source": 12,
     "lead_published.Deals3alMashy": 5,
-    "direct_single": 9,
-    "fb_skipped_cap": 10,
-    "direct_deferred_run_cap": 13,
-    "lead_published.AmazonEgyptOffers": 5,
+    "direct_single": 11,
+    "fb_skipped_cap": 12,
+    "direct_deferred_run_cap": 14,
+    "lead_published.AmazonEgyptOffers": 7,
     "direct_grouped": 1
    }
   },
   "last_run": {
-   "at": "2026-12-31T00:50:56+02:00",
+   "at": "2026-12-31T00:55:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -21685,13 +21695,12 @@
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 5,
+    "lead_new.AmazonEgyptOffers": 3,
     "direct_image_source": 2,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_grouped": 1,
+    "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_single": 1,
-    "direct_deferred_run_cap": 3
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -32411,6 +32420,14 @@
    "AmazonEgyptOffers/24807": {
     "h": "3cad474b53a4d783",
     "t": 1798671026.209371
+   },
+   "AmazonEgyptOffers/24808": {
+    "h": "132224f53322b5a7",
+    "t": 1798671332.3114078
+   },
+   "AmazonEgyptOffers/24809": {
+    "h": "10def5e1d07f9595",
+    "t": 1798671332.3114078
    }
   },
   "done": {
@@ -50104,6 +50121,24 @@
       "price": 6677.86
      }
     }
+   },
+   "AmazonEgyptOffers/24808": {
+    "t": 1798671332.3114078,
+    "deals": {
+     "B0FGXX144N": {
+      "seg": "dbdf0c49736cfe78",
+      "price": 76.88
+     }
+    }
+   },
+   "AmazonEgyptOffers/24809": {
+    "t": 1798671332.3114078,
+    "deals": {
+     "B0H9Y62FM3": {
+      "seg": "1fd9f73612467b4c",
+      "price": 465.93
+     }
+    }
    }
   },
   "repairs": {
@@ -50143,28 +50178,6 @@
    }
   },
   "published": {
-   "4338": {
-    "fp": "صابون سايل عالي الجوده ومتعدد الاغراض استيكه 8|182.40",
-    "hash": "2fb2e861e8c3fbbb",
-    "t": 1798408228.1004877,
-    "asin": "B0B6WHDS7S",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0B6WHDS7S?tag=offershunte0f-21",
-    "price": 182.4,
-    "list_price": null,
-    "disc": 0
-   },
-   "4339": {
-    "fp": "2 بادي من سيلفي|95.00",
-    "hash": "5417dddccd3e258c",
-    "t": 1798408528.901179,
-    "asin": "B08BWRJ3FX",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08BWRJ3FX?th=1&psc=1&tag=offershunte0f-21",
-    "price": 95.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4340": {
     "fp": "موبايل samsung galaxy a17 5g نسخه 8 256|17799.00",
     "hash": "65b1b851b0005698",
@@ -55640,6 +55653,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B011IY4MVY?th=1&tag=offershunte0f-21",
     "price": 6677.86,
+    "list_price": null,
+    "disc": 0
+   },
+   "4838": {
+    "fp": "وعاء تيلز لون بيج سعه 5 لتر من|76.88",
+    "hash": "3fba81035a2a5d3b",
+    "t": 1798671332.3114078,
+    "asin": "B0FGXX144N",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FGXX144N?tag=offershunte0f-21",
+    "price": 76.88,
+    "list_price": null,
+    "disc": 0
+   },
+   "4839": {
+    "fp": "مقلاه جرانيت فلاور من ماستر الزينوكي، مقاس 26|465.93",
+    "hash": "04d4e0eb20db0cf9",
+    "t": 1798671332.3114078,
+    "asin": "B0H9Y62FM3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H9Y62FM3?tag=offershunte0f-21",
+    "price": 465.93,
     "list_price": null,
     "disc": 0
    }
@@ -75005,6 +75040,39 @@
    "price": 6677.86,
    "t": 1798671026.209371,
    "asin": "B011IY4MVY"
+  },
+  "B0FGXX144N": {
+   "tokens": [
+    "وعاء",
+    "تيلز",
+    "لون",
+    "بيج",
+    "سعه",
+    "لتر",
+    "من",
+    "هوم"
+   ],
+   "price": 76.88,
+   "t": 1798671332.3114078,
+   "asin": "B0FGXX144N"
+  },
+  "B0H9Y62FM3": {
+   "tokens": [
+    "مقلاه",
+    "جرانيت",
+    "فلاور",
+    "من",
+    "ماستر",
+    "الزينوكي",
+    "مقاس",
+    "26",
+    "سم",
+    "اللون",
+    "اسود"
+   ],
+   "price": 465.93,
+   "t": 1798671332.3114078,
+   "asin": "B0H9Y62FM3"
   }
  },
  "price_history": {
