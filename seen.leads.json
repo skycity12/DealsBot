@@ -15103,6 +15103,14 @@
   "B0HMNHM3KC": {
    "price": 493.0,
    "t": 1798645235.7700756
+  },
+  "B0F9ZZJWC6": {
+   "price": 44.0,
+   "t": 1798645832.597746
+  },
+  "B0DRTH1PCR": {
+   "price": 96.0,
+   "t": 1798645875.223637
   }
  },
  "fps": {
@@ -18558,12 +18566,13 @@
   "فريش موزع مياه، مبرد مياه بحنفيتين من مودينا،|5190.00": 1798644630.2676144,
   "حبوب قهوه كريما اي اروما 1 كجم من|1359.00": 1798644929.5842423,
   "بوتجاز كهربايي مدمج بشعلتين من فريش دومينو|5813.00": 1798644929.5842423,
-  "سماعه راس p9 pro max لاسلكيه بلوتوث فوق|493.00": 1798645230.6475918
+  "سماعه راس p9 pro max لاسلكيه بلوتوث فوق|493.00": 1798645230.6475918,
+  "كيك ارز بالكمون من 15 قطعه من هالو|44.00": 1798645827.245573,
+  "حلويات لذيذه تمور ، 300 جم|96.00": 1798645827.245573
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14612": 1798387227.7983503,
-   "Mego_Reviews/35085": 1798386334.640409,
    "Deals3alMashy/19916": 1798387227.7983503,
    "Mego_Reviews/35086": 1798387545.428028,
    "Mego_Reviews/35087": 1798387545.428028,
@@ -19238,7 +19247,9 @@
    "Deals3alMashy/20200": 1798645230.6475918,
    "Deals3alMashy/20201": 1798645230.6475918,
    "EgyDiscounts/14708": 1798645230.6475918,
-   "Mego_Reviews/35228": 1798645529.571183
+   "Mego_Reviews/35228": 1798645529.571183,
+   "Deals3alMashy/20202": 1798645827.245573,
+   "Deals3alMashy/20203": 1798645827.245573
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21264,17 +21275,17 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 4197,
+    "lead_read.Mego_Reviews": 4217,
     "lead_new.Mego_Reviews": 30,
-    "direct_image_source": 85,
+    "direct_image_source": 87,
     "lead_published.Mego_Reviews": 21,
-    "direct_single": 92,
-    "fb_skipped_cap": 95,
-    "lead_read.Deals3alMashy": 4325,
-    "lead_new.Deals3alMashy": 69,
-    "lead_read.EgyDiscounts": 3769,
+    "direct_single": 94,
+    "fb_skipped_cap": 96,
+    "lead_read.Deals3alMashy": 4345,
+    "lead_new.Deals3alMashy": 71,
+    "lead_read.EgyDiscounts": 3784,
     "lead_new.EgyDiscounts": 22,
-    "lead_read.AmazonEgyptOffers": 4340,
+    "lead_read.AmazonEgyptOffers": 4360,
     "lead_new.AmazonEgyptOffers": 95,
     "lead_published.AmazonEgyptOffers": 22,
     "direct_deferred_run_cap": 65,
@@ -21282,7 +21293,7 @@
     "skip_on_channel": 74,
     "direct_split": 83,
     "direct_image_source_split": 14,
-    "lead_published.Deals3alMashy": 43,
+    "lead_published.Deals3alMashy": 45,
     "direct_grouped": 7,
     "direct_skip_review": 11,
     "direct_skip_old": 2,
@@ -21294,13 +21305,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T17:45:33+02:00",
+   "at": "2026-12-30T17:51:24+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 15,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -31588,6 +31602,14 @@
    "Mego_Reviews/35228": {
     "h": "80d95b836390b9f7",
     "t": 1798645529.571183
+   },
+   "Deals3alMashy/20202": {
+    "h": "910493d6396375b7",
+    "t": 1798645827.245573
+   },
+   "Deals3alMashy/20203": {
+    "h": "63ca2c9bfff5bb73",
+    "t": 1798645827.245573
    }
   },
   "done": {
@@ -48145,6 +48167,24 @@
       "price": 277.0
      }
     }
+   },
+   "Deals3alMashy/20202": {
+    "t": 1798645827.245573,
+    "deals": {
+     "B0F9ZZJWC6": {
+      "seg": "663e99f82814b089",
+      "price": 44.0
+     }
+    }
+   },
+   "Deals3alMashy/20203": {
+    "t": 1798645827.245573,
+    "deals": {
+     "B0DRTH1PCR": {
+      "seg": "e5e3fb54645a826c",
+      "price": 96.0
+     }
+    }
    }
   },
   "repairs": {
@@ -48178,28 +48218,6 @@
    }
   },
   "published": {
-   "4252": {
-    "fp": "الوطنيه طقم اطباق فلو 26 قطعه رصاصي|896.00",
-    "hash": "cf2ab3bd5e0f919d",
-    "t": 1798375227.8036344,
-    "asin": "B0F6YRX4Q3",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0F6YRX4Q3?psc=1&tag=offershunte0f-21",
-    "price": 896.0,
-    "list_price": 1367.0,
-    "disc": 34
-   },
-   "4253": {
-    "fp": null,
-    "hash": "45da23628b425b1e",
-    "t": 1798375527.534959,
-    "asin": "grp:859ff02e2f0d07d9",
-    "img": "source",
-    "link": "https://www.amazon.eg/promotion/psp/A2G2G5HK7RZMZJ?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4254": {
     "fp": "شريط مقاومه باور ريسيستانس عملي ومرن جدا للياقه|128.00",
     "hash": "1cc08e47efda7231",
@@ -53677,6 +53695,28 @@
     "price": 493.0,
     "list_price": 575.0,
     "disc": 14
+   },
+   "4752": {
+    "fp": "كيك ارز بالكمون من 15 قطعه من هالو|44.00",
+    "hash": "16c27b2131aef958",
+    "t": 1798645827.245573,
+    "asin": "B0F9ZZJWC6",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F9ZZJWC6?tag=offershunte0f-21",
+    "price": 44.0,
+    "list_price": 65.0,
+    "disc": 32
+   },
+   "4753": {
+    "fp": "حلويات لذيذه تمور ، 300 جم|96.00",
+    "hash": "22de4dcb931da4b8",
+    "t": 1798645827.245573,
+    "asin": "B0DRTH1PCR",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DRTH1PCR?tag=offershunte0f-21",
+    "price": 96.0,
+    "list_price": 126.0,
+    "disc": 23
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -71840,6 +71880,33 @@
    "price": 493.0,
    "t": 1798645230.6475918,
    "asin": "B0HMNHM3KC"
+  },
+  "B0F9ZZJWC6": {
+   "tokens": [
+    "كيك",
+    "ارز",
+    "بالكمون",
+    "من",
+    "15",
+    "قطعه",
+    "من",
+    "هالو"
+   ],
+   "price": 44.0,
+   "t": 1798645827.245573,
+   "asin": "B0F9ZZJWC6"
+  },
+  "B0DRTH1PCR": {
+   "tokens": [
+    "حلويات",
+    "لذيذه",
+    "تمور",
+    "300",
+    "جم"
+   ],
+   "price": 96.0,
+   "t": 1798645827.245573,
+   "asin": "B0DRTH1PCR"
   }
  },
  "price_history": {
