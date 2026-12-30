@@ -15291,6 +15291,14 @@
   "B0CL35ZLYR": {
    "price": 45.0,
    "t": 1798663257.8555892
+  },
+  "B0FL9WX3VB": {
+   "price": 120.0,
+   "t": 1798663540.1714923
+  },
+  "B0GX6TT53S": {
+   "price": 93.0,
+   "t": 1798663552.4978857
   }
  },
  "fps": {
@@ -18803,7 +18811,9 @@
   "الو ايفا كيس ماسك للشعر بخلاصه الالوفيرا 250|47.00": 1798662629.7243338,
   "بره ب 650 3ج بدل 765ج|251.22": 1798662928.635047,
   "ماكينه صنع القهوه قابله للبرمجه بشاشه ال سي|2881.00": 1798663233.4652011,
-  "كريم ليلي ناتشورال جلو من ايفا للعنايه بالبشره،|45.00": 1798663233.4652011
+  "كريم ليلي ناتشورال جلو من ايفا للعنايه بالبشره،|45.00": 1798663233.4652011,
+  "فيبا نزلت|120.00": 1798663533.1113384,
+  "ببلاااش بلوزه بدون اكمام للاولاد من جونيور|93.00": 1798663533.1113384
  },
  "leads": {
   "posts": {
@@ -19494,7 +19504,9 @@
    "Mego_Reviews/35245": 1798662928.635047,
    "Deals3alMashy/20231": 1798662928.635047,
    "Deals3alMashy/20232": 1798663233.4652011,
-   "AmazonEgyptOffers/24798": 1798663233.4652011
+   "AmazonEgyptOffers/24798": 1798663233.4652011,
+   "Mego_Reviews/35246": 1798663533.1113384,
+   "Deals3alMashy/20233": 1798663533.1113384
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21520,25 +21532,25 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 5377,
-    "lead_new.Mego_Reviews": 48,
-    "direct_image_source": 127,
-    "lead_published.Mego_Reviews": 36,
-    "direct_single": 151,
-    "fb_skipped_cap": 153,
-    "lead_read.Deals3alMashy": 5505,
-    "lead_new.Deals3alMashy": 112,
-    "lead_read.EgyDiscounts": 4747,
+    "lead_read.Mego_Reviews": 5397,
+    "lead_new.Mego_Reviews": 49,
+    "direct_image_source": 128,
+    "lead_published.Mego_Reviews": 37,
+    "direct_single": 153,
+    "fb_skipped_cap": 155,
+    "lead_read.Deals3alMashy": 5545,
+    "lead_new.Deals3alMashy": 113,
+    "lead_read.EgyDiscounts": 4764,
     "lead_new.EgyDiscounts": 43,
-    "lead_read.AmazonEgyptOffers": 5520,
+    "lead_read.AmazonEgyptOffers": 5540,
     "lead_new.AmazonEgyptOffers": 122,
     "lead_published.AmazonEgyptOffers": 35,
     "direct_deferred_run_cap": 93,
     "direct_edited_reprocess": 13,
-    "skip_on_channel": 103,
-    "direct_split": 143,
-    "direct_image_source_split": 32,
-    "lead_published.Deals3alMashy": 65,
+    "skip_on_channel": 104,
+    "direct_split": 145,
+    "direct_image_source_split": 33,
+    "lead_published.Deals3alMashy": 66,
     "direct_grouped": 8,
     "direct_skip_review": 25,
     "direct_skip_old": 2,
@@ -21552,21 +21564,24 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T22:41:07+02:00",
+   "at": "2026-12-30T22:46:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
+    "lead_new.Mego_Reviews": 1,
+    "direct_split": 2,
+    "direct_image_source_split": 1,
+    "lead_published.Mego_Reviews": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
+    "skip_on_channel": 1,
+    "lead_read.Deals3alMashy": 40,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "lead_published.AmazonEgyptOffers": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -32150,6 +32165,14 @@
    "AmazonEgyptOffers/24798": {
     "h": "41d8322e0a1524cd",
     "t": 1798663233.4652011
+   },
+   "Mego_Reviews/35246": {
+    "h": "cf7eb1be2102bb54",
+    "t": 1798663533.1113384
+   },
+   "Deals3alMashy/20233": {
+    "h": "06574efb9ee3ce2a",
+    "t": 1798663533.1113384
    }
   },
   "done": {
@@ -49473,6 +49496,28 @@
       "price": 45.0
      }
     }
+   },
+   "Mego_Reviews/35246": {
+    "t": 1798663533.1113384,
+    "deals": {
+     "B0FL9WX3VB": {
+      "seg": "f6758b6b895ac344",
+      "price": 120.0
+     },
+     "B0FL9ZL2HQ": {
+      "seg": "5f8bfbe4792d73bb",
+      "price": null
+     }
+    }
+   },
+   "Deals3alMashy/20233": {
+    "t": 1798663533.1113384,
+    "deals": {
+     "B0GX6TT53S": {
+      "seg": "2be006f0592a9a9f",
+      "price": 93.0
+     }
+    }
    }
   },
   "repairs": {
@@ -49512,28 +49557,6 @@
    }
   },
   "published": {
-   "4312": {
-    "fp": "تابو كاميرا مراقبه c245d بعدسه مزدوجه قابله للدوران|2163.00",
-    "hash": "0b97a295724e1349",
-    "t": 1798396540.898501,
-    "asin": "B0GVTH4693",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GVTH4693?tag=offershunte0f-21",
-    "price": 2163.0,
-    "list_price": 2888.0,
-    "disc": 25
-   },
-   "4313": {
-    "fp": "حلاوه طحينيه بالبندق من حلواني 275 جرام|74.00",
-    "hash": "cdff06550bf50ee7",
-    "t": 1798396540.898501,
-    "asin": "B08WJMNDB6",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJMNDB6?tag=offershunte0f-21",
-    "price": 74.0,
-    "list_price": 87.0,
-    "disc": 14
-   },
    "4314": {
     "fp": null,
     "hash": "d72ce50c12faafdf",
@@ -55009,6 +55032,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CL35ZLYR?tag=offershunte0f-21",
     "price": 45.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4812": {
+    "fp": "فيبا نزلت|120.00",
+    "hash": "1308cbc8b7beee39",
+    "t": 1798663533.1113384,
+    "asin": "B0FL9WX3VB",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FL9WX3VB?tag=offershunte0f-21",
+    "price": 120.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4813": {
+    "fp": "ببلاااش بلوزه بدون اكمام للاولاد من جونيور|93.00",
+    "hash": "165b8af3944a23cd",
+    "t": 1798663533.1113384,
+    "asin": "B0GX6TT53S",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GX6TT53S?th=1&psc=1&tag=offershunte0f-21",
+    "price": 93.0,
     "list_price": null,
     "disc": 0
    }
@@ -73997,6 +74042,29 @@
    "price": 45.0,
    "t": 1798663233.4652011,
    "asin": "B0CL35ZLYR"
+  },
+  "B0FL9WX3VB": {
+   "tokens": [
+    "فيبا",
+    "نزلت"
+   ],
+   "price": 120.0,
+   "t": 1798663533.1113384,
+   "asin": "B0FL9WX3VB"
+  },
+  "B0GX6TT53S": {
+   "tokens": [
+    "ببلاااش",
+    "بلوزه",
+    "بدون",
+    "اكمام",
+    "للاولاد",
+    "من",
+    "جونيور"
+   ],
+   "price": 93.0,
+   "t": 1798663533.1113384,
+   "asin": "B0GX6TT53S"
   }
  },
  "price_history": {
