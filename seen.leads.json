@@ -14979,6 +14979,10 @@
   "B0H68FFM8D": {
    "price": 95.5,
    "t": 1798635347.7452054
+  },
+  "grp:87a19369f8ed9fcd": {
+   "price": 1.0,
+   "t": 1798635642.3452866
   }
  },
  "fps": {
@@ -18403,8 +18407,6 @@
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35077": 1798376431.6567488,
-   "EgyDiscounts/14605": 1798376431.6567488,
    "Deals3alMashy/19895": 1798377043.2246866,
    "Mego_Reviews/35078": 1798377629.7175639,
    "Mego_Reviews/35079": 1798377629.7175639,
@@ -19059,7 +19061,9 @@
    "EgyDiscounts/14704": 1798635032.8588333,
    "AmazonEgyptOffers/24761": 1798635032.8588333,
    "Deals3alMashy/20169": 1798635329.5047526,
-   "AmazonEgyptOffers/24762": 1798635329.5047526
+   "AmazonEgyptOffers/24762": 1798635329.5047526,
+   "Deals3alMashy/20170": 1798635632.3284311,
+   "AmazonEgyptOffers/24763": 1798635632.3284311
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21085,27 +21089,27 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3497,
+    "lead_read.Mego_Reviews": 3517,
     "lead_new.Mego_Reviews": 22,
-    "direct_image_source": 51,
+    "direct_image_source": 52,
     "lead_published.Mego_Reviews": 15,
     "direct_single": 57,
-    "fb_skipped_cap": 58,
-    "lead_read.Deals3alMashy": 3485,
-    "lead_new.Deals3alMashy": 34,
-    "lead_read.EgyDiscounts": 3211,
+    "fb_skipped_cap": 59,
+    "lead_read.Deals3alMashy": 3505,
+    "lead_new.Deals3alMashy": 35,
+    "lead_read.EgyDiscounts": 3227,
     "lead_new.EgyDiscounts": 16,
-    "lead_read.AmazonEgyptOffers": 3640,
-    "lead_new.AmazonEgyptOffers": 60,
-    "lead_published.AmazonEgyptOffers": 12,
+    "lead_read.AmazonEgyptOffers": 3660,
+    "lead_new.AmazonEgyptOffers": 61,
+    "lead_published.AmazonEgyptOffers": 13,
     "direct_deferred_run_cap": 45,
     "direct_edited_reprocess": 6,
-    "skip_on_channel": 33,
-    "direct_split": 52,
+    "skip_on_channel": 35,
+    "direct_split": 55,
     "direct_image_source_split": 9,
     "lead_published.Deals3alMashy": 24,
-    "direct_grouped": 4,
-    "direct_skip_review": 10,
+    "direct_grouped": 5,
+    "direct_skip_review": 11,
     "direct_skip_old": 2,
     "direct_skip_duplicate_product": 4,
     "direct_skip_quiet": 3,
@@ -21115,21 +21119,23 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T14:55:56+02:00",
+   "at": "2026-12-30T15:00:48+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "direct_split": 3,
+    "skip_on_channel": 2,
+    "direct_skip_review": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 1,
-    "lead_published.AmazonEgyptOffers": 1
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -31173,6 +31179,14 @@
    "AmazonEgyptOffers/24762": {
     "h": "3f8f4a3e4c677c2d",
     "t": 1798635329.5047526
+   },
+   "Deals3alMashy/20170": {
+    "h": "3c34184b3dd960c2",
+    "t": 1798635632.3284311
+   },
+   "AmazonEgyptOffers/24763": {
+    "h": "d0da1223e14df75c",
+    "t": 1798635632.3284311
    }
   },
   "done": {
@@ -47134,6 +47148,32 @@
       "price": 95.5
      }
     }
+   },
+   "Deals3alMashy/20170": {
+    "t": 1798635632.3284311,
+    "deals": {
+     "B07FZPPXHQ": {
+      "seg": "56c4b97891db3c78",
+      "price": 60.0
+     },
+     "B07FZMDL1X": {
+      "seg": "84abcb4992df71e0",
+      "price": 13.0
+     },
+     "B09SFGV51J": {
+      "seg": "5efa350b6972e076",
+      "price": 29.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24763": {
+    "t": 1798635632.3284311,
+    "deals": {
+     "grp:87a19369f8ed9fcd": {
+      "seg": "4b9050ddbbe9aa1b",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -47167,17 +47207,6 @@
    }
   },
   "published": {
-   "4214": {
-    "fp": "ستاره ساده من الكتان العضوي ميستيف بلون كحلي|788.00",
-    "hash": "15e3aa7598cd878b",
-    "t": 1798326927.257648,
-    "asin": "B0C8667L3H",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0C8667L3H?tag=offershunte0f-21",
-    "price": 788.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4215": {
     "fp": "مناديل تنظيف الاحذيه من الكوش، عبوه واحده 80|27.00",
     "hash": "8cd367cbbf9d3db7",
@@ -52664,6 +52693,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0H68FFM8D?th=1&tag=offershunte0f-21",
     "price": 95.5,
+    "list_price": null,
+    "disc": 0
+   },
+   "4714": {
+    "fp": null,
+    "hash": "a60a334c7f71148f",
+    "t": 1798635632.3284311,
+    "asin": "grp:87a19369f8ed9fcd",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=ariel+8kg&rh=n%3A22708361031%2Cp_6%3AA1ZVRGNO5AYLOV%2Cp_n_g-1003379314111%3A29593377031%2Cp_123%3A232431%2Cp_36%3A40000-&dc=&tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
