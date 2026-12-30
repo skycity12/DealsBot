@@ -14895,6 +14895,14 @@
   "B0FKKM4VX1": {
    "price": 865.0,
    "t": 1798614335.8561866
+  },
+  "grp:7b45dffc82ffff6c": {
+   "price": 1.0,
+   "t": 1798618536.026865
+  },
+  "B09N7D2R6T": {
+   "price": 152.0,
+   "t": 1798618548.762517
   }
  },
  "fps": {
@@ -18289,12 +18297,11 @@
   "10 شرابات تركي من lcw|399.00": 1798607130.68509,
   "3 بوكسرات تركي من lcw|299.00": 1798610739.6523354,
   "اكياس مخده بخامه محترمه من نجيب سليم|64.00": 1798612525.5889266,
-  "16 كجم اريال|865.00": 1798614330.1748316
+  "16 كجم اريال|865.00": 1798614330.1748316,
+  "شنطه تبريد 8l من مينترا|152.00": 1798618530.6448295
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19873": 1798359328.099309,
-   "Deals3alMashy/19874": 1798359328.099309,
    "Deals3alMashy/19875": 1798359644.8248396,
    "Mego_Reviews/35069": 1798361726.0806222,
    "Deals3alMashy/19876": 1798365329.0517275,
@@ -18946,7 +18953,9 @@
    "Mego_Reviews/35207": 1798607130.68509,
    "Mego_Reviews/35208": 1798610739.6523354,
    "Mego_Reviews/35209": 1798612525.5889266,
-   "Mego_Reviews/35210": 1798614330.1748316
+   "Mego_Reviews/35210": 1798614330.1748316,
+   "Mego_Reviews/35211": 1798618530.6448295,
+   "Mego_Reviews/35212": 1798618530.6448295
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20972,26 +20981,26 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 2375,
-    "lead_new.Mego_Reviews": 12,
-    "direct_image_source": 23,
-    "lead_published.Mego_Reviews": 7,
-    "direct_single": 23,
-    "fb_skipped_cap": 25,
-    "lead_read.Deals3alMashy": 2375,
+    "lead_read.Mego_Reviews": 2394,
+    "lead_new.Mego_Reviews": 14,
+    "direct_image_source": 24,
+    "lead_published.Mego_Reviews": 9,
+    "direct_single": 24,
+    "fb_skipped_cap": 27,
+    "lead_read.Deals3alMashy": 2394,
     "lead_new.Deals3alMashy": 16,
-    "lead_read.EgyDiscounts": 2246,
+    "lead_read.EgyDiscounts": 2264,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 2500,
+    "lead_read.AmazonEgyptOffers": 2520,
     "lead_new.AmazonEgyptOffers": 51,
     "lead_published.AmazonEgyptOffers": 10,
     "direct_deferred_run_cap": 40,
     "direct_edited_reprocess": 3,
-    "skip_on_channel": 9,
-    "direct_split": 6,
-    "direct_image_source_split": 2,
+    "skip_on_channel": 10,
+    "direct_split": 8,
+    "direct_image_source_split": 3,
     "lead_published.Deals3alMashy": 9,
-    "direct_grouped": 3,
+    "direct_grouped": 4,
     "direct_skip_review": 2,
     "direct_skip_old": 2,
     "direct_skip_duplicate_product": 1,
@@ -21000,10 +21009,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T10:10:46+02:00",
+   "at": "2026-12-30T10:16:00+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 2,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 2,
+    "direct_split": 2,
+    "skip_on_channel": 1,
+    "direct_image_source_split": 1,
+    "direct_single": 1,
     "lead_read.Deals3alMashy": 19,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
@@ -30877,6 +30894,14 @@
    "Mego_Reviews/35210": {
     "h": "a960997a50058736",
     "t": 1798614330.1748316
+   },
+   "Mego_Reviews/35211": {
+    "h": "9e32d6a4d57b0e91",
+    "t": 1798618530.6448295
+   },
+   "Mego_Reviews/35212": {
+    "h": "22759d5bde1138c4",
+    "t": 1798618530.6448295
    }
   },
   "done": {
@@ -46354,6 +46379,28 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35211": {
+    "t": 1798618530.6448295,
+    "deals": {
+     "grp:7b45dffc82ffff6c": {
+      "seg": "e16c55fcd60829c2",
+      "price": null
+     }
+    }
+   },
+   "Mego_Reviews/35212": {
+    "t": 1798618530.6448295,
+    "deals": {
+     "B09N7DMJJS": {
+      "seg": "58d451db9674b863",
+      "price": 152.0
+     },
+     "B09N7D2R6T": {
+      "seg": "ada976a98298db9b",
+      "price": 152.0
+     }
+    }
    }
   },
   "repairs": {
@@ -46387,28 +46434,6 @@
    }
   },
   "published": {
-   "4179": {
-    "fp": "سايل تنظيف الاطباق وفير 4 لتر|129.28",
-    "hash": "d9999dfcb396f54b",
-    "t": 1798313425.7981007,
-    "asin": "B089GX2J3L",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B089GX2J3L?tag=offershunte0f-21",
-    "price": 129.28,
-    "list_price": null,
-    "disc": 0
-   },
-   "4180": {
-    "fp": "منظف ارضيات ماجيك من ماكسيل 1 8 وينتر|70.00",
-    "hash": "07adced3d4c3a567",
-    "t": 1798313425.7981007,
-    "asin": "B091NYFVWK",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B091NYFVWK?tag=offershunte0f-21",
-    "price": 70.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4181": {
     "fp": "بكرات مطبخ وايت ماجيك 6 لفافات، طبقتان قويه|71.00",
     "hash": "4da313c5e961f9d2",
@@ -51886,6 +51911,28 @@
     "price": 865.0,
     "list_price": null,
     "disc": 0
+   },
+   "4679": {
+    "fp": null,
+    "hash": "45da23628b425b1e",
+    "t": 1798618530.6448295,
+    "asin": "grp:7b45dffc82ffff6c",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?rh=p_123%3A111033%2Cp_6%3AA1ZVRGNO5AYLOV%2Cp_n_deal_type%3A26901035031&s=price-asc-rank&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4680": {
+    "fp": "شنطه تبريد 8l من مينترا|152.00",
+    "hash": "fd354edf93e906d2",
+    "t": 1798618530.6448295,
+    "asin": "B09N7D2R6T",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B09N7D2R6T?th=1&tag=offershunte0f-21",
+    "price": 152.0,
+    "list_price": 300.0,
+    "disc": 49
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -69109,6 +69156,18 @@
    "price": 865.0,
    "t": 1798614330.1748316,
    "asin": "B0FKKM4VX1"
+  },
+  "B09N7D2R6T": {
+   "tokens": [
+    "شنطه",
+    "تبريد",
+    "8l",
+    "من",
+    "مينترا"
+   ],
+   "price": 152.0,
+   "t": 1798618530.6448295,
+   "asin": "B09N7D2R6T"
   }
  },
  "price_history": {
