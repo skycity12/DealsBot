@@ -15403,6 +15403,10 @@
   "B0FQK5YYD6": {
    "price": 91.0,
    "t": 1798671966.9841936
+  },
+  "B0DT6BZN3T": {
+   "price": 443.0,
+   "t": 1798672532.0348995
   }
  },
  "fps": {
@@ -18945,7 +18949,8 @@
   "كاميرا مراقبه ليليه ذكيه ty2 1080 بيكسل واي|1199.00": 1798671623.3324594,
   "فرانكفورترز لحم بقري من مفازه، 500 جرام|93.00": 1798671623.3324594,
   "وعاء غسيل ارز فولاذ مقاوم للصدا، 180 سم،|215.00": 1798671943.9543104,
-  "مجموعه بخاخ مبيد حشري من راجون، للحشرات الطايره|91.00": 1798671943.9543104
+  "مجموعه بخاخ مبيد حشري من راجون، للحشرات الطايره|91.00": 1798671943.9543104,
+  "سويت شيرت بيسيك للرجال من كوتون مقاس xxl|443.00": 1798672525.6284688
  },
  "leads": {
   "posts": {
@@ -19654,7 +19659,9 @@
    "AmazonEgyptOffers/24810": 1798671623.3324594,
    "Deals3alMashy/20242": 1798671943.9543104,
    "Deals3alMashy/20243": 1798671943.9543104,
-   "Deals3alMashy/20244": 1798671943.9543104
+   "Deals3alMashy/20244": 1798671943.9543104,
+   "Deals3alMashy/20245": 1798672525.6284688,
+   "Deals3alMashy/20246": 1798672525.6284688
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21682,33 +21689,38 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 300,
+    "lead_read.Mego_Reviews": 320,
     "lead_new.Mego_Reviews": 2,
-    "skip_on_channel": 3,
-    "lead_read.Deals3alMashy": 300,
-    "lead_new.Deals3alMashy": 9,
-    "lead_read.EgyDiscounts": 259,
+    "skip_on_channel": 4,
+    "lead_read.Deals3alMashy": 320,
+    "lead_new.Deals3alMashy": 11,
+    "lead_read.EgyDiscounts": 276,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 300,
+    "lead_read.AmazonEgyptOffers": 320,
     "lead_new.AmazonEgyptOffers": 22,
     "direct_skip_duplicate_product": 10,
     "direct_split": 10,
-    "direct_image_source": 16,
-    "lead_published.Deals3alMashy": 8,
-    "direct_single": 15,
-    "fb_skipped_cap": 16,
+    "direct_image_source": 17,
+    "lead_published.Deals3alMashy": 9,
+    "direct_single": 16,
+    "fb_skipped_cap": 17,
     "direct_deferred_run_cap": 14,
     "lead_published.AmazonEgyptOffers": 8,
     "direct_grouped": 1
    }
   },
   "last_run": {
-   "at": "2026-12-31T01:10:32+02:00",
+   "at": "2026-12-31T01:15:39+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "skip_on_channel": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -32460,6 +32472,14 @@
    "Deals3alMashy/20244": {
     "h": "177f97b9c102c5a3",
     "t": 1798671943.9543104
+   },
+   "Deals3alMashy/20245": {
+    "h": "2c6e59d60a4872be",
+    "t": 1798672525.6284688
+   },
+   "Deals3alMashy/20246": {
+    "h": "4a6b1c173a39b047",
+    "t": 1798672525.6284688
    }
   },
   "done": {
@@ -50216,6 +50236,24 @@
       "price": 91.0
      }
     }
+   },
+   "Deals3alMashy/20245": {
+    "t": 1798672525.6284688,
+    "deals": {
+     "B0BC9XB9ZH": {
+      "seg": "3490e8229fad205d",
+      "price": 1730.0
+     }
+    }
+   },
+   "Deals3alMashy/20246": {
+    "t": 1798672525.6284688,
+    "deals": {
+     "B0DT6BZN3T": {
+      "seg": "1fd96f74cbdd4b6c",
+      "price": 443.0
+     }
+    }
    }
   },
   "repairs": {
@@ -50255,17 +50293,6 @@
    }
   },
   "published": {
-   "4344": {
-    "fp": "محضر الطعام من كينوود بقوه 750 وات، متعدد|3139.09",
-    "hash": "a8b4b4fd6d62b461",
-    "t": 1798412131.7711725,
-    "asin": "B08728J8GL",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08728J8GL?tag=offershunte0f-21",
-    "price": 3139.09,
-    "list_price": null,
-    "disc": 0
-   },
    "4345": {
     "fp": "مكمل غذايي ثاندر جاين، فراوله، 5 44 كجم|1840.08",
     "hash": "8188b9eef0d7209e",
@@ -55754,6 +55781,17 @@
     "price": 91.0,
     "list_price": 117.0,
     "disc": 22
+   },
+   "4844": {
+    "fp": "سويت شيرت بيسيك للرجال من كوتون مقاس xxl|443.00",
+    "hash": "279d781e916dca61",
+    "t": 1798672525.6284688,
+    "asin": "B0DT6BZN3T",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DT6BZN3T?th=1&psc=1&tag=offershunte0f-21",
+    "price": 443.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -75211,6 +75249,21 @@
    "price": 91.0,
    "t": 1798671943.9543104,
    "asin": "B0FQK5YYD6"
+  },
+  "B0DT6BZN3T": {
+   "tokens": [
+    "سويت",
+    "شيرت",
+    "بيسيك",
+    "للرجال",
+    "من",
+    "كوتون",
+    "مقاس",
+    "xxl"
+   ],
+   "price": 443.0,
+   "t": 1798672525.6284688,
+   "asin": "B0DT6BZN3T"
   }
  },
  "price_history": {
