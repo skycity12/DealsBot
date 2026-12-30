@@ -15351,6 +15351,10 @@
   "B0BS45MR4N": {
    "price": 135.0,
    "t": 1798667452.1094508
+  },
+  "B00GFBDEWE": {
+   "price": 130.0,
+   "t": 1798667735.8587153
   }
  },
  "fps": {
@@ -18877,12 +18881,12 @@
   "علبتين مناديل سحب 3 طبقات 500 منديل من|45.00": 1798666231.1408377,
   "الو ايفا كيس ماسك تقويه الشعر بخلاصه الصبار|47.00": 1798666827.6283627,
   "تمر بالقرنفل 500 جم من زاري|45.00": 1798667430.0985088,
-  "ايڤا سكين كلينيك سيرم للوجه بالنياسيناميد 30 مل|135.00": 1798667430.0985088
+  "ايڤا سكين كلينيك سيرم للوجه بالنياسيناميد 30 مل|135.00": 1798667430.0985088,
+  "كريم للوجه والرقبه من ايفا لملء الخطوط الرفيعه|130.00": 1798667729.101678
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14622": 1798415136.269829,
-   "Mego_Reviews/35104": 1798408528.901179,
    "EgyDiscounts/14626": 1798408834.6298745,
    "EgyDiscounts/14627": 1798408834.6298745,
    "EgyDiscounts/14628": 1798409126.4308083,
@@ -19577,7 +19581,8 @@
    "EgyDiscounts/14725": 1798666827.6283627,
    "EgyDiscounts/14726": 1798667130.3761525,
    "Mego_Reviews/35251": 1798667430.0985088,
-   "Mego_Reviews/35252": 1798667430.0985088
+   "Mego_Reviews/35252": 1798667430.0985088,
+   "EgyDiscounts/14727": 1798667729.101678
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21603,24 +21608,24 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 5677,
+    "lead_read.Mego_Reviews": 5697,
     "lead_new.Mego_Reviews": 57,
     "direct_image_source": 136,
     "lead_published.Mego_Reviews": 42,
-    "direct_single": 165,
-    "fb_skipped_cap": 168,
-    "lead_read.Deals3alMashy": 5885,
+    "direct_single": 166,
+    "fb_skipped_cap": 169,
+    "lead_read.Deals3alMashy": 5905,
     "lead_new.Deals3alMashy": 115,
-    "lead_read.EgyDiscounts": 5009,
-    "lead_new.EgyDiscounts": 53,
-    "lead_read.AmazonEgyptOffers": 5820,
+    "lead_read.EgyDiscounts": 5027,
+    "lead_new.EgyDiscounts": 54,
+    "lead_read.AmazonEgyptOffers": 5840,
     "lead_new.AmazonEgyptOffers": 128,
     "lead_published.AmazonEgyptOffers": 36,
     "direct_deferred_run_cap": 99,
     "direct_edited_reprocess": 15,
-    "skip_on_channel": 114,
-    "direct_split": 165,
-    "direct_image_source_split": 38,
+    "skip_on_channel": 115,
+    "direct_split": 167,
+    "direct_image_source_split": 39,
     "lead_published.Deals3alMashy": 67,
     "direct_grouped": 9,
     "direct_skip_review": 26,
@@ -21628,7 +21633,7 @@
     "direct_skip_duplicate_product": 14,
     "direct_skip_quiet": 3,
     "direct_image_ok": 2,
-    "lead_published.EgyDiscounts": 29,
+    "lead_published.EgyDiscounts": 30,
     "direct_skip_duplicate_caption": 11,
     "direct_skip_no_product": 1,
     "direct_image_none": 1,
@@ -21637,23 +21642,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T23:51:01+02:00",
+   "at": "2026-12-30T23:55:43+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 2,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 1,
     "direct_split": 2,
+    "skip_on_channel": 1,
     "direct_image_source_split": 1,
     "lead_published.EgyDiscounts": 1,
-    "direct_deferred_run_cap": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -32319,6 +32321,10 @@
    "Mego_Reviews/35252": {
     "h": "b0b1021f9635bd8e",
     "t": 1798667430.0985088
+   },
+   "EgyDiscounts/14727": {
+    "h": "295f62aec483b4e4",
+    "t": 1798667729.101678
    }
   },
   "done": {
@@ -49848,11 +49854,15 @@
     }
    },
    "EgyDiscounts/14727": {
-    "t": 1798667430.0985088,
+    "t": 1798667729.101678,
     "deals": {
      "B0BS45MR4N": {
-      "seg": "ba2ccd8ff9589b5d",
+      "seg": "6eb6f81a6ede0f43",
       "price": 135.0
+     },
+     "B00GFBDEWE": {
+      "seg": "fdc0d1c7568817a5",
+      "price": 130.0
      }
     }
    }
@@ -49894,17 +49904,6 @@
    }
   },
   "published": {
-   "4327": {
-    "fp": null,
-    "hash": "45da23628b425b1e",
-    "t": 1798402229.9076543,
-    "asin": "grp:0cf7bbe367f48bb5",
-    "img": "source",
-    "link": "https://www.amazon.eg/promotion/psp/A2EMES7OKKPI28?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4328": {
     "fp": "جهاز قياس السكر يويل 660|150.00",
     "hash": "fc3fe382087698dc",
@@ -55391,6 +55390,17 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0BS45MR4N?th=1&tag=offershunte0f-21",
     "price": 135.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4827": {
+    "fp": "كريم للوجه والرقبه من ايفا لملء الخطوط الرفيعه|130.00",
+    "hash": "4416295a491e4509",
+    "t": 1798667729.101678,
+    "asin": "B00GFBDEWE",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B00GFBDEWE?tag=offershunte0f-21",
+    "price": 130.0,
     "list_price": null,
     "disc": 0
    }
@@ -74577,6 +74587,29 @@
    "price": 135.0,
    "t": 1798667430.0985088,
    "asin": "B0BS45MR4N"
+  },
+  "B00GFBDEWE": {
+   "tokens": [
+    "كريم",
+    "للوجه",
+    "والرقبه",
+    "من",
+    "ايفا",
+    "لملء",
+    "الخطوط",
+    "الرفيعه",
+    "وترطيب",
+    "البشره",
+    "مناسب",
+    "لعمر",
+    "30",
+    "سنه",
+    "فما",
+    "فوق"
+   ],
+   "price": 130.0,
+   "t": 1798667729.101678,
+   "asin": "B00GFBDEWE"
   }
  },
  "price_history": {
