@@ -15087,6 +15087,10 @@
   "B0FVFSWD3M": {
    "price": 250.0,
    "t": 1798643450.5190327
+  },
+  "B0HGBCTPCS": {
+   "price": 5190.0,
+   "t": 1798644637.0578053
   }
  },
  "fps": {
@@ -18538,12 +18542,11 @@
   "مجموعه مقالي جرانيت فلاور من ماستر الزنوي 3|1511.00": 1798642831.9657428,
   "هودي واسع بغطاء راس وطبعات علي الجانبين والاكمام|284.00": 1798642831.9657428,
   "ستره بغطاء للراس بقصه واسعه للرجال من سيزر|288.00": 1798643132.0532606,
-  "سويت شيرت واسع بغطاء للراس مع طبعات علي|250.00": 1798643445.5636766
+  "سويت شيرت واسع بغطاء للراس مع طبعات علي|250.00": 1798643445.5636766,
+  "فريش موزع مياه، مبرد مياه بحنفيتين من مودينا،|5190.00": 1798644630.2676144
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19914": 1798385428.5175803,
-   "Deals3alMashy/19915": 1798385428.5175803,
    "EgyDiscounts/14612": 1798387227.7983503,
    "Mego_Reviews/35085": 1798386334.640409,
    "Deals3alMashy/19916": 1798387227.7983503,
@@ -19211,7 +19214,8 @@
    "AmazonEgyptOffers/24778": 1798642943.196382,
    "Deals3alMashy/20195": 1798643132.0532606,
    "Deals3alMashy/20196": 1798643445.5636766,
-   "AmazonEgyptOffers/24779": 1798644330.2227423
+   "AmazonEgyptOffers/24779": 1798644330.2227423,
+   "AmazonEgyptOffers/24780": 1798644630.2676144
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21237,19 +21241,19 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 4117,
+    "lead_read.Mego_Reviews": 4137,
     "lead_new.Mego_Reviews": 29,
-    "direct_image_source": 81,
+    "direct_image_source": 82,
     "lead_published.Mego_Reviews": 21,
-    "direct_single": 88,
-    "fb_skipped_cap": 91,
-    "lead_read.Deals3alMashy": 4245,
+    "direct_single": 89,
+    "fb_skipped_cap": 92,
+    "lead_read.Deals3alMashy": 4265,
     "lead_new.Deals3alMashy": 64,
-    "lead_read.EgyDiscounts": 3707,
+    "lead_read.EgyDiscounts": 3723,
     "lead_new.EgyDiscounts": 21,
-    "lead_read.AmazonEgyptOffers": 4260,
-    "lead_new.AmazonEgyptOffers": 93,
-    "lead_published.AmazonEgyptOffers": 20,
+    "lead_read.AmazonEgyptOffers": 4280,
+    "lead_new.AmazonEgyptOffers": 94,
+    "lead_published.AmazonEgyptOffers": 21,
     "direct_deferred_run_cap": 65,
     "direct_edited_reprocess": 8,
     "skip_on_channel": 68,
@@ -21267,7 +21271,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T17:25:33+02:00",
+   "at": "2026-12-30T17:30:44+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -21277,7 +21281,10 @@
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 1,
-    "skip_on_channel": 1
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -31525,6 +31532,10 @@
    "AmazonEgyptOffers/24779": {
     "h": "49b2ee624d4ec98c",
     "t": 1798644330.2227423
+   },
+   "AmazonEgyptOffers/24780": {
+    "h": "77eceda8613c339e",
+    "t": 1798644630.2676144
    }
   },
   "done": {
@@ -47997,6 +48008,15 @@
       "price": 115.0
      }
     }
+   },
+   "AmazonEgyptOffers/24780": {
+    "t": 1798644630.2676144,
+    "deals": {
+     "B0HGBCTPCS": {
+      "seg": "ae7ce2a1a4774f8f",
+      "price": 5190.0
+     }
+    }
    }
   },
   "repairs": {
@@ -48030,17 +48050,6 @@
    }
   },
   "published": {
-   "4248": {
-    "fp": "ثلاث اكياس|36.00",
-    "hash": "5302c3a9e567a0e2",
-    "t": 1798374644.660381,
-    "asin": "B0FGWV4XW1",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0FGWV4XW1?th=1&tag=offershunte0f-21",
-    "price": 36.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4249": {
     "fp": "طقم ملابس داخليه للرجال مكون من بنطلون وتيشرت|346.00",
     "hash": "310986813d5da9f1",
@@ -53527,6 +53536,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FVFSWD3M?th=1&psc=1&tag=offershunte0f-21",
     "price": 250.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4748": {
+    "fp": "فريش موزع مياه، مبرد مياه بحنفيتين من مودينا،|5190.00",
+    "hash": "0dcd8869e18c762b",
+    "t": 1798644630.2676144,
+    "asin": "B0HGBCTPCS",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HGBCTPCS?tag=offershunte0f-21",
+    "price": 5190.0,
     "list_price": null,
     "disc": 0
    }
@@ -71610,6 +71630,22 @@
    "price": 250.0,
    "t": 1798643445.5636766,
    "asin": "B0FVFSWD3M"
+  },
+  "B0HGBCTPCS": {
+   "tokens": [
+    "فريش",
+    "موزع",
+    "مياه",
+    "مبرد",
+    "مياه",
+    "بحنفيتين",
+    "من",
+    "مودينا",
+    "ابيض"
+   ],
+   "price": 5190.0,
+   "t": 1798644630.2676144,
+   "asin": "B0HGBCTPCS"
   }
  },
  "price_history": {
