@@ -5342,7 +5342,7 @@
   },
   "B0BB2N6J5H": {
    "price": 65.0,
-   "t": 1798030858.9120698
+   "t": 1798641037.8393748
   },
   "B0F4ZSNJ8D": {
    "price": 87.95,
@@ -15067,6 +15067,10 @@
   "B0BWDNJ56X": {
    "price": 96.23,
    "t": 1798640767.9592953
+  },
+  "B0B49SZF4Q": {
+   "price": 330.0,
+   "t": 1798641053.4968042
   }
  },
  "fps": {
@@ -18512,7 +18516,9 @@
   "طقم بيجامه من قماش وافل منسوج مزين بتفاصيل|336.00": 1798640428.24332,
   "قهوه من لافازا بكبسوله كواليتا اورو متوافقه مع|199.00": 1798640428.24332,
   "مزيل دهون المطبخ من فريدا 550 جرام|48.00": 1798640744.4781337,
-  "مساحه موب قابله للتعديل والدوران 360 درجه من|96.23": 1798640744.4781337
+  "مساحه موب قابله للتعديل والدوران 360 درجه من|96.23": 1798640744.4781337,
+  "منظف زجاج من فريدا 600 مل قطعتين|65.00": 1798641030.181479,
+  "عصير مانجو من صن توب، 21 مل 24|330.00": 1798641030.181479
  },
  "leads": {
   "posts": {
@@ -19192,8 +19198,10 @@
    "AmazonEgyptOffers/24773": 1798640428.24332,
    "AmazonEgyptOffers/24774": 1798640428.24332,
    "AmazonEgyptOffers/24775": 1798640428.24332,
-   "EgyDiscounts/14707": 1798640744.4781337,
-   "AmazonEgyptOffers/24776": 1798640744.4781337
+   "EgyDiscounts/14707": 1798641030.181479,
+   "AmazonEgyptOffers/24776": 1798640744.4781337,
+   "Mego_Reviews/35227": 1798641030.181479,
+   "AmazonEgyptOffers/24777": 1798641030.181479
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21219,24 +21227,24 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3857,
-    "lead_new.Mego_Reviews": 28,
-    "direct_image_source": 74,
+    "lead_read.Mego_Reviews": 3877,
+    "lead_new.Mego_Reviews": 29,
+    "direct_image_source": 75,
     "lead_published.Mego_Reviews": 21,
-    "direct_single": 82,
-    "fb_skipped_cap": 85,
-    "lead_read.Deals3alMashy": 3965,
+    "direct_single": 84,
+    "fb_skipped_cap": 87,
+    "lead_read.Deals3alMashy": 4005,
     "lead_new.Deals3alMashy": 58,
-    "lead_read.EgyDiscounts": 3499,
-    "lead_new.EgyDiscounts": 19,
-    "lead_read.AmazonEgyptOffers": 4000,
-    "lead_new.AmazonEgyptOffers": 89,
-    "lead_published.AmazonEgyptOffers": 19,
+    "lead_read.EgyDiscounts": 3515,
+    "lead_new.EgyDiscounts": 20,
+    "lead_read.AmazonEgyptOffers": 4020,
+    "lead_new.AmazonEgyptOffers": 90,
+    "lead_published.AmazonEgyptOffers": 20,
     "direct_deferred_run_cap": 64,
-    "direct_edited_reprocess": 6,
-    "skip_on_channel": 58,
-    "direct_split": 73,
-    "direct_image_source_split": 13,
+    "direct_edited_reprocess": 7,
+    "skip_on_channel": 62,
+    "direct_split": 77,
+    "direct_image_source_split": 14,
     "lead_published.Deals3alMashy": 37,
     "direct_grouped": 7,
     "direct_skip_review": 11,
@@ -21244,30 +21252,30 @@
     "direct_skip_duplicate_product": 6,
     "direct_skip_quiet": 3,
     "direct_image_ok": 2,
-    "lead_published.EgyDiscounts": 12,
+    "lead_published.EgyDiscounts": 13,
     "direct_skip_duplicate_caption": 4
    }
   },
   "last_run": {
-   "at": "2026-12-30T16:26:17+02:00",
+   "at": "2026-12-30T16:31:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "skip_on_channel": 4,
     "lead_read.Deals3alMashy": 40,
     "lead_new.Deals3alMashy": 0,
+    "direct_edited_reprocess": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 1,
-    "direct_split": 3,
+    "direct_split": 4,
     "direct_image_source_split": 1,
     "lead_published.EgyDiscounts": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "skip_on_channel": 2,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
+    "lead_new.AmazonEgyptOffers": 1,
     "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 1
+    "lead_published.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -31477,12 +31485,20 @@
     "t": 1798640428.24332
    },
    "EgyDiscounts/14707": {
-    "h": "6d99033586867437",
-    "t": 1798640744.4781337
+    "h": "cfcf75d38f68927f",
+    "t": 1798641030.181479
    },
    "AmazonEgyptOffers/24776": {
     "h": "930d8934b1c7434a",
     "t": 1798640744.4781337
+   },
+   "Mego_Reviews/35227": {
+    "h": "9bf02440b1f4ec7f",
+    "t": 1798641030.181479
+   },
+   "AmazonEgyptOffers/24777": {
+    "h": "d209884b7e328c2f",
+    "t": 1798641030.181479
    }
   },
   "done": {
@@ -47855,19 +47871,23 @@
     }
    },
    "EgyDiscounts/14707": {
-    "t": 1798640744.4781337,
+    "t": 1798641030.181479,
     "deals": {
      "B09BDFXDVK": {
-      "seg": "05719142d854a072",
+      "seg": "2863bbbae2fcede6",
       "price": 48.0
      },
      "B08YY1F31V": {
-      "seg": "9c1bc1fac360691d",
+      "seg": "769c4205bf7fa934",
       "price": 188.0
      },
      "B08WJMJMVW": {
-      "seg": "e5bf99e088d270ef",
+      "seg": "bf5d9e14de9f2026",
       "price": null
+     },
+     "B0BB2N6J5H": {
+      "seg": "d1ff3aa8fdec2b66",
+      "price": 65.0
      }
     }
    },
@@ -47877,6 +47897,24 @@
      "B0BWDNJ56X": {
       "seg": "5e750d429b35d1dc",
       "price": 96.23
+     }
+    }
+   },
+   "Mego_Reviews/35227": {
+    "t": 1798641030.181479,
+    "deals": {
+     "B09BDFXDVK": {
+      "seg": "de1d261329e01474",
+      "price": 48.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24777": {
+    "t": 1798641030.181479,
+    "deals": {
+     "B0B49SZF4Q": {
+      "seg": "76daf85f261cf5fe",
+      "price": 330.0
      }
     }
    }
@@ -47912,28 +47950,6 @@
    }
   },
   "published": {
-   "4242": {
-    "fp": "تونه صلبه من دولفين، 200 جرام سهله الفتح|66.00",
-    "hash": "1b563213c4c16a66",
-    "t": 1798372531.1695619,
-    "asin": "B07G88JZ8L",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07G88JZ8L?th=1&tag=offershunte0f-21",
-    "price": 66.0,
-    "list_price": 80.0,
-    "disc": 17
-   },
-   "4243": {
-    "fp": "ممسحه من ونكا مصنوعه من القطن والمعدن للارضيه|88.00",
-    "hash": "d5102acc768d02d2",
-    "t": 1798372531.1695619,
-    "asin": "B0DSQ2J3YS",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DSQ2J3YS?th=1&psc=1&tag=offershunte0f-21",
-    "price": 88.0,
-    "list_price": 119.0,
-    "disc": 26
-   },
    "4244": {
     "fp": "مزيل دهون المطبخ من فريدا 550 جرام|52.00",
     "hash": "5745c2b22f170811",
@@ -53411,6 +53427,28 @@
     "price": 96.23,
     "list_price": null,
     "disc": 0
+   },
+   "4742": {
+    "fp": "منظف زجاج من فريدا 600 مل قطعتين|65.00",
+    "hash": "8637675076e4ad5a",
+    "t": 1798641030.181479,
+    "asin": "B0BB2N6J5H",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0BB2N6J5H?th=1&tag=offershunte0f-21",
+    "price": 65.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4743": {
+    "fp": "عصير مانجو من صن توب، 21 مل 24|330.00",
+    "hash": "6246c746e1958cb0",
+    "t": 1798641030.181479,
+    "asin": "B0B49SZF4Q",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0B49SZF4Q?tag=offershunte0f-21",
+    "price": 330.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -54768,7 +54806,7 @@
     "قطعتين"
    ],
    "price": 65.0,
-   "t": 1798030830.9232574,
+   "t": 1798641030.181479,
    "asin": "B0BB2N6J5H"
   },
   "B08WJNDTZZ": {
@@ -71391,6 +71429,21 @@
    "price": 96.23,
    "t": 1798640744.4781337,
    "asin": "B0BWDNJ56X"
+  },
+  "B0B49SZF4Q": {
+   "tokens": [
+    "عصير",
+    "مانجو",
+    "من",
+    "صن",
+    "توب",
+    "21",
+    "مل",
+    "24"
+   ],
+   "price": 330.0,
+   "t": 1798641030.181479,
+   "asin": "B0B49SZF4Q"
   }
  },
  "price_history": {
