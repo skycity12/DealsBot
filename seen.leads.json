@@ -15315,6 +15315,10 @@
   "B0FG2TBW1Q": {
    "price": 44.0,
    "t": 1798664441.2017636
+  },
+  "B0GFFHWFPD": {
+   "price": 660.0,
+   "t": 1798664738.4972441
   }
  },
  "fps": {
@@ -18833,7 +18837,8 @@
   "ببلاش قميص للاولاد الصغار|93.00": 1798663828.509813,
   "مسحوق 8كجم تايد|660.00": 1798664129.6637058,
   "10 1 بوصه ips lcd، بدقه hd 1280|3939.00": 1798664129.6637058,
-  "كريم حلاقه من تمارا 30 جم|44.00": 1798664431.00424
+  "كريم حلاقه من تمارا 30 جم|44.00": 1798664431.00424,
+  "جل غسيل 3 6 كيلوجرام|660.00": 1798664730.5950446
  },
  "leads": {
   "posts": {
@@ -19529,11 +19534,13 @@
    "Deals3alMashy/20233": 1798663533.1113384,
    "Deals3alMashy/20234": 1798663828.509813,
    "Deals3alMashy/20235": 1798663828.509813,
-   "Mego_Reviews/35247": 1798664129.6637058,
+   "Mego_Reviews/35247": 1798664730.5950446,
    "Mego_Reviews/35248": 1798664431.00424,
    "EgyDiscounts/14721": 1798664431.00424,
    "AmazonEgyptOffers/24799": 1798664431.00424,
-   "AmazonEgyptOffers/24800": 1798664431.00424
+   "AmazonEgyptOffers/24800": 1798664431.00424,
+   "AmazonEgyptOffers/24801": 1798664730.5950446,
+   "AmazonEgyptOffers/24802": 1798664730.5950446
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21559,29 +21566,29 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 5457,
-    "lead_new.Mego_Reviews": 51,
+    "lead_read.Mego_Reviews": 5477,
+    "lead_new.Mego_Reviews": 52,
     "direct_image_source": 130,
-    "lead_published.Mego_Reviews": 38,
-    "direct_single": 157,
-    "fb_skipped_cap": 159,
-    "lead_read.Deals3alMashy": 5665,
+    "lead_published.Mego_Reviews": 39,
+    "direct_single": 158,
+    "fb_skipped_cap": 160,
+    "lead_read.Deals3alMashy": 5685,
     "lead_new.Deals3alMashy": 115,
-    "lead_read.EgyDiscounts": 4815,
+    "lead_read.EgyDiscounts": 4832,
     "lead_new.EgyDiscounts": 45,
-    "lead_read.AmazonEgyptOffers": 5600,
-    "lead_new.AmazonEgyptOffers": 126,
+    "lead_read.AmazonEgyptOffers": 5620,
+    "lead_new.AmazonEgyptOffers": 128,
     "lead_published.AmazonEgyptOffers": 36,
     "direct_deferred_run_cap": 96,
-    "direct_edited_reprocess": 13,
-    "skip_on_channel": 107,
-    "direct_split": 151,
-    "direct_image_source_split": 35,
+    "direct_edited_reprocess": 14,
+    "skip_on_channel": 110,
+    "direct_split": 154,
+    "direct_image_source_split": 36,
     "lead_published.Deals3alMashy": 67,
     "direct_grouped": 8,
     "direct_skip_review": 26,
     "direct_skip_old": 2,
-    "direct_skip_duplicate_product": 13,
+    "direct_skip_duplicate_product": 14,
     "direct_skip_quiet": 3,
     "direct_image_ok": 2,
     "lead_published.EgyDiscounts": 24,
@@ -21592,24 +21599,24 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T23:00:49+02:00",
+   "at": "2026-12-30T23:05:50+02:00",
    "stats": {
+    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "direct_skip_no_title": 1,
-    "lead_read.Deals3alMashy": 40,
+    "direct_split": 3,
+    "skip_on_channel": 3,
+    "direct_image_source_split": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 2,
-    "skip_on_channel": 2,
-    "direct_skip_review": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 2,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1
+    "direct_skip_duplicate_product": 1
    }
   },
   "block_log": [
@@ -32211,8 +32218,8 @@
     "t": 1798663828.509813
    },
    "Mego_Reviews/35247": {
-    "h": "53006caf44bd4e09",
-    "t": 1798664129.6637058
+    "h": "4c3c36c367acb72e",
+    "t": 1798664730.5950446
    },
    "Mego_Reviews/35248": {
     "h": "6957cd49c9496be1",
@@ -32229,6 +32236,14 @@
    "AmazonEgyptOffers/24800": {
     "h": "260df3b5c4c2fbe8",
     "t": 1798664431.00424
+   },
+   "AmazonEgyptOffers/24801": {
+    "h": "2560815bb622bcf6",
+    "t": 1798664730.5950446
+   },
+   "AmazonEgyptOffers/24802": {
+    "h": "7599be10d8497cbb",
+    "t": 1798664730.5950446
    }
   },
   "done": {
@@ -49594,15 +49609,19 @@
     }
    },
    "Mego_Reviews/35247": {
-    "t": 1798664129.6637058,
+    "t": 1798664730.5950446,
     "deals": {
      "B0GFFFNYCZ": {
-      "seg": "849eb52fa247a557",
-      "price": 660.0
+      "seg": "bd0682f464a58432",
+      "price": null
      },
      "B0FKKK4199": {
-      "seg": "dc37d5537c2bf1b6",
+      "seg": "01ab3db87214ee99",
       "price": 808.0
+     },
+     "B0GFFHWFPD": {
+      "seg": "f2d560f4a03c41b4",
+      "price": 660.0
      }
     }
    },
@@ -49645,6 +49664,24 @@
       "price": 233.0
      }
     }
+   },
+   "AmazonEgyptOffers/24801": {
+    "t": 1798664730.5950446,
+    "deals": {
+     "B0DR8H372W": {
+      "seg": "4d4914967d176702",
+      "price": 284.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24802": {
+    "t": 1798664730.5950446,
+    "deals": {
+     "B0FKKK4199": {
+      "seg": "7df0faaa130c0768",
+      "price": 809.0
+     }
+    }
    }
   },
   "repairs": {
@@ -49684,17 +49721,6 @@
    }
   },
   "published": {
-   "4318": {
-    "fp": "هاند بلندر 5 1 بقوه 1000 واط|1007.00",
-    "hash": "d41f71d4b642d8c5",
-    "t": 1798398026.243132,
-    "asin": "B0F6VGD2BQ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0F6VGD2BQ?tag=offershunte0f-21",
-    "price": 1007.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4319": {
     "fp": "منشر تجفيف من جوهار، معدن، احمر واصفر، للملابس،|849.00",
     "hash": "05f42bb51e353d16",
@@ -55181,6 +55207,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FG2TBW1Q?th=1&psc=1&tag=offershunte0f-21",
     "price": 44.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4818": {
+    "fp": "جل غسيل 3 6 كيلوجرام|660.00",
+    "hash": "2d4b6f8ceb9ad9c2",
+    "t": 1798664730.5950446,
+    "asin": "B0GFFHWFPD",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0GFFHWFPD?tag=offershunte0f-21",
+    "price": 660.0,
     "list_price": null,
     "disc": 0
    }
@@ -74243,6 +74280,16 @@
    "price": 44.0,
    "t": 1798664431.00424,
    "asin": "B0FG2TBW1Q"
+  },
+  "B0GFFHWFPD": {
+   "tokens": [
+    "جل",
+    "غسيل",
+    "كيلوجرام"
+   ],
+   "price": 660.0,
+   "t": 1798664730.5950446,
+   "asin": "B0GFFHWFPD"
   }
  },
  "price_history": {
