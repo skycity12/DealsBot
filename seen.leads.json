@@ -15263,6 +15263,10 @@
   "B0FQJVYLM6": {
    "price": 267.0,
    "t": 1798661436.3770359
+  },
+  "B0F443KCK7": {
+   "price": 213.0,
+   "t": 1798661736.8713846
   }
  },
  "fps": {
@@ -18765,7 +18769,8 @@
   "مقلاه هواييه مزدوجه من دينكس dx4001 سعه 11|5005.00": 1798661138.3095677,
   "ملابس داخليه حراريه مصنوعه من قماش انترلوك قطني|259.00": 1798661138.3095677,
   "قميص منسوج بقصه عاديه وتفاصيل رباط موديل twoaw25go00067|267.00": 1798661430.5704927,
-  "مكنسه بلاك اند ديكر لاسلكيه موديل pv1420l b5|3024.00": 1798661430.5704927
+  "مكنسه بلاك اند ديكر لاسلكيه موديل pv1420l b5|3024.00": 1798661430.5704927,
+  "بيجامه بناتي من سيزر|213.00": 1798661729.4795108
  },
  "leads": {
   "posts": {
@@ -19446,7 +19451,9 @@
    "Deals3alMashy/20224": 1798661430.5704927,
    "Deals3alMashy/20225": 1798661430.5704927,
    "Deals3alMashy/20226": 1798661430.5704927,
-   "EgyDiscounts/14717": 1798661430.5704927
+   "EgyDiscounts/14717": 1798661430.5704927,
+   "Mego_Reviews/35242": 1798661729.4795108,
+   "EgyDiscounts/14718": 1798661729.4795108
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21472,27 +21479,27 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 5257,
-    "lead_new.Mego_Reviews": 44,
+    "lead_read.Mego_Reviews": 5277,
+    "lead_new.Mego_Reviews": 45,
     "direct_image_source": 120,
-    "lead_published.Mego_Reviews": 32,
-    "direct_single": 140,
-    "fb_skipped_cap": 142,
-    "lead_read.Deals3alMashy": 5385,
+    "lead_published.Mego_Reviews": 33,
+    "direct_single": 141,
+    "fb_skipped_cap": 143,
+    "lead_read.Deals3alMashy": 5405,
     "lead_new.Deals3alMashy": 103,
-    "lead_read.EgyDiscounts": 4643,
-    "lead_new.EgyDiscounts": 38,
-    "lead_read.AmazonEgyptOffers": 5400,
+    "lead_read.EgyDiscounts": 4661,
+    "lead_new.EgyDiscounts": 39,
+    "lead_read.AmazonEgyptOffers": 5420,
     "lead_new.AmazonEgyptOffers": 119,
     "lead_published.AmazonEgyptOffers": 34,
     "direct_deferred_run_cap": 86,
     "direct_edited_reprocess": 12,
-    "skip_on_channel": 100,
-    "direct_split": 132,
-    "direct_image_source_split": 28,
+    "skip_on_channel": 101,
+    "direct_split": 134,
+    "direct_image_source_split": 29,
     "lead_published.Deals3alMashy": 61,
     "direct_grouped": 8,
-    "direct_skip_review": 24,
+    "direct_skip_review": 25,
     "direct_skip_old": 2,
     "direct_skip_duplicate_product": 10,
     "direct_skip_quiet": 3,
@@ -21504,21 +21511,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T22:10:57+02:00",
+   "at": "2026-12-30T22:15:44+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_split": 2,
+    "direct_image_source_split": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "direct_skip_review": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "skip_on_channel": 2,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 2,
-    "lead_published.EgyDiscounts": 1,
-    "direct_deferred_run_cap": 1,
+    "lead_new.EgyDiscounts": 1,
+    "skip_on_channel": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -32052,6 +32059,14 @@
    "EgyDiscounts/14717": {
     "h": "ed96f5a12a0c3ccc",
     "t": 1798661430.5704927
+   },
+   "Mego_Reviews/35242": {
+    "h": "f3f60ff815737f16",
+    "t": 1798661729.4795108
+   },
+   "EgyDiscounts/14718": {
+    "h": "715756e9da3f3088",
+    "t": 1798661729.4795108
    }
   },
   "done": {
@@ -49234,6 +49249,28 @@
       "price": 3024.0
      }
     }
+   },
+   "Mego_Reviews/35242": {
+    "t": 1798661729.4795108,
+    "deals": {
+     "B0F443KCK7": {
+      "seg": "5946f23bb3eba1f1",
+      "price": 213.0
+     },
+     "B0FR455P8W": {
+      "seg": "5665a01260374600",
+      "price": 207.0
+     }
+    }
+   },
+   "EgyDiscounts/14718": {
+    "t": 1798661729.4795108,
+    "deals": {
+     "B0FLDGFH2L": {
+      "seg": "5b500af4419a9da6",
+      "price": 100.0
+     }
+    }
    }
   },
   "repairs": {
@@ -49273,17 +49310,6 @@
    }
   },
   "published": {
-   "4301": {
-    "fp": "طقم ادوات توزيع سيليكون بمقابض خشبيه للمطبخ من|289.00",
-    "hash": "afa2b252858f7bc9",
-    "t": 1798392944.3699179,
-    "asin": "B07QFY4PQ4",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07QFY4PQ4?tag=offershunte0f-21",
-    "price": 289.0,
-    "list_price": 620.0,
-    "disc": 53
-   },
    "4302": {
     "fp": "جل استحمام ديفا بيوتي 2 لتر|119.00",
     "hash": "af297260a18366cc",
@@ -54772,6 +54798,17 @@
     "price": 3024.0,
     "list_price": 8800.0,
     "disc": 65
+   },
+   "4801": {
+    "fp": "بيجامه بناتي من سيزر|213.00",
+    "hash": "a99228c13f613d79",
+    "t": 1798661729.4795108,
+    "asin": "B0F443KCK7",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0F443KCK7?tag=offershunte0f-21",
+    "price": 213.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -73632,6 +73669,17 @@
    "price": 267.0,
    "t": 1798661430.5704927,
    "asin": "B0FQJVYLM6"
+  },
+  "B0F443KCK7": {
+   "tokens": [
+    "بيجامه",
+    "بناتي",
+    "من",
+    "سيزر"
+   ],
+   "price": 213.0,
+   "t": 1798661729.4795108,
+   "asin": "B0F443KCK7"
   }
  },
  "price_history": {
