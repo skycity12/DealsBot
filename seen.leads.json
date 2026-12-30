@@ -14963,6 +14963,10 @@
   "B0FL9ZL2HQ": {
    "price": 112.0,
    "t": 1798632034.8211033
+  },
+  "B0H8ZRRZXV": {
+   "price": 44.65,
+   "t": 1798632937.4082432
   }
  },
  "fps": {
@@ -18377,11 +18381,11 @@
   "سخان مياه تورنيدو مالتي باور ديجيتال غاز طبيعي|6419.00": 1798630839.0067265,
   "قميص ساجو باكمام قصيره ونسيج بارز بتصميم مستوحي|490.00": 1798631729.051903,
   "فيبا نزلت|112.00": 1798632029.0296683,
-  "صابون تنظيف فيبا 2 كجم برايحه تفاح اخضر|135.00": 1798632029.0296683
+  "صابون تنظيف فيبا 2 كجم برايحه تفاح اخضر|135.00": 1798632029.0296683,
+  "حليب كومبي من بيتي، 900 مل|44.65": 1798632929.4977126
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35076": 1798373728.923227,
    "Deals3alMashy/19888": 1798374929.6315742,
    "Deals3alMashy/19889": 1798375227.8036344,
    "Deals3alMashy/19890": 1798375227.8036344,
@@ -19034,7 +19038,8 @@
    "Mego_Reviews/35219": 1798632029.0296683,
    "EgyDiscounts/14700": 1798632329.200002,
    "AmazonEgyptOffers/24756": 1798632329.200002,
-   "Mego_Reviews/35220": 1798632640.1920948
+   "Mego_Reviews/35220": 1798632640.1920948,
+   "AmazonEgyptOffers/24757": 1798632929.4977126
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21060,19 +21065,19 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3317,
+    "lead_read.Mego_Reviews": 3337,
     "lead_new.Mego_Reviews": 22,
-    "direct_image_source": 45,
+    "direct_image_source": 46,
     "lead_published.Mego_Reviews": 15,
-    "direct_single": 49,
-    "fb_skipped_cap": 50,
-    "lead_read.Deals3alMashy": 3305,
+    "direct_single": 50,
+    "fb_skipped_cap": 51,
+    "lead_read.Deals3alMashy": 3325,
     "lead_new.Deals3alMashy": 29,
-    "lead_read.EgyDiscounts": 3062,
+    "lead_read.EgyDiscounts": 3078,
     "lead_new.EgyDiscounts": 10,
-    "lead_read.AmazonEgyptOffers": 3460,
-    "lead_new.AmazonEgyptOffers": 54,
-    "lead_published.AmazonEgyptOffers": 10,
+    "lead_read.AmazonEgyptOffers": 3480,
+    "lead_new.AmazonEgyptOffers": 55,
+    "lead_published.AmazonEgyptOffers": 11,
     "direct_deferred_run_cap": 43,
     "direct_edited_reprocess": 5,
     "skip_on_channel": 25,
@@ -21089,19 +21094,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T14:10:44+02:00",
+   "at": "2026-12-30T14:15:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_split": 3,
-    "skip_on_channel": 2,
-    "direct_skip_duplicate_product": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -31089,6 +31095,10 @@
    "Mego_Reviews/35220": {
     "h": "b4501b9448b969ba",
     "t": 1798632640.1920948
+   },
+   "AmazonEgyptOffers/24757": {
+    "h": "0931efcce06be7b0",
+    "t": 1798632929.4977126
    }
   },
   "done": {
@@ -46876,6 +46886,15 @@
       "price": 250.0
      }
     }
+   },
+   "AmazonEgyptOffers/24757": {
+    "t": 1798632929.4977126,
+    "deals": {
+     "B0H8ZRRZXV": {
+      "seg": "cd98a5be63125686",
+      "price": 44.65
+     }
+    }
    }
   },
   "repairs": {
@@ -46909,17 +46928,6 @@
    }
   },
   "published": {
-   "4206": {
-    "fp": "مسحوق غسيل جل فيلفيتا 1 5 كجم|65.00",
-    "hash": "5c17ca5ea59cae29",
-    "t": 1798323031.5962448,
-    "asin": "B0FHQH4PLD",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FHQH4PLD?tag=offershunte0f-21",
-    "price": 65.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4207": {
     "fp": "طقم اواني طبخ من تروفال، ستانلس ستيل باللون|2799.00",
     "hash": "817daac142a0d2c0",
@@ -52406,6 +52414,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08WJJJ8H4?th=1&tag=offershunte0f-21",
     "price": 135.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4706": {
+    "fp": "حليب كومبي من بيتي، 900 مل|44.65",
+    "hash": "39ae570d6b0b1826",
+    "t": 1798632929.4977126,
+    "asin": "B0H8ZRRZXV",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H8ZRRZXV?tag=offershunte0f-21",
+    "price": 44.65,
     "list_price": null,
     "disc": 0
    }
@@ -69902,6 +69921,19 @@
    "price": 112.0,
    "t": 1798632029.0296683,
    "asin": "B0FL9ZL2HQ"
+  },
+  "B0H8ZRRZXV": {
+   "tokens": [
+    "حليب",
+    "كومبي",
+    "من",
+    "بيتي",
+    "900",
+    "مل"
+   ],
+   "price": 44.65,
+   "t": 1798632929.4977126,
+   "asin": "B0H8ZRRZXV"
   }
  },
  "price_history": {
