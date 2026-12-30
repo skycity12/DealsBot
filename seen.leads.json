@@ -15227,6 +15227,14 @@
   "B00HQ7J7SQ": {
    "price": 237.0,
    "t": 1798659671.662598
+  },
+  "B0G6WZTFHQ": {
+   "price": 23.0,
+   "t": 1798659950.0967002
+  },
+  "B09JCKYRV2": {
+   "price": 1750.0,
+   "t": 1798659962.7057135
   }
  },
  "fps": {
@@ -18719,13 +18727,13 @@
   "بنطلون رياضي twoaw22ea0426 بقصه واسعه وخصر عادي مصنوع|413.00": 1798659327.3607585,
   "طقم ملابس داخليه للطفل الصغير والبيبي جونيور بويز|221.00": 1798659327.3607585,
   "طقم دقايه من جونيور للاولاد|400.00": 1798659648.4496546,
-  "باشابتشي بورجام حله بالغطاء 1450cc|237.00": 1798659648.4496546
+  "باشابتشي بورجام حله بالغطاء 1450cc|237.00": 1798659648.4496546,
+  "قفازات عمل محبوكه 13 غرزه من البوليستر مقاس|23.00": 1798659943.2205465,
+  "hfx10b03 lb|1750.00": 1798659943.2205465
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14622": 1798415136.269829,
-   "Deals3alMashy/19938": 1798400731.976815,
-   "Deals3alMashy/19939": 1798400731.976815,
    "Deals3alMashy/19940": 1798401032.141467,
    "Deals3alMashy/19941": 1798401032.141467,
    "AmazonEgyptOffers/24607": 1798401032.141467,
@@ -19396,7 +19404,9 @@
    "EgyDiscounts/14716": 1798659327.3607585,
    "AmazonEgyptOffers/24797": 1798659327.3607585,
    "Mego_Reviews/35239": 1798659648.4496546,
-   "Deals3alMashy/20217": 1798659648.4496546
+   "Deals3alMashy/20217": 1798659648.4496546,
+   "Mego_Reviews/35240": 1798659943.2205465,
+   "Deals3alMashy/20218": 1798659943.2205465
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21422,25 +21432,25 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 5137,
-    "lead_new.Mego_Reviews": 42,
-    "direct_image_source": 113,
-    "lead_published.Mego_Reviews": 30,
-    "direct_single": 130,
-    "fb_skipped_cap": 132,
-    "lead_read.Deals3alMashy": 5265,
-    "lead_new.Deals3alMashy": 88,
-    "lead_read.EgyDiscounts": 4537,
+    "lead_read.Mego_Reviews": 5157,
+    "lead_new.Mego_Reviews": 43,
+    "direct_image_source": 115,
+    "lead_published.Mego_Reviews": 31,
+    "direct_single": 132,
+    "fb_skipped_cap": 134,
+    "lead_read.Deals3alMashy": 5285,
+    "lead_new.Deals3alMashy": 90,
+    "lead_read.EgyDiscounts": 4554,
     "lead_new.EgyDiscounts": 33,
-    "lead_read.AmazonEgyptOffers": 5280,
+    "lead_read.AmazonEgyptOffers": 5300,
     "lead_new.AmazonEgyptOffers": 119,
     "lead_published.AmazonEgyptOffers": 34,
-    "direct_deferred_run_cap": 76,
+    "direct_deferred_run_cap": 77,
     "direct_edited_reprocess": 12,
     "skip_on_channel": 93,
     "direct_split": 124,
     "direct_image_source_split": 25,
-    "lead_published.Deals3alMashy": 54,
+    "lead_published.Deals3alMashy": 55,
     "direct_grouped": 8,
     "direct_skip_review": 24,
     "direct_skip_old": 2,
@@ -21454,23 +21464,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T21:41:20+02:00",
+   "at": "2026-12-30T21:46:14+02:00",
    "stats": {
-    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 2,
-    "direct_split": 10,
-    "skip_on_channel": 1,
-    "direct_skip_review": 5,
-    "direct_image_source_split": 1,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
     "lead_published.Mego_Reviews": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_skip_duplicate_caption": 3,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
+    "lead_new.Deals3alMashy": 2,
     "lead_published.Deals3alMashy": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -31958,6 +31963,14 @@
    "Deals3alMashy/20217": {
     "h": "054f512b25197f1d",
     "t": 1798659648.4496546
+   },
+   "Mego_Reviews/35240": {
+    "h": "4fc6f6b3ed95b043",
+    "t": 1798659943.2205465
+   },
+   "Deals3alMashy/20218": {
+    "h": "df733de930166312",
+    "t": 1798659943.2205465
    }
   },
   "done": {
@@ -49020,6 +49033,24 @@
       "price": 237.0
      }
     }
+   },
+   "Mego_Reviews/35240": {
+    "t": 1798659943.2205465,
+    "deals": {
+     "B0G6WZTFHQ": {
+      "seg": "058ab851fab0dee3",
+      "price": 23.0
+     }
+    }
+   },
+   "Deals3alMashy/20218": {
+    "t": 1798659943.2205465,
+    "deals": {
+     "B09JCKYRV2": {
+      "seg": "e8fa80de5ec5101b",
+      "price": 1750.0
+     }
+    }
    }
   },
   "repairs": {
@@ -49059,28 +49090,6 @@
    }
   },
   "published": {
-   "4291": {
-    "fp": null,
-    "hash": "d34a3229b6739358",
-    "t": 1798389330.1445527,
-    "asin": "grp:46f9b2b4d73a623c",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=diva+shower+gel+2+liter&rh=p_36%3A12000-15000%2Cp_6%3AA1ZVRGNO5AYLOV%2Cp_123%3A18619658&dc=&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
-   "4292": {
-    "fp": null,
-    "hash": "1a28a9c72363f955",
-    "t": 1798389644.0846026,
-    "asin": "grp:6eeafbc5a4efe948",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=diva+shower+gel+4+liter&rh=p_36%3A26000-29000%2Cp_6%3AA1ZVRGNO5AYLOV%2Cp_123%3A18619658%2Cp_n_g-101014352179111%3A81841723031&dc=&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4293": {
     "fp": null,
     "hash": "45da23628b425b1e",
@@ -54558,6 +54567,28 @@
     "price": 237.0,
     "list_price": 266.0,
     "disc": 10
+   },
+   "4791": {
+    "fp": "قفازات عمل محبوكه 13 غرزه من البوليستر مقاس|23.00",
+    "hash": "6f337a49382111e5",
+    "t": 1798659943.2205465,
+    "asin": "B0G6WZTFHQ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0G6WZTFHQ?tag=offershunte0f-21",
+    "price": 23.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4792": {
+    "fp": "hfx10b03 lb|1750.00",
+    "hash": "d767b6a08a89ccde",
+    "t": 1798659943.2205465,
+    "asin": "B09JCKYRV2",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09JCKYRV2?th=1&psc=1&tag=offershunte0f-21",
+    "price": 1750.0,
+    "list_price": 2599.0,
+    "disc": 32
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -73244,6 +73275,30 @@
    "price": 237.0,
    "t": 1798659648.4496546,
    "asin": "B00HQ7J7SQ"
+  },
+  "B0G6WZTFHQ": {
+   "tokens": [
+    "قفازات",
+    "عمل",
+    "محبوكه",
+    "13",
+    "غرزه",
+    "من",
+    "البوليستر",
+    "مقاس"
+   ],
+   "price": 23.0,
+   "t": 1798659943.2205465,
+   "asin": "B0G6WZTFHQ"
+  },
+  "B09JCKYRV2": {
+   "tokens": [
+    "hfx10b03",
+    "lb"
+   ],
+   "price": 1750.0,
+   "t": 1798659943.2205465,
+   "asin": "B09JCKYRV2"
   }
  },
  "price_history": {
