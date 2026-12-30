@@ -15047,6 +15047,14 @@
   "B08WJLCN53": {
    "price": 70.0,
    "t": 1798639865.694274
+  },
+  "grp:f3a8b2fa09a7ac35": {
+   "price": 1.0,
+   "t": 1798640150.1040096
+  },
+  "B07XHQBWBJ": {
+   "price": 277.0,
+   "t": 1798640162.1302376
   }
  },
  "fps": {
@@ -18487,12 +18495,11 @@
   "بيجامه نوم للبنات من الصياد|271.00": 1798639531.6043658,
   "مجموعه مسحوق تنظيف لغساله الاطباق من فينيش، 1|702.00": 1798639531.6043658,
   "خلاط سوبر بليندر yb 010 بشفشق زجاجي سعه|1698.00": 1798639839.4943178,
-  "مبيض سايل 2 في 1 لغسالات التحميل الامامي|70.00": 1798639839.4943178
+  "مبيض سايل 2 في 1 لغسالات التحميل الامامي|70.00": 1798639839.4943178,
+  "ديفاكتو طقم محبوك كاجوال جديد بقصه عاديه للاولاد،|277.00": 1798640142.8820496
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24588": 1798380933.474037,
-   "AmazonEgyptOffers/24589": 1798380933.474037,
    "Mego_Reviews/35082": 1798381229.9576118,
    "EgyDiscounts/14610": 1798382129.1337504,
    "Mego_Reviews/35083": 1798382428.8923194,
@@ -19163,7 +19170,9 @@
    "Deals3alMashy/20189": 1798639839.4943178,
    "Deals3alMashy/20190": 1798639839.4943178,
    "AmazonEgyptOffers/24771": 1798639839.4943178,
-   "AmazonEgyptOffers/24772": 1798639839.4943178
+   "AmazonEgyptOffers/24772": 1798639839.4943178,
+   "Mego_Reviews/35226": 1798640142.8820496,
+   "Deals3alMashy/20191": 1798640142.8820496
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21189,26 +21198,26 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3797,
-    "lead_new.Mego_Reviews": 27,
-    "direct_image_source": 69,
-    "lead_published.Mego_Reviews": 20,
-    "direct_single": 77,
-    "fb_skipped_cap": 79,
-    "lead_read.Deals3alMashy": 3845,
-    "lead_new.Deals3alMashy": 55,
-    "lead_read.EgyDiscounts": 3451,
+    "lead_read.Mego_Reviews": 3817,
+    "lead_new.Mego_Reviews": 28,
+    "direct_image_source": 71,
+    "lead_published.Mego_Reviews": 21,
+    "direct_single": 78,
+    "fb_skipped_cap": 81,
+    "lead_read.Deals3alMashy": 3885,
+    "lead_new.Deals3alMashy": 57,
+    "lead_read.EgyDiscounts": 3467,
     "lead_new.EgyDiscounts": 18,
-    "lead_read.AmazonEgyptOffers": 3940,
-    "lead_new.AmazonEgyptOffers": 77,
+    "lead_read.AmazonEgyptOffers": 3960,
+    "lead_new.AmazonEgyptOffers": 82,
     "lead_published.AmazonEgyptOffers": 17,
-    "direct_deferred_run_cap": 55,
+    "direct_deferred_run_cap": 61,
     "direct_edited_reprocess": 6,
     "skip_on_channel": 55,
     "direct_split": 70,
     "direct_image_source_split": 12,
-    "lead_published.Deals3alMashy": 35,
-    "direct_grouped": 6,
+    "lead_published.Deals3alMashy": 36,
+    "direct_grouped": 7,
     "direct_skip_review": 11,
     "direct_skip_old": 2,
     "direct_skip_duplicate_product": 5,
@@ -21219,23 +21228,23 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T16:11:13+02:00",
+   "at": "2026-12-30T16:16:16+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 40,
-    "lead_new.Deals3alMashy": 3,
-    "skip_on_channel": 3,
+    "lead_new.Mego_Reviews": 1,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_grouped": 1,
     "fb_skipped_cap": 2,
+    "lead_read.Deals3alMashy": 40,
+    "lead_new.Deals3alMashy": 2,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "direct_deferred_run_cap": 6,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 2
+    "lead_new.AmazonEgyptOffers": 5
    }
   },
   "block_log": [
@@ -31419,6 +31428,14 @@
    "AmazonEgyptOffers/24772": {
     "h": "811d22c322b5eaad",
     "t": 1798639839.4943178
+   },
+   "Mego_Reviews/35226": {
+    "h": "f2ec34d58d70e439",
+    "t": 1798640142.8820496
+   },
+   "Deals3alMashy/20191": {
+    "h": "7adf598b16f4d045",
+    "t": 1798640142.8820496
    }
   },
   "done": {
@@ -47735,6 +47752,24 @@
       "price": 70.0
      }
     }
+   },
+   "Mego_Reviews/35226": {
+    "t": 1798640142.8820496,
+    "deals": {
+     "grp:f3a8b2fa09a7ac35": {
+      "seg": "2f7f20efe2779c36",
+      "price": null
+     }
+    }
+   },
+   "Deals3alMashy/20191": {
+    "t": 1798640142.8820496,
+    "deals": {
+     "B07XHQBWBJ": {
+      "seg": "18179f9932b25e9e",
+      "price": 277.0
+     }
+    }
    }
   },
   "repairs": {
@@ -47768,28 +47803,6 @@
    }
   },
   "published": {
-   "4236": {
-    "fp": "سيروم ايتود للجنسين يدعم صحه الرموش بالبيوتين والبانثينول|193.00",
-    "hash": "cf2aff6d0bb95009",
-    "t": 1798369230.710863,
-    "asin": "B0D4YPT6QW",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D4YPT6QW?psc=1&tag=offershunte0f-21",
-    "price": 193.0,
-    "list_price": 287.0,
-    "disc": 32
-   },
-   "4237": {
-    "fp": "تصل الي 1500 ميجابت ثانيه ax1500|1888.00",
-    "hash": "ee8397e16dc871a6",
-    "t": 1798369828.0598047,
-    "asin": "B0D4VMKPDV",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D4VMKPDV?tag=offershunte0f-21",
-    "price": 1888.0,
-    "list_price": 2450.0,
-    "disc": 22
-   },
    "4238": {
     "fp": "لاقط بلوتوث من تي بي لينك موديل ub500|399.00",
     "hash": "cc9ee597da16f3ec",
@@ -53265,6 +53278,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08WJLCN53?tag=offershunte0f-21",
     "price": 70.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4736": {
+    "fp": null,
+    "hash": "5e3e5fb26b406635",
+    "t": 1798640142.8820496,
+    "asin": "grp:f3a8b2fa09a7ac35",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=%D8%A7%D9%84%D8%B5%D9%8A%D8%A7%D8%AF&rh=p_123%3A4416331&s=price-asc-rank&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4737": {
+    "fp": "ديفاكتو طقم محبوك كاجوال جديد بقصه عاديه للاولاد،|277.00",
+    "hash": "0dfd29d470aabe29",
+    "t": 1798640142.8820496,
+    "asin": "B07XHQBWBJ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07XHQBWBJ?tag=offershunte0f-21",
+    "price": 277.0,
     "list_price": null,
     "disc": 0
    }
@@ -71163,6 +71198,25 @@
    "price": 70.0,
    "t": 1798639839.4943178,
    "asin": "B08WJLCN53"
+  },
+  "B07XHQBWBJ": {
+   "tokens": [
+    "ديفاكتو",
+    "طقم",
+    "محبوك",
+    "كاجوال",
+    "بقصه",
+    "عاديه",
+    "للاولاد",
+    "اصفر",
+    "فاتح",
+    "لعمر",
+    "10",
+    "سنوات"
+   ],
+   "price": 277.0,
+   "t": 1798640142.8820496,
+   "asin": "B07XHQBWBJ"
   }
  },
  "price_history": {
