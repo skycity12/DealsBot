@@ -5869,8 +5869,8 @@
    "t": 1796623574.7173636
   },
   "B0BC2CQX6B": {
-   "price": 6112.33,
-   "t": 1796623875.4581563
+   "price": 6115.0,
+   "t": 1798646469.8253427
   },
   "B09PJHLC19": {
    "price": 337.94,
@@ -15111,6 +15111,10 @@
   "B0DRTH1PCR": {
    "price": 96.0,
    "t": 1798645875.223637
+  },
+  "B09WB1MVR3": {
+   "price": 161.88,
+   "t": 1798646484.5387878
   }
  },
  "fps": {
@@ -18568,12 +18572,12 @@
   "بوتجاز كهربايي مدمج بشعلتين من فريش دومينو|5813.00": 1798644929.5842423,
   "سماعه راس p9 pro max لاسلكيه بلوتوث فوق|493.00": 1798645230.6475918,
   "كيك ارز بالكمون من 15 قطعه من هالو|44.00": 1798645827.245573,
-  "حلويات لذيذه تمور ، 300 جم|96.00": 1798645827.245573
+  "حلويات لذيذه تمور ، 300 جم|96.00": 1798645827.245573,
+  "مضخه ثدي كهرباييه مزدوجه ميد فور مي من|6115.00": 1798646462.3781376,
+  "شامبو كيرلي للعنايه بالشعر للاطفال من بيندولين، 300|161.88": 1798646462.3781376
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14612": 1798387227.7983503,
-   "Deals3alMashy/19916": 1798387227.7983503,
    "Mego_Reviews/35086": 1798387545.428028,
    "Mego_Reviews/35087": 1798387545.428028,
    "Deals3alMashy/19917": 1798387545.428028,
@@ -19249,7 +19253,8 @@
    "EgyDiscounts/14708": 1798645230.6475918,
    "Mego_Reviews/35228": 1798645529.571183,
    "Deals3alMashy/20202": 1798645827.245573,
-   "Deals3alMashy/20203": 1798645827.245573
+   "Deals3alMashy/20203": 1798645827.245573,
+   "EgyDiscounts/14710": 1798646462.3781376
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21275,24 +21280,24 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 4237,
+    "lead_read.Mego_Reviews": 4257,
     "lead_new.Mego_Reviews": 30,
-    "direct_image_source": 87,
+    "direct_image_source": 88,
     "lead_published.Mego_Reviews": 21,
-    "direct_single": 94,
-    "fb_skipped_cap": 96,
-    "lead_read.Deals3alMashy": 4365,
+    "direct_single": 96,
+    "fb_skipped_cap": 98,
+    "lead_read.Deals3alMashy": 4385,
     "lead_new.Deals3alMashy": 71,
-    "lead_read.EgyDiscounts": 3799,
-    "lead_new.EgyDiscounts": 22,
-    "lead_read.AmazonEgyptOffers": 4380,
-    "lead_new.AmazonEgyptOffers": 95,
-    "lead_published.AmazonEgyptOffers": 22,
-    "direct_deferred_run_cap": 65,
+    "lead_read.EgyDiscounts": 3815,
+    "lead_new.EgyDiscounts": 23,
+    "lead_read.AmazonEgyptOffers": 4400,
+    "lead_new.AmazonEgyptOffers": 97,
+    "lead_published.AmazonEgyptOffers": 23,
+    "direct_deferred_run_cap": 67,
     "direct_edited_reprocess": 8,
     "skip_on_channel": 74,
-    "direct_split": 83,
-    "direct_image_source_split": 14,
+    "direct_split": 86,
+    "direct_image_source_split": 15,
     "lead_published.Deals3alMashy": 45,
     "direct_grouped": 7,
     "direct_skip_review": 11,
@@ -21300,21 +21305,29 @@
     "direct_skip_duplicate_product": 6,
     "direct_skip_quiet": 3,
     "direct_image_ok": 2,
-    "lead_published.EgyDiscounts": 13,
+    "lead_published.EgyDiscounts": 14,
     "direct_skip_duplicate_caption": 4
    }
   },
   "last_run": {
-   "at": "2026-12-30T17:55:32+02:00",
+   "at": "2026-12-30T18:01:32+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 15,
-    "lead_new.EgyDiscounts": 0,
+    "lead_read.EgyDiscounts": 16,
+    "lead_new.EgyDiscounts": 1,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_split": 3,
+    "direct_image_source_split": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -31606,6 +31619,10 @@
    "Deals3alMashy/20203": {
     "h": "63ca2c9bfff5bb73",
     "t": 1798645827.245573
+   },
+   "EgyDiscounts/14710": {
+    "h": "1dc936d1b5f947f7",
+    "t": 1798646462.3781376
    }
   },
   "done": {
@@ -48181,6 +48198,24 @@
       "price": 96.0
      }
     }
+   },
+   "EgyDiscounts/14710": {
+    "t": 1798646462.3781376,
+    "deals": {
+     "B0BC2CQX6B": {
+      "seg": "48710b3a345b2f4d",
+      "price": 6115.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24782": {
+    "t": 1798646462.3781376,
+    "deals": {
+     "B09WB1MVR3": {
+      "seg": "06670b349f3d63e4",
+      "price": 161.88
+     }
+    }
    }
   },
   "repairs": {
@@ -48214,28 +48249,6 @@
    }
   },
   "published": {
-   "4254": {
-    "fp": "شريط مقاومه باور ريسيستانس عملي ومرن جدا للياقه|128.00",
-    "hash": "1cc08e47efda7231",
-    "t": 1798375527.534959,
-    "asin": "B08H4YYWCL",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08H4YYWCL?tag=offershunte0f-21",
-    "price": 128.0,
-    "list_price": 169.0,
-    "disc": 24
-   },
-   "4255": {
-    "fp": "زجاجه مياه معزوله بتفريغ الهواء سعه 800 مل|199.00",
-    "hash": "ec43645755620dfa",
-    "t": 1798375841.7331262,
-    "asin": "B0HNT2V547",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HNT2V547?th=1&tag=offershunte0f-21",
-    "price": 199.0,
-    "list_price": 350.0,
-    "disc": 43
-   },
    "4256": {
     "fp": "و 90 الف|75999.00",
     "hash": "f4dbf9dbf0857ccf",
@@ -53713,6 +53726,28 @@
     "price": 96.0,
     "list_price": 126.0,
     "disc": 23
+   },
+   "4754": {
+    "fp": "مضخه ثدي كهرباييه مزدوجه ميد فور مي من|6115.00",
+    "hash": "186009e2695c9869",
+    "t": 1798646462.3781376,
+    "asin": "B0BC2CQX6B",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BC2CQX6B?tag=offershunte0f-21",
+    "price": 6115.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4755": {
+    "fp": "شامبو كيرلي للعنايه بالشعر للاطفال من بيندولين، 300|161.88",
+    "hash": "1ece502ab3aa12f2",
+    "t": 1798646462.3781376,
+    "asin": "B09WB1MVR3",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B09WB1MVR3?th=1&tag=offershunte0f-21",
+    "price": 161.88,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -71903,6 +71938,39 @@
    "price": 96.0,
    "t": 1798645827.245573,
    "asin": "B0DRTH1PCR"
+  },
+  "B0BC2CQX6B": {
+   "tokens": [
+    "مضخه",
+    "ثدي",
+    "كهرباييه",
+    "مزدوجه",
+    "ميد",
+    "فور",
+    "مي",
+    "من",
+    "تومي",
+    "تيبي"
+   ],
+   "price": 6115.0,
+   "t": 1798646462.3781376,
+   "asin": "B0BC2CQX6B"
+  },
+  "B09WB1MVR3": {
+   "tokens": [
+    "شامبو",
+    "كيرلي",
+    "للعنايه",
+    "بالشعر",
+    "للاطفال",
+    "من",
+    "بيندولين",
+    "300",
+    "مل"
+   ],
+   "price": 161.88,
+   "t": 1798646462.3781376,
+   "asin": "B09WB1MVR3"
   }
  },
  "price_history": {
