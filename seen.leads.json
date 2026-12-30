@@ -11197,8 +11197,8 @@
    "t": 1797936276.5787814
   },
   "B08WJMZB2C": {
-   "price": 60.0,
-   "t": 1798308043.2122803
+   "price": 54.0,
+   "t": 1798636862.724632
   },
   "B0F8JGNHST": {
    "price": 150.0,
@@ -14999,6 +14999,10 @@
   "B096L5WRFB": {
    "price": 4443.0,
    "t": 1798636535.8906767
+  },
+  "B0GXH1PBKH": {
+   "price": 2628.0,
+   "t": 1798636846.2019496
   }
  },
  "fps": {
@@ -18424,12 +18428,12 @@
   "محول نانو لاسلكي usb mw150us من ميركوسيس، ابيض،|155.00": 1798635930.1286101,
   "تمارا 660 منديل|36.00": 1798636232.002002,
   "مشروب فانتا برتقال 300 مل|11.99": 1798636232.002002,
-  "طقم اواني طهي جرانيت من الامل ايليت، 15|4443.00": 1798636530.5292273
+  "طقم اواني طهي جرانيت من الامل ايليت، 15|4443.00": 1798636530.5292273,
+  "مكنسه كهرباييه 4 في 1 مع مساحه موب|2628.00": 1798636839.761437,
+  "مبيض اصلي من كلوريل 1 كجم مع غسول|54.00": 1798636839.761437
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35078": 1798377629.7175639,
-   "Mego_Reviews/35079": 1798377629.7175639,
    "Deals3alMashy/19896": 1798377929.1826477,
    "EgyDiscounts/14606": 1798377929.1826477,
    "Deals3alMashy/19897": 1798378230.6184735,
@@ -19091,7 +19095,8 @@
    "AmazonEgyptOffers/24764": 1798636232.002002,
    "Deals3alMashy/20174": 1798636530.5292273,
    "Deals3alMashy/20175": 1798636530.5292273,
-   "AmazonEgyptOffers/24765": 1798636530.5292273
+   "AmazonEgyptOffers/24765": 1798636530.5292273,
+   "Mego_Reviews/35222": 1798636839.761437
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21117,24 +21122,24 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3577,
-    "lead_new.Mego_Reviews": 23,
-    "direct_image_source": 57,
-    "lead_published.Mego_Reviews": 16,
-    "direct_single": 62,
-    "fb_skipped_cap": 63,
-    "lead_read.Deals3alMashy": 3565,
+    "lead_read.Mego_Reviews": 3597,
+    "lead_new.Mego_Reviews": 24,
+    "direct_image_source": 58,
+    "lead_published.Mego_Reviews": 17,
+    "direct_single": 64,
+    "fb_skipped_cap": 65,
+    "lead_read.Deals3alMashy": 3585,
     "lead_new.Deals3alMashy": 42,
-    "lead_read.EgyDiscounts": 3275,
-    "lead_new.EgyDiscounts": 16,
-    "lead_read.AmazonEgyptOffers": 3720,
+    "lead_read.EgyDiscounts": 3291,
+    "lead_new.EgyDiscounts": 17,
+    "lead_read.AmazonEgyptOffers": 3740,
     "lead_new.AmazonEgyptOffers": 66,
     "lead_published.AmazonEgyptOffers": 14,
-    "direct_deferred_run_cap": 50,
+    "direct_deferred_run_cap": 51,
     "direct_edited_reprocess": 6,
     "skip_on_channel": 38,
-    "direct_split": 55,
-    "direct_image_source_split": 9,
+    "direct_split": 59,
+    "direct_image_source_split": 10,
     "lead_published.Deals3alMashy": 27,
     "direct_grouped": 5,
     "direct_skip_review": 11,
@@ -21142,26 +21147,29 @@
     "direct_skip_duplicate_product": 4,
     "direct_skip_quiet": 3,
     "direct_image_ok": 1,
-    "lead_published.EgyDiscounts": 10,
+    "lead_published.EgyDiscounts": 11,
     "direct_skip_duplicate_caption": 4
    }
   },
   "last_run": {
-   "at": "2026-12-30T15:15:46+02:00",
+   "at": "2026-12-30T15:21:10+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "skip_on_channel": 2,
+    "lead_new.Mego_Reviews": 1,
     "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 4,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -31245,6 +31253,10 @@
    "AmazonEgyptOffers/24765": {
     "h": "40f7d3a1a71792d0",
     "t": 1798636530.5292273
+   },
+   "Mego_Reviews/35222": {
+    "h": "f43cd63d748606de",
+    "t": 1798636839.761437
    }
   },
   "done": {
@@ -47304,6 +47316,24 @@
       "price": 854.0
      }
     }
+   },
+   "Mego_Reviews/35222": {
+    "t": 1798636839.761437,
+    "deals": {
+     "B0GXH1PBKH": {
+      "seg": "3cd92800b9ad008b",
+      "price": 2628.0
+     }
+    }
+   },
+   "EgyDiscounts/14706": {
+    "t": 1798636839.761437,
+    "deals": {
+     "B08WJMZB2C": {
+      "seg": "d5f5ea32acef6d6a",
+      "price": 54.0
+     }
+    }
    }
   },
   "repairs": {
@@ -47337,28 +47367,6 @@
    }
   },
   "published": {
-   "4220": {
-    "fp": "ماوس لاسلكي m100 من rapoo|299.00",
-    "hash": "77ea98a20c17f385",
-    "t": 1798348828.2839353,
-    "asin": "B09T37VCPL",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B09T37VCPL?th=1&tag=offershunte0f-21",
-    "price": 299.0,
-    "list_price": 500.0,
-    "disc": 40
-   },
-   "4221": {
-    "fp": "كومبو كيبورد وماوس لاسلكي ضد المياه rapoo x1960|599.00",
-    "hash": "3b27c9974b285d7d",
-    "t": 1798348828.2839353,
-    "asin": "B08143YQ5K",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B08143YQ5K?th=1&tag=offershunte0f-21",
-    "price": 599.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4222": {
     "fp": "ماوس العاب سلكي rapoo n500|177.00",
     "hash": "040f8a95186db6c9",
@@ -52834,6 +52842,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B096L5WRFB?th=1&tag=offershunte0f-21",
     "price": 4443.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4720": {
+    "fp": "مكنسه كهرباييه 4 في 1 مع مساحه موب|2628.00",
+    "hash": "6852b7d7f113b2a1",
+    "t": 1798636839.761437,
+    "asin": "B0GXH1PBKH",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GXH1PBKH?tag=offershunte0f-21",
+    "price": 2628.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4721": {
+    "fp": "مبيض اصلي من كلوريل 1 كجم مع غسول|54.00",
+    "hash": "5cb7c09bad72e917",
+    "t": 1798636839.761437,
+    "asin": "B08WJMZB2C",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B08WJMZB2C?tag=offershunte0f-21",
+    "price": 54.0,
     "list_price": null,
     "disc": 0
    }
@@ -63001,10 +63031,11 @@
     "مع",
     "غسول",
     "كلوريل",
+    "كلوريل",
     "كجم"
    ],
-   "price": 60.0,
-   "t": 1798308034.3927548,
+   "price": 54.0,
+   "t": 1798636839.761437,
    "asin": "B08WJMZB2C"
   },
   "B09YV7YHGV": {
@@ -70470,6 +70501,23 @@
    "price": 4443.0,
    "t": 1798636530.5292273,
    "asin": "B096L5WRFB"
+  },
+  "B0GXH1PBKH": {
+   "tokens": [
+    "مكنسه",
+    "كهرباييه",
+    "في",
+    "مع",
+    "مساحه",
+    "موب",
+    "vc272",
+    "3913",
+    "من",
+    "ارشيا"
+   ],
+   "price": 2628.0,
+   "t": 1798636839.761437,
+   "asin": "B0GXH1PBKH"
   }
  },
  "price_history": {
