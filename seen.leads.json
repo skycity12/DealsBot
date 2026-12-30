@@ -15235,6 +15235,14 @@
   "B09JCKYRV2": {
    "price": 1750.0,
    "t": 1798659962.7057135
+  },
+  "B0DJJP2K81": {
+   "price": 120.0,
+   "t": 1798660551.1860478
+  },
+  "B08FTZNBSJ": {
+   "price": 49.0,
+   "t": 1798660563.8872557
   }
  },
  "fps": {
@@ -18729,12 +18737,13 @@
   "طقم دقايه من جونيور للاولاد|400.00": 1798659648.4496546,
   "باشابتشي بورجام حله بالغطاء 1450cc|237.00": 1798659648.4496546,
   "قفازات عمل محبوكه 13 غرزه من البوليستر مقاس|23.00": 1798659943.2205465,
-  "hfx10b03 lb|1750.00": 1798659943.2205465
+  "hfx10b03 lb|1750.00": 1798659943.2205465,
+  "كلين اقوي منظف بدون رغوه لجميع الاسطح والالكترونيات|120.00": 1798660541.6031399,
+  "منظف منزلي من فريدا، برايحه النظافه، 480 مل|49.00": 1798660541.6031399
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14622": 1798415136.269829,
-   "Deals3alMashy/19942": 1798401341.133269,
    "Deals3alMashy/19943": 1798401928.5688252,
    "Deals3alMashy/19944": 1798402229.9076543,
    "Mego_Reviews/35101": 1798403733.3046026,
@@ -21430,25 +21439,25 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 5177,
+    "lead_read.Mego_Reviews": 5197,
     "lead_new.Mego_Reviews": 43,
     "direct_image_source": 115,
     "lead_published.Mego_Reviews": 31,
-    "direct_single": 132,
-    "fb_skipped_cap": 134,
-    "lead_read.Deals3alMashy": 5305,
-    "lead_new.Deals3alMashy": 91,
-    "lead_read.EgyDiscounts": 4571,
-    "lead_new.EgyDiscounts": 33,
-    "lead_read.AmazonEgyptOffers": 5320,
+    "direct_single": 134,
+    "fb_skipped_cap": 136,
+    "lead_read.Deals3alMashy": 5325,
+    "lead_new.Deals3alMashy": 92,
+    "lead_read.EgyDiscounts": 4589,
+    "lead_new.EgyDiscounts": 34,
+    "lead_read.AmazonEgyptOffers": 5340,
     "lead_new.AmazonEgyptOffers": 119,
     "lead_published.AmazonEgyptOffers": 34,
-    "direct_deferred_run_cap": 77,
+    "direct_deferred_run_cap": 79,
     "direct_edited_reprocess": 12,
     "skip_on_channel": 94,
-    "direct_split": 124,
-    "direct_image_source_split": 25,
-    "lead_published.Deals3alMashy": 55,
+    "direct_split": 128,
+    "direct_image_source_split": 27,
+    "lead_published.Deals3alMashy": 57,
     "direct_grouped": 8,
     "direct_skip_review": 24,
     "direct_skip_old": 2,
@@ -21462,15 +21471,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T21:50:34+02:00",
+   "at": "2026-12-30T21:56:14+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "skip_on_channel": 1,
-    "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 0,
+    "direct_split": 4,
+    "direct_image_source_split": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 2,
+    "lead_read.EgyDiscounts": 18,
+    "lead_new.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -49057,6 +49071,19 @@
       "price": 100.0
      }
     }
+   },
+   "Deals3alMashy/20220": {
+    "t": 1798660541.6031399,
+    "deals": {
+     "B0DJJP2K81": {
+      "seg": "0689286dbe1f9eeb",
+      "price": 120.0
+     },
+     "B08FTZNBSJ": {
+      "seg": "b6282479984f76c5",
+      "price": 49.0
+     }
+    }
    }
   },
   "repairs": {
@@ -49096,28 +49123,6 @@
    }
   },
   "published": {
-   "4293": {
-    "fp": null,
-    "hash": "45da23628b425b1e",
-    "t": 1798389942.9046178,
-    "asin": "grp:a46e55698371199f",
-    "img": "source",
-    "link": "https://www.amazon.eg/promotion/psp/A17FVFS85TASE8?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
-   "4294": {
-    "fp": "منظف زجاج السيارات المدمج من ليكوي مولي|116.00",
-    "hash": "43beda2b00c22040",
-    "t": 1798390835.536813,
-    "asin": "B07PY522MP",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07PY522MP?th=1&psc=1&tag=offershunte0f-21",
-    "price": 116.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4295": {
     "fp": "موبايل ريدمي نوت 17 برو شبكه الجيل الخامس|26999.00",
     "hash": "0cbbf4903cfba9c2",
@@ -54595,6 +54600,28 @@
     "price": 1750.0,
     "list_price": 2599.0,
     "disc": 32
+   },
+   "4793": {
+    "fp": "كلين اقوي منظف بدون رغوه لجميع الاسطح والالكترونيات|120.00",
+    "hash": "87bb773128bdf955",
+    "t": 1798660541.6031399,
+    "asin": "B0DJJP2K81",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0DJJP2K81?psc=1&tag=offershunte0f-21",
+    "price": 120.0,
+    "list_price": 170.0,
+    "disc": 29
+   },
+   "4794": {
+    "fp": "منظف منزلي من فريدا، برايحه النظافه، 480 مل|49.00",
+    "hash": "118336c491136c15",
+    "t": 1798660541.6031399,
+    "asin": "B08FTZNBSJ",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B08FTZNBSJ?th=1&tag=offershunte0f-21",
+    "price": 49.0,
+    "list_price": 67.0,
+    "disc": 26
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -73305,6 +73332,44 @@
    "price": 1750.0,
    "t": 1798659943.2205465,
    "asin": "B09JCKYRV2"
+  },
+  "B0DJJP2K81": {
+   "tokens": [
+    "كلين",
+    "اقوي",
+    "منظف",
+    "بدون",
+    "رغوه",
+    "لجميع",
+    "الاسطح",
+    "والالكترونيات",
+    "660",
+    "ml",
+    "للمكانس",
+    "الكهرباييه",
+    "والاجهزه",
+    "الالكترونيه",
+    "والستاير",
+    "والمفروشات"
+   ],
+   "price": 120.0,
+   "t": 1798660541.6031399,
+   "asin": "B0DJJP2K81"
+  },
+  "B08FTZNBSJ": {
+   "tokens": [
+    "منظف",
+    "منزلي",
+    "من",
+    "فريدا",
+    "برايحه",
+    "النظافه",
+    "480",
+    "مل"
+   ],
+   "price": 49.0,
+   "t": 1798660541.6031399,
+   "asin": "B08FTZNBSJ"
   }
  },
  "price_history": {
