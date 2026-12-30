@@ -15147,6 +15147,14 @@
   "B0GXFHD9TN": {
    "price": 282.4,
    "t": 1798648566.5884686
+  },
+  "B0FW56Y89G": {
+   "price": 85.5,
+   "t": 1798648852.665414
+  },
+  "B0F6Y57P9L": {
+   "price": 88.0,
+   "t": 1798648865.7744236
   }
  },
  "fps": {
@@ -18614,11 +18622,12 @@
   "شاحن ugreen gan سريع 65 واط بكابل داخلي|1809.00": 1798648249.1615736,
   "طقم بيجامه اطفال من جونيور|239.00": 1798648249.1615736,
   "لاف فيم 6 كووس مشروبات|420.00": 1798648544.1864328,
-  "جليس حزمه اكوا ريفايف شامبو قناع 400 مل|282.40": 1798648544.1864328
+  "جليس حزمه اكوا ريفايف شامبو قناع 400 مل|282.40": 1798648544.1864328,
+  "نص كيلو شاي سايب فاخر من كوفتي 500|85.50": 1798648844.2528038,
+  "ستيك جل مزيل عرق كير اند مور برايحه|88.00": 1798648844.2528038
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24599": 1798389644.0846026,
    "AmazonEgyptOffers/24600": 1798389942.9046178,
    "Deals3alMashy/19920": 1798390835.536813,
    "Deals3alMashy/19921": 1798390835.536813,
@@ -19292,7 +19301,10 @@
    "Mego_Reviews/35229": 1798648249.1615736,
    "AmazonEgyptOffers/24784": 1798648249.1615736,
    "AmazonEgyptOffers/24785": 1798648544.1864328,
-   "AmazonEgyptOffers/24786": 1798648544.1864328
+   "AmazonEgyptOffers/24786": 1798648544.1864328,
+   "AmazonEgyptOffers/24787": 1798648844.2528038,
+   "AmazonEgyptOffers/24788": 1798648844.2528038,
+   "AmazonEgyptOffers/24789": 1798648844.2528038
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21318,22 +21330,22 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 4397,
+    "lead_read.Mego_Reviews": 4417,
     "lead_new.Mego_Reviews": 31,
-    "direct_image_source": 93,
+    "direct_image_source": 95,
     "lead_published.Mego_Reviews": 22,
-    "direct_single": 104,
-    "fb_skipped_cap": 106,
-    "lead_read.Deals3alMashy": 4525,
+    "direct_single": 106,
+    "fb_skipped_cap": 108,
+    "lead_read.Deals3alMashy": 4545,
     "lead_new.Deals3alMashy": 72,
-    "lead_read.EgyDiscounts": 3927,
+    "lead_read.EgyDiscounts": 3943,
     "lead_new.EgyDiscounts": 24,
-    "lead_read.AmazonEgyptOffers": 4540,
-    "lead_new.AmazonEgyptOffers": 106,
-    "lead_published.AmazonEgyptOffers": 29,
-    "direct_deferred_run_cap": 70,
+    "lead_read.AmazonEgyptOffers": 4560,
+    "lead_new.AmazonEgyptOffers": 110,
+    "lead_published.AmazonEgyptOffers": 31,
+    "direct_deferred_run_cap": 71,
     "direct_edited_reprocess": 8,
-    "skip_on_channel": 77,
+    "skip_on_channel": 78,
     "direct_split": 95,
     "direct_image_source_split": 19,
     "lead_published.Deals3alMashy": 46,
@@ -21348,7 +21360,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T18:36:15+02:00",
+   "at": "2026-12-30T18:41:13+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -21357,7 +21369,8 @@
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
+    "lead_new.AmazonEgyptOffers": 4,
+    "skip_on_channel": 1,
     "direct_image_source": 2,
     "lead_published.AmazonEgyptOffers": 2,
     "direct_single": 2,
@@ -31690,6 +31703,18 @@
    "AmazonEgyptOffers/24786": {
     "h": "30b48d58cbe6fa0f",
     "t": 1798648544.1864328
+   },
+   "AmazonEgyptOffers/24787": {
+    "h": "57273707808182b2",
+    "t": 1798648844.2528038
+   },
+   "AmazonEgyptOffers/24788": {
+    "h": "80637b89163bb856",
+    "t": 1798648844.2528038
+   },
+   "AmazonEgyptOffers/24789": {
+    "h": "e281387492ace5e6",
+    "t": 1798648844.2528038
    }
   },
   "done": {
@@ -48362,6 +48387,33 @@
       "price": 282.4
      }
     }
+   },
+   "AmazonEgyptOffers/24787": {
+    "t": 1798648844.2528038,
+    "deals": {
+     "B0096MMOZM": {
+      "seg": "89323ff4346fdea9",
+      "price": 891.48
+     }
+    }
+   },
+   "AmazonEgyptOffers/24788": {
+    "t": 1798648844.2528038,
+    "deals": {
+     "B0FW56Y89G": {
+      "seg": "016ad05c95137aaa",
+      "price": 85.5
+     }
+    }
+   },
+   "AmazonEgyptOffers/24789": {
+    "t": 1798648844.2528038,
+    "deals": {
+     "B0F6Y57P9L": {
+      "seg": "2b3c9dd9145e58ff",
+      "price": 88.0
+     }
+    }
    }
   },
   "repairs": {
@@ -48395,28 +48447,6 @@
    }
   },
   "published": {
-   "4264": {
-    "fp": "اكسترا هايجين مناديل مبلله لافندر 80 منديل|54.00",
-    "hash": "5a34f19813ac732d",
-    "t": 1798378827.531325,
-    "asin": "B08WJMBH3C",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJMBH3C?tag=offershunte0f-21",
-    "price": 54.0,
-    "list_price": 82.0,
-    "disc": 34
-   },
-   "4265": {
-    "fp": "حذاء ركض رمادي من القماش الشبكي المنسوج برباط،|399.00",
-    "hash": "4990f79d87388a75",
-    "t": 1798378827.531325,
-    "asin": "B0HNPD97TC",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HNPD97TC?th=1&psc=1&tag=offershunte0f-21",
-    "price": 399.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4266": {
     "fp": "مكنسه كهرباييه بعصا لاسلكيه نمك اوروبي osv 102b|4703.00",
     "hash": "483531910ed2a3ae",
@@ -53892,6 +53922,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0GXFHD9TN?tag=offershunte0f-21",
     "price": 282.4,
+    "list_price": null,
+    "disc": 0
+   },
+   "4764": {
+    "fp": "نص كيلو شاي سايب فاخر من كوفتي 500|85.50",
+    "hash": "423c87f2c02a69e3",
+    "t": 1798648844.2528038,
+    "asin": "B0FW56Y89G",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FW56Y89G?th=1&tag=offershunte0f-21",
+    "price": 85.5,
+    "list_price": null,
+    "disc": 0
+   },
+   "4765": {
+    "fp": "ستيك جل مزيل عرق كير اند مور برايحه|88.00",
+    "hash": "4832b4c48b37a4fe",
+    "t": 1798648844.2528038,
+    "asin": "B0F6Y57P9L",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F6Y57P9L?tag=offershunte0f-21",
+    "price": 88.0,
     "list_price": null,
     "disc": 0
    }
@@ -72224,6 +72276,38 @@
    "price": 282.4,
    "t": 1798648544.1864328,
    "asin": "B0GXFHD9TN"
+  },
+  "B0FW56Y89G": {
+   "tokens": [
+    "نص",
+    "كيلو",
+    "شاي",
+    "سايب",
+    "فاخر",
+    "من",
+    "كوفتي",
+    "500",
+    "جم"
+   ],
+   "price": 85.5,
+   "t": 1798648844.2528038,
+   "asin": "B0FW56Y89G"
+  },
+  "B0F6Y57P9L": {
+   "tokens": [
+    "ستيك",
+    "جل",
+    "مزيل",
+    "عرق",
+    "كير",
+    "اند",
+    "مور",
+    "برايحه",
+    "كول"
+   ],
+   "price": 88.0,
+   "t": 1798648844.2528038,
+   "asin": "B0F6Y57P9L"
   }
  },
  "price_history": {
