@@ -15099,6 +15099,10 @@
   "B01KXFHYX2": {
    "price": 5813.0,
    "t": 1798644950.45717
+  },
+  "B0HMNHM3KC": {
+   "price": 493.0,
+   "t": 1798645235.7700756
   }
  },
  "fps": {
@@ -18553,7 +18557,8 @@
   "سويت شيرت واسع بغطاء للراس مع طبعات علي|250.00": 1798643445.5636766,
   "فريش موزع مياه، مبرد مياه بحنفيتين من مودينا،|5190.00": 1798644630.2676144,
   "حبوب قهوه كريما اي اروما 1 كجم من|1359.00": 1798644929.5842423,
-  "بوتجاز كهربايي مدمج بشعلتين من فريش دومينو|5813.00": 1798644929.5842423
+  "بوتجاز كهربايي مدمج بشعلتين من فريش دومينو|5813.00": 1798644929.5842423,
+  "سماعه راس p9 pro max لاسلكيه بلوتوث فوق|493.00": 1798645230.6475918
  },
  "leads": {
   "posts": {
@@ -19229,7 +19234,10 @@
    "Deals3alMashy/20197": 1798644929.5842423,
    "Deals3alMashy/20198": 1798644929.5842423,
    "Deals3alMashy/20199": 1798644929.5842423,
-   "AmazonEgyptOffers/24781": 1798644929.5842423
+   "AmazonEgyptOffers/24781": 1798644929.5842423,
+   "Deals3alMashy/20200": 1798645230.6475918,
+   "Deals3alMashy/20201": 1798645230.6475918,
+   "EgyDiscounts/14708": 1798645230.6475918
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21255,25 +21263,25 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 4157,
+    "lead_read.Mego_Reviews": 4177,
     "lead_new.Mego_Reviews": 29,
-    "direct_image_source": 84,
+    "direct_image_source": 85,
     "lead_published.Mego_Reviews": 21,
-    "direct_single": 91,
-    "fb_skipped_cap": 94,
-    "lead_read.Deals3alMashy": 4285,
-    "lead_new.Deals3alMashy": 67,
-    "lead_read.EgyDiscounts": 3739,
-    "lead_new.EgyDiscounts": 21,
-    "lead_read.AmazonEgyptOffers": 4300,
+    "direct_single": 92,
+    "fb_skipped_cap": 95,
+    "lead_read.Deals3alMashy": 4305,
+    "lead_new.Deals3alMashy": 69,
+    "lead_read.EgyDiscounts": 3754,
+    "lead_new.EgyDiscounts": 22,
+    "lead_read.AmazonEgyptOffers": 4320,
     "lead_new.AmazonEgyptOffers": 95,
     "lead_published.AmazonEgyptOffers": 22,
     "direct_deferred_run_cap": 65,
     "direct_edited_reprocess": 8,
-    "skip_on_channel": 70,
-    "direct_split": 81,
+    "skip_on_channel": 73,
+    "direct_split": 83,
     "direct_image_source_split": 14,
-    "lead_published.Deals3alMashy": 42,
+    "lead_published.Deals3alMashy": 43,
     "direct_grouped": 7,
     "direct_skip_review": 11,
     "direct_skip_old": 2,
@@ -21285,22 +21293,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T17:35:58+02:00",
+   "at": "2026-12-30T17:40:44+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
-    "skip_on_channel": 2,
-    "direct_image_source": 2,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 1,
     "lead_published.Deals3alMashy": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 0,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "skip_on_channel": 3,
+    "lead_read.EgyDiscounts": 15,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "lead_published.AmazonEgyptOffers": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -31568,6 +31576,18 @@
    "AmazonEgyptOffers/24781": {
     "h": "b66b43df67e4b95f",
     "t": 1798644929.5842423
+   },
+   "Deals3alMashy/20200": {
+    "h": "dd41ed3003187b11",
+    "t": 1798645230.6475918
+   },
+   "Deals3alMashy/20201": {
+    "h": "1ca05d4af49c962b",
+    "t": 1798645230.6475918
+   },
+   "EgyDiscounts/14708": {
+    "h": "b500561eb47614ce",
+    "t": 1798645230.6475918
    }
   },
   "done": {
@@ -48085,6 +48105,37 @@
       "price": 5813.0
      }
     }
+   },
+   "Deals3alMashy/20200": {
+    "t": 1798645230.6475918,
+    "deals": {
+     "B0HMNHM3KC": {
+      "seg": "b6651cd27a9999e6",
+      "price": 493.0
+     }
+    }
+   },
+   "Deals3alMashy/20201": {
+    "t": 1798645230.6475918,
+    "deals": {
+     "B08WJLF4L1": {
+      "seg": "ef7268f89dfd8ce1",
+      "price": 100.0
+     }
+    }
+   },
+   "EgyDiscounts/14708": {
+    "t": 1798645230.6475918,
+    "deals": {
+     "B0096MMOZM": {
+      "seg": "e53a2009be3efba9",
+      "price": 802.0
+     },
+     "B09XFCLFXN": {
+      "seg": "6548bfd7f05e9f97",
+      "price": 7549.0
+     }
+    }
    }
   },
   "repairs": {
@@ -48118,17 +48169,6 @@
    }
   },
   "published": {
-   "4251": {
-    "fp": "جراب كمبيوتر محمول من الجلد بلون برتقالي داكن|112.00",
-    "hash": "9b801e0f9e7f805d",
-    "t": 1798375227.8036344,
-    "asin": "B0CFLQJZMQ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CFLQJZMQ?th=1&tag=offershunte0f-21",
-    "price": 112.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4252": {
     "fp": "الوطنيه طقم اطباق فلو 26 قطعه رصاصي|896.00",
     "hash": "cf2ab3bd5e0f919d",
@@ -53617,6 +53657,17 @@
     "price": 5813.0,
     "list_price": null,
     "disc": 0
+   },
+   "4751": {
+    "fp": "سماعه راس p9 pro max لاسلكيه بلوتوث فوق|493.00",
+    "hash": "06ae3d407bc46a2d",
+    "t": 1798645230.6475918,
+    "asin": "B0HMNHM3KC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HMNHM3KC?th=1&tag=offershunte0f-21",
+    "price": 493.0,
+    "list_price": 575.0,
+    "disc": 14
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -71746,6 +71797,40 @@
    "price": 5813.0,
    "t": 1798644929.5842423,
    "asin": "B01KXFHYX2"
+  },
+  "B0HMNHM3KC": {
+   "tokens": [
+    "سماعه",
+    "راس",
+    "p9",
+    "pro",
+    "max",
+    "لاسلكيه",
+    "بلوتوث",
+    "فوق",
+    "الاذن",
+    "سماعات",
+    "موسيقي",
+    "ستيريو",
+    "سماعه",
+    "راس",
+    "للالعاب",
+    "تدعم",
+    "بطاقه",
+    "ميكرو",
+    "tf",
+    "لاجهزه",
+    "اللابتوب",
+    "والموبايل",
+    "والكمبيوتر",
+    "مع",
+    "جراب",
+    "حمايه",
+    "اخضر"
+   ],
+   "price": 493.0,
+   "t": 1798645230.6475918,
+   "asin": "B0HMNHM3KC"
   }
  },
  "price_history": {
