@@ -6017,8 +6017,8 @@
    "t": 1796644010.5657806
   },
   "B0HFQCFVX7": {
-   "price": 299.4,
-   "t": 1796644043.4412866
+   "price": 299.0,
+   "t": 1798610743.8306415
   },
   "B0CDMB5ZQW": {
    "price": 1124.0,
@@ -18278,11 +18278,11 @@
   "مسدس حراري من ايه بي تي، بقدره 1500|420.25": 1798586145.6834445,
   "شنطه شفافه لمستحضرات التجميل من 3 قطع للسفر|148.00": 1798586746.9290092,
   "كوب سفر حراري معزول 510 مل tumbler ستانلس|171.00": 1798586746.9290092,
-  "10 شرابات تركي من lcw|399.00": 1798607130.68509
+  "10 شرابات تركي من lcw|399.00": 1798607130.68509,
+  "3 بوكسرات تركي من lcw|299.00": 1798610739.6523354
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35067": 1798351527.6097448,
    "Mego_Reviews/35068": 1798356930.946472,
    "Deals3alMashy/19873": 1798359328.099309,
    "Deals3alMashy/19874": 1798359328.099309,
@@ -18934,7 +18934,8 @@
    "AmazonEgyptOffers/24754": 1798590032.1056828,
    "Mego_Reviews/35205": 1798597546.5913746,
    "Mego_Reviews/35206": 1798600227.7992113,
-   "Mego_Reviews/35207": 1798607130.68509
+   "Mego_Reviews/35207": 1798607130.68509,
+   "Mego_Reviews/35208": 1798610739.6523354
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20960,17 +20961,17 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 1862,
-    "lead_new.Mego_Reviews": 9,
-    "direct_image_source": 21,
-    "lead_published.Mego_Reviews": 4,
-    "direct_single": 20,
-    "fb_skipped_cap": 23,
-    "lead_read.Deals3alMashy": 1862,
+    "lead_read.Mego_Reviews": 1881,
+    "lead_new.Mego_Reviews": 10,
+    "direct_image_source": 22,
+    "lead_published.Mego_Reviews": 5,
+    "direct_single": 21,
+    "fb_skipped_cap": 24,
+    "lead_read.Deals3alMashy": 1881,
     "lead_new.Deals3alMashy": 16,
-    "lead_read.EgyDiscounts": 1760,
+    "lead_read.EgyDiscounts": 1778,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 1960,
+    "lead_read.AmazonEgyptOffers": 1980,
     "lead_new.AmazonEgyptOffers": 51,
     "lead_published.AmazonEgyptOffers": 10,
     "direct_deferred_run_cap": 40,
@@ -20987,10 +20988,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T08:00:45+02:00",
+   "at": "2026-12-30T08:05:54+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 19,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
@@ -30852,6 +30857,10 @@
    "Mego_Reviews/35207": {
     "h": "053af7c4ab566f00",
     "t": 1798607130.68509
+   },
+   "Mego_Reviews/35208": {
+    "h": "b02d777498472729",
+    "t": 1798610739.6523354
    }
   },
   "done": {
@@ -46298,6 +46307,15 @@
       "price": 399.0
      }
     }
+   },
+   "Mego_Reviews/35208": {
+    "t": 1798610739.6523354,
+    "deals": {
+     "B0HFQCFVX7": {
+      "seg": "b73e8971360c243e",
+      "price": 299.0
+     }
+    }
    }
   },
   "repairs": {
@@ -46331,17 +46349,6 @@
    }
   },
   "published": {
-   "4176": {
-    "fp": "مجموعه من 10 شموع لهب غير معطره، مقاس|50.00",
-    "hash": "36270ee09d78c9d8",
-    "t": 1798311030.3535087,
-    "asin": "B0922YP24F",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0922YP24F?tag=offershunte0f-21",
-    "price": 50.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4177": {
     "fp": "مبرد مياه كولدير كلاسيك|5499.00",
     "hash": "74a7bfcf5fb8d933",
@@ -51828,6 +51835,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0HQ4FNFVC?th=1&psc=1&tag=offershunte0f-21",
     "price": 399.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4676": {
+    "fp": "3 بوكسرات تركي من lcw|299.00",
+    "hash": "4e8ea79764b76a02",
+    "t": 1798610739.6523354,
+    "asin": "B0HFQCFVX7",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HFQCFVX7?th=1&psc=1&tag=offershunte0f-21",
+    "price": 299.0,
     "list_price": null,
     "disc": 0
    }
@@ -69018,6 +69036,17 @@
    "price": 399.0,
    "t": 1798607130.68509,
    "asin": "B0HQ4FNFVC"
+  },
+  "B0HFQCFVX7": {
+   "tokens": [
+    "بوكسرات",
+    "تركي",
+    "من",
+    "lcw"
+   ],
+   "price": 299.0,
+   "t": 1798610739.6523354,
+   "asin": "B0HFQCFVX7"
   }
  },
  "price_history": {
