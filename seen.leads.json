@@ -14955,6 +14955,10 @@
   "B0101S4RCM": {
    "price": 6419.0,
    "t": 1798630849.659737
+  },
+  "B0DFMC21MF": {
+   "price": 490.0,
+   "t": 1798631734.6676602
   }
  },
  "fps": {
@@ -18366,12 +18370,11 @@
   "كتر من توتال تولز tht511816|120.00": 1798630244.0875533,
   "زيت زيتون من شانا، سايل بنكهه الزيتون، خام|120.00": 1798630244.0875533,
   "ملعقه حامل اواني المطبخ 1 قطعه ابيض ،|12.00": 1798630529.3443792,
-  "سخان مياه تورنيدو مالتي باور ديجيتال غاز طبيعي|6419.00": 1798630839.0067265
+  "سخان مياه تورنيدو مالتي باور ديجيتال غاز طبيعي|6419.00": 1798630839.0067265,
+  "قميص ساجو باكمام قصيره ونسيج بارز بتصميم مستوحي|490.00": 1798631729.051903
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19886": 1798372531.1695619,
-   "Deals3alMashy/19887": 1798372531.1695619,
    "Mego_Reviews/35075": 1798372832.6027756,
    "EgyDiscounts/14599": 1798372832.6027756,
    "EgyDiscounts/14600": 1798372832.6027756,
@@ -19022,7 +19025,9 @@
    "Deals3alMashy/20163": 1798630529.3443792,
    "Deals3alMashy/20164": 1798630529.3443792,
    "EgyDiscounts/14699": 1798630839.0067265,
-   "Mego_Reviews/35218": 1798631130.7737336
+   "Mego_Reviews/35218": 1798631130.7737336,
+   "Deals3alMashy/20165": 1798631729.051903,
+   "AmazonEgyptOffers/24755": 1798631729.051903
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21048,25 +21053,25 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3237,
+    "lead_read.Mego_Reviews": 3257,
     "lead_new.Mego_Reviews": 20,
-    "direct_image_source": 42,
+    "direct_image_source": 43,
     "lead_published.Mego_Reviews": 14,
-    "direct_single": 46,
-    "fb_skipped_cap": 47,
-    "lead_read.Deals3alMashy": 3225,
-    "lead_new.Deals3alMashy": 28,
-    "lead_read.EgyDiscounts": 2998,
+    "direct_single": 47,
+    "fb_skipped_cap": 48,
+    "lead_read.Deals3alMashy": 3245,
+    "lead_new.Deals3alMashy": 29,
+    "lead_read.EgyDiscounts": 3014,
     "lead_new.EgyDiscounts": 8,
-    "lead_read.AmazonEgyptOffers": 3380,
-    "lead_new.AmazonEgyptOffers": 51,
+    "lead_read.AmazonEgyptOffers": 3400,
+    "lead_new.AmazonEgyptOffers": 52,
     "lead_published.AmazonEgyptOffers": 10,
     "direct_deferred_run_cap": 42,
     "direct_edited_reprocess": 4,
-    "skip_on_channel": 19,
+    "skip_on_channel": 20,
     "direct_split": 22,
     "direct_image_source_split": 7,
-    "lead_published.Deals3alMashy": 20,
+    "lead_published.Deals3alMashy": 21,
     "direct_grouped": 4,
     "direct_skip_review": 2,
     "direct_skip_old": 2,
@@ -21077,16 +21082,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T13:50:35+02:00",
+   "at": "2026-12-30T13:55:43+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "skip_on_channel": 1
    }
   },
   "block_log": [
@@ -31050,6 +31060,14 @@
    "Mego_Reviews/35218": {
     "h": "b68b379e15de4874",
     "t": 1798631130.7737336
+   },
+   "Deals3alMashy/20165": {
+    "h": "c9f2cf923966a8b0",
+    "t": 1798631729.051903
+   },
+   "AmazonEgyptOffers/24755": {
+    "h": "98827191b22f99e1",
+    "t": 1798631729.051903
    }
   },
   "done": {
@@ -46767,6 +46785,24 @@
       "price": 67.0
      }
     }
+   },
+   "Deals3alMashy/20165": {
+    "t": 1798631729.051903,
+    "deals": {
+     "B0DFMC21MF": {
+      "seg": "4139124a38d72043",
+      "price": 490.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24755": {
+    "t": 1798631729.051903,
+    "deals": {
+     "B0C6B55S42": {
+      "seg": "8db45e829ec95998",
+      "price": 88.0
+     }
+    }
    }
   },
   "repairs": {
@@ -46800,17 +46836,6 @@
    }
   },
   "published": {
-   "4203": {
-    "fp": "زيت زيتون من شانا 250 مليلتر|134.00",
-    "hash": "dfed0493f8510140",
-    "t": 1798321833.7446084,
-    "asin": "B08WLBKCLK",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WLBKCLK?th=1&psc=1&tag=offershunte0f-21",
-    "price": 134.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4204": {
     "fp": "مبرد مايي redragon ccw 3014 360mm|2947.00",
     "hash": "d0b071c863f43819",
@@ -52297,6 +52322,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08WJJP9N3?th=1&tag=offershunte0f-21",
     "price": 67.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4703": {
+    "fp": "قميص ساجو باكمام قصيره ونسيج بارز بتصميم مستوحي|490.00",
+    "hash": "17f30164798d72a0",
+    "t": 1798631729.051903,
+    "asin": "B0DFMC21MF",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DFMC21MF?th=1&psc=1&tag=offershunte0f-21",
+    "price": 490.0,
     "list_price": null,
     "disc": 0
    }
@@ -69758,6 +69794,33 @@
    "price": 6419.0,
    "t": 1798630839.0067265,
    "asin": "B0101S4RCM"
+  },
+  "B0DFMC21MF": {
+   "tokens": [
+    "قميص",
+    "ساجو",
+    "باكمام",
+    "قصيره",
+    "ونسيج",
+    "بارز",
+    "بتصميم",
+    "مستوحي",
+    "من",
+    "ازياء",
+    "الشارع",
+    "للرجال",
+    "من",
+    "جاك",
+    "اند",
+    "جونز",
+    "عبوه",
+    "من",
+    "قطعه",
+    "واحده"
+   ],
+   "price": 490.0,
+   "t": 1798631729.051903,
+   "asin": "B0DFMC21MF"
   }
  },
  "price_history": {
