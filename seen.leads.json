@@ -14931,6 +14931,14 @@
   "B0C6B55S42": {
    "price": 88.0,
    "t": 1798628436.759058
+  },
+  "B0F6XV7SJS": {
+   "price": 799.0,
+   "t": 1798629031.018833
+  },
+  "B0C3MG8H9V": {
+   "price": 210.0,
+   "t": 1798629044.2691364
   }
  },
  "fps": {
@@ -18335,12 +18343,12 @@
   "سمن نباتي من كريستال، صلب بنكهه محايده، ابيض|142.00": 1798628142.819302,
   "مجموعه علاج الحجامه من ديكاكو علاج تدليك احترافي|351.00": 1798628142.819302,
   "لوشن للجسم من بوديليشس|88.00": 1798628431.0909634,
-  "طقم تيل فرامل امامي من بوش موديل 0986494315|736.00": 1798628431.0909634
+  "طقم تيل فرامل امامي من بوش موديل 0986494315|736.00": 1798628431.0909634,
+  "ماوس ضويي لاسلكي متعدد الاوضاع من رابو mt550|799.00": 1798629025.173912,
+  "فستق طبيعي محمص مملح 150 جرام من اوسكار|210.00": 1798629025.173912
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14596": 1798369828.0598047,
-   "EgyDiscounts/14597": 1798369828.0598047,
    "EgyDiscounts/14598": 1798370141.9692965,
    "Deals3alMashy/19883": 1798371029.6419878,
    "Deals3alMashy/19884": 1798371029.6419878,
@@ -18988,7 +18996,9 @@
    "Deals3alMashy/20155": 1798628142.819302,
    "Deals3alMashy/20156": 1798628142.819302,
    "Mego_Reviews/35217": 1798628431.0909634,
-   "EgyDiscounts/14698": 1798628431.0909634
+   "EgyDiscounts/14698": 1798628431.0909634,
+   "Deals3alMashy/20157": 1798629025.173912,
+   "Deals3alMashy/20158": 1798629025.173912
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21014,17 +21024,17 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3057,
+    "lead_read.Mego_Reviews": 3077,
     "lead_new.Mego_Reviews": 19,
-    "direct_image_source": 33,
+    "direct_image_source": 35,
     "lead_published.Mego_Reviews": 13,
-    "direct_single": 37,
-    "fb_skipped_cap": 38,
-    "lead_read.Deals3alMashy": 3045,
-    "lead_new.Deals3alMashy": 20,
-    "lead_read.EgyDiscounts": 2854,
+    "direct_single": 39,
+    "fb_skipped_cap": 40,
+    "lead_read.Deals3alMashy": 3065,
+    "lead_new.Deals3alMashy": 22,
+    "lead_read.EgyDiscounts": 2870,
     "lead_new.EgyDiscounts": 7,
-    "lead_read.AmazonEgyptOffers": 3200,
+    "lead_read.AmazonEgyptOffers": 3220,
     "lead_new.AmazonEgyptOffers": 51,
     "lead_published.AmazonEgyptOffers": 10,
     "direct_deferred_run_cap": 42,
@@ -21032,7 +21042,7 @@
     "skip_on_channel": 18,
     "direct_split": 22,
     "direct_image_source_split": 7,
-    "lead_published.Deals3alMashy": 13,
+    "lead_published.Deals3alMashy": 15,
     "direct_grouped": 4,
     "direct_skip_review": 2,
     "direct_skip_old": 2,
@@ -21043,12 +21053,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T13:05:34+02:00",
+   "at": "2026-12-30T13:10:53+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -30976,6 +30990,14 @@
    "EgyDiscounts/14698": {
     "h": "18a2906de7ac9215",
     "t": 1798628431.0909634
+   },
+   "Deals3alMashy/20157": {
+    "h": "b5c115292a190f93",
+    "t": 1798629025.173912
+   },
+   "Deals3alMashy/20158": {
+    "h": "60effba41fbe616c",
+    "t": 1798629025.173912
    }
   },
   "done": {
@@ -46603,6 +46625,24 @@
       "price": 736.0
      }
     }
+   },
+   "Deals3alMashy/20157": {
+    "t": 1798629025.173912,
+    "deals": {
+     "B0F6XV7SJS": {
+      "seg": "42c66a8979a15c0b",
+      "price": 799.0
+     }
+    }
+   },
+   "Deals3alMashy/20158": {
+    "t": 1798629025.173912,
+    "deals": {
+     "B0C3MG8H9V": {
+      "seg": "417b3242cb734f03",
+      "price": 210.0
+     }
+    }
    }
   },
   "repairs": {
@@ -46636,28 +46676,6 @@
    }
   },
   "published": {
-   "4194": {
-    "fp": "الماس او دي بارفان مسك مارشميلو للنساء 100|840.00",
-    "hash": "bb32bafcaa75b7ea",
-    "t": 1798317641.6312559,
-    "asin": "B0DV5J4ZRS",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DV5J4ZRS?tag=offershunte0f-21",
-    "price": 840.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4195": {
-    "fp": "ولاعه قوس كهرباييه، ولاعه بلازما بدون لهب ومقاومه|73.00",
-    "hash": "cc1ed9b85924bcd7",
-    "t": 1798319129.0613694,
-    "asin": "B07NDR6Z54",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07NDR6Z54?th=1&tag=offershunte0f-21",
-    "price": 73.0,
-    "list_price": 209.0,
-    "disc": 65
-   },
    "4196": {
     "fp": "مجموعه العنايه بالطفل من 13 قطعه ملحقات الرعايه|239.00",
     "hash": "8783702a3d51cd54",
@@ -52135,6 +52153,28 @@
     "price": 736.0,
     "list_price": 1380.0,
     "disc": 46
+   },
+   "4694": {
+    "fp": "ماوس ضويي لاسلكي متعدد الاوضاع من رابو mt550|799.00",
+    "hash": "7790eaa1597ad7ce",
+    "t": 1798629025.173912,
+    "asin": "B0F6XV7SJS",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F6XV7SJS?th=1&psc=1&tag=offershunte0f-21",
+    "price": 799.0,
+    "list_price": 1111.0,
+    "disc": 28
+   },
+   "4695": {
+    "fp": "فستق طبيعي محمص مملح 150 جرام من اوسكار|210.00",
+    "hash": "70c0bd55c3ff7862",
+    "t": 1798629025.173912,
+    "asin": "B0C3MG8H9V",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0C3MG8H9V?th=1&psc=1&tag=offershunte0f-21",
+    "price": 210.0,
+    "list_price": 251.0,
+    "disc": 16
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -69487,6 +69527,37 @@
    "price": 88.0,
    "t": 1798628431.0909634,
    "asin": "B0C6B55S42"
+  },
+  "B0F6XV7SJS": {
+   "tokens": [
+    "ماوس",
+    "ضويي",
+    "لاسلكي",
+    "متعدد",
+    "الاوضاع",
+    "من",
+    "رابو",
+    "mt550",
+    "اسود"
+   ],
+   "price": 799.0,
+   "t": 1798629025.173912,
+   "asin": "B0F6XV7SJS"
+  },
+  "B0C3MG8H9V": {
+   "tokens": [
+    "فستق",
+    "طبيعي",
+    "محمص",
+    "مملح",
+    "150",
+    "جرام",
+    "من",
+    "اوسكار"
+   ],
+   "price": 210.0,
+   "t": 1798629025.173912,
+   "asin": "B0C3MG8H9V"
   }
  },
  "price_history": {
