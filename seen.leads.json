@@ -15179,6 +15179,10 @@
   "grp:166b16aa1751b3ef": {
    "price": 1.0,
    "t": 1798652435.5719213
+  },
+  "B0H68K79S7": {
+   "price": 15200.0,
+   "t": 1798654538.9464917
   }
  },
  "fps": {
@@ -18659,11 +18663,11 @@
   "مجموعه ماكينه حلاقه الشعر الكهرباييه الاحترافيه v 055|349.00": 1798652129.6647506,
   "ميكروفون لاسلكي مزدوج من بويا موديل by wm4|2783.00": 1798652430.5116131,
   "مكمل بروتين الشوفان بكريمه الفراوله 900 جم من|576.00": 1798653630.8327765,
-  "مكمل غذايي فيتا كير magnecalm عدد 30 كبسوله|510.00": 1798653630.8327765
+  "مكمل غذايي فيتا كير magnecalm عدد 30 كبسوله|510.00": 1798653630.8327765,
+  "شاشه هاير 50 بوصه 4k uhd 60hz موديل|15200.00": 1798654531.7342167
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14620": 1798395331.4161325,
    "Mego_Reviews/35093": 1798395643.6091902,
    "Deals3alMashy/19930": 1798395643.6091902,
    "AmazonEgyptOffers/24605": 1798395643.6091902,
@@ -19334,7 +19338,8 @@
    "Deals3alMashy/20213": 1798652430.5116131,
    "EgyDiscounts/14713": 1798652727.0616238,
    "EgyDiscounts/14714": 1798653630.8327765,
-   "Mego_Reviews/35231": 1798654239.5935836
+   "Mego_Reviews/35231": 1798654239.5935836,
+   "EgyDiscounts/14715": 1798654531.7342167
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21360,24 +21365,24 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 4777,
+    "lead_read.Mego_Reviews": 4797,
     "lead_new.Mego_Reviews": 33,
     "direct_image_source": 103,
     "lead_published.Mego_Reviews": 23,
-    "direct_single": 118,
-    "fb_skipped_cap": 121,
-    "lead_read.Deals3alMashy": 4905,
+    "direct_single": 119,
+    "fb_skipped_cap": 122,
+    "lead_read.Deals3alMashy": 4925,
     "lead_new.Deals3alMashy": 84,
-    "lead_read.EgyDiscounts": 4231,
-    "lead_new.EgyDiscounts": 30,
-    "lead_read.AmazonEgyptOffers": 4920,
+    "lead_read.EgyDiscounts": 4248,
+    "lead_new.EgyDiscounts": 31,
+    "lead_read.AmazonEgyptOffers": 4940,
     "lead_new.AmazonEgyptOffers": 111,
     "lead_published.AmazonEgyptOffers": 32,
     "direct_deferred_run_cap": 76,
     "direct_edited_reprocess": 9,
-    "skip_on_channel": 83,
-    "direct_split": 103,
-    "direct_image_source_split": 23,
+    "skip_on_channel": 84,
+    "direct_split": 105,
+    "direct_image_source_split": 24,
     "lead_published.Deals3alMashy": 52,
     "direct_grouped": 8,
     "direct_skip_review": 12,
@@ -21385,22 +21390,27 @@
     "direct_skip_duplicate_product": 8,
     "direct_skip_quiet": 3,
     "direct_image_ok": 2,
-    "lead_published.EgyDiscounts": 19,
+    "lead_published.EgyDiscounts": 20,
     "direct_skip_duplicate_caption": 4,
     "direct_skip_no_product": 1,
     "direct_image_none": 1
    }
   },
   "last_run": {
-   "at": "2026-12-30T20:10:43+02:00",
+   "at": "2026-12-30T20:15:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 0,
+    "lead_read.EgyDiscounts": 17,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
+    "skip_on_channel": 1,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -31802,6 +31812,10 @@
    "Mego_Reviews/35231": {
     "h": "d143d48c1b45c30e",
     "t": 1798654239.5935836
+   },
+   "EgyDiscounts/14715": {
+    "h": "972edcb68854bfb3",
+    "t": 1798654531.7342167
    }
   },
   "done": {
@@ -48635,6 +48649,19 @@
       "price": 33599.0
      }
     }
+   },
+   "EgyDiscounts/14715": {
+    "t": 1798654531.7342167,
+    "deals": {
+     "B0FXB7GZ9L": {
+      "seg": "e22da052c5c3f267",
+      "price": 10999.0
+     },
+     "B0H68K79S7": {
+      "seg": "02e9330d85cad4eb",
+      "price": 15200.0
+     }
+    }
    }
   },
   "repairs": {
@@ -48674,17 +48701,6 @@
    }
   },
   "published": {
-   "4279": {
-    "fp": "جهاز استنشاق البخار المحمول جرانزيا ريسبوميش بتقنيه الرذاذ|1006.00",
-    "hash": "15118aee22cbe1b8",
-    "t": 1798384229.537301,
-    "asin": "B0GWHWN7L8",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GWHWN7L8?tag=offershunte0f-21",
-    "price": 1006.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4280": {
     "fp": "رف لتبريد الخبز 51 37 سم، من نيوفلام|228.00",
     "hash": "a83bb0850757493d",
@@ -54173,6 +54189,17 @@
     "price": 510.0,
     "list_price": 900.0,
     "disc": 43
+   },
+   "4779": {
+    "fp": "شاشه هاير 50 بوصه 4k uhd 60hz موديل|15200.00",
+    "hash": "d7e9ef3543ee6c25",
+    "t": 1798654531.7342167,
+    "asin": "B0H68K79S7",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0H68K79S7?tag=offershunte0f-21",
+    "price": 15200.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -72670,6 +72697,22 @@
    "price": 349.0,
    "t": 1798652129.6647506,
    "asin": "B08CNFCX86"
+  },
+  "B0H68K79S7": {
+   "tokens": [
+    "شاشه",
+    "هاير",
+    "50",
+    "بوصه",
+    "4k",
+    "uhd",
+    "60hz",
+    "موديل",
+    "h50k85gux"
+   ],
+   "price": 15200.0,
+   "t": 1798654531.7342167,
+   "asin": "B0H68K79S7"
   }
  },
  "price_history": {
