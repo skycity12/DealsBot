@@ -474,7 +474,7 @@
   },
   "B0BHRHR1GR": {
    "price": 342.0,
-   "t": 1796573506.4360638
+   "t": 1798652141.9037309
   },
   "B0DFYGGBQC": {
    "price": 196.0,
@@ -15171,6 +15171,10 @@
   "B0FH52RHPT": {
    "price": 1899.0,
    "t": 1798651850.6853085
+  },
+  "B08CNFCX86": {
+   "price": 349.0,
+   "t": 1798652153.933518
   }
  },
  "fps": {
@@ -18646,12 +18650,12 @@
   "فرن كهربايي واير فراير nutricook steami x 10x1|13350.00": 1798650328.379616,
   "ماكينه تحضير القهوه التركيه الاوتوماتيكيه تورنيدو tornado بقدره|3500.00": 1798651229.798603,
   "اديداس حذاء رن 70s 2 0 للرجال بلون|1866.00": 1798651829.695803,
-  "مفرمه ميانتا 1000 وات fp141335a|1899.00": 1798651829.695803
+  "مفرمه ميانتا 1000 وات fp141335a|1899.00": 1798651829.695803,
+  "عطر سينت وود للرجال من فوج او دي|342.00": 1798652129.6647506,
+  "مجموعه ماكينه حلاقه الشعر الكهرباييه الاحترافيه v 055|349.00": 1798652129.6647506
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19928": 1798392944.3699179,
-   "Deals3alMashy/19929": 1798392944.3699179,
    "Mego_Reviews/35090": 1798393227.1420777,
    "Mego_Reviews/35091": 1798394430.5799577,
    "AmazonEgyptOffers/24601": 1798394740.751556,
@@ -19324,7 +19328,9 @@
    "Deals3alMashy/20207": 1798651829.695803,
    "Deals3alMashy/20208": 1798651829.695803,
    "Deals3alMashy/20209": 1798651829.695803,
-   "Deals3alMashy/20210": 1798651829.695803
+   "Deals3alMashy/20210": 1798651829.695803,
+   "Deals3alMashy/20211": 1798652129.6647506,
+   "Deals3alMashy/20212": 1798652129.6647506
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21350,25 +21356,25 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 4617,
+    "lead_read.Mego_Reviews": 4637,
     "lead_new.Mego_Reviews": 32,
-    "direct_image_source": 100,
+    "direct_image_source": 102,
     "lead_published.Mego_Reviews": 23,
-    "direct_single": 112,
-    "fb_skipped_cap": 114,
-    "lead_read.Deals3alMashy": 4745,
-    "lead_new.Deals3alMashy": 80,
-    "lead_read.EgyDiscounts": 4103,
-    "lead_new.EgyDiscounts": 25,
-    "lead_read.AmazonEgyptOffers": 4760,
+    "direct_single": 114,
+    "fb_skipped_cap": 116,
+    "lead_read.Deals3alMashy": 4765,
+    "lead_new.Deals3alMashy": 83,
+    "lead_read.EgyDiscounts": 4119,
+    "lead_new.EgyDiscounts": 26,
+    "lead_read.AmazonEgyptOffers": 4780,
     "lead_new.AmazonEgyptOffers": 111,
     "lead_published.AmazonEgyptOffers": 32,
-    "direct_deferred_run_cap": 73,
+    "direct_deferred_run_cap": 75,
     "direct_edited_reprocess": 8,
     "skip_on_channel": 80,
-    "direct_split": 95,
+    "direct_split": 97,
     "direct_image_source_split": 19,
-    "lead_published.Deals3alMashy": 49,
+    "lead_published.Deals3alMashy": 51,
     "direct_grouped": 7,
     "direct_skip_review": 12,
     "direct_skip_old": 2,
@@ -21382,21 +21388,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T19:31:00+02:00",
+   "at": "2026-12-30T19:36:06+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 6,
-    "skip_on_channel": 2,
-    "direct_image_none": 1,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_image_source": 1,
     "direct_deferred_run_cap": 2,
     "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -31774,6 +31779,14 @@
    "Deals3alMashy/20210": {
     "h": "9df30f15d17298fc",
     "t": 1798651829.695803
+   },
+   "Deals3alMashy/20211": {
+    "h": "59d00cc2dbecd6d3",
+    "t": 1798652129.6647506
+   },
+   "Deals3alMashy/20212": {
+    "h": "62417e14fcac0363",
+    "t": 1798652129.6647506
    }
   },
   "done": {
@@ -48545,6 +48558,24 @@
       "price": 1899.0
      }
     }
+   },
+   "Deals3alMashy/20211": {
+    "t": 1798652129.6647506,
+    "deals": {
+     "B0BHRHR1GR": {
+      "seg": "612878abff9b5bd2",
+      "price": 342.0
+     }
+    }
+   },
+   "Deals3alMashy/20212": {
+    "t": 1798652129.6647506,
+    "deals": {
+     "B08CNFCX86": {
+      "seg": "270bca3cbd4390a0",
+      "price": 349.0
+     }
+    }
    }
   },
   "repairs": {
@@ -48575,31 +48606,15 @@
     "done": false,
     "t": 1798479043.0270822,
     "reason": "no_image"
+   },
+   "img:4770": {
+    "attempts": 1,
+    "done": true,
+    "t": 1798652129.6647506,
+    "reason": "ok"
    }
   },
   "published": {
-   "4272": {
-    "fp": "مزيج بن مطحون من لافازا تحميص متوسط ارابيكا|349.00",
-    "hash": "f8c6e5a868ecd3c4",
-    "t": 1798382129.1337504,
-    "asin": "B00T41Y1NS",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B00T41Y1NS?th=1&tag=offershunte0f-21",
-    "price": 349.0,
-    "list_price": 500.0,
-    "disc": 30
-   },
-   "4273": {
-    "fp": "شاحن من انكر بمنفذ usb متوافق مع ايفون|405.00",
-    "hash": "dea1f9e46169137b",
-    "t": 1798382729.8076043,
-    "asin": "B0CP7NV936",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0CP7NV936?tag=offershunte0f-21",
-    "price": 405.0,
-    "list_price": 729.0,
-    "disc": 44
-   },
    "4274": {
     "fp": "شاحن حايط usb نوع سي بقدره 20 وات|249.00",
     "hash": "a50950f1e606ea64",
@@ -54061,7 +54076,7 @@
     "hash": "1318c6220c511007",
     "t": 1798651829.695803,
     "asin": "B0CYT8MK7S",
-    "img": "none",
+    "img": "amazon-repaired",
     "link": "https://www.amazon.eg/dp/B0CYT8MK7S?tag=offershunte0f-21",
     "price": 1866.0,
     "list_price": 4999.0,
@@ -54077,6 +54092,28 @@
     "price": 1899.0,
     "list_price": 2599.0,
     "disc": 26
+   },
+   "4772": {
+    "fp": "عطر سينت وود للرجال من فوج او دي|342.00",
+    "hash": "afaefdbb1598bd66",
+    "t": 1798652129.6647506,
+    "asin": "B0BHRHR1GR",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BHRHR1GR?tag=offershunte0f-21",
+    "price": 342.0,
+    "list_price": 511.0,
+    "disc": 33
+   },
+   "4773": {
+    "fp": "مجموعه ماكينه حلاقه الشعر الكهرباييه الاحترافيه v 055|349.00",
+    "hash": "cdfa8282d1852758",
+    "t": 1798652129.6647506,
+    "asin": "B08CNFCX86",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08CNFCX86?tag=offershunte0f-21",
+    "price": 349.0,
+    "list_price": 466.0,
+    "disc": 25
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -72531,6 +72568,52 @@
    "price": 1899.0,
    "t": 1798651829.695803,
    "asin": "B0FH52RHPT"
+  },
+  "B0BHRHR1GR": {
+   "tokens": [
+    "عطر",
+    "سينت",
+    "وود",
+    "للرجال",
+    "من",
+    "فوج",
+    "او",
+    "دي",
+    "بارفان",
+    "100",
+    "مل"
+   ],
+   "price": 342.0,
+   "t": 1798652129.6647506,
+   "asin": "B0BHRHR1GR"
+  },
+  "B08CNFCX86": {
+   "tokens": [
+    "مجموعه",
+    "ماكينه",
+    "حلاقه",
+    "الشعر",
+    "الكهرباييه",
+    "الاحترافيه",
+    "055",
+    "من",
+    "في",
+    "جي",
+    "ار",
+    "قابله",
+    "لاعاده",
+    "الشحن",
+    "بدون",
+    "اسلاك",
+    "مع",
+    "امشاط",
+    "توجيه",
+    "للرجال",
+    "اسود"
+   ],
+   "price": 349.0,
+   "t": 1798652129.6647506,
+   "asin": "B08CNFCX86"
   }
  },
  "price_history": {
