@@ -15139,6 +15139,14 @@
   "B0GQZVR5RW": {
    "price": 239.0,
    "t": 1798648265.8762782
+  },
+  "B06XGRSLDP": {
+   "price": 420.0,
+   "t": 1798648551.952058
+  },
+  "B0GXFHD9TN": {
+   "price": 282.4,
+   "t": 1798648566.5884686
   }
  },
  "fps": {
@@ -18604,13 +18612,12 @@
   "سايل بلسم من بندولين للشعر المجعد 300 مليلتر|168.60": 1798647030.998725,
   "جونيور بطانيه للاولاد البيبي|157.00": 1798647330.3845878,
   "شاحن ugreen gan سريع 65 واط بكابل داخلي|1809.00": 1798648249.1615736,
-  "طقم بيجامه اطفال من جونيور|239.00": 1798648249.1615736
+  "طقم بيجامه اطفال من جونيور|239.00": 1798648249.1615736,
+  "لاف فيم 6 كووس مشروبات|420.00": 1798648544.1864328,
+  "جليس حزمه اكوا ريفايف شامبو قناع 400 مل|282.40": 1798648544.1864328
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24596": 1798389330.1445527,
-   "AmazonEgyptOffers/24597": 1798389330.1445527,
-   "AmazonEgyptOffers/24598": 1798389330.1445527,
    "AmazonEgyptOffers/24599": 1798389644.0846026,
    "AmazonEgyptOffers/24600": 1798389942.9046178,
    "Deals3alMashy/19920": 1798390835.536813,
@@ -19283,7 +19290,9 @@
    "AmazonEgyptOffers/24782": 1798647030.998725,
    "Deals3alMashy/20204": 1798647330.3845878,
    "Mego_Reviews/35229": 1798648249.1615736,
-   "AmazonEgyptOffers/24784": 1798648249.1615736
+   "AmazonEgyptOffers/24784": 1798648249.1615736,
+   "AmazonEgyptOffers/24785": 1798648544.1864328,
+   "AmazonEgyptOffers/24786": 1798648544.1864328
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21309,20 +21318,20 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 4377,
+    "lead_read.Mego_Reviews": 4397,
     "lead_new.Mego_Reviews": 31,
-    "direct_image_source": 91,
+    "direct_image_source": 93,
     "lead_published.Mego_Reviews": 22,
-    "direct_single": 102,
-    "fb_skipped_cap": 104,
-    "lead_read.Deals3alMashy": 4505,
+    "direct_single": 104,
+    "fb_skipped_cap": 106,
+    "lead_read.Deals3alMashy": 4525,
     "lead_new.Deals3alMashy": 72,
-    "lead_read.EgyDiscounts": 3911,
+    "lead_read.EgyDiscounts": 3927,
     "lead_new.EgyDiscounts": 24,
-    "lead_read.AmazonEgyptOffers": 4520,
-    "lead_new.AmazonEgyptOffers": 103,
-    "lead_published.AmazonEgyptOffers": 27,
-    "direct_deferred_run_cap": 69,
+    "lead_read.AmazonEgyptOffers": 4540,
+    "lead_new.AmazonEgyptOffers": 106,
+    "lead_published.AmazonEgyptOffers": 29,
+    "direct_deferred_run_cap": 70,
     "direct_edited_reprocess": 8,
     "skip_on_channel": 77,
     "direct_split": 95,
@@ -21339,22 +21348,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T18:31:16+02:00",
+   "at": "2026-12-30T18:36:15+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 3,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 2
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -31674,6 +31682,14 @@
    "AmazonEgyptOffers/24784": {
     "h": "6b5ecd9d00266b2a",
     "t": 1798648249.1615736
+   },
+   "AmazonEgyptOffers/24785": {
+    "h": "afded565692226dc",
+    "t": 1798648544.1864328
+   },
+   "AmazonEgyptOffers/24786": {
+    "h": "30b48d58cbe6fa0f",
+    "t": 1798648544.1864328
    }
   },
   "done": {
@@ -48328,6 +48344,24 @@
       "price": 239.0
      }
     }
+   },
+   "AmazonEgyptOffers/24785": {
+    "t": 1798648544.1864328,
+    "deals": {
+     "B06XGRSLDP": {
+      "seg": "db4c09f140aeca31",
+      "price": 420.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24786": {
+    "t": 1798648544.1864328,
+    "deals": {
+     "B0GXFHD9TN": {
+      "seg": "7b6c5c80de7b3d58",
+      "price": 282.4
+     }
+    }
    }
   },
   "repairs": {
@@ -48361,28 +48395,6 @@
    }
   },
   "published": {
-   "4262": {
-    "fp": "مشروب v7 اناناس 300مل|12.70",
-    "hash": "d9d2a556f879b65d",
-    "t": 1798378556.5916994,
-    "asin": "B0BK4JD1BR",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0BK4JD1BR?th=1&tag=offershunte0f-21",
-    "price": 12.7,
-    "list_price": null,
-    "disc": 0
-   },
-   "4263": {
-    "fp": "مكمل بروتين الشوفان بكريمه الفراوله 900 جم من|442.00",
-    "hash": "8e4842f8e3527985",
-    "t": 1798378556.5916994,
-    "asin": "B0FN47JHR5",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FN47JHR5?tag=offershunte0f-21",
-    "price": 442.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4264": {
     "fp": "اكسترا هايجين مناديل مبلله لافندر 80 منديل|54.00",
     "hash": "5a34f19813ac732d",
@@ -53858,6 +53870,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0GQZVR5RW?th=1&psc=1&tag=offershunte0f-21",
     "price": 239.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4762": {
+    "fp": "لاف فيم 6 كووس مشروبات|420.00",
+    "hash": "f60ad028db1f101b",
+    "t": 1798648544.1864328,
+    "asin": "B06XGRSLDP",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B06XGRSLDP?th=1&tag=offershunte0f-21",
+    "price": 420.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4763": {
+    "fp": "جليس حزمه اكوا ريفايف شامبو قناع 400 مل|282.40",
+    "hash": "0d7670a176667931",
+    "t": 1798648544.1864328,
+    "asin": "B0GXFHD9TN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GXFHD9TN?tag=offershunte0f-21",
+    "price": 282.4,
     "list_price": null,
     "disc": 0
    }
@@ -72164,6 +72198,32 @@
    "price": 239.0,
    "t": 1798648249.1615736,
    "asin": "B0GQZVR5RW"
+  },
+  "B06XGRSLDP": {
+   "tokens": [
+    "لاف",
+    "فيم",
+    "كووس",
+    "مشروبات"
+   ],
+   "price": 420.0,
+   "t": 1798648544.1864328,
+   "asin": "B06XGRSLDP"
+  },
+  "B0GXFHD9TN": {
+   "tokens": [
+    "جليس",
+    "حزمه",
+    "اكوا",
+    "ريفايف",
+    "شامبو",
+    "قناع",
+    "400",
+    "مل"
+   ],
+   "price": 282.4,
+   "t": 1798648544.1864328,
+   "asin": "B0GXFHD9TN"
   }
  },
  "price_history": {
