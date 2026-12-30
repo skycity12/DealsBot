@@ -14883,6 +14883,10 @@
   "B0GBXHMMNR": {
    "price": 171.0,
    "t": 1798586762.6137993
+  },
+  "B0HQ4FNFVC": {
+   "price": 399.0,
+   "t": 1798607136.0474358
   }
  },
  "fps": {
@@ -18273,7 +18277,8 @@
   "معقم ببرونات معياري مع وظيفه تجفيف من شيكو|7549.00": 1798585828.069131,
   "مسدس حراري من ايه بي تي، بقدره 1500|420.25": 1798586145.6834445,
   "شنطه شفافه لمستحضرات التجميل من 3 قطع للسفر|148.00": 1798586746.9290092,
-  "كوب سفر حراري معزول 510 مل tumbler ستانلس|171.00": 1798586746.9290092
+  "كوب سفر حراري معزول 510 مل tumbler ستانلس|171.00": 1798586746.9290092,
+  "10 شرابات تركي من lcw|399.00": 1798607130.68509
  },
  "leads": {
   "posts": {
@@ -18929,7 +18934,8 @@
    "Deals3alMashy/20152": 1798587944.664975,
    "AmazonEgyptOffers/24754": 1798590032.1056828,
    "Mego_Reviews/35205": 1798597546.5913746,
-   "Mego_Reviews/35206": 1798600227.7992113
+   "Mego_Reviews/35206": 1798600227.7992113,
+   "Mego_Reviews/35207": 1798607130.68509
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20955,17 +20961,17 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 1634,
-    "lead_new.Mego_Reviews": 8,
-    "direct_image_source": 20,
-    "lead_published.Mego_Reviews": 3,
-    "direct_single": 19,
-    "fb_skipped_cap": 22,
-    "lead_read.Deals3alMashy": 1634,
+    "lead_read.Mego_Reviews": 1653,
+    "lead_new.Mego_Reviews": 9,
+    "direct_image_source": 21,
+    "lead_published.Mego_Reviews": 4,
+    "direct_single": 20,
+    "fb_skipped_cap": 23,
+    "lead_read.Deals3alMashy": 1653,
     "lead_new.Deals3alMashy": 16,
-    "lead_read.EgyDiscounts": 1544,
+    "lead_read.EgyDiscounts": 1562,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 1720,
+    "lead_read.AmazonEgyptOffers": 1740,
     "lead_new.AmazonEgyptOffers": 51,
     "lead_published.AmazonEgyptOffers": 10,
     "direct_deferred_run_cap": 40,
@@ -20982,10 +20988,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T07:00:38+02:00",
+   "at": "2026-12-30T07:05:43+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 19,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
@@ -30843,6 +30853,10 @@
    "Mego_Reviews/35206": {
     "h": "d12dacd1a08fca04",
     "t": 1798600227.7992113
+   },
+   "Mego_Reviews/35207": {
+    "h": "053af7c4ab566f00",
+    "t": 1798607130.68509
    }
   },
   "done": {
@@ -46280,6 +46294,15 @@
       "price": 587.0
      }
     }
+   },
+   "Mego_Reviews/35207": {
+    "t": 1798607130.68509,
+    "deals": {
+     "B0HQ4FNFVC": {
+      "seg": "edc091a12f6c5a95",
+      "price": 399.0
+     }
+    }
    }
   },
   "repairs": {
@@ -46313,17 +46336,6 @@
    }
   },
   "published": {
-   "4175": {
-    "fp": "لطافه عطر جيف مي جورماند فانيلا فريك او|1367.00",
-    "hash": "bc92998cdb3e7b53",
-    "t": 1798310429.1074505,
-    "asin": "B0FPZTT6JL",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FPZTT6JL?tag=offershunte0f-21",
-    "price": 1367.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4176": {
     "fp": "مجموعه من 10 شموع لهب غير معطره، مقاس|50.00",
     "hash": "36270ee09d78c9d8",
@@ -51812,6 +51824,17 @@
     "price": 171.0,
     "list_price": 299.0,
     "disc": 42
+   },
+   "4675": {
+    "fp": "10 شرابات تركي من lcw|399.00",
+    "hash": "32850bab0b90dd98",
+    "t": 1798607130.68509,
+    "asin": "B0HQ4FNFVC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HQ4FNFVC?th=1&psc=1&tag=offershunte0f-21",
+    "price": 399.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -68988,6 +69011,18 @@
    "price": 171.0,
    "t": 1798586746.9290092,
    "asin": "B0GBXHMMNR"
+  },
+  "B0HQ4FNFVC": {
+   "tokens": [
+    "10",
+    "شرابات",
+    "تركي",
+    "من",
+    "lcw"
+   ],
+   "price": 399.0,
+   "t": 1798607130.68509,
+   "asin": "B0HQ4FNFVC"
   }
  },
  "price_history": {
