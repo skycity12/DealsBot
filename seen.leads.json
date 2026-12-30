@@ -15431,6 +15431,10 @@
   "B07S493JYY": {
    "price": 298.0,
    "t": 1798673475.4787767
+  },
+  "grp:0ca52ae51c1ef3c1": {
+   "price": 1.0,
+   "t": 1798674035.5058975
   }
  },
  "fps": {
@@ -19696,7 +19700,9 @@
    "Deals3alMashy/20252": 1798673456.0745826,
    "Deals3alMashy/20253": 1798673456.0745826,
    "Deals3alMashy/20254": 1798673456.0745826,
-   "Deals3alMashy/20255": 1798673739.868654
+   "Deals3alMashy/20255": 1798673739.868654,
+   "Deals3alMashy/20256": 1798674029.5055628,
+   "Deals3alMashy/20257": 1798674029.5055628
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21724,40 +21730,39 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 400,
+    "lead_read.Mego_Reviews": 420,
     "lead_new.Mego_Reviews": 2,
-    "skip_on_channel": 9,
-    "lead_read.Deals3alMashy": 420,
-    "lead_new.Deals3alMashy": 24,
-    "lead_read.EgyDiscounts": 344,
+    "skip_on_channel": 10,
+    "lead_read.Deals3alMashy": 460,
+    "lead_new.Deals3alMashy": 26,
+    "lead_read.EgyDiscounts": 361,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 400,
+    "lead_read.AmazonEgyptOffers": 420,
     "lead_new.AmazonEgyptOffers": 22,
     "direct_skip_duplicate_product": 10,
     "direct_split": 16,
-    "direct_image_source": 23,
-    "lead_published.Deals3alMashy": 17,
+    "direct_image_source": 24,
+    "lead_published.Deals3alMashy": 18,
     "direct_single": 24,
-    "fb_skipped_cap": 25,
+    "fb_skipped_cap": 26,
     "direct_deferred_run_cap": 18,
     "lead_published.AmazonEgyptOffers": 8,
-    "direct_grouped": 1,
+    "direct_grouped": 2,
     "direct_image_source_split": 2
    }
   },
   "last_run": {
-   "at": "2026-12-31T01:36:08+02:00",
+   "at": "2026-12-31T01:40:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 40,
-    "lead_new.Deals3alMashy": 3,
-    "direct_split": 2,
-    "direct_image_source_split": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 2,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 1,
+    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -32553,6 +32558,14 @@
    "Deals3alMashy/20255": {
     "h": "1f6aab2f5e8999a7",
     "t": 1798673739.868654
+   },
+   "Deals3alMashy/20256": {
+    "h": "dbfc1219102c74b7",
+    "t": 1798674029.5055628
+   },
+   "Deals3alMashy/20257": {
+    "h": "4beecfc9e3734efd",
+    "t": 1798674029.5055628
    }
   },
   "done": {
@@ -50424,6 +50437,24 @@
       "price": 249.0
      }
     }
+   },
+   "Deals3alMashy/20256": {
+    "t": 1798674029.5055628,
+    "deals": {
+     "grp:0ca52ae51c1ef3c1": {
+      "seg": "20b502a0d43336c9",
+      "price": null
+     }
+    }
+   },
+   "Deals3alMashy/20257": {
+    "t": 1798674029.5055628,
+    "deals": {
+     "grp:f2549cf41cf8671c": {
+      "seg": "5f7fa13476351d06",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -50463,17 +50494,6 @@
    }
   },
   "published": {
-   "4353": {
-    "fp": "علبه تريتس المراعي|13.00",
-    "hash": "94b796875309e035",
-    "t": 1798436128.6700592,
-    "asin": "B0D95YKJQR",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D95YKJQR?tag=offershunte0f-21",
-    "price": 13.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4354": {
     "fp": "2 لتر شاور لونا نسيم قطن بيري|96.00",
     "hash": "2d614775b0fc1991",
@@ -55962,6 +55982,17 @@
     "price": 249.0,
     "list_price": 399.0,
     "disc": 37
+   },
+   "4853": {
+    "fp": null,
+    "hash": "45da23628b425b1e",
+    "t": 1798674029.5055628,
+    "asin": "grp:0ca52ae51c1ef3c1",
+    "img": "source",
+    "link": "https://www.amazon.eg/-/ar/promotion/psp/A3FN85MPLLOCWE?tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
