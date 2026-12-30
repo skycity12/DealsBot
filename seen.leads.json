@@ -1393,8 +1393,8 @@
    "t": 1795628144.456128
   },
   "B09BDFXDVK": {
-   "price": 52.0,
-   "t": 1798372838.335715
+   "price": 48.0,
+   "t": 1798640753.3115594
   },
   "B072FW5KF6": {
    "price": 3627.48,
@@ -15063,6 +15063,10 @@
   "B09BNH71P5": {
    "price": 199.0,
    "t": 1798640455.7090948
+  },
+  "B0BWDNJ56X": {
+   "price": 96.23,
+   "t": 1798640767.9592953
   }
  },
  "fps": {
@@ -18506,7 +18510,9 @@
   "مبيض سايل 2 في 1 لغسالات التحميل الامامي|70.00": 1798639839.4943178,
   "ديفاكتو طقم محبوك كاجوال جديد بقصه عاديه للاولاد،|277.00": 1798640142.8820496,
   "طقم بيجامه من قماش وافل منسوج مزين بتفاصيل|336.00": 1798640428.24332,
-  "قهوه من لافازا بكبسوله كواليتا اورو متوافقه مع|199.00": 1798640428.24332
+  "قهوه من لافازا بكبسوله كواليتا اورو متوافقه مع|199.00": 1798640428.24332,
+  "مزيل دهون المطبخ من فريدا 550 جرام|48.00": 1798640744.4781337,
+  "مساحه موب قابله للتعديل والدوران 360 درجه من|96.23": 1798640744.4781337
  },
  "leads": {
   "posts": {
@@ -19185,7 +19191,9 @@
    "Deals3alMashy/20192": 1798640428.24332,
    "AmazonEgyptOffers/24773": 1798640428.24332,
    "AmazonEgyptOffers/24774": 1798640428.24332,
-   "AmazonEgyptOffers/24775": 1798640428.24332
+   "AmazonEgyptOffers/24775": 1798640428.24332,
+   "EgyDiscounts/14707": 1798640744.4781337,
+   "AmazonEgyptOffers/24776": 1798640744.4781337
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21211,24 +21219,24 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3837,
+    "lead_read.Mego_Reviews": 3857,
     "lead_new.Mego_Reviews": 28,
-    "direct_image_source": 73,
+    "direct_image_source": 74,
     "lead_published.Mego_Reviews": 21,
-    "direct_single": 80,
-    "fb_skipped_cap": 83,
-    "lead_read.Deals3alMashy": 3925,
+    "direct_single": 82,
+    "fb_skipped_cap": 85,
+    "lead_read.Deals3alMashy": 3965,
     "lead_new.Deals3alMashy": 58,
-    "lead_read.EgyDiscounts": 3483,
-    "lead_new.EgyDiscounts": 18,
-    "lead_read.AmazonEgyptOffers": 3980,
-    "lead_new.AmazonEgyptOffers": 87,
-    "lead_published.AmazonEgyptOffers": 18,
-    "direct_deferred_run_cap": 63,
+    "lead_read.EgyDiscounts": 3499,
+    "lead_new.EgyDiscounts": 19,
+    "lead_read.AmazonEgyptOffers": 4000,
+    "lead_new.AmazonEgyptOffers": 89,
+    "lead_published.AmazonEgyptOffers": 19,
+    "direct_deferred_run_cap": 64,
     "direct_edited_reprocess": 6,
-    "skip_on_channel": 56,
-    "direct_split": 70,
-    "direct_image_source_split": 12,
+    "skip_on_channel": 58,
+    "direct_split": 73,
+    "direct_image_source_split": 13,
     "lead_published.Deals3alMashy": 37,
     "direct_grouped": 7,
     "direct_skip_review": 11,
@@ -21236,29 +21244,30 @@
     "direct_skip_duplicate_product": 6,
     "direct_skip_quiet": 3,
     "direct_image_ok": 2,
-    "lead_published.EgyDiscounts": 11,
+    "lead_published.EgyDiscounts": 12,
     "direct_skip_duplicate_caption": 4
    }
   },
   "last_run": {
-   "at": "2026-12-30T16:21:09+02:00",
+   "at": "2026-12-30T16:26:17+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 40,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 0,
+    "lead_read.EgyDiscounts": 16,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 3,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 0,
+    "skip_on_channel": 2,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 5,
-    "direct_skip_duplicate_product": 1,
-    "skip_on_channel": 1,
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 1,
     "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 2
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -31466,6 +31475,14 @@
    "AmazonEgyptOffers/24775": {
     "h": "c8dc69c0c7a620ba",
     "t": 1798640428.24332
+   },
+   "EgyDiscounts/14707": {
+    "h": "6d99033586867437",
+    "t": 1798640744.4781337
+   },
+   "AmazonEgyptOffers/24776": {
+    "h": "930d8934b1c7434a",
+    "t": 1798640744.4781337
    }
   },
   "done": {
@@ -47836,6 +47853,32 @@
       "price": 199.0
      }
     }
+   },
+   "EgyDiscounts/14707": {
+    "t": 1798640744.4781337,
+    "deals": {
+     "B09BDFXDVK": {
+      "seg": "05719142d854a072",
+      "price": 48.0
+     },
+     "B08YY1F31V": {
+      "seg": "9c1bc1fac360691d",
+      "price": 188.0
+     },
+     "B08WJMJMVW": {
+      "seg": "e5bf99e088d270ef",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24776": {
+    "t": 1798640744.4781337,
+    "deals": {
+     "B0BWDNJ56X": {
+      "seg": "5e750d429b35d1dc",
+      "price": 96.23
+     }
+    }
    }
   },
   "repairs": {
@@ -47869,28 +47912,6 @@
    }
   },
   "published": {
-   "4240": {
-    "fp": "ديفاكتو بوكسر للاولاد من 3 قطع|199.00",
-    "hash": "f49adede54de37ab",
-    "t": 1798371029.6419878,
-    "asin": "B0HL5JYMMR",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HL5JYMMR?th=1&psc=1&tag=offershunte0f-21",
-    "price": 199.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4241": {
-    "fp": "محول نانو لاسلكي usb mw150us من ميركوسيس|155.00",
-    "hash": "2e8f1529c1b3be5f",
-    "t": 1798372226.794565,
-    "asin": "B075FR8B68",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B075FR8B68?tag=offershunte0f-21",
-    "price": 155.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4242": {
     "fp": "تونه صلبه من دولفين، 200 جرام سهله الفتح|66.00",
     "hash": "1b563213c4c16a66",
@@ -53366,6 +53387,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B09BNH71P5?tag=offershunte0f-21",
     "price": 199.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4740": {
+    "fp": "مزيل دهون المطبخ من فريدا 550 جرام|48.00",
+    "hash": "db86292eebc5807c",
+    "t": 1798640744.4781337,
+    "asin": "B09BDFXDVK",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B09BDFXDVK?tag=offershunte0f-21",
+    "price": 48.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4741": {
+    "fp": "مساحه موب قابله للتعديل والدوران 360 درجه من|96.23",
+    "hash": "201e1f7047db0ef1",
+    "t": 1798640744.4781337,
+    "asin": "B0BWDNJ56X",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BWDNJ56X?tag=offershunte0f-21",
+    "price": 96.23,
     "list_price": null,
     "disc": 0
    }
@@ -64455,8 +64498,8 @@
     "550",
     "جرام"
    ],
-   "price": 52.0,
-   "t": 1798372832.6027756,
+   "price": 48.0,
+   "t": 1798640744.4781337,
    "asin": "B09BDFXDVK"
   },
   "B0HFG2DBRP": {
@@ -71332,6 +71375,22 @@
    "price": 199.0,
    "t": 1798640428.24332,
    "asin": "B09BNH71P5"
+  },
+  "B0BWDNJ56X": {
+   "tokens": [
+    "مساحه",
+    "موب",
+    "قابله",
+    "للتعديل",
+    "والدوران",
+    "360",
+    "درجه",
+    "من",
+    "يوكوفا"
+   ],
+   "price": 96.23,
+   "t": 1798640744.4781337,
+   "asin": "B0BWDNJ56X"
   }
  },
  "price_history": {
