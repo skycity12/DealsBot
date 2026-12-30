@@ -15311,6 +15311,10 @@
   "B0FPD4NFYK": {
    "price": 3939.0,
    "t": 1798664154.5415344
+  },
+  "B0FG2TBW1Q": {
+   "price": 44.0,
+   "t": 1798664441.2017636
   }
  },
  "fps": {
@@ -18828,7 +18832,8 @@
   "ببلاااش بلوزه بدون اكمام للاولاد من جونيور|93.00": 1798663533.1113384,
   "ببلاش قميص للاولاد الصغار|93.00": 1798663828.509813,
   "مسحوق 8كجم تايد|660.00": 1798664129.6637058,
-  "10 1 بوصه ips lcd، بدقه hd 1280|3939.00": 1798664129.6637058
+  "10 1 بوصه ips lcd، بدقه hd 1280|3939.00": 1798664129.6637058,
+  "كريم حلاقه من تمارا 30 جم|44.00": 1798664431.00424
  },
  "leads": {
   "posts": {
@@ -19524,7 +19529,11 @@
    "Deals3alMashy/20233": 1798663533.1113384,
    "Deals3alMashy/20234": 1798663828.509813,
    "Deals3alMashy/20235": 1798663828.509813,
-   "Mego_Reviews/35247": 1798664129.6637058
+   "Mego_Reviews/35247": 1798664129.6637058,
+   "Mego_Reviews/35248": 1798664431.00424,
+   "EgyDiscounts/14721": 1798664431.00424,
+   "AmazonEgyptOffers/24799": 1798664431.00424,
+   "AmazonEgyptOffers/24800": 1798664431.00424
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21550,27 +21559,27 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 5437,
-    "lead_new.Mego_Reviews": 50,
-    "direct_image_source": 129,
+    "lead_read.Mego_Reviews": 5457,
+    "lead_new.Mego_Reviews": 51,
+    "direct_image_source": 130,
     "lead_published.Mego_Reviews": 38,
-    "direct_single": 156,
-    "fb_skipped_cap": 158,
-    "lead_read.Deals3alMashy": 5625,
+    "direct_single": 157,
+    "fb_skipped_cap": 159,
+    "lead_read.Deals3alMashy": 5665,
     "lead_new.Deals3alMashy": 115,
-    "lead_read.EgyDiscounts": 4798,
-    "lead_new.EgyDiscounts": 44,
-    "lead_read.AmazonEgyptOffers": 5580,
-    "lead_new.AmazonEgyptOffers": 124,
-    "lead_published.AmazonEgyptOffers": 35,
+    "lead_read.EgyDiscounts": 4815,
+    "lead_new.EgyDiscounts": 45,
+    "lead_read.AmazonEgyptOffers": 5600,
+    "lead_new.AmazonEgyptOffers": 126,
+    "lead_published.AmazonEgyptOffers": 36,
     "direct_deferred_run_cap": 96,
     "direct_edited_reprocess": 13,
-    "skip_on_channel": 105,
-    "direct_split": 149,
+    "skip_on_channel": 107,
+    "direct_split": 151,
     "direct_image_source_split": 35,
     "lead_published.Deals3alMashy": 67,
     "direct_grouped": 8,
-    "direct_skip_review": 25,
+    "direct_skip_review": 26,
     "direct_skip_old": 2,
     "direct_skip_duplicate_product": 13,
     "direct_skip_quiet": 3,
@@ -21578,28 +21587,29 @@
     "lead_published.EgyDiscounts": 24,
     "direct_skip_duplicate_caption": 11,
     "direct_skip_no_product": 1,
-    "direct_image_none": 1
+    "direct_image_none": 1,
+    "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2026-12-30T22:56:05+02:00",
+   "at": "2026-12-30T23:00:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "direct_split": 4,
-    "direct_image_source_split": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "skip_on_channel": 1,
+    "direct_skip_no_title": 1,
     "lead_read.Deals3alMashy": 40,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 1,
-    "lead_published.EgyDiscounts": 1,
-    "direct_deferred_run_cap": 3,
+    "direct_split": 2,
+    "skip_on_channel": 2,
+    "direct_skip_review": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -32203,6 +32213,22 @@
    "Mego_Reviews/35247": {
     "h": "53006caf44bd4e09",
     "t": 1798664129.6637058
+   },
+   "Mego_Reviews/35248": {
+    "h": "6957cd49c9496be1",
+    "t": 1798664431.00424
+   },
+   "EgyDiscounts/14721": {
+    "h": "539142a6ce190590",
+    "t": 1798664431.00424
+   },
+   "AmazonEgyptOffers/24799": {
+    "h": "c8c34f06fefb4b47",
+    "t": 1798664431.00424
+   },
+   "AmazonEgyptOffers/24800": {
+    "h": "260df3b5c4c2fbe8",
+    "t": 1798664431.00424
    }
   },
   "done": {
@@ -49581,11 +49607,42 @@
     }
    },
    "EgyDiscounts/14721": {
-    "t": 1798664129.6637058,
+    "t": 1798664431.00424,
     "deals": {
      "B0FPD4NFYK": {
-      "seg": "5f0b53ff7ab78183",
+      "seg": "9fc857a3813feb0a",
       "price": 3939.0
+     },
+     "B0FPD3P38J": {
+      "seg": "6aad4175f200f969",
+      "price": null
+     }
+    }
+   },
+   "Mego_Reviews/35248": {
+    "t": 1798664431.00424,
+    "deals": {
+     "B0FL9QHZ43": {
+      "seg": "99ffb87679eb156d",
+      "price": 252.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24799": {
+    "t": 1798664431.00424,
+    "deals": {
+     "B0FG2TBW1Q": {
+      "seg": "0224187e81d0b11f",
+      "price": 44.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24800": {
+    "t": 1798664431.00424,
+    "deals": {
+     "B0FL9WX3VB": {
+      "seg": "7f41f17a3eaef35c",
+      "price": 233.0
      }
     }
    }
@@ -49627,17 +49684,6 @@
    }
   },
   "published": {
-   "4317": {
-    "fp": "سامسونج جالكسي a08 lte 128gb، ذاكره ram 6gb|11999.00",
-    "hash": "2802dba3a75c558e",
-    "t": 1798398026.243132,
-    "asin": "B0HKZJ1RYQ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HKZJ1RYQ?th=1&tag=offershunte0f-21",
-    "price": 11999.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4318": {
     "fp": "هاند بلندر 5 1 بقوه 1000 واط|1007.00",
     "hash": "d41f71d4b642d8c5",
@@ -55126,6 +55172,17 @@
     "price": 3939.0,
     "list_price": 5000.0,
     "disc": 21
+   },
+   "4817": {
+    "fp": "كريم حلاقه من تمارا 30 جم|44.00",
+    "hash": "526a96f17074d4ba",
+    "t": 1798664431.00424,
+    "asin": "B0FG2TBW1Q",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FG2TBW1Q?th=1&psc=1&tag=offershunte0f-21",
+    "price": 44.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -74173,6 +74230,19 @@
    "price": 3939.0,
    "t": 1798664129.6637058,
    "asin": "B0FPD4NFYK"
+  },
+  "B0FG2TBW1Q": {
+   "tokens": [
+    "كريم",
+    "حلاقه",
+    "من",
+    "تمارا",
+    "30",
+    "جم"
+   ],
+   "price": 44.0,
+   "t": 1798664431.00424,
+   "asin": "B0FG2TBW1Q"
   }
  },
  "price_history": {
