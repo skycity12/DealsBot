@@ -6609,8 +6609,8 @@
    "t": 1796747478.3001752
   },
   "B09X4D56V7": {
-   "price": 280.0,
-   "t": 1798115736.1511538
+   "price": 280.7,
+   "t": 1798670744.7559302
   },
   "B0C4662B2M": {
    "price": 13.55,
@@ -15371,6 +15371,10 @@
   "B000HAOZOK": {
    "price": 1582.14,
    "t": 1798670440.2860165
+  },
+  "B0058YR2O0": {
+   "price": 852.9,
+   "t": 1798670733.602573
   }
  },
  "fps": {
@@ -18904,7 +18908,9 @@
   "اكتيف بنطلون رياضي بيسيك جينز للرجال من اكتيف|580.00": 1798670143.2274523,
   "سيروم نياسيناميد للوجه من ايفا، 30 ملليلتر عبوه|270.00": 1798670143.2274523,
   "طقم صواني فرن بيضاويه من مارينكس بسعه 4|559.00": 1798670422.8651576,
-  "لاكي براند بنطلون جينز 181 بقصه مستقيمه مريحه|1582.14": 1798670422.8651576
+  "لاكي براند بنطلون جينز 181 بقصه مستقيمه مريحه|1582.14": 1798670422.8651576,
+  "كولومبيا قميص باكمام طويله للرجال من بي اف|852.90": 1798670726.2306826,
+  "مسحوق غسيل برسيل يونيفرسال جل 35 غسله ،|280.70": 1798670726.2306826
  },
  "leads": {
   "posts": {
@@ -19608,7 +19614,9 @@
    "Deals3alMashy/20238": 1798670143.2274523,
    "Deals3alMashy/20239": 1798670143.2274523,
    "Deals3alMashy/20240": 1798670422.8651576,
-   "AmazonEgyptOffers/24803": 1798670422.8651576
+   "AmazonEgyptOffers/24803": 1798670422.8651576,
+   "AmazonEgyptOffers/24804": 1798670726.2306826,
+   "AmazonEgyptOffers/24805": 1798670726.2306826
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21636,42 +21644,41 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 180,
+    "lead_read.Mego_Reviews": 200,
     "lead_new.Mego_Reviews": 2,
     "skip_on_channel": 2,
-    "lead_read.Deals3alMashy": 180,
+    "lead_read.Deals3alMashy": 200,
     "lead_new.Deals3alMashy": 5,
-    "lead_read.EgyDiscounts": 157,
+    "lead_read.EgyDiscounts": 174,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 180,
-    "lead_new.AmazonEgyptOffers": 6,
+    "lead_read.AmazonEgyptOffers": 200,
+    "lead_new.AmazonEgyptOffers": 13,
     "direct_skip_duplicate_product": 10,
     "direct_split": 10,
-    "direct_image_source": 6,
+    "direct_image_source": 8,
     "lead_published.Deals3alMashy": 5,
-    "direct_single": 6,
-    "fb_skipped_cap": 6,
-    "direct_deferred_run_cap": 5,
-    "lead_published.AmazonEgyptOffers": 1
+    "direct_single": 8,
+    "fb_skipped_cap": 8,
+    "direct_deferred_run_cap": 10,
+    "lead_published.AmazonEgyptOffers": 3
    }
   },
   "last_run": {
-   "at": "2026-12-31T00:40:51+02:00",
+   "at": "2026-12-31T00:45:52+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 2
+    "lead_new.AmazonEgyptOffers": 7,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 5
    }
   },
   "block_log": [
@@ -32375,6 +32382,14 @@
    "AmazonEgyptOffers/24803": {
     "h": "951eb6601ba65f0b",
     "t": 1798670422.8651576
+   },
+   "AmazonEgyptOffers/24804": {
+    "h": "d14433c8ab8364c2",
+    "t": 1798670726.2306826
+   },
+   "AmazonEgyptOffers/24805": {
+    "h": "009980044648a5e3",
+    "t": 1798670726.2306826
    }
   },
   "done": {
@@ -50032,6 +50047,24 @@
       "price": 1582.14
      }
     }
+   },
+   "AmazonEgyptOffers/24804": {
+    "t": 1798670726.2306826,
+    "deals": {
+     "B0058YR2O0": {
+      "seg": "f26ba9b0bedbc0c1",
+      "price": 852.9
+     }
+    }
+   },
+   "AmazonEgyptOffers/24805": {
+    "t": 1798670726.2306826,
+    "deals": {
+     "B09X4D56V7": {
+      "seg": "1edf74a522240d59",
+      "price": 280.7
+     }
+    }
    }
   },
   "repairs": {
@@ -50071,28 +50104,6 @@
    }
   },
   "published": {
-   "4334": {
-    "fp": "حبوب الفطار بالشوفان من لينو، 500 جرام|69.85",
-    "hash": "a3e0c0309e465795",
-    "t": 1798407630.7717369,
-    "asin": "B08YY39JR2",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08YY39JR2?tag=offershunte0f-21",
-    "price": 69.85,
-    "list_price": null,
-    "disc": 0
-   },
-   "4335": {
-    "fp": "زجاجه مياه بلاستيك تريتان bpa free سعه 800|129.00",
-    "hash": "0f0c7d097b855909",
-    "t": 1798407630.7717369,
-    "asin": "B0FT1GHS1B",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FT1GHS1B?tag=offershunte0f-21",
-    "price": 129.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4336": {
     "fp": "غساله صحون ديجيتال من اوشن، 13 اعداد، 8|16222.00",
     "hash": "646bdca3fcefa584",
@@ -55570,6 +55581,28 @@
     "price": 1582.14,
     "list_price": null,
     "disc": 0
+   },
+   "4834": {
+    "fp": "كولومبيا قميص باكمام طويله للرجال من بي اف|852.90",
+    "hash": "a07e71946e344a15",
+    "t": 1798670726.2306826,
+    "asin": "B0058YR2O0",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0058YR2O0?tag=offershunte0f-21",
+    "price": 852.9,
+    "list_price": null,
+    "disc": 0
+   },
+   "4835": {
+    "fp": "مسحوق غسيل برسيل يونيفرسال جل 35 غسله ،|280.70",
+    "hash": "f8ae2b3b5b3bd0f6",
+    "t": 1798670726.2306826,
+    "asin": "B09X4D56V7",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09X4D56V7?psc=1&tag=offershunte0f-21",
+    "price": 280.7,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -59739,8 +59772,8 @@
     "ديب",
     "كلين"
    ],
-   "price": 280.0,
-   "t": 1798115731.1727357,
+   "price": 280.7,
+   "t": 1798670726.2306826,
    "asin": "B09X4D56V7"
   },
   "B0GVKS8F7Q": {
@@ -74897,6 +74930,25 @@
    "price": 1582.14,
    "t": 1798670422.8651576,
    "asin": "B000HAOZOK"
+  },
+  "B0058YR2O0": {
+   "tokens": [
+    "كولومبيا",
+    "قميص",
+    "باكمام",
+    "طويله",
+    "للرجال",
+    "من",
+    "بي",
+    "اف",
+    "جي",
+    "ازرق",
+    "زاهي",
+    "مقاس"
+   ],
+   "price": 852.9,
+   "t": 1798670726.2306826,
+   "asin": "B0058YR2O0"
   }
  },
  "price_history": {
