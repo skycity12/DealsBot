@@ -18435,7 +18435,6 @@
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19897": 1798378230.6184735,
    "Mego_Reviews/35080": 1798378556.5916994,
    "Mego_Reviews/35081": 1798378556.5916994,
    "Deals3alMashy/19898": 1798378827.531325,
@@ -19097,7 +19096,8 @@
    "AmazonEgyptOffers/24765": 1798636530.5292273,
    "Mego_Reviews/35222": 1798636839.761437,
    "Mego_Reviews/35223": 1798637129.7065897,
-   "EgyDiscounts/14706": 1798637129.7065897
+   "EgyDiscounts/14706": 1798637129.7065897,
+   "AmazonEgyptOffers/24766": 1798637430.2224686
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21123,22 +21123,22 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3617,
+    "lead_read.Mego_Reviews": 3637,
     "lead_new.Mego_Reviews": 25,
     "direct_image_source": 58,
     "lead_published.Mego_Reviews": 18,
     "direct_single": 65,
     "fb_skipped_cap": 66,
-    "lead_read.Deals3alMashy": 3605,
+    "lead_read.Deals3alMashy": 3625,
     "lead_new.Deals3alMashy": 42,
-    "lead_read.EgyDiscounts": 3307,
+    "lead_read.EgyDiscounts": 3323,
     "lead_new.EgyDiscounts": 18,
-    "lead_read.AmazonEgyptOffers": 3760,
-    "lead_new.AmazonEgyptOffers": 66,
+    "lead_read.AmazonEgyptOffers": 3780,
+    "lead_new.AmazonEgyptOffers": 67,
     "lead_published.AmazonEgyptOffers": 14,
     "direct_deferred_run_cap": 51,
     "direct_edited_reprocess": 6,
-    "skip_on_channel": 46,
+    "skip_on_channel": 47,
     "direct_split": 68,
     "direct_image_source_split": 11,
     "lead_published.Deals3alMashy": 27,
@@ -21153,22 +21153,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T15:25:47+02:00",
+   "at": "2026-12-30T15:30:34+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_split": 9,
-    "direct_image_source_split": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
-    "skip_on_channel": 8,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "skip_on_channel": 1
    }
   },
   "block_log": [
@@ -31264,6 +31259,10 @@
    "EgyDiscounts/14706": {
     "h": "9dbf6641882d7385",
     "t": 1798637129.7065897
+   },
+   "AmazonEgyptOffers/24766": {
+    "h": "ce2b8d7743fb7127",
+    "t": 1798637430.2224686
    }
   },
   "done": {
@@ -47376,6 +47375,15 @@
      "B0FHQH4PLD": {
       "seg": "b4aefe5bca2b18e3",
       "price": 66.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24766": {
+    "t": 1798637430.2224686,
+    "deals": {
+     "B0CL4NSLWP": {
+      "seg": "2c6e9725daaeb06c",
+      "price": 100.0
      }
     }
    }
