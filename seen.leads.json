@@ -15335,6 +15335,14 @@
   "B0FLB9BY27": {
    "price": 45.0,
    "t": 1798666237.7238283
+  },
+  "grp:5ca88fbaa92453ba": {
+   "price": 1.0,
+   "t": 1798666834.8826852
+  },
+  "B0FHKQNF6F": {
+   "price": 47.0,
+   "t": 1798666846.7579541
   }
  },
  "fps": {
@@ -18858,14 +18866,12 @@
   "3 بانتي نسايي من ديفاكتو|182.00": 1798665030.9129229,
   "غسول الوجه ومزيل المكياج، مع الزبادي والخيار من|40.00": 1798665030.9129229,
   "غسول الوجه ناتشورال جلو للبشره العاديه الي الجافه|37.00": 1798665628.111643,
-  "علبتين مناديل سحب 3 طبقات 500 منديل من|45.00": 1798666231.1408377
+  "علبتين مناديل سحب 3 طبقات 500 منديل من|45.00": 1798666231.1408377,
+  "الو ايفا كيس ماسك تقويه الشعر بخلاصه الصبار|47.00": 1798666827.6283627
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14622": 1798415136.269829,
-   "AmazonEgyptOffers/24613": 1798407630.7717369,
-   "AmazonEgyptOffers/24614": 1798407630.7717369,
-   "AmazonEgyptOffers/24615": 1798407630.7717369,
    "Deals3alMashy/19945": 1798407925.792628,
    "AmazonEgyptOffers/24616": 1798407925.792628,
    "AmazonEgyptOffers/24617": 1798408228.1004877,
@@ -19560,7 +19566,8 @@
    "EgyDiscounts/14722": 1798665030.9129229,
    "EgyDiscounts/14723": 1798665298.4334505,
    "EgyDiscounts/14724": 1798665628.111643,
-   "Mego_Reviews/35250": 1798666231.1408377
+   "Mego_Reviews/35250": 1798666231.1408377,
+   "EgyDiscounts/14725": 1798666827.6283627
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21586,32 +21593,32 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 5617,
+    "lead_read.Mego_Reviews": 5637,
     "lead_new.Mego_Reviews": 55,
-    "direct_image_source": 134,
+    "direct_image_source": 135,
     "lead_published.Mego_Reviews": 41,
-    "direct_single": 162,
-    "fb_skipped_cap": 164,
-    "lead_read.Deals3alMashy": 5825,
+    "direct_single": 163,
+    "fb_skipped_cap": 166,
+    "lead_read.Deals3alMashy": 5845,
     "lead_new.Deals3alMashy": 115,
-    "lead_read.EgyDiscounts": 4955,
-    "lead_new.EgyDiscounts": 49,
-    "lead_read.AmazonEgyptOffers": 5760,
+    "lead_read.EgyDiscounts": 4973,
+    "lead_new.EgyDiscounts": 51,
+    "lead_read.AmazonEgyptOffers": 5780,
     "lead_new.AmazonEgyptOffers": 128,
     "lead_published.AmazonEgyptOffers": 36,
-    "direct_deferred_run_cap": 97,
+    "direct_deferred_run_cap": 98,
     "direct_edited_reprocess": 15,
     "skip_on_channel": 111,
-    "direct_split": 159,
-    "direct_image_source_split": 36,
+    "direct_split": 161,
+    "direct_image_source_split": 37,
     "lead_published.Deals3alMashy": 67,
-    "direct_grouped": 8,
+    "direct_grouped": 9,
     "direct_skip_review": 26,
     "direct_skip_old": 2,
     "direct_skip_duplicate_product": 14,
     "direct_skip_quiet": 3,
     "direct_image_ok": 2,
-    "lead_published.EgyDiscounts": 26,
+    "lead_published.EgyDiscounts": 28,
     "direct_skip_duplicate_caption": 11,
     "direct_skip_no_product": 1,
     "direct_image_none": 1,
@@ -21620,14 +21627,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T23:35:33+02:00",
+   "at": "2026-12-30T23:40:55+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 2,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 2,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 2,
+    "direct_split": 2,
+    "direct_image_source_split": 1,
+    "direct_single": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -32277,6 +32292,10 @@
    "Mego_Reviews/35250": {
     "h": "bdfde432140d43a8",
     "t": 1798666231.1408377
+   },
+   "EgyDiscounts/14725": {
+    "h": "5ee219ec644813f1",
+    "t": 1798666827.6283627
    }
   },
   "done": {
@@ -49764,6 +49783,24 @@
       "price": 45.0
      }
     }
+   },
+   "EgyDiscounts/14725": {
+    "t": 1798666827.6283627,
+    "deals": {
+     "grp:5ca88fbaa92453ba": {
+      "seg": "6c95d741749aed66",
+      "price": null
+     }
+    }
+   },
+   "EgyDiscounts/14726": {
+    "t": 1798666827.6283627,
+    "deals": {
+     "B0FHKQNF6F": {
+      "seg": "dc011466cabcfe0c",
+      "price": 47.0
+     }
+    }
    }
   },
   "repairs": {
@@ -49803,28 +49840,6 @@
    }
   },
   "published": {
-   "4323": {
-    "fp": "جل استحمام من دوش 1 لتر، ارجواني|74.00",
-    "hash": "016452c493b8b91a",
-    "t": 1798400731.976815,
-    "asin": "B0CGPXMLKX",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CGPXMLKX?psc=1&tag=offershunte0f-21",
-    "price": 74.0,
-    "list_price": 94.0,
-    "disc": 21
-   },
-   "4324": {
-    "fp": "بخاخ جسم للرجال من اكس، 150 مل، لون|115.00",
-    "hash": "f2c42ee7cf1e4590",
-    "t": 1798401032.141467,
-    "asin": "B09KXYC7QV",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09KXYC7QV?th=1&tag=offershunte0f-21",
-    "price": 115.0,
-    "list_price": 215.0,
-    "disc": 46
-   },
    "4325": {
     "fp": "بطانيه منزليه فلانيل للاريكه من مينترا، بطانيه صوف|592.00",
     "hash": "1ab488e5a05dca9c",
@@ -55300,6 +55315,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FLB9BY27?th=1&tag=offershunte0f-21",
     "price": 45.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4823": {
+    "fp": null,
+    "hash": "718966a2bd9499a3",
+    "t": 1798666827.6283627,
+    "asin": "grp:5ca88fbaa92453ba",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=B0F7GG8F9C%7CB0F7GDW45Q%7CB0DFYMFLNS%7CB0DF6JYD5X%7CB0F7GDVVFP&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4824": {
+    "fp": "الو ايفا كيس ماسك تقويه الشعر بخلاصه الصبار|47.00",
+    "hash": "a2acfbd8c5ba408d",
+    "t": 1798666827.6283627,
+    "asin": "B0FHKQNF6F",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FHKQNF6F?tag=offershunte0f-21",
+    "price": 47.0,
     "list_price": null,
     "disc": 0
    }
@@ -74435,6 +74472,29 @@
    "price": 45.0,
    "t": 1798666231.1408377,
    "asin": "B0FLB9BY27"
+  },
+  "B0FHKQNF6F": {
+   "tokens": [
+    "الو",
+    "ايفا",
+    "كيس",
+    "ماسك",
+    "تقويه",
+    "الشعر",
+    "بخلاصه",
+    "الصبار",
+    "وزيت",
+    "الارجان",
+    "المغربي",
+    "من",
+    "الوفيرا",
+    "بوزن",
+    "250",
+    "جم"
+   ],
+   "price": 47.0,
+   "t": 1798666827.6283627,
+   "asin": "B0FHKQNF6F"
   }
  },
  "price_history": {
