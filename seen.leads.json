@@ -14887,6 +14887,10 @@
   "B0HQ4FNFVC": {
    "price": 399.0,
    "t": 1798607136.0474358
+  },
+  "B0CFQXRPYC": {
+   "price": 64.0,
+   "t": 1798612530.4258096
   }
  },
  "fps": {
@@ -18279,7 +18283,8 @@
   "شنطه شفافه لمستحضرات التجميل من 3 قطع للسفر|148.00": 1798586746.9290092,
   "كوب سفر حراري معزول 510 مل tumbler ستانلس|171.00": 1798586746.9290092,
   "10 شرابات تركي من lcw|399.00": 1798607130.68509,
-  "3 بوكسرات تركي من lcw|299.00": 1798610739.6523354
+  "3 بوكسرات تركي من lcw|299.00": 1798610739.6523354,
+  "اكياس مخده بخامه محترمه من نجيب سليم|64.00": 1798612525.5889266
  },
  "leads": {
   "posts": {
@@ -18935,7 +18940,8 @@
    "Mego_Reviews/35205": 1798597546.5913746,
    "Mego_Reviews/35206": 1798600227.7992113,
    "Mego_Reviews/35207": 1798607130.68509,
-   "Mego_Reviews/35208": 1798610739.6523354
+   "Mego_Reviews/35208": 1798610739.6523354,
+   "Mego_Reviews/35209": 1798612525.5889266
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20961,17 +20967,17 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 1976,
-    "lead_new.Mego_Reviews": 10,
-    "direct_image_source": 22,
-    "lead_published.Mego_Reviews": 5,
-    "direct_single": 21,
-    "fb_skipped_cap": 24,
-    "lead_read.Deals3alMashy": 1976,
+    "lead_read.Mego_Reviews": 1995,
+    "lead_new.Mego_Reviews": 11,
+    "direct_image_source": 23,
+    "lead_published.Mego_Reviews": 6,
+    "direct_single": 22,
+    "fb_skipped_cap": 25,
+    "lead_read.Deals3alMashy": 1995,
     "lead_new.Deals3alMashy": 16,
-    "lead_read.EgyDiscounts": 1868,
+    "lead_read.EgyDiscounts": 1886,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 2080,
+    "lead_read.AmazonEgyptOffers": 2100,
     "lead_new.AmazonEgyptOffers": 51,
     "lead_published.AmazonEgyptOffers": 10,
     "direct_deferred_run_cap": 40,
@@ -20988,10 +20994,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T08:30:34+02:00",
+   "at": "2026-12-30T08:35:38+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 19,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
@@ -30857,6 +30867,10 @@
    "Mego_Reviews/35208": {
     "h": "b02d777498472729",
     "t": 1798610739.6523354
+   },
+   "Mego_Reviews/35209": {
+    "h": "ed93c972c9e8841c",
+    "t": 1798612525.5889266
    }
   },
   "done": {
@@ -46312,6 +46326,15 @@
       "price": 299.0
      }
     }
+   },
+   "Mego_Reviews/35209": {
+    "t": 1798612525.5889266,
+    "deals": {
+     "B0CFQXRPYC": {
+      "seg": "548ee4e086869b5e",
+      "price": 64.0
+     }
+    }
    }
   },
   "repairs": {
@@ -46345,17 +46368,6 @@
    }
   },
   "published": {
-   "4177": {
-    "fp": "مبرد مياه كولدير كلاسيك|5499.00",
-    "hash": "74a7bfcf5fb8d933",
-    "t": 1798312225.109495,
-    "asin": "B0CBS97398",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CBS97398?th=1&tag=offershunte0f-21",
-    "price": 5499.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4178": {
     "fp": "كيس مكرونه اسباجيتي من لمتنا، 1 كجم|29.00",
     "hash": "f031877d75402c7e",
@@ -51842,6 +51854,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0HFQCFVX7?th=1&psc=1&tag=offershunte0f-21",
     "price": 299.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4677": {
+    "fp": "اكياس مخده بخامه محترمه من نجيب سليم|64.00",
+    "hash": "154e8313f35dbde1",
+    "t": 1798612525.5889266,
+    "asin": "B0CFQXRPYC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CFQXRPYC?tag=offershunte0f-21",
+    "price": 64.0,
     "list_price": null,
     "disc": 0
    }
@@ -69043,6 +69066,20 @@
    "price": 299.0,
    "t": 1798610739.6523354,
    "asin": "B0HFQCFVX7"
+  },
+  "B0CFQXRPYC": {
+   "tokens": [
+    "اكياس",
+    "مخده",
+    "بخامه",
+    "محترمه",
+    "من",
+    "نجيب",
+    "سليم"
+   ],
+   "price": 64.0,
+   "t": 1798612525.5889266,
+   "asin": "B0CFQXRPYC"
   }
  },
  "price_history": {
