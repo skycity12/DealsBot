@@ -15407,6 +15407,14 @@
   "B0DT6BZN3T": {
    "price": 443.0,
    "t": 1798672532.0348995
+  },
+  "B0DBG7SCJD": {
+   "price": 341.0,
+   "t": 1798672852.7032092
+  },
+  "B08WJQ45WP": {
+   "price": 85.0,
+   "t": 1798672863.216401
   }
  },
  "fps": {
@@ -18950,7 +18958,9 @@
   "فرانكفورترز لحم بقري من مفازه، 500 جرام|93.00": 1798671623.3324594,
   "وعاء غسيل ارز فولاذ مقاوم للصدا، 180 سم،|215.00": 1798671943.9543104,
   "مجموعه بخاخ مبيد حشري من راجون، للحشرات الطايره|91.00": 1798671943.9543104,
-  "سويت شيرت بيسيك للرجال من كوتون مقاس xxl|443.00": 1798672525.6284688
+  "سويت شيرت بيسيك للرجال من كوتون مقاس xxl|443.00": 1798672525.6284688,
+  "تيشرت بتصميم عصري بطبعه جرافيك لكلمه redloop بخلفيه|341.00": 1798672844.5248907,
+  "صابون سايل لليدين مع مضخه من فريدا هاندز،|85.00": 1798672844.5248907
  },
  "leads": {
   "posts": {
@@ -19661,7 +19671,9 @@
    "Deals3alMashy/20243": 1798671943.9543104,
    "Deals3alMashy/20244": 1798671943.9543104,
    "Deals3alMashy/20245": 1798672525.6284688,
-   "Deals3alMashy/20246": 1798672525.6284688
+   "Deals3alMashy/20246": 1798672525.6284688,
+   "Deals3alMashy/20247": 1798672844.5248907,
+   "Deals3alMashy/20248": 1798672844.5248907
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21689,38 +21701,38 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 320,
+    "lead_read.Mego_Reviews": 340,
     "lead_new.Mego_Reviews": 2,
     "skip_on_channel": 4,
-    "lead_read.Deals3alMashy": 320,
-    "lead_new.Deals3alMashy": 11,
-    "lead_read.EgyDiscounts": 276,
+    "lead_read.Deals3alMashy": 340,
+    "lead_new.Deals3alMashy": 14,
+    "lead_read.EgyDiscounts": 293,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 320,
+    "lead_read.AmazonEgyptOffers": 340,
     "lead_new.AmazonEgyptOffers": 22,
     "direct_skip_duplicate_product": 10,
     "direct_split": 10,
-    "direct_image_source": 17,
-    "lead_published.Deals3alMashy": 9,
-    "direct_single": 16,
-    "fb_skipped_cap": 17,
-    "direct_deferred_run_cap": 14,
+    "direct_image_source": 19,
+    "lead_published.Deals3alMashy": 11,
+    "direct_single": 18,
+    "fb_skipped_cap": 19,
+    "direct_deferred_run_cap": 15,
     "lead_published.AmazonEgyptOffers": 8,
     "direct_grouped": 1
    }
   },
   "last_run": {
-   "at": "2026-12-31T01:15:39+02:00",
+   "at": "2026-12-31T01:21:12+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "skip_on_channel": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -32480,6 +32492,14 @@
    "Deals3alMashy/20246": {
     "h": "4a6b1c173a39b047",
     "t": 1798672525.6284688
+   },
+   "Deals3alMashy/20247": {
+    "h": "0ce69787ebc68776",
+    "t": 1798672844.5248907
+   },
+   "Deals3alMashy/20248": {
+    "h": "505b880afb3efa7b",
+    "t": 1798672844.5248907
    }
   },
   "done": {
@@ -50254,6 +50274,24 @@
       "price": 443.0
      }
     }
+   },
+   "Deals3alMashy/20247": {
+    "t": 1798672844.5248907,
+    "deals": {
+     "B0DBG7SCJD": {
+      "seg": "378eba65e2a261ed",
+      "price": 341.0
+     }
+    }
+   },
+   "Deals3alMashy/20248": {
+    "t": 1798672844.5248907,
+    "deals": {
+     "B08WJQ45WP": {
+      "seg": "4c359fe0eef8f350",
+      "price": 85.0
+     }
+    }
    }
   },
   "repairs": {
@@ -50293,28 +50331,6 @@
    }
   },
   "published": {
-   "4345": {
-    "fp": "مكمل غذايي ثاندر جاين، فراوله، 5 44 كجم|1840.08",
-    "hash": "8188b9eef0d7209e",
-    "t": 1798412131.7711725,
-    "asin": "B0BGJFVC13",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BGJFVC13?tag=offershunte0f-21",
-    "price": 1840.08,
-    "list_price": null,
-    "disc": 0
-   },
-   "4346": {
-    "fp": "موزع ماء بخزان من سبيد، حار وبارد، 2|4704.91",
-    "hash": "bcfd72a899fda8c9",
-    "t": 1798412253.6148114,
-    "asin": "B0BVBKVFSH",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BVBKVFSH?tag=offershunte0f-21",
-    "price": 4704.91,
-    "list_price": null,
-    "disc": 0
-   },
    "4347": {
     "fp": "لوشن الجسم بينك فانيليا فيوجن من بودي ليشوس|68.00",
     "hash": "dcb7ca4d6b1dffc3",
@@ -55792,6 +55808,28 @@
     "price": 443.0,
     "list_price": null,
     "disc": 0
+   },
+   "4845": {
+    "fp": "تيشرت بتصميم عصري بطبعه جرافيك لكلمه redloop بخلفيه|341.00",
+    "hash": "8ff8de017315f6c8",
+    "t": 1798672844.5248907,
+    "asin": "B0DBG7SCJD",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DBG7SCJD?th=1&psc=1&tag=offershunte0f-21",
+    "price": 341.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4846": {
+    "fp": "صابون سايل لليدين مع مضخه من فريدا هاندز،|85.00",
+    "hash": "e6f38cf784556899",
+    "t": 1798672844.5248907,
+    "asin": "B08WJQ45WP",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJQ45WP?th=1&tag=offershunte0f-21",
+    "price": 85.0,
+    "list_price": 123.0,
+    "disc": 30
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -75264,6 +75302,54 @@
    "price": 443.0,
    "t": 1798672525.6284688,
    "asin": "B0DT6BZN3T"
+  },
+  "B0DBG7SCJD": {
+   "tokens": [
+    "تيشرت",
+    "بتصميم",
+    "عصري",
+    "بطبعه",
+    "جرافيك",
+    "لكلمه",
+    "redloop",
+    "بخلفيه",
+    "نقاط",
+    "مبكسله",
+    "للرجال",
+    "من",
+    "ليفايس",
+    "مقاس"
+   ],
+   "price": 341.0,
+   "t": 1798672844.5248907,
+   "asin": "B0DBG7SCJD"
+  },
+  "B08WJQ45WP": {
+   "tokens": [
+    "صابون",
+    "سايل",
+    "لليدين",
+    "مع",
+    "مضخه",
+    "من",
+    "فريدا",
+    "هاندز",
+    "520",
+    "غرام",
+    "مع",
+    "زجاجه",
+    "صابون",
+    "سايل",
+    "لليدين",
+    "من",
+    "الساحل",
+    "الشمالي",
+    "520",
+    "غرام"
+   ],
+   "price": 85.0,
+   "t": 1798672844.5248907,
+   "asin": "B08WJQ45WP"
   }
  },
  "price_history": {
