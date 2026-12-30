@@ -14911,6 +14911,14 @@
   "B0D8T9HN4H": {
    "price": 4940.0,
    "t": 1798626634.6455715
+  },
+  "B09W1F8STG": {
+   "price": 28.0,
+   "t": 1798627537.5780125
+  },
+  "B0CZ9JK5C7": {
+   "price": 904.0,
+   "t": 1798627574.880321
   }
  },
  "fps": {
@@ -18309,11 +18317,12 @@
   "شنطه تبريد 8l من مينترا|152.00": 1798618530.6448295,
   "كيس احذيه للسفر شفاف من كيدزون|25.00": 1798621230.393103,
   "مسحوق غسيل من فيلفيتا، جل برايحه العود الشرقي،|150.00": 1798624242.519486,
-  "طقم اواني طهي جرانيت 14 قطعه من master|4940.00": 1798626629.0220318
+  "طقم اواني طهي جرانيت 14 قطعه من master|4940.00": 1798626629.0220318,
+  "مناشف الوجه اليوميه من ديلفا، 3 قطع، 150|28.00": 1798627530.899505,
+  "sk 2304 ماكينه زبادي 7كوب|904.00": 1798627530.899505
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14594": 1798368348.8851438,
    "Mego_Reviews/35073": 1798368624.678837,
    "Deals3alMashy/19881": 1798368930.1661656,
    "Deals3alMashy/19882": 1798369230.710863,
@@ -18960,7 +18969,9 @@
    "Mego_Reviews/35214": 1798623925.2714796,
    "Mego_Reviews/35215": 1798624242.519486,
    "EgyDiscounts/14695": 1798626032.8696766,
-   "Mego_Reviews/35216": 1798626629.0220318
+   "Mego_Reviews/35216": 1798626629.0220318,
+   "Deals3alMashy/20153": 1798627530.899505,
+   "Deals3alMashy/20154": 1798627530.899505
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20986,17 +20997,17 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 2957,
+    "lead_read.Mego_Reviews": 2977,
     "lead_new.Mego_Reviews": 18,
-    "direct_image_source": 27,
+    "direct_image_source": 29,
     "lead_published.Mego_Reviews": 12,
-    "direct_single": 31,
-    "fb_skipped_cap": 33,
-    "lead_read.Deals3alMashy": 2945,
-    "lead_new.Deals3alMashy": 16,
-    "lead_read.EgyDiscounts": 2774,
+    "direct_single": 33,
+    "fb_skipped_cap": 34,
+    "lead_read.Deals3alMashy": 2965,
+    "lead_new.Deals3alMashy": 18,
+    "lead_read.EgyDiscounts": 2790,
     "lead_new.EgyDiscounts": 5,
-    "lead_read.AmazonEgyptOffers": 3100,
+    "lead_read.AmazonEgyptOffers": 3120,
     "lead_new.AmazonEgyptOffers": 51,
     "lead_published.AmazonEgyptOffers": 10,
     "direct_deferred_run_cap": 41,
@@ -21004,7 +21015,7 @@
     "skip_on_channel": 18,
     "direct_split": 22,
     "direct_image_source_split": 7,
-    "lead_published.Deals3alMashy": 9,
+    "lead_published.Deals3alMashy": 11,
     "direct_grouped": 4,
     "direct_skip_review": 2,
     "direct_skip_old": 2,
@@ -21015,12 +21026,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T12:40:29+02:00",
+   "at": "2026-12-30T12:46:25+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 19,
-    "lead_new.Deals3alMashy": 0,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -30924,6 +30939,14 @@
    "Mego_Reviews/35216": {
     "h": "d64be57908567058",
     "t": 1798626629.0220318
+   },
+   "Deals3alMashy/20153": {
+    "h": "bb334e61a0331a26",
+    "t": 1798627530.899505
+   },
+   "Deals3alMashy/20154": {
+    "h": "8f7f91f00f91d3f4",
+    "t": 1798627530.899505
    }
   },
   "done": {
@@ -46497,6 +46520,24 @@
       "price": 4940.0
      }
     }
+   },
+   "Deals3alMashy/20153": {
+    "t": 1798627530.899505,
+    "deals": {
+     "B09W1F8STG": {
+      "seg": "33c1f6926804701c",
+      "price": 28.0
+     }
+    }
+   },
+   "Deals3alMashy/20154": {
+    "t": 1798627530.899505,
+    "deals": {
+     "B0CZ9JK5C7": {
+      "seg": "ef6781c11f0d9538",
+      "price": 904.0
+     }
+    }
    }
   },
   "repairs": {
@@ -46530,28 +46571,6 @@
    }
   },
   "published": {
-   "4188": {
-    "fp": "خبز بانيني بالقمح الكامل من ريتش بيك|31.50",
-    "hash": "c0a4a6571532fefc",
-    "t": 1798315543.7319665,
-    "asin": "B0HK8N5NJD",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0HK8N5NJD?tag=offershunte0f-21",
-    "price": 31.5,
-    "list_price": null,
-    "disc": 0
-   },
-   "4189": {
-    "fp": "شهد ناجتس دجاج مجمد 400 جرام|87.00",
-    "hash": "8796bf2f5cfb3302",
-    "t": 1798315826.9598777,
-    "asin": "B0FWK5Y284",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FWK5Y284?tag=offershunte0f-21",
-    "price": 87.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4190": {
     "fp": null,
     "hash": "5d1b49848607a0f7",
@@ -52029,6 +52048,28 @@
     "price": 4940.0,
     "list_price": null,
     "disc": 0
+   },
+   "4688": {
+    "fp": "مناشف الوجه اليوميه من ديلفا، 3 قطع، 150|28.00",
+    "hash": "16a804d92b42b63b",
+    "t": 1798627530.899505,
+    "asin": "B09W1F8STG",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09W1F8STG?th=1&psc=1&tag=offershunte0f-21",
+    "price": 28.0,
+    "list_price": 39.0,
+    "disc": 28
+   },
+   "4689": {
+    "fp": "sk 2304 ماكينه زبادي 7كوب|904.00",
+    "hash": "b58a807982d319ee",
+    "t": 1798627530.899505,
+    "asin": "B0CZ9JK5C7",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CZ9JK5C7?th=1&psc=1&tag=offershunte0f-21",
+    "price": 904.0,
+    "list_price": 1117.0,
+    "disc": 19
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -69292,6 +69333,34 @@
    "price": 4940.0,
    "t": 1798626629.0220318,
    "asin": "B0D8T9HN4H"
+  },
+  "B09W1F8STG": {
+   "tokens": [
+    "مناشف",
+    "الوجه",
+    "اليوميه",
+    "من",
+    "ديلفا",
+    "قطع",
+    "150",
+    "منديل",
+    "طبقات"
+   ],
+   "price": 28.0,
+   "t": 1798627530.899505,
+   "asin": "B09W1F8STG"
+  },
+  "B0CZ9JK5C7": {
+   "tokens": [
+    "sk",
+    "2304",
+    "ماكينه",
+    "زبادي",
+    "7كوب"
+   ],
+   "price": 904.0,
+   "t": 1798627530.899505,
+   "asin": "B0CZ9JK5C7"
   }
  },
  "price_history": {
