@@ -15219,6 +15219,14 @@
   "B0BPC5N3G5": {
    "price": 221.0,
    "t": 1798659350.773318
+  },
+  "B0FHP1K12W": {
+   "price": 400.0,
+   "t": 1798659658.4635074
+  },
+  "B00HQ7J7SQ": {
+   "price": 237.0,
+   "t": 1798659671.662598
   }
  },
  "fps": {
@@ -18709,7 +18717,9 @@
   "بادي اسبلاش ايفا|100.00": 1798658430.4598646,
   "غسول الوجه ومزيل المكياج للعنايه بالبشره من ايفا|80.00": 1798658430.4598646,
   "بنطلون رياضي twoaw22ea0426 بقصه واسعه وخصر عادي مصنوع|413.00": 1798659327.3607585,
-  "طقم ملابس داخليه للطفل الصغير والبيبي جونيور بويز|221.00": 1798659327.3607585
+  "طقم ملابس داخليه للطفل الصغير والبيبي جونيور بويز|221.00": 1798659327.3607585,
+  "طقم دقايه من جونيور للاولاد|400.00": 1798659648.4496546,
+  "باشابتشي بورجام حله بالغطاء 1450cc|237.00": 1798659648.4496546
  },
  "leads": {
   "posts": {
@@ -19380,11 +19390,13 @@
    "Mego_Reviews/35237": 1798658430.4598646,
    "AmazonEgyptOffers/24796": 1798658430.4598646,
    "Deals3alMashy/20214": 1798659030.6276808,
-   "Mego_Reviews/35238": 1798659327.3607585,
+   "Mego_Reviews/35238": 1798659648.4496546,
    "Deals3alMashy/20215": 1798659327.3607585,
    "Deals3alMashy/20216": 1798659327.3607585,
    "EgyDiscounts/14716": 1798659327.3607585,
-   "AmazonEgyptOffers/24797": 1798659327.3607585
+   "AmazonEgyptOffers/24797": 1798659327.3607585,
+   "Mego_Reviews/35239": 1798659648.4496546,
+   "Deals3alMashy/20217": 1798659648.4496546
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21410,56 +21422,59 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 5117,
-    "lead_new.Mego_Reviews": 40,
-    "direct_image_source": 112,
-    "lead_published.Mego_Reviews": 29,
-    "direct_single": 128,
-    "fb_skipped_cap": 130,
-    "lead_read.Deals3alMashy": 5245,
-    "lead_new.Deals3alMashy": 87,
-    "lead_read.EgyDiscounts": 4520,
+    "lead_read.Mego_Reviews": 5137,
+    "lead_new.Mego_Reviews": 42,
+    "direct_image_source": 113,
+    "lead_published.Mego_Reviews": 30,
+    "direct_single": 130,
+    "fb_skipped_cap": 132,
+    "lead_read.Deals3alMashy": 5265,
+    "lead_new.Deals3alMashy": 88,
+    "lead_read.EgyDiscounts": 4537,
     "lead_new.EgyDiscounts": 33,
-    "lead_read.AmazonEgyptOffers": 5260,
+    "lead_read.AmazonEgyptOffers": 5280,
     "lead_new.AmazonEgyptOffers": 119,
     "lead_published.AmazonEgyptOffers": 34,
     "direct_deferred_run_cap": 76,
-    "direct_edited_reprocess": 11,
-    "skip_on_channel": 92,
-    "direct_split": 114,
-    "direct_image_source_split": 24,
-    "lead_published.Deals3alMashy": 53,
+    "direct_edited_reprocess": 12,
+    "skip_on_channel": 93,
+    "direct_split": 124,
+    "direct_image_source_split": 25,
+    "lead_published.Deals3alMashy": 54,
     "direct_grouped": 8,
-    "direct_skip_review": 19,
+    "direct_skip_review": 24,
     "direct_skip_old": 2,
     "direct_skip_duplicate_product": 10,
     "direct_skip_quiet": 3,
     "direct_image_ok": 2,
     "lead_published.EgyDiscounts": 20,
-    "direct_skip_duplicate_caption": 4,
+    "direct_skip_duplicate_caption": 7,
     "direct_skip_no_product": 1,
     "direct_image_none": 1
    }
   },
   "last_run": {
-   "at": "2026-12-30T21:36:00+02:00",
+   "at": "2026-12-30T21:41:20+02:00",
    "stats": {
+    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_split": 7,
-    "direct_skip_review": 7,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
+    "lead_new.Mego_Reviews": 2,
+    "direct_split": 10,
+    "skip_on_channel": 1,
+    "direct_skip_review": 5,
+    "direct_image_source_split": 1,
+    "lead_published.Mego_Reviews": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "skip_on_channel": 1,
+    "direct_skip_duplicate_caption": 3,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
     "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "lead_published.AmazonEgyptOffers": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -31917,8 +31932,8 @@
     "t": 1798659030.6276808
    },
    "Mego_Reviews/35238": {
-    "h": "a255dd441be1c92f",
-    "t": 1798659327.3607585
+    "h": "37ac4d635f1648e7",
+    "t": 1798659648.4496546
    },
    "Deals3alMashy/20215": {
     "h": "2d9f887fcc5b9bcb",
@@ -31935,6 +31950,14 @@
    "AmazonEgyptOffers/24797": {
     "h": "4ba406843568d86a",
     "t": 1798659327.3607585
+   },
+   "Mego_Reviews/35239": {
+    "h": "9697000c9546d611",
+    "t": 1798659648.4496546
+   },
+   "Deals3alMashy/20217": {
+    "h": "054f512b25197f1d",
+    "t": 1798659648.4496546
    }
   },
   "done": {
@@ -48900,26 +48923,30 @@
     }
    },
    "Mego_Reviews/35238": {
-    "t": 1798659327.3607585,
+    "t": 1798659648.4496546,
     "deals": {
      "B0BPC5N3G5": {
-      "seg": "0b370e7cefd7e365",
+      "seg": "04bf4e1bb47910ef",
       "price": 221.0
      },
      "B0BPC4XHNR": {
-      "seg": "666ee7e98cc29cc3",
+      "seg": "6173b658cb507ebc",
       "price": 221.0
      },
      "B0BPC9CQRR": {
-      "seg": "dad2bcb7db7c7393",
+      "seg": "368116e50bd83468",
       "price": 221.0
      },
      "B0BPC98KRK": {
-      "seg": "95456533ed7847b2",
+      "seg": "a9175927d2ed7fec",
       "price": 221.0
      },
      "B0FXC6K18X": {
-      "seg": "b75de0f18b6155c2",
+      "seg": "ce6f56bbde8b80c1",
+      "price": 221.0
+     },
+     "B097F4MJLY": {
+      "seg": "47a02e2ee96983f6",
       "price": 221.0
      }
     }
@@ -48963,6 +48990,36 @@
       "price": 221.0
      }
     }
+   },
+   "Mego_Reviews/35239": {
+    "t": 1798659648.4496546,
+    "deals": {
+     "B0FHP1K12W": {
+      "seg": "40f1791a1163f1a5",
+      "price": 400.0
+     },
+     "B0BPC5N3G5": {
+      "seg": "5d69ea7669deb3bf",
+      "price": 400.0
+     },
+     "B0BPC4XHNR": {
+      "seg": "0e9b9cf5ed2b22cc",
+      "price": 400.0
+     },
+     "B097F4MJLY": {
+      "seg": "8f4ad4249f48f07d",
+      "price": 400.0
+     }
+    }
+   },
+   "Deals3alMashy/20217": {
+    "t": 1798659648.4496546,
+    "deals": {
+     "B00HQ7J7SQ": {
+      "seg": "ec71479726c19daa",
+      "price": 237.0
+     }
+    }
    }
   },
   "repairs": {
@@ -49002,28 +49059,6 @@
    }
   },
   "published": {
-   "4289": {
-    "fp": "ميزان بشاشه lcd مصنوع من ستانلس ستيل فضي|174.00",
-    "hash": "68908b2ba83bc2dc",
-    "t": 1798387827.9491308,
-    "asin": "B07F5SCDD3",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07F5SCDD3?tag=offershunte0f-21",
-    "price": 174.0,
-    "list_price": 351.0,
-    "disc": 50
-   },
-   "4290": {
-    "fp": "سكر زمزم 1 كجم|33.95",
-    "hash": "40330ffc4bc7faef",
-    "t": 1798389330.1445527,
-    "asin": "B018QZ9HHM",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B018QZ9HHM?tag=offershunte0f-21",
-    "price": 33.95,
-    "list_price": null,
-    "disc": 0
-   },
    "4291": {
     "fp": null,
     "hash": "d34a3229b6739358",
@@ -54501,6 +54536,28 @@
     "price": 221.0,
     "list_price": null,
     "disc": 0
+   },
+   "4789": {
+    "fp": "طقم دقايه من جونيور للاولاد|400.00",
+    "hash": "0903acfbd49e9e81",
+    "t": 1798659648.4496546,
+    "asin": "B0FHP1K12W",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FHP1K12W?tag=offershunte0f-21",
+    "price": 400.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4790": {
+    "fp": "باشابتشي بورجام حله بالغطاء 1450cc|237.00",
+    "hash": "eb4a89d61e9b25cc",
+    "t": 1798659648.4496546,
+    "asin": "B00HQ7J7SQ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B00HQ7J7SQ?th=1&psc=1&tag=offershunte0f-21",
+    "price": 237.0,
+    "list_price": 266.0,
+    "disc": 10
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -73163,6 +73220,30 @@
    "price": 221.0,
    "t": 1798659327.3607585,
    "asin": "B0BPC5N3G5"
+  },
+  "B0FHP1K12W": {
+   "tokens": [
+    "طقم",
+    "دقايه",
+    "من",
+    "جونيور",
+    "للاولاد"
+   ],
+   "price": 400.0,
+   "t": 1798659648.4496546,
+   "asin": "B0FHP1K12W"
+  },
+  "B00HQ7J7SQ": {
+   "tokens": [
+    "باشابتشي",
+    "بورجام",
+    "حله",
+    "بالغطاء",
+    "1450cc"
+   ],
+   "price": 237.0,
+   "t": 1798659648.4496546,
+   "asin": "B00HQ7J7SQ"
   }
  },
  "price_history": {
