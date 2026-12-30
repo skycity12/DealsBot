@@ -13750,7 +13750,7 @@
   },
   "B075FR8B68": {
    "price": 155.0,
-   "t": 1798372231.9941454
+   "t": 1798635974.9086046
   },
   "B0DSQ2J3YS": {
    "price": 88.0,
@@ -14983,6 +14983,10 @@
   "grp:87a19369f8ed9fcd": {
    "price": 1.0,
    "t": 1798635642.3452866
+  },
+  "B091CZ8LJ8": {
+   "price": 854.0,
+   "t": 1798635935.9243152
   }
  },
  "fps": {
@@ -18403,7 +18407,9 @@
   "كوفي ميكس 2 1 من بونجورنو، علبه 12|71.00": 1798634724.7370677,
   "ديدوس كوكيز الفواكه بالشوفان 16 قطعه|95.00": 1798634724.7370677,
   "شنط ادوات الزينه شنطه غسيل شفافه، شنط مستحضرات|105.00": 1798635329.5047526,
-  "مشروب جوز الهند جهينه باريستا 1 لتر|95.50": 1798635329.5047526
+  "مشروب جوز الهند جهينه باريستا 1 لتر|95.50": 1798635329.5047526,
+  "دفايه ستايل مروحه 2000 واط اسود|854.00": 1798635930.1286101,
+  "محول نانو لاسلكي usb mw150us من ميركوسيس، ابيض،|155.00": 1798635930.1286101
  },
  "leads": {
   "posts": {
@@ -19063,7 +19069,9 @@
    "Deals3alMashy/20169": 1798635329.5047526,
    "AmazonEgyptOffers/24762": 1798635329.5047526,
    "Deals3alMashy/20170": 1798635632.3284311,
-   "AmazonEgyptOffers/24763": 1798635632.3284311
+   "AmazonEgyptOffers/24763": 1798635632.3284311,
+   "Mego_Reviews/35221": 1798635930.1286101,
+   "Deals3alMashy/20171": 1798635930.1286101
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21089,25 +21097,25 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3517,
-    "lead_new.Mego_Reviews": 22,
-    "direct_image_source": 52,
-    "lead_published.Mego_Reviews": 15,
-    "direct_single": 57,
-    "fb_skipped_cap": 59,
-    "lead_read.Deals3alMashy": 3505,
-    "lead_new.Deals3alMashy": 35,
-    "lead_read.EgyDiscounts": 3227,
+    "lead_read.Mego_Reviews": 3537,
+    "lead_new.Mego_Reviews": 23,
+    "direct_image_source": 54,
+    "lead_published.Mego_Reviews": 16,
+    "direct_single": 59,
+    "fb_skipped_cap": 60,
+    "lead_read.Deals3alMashy": 3525,
+    "lead_new.Deals3alMashy": 38,
+    "lead_read.EgyDiscounts": 3243,
     "lead_new.EgyDiscounts": 16,
-    "lead_read.AmazonEgyptOffers": 3660,
-    "lead_new.AmazonEgyptOffers": 61,
+    "lead_read.AmazonEgyptOffers": 3680,
+    "lead_new.AmazonEgyptOffers": 63,
     "lead_published.AmazonEgyptOffers": 13,
-    "direct_deferred_run_cap": 45,
+    "direct_deferred_run_cap": 49,
     "direct_edited_reprocess": 6,
     "skip_on_channel": 35,
     "direct_split": 55,
     "direct_image_source_split": 9,
-    "lead_published.Deals3alMashy": 24,
+    "lead_published.Deals3alMashy": 25,
     "direct_grouped": 5,
     "direct_skip_review": 11,
     "direct_skip_old": 2,
@@ -21119,23 +21127,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T15:00:48+02:00",
+   "at": "2026-12-30T15:06:27+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_split": 3,
-    "skip_on_channel": 2,
-    "direct_skip_review": 1,
+    "lead_new.Deals3alMashy": 3,
+    "lead_published.Deals3alMashy": 1,
+    "fb_skipped_cap": 1,
+    "direct_deferred_run_cap": 4,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_grouped": 1,
-    "fb_skipped_cap": 1
+    "lead_new.AmazonEgyptOffers": 2
    }
   },
   "block_log": [
@@ -31187,6 +31194,14 @@
    "AmazonEgyptOffers/24763": {
     "h": "d0da1223e14df75c",
     "t": 1798635632.3284311
+   },
+   "Mego_Reviews/35221": {
+    "h": "5c78529244a47d27",
+    "t": 1798635930.1286101
+   },
+   "Deals3alMashy/20171": {
+    "h": "40e2470946cc16f4",
+    "t": 1798635930.1286101
    }
   },
   "done": {
@@ -47174,6 +47189,24 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35221": {
+    "t": 1798635930.1286101,
+    "deals": {
+     "B091CZ8LJ8": {
+      "seg": "796e91aed7c2313a",
+      "price": 854.0
+     }
+    }
+   },
+   "Deals3alMashy/20171": {
+    "t": 1798635930.1286101,
+    "deals": {
+     "B075FR8B68": {
+      "seg": "41cffa4ad34e96c9",
+      "price": 155.0
+     }
+    }
    }
   },
   "repairs": {
@@ -47207,28 +47240,6 @@
    }
   },
   "published": {
-   "4215": {
-    "fp": "مناديل تنظيف الاحذيه من الكوش، عبوه واحده 80|27.00",
-    "hash": "8cd367cbbf9d3db7",
-    "t": 1798326927.257648,
-    "asin": "B0DNWY167X",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DNWY167X?psc=1&tag=offershunte0f-21",
-    "price": 27.0,
-    "list_price": 36.0,
-    "disc": 25
-   },
-   "4216": {
-    "fp": "مقشه ومساحه قابله للطي وتعديل|49.00",
-    "hash": "abb077a5cb1c9b50",
-    "t": 1798327230.2085423,
-    "asin": "B0FBS18FW7",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FBS18FW7?th=1&tag=offershunte0f-21",
-    "price": 49.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4217": {
     "fp": "فول سوداني محمص من جافكو، 1 كيلو|143.00",
     "hash": "3b0ee8c62ec5a46d",
@@ -52706,6 +52717,28 @@
     "price": null,
     "list_price": null,
     "disc": 0
+   },
+   "4715": {
+    "fp": "دفايه ستايل مروحه 2000 واط اسود|854.00",
+    "hash": "bf598534fbf4536f",
+    "t": 1798635930.1286101,
+    "asin": "B091CZ8LJ8",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B091CZ8LJ8?th=1&tag=offershunte0f-21",
+    "price": 854.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4716": {
+    "fp": "محول نانو لاسلكي usb mw150us من ميركوسيس، ابيض،|155.00",
+    "hash": "5a068ca7b0c4e8be",
+    "t": 1798635930.1286101,
+    "asin": "B075FR8B68",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B075FR8B68?tag=offershunte0f-21",
+    "price": 155.0,
+    "list_price": 231.0,
+    "disc": 32
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -63738,10 +63771,13 @@
     "usb",
     "mw150us",
     "من",
-    "ميركوسيس"
+    "ميركوسيس",
+    "ابيض",
+    "موديل",
+    "n150"
    ],
    "price": 155.0,
-   "t": 1798372226.794565,
+   "t": 1798635930.1286101,
    "asin": "B075FR8B68"
   },
   "B07G88JZ8L": {
@@ -70285,6 +70321,19 @@
    "price": 95.5,
    "t": 1798635329.5047526,
    "asin": "B0H68FFM8D"
+  },
+  "B091CZ8LJ8": {
+   "tokens": [
+    "دفايه",
+    "ستايل",
+    "مروحه",
+    "2000",
+    "واط",
+    "اسود"
+   ],
+   "price": 854.0,
+   "t": 1798635930.1286101,
+   "asin": "B091CZ8LJ8"
   }
  },
  "price_history": {
