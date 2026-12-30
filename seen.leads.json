@@ -15123,6 +15123,10 @@
   "B07WZMDYTM": {
    "price": 318.0,
    "t": 1798646756.7846165
+  },
+  "B09WB1W7VV": {
+   "price": 168.6,
+   "t": 1798647040.1269417
   }
  },
  "fps": {
@@ -18584,12 +18588,11 @@
   "مضخه ثدي كهرباييه مزدوجه ميد فور مي من|6115.00": 1798646462.3781376,
   "شامبو كيرلي للعنايه بالشعر للاطفال من بيندولين، 300|161.88": 1798646462.3781376,
   "سايل من بندولين للشعر العادي 300 مل|163.10": 1798646728.2900982,
-  "قميص كاجوال طويل من ديفاكتو|318.00": 1798646728.2900982
+  "قميص كاجوال طويل من ديفاكتو|318.00": 1798646728.2900982,
+  "سايل بلسم من بندولين للشعر المجعد 300 مليلتر|168.60": 1798647030.998725
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19918": 1798387827.9491308,
-   "Deals3alMashy/19919": 1798387827.9491308,
    "AmazonEgyptOffers/24595": 1798388131.2925425,
    "Mego_Reviews/35088": 1798388737.596268,
    "AmazonEgyptOffers/24596": 1798389330.1445527,
@@ -19262,7 +19265,9 @@
    "Deals3alMashy/20202": 1798645827.245573,
    "Deals3alMashy/20203": 1798645827.245573,
    "EgyDiscounts/14710": 1798646462.3781376,
-   "AmazonEgyptOffers/24783": 1798646728.2900982
+   "AmazonEgyptOffers/24783": 1798646728.2900982,
+   "EgyDiscounts/14711": 1798647030.998725,
+   "AmazonEgyptOffers/24782": 1798647030.998725
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21288,27 +21293,27 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 4277,
+    "lead_read.Mego_Reviews": 4297,
     "lead_new.Mego_Reviews": 30,
     "direct_image_source": 89,
     "lead_published.Mego_Reviews": 21,
-    "direct_single": 98,
-    "fb_skipped_cap": 100,
-    "lead_read.Deals3alMashy": 4405,
+    "direct_single": 99,
+    "fb_skipped_cap": 101,
+    "lead_read.Deals3alMashy": 4425,
     "lead_new.Deals3alMashy": 71,
-    "lead_read.EgyDiscounts": 3831,
-    "lead_new.EgyDiscounts": 23,
-    "lead_read.AmazonEgyptOffers": 4420,
-    "lead_new.AmazonEgyptOffers": 99,
-    "lead_published.AmazonEgyptOffers": 25,
+    "lead_read.EgyDiscounts": 3847,
+    "lead_new.EgyDiscounts": 24,
+    "lead_read.AmazonEgyptOffers": 4440,
+    "lead_new.AmazonEgyptOffers": 100,
+    "lead_published.AmazonEgyptOffers": 26,
     "direct_deferred_run_cap": 67,
     "direct_edited_reprocess": 8,
-    "skip_on_channel": 75,
-    "direct_split": 89,
-    "direct_image_source_split": 17,
+    "skip_on_channel": 77,
+    "direct_split": 92,
+    "direct_image_source_split": 18,
     "lead_published.Deals3alMashy": 45,
     "direct_grouped": 7,
-    "direct_skip_review": 11,
+    "direct_skip_review": 12,
     "direct_skip_old": 2,
     "direct_skip_duplicate_product": 6,
     "direct_skip_quiet": 3,
@@ -21318,23 +21323,23 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T18:06:04+02:00",
+   "at": "2026-12-30T18:10:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_skip_review": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
+    "lead_new.AmazonEgyptOffers": 1,
     "direct_split": 3,
-    "skip_on_channel": 1,
-    "direct_image_source_split": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_image_source": 1
+    "skip_on_channel": 2,
+    "direct_image_source_split": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -31634,6 +31639,14 @@
    "AmazonEgyptOffers/24783": {
     "h": "c9c6b92ea44ec795",
     "t": 1798646728.2900982
+   },
+   "EgyDiscounts/14711": {
+    "h": "498686ef4ef53585",
+    "t": 1798647030.998725
+   },
+   "AmazonEgyptOffers/24782": {
+    "h": "24cca2066971b68e",
+    "t": 1798647030.998725
    }
   },
   "done": {
@@ -48220,15 +48233,19 @@
     }
    },
    "AmazonEgyptOffers/24782": {
-    "t": 1798646728.2900982,
+    "t": 1798647030.998725,
     "deals": {
      "B09WB1MVR3": {
-      "seg": "bbb89aceb33d520b",
+      "seg": "7745f0f656607a9d",
       "price": 161.88
      },
      "B0CGPYWVZ3": {
-      "seg": "bacc1340069067b2",
+      "seg": "7820806d87b1e10c",
       "price": 163.1
+     },
+     "B09WB1W7VV": {
+      "seg": "1b0ccb37cb1933f4",
+      "price": 168.6
      }
     }
    },
@@ -48238,6 +48255,15 @@
      "B07WZMDYTM": {
       "seg": "6be6d01d2d6d2ef2",
       "price": 318.0
+     }
+    }
+   },
+   "EgyDiscounts/14711": {
+    "t": 1798647030.998725,
+    "deals": {
+     "B00ZH48I2Q": {
+      "seg": "06db43cd27388d88",
+      "price": 3500.0
      }
     }
    }
@@ -48273,17 +48299,6 @@
    }
   },
   "published": {
-   "4258": {
-    "fp": "سمارت واتش infinix xwatch h4 موديل xw4l|839.00",
-    "hash": "f8ad1deb7fd2b174",
-    "t": 1798376129.8076386,
-    "asin": "B0FHKPPJNP",
-    "img": "amazon",
-    "link": "https://www.amazon.eg/dp/B0FHKPPJNP?th=1&tag=offershunte0f-21",
-    "price": 839.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4259": {
     "fp": "غراء خشب ممتاز بولبوند من فيفيكول 900 جم|68.00",
     "hash": "a169bc15cda36cb9",
@@ -53770,6 +53785,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B07WZMDYTM?th=1&psc=1&tag=offershunte0f-21",
     "price": 318.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4758": {
+    "fp": "سايل بلسم من بندولين للشعر المجعد 300 مليلتر|168.60",
+    "hash": "9aa3c4120142ff70",
+    "t": 1798647030.998725,
+    "asin": "B09WB1W7VV",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B09WB1W7VV?tag=offershunte0f-21",
+    "price": 168.6,
     "list_price": null,
     "disc": 0
    }
@@ -72021,6 +72047,21 @@
    "price": 318.0,
    "t": 1798646728.2900982,
    "asin": "B07WZMDYTM"
+  },
+  "B09WB1W7VV": {
+   "tokens": [
+    "سايل",
+    "بلسم",
+    "من",
+    "بندولين",
+    "للشعر",
+    "المجعد",
+    "300",
+    "مليلتر"
+   ],
+   "price": 168.6,
+   "t": 1798647030.998725,
+   "asin": "B09WB1W7VV"
   }
  },
  "price_history": {
