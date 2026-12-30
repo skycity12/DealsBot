@@ -15191,6 +15191,10 @@
   "B0H6GP5MYH": {
    "price": 115.0,
    "t": 1798656039.5153213
+  },
+  "B0FJ8ZS3X5": {
+   "price": 30.0,
+   "t": 1798656336.752551
   }
  },
  "fps": {
@@ -18674,7 +18678,8 @@
   "مكمل غذايي فيتا كير magnecalm عدد 30 كبسوله|510.00": 1798653630.8327765,
   "شاشه هاير 50 بوصه 4k uhd 60hz موديل|15200.00": 1798654531.7342167,
   "باور بانك سلكي من راف باور بقوه 20|1319.00": 1798655430.711135,
-  "طقم بانتي بيكيني كوكيز 3 قطع من كارينا|115.00": 1798656033.2208378
+  "طقم بانتي بيكيني كوكيز 3 قطع من كارينا|115.00": 1798656033.2208378,
+  "كريم عين ناتشورال جلو للعنايه بالبشره من ايفا،|30.00": 1798656331.369793
  },
  "leads": {
   "posts": {
@@ -19342,7 +19347,8 @@
    "EgyDiscounts/14715": 1798654831.0645978,
    "Mego_Reviews/35232": 1798655430.711135,
    "Mego_Reviews/35233": 1798656033.2208378,
-   "AmazonEgyptOffers/24791": 1798656033.2208378
+   "AmazonEgyptOffers/24791": 1798656033.2208378,
+   "Mego_Reviews/35234": 1798656331.369793
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21368,17 +21374,17 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 4897,
-    "lead_new.Mego_Reviews": 35,
-    "direct_image_source": 105,
-    "lead_published.Mego_Reviews": 25,
-    "direct_single": 121,
-    "fb_skipped_cap": 123,
-    "lead_read.Deals3alMashy": 5025,
+    "lead_read.Mego_Reviews": 4917,
+    "lead_new.Mego_Reviews": 36,
+    "direct_image_source": 106,
+    "lead_published.Mego_Reviews": 26,
+    "direct_single": 122,
+    "fb_skipped_cap": 124,
+    "lead_read.Deals3alMashy": 5045,
     "lead_new.Deals3alMashy": 84,
-    "lead_read.EgyDiscounts": 4333,
+    "lead_read.EgyDiscounts": 4350,
     "lead_new.EgyDiscounts": 32,
-    "lead_read.AmazonEgyptOffers": 5040,
+    "lead_read.AmazonEgyptOffers": 5060,
     "lead_new.AmazonEgyptOffers": 112,
     "lead_published.AmazonEgyptOffers": 32,
     "direct_deferred_run_cap": 76,
@@ -21400,7 +21406,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T20:40:54+02:00",
+   "at": "2026-12-30T20:45:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
@@ -21413,8 +21419,7 @@
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "skip_on_channel": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -31830,6 +31835,10 @@
    "AmazonEgyptOffers/24791": {
     "h": "07cae4dc7b75081b",
     "t": 1798656033.2208378
+   },
+   "Mego_Reviews/35234": {
+    "h": "2185d39b49e8b22c",
+    "t": 1798656331.369793
    }
   },
   "done": {
@@ -48703,6 +48712,15 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35234": {
+    "t": 1798656331.369793,
+    "deals": {
+     "B0FJ8ZS3X5": {
+      "seg": "0470490da22ffd25",
+      "price": 30.0
+     }
+    }
    }
   },
   "repairs": {
@@ -48742,17 +48760,6 @@
    }
   },
   "published": {
-   "4282": {
-    "fp": "ستاير تعتيم عازله للحراره بملمس قطيفه ناعم مع|881.00",
-    "hash": "339433d42b17d8ec",
-    "t": 1798384842.6505697,
-    "asin": "B0DF6LF54F",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DF6LF54F?th=1&tag=offershunte0f-21",
-    "price": 881.0,
-    "list_price": 1160.0,
-    "disc": 24
-   },
    "4283": {
     "fp": "طقم اواني الطبخ من ماستر الزنوكي، مطلي بالجرانيت|9283.00",
     "hash": "54abab37cd74d389",
@@ -54241,6 +54248,17 @@
     "price": 115.0,
     "list_price": null,
     "disc": 0
+   },
+   "4782": {
+    "fp": "كريم عين ناتشورال جلو للعنايه بالبشره من ايفا،|30.00",
+    "hash": "c33137ab4112a906",
+    "t": 1798656331.369793,
+    "asin": "B0FJ8ZS3X5",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FJ8ZS3X5?th=1&tag=offershunte0f-21",
+    "price": 30.0,
+    "list_price": 55.0,
+    "disc": 45
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -72788,6 +72806,23 @@
    "price": 115.0,
    "t": 1798656033.2208378,
    "asin": "B0H6GP5MYH"
+  },
+  "B0FJ8ZS3X5": {
+   "tokens": [
+    "كريم",
+    "عين",
+    "ناتشورال",
+    "جلو",
+    "للعنايه",
+    "بالبشره",
+    "من",
+    "ايفا",
+    "15",
+    "جرام"
+   ],
+   "price": 30.0,
+   "t": 1798656331.369793,
+   "asin": "B0FJ8ZS3X5"
   }
  },
  "price_history": {
