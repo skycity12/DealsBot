@@ -15331,6 +15331,10 @@
   "B0CL37V1YH": {
    "price": 37.0,
    "t": 1798665636.6840127
+  },
+  "B0FLB9BY27": {
+   "price": 45.0,
+   "t": 1798666237.7238283
   }
  },
  "fps": {
@@ -18853,12 +18857,12 @@
   "جل غسيل 3 6 كيلوجرام|660.00": 1798664730.5950446,
   "3 بانتي نسايي من ديفاكتو|182.00": 1798665030.9129229,
   "غسول الوجه ومزيل المكياج، مع الزبادي والخيار من|40.00": 1798665030.9129229,
-  "غسول الوجه ناتشورال جلو للبشره العاديه الي الجافه|37.00": 1798665628.111643
+  "غسول الوجه ناتشورال جلو للبشره العاديه الي الجافه|37.00": 1798665628.111643,
+  "علبتين مناديل سحب 3 طبقات 500 منديل من|45.00": 1798666231.1408377
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14622": 1798415136.269829,
-   "AmazonEgyptOffers/24610": 1798407041.9282668,
    "AmazonEgyptOffers/24611": 1798407331.5476441,
    "AmazonEgyptOffers/24612": 1798407331.5476441,
    "AmazonEgyptOffers/24613": 1798407630.7717369,
@@ -19557,7 +19561,8 @@
    "Mego_Reviews/35249": 1798665030.9129229,
    "EgyDiscounts/14722": 1798665030.9129229,
    "EgyDiscounts/14723": 1798665298.4334505,
-   "EgyDiscounts/14724": 1798665628.111643
+   "EgyDiscounts/14724": 1798665628.111643,
+   "Mego_Reviews/35250": 1798666231.1408377
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21583,17 +21588,17 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 5577,
-    "lead_new.Mego_Reviews": 54,
-    "direct_image_source": 133,
-    "lead_published.Mego_Reviews": 40,
-    "direct_single": 161,
-    "fb_skipped_cap": 163,
-    "lead_read.Deals3alMashy": 5785,
+    "lead_read.Mego_Reviews": 5597,
+    "lead_new.Mego_Reviews": 55,
+    "direct_image_source": 134,
+    "lead_published.Mego_Reviews": 41,
+    "direct_single": 162,
+    "fb_skipped_cap": 164,
+    "lead_read.Deals3alMashy": 5805,
     "lead_new.Deals3alMashy": 115,
-    "lead_read.EgyDiscounts": 4919,
+    "lead_read.EgyDiscounts": 4937,
     "lead_new.EgyDiscounts": 49,
-    "lead_read.AmazonEgyptOffers": 5720,
+    "lead_read.AmazonEgyptOffers": 5740,
     "lead_new.AmazonEgyptOffers": 128,
     "lead_published.AmazonEgyptOffers": 36,
     "direct_deferred_run_cap": 97,
@@ -21617,10 +21622,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T23:25:32+02:00",
+   "at": "2026-12-30T23:30:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
@@ -32270,6 +32279,10 @@
    "EgyDiscounts/14724": {
     "h": "0692f160ae07169a",
     "t": 1798665628.111643
+   },
+   "Mego_Reviews/35250": {
+    "h": "bdfde432140d43a8",
+    "t": 1798666231.1408377
    }
   },
   "done": {
@@ -49748,6 +49761,15 @@
       "price": 37.0
      }
     }
+   },
+   "Mego_Reviews/35250": {
+    "t": 1798666231.1408377,
+    "deals": {
+     "B0FLB9BY27": {
+      "seg": "80709f6f1d6f8dba",
+      "price": 45.0
+     }
+    }
    }
   },
   "repairs": {
@@ -49787,17 +49809,6 @@
    }
   },
   "published": {
-   "4322": {
-    "fp": "جهاز ستيم شوت من بيسيل جهاز تنظيف بالبخار|4550.00",
-    "hash": "16428d59346170ae",
-    "t": 1798400731.976815,
-    "asin": "B01M3PWG8U",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B01M3PWG8U?psc=1&tag=offershunte0f-21",
-    "price": 4550.0,
-    "list_price": 6999.0,
-    "disc": 34
-   },
    "4323": {
     "fp": "جل استحمام من دوش 1 لتر، ارجواني|74.00",
     "hash": "016452c493b8b91a",
@@ -55284,6 +55295,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CL37V1YH?tag=offershunte0f-21",
     "price": 37.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4822": {
+    "fp": "علبتين مناديل سحب 3 طبقات 500 منديل من|45.00",
+    "hash": "06f932a7f8a5ad26",
+    "t": 1798666231.1408377,
+    "asin": "B0FLB9BY27",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FLB9BY27?th=1&tag=offershunte0f-21",
+    "price": 45.0,
     "list_price": null,
     "disc": 0
    }
@@ -74404,6 +74426,21 @@
    "price": 37.0,
    "t": 1798665628.111643,
    "asin": "B0CL37V1YH"
+  },
+  "B0FLB9BY27": {
+   "tokens": [
+    "علبتين",
+    "مناديل",
+    "سحب",
+    "طبقات",
+    "500",
+    "منديل",
+    "من",
+    "papia"
+   ],
+   "price": 45.0,
+   "t": 1798666231.1408377,
+   "asin": "B0FLB9BY27"
   }
  },
  "price_history": {
