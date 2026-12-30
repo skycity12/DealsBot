@@ -15027,6 +15027,10 @@
   "B0GX6RN3DS": {
    "price": 438.0,
    "t": 1798638644.663196
+  },
+  "B0FTZGZBPJ": {
+   "price": 228.0,
+   "t": 1798638935.552889
   }
  },
  "fps": {
@@ -18461,11 +18465,11 @@
   "كوتشي التيميت شو ultimashow من اديداس|1892.00": 1798638331.0493004,
   "طقم اواني طهي تركي جرانيت متكامل مكون من|4854.00": 1798638331.0493004,
   "منظم سله منزلق تحت الخزانه من ميلند دي،|281.00": 1798638628.3831766,
-  "مقاس 6 سنين|438.00": 1798638628.3831766
+  "مقاس 6 سنين|438.00": 1798638628.3831766,
+  "هودي للرجال كبير الحجم بياقه منخفضه وسوسته علي|228.00": 1798638929.47156
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19905": 1798379728.4075692,
    "AmazonEgyptOffers/24587": 1798380029.959091,
    "AmazonEgyptOffers/24588": 1798380933.474037,
    "AmazonEgyptOffers/24589": 1798380933.474037,
@@ -19128,7 +19132,9 @@
    "Deals3alMashy/20180": 1798638331.0493004,
    "Deals3alMashy/20181": 1798638628.3831766,
    "Deals3alMashy/20182": 1798638628.3831766,
-   "Deals3alMashy/20183": 1798638628.3831766
+   "Deals3alMashy/20183": 1798638628.3831766,
+   "Deals3alMashy/20184": 1798638929.47156,
+   "Deals3alMashy/20185": 1798638929.47156
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21154,25 +21160,25 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3717,
+    "lead_read.Mego_Reviews": 3737,
     "lead_new.Mego_Reviews": 26,
-    "direct_image_source": 63,
+    "direct_image_source": 64,
     "lead_published.Mego_Reviews": 19,
-    "direct_single": 71,
-    "fb_skipped_cap": 73,
-    "lead_read.Deals3alMashy": 3705,
-    "lead_new.Deals3alMashy": 49,
-    "lead_read.EgyDiscounts": 3387,
+    "direct_single": 72,
+    "fb_skipped_cap": 74,
+    "lead_read.Deals3alMashy": 3725,
+    "lead_new.Deals3alMashy": 51,
+    "lead_read.EgyDiscounts": 3403,
     "lead_new.EgyDiscounts": 18,
-    "lead_read.AmazonEgyptOffers": 3860,
+    "lead_read.AmazonEgyptOffers": 3880,
     "lead_new.AmazonEgyptOffers": 70,
     "lead_published.AmazonEgyptOffers": 15,
     "direct_deferred_run_cap": 52,
     "direct_edited_reprocess": 6,
-    "skip_on_channel": 50,
+    "skip_on_channel": 51,
     "direct_split": 70,
     "direct_image_source_split": 12,
-    "lead_published.Deals3alMashy": 32,
+    "lead_published.Deals3alMashy": 33,
     "direct_grouped": 6,
     "direct_skip_review": 11,
     "direct_skip_old": 2,
@@ -21184,17 +21190,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T15:50:55+02:00",
+   "at": "2026-12-30T15:55:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_skip_duplicate_product": 1,
+    "lead_new.Deals3alMashy": 2,
+    "skip_on_channel": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -31338,6 +31344,14 @@
    "Deals3alMashy/20183": {
     "h": "e38143a08c5ad555",
     "t": 1798638628.3831766
+   },
+   "Deals3alMashy/20184": {
+    "h": "4932c2f0adba51e1",
+    "t": 1798638929.47156
+   },
+   "Deals3alMashy/20185": {
+    "h": "ac32f21d2fb857b6",
+    "t": 1798638929.47156
    }
   },
   "done": {
@@ -47555,6 +47569,24 @@
       "price": 438.0
      }
     }
+   },
+   "Deals3alMashy/20184": {
+    "t": 1798638929.47156,
+    "deals": {
+     "B0CYLVY99Y": {
+      "seg": "f47e6aea7b5d497c",
+      "price": 1892.0
+     }
+    }
+   },
+   "Deals3alMashy/20185": {
+    "t": 1798638929.47156,
+    "deals": {
+     "B0FTZGZBPJ": {
+      "seg": "7366dc6666a4e384",
+      "price": 228.0
+     }
+    }
    }
   },
   "repairs": {
@@ -47588,17 +47620,6 @@
    }
   },
   "published": {
-   "4230": {
-    "fp": "مشروب طاقه من ريد بول 250 مل|51.00",
-    "hash": "b75386e4ce031227",
-    "t": 1798365925.5182104,
-    "asin": "B0013G3I7W",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0013G3I7W?tag=offershunte0f-21",
-    "price": 51.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4231": {
     "fp": "قهوه فرنسيه من ابو عوف، 200 جرام|176.00",
     "hash": "790fca10a6a4b9c7",
@@ -53087,6 +53108,17 @@
     "price": 438.0,
     "list_price": 899.0,
     "disc": 51
+   },
+   "4730": {
+    "fp": "هودي للرجال كبير الحجم بياقه منخفضه وسوسته علي|228.00",
+    "hash": "e6131ce7c9cb3080",
+    "t": 1798638929.47156,
+    "asin": "B0FTZGZBPJ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FTZGZBPJ?th=1&psc=1&tag=offershunte0f-21",
+    "price": 228.0,
+    "list_price": 650.0,
+    "disc": 64
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -70871,6 +70903,24 @@
    "price": 438.0,
    "t": 1798638628.3831766,
    "asin": "B0GX6RN3DS"
+  },
+  "B0FTZGZBPJ": {
+   "tokens": [
+    "هودي",
+    "للرجال",
+    "كبير",
+    "الحجم",
+    "بياقه",
+    "منخفضه",
+    "وسوسته",
+    "علي",
+    "الصدر",
+    "من",
+    "سيزر"
+   ],
+   "price": 228.0,
+   "t": 1798638929.47156,
+   "asin": "B0FTZGZBPJ"
   }
  },
  "price_history": {
