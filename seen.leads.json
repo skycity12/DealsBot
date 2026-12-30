@@ -14919,6 +14919,14 @@
   "B0CZ9JK5C7": {
    "price": 904.0,
    "t": 1798627574.880321
+  },
+  "B0C7RJ8XLZ": {
+   "price": 142.0,
+   "t": 1798628148.1563685
+  },
+  "B09N72NVTN": {
+   "price": 351.0,
+   "t": 1798628159.109233
   }
  },
  "fps": {
@@ -18319,11 +18327,12 @@
   "مسحوق غسيل من فيلفيتا، جل برايحه العود الشرقي،|150.00": 1798624242.519486,
   "طقم اواني طهي جرانيت 14 قطعه من master|4940.00": 1798626629.0220318,
   "مناشف الوجه اليوميه من ديلفا، 3 قطع، 150|28.00": 1798627530.899505,
-  "sk 2304 ماكينه زبادي 7كوب|904.00": 1798627530.899505
+  "sk 2304 ماكينه زبادي 7كوب|904.00": 1798627530.899505,
+  "سمن نباتي من كريستال، صلب بنكهه محايده، ابيض|142.00": 1798628142.819302,
+  "مجموعه علاج الحجامه من ديكاكو علاج تدليك احترافي|351.00": 1798628142.819302
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19881": 1798368930.1661656,
    "Deals3alMashy/19882": 1798369230.710863,
    "EgyDiscounts/14596": 1798369828.0598047,
    "EgyDiscounts/14597": 1798369828.0598047,
@@ -18970,7 +18979,9 @@
    "EgyDiscounts/14695": 1798626032.8696766,
    "Mego_Reviews/35216": 1798626629.0220318,
    "Deals3alMashy/20153": 1798627530.899505,
-   "Deals3alMashy/20154": 1798627530.899505
+   "Deals3alMashy/20154": 1798627530.899505,
+   "Deals3alMashy/20155": 1798628142.819302,
+   "Deals3alMashy/20156": 1798628142.819302
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20996,25 +21007,25 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 2997,
+    "lead_read.Mego_Reviews": 3017,
     "lead_new.Mego_Reviews": 18,
-    "direct_image_source": 29,
+    "direct_image_source": 31,
     "lead_published.Mego_Reviews": 12,
-    "direct_single": 33,
-    "fb_skipped_cap": 34,
-    "lead_read.Deals3alMashy": 2985,
-    "lead_new.Deals3alMashy": 18,
-    "lead_read.EgyDiscounts": 2806,
-    "lead_new.EgyDiscounts": 5,
-    "lead_read.AmazonEgyptOffers": 3140,
+    "direct_single": 35,
+    "fb_skipped_cap": 36,
+    "lead_read.Deals3alMashy": 3005,
+    "lead_new.Deals3alMashy": 20,
+    "lead_read.EgyDiscounts": 2822,
+    "lead_new.EgyDiscounts": 6,
+    "lead_read.AmazonEgyptOffers": 3160,
     "lead_new.AmazonEgyptOffers": 51,
     "lead_published.AmazonEgyptOffers": 10,
-    "direct_deferred_run_cap": 41,
+    "direct_deferred_run_cap": 42,
     "direct_edited_reprocess": 4,
     "skip_on_channel": 18,
     "direct_split": 22,
     "direct_image_source_split": 7,
-    "lead_published.Deals3alMashy": 11,
+    "lead_published.Deals3alMashy": 13,
     "direct_grouped": 4,
     "direct_skip_review": 2,
     "direct_skip_old": 2,
@@ -21025,14 +21036,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T12:50:45+02:00",
+   "at": "2026-12-30T12:56:08+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -30942,6 +30958,14 @@
    "Deals3alMashy/20154": {
     "h": "8f7f91f00f91d3f4",
     "t": 1798627530.899505
+   },
+   "Deals3alMashy/20155": {
+    "h": "a6780089ae1bcc88",
+    "t": 1798628142.819302
+   },
+   "Deals3alMashy/20156": {
+    "h": "97b442f121415e04",
+    "t": 1798628142.819302
    }
   },
   "done": {
@@ -46533,6 +46557,24 @@
       "price": 904.0
      }
     }
+   },
+   "Deals3alMashy/20155": {
+    "t": 1798628142.819302,
+    "deals": {
+     "B0C7RJ8XLZ": {
+      "seg": "1b53840c7833b9d9",
+      "price": 142.0
+     }
+    }
+   },
+   "Deals3alMashy/20156": {
+    "t": 1798628142.819302,
+    "deals": {
+     "B09N72NVTN": {
+      "seg": "19d3f5725ed2f403",
+      "price": 351.0
+     }
+    }
    }
   },
   "repairs": {
@@ -46566,28 +46608,6 @@
    }
   },
   "published": {
-   "4190": {
-    "fp": null,
-    "hash": "5d1b49848607a0f7",
-    "t": 1798315826.9598777,
-    "asin": "grp:791f93f063ce5e8b",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=B0BZRXKDPC%7CB087TTC9SN%7CB08MVQBRYK%7CB0B9LRN5Z6%7CB0F3XMB9XF%7CB08WJMRLWL%7CB0D914LQBH%7CB08WJKRXCM%7CB0CKXX66CF%7CB08MVSFDMY%7CB0DMPB4QJJ%7CB0B49Y92DB%7CB0CL4Q9GMY%7CB08WJMBH3C%7CB09R4V4LQT%7CB097DYY5T2%7CB09KM6ZL3W%7CB0DKFPJF5N%7CB07G85HNQT%7CB0FHQH4PLD%7CB01N7HPTHR%7CB0D6TDNZMT%7CB0D967CXLX%7CB0GL9CLHRL%7CB08WJNCX3Y%7CB0C11491W6%7CB0CGFC1JNF%7CB08WJNMWX5%7CB0BQHD1CYG%7CB0HM75FNV3%7CB07G88G1WW%7CB0BHZND6JK%7CB08WJS8BD1%7CB0H71LRVPR%7CB0CD61BQ8M%7CB08ZNTDX38%7CB07G8KWL8G%7CB0D1M1Y67T%7CB08WJKLS2D%7CB08WJJK68J%7CB0GTQP2MML%7CB0BH4QCVGP%7CB07CF4MH9V%7CB07BZ265BB%7CB07CBHXPJY%7CB07BYTSCY8%7CB07FZMDL1X%7CB07BZ448QJ%7CB07NF59M2J%7CB07G8946S4%7CB0GNZJ7B38%7CB09R4SWV5F%7CB0GH2GN43N%7CB0CF1Z9JLM%7CB0FM8FZ3LD%7CB08YY124PT%7CB0B9LQ6Z3K%7CB0B9LRCM74%7CB0B9LQ344D%7CB0B9LRN5Z6%7CB08WJL8QKW%7CB08WJL9CPW%7CB0DZVWN6Z1%7CB0DZXNH71G%7CB0DZVWTN7N%7CB0DKFPJF5N&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&hidden-keywords=B0BZRXKDPC%7CB087TTC9SN%7CB08MVQBRYK%7CB0B9LRN5Z6%7CB0F3XMB9XF%7CB08WJMRLWL%7CB0D914LQBH%7CB08WJKRXCM%7CB0CKXX66CF%7CB08MVSFDMY%7CB0DMPB4QJJ%7CB0B49Y92DB%7CB0CL4Q9GMY%7CB08WJMBH3C%7CB09R4V4LQT%7CB097DYY5T2%7CB09KM6ZL3W%7CB0DKFPJF5N%7CB07G85HNQT%7CB0FHQH4PLD%7CB01N7HPTHR%7CB0D6TDNZMT%7CB0D967CXLX%7CB0GL9CLHRL%7CB08WJNCX3Y%7CB0C11491W6%7CB0CGFC1JNF%7CB08WJNMWX5%7CB0BQHD1CYG%7CB0HM75FNV3%7CB07G88G1WW%7CB0BHZND6JK%7CB08WJS8BD1%7CB0H71LRVPR%7CB0CD61BQ8M%7CB08ZNTDX38%7CB07G8KWL8G%7CB0D1M1Y67T%7CB08WJKLS2D%7CB08WJJK68J%7CB0GTQP2MML%7CB0BH4QCVGP%7CB07CF4MH9V%7CB07BZ265BB%7CB07CBHXPJY%7CB07BYTSCY8%7CB07FZMDL1X%7CB07BZ448QJ%7CB07NF59M2J%7CB07G8946S4%7CB0GNZJ7B38%7CB09R4SWV5F%7CB0GH2GN43N%7CB0CF1Z9JLM%7CB0FM8FZ3LD%7CB08YY124PT%7CB0B9LQ6Z3K%7CB0B9LRCM74%7CB0B9LQ344D%7CB0B9LRN5Z6%7CB08WJL8QKW%7CB08WJL9CPW%7CB0DZVWN6Z1%7CB0DZXNH71G%7CB0DZVWTN7N%7CB0DKFPJF5N&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
-   "4191": {
-    "fp": "تكييف فريش سمارت سبليت انفرتر بارد وساخن قوه|21303.00",
-    "hash": "3e5fc7b898c94e3d",
-    "t": 1798317355.7572248,
-    "asin": "B0GHSMWQ3S",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GHSMWQ3S?tag=offershunte0f-21",
-    "price": 21303.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4192": {
     "fp": "قميص للرجال من astk|223.00",
     "hash": "88bd5fff0000af5e",
@@ -52065,6 +52085,28 @@
     "price": 904.0,
     "list_price": 1117.0,
     "disc": 19
+   },
+   "4690": {
+    "fp": "سمن نباتي من كريستال، صلب بنكهه محايده، ابيض|142.00",
+    "hash": "66bb03cf17b9a9d3",
+    "t": 1798628142.819302,
+    "asin": "B0C7RJ8XLZ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0C7RJ8XLZ?tag=offershunte0f-21",
+    "price": 142.0,
+    "list_price": 185.0,
+    "disc": 23
+   },
+   "4691": {
+    "fp": "مجموعه علاج الحجامه من ديكاكو علاج تدليك احترافي|351.00",
+    "hash": "28a923f36a074f38",
+    "t": 1798628142.819302,
+    "asin": "B09N72NVTN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09N72NVTN?tag=offershunte0f-21",
+    "price": 351.0,
+    "list_price": 445.0,
+    "disc": 21
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -69356,6 +69398,56 @@
    "price": 904.0,
    "t": 1798627530.899505,
    "asin": "B0CZ9JK5C7"
+  },
+  "B0C7RJ8XLZ": {
+   "tokens": [
+    "سمن",
+    "نباتي",
+    "من",
+    "كريستال",
+    "صلب",
+    "بنكهه",
+    "محايده",
+    "ابيض",
+    "نباتي",
+    "هيدروجينيتد",
+    "عبوه",
+    "كجم"
+   ],
+   "price": 142.0,
+   "t": 1798628142.819302,
+   "asin": "B0C7RJ8XLZ"
+  },
+  "B09N72NVTN": {
+   "tokens": [
+    "مجموعه",
+    "علاج",
+    "الحجامه",
+    "من",
+    "ديكاكو",
+    "علاج",
+    "تدليك",
+    "احترافي",
+    "بالحجامه",
+    "باستخدام",
+    "شفط",
+    "الفراغ",
+    "المصنوع",
+    "من",
+    "السيليكون",
+    "لمنع",
+    "السيلوليت",
+    "والام",
+    "عضلات",
+    "الوجه",
+    "استرخاء",
+    "اللفافه",
+    "والجسم",
+    "قطع"
+   ],
+   "price": 351.0,
+   "t": 1798628142.819302,
+   "asin": "B09N72NVTN"
   }
  },
  "price_history": {
