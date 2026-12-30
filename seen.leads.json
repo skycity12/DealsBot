@@ -14987,6 +14987,14 @@
   "B091CZ8LJ8": {
    "price": 854.0,
    "t": 1798635935.9243152
+  },
+  "B0DV9PKHSP": {
+   "price": 36.0,
+   "t": 1798636237.6017618
+  },
+  "B098PJMC16": {
+   "price": 11.99,
+   "t": 1798636248.694588
   }
  },
  "fps": {
@@ -18409,11 +18417,12 @@
   "شنط ادوات الزينه شنطه غسيل شفافه، شنط مستحضرات|105.00": 1798635329.5047526,
   "مشروب جوز الهند جهينه باريستا 1 لتر|95.50": 1798635329.5047526,
   "دفايه ستايل مروحه 2000 واط اسود|854.00": 1798635930.1286101,
-  "محول نانو لاسلكي usb mw150us من ميركوسيس، ابيض،|155.00": 1798635930.1286101
+  "محول نانو لاسلكي usb mw150us من ميركوسيس، ابيض،|155.00": 1798635930.1286101,
+  "تمارا 660 منديل|36.00": 1798636232.002002,
+  "مشروب فانتا برتقال 300 مل|11.99": 1798636232.002002
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19895": 1798377043.2246866,
    "Mego_Reviews/35078": 1798377629.7175639,
    "Mego_Reviews/35079": 1798377629.7175639,
    "Deals3alMashy/19896": 1798377929.1826477,
@@ -19071,7 +19080,10 @@
    "Deals3alMashy/20170": 1798635632.3284311,
    "AmazonEgyptOffers/24763": 1798635632.3284311,
    "Mego_Reviews/35221": 1798635930.1286101,
-   "Deals3alMashy/20171": 1798635930.1286101
+   "Deals3alMashy/20171": 1798635930.1286101,
+   "Deals3alMashy/20172": 1798636232.002002,
+   "Deals3alMashy/20173": 1798636232.002002,
+   "AmazonEgyptOffers/24764": 1798636232.002002
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21097,25 +21109,25 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3537,
+    "lead_read.Mego_Reviews": 3557,
     "lead_new.Mego_Reviews": 23,
-    "direct_image_source": 54,
+    "direct_image_source": 56,
     "lead_published.Mego_Reviews": 16,
-    "direct_single": 59,
-    "fb_skipped_cap": 60,
-    "lead_read.Deals3alMashy": 3525,
-    "lead_new.Deals3alMashy": 38,
-    "lead_read.EgyDiscounts": 3243,
+    "direct_single": 61,
+    "fb_skipped_cap": 62,
+    "lead_read.Deals3alMashy": 3545,
+    "lead_new.Deals3alMashy": 40,
+    "lead_read.EgyDiscounts": 3259,
     "lead_new.EgyDiscounts": 16,
-    "lead_read.AmazonEgyptOffers": 3680,
-    "lead_new.AmazonEgyptOffers": 63,
-    "lead_published.AmazonEgyptOffers": 13,
-    "direct_deferred_run_cap": 49,
+    "lead_read.AmazonEgyptOffers": 3700,
+    "lead_new.AmazonEgyptOffers": 65,
+    "lead_published.AmazonEgyptOffers": 14,
+    "direct_deferred_run_cap": 50,
     "direct_edited_reprocess": 6,
-    "skip_on_channel": 35,
+    "skip_on_channel": 36,
     "direct_split": 55,
     "direct_image_source_split": 9,
-    "lead_published.Deals3alMashy": 25,
+    "lead_published.Deals3alMashy": 26,
     "direct_grouped": 5,
     "direct_skip_review": 11,
     "direct_skip_old": 2,
@@ -21127,22 +21139,23 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T15:06:27+02:00",
+   "at": "2026-12-30T15:10:57+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
     "lead_published.Deals3alMashy": 1,
-    "fb_skipped_cap": 1,
-    "direct_deferred_run_cap": 4,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2
+    "lead_new.AmazonEgyptOffers": 2,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -31202,6 +31215,18 @@
    "Deals3alMashy/20171": {
     "h": "40e2470946cc16f4",
     "t": 1798635930.1286101
+   },
+   "Deals3alMashy/20172": {
+    "h": "8fd576ab7b881695",
+    "t": 1798636232.002002
+   },
+   "Deals3alMashy/20173": {
+    "h": "4f3fb0c8c2147078",
+    "t": 1798636232.002002
+   },
+   "AmazonEgyptOffers/24764": {
+    "h": "ed0c4072a32f3fa4",
+    "t": 1798636232.002002
    }
   },
   "done": {
@@ -47207,6 +47232,33 @@
       "price": 155.0
      }
     }
+   },
+   "Deals3alMashy/20172": {
+    "t": 1798636232.002002,
+    "deals": {
+     "B0DV9PKHSP": {
+      "seg": "f7f4194de0e76168",
+      "price": 36.0
+     }
+    }
+   },
+   "Deals3alMashy/20173": {
+    "t": 1798636232.002002,
+    "deals": {
+     "B0H23KXC4N": {
+      "seg": "8f28e13c085c51d7",
+      "price": 86.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24764": {
+    "t": 1798636232.002002,
+    "deals": {
+     "B098PJMC16": {
+      "seg": "e4a14e2a26228ad6",
+      "price": 11.99
+     }
+    }
    }
   },
   "repairs": {
@@ -47240,28 +47292,6 @@
    }
   },
   "published": {
-   "4217": {
-    "fp": "فول سوداني محمص من جافكو، 1 كيلو|143.00",
-    "hash": "3b0ee8c62ec5a46d",
-    "t": 1798327230.2085423,
-    "asin": "B0CVXTXJ9J",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0CVXTXJ9J?psc=1&tag=offershunte0f-21",
-    "price": 143.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4218": {
-    "fp": "لحاف فايبر مبطن قماش قطني من بينجوين 260|1028.00",
-    "hash": "c330154e0b150a84",
-    "t": 1798327536.2222986,
-    "asin": "B0CJRLRMN2",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CJRLRMN2?th=1&tag=offershunte0f-21",
-    "price": 1028.0,
-    "list_price": 2800.0,
-    "disc": 63
-   },
    "4219": {
     "fp": "مروحه شفاط زجاج من هيرفي فينتو، 220 240|470.00",
     "hash": "6dc398818d1fa236",
@@ -52739,6 +52769,28 @@
     "price": 155.0,
     "list_price": 231.0,
     "disc": 32
+   },
+   "4717": {
+    "fp": "تمارا 660 منديل|36.00",
+    "hash": "b32e7ca8e6589ddf",
+    "t": 1798636232.002002,
+    "asin": "B0DV9PKHSP",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DV9PKHSP?psc=1&tag=offershunte0f-21",
+    "price": 36.0,
+    "list_price": 45.0,
+    "disc": 19
+   },
+   "4718": {
+    "fp": "مشروب فانتا برتقال 300 مل|11.99",
+    "hash": "c2c13a4149183062",
+    "t": 1798636232.002002,
+    "asin": "B098PJMC16",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B098PJMC16?tag=offershunte0f-21",
+    "price": 11.99,
+    "list_price": 17.0,
+    "disc": 29
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -70334,6 +70386,28 @@
    "price": 854.0,
    "t": 1798635930.1286101,
    "asin": "B091CZ8LJ8"
+  },
+  "B0DV9PKHSP": {
+   "tokens": [
+    "تمارا",
+    "660",
+    "منديل"
+   ],
+   "price": 36.0,
+   "t": 1798636232.002002,
+   "asin": "B0DV9PKHSP"
+  },
+  "B098PJMC16": {
+   "tokens": [
+    "مشروب",
+    "فانتا",
+    "برتقال",
+    "300",
+    "مل"
+   ],
+   "price": 11.99,
+   "t": 1798636232.002002,
+   "asin": "B098PJMC16"
   }
  },
  "price_history": {
