@@ -15163,6 +15163,14 @@
   "B0H23PP9D1": {
    "price": 106.0,
    "t": 1798650335.5355613
+  },
+  "B0CYT8MK7S": {
+   "price": 1866.0,
+   "t": 1798651838.443701
+  },
+  "B0FH52RHPT": {
+   "price": 1899.0,
+   "t": 1798651850.6853085
   }
  },
  "fps": {
@@ -18636,12 +18644,12 @@
   "غسول يدين من دوش 450 مل ارجواني|39.00": 1798649147.495059,
   "زبده الفول السوداني العضويه مع العسل الصحي الخالي|106.00": 1798650328.379616,
   "فرن كهربايي واير فراير nutricook steami x 10x1|13350.00": 1798650328.379616,
-  "ماكينه تحضير القهوه التركيه الاوتوماتيكيه تورنيدو tornado بقدره|3500.00": 1798651229.798603
+  "ماكينه تحضير القهوه التركيه الاوتوماتيكيه تورنيدو tornado بقدره|3500.00": 1798651229.798603,
+  "اديداس حذاء رن 70s 2 0 للرجال بلون|1866.00": 1798651829.695803,
+  "مفرمه ميانتا 1000 وات fp141335a|1899.00": 1798651829.695803
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19926": 1798392629.629207,
-   "Deals3alMashy/19927": 1798392629.629207,
    "Deals3alMashy/19928": 1798392944.3699179,
    "Deals3alMashy/19929": 1798392944.3699179,
    "Mego_Reviews/35090": 1798393227.1420777,
@@ -19312,7 +19320,11 @@
    "Deals3alMashy/20205": 1798650029.258884,
    "Deals3alMashy/20206": 1798650328.379616,
    "EgyDiscounts/14712": 1798650328.379616,
-   "Mego_Reviews/35230": 1798651229.798603
+   "Mego_Reviews/35230": 1798651229.798603,
+   "Deals3alMashy/20207": 1798651829.695803,
+   "Deals3alMashy/20208": 1798651829.695803,
+   "Deals3alMashy/20209": 1798651829.695803,
+   "Deals3alMashy/20210": 1798651829.695803
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21338,25 +21350,25 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 4597,
+    "lead_read.Mego_Reviews": 4617,
     "lead_new.Mego_Reviews": 32,
-    "direct_image_source": 99,
+    "direct_image_source": 100,
     "lead_published.Mego_Reviews": 23,
-    "direct_single": 110,
-    "fb_skipped_cap": 112,
-    "lead_read.Deals3alMashy": 4725,
-    "lead_new.Deals3alMashy": 74,
-    "lead_read.EgyDiscounts": 4087,
+    "direct_single": 112,
+    "fb_skipped_cap": 114,
+    "lead_read.Deals3alMashy": 4745,
+    "lead_new.Deals3alMashy": 80,
+    "lead_read.EgyDiscounts": 4103,
     "lead_new.EgyDiscounts": 25,
-    "lead_read.AmazonEgyptOffers": 4740,
+    "lead_read.AmazonEgyptOffers": 4760,
     "lead_new.AmazonEgyptOffers": 111,
     "lead_published.AmazonEgyptOffers": 32,
-    "direct_deferred_run_cap": 71,
+    "direct_deferred_run_cap": 73,
     "direct_edited_reprocess": 8,
-    "skip_on_channel": 78,
+    "skip_on_channel": 80,
     "direct_split": 95,
     "direct_image_source_split": 19,
-    "lead_published.Deals3alMashy": 47,
+    "lead_published.Deals3alMashy": 49,
     "direct_grouped": 7,
     "direct_skip_review": 12,
     "direct_skip_old": 2,
@@ -21365,16 +21377,24 @@
     "direct_image_ok": 2,
     "lead_published.EgyDiscounts": 15,
     "direct_skip_duplicate_caption": 4,
-    "direct_skip_no_product": 1
+    "direct_skip_no_product": 1,
+    "direct_image_none": 1
    }
   },
   "last_run": {
-   "at": "2026-12-30T19:25:47+02:00",
+   "at": "2026-12-30T19:31:00+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 6,
+    "skip_on_channel": 2,
+    "direct_image_none": 1,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_image_source": 1,
+    "direct_deferred_run_cap": 2,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -31738,6 +31758,22 @@
    "Mego_Reviews/35230": {
     "h": "81938d3fc9ae21da",
     "t": 1798651229.798603
+   },
+   "Deals3alMashy/20207": {
+    "h": "e891ce9a75936306",
+    "t": 1798651829.695803
+   },
+   "Deals3alMashy/20208": {
+    "h": "e4548f068a434299",
+    "t": 1798651829.695803
+   },
+   "Deals3alMashy/20209": {
+    "h": "e1308c480cf30578",
+    "t": 1798651829.695803
+   },
+   "Deals3alMashy/20210": {
+    "h": "9df30f15d17298fc",
+    "t": 1798651829.695803
    }
   },
   "done": {
@@ -48473,6 +48509,42 @@
       "price": 3500.0
      }
     }
+   },
+   "Deals3alMashy/20207": {
+    "t": 1798651829.695803,
+    "deals": {
+     "B00ZH48I2Q": {
+      "seg": "a883555e21765371",
+      "price": 3500.0
+     }
+    }
+   },
+   "Deals3alMashy/20208": {
+    "t": 1798651829.695803,
+    "deals": {
+     "B0FNKDHT4L": {
+      "seg": "f4b26036df6a621b",
+      "price": 271.0
+     }
+    }
+   },
+   "Deals3alMashy/20209": {
+    "t": 1798651829.695803,
+    "deals": {
+     "B0CYT8MK7S": {
+      "seg": "46248b2074d71e89",
+      "price": 1866.0
+     }
+    }
+   },
+   "Deals3alMashy/20210": {
+    "t": 1798651829.695803,
+    "deals": {
+     "B0FH52RHPT": {
+      "seg": "37992828bea89813",
+      "price": 1899.0
+     }
+    }
    }
   },
   "repairs": {
@@ -48506,28 +48578,6 @@
    }
   },
   "published": {
-   "4270": {
-    "fp": "ساعه للرجال من سكيمي، 1818cmgn، كاموفلاج اخضر|699.00",
-    "hash": "962b537ba8db3d72",
-    "t": 1798380933.474037,
-    "asin": "B0D5YQJWCQ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D5YQJWCQ?tag=offershunte0f-21",
-    "price": 699.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4271": {
-    "fp": "محفظه جلد مستورده من خامه فاخره بسوسته قويه|391.00",
-    "hash": "0d0c61d46e2dc781",
-    "t": 1798380933.474037,
-    "asin": "B0D6LYVPLT",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D6LYVPLT?tag=offershunte0f-21",
-    "price": 391.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4272": {
     "fp": "مزيج بن مطحون من لافازا تحميص متوسط ارابيكا|349.00",
     "hash": "f8c6e5a868ecd3c4",
@@ -54005,6 +54055,28 @@
     "price": 3500.0,
     "list_price": null,
     "disc": 0
+   },
+   "4770": {
+    "fp": "اديداس حذاء رن 70s 2 0 للرجال بلون|1866.00",
+    "hash": "1318c6220c511007",
+    "t": 1798651829.695803,
+    "asin": "B0CYT8MK7S",
+    "img": "none",
+    "link": "https://www.amazon.eg/dp/B0CYT8MK7S?tag=offershunte0f-21",
+    "price": 1866.0,
+    "list_price": 4999.0,
+    "disc": 62
+   },
+   "4771": {
+    "fp": "مفرمه ميانتا 1000 وات fp141335a|1899.00",
+    "hash": "ab89f12266910e15",
+    "t": 1798651829.695803,
+    "asin": "B0FH52RHPT",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FH52RHPT?tag=offershunte0f-21",
+    "price": 1899.0,
+    "list_price": 2599.0,
+    "disc": 26
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -72429,6 +72501,36 @@
    "price": 3500.0,
    "t": 1798651229.798603,
    "asin": "B00ZH48I2Q"
+  },
+  "B0CYT8MK7S": {
+   "tokens": [
+    "اديداس",
+    "حذاء",
+    "رن",
+    "70s",
+    "للرجال",
+    "بلون",
+    "اسود",
+    "ابيض",
+    "مقاس",
+    "40",
+    "eu"
+   ],
+   "price": 1866.0,
+   "t": 1798651829.695803,
+   "asin": "B0CYT8MK7S"
+  },
+  "B0FH52RHPT": {
+   "tokens": [
+    "مفرمه",
+    "ميانتا",
+    "1000",
+    "وات",
+    "fp141335a"
+   ],
+   "price": 1899.0,
+   "t": 1798651829.695803,
+   "asin": "B0FH52RHPT"
   }
  },
  "price_history": {
