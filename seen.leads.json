@@ -9878,7 +9878,7 @@
   },
   "B09R4T2K6J": {
    "price": 148.0,
-   "t": 1798110651.8194833
+   "t": 1798629932.3311737
   },
   "B0HJVW4C3S": {
    "price": 229.0,
@@ -17534,7 +17534,7 @@
   "جهاز بخار محمول باليد فيليبس 1000 من فيليبس|1949.00": 1798110031.1922107,
   "مسحوق شوكولاته من نسكويك|83.00": 1798110342.5299385,
   "مايونيز بالكاتشب من هاينز، 285 جرام|56.00": 1798110342.5299385,
-  "مناديل مبلله منعشه برايحه الفاكهه الحمضيه من اكسترا|148.00": 1798110643.7076318,
+  "مناديل مبلله منعشه برايحه الفاكهه الحمضيه من اكسترا|148.00": 1798629927.221021,
   "طقم ملاعق شاي ستانلس ستيل ابو حمده من|100.00": 1798383955.5342827,
   "طقم اواني طبخ من تروفال، ستانلس ستيل باللون|2799.00": 1798549531.3706138,
   "مكواه بخار للملابس برو ستايل كير من تيفال،|5206.00": 1798110943.8812306,
@@ -19003,7 +19003,8 @@
    "EgyDiscounts/14698": 1798628431.0909634,
    "Deals3alMashy/20157": 1798629025.173912,
    "Deals3alMashy/20158": 1798629025.173912,
-   "Deals3alMashy/20159": 1798629338.9367669
+   "Deals3alMashy/20159": 1798629338.9367669,
+   "Deals3alMashy/20160": 1798629927.221021
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21029,17 +21030,17 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3117,
+    "lead_read.Mego_Reviews": 3137,
     "lead_new.Mego_Reviews": 19,
-    "direct_image_source": 36,
+    "direct_image_source": 37,
     "lead_published.Mego_Reviews": 13,
-    "direct_single": 40,
-    "fb_skipped_cap": 41,
-    "lead_read.Deals3alMashy": 3105,
-    "lead_new.Deals3alMashy": 23,
-    "lead_read.EgyDiscounts": 2902,
+    "direct_single": 41,
+    "fb_skipped_cap": 42,
+    "lead_read.Deals3alMashy": 3125,
+    "lead_new.Deals3alMashy": 24,
+    "lead_read.EgyDiscounts": 2918,
     "lead_new.EgyDiscounts": 7,
-    "lead_read.AmazonEgyptOffers": 3260,
+    "lead_read.AmazonEgyptOffers": 3280,
     "lead_new.AmazonEgyptOffers": 51,
     "lead_published.AmazonEgyptOffers": 10,
     "direct_deferred_run_cap": 42,
@@ -21047,7 +21048,7 @@
     "skip_on_channel": 18,
     "direct_split": 22,
     "direct_image_source_split": 7,
-    "lead_published.Deals3alMashy": 16,
+    "lead_published.Deals3alMashy": 17,
     "direct_grouped": 4,
     "direct_skip_review": 2,
     "direct_skip_old": 2,
@@ -21058,12 +21059,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T13:20:45+02:00",
+   "at": "2026-12-30T13:25:39+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -31003,6 +31008,10 @@
    "Deals3alMashy/20159": {
     "h": "3914e90773aa297a",
     "t": 1798629338.9367669
+   },
+   "Deals3alMashy/20160": {
+    "h": "535debe7cce3d46e",
+    "t": 1798629927.221021
    }
   },
   "done": {
@@ -46657,6 +46666,15 @@
       "price": 95.0
      }
     }
+   },
+   "Deals3alMashy/20160": {
+    "t": 1798629927.221021,
+    "deals": {
+     "B09R4T2K6J": {
+      "seg": "5a7fa5c0d8f6f799",
+      "price": 148.0
+     }
+    }
    }
   },
   "repairs": {
@@ -46690,17 +46708,6 @@
    }
   },
   "published": {
-   "4197": {
-    "fp": "حبوب ذره جافه من مستر فود، 500 جرام|43.00",
-    "hash": "1c606612bdab5ca2",
-    "t": 1798319427.5229006,
-    "asin": "B0BH4Q92GV",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BH4Q92GV?tag=offershunte0f-21",
-    "price": 43.0,
-    "list_price": 55.0,
-    "disc": 21
-   },
    "4198": {
     "fp": "طقم اطباق عميقه من 3 قطع، بوله سلطه|230.00",
     "hash": "2d6a02fb93833643",
@@ -52189,6 +52196,17 @@
     "price": 95.0,
     "list_price": 250.0,
     "disc": 62
+   },
+   "4697": {
+    "fp": "مناديل مبلله منعشه برايحه الفاكهه الحمضيه من اكسترا|148.00",
+    "hash": "f8e0ca8fe8a1152b",
+    "t": 1798629927.221021,
+    "asin": "B09R4T2K6J",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09R4T2K6J?th=1&tag=offershunte0f-21",
+    "price": 148.0,
+    "list_price": 237.0,
+    "disc": 37
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -56016,7 +56034,7 @@
     "علب"
    ],
    "price": 148.0,
-   "t": 1798110643.7076318,
+   "t": 1798629927.221021,
    "asin": "B09R4T2K6J"
   },
   "B0HR9MZ9H1": {
