@@ -6633,8 +6633,8 @@
    "t": 1797493532.5948145
   },
   "B0FN3N9T14": {
-   "price": 623.0,
-   "t": 1798278341.8622036
+   "price": 576.0,
+   "t": 1798653638.609935
   },
   "B00HKF8UQY": {
    "price": 349.0,
@@ -14066,7 +14066,7 @@
   },
   "B0DPVGLXF4": {
    "price": 510.0,
-   "t": 1798456258.5367148
+   "t": 1798653651.4653893
   },
   "B0H1YXNNMK": {
    "price": 78.0,
@@ -18657,11 +18657,12 @@
   "مفرمه ميانتا 1000 وات fp141335a|1899.00": 1798651829.695803,
   "عطر سينت وود للرجال من فوج او دي|342.00": 1798652129.6647506,
   "مجموعه ماكينه حلاقه الشعر الكهرباييه الاحترافيه v 055|349.00": 1798652129.6647506,
-  "ميكروفون لاسلكي مزدوج من بويا موديل by wm4|2783.00": 1798652430.5116131
+  "ميكروفون لاسلكي مزدوج من بويا موديل by wm4|2783.00": 1798652430.5116131,
+  "مكمل بروتين الشوفان بكريمه الفراوله 900 جم من|576.00": 1798653630.8327765,
+  "مكمل غذايي فيتا كير magnecalm عدد 30 كبسوله|510.00": 1798653630.8327765
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35091": 1798394430.5799577,
    "AmazonEgyptOffers/24601": 1798394740.751556,
    "AmazonEgyptOffers/24602": 1798394740.751556,
    "AmazonEgyptOffers/24603": 1798394740.751556,
@@ -19336,7 +19337,8 @@
    "Deals3alMashy/20211": 1798652129.6647506,
    "Deals3alMashy/20212": 1798652129.6647506,
    "Deals3alMashy/20213": 1798652430.5116131,
-   "EgyDiscounts/14713": 1798652727.0616238
+   "EgyDiscounts/14713": 1798652727.0616238,
+   "EgyDiscounts/14714": 1798653630.8327765
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21362,24 +21364,24 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 4717,
+    "lead_read.Mego_Reviews": 4737,
     "lead_new.Mego_Reviews": 32,
     "direct_image_source": 103,
     "lead_published.Mego_Reviews": 23,
-    "direct_single": 116,
-    "fb_skipped_cap": 119,
-    "lead_read.Deals3alMashy": 4845,
+    "direct_single": 118,
+    "fb_skipped_cap": 121,
+    "lead_read.Deals3alMashy": 4865,
     "lead_new.Deals3alMashy": 84,
-    "lead_read.EgyDiscounts": 4183,
-    "lead_new.EgyDiscounts": 29,
-    "lead_read.AmazonEgyptOffers": 4860,
+    "lead_read.EgyDiscounts": 4199,
+    "lead_new.EgyDiscounts": 30,
+    "lead_read.AmazonEgyptOffers": 4880,
     "lead_new.AmazonEgyptOffers": 111,
     "lead_published.AmazonEgyptOffers": 32,
     "direct_deferred_run_cap": 76,
     "direct_edited_reprocess": 9,
     "skip_on_channel": 82,
-    "direct_split": 101,
-    "direct_image_source_split": 21,
+    "direct_split": 103,
+    "direct_image_source_split": 23,
     "lead_published.Deals3alMashy": 52,
     "direct_grouped": 8,
     "direct_skip_review": 12,
@@ -21387,21 +21389,26 @@
     "direct_skip_duplicate_product": 8,
     "direct_skip_quiet": 3,
     "direct_image_ok": 2,
-    "lead_published.EgyDiscounts": 17,
+    "lead_published.EgyDiscounts": 19,
     "direct_skip_duplicate_caption": 4,
     "direct_skip_no_product": 1,
     "direct_image_none": 1
    }
   },
   "last_run": {
-   "at": "2026-12-30T19:55:45+02:00",
+   "at": "2026-12-30T20:00:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
+    "direct_image_source_split": 2,
+    "lead_published.EgyDiscounts": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -31795,6 +31802,10 @@
    "EgyDiscounts/14713": {
     "h": "c497ae764a483bd4",
     "t": 1798652727.0616238
+   },
+   "EgyDiscounts/14714": {
+    "h": "7bde3f15ad99cee8",
+    "t": 1798653630.8327765
    }
   },
   "done": {
@@ -48606,6 +48617,19 @@
       "price": 2499.0
      }
     }
+   },
+   "EgyDiscounts/14714": {
+    "t": 1798653630.8327765,
+    "deals": {
+     "B0FN3N9T14": {
+      "seg": "98b0d262831dc5d7",
+      "price": 576.0
+     },
+     "B0DPVGLXF4": {
+      "seg": "f028fca563d88447",
+      "price": 510.0
+     }
+    }
    }
   },
   "repairs": {
@@ -48645,28 +48669,6 @@
    }
   },
   "published": {
-   "4277": {
-    "fp": "شرايح الدجاج الحاره المجمده من تيمري، 1 كجم،|277.95",
-    "hash": "2535032975188f80",
-    "t": 1798383640.1876469,
-    "asin": "B0FX2QZHNH",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FX2QZHNH?tag=offershunte0f-21",
-    "price": 277.95,
-    "list_price": null,
-    "disc": 0
-   },
-   "4278": {
-    "fp": "طقم ملاعق شاي ستانلس ستيل ابو حمده من|100.00",
-    "hash": "cc1dd763b554827f",
-    "t": 1798383955.5342827,
-    "asin": "B0HR9MZ9H1",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HR9MZ9H1?tag=offershunte0f-21",
-    "price": 100.0,
-    "list_price": 140.0,
-    "disc": 28
-   },
    "4279": {
     "fp": "جهاز استنشاق البخار المحمول جرانزيا ريسبوميش بتقنيه الرذاذ|1006.00",
     "hash": "15118aee22cbe1b8",
@@ -54144,6 +54146,28 @@
     "price": 2499.0,
     "list_price": 5500.0,
     "disc": 54
+   },
+   "4777": {
+    "fp": "مكمل بروتين الشوفان بكريمه الفراوله 900 جم من|576.00",
+    "hash": "c498ec1a9150c7f3",
+    "t": 1798653630.8327765,
+    "asin": "B0FN3N9T14",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FN3N9T14?tag=offershunte0f-21",
+    "price": 576.0,
+    "list_price": 1350.0,
+    "disc": 57
+   },
+   "4778": {
+    "fp": "مكمل غذايي فيتا كير magnecalm عدد 30 كبسوله|510.00",
+    "hash": "4a2dc2ca7b927c95",
+    "t": 1798653630.8327765,
+    "asin": "B0DPVGLXF4",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0DPVGLXF4?tag=offershunte0f-21",
+    "price": 510.0,
+    "list_price": 900.0,
+    "disc": 43
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -63110,8 +63134,8 @@
     "ريد",
     "ريكس"
    ],
-   "price": 623.0,
-   "t": 1798278332.1273506,
+   "price": 576.0,
+   "t": 1798653630.8327765,
    "asin": "B0FN3N9T14"
   },
   "B08NK3HQG4": {
@@ -66889,21 +66913,18 @@
   },
   "B0DPVGLXF4": {
    "tokens": [
-    "فيتامين",
-    "ماجنيكالم",
-    "غليسينات",
-    "المغنيسيوم",
-    "من",
+    "مكمل",
+    "غذايي",
     "فيتا",
     "كير",
-    "200",
-    "ملغ",
+    "magnecalm",
+    "عدد",
     "30",
     "كبسوله",
     "نباتيه"
    ],
    "price": 510.0,
-   "t": 1798456241.932095,
+   "t": 1798653630.8327765,
    "asin": "B0DPVGLXF4"
   },
   "B0H1YXNNMK": {
