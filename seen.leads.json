@@ -1958,7 +1958,7 @@
   },
   "B00ZH48I2Q": {
    "price": 3500.0,
-   "t": 1797803132.6890872
+   "t": 1798651235.3455324
   },
   "B0BM7HJ1Z9": {
    "price": 1288.98,
@@ -18635,7 +18635,8 @@
   "ستيك جل مزيل عرق كير اند مور برايحه|88.00": 1798648844.2528038,
   "غسول يدين من دوش 450 مل ارجواني|39.00": 1798649147.495059,
   "زبده الفول السوداني العضويه مع العسل الصحي الخالي|106.00": 1798650328.379616,
-  "فرن كهربايي واير فراير nutricook steami x 10x1|13350.00": 1798650328.379616
+  "فرن كهربايي واير فراير nutricook steami x 10x1|13350.00": 1798650328.379616,
+  "ماكينه تحضير القهوه التركيه الاوتوماتيكيه تورنيدو tornado بقدره|3500.00": 1798651229.798603
  },
  "leads": {
   "posts": {
@@ -19311,7 +19312,8 @@
    "AmazonEgyptOffers/24790": 1798649147.495059,
    "Deals3alMashy/20205": 1798650029.258884,
    "Deals3alMashy/20206": 1798650328.379616,
-   "EgyDiscounts/14712": 1798650328.379616
+   "EgyDiscounts/14712": 1798650328.379616,
+   "Mego_Reviews/35230": 1798651229.798603
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21337,17 +21339,17 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 4557,
-    "lead_new.Mego_Reviews": 31,
-    "direct_image_source": 98,
-    "lead_published.Mego_Reviews": 22,
-    "direct_single": 109,
-    "fb_skipped_cap": 111,
-    "lead_read.Deals3alMashy": 4685,
+    "lead_read.Mego_Reviews": 4577,
+    "lead_new.Mego_Reviews": 32,
+    "direct_image_source": 99,
+    "lead_published.Mego_Reviews": 23,
+    "direct_single": 110,
+    "fb_skipped_cap": 112,
+    "lead_read.Deals3alMashy": 4705,
     "lead_new.Deals3alMashy": 74,
-    "lead_read.EgyDiscounts": 4055,
+    "lead_read.EgyDiscounts": 4071,
     "lead_new.EgyDiscounts": 25,
-    "lead_read.AmazonEgyptOffers": 4700,
+    "lead_read.AmazonEgyptOffers": 4720,
     "lead_new.AmazonEgyptOffers": 111,
     "lead_published.AmazonEgyptOffers": 32,
     "direct_deferred_run_cap": 71,
@@ -21368,10 +21370,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T19:15:34+02:00",
+   "at": "2026-12-30T19:20:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
@@ -31733,6 +31739,10 @@
    "EgyDiscounts/14712": {
     "h": "f3134b60ff236c45",
     "t": 1798650328.379616
+   },
+   "Mego_Reviews/35230": {
+    "h": "81938d3fc9ae21da",
+    "t": 1798651229.798603
    }
   },
   "done": {
@@ -48459,6 +48469,15 @@
       "price": 13350.0
      }
     }
+   },
+   "Mego_Reviews/35230": {
+    "t": 1798651229.798603,
+    "deals": {
+     "B00ZH48I2Q": {
+      "seg": "a400bcb835059c7e",
+      "price": 3500.0
+     }
+    }
    }
   },
   "repairs": {
@@ -48492,17 +48511,6 @@
    }
   },
   "published": {
-   "4269": {
-    "fp": "خلاط من الترازون، خلاط تجاري شديد التحمل 4500|1086.00",
-    "hash": "e1bbff7d59398ac6",
-    "t": 1798379423.813017,
-    "asin": "B0FGVNLFG7",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FGVNLFG7?tag=offershunte0f-21",
-    "price": 1086.0,
-    "list_price": 1520.0,
-    "disc": 28
-   },
    "4270": {
     "fp": "ساعه للرجال من سكيمي، 1818cmgn، كاموفلاج اخضر|699.00",
     "hash": "962b537ba8db3d72",
@@ -53991,6 +53999,17 @@
     "price": 13350.0,
     "list_price": 21500.0,
     "disc": 37
+   },
+   "4769": {
+    "fp": "ماكينه تحضير القهوه التركيه الاوتوماتيكيه تورنيدو tornado بقدره|3500.00",
+    "hash": "c8df88d2c42fcf2d",
+    "t": 1798651229.798603,
+    "asin": "B00ZH48I2Q",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B00ZH48I2Q?th=1&tag=offershunte0f-21",
+    "price": 3500.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -72389,6 +72408,32 @@
    "price": 106.0,
    "t": 1798650328.379616,
    "asin": "B0H23PP9D1"
+  },
+  "B00ZH48I2Q": {
+   "tokens": [
+    "ماكينه",
+    "تحضير",
+    "القهوه",
+    "التركيه",
+    "الاوتوماتيكيه",
+    "تورنيدو",
+    "tornado",
+    "بقدره",
+    "735",
+    "واط",
+    "وسعه",
+    "330",
+    "مل",
+    "وخزان",
+    "مياه",
+    "موديل",
+    "tcme",
+    "100s",
+    "pro"
+   ],
+   "price": 3500.0,
+   "t": 1798651229.798603,
+   "asin": "B00ZH48I2Q"
   }
  },
  "price_history": {
