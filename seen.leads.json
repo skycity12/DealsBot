@@ -15083,6 +15083,10 @@
   "B0G2HBX8VF": {
    "price": 288.0,
    "t": 1798643138.3715165
+  },
+  "B0FVFSWD3M": {
+   "price": 250.0,
+   "t": 1798643450.5190327
   }
  },
  "fps": {
@@ -18533,14 +18537,11 @@
   "عصير مانجو من صن توب، 21 مل 24|330.00": 1798641030.181479,
   "مجموعه مقالي جرانيت فلاور من ماستر الزنوي 3|1511.00": 1798642831.9657428,
   "هودي واسع بغطاء راس وطبعات علي الجانبين والاكمام|284.00": 1798642831.9657428,
-  "ستره بغطاء للراس بقصه واسعه للرجال من سيزر|288.00": 1798643132.0532606
+  "ستره بغطاء للراس بقصه واسعه للرجال من سيزر|288.00": 1798643132.0532606,
+  "سويت شيرت واسع بغطاء للراس مع طبعات علي|250.00": 1798643445.5636766
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19907": 1798383955.5342827,
-   "Mego_Reviews/35084": 1798384229.537301,
-   "Deals3alMashy/19908": 1798384229.537301,
-   "Deals3alMashy/19909": 1798384229.537301,
    "Deals3alMashy/19910": 1798384530.1394196,
    "EgyDiscounts/14611": 1798384530.1394196,
    "Deals3alMashy/19911": 1798384842.6505697,
@@ -19213,7 +19214,8 @@
    "Deals3alMashy/20193": 1798642831.9657428,
    "Deals3alMashy/20194": 1798642831.9657428,
    "AmazonEgyptOffers/24778": 1798642943.196382,
-   "Deals3alMashy/20195": 1798643132.0532606
+   "Deals3alMashy/20195": 1798643132.0532606,
+   "Deals3alMashy/20196": 1798643445.5636766
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21239,17 +21241,17 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 4037,
+    "lead_read.Mego_Reviews": 4057,
     "lead_new.Mego_Reviews": 29,
-    "direct_image_source": 80,
+    "direct_image_source": 81,
     "lead_published.Mego_Reviews": 21,
-    "direct_single": 87,
-    "fb_skipped_cap": 90,
-    "lead_read.Deals3alMashy": 4165,
-    "lead_new.Deals3alMashy": 63,
-    "lead_read.EgyDiscounts": 3643,
+    "direct_single": 88,
+    "fb_skipped_cap": 91,
+    "lead_read.Deals3alMashy": 4185,
+    "lead_new.Deals3alMashy": 64,
+    "lead_read.EgyDiscounts": 3659,
     "lead_new.EgyDiscounts": 21,
-    "lead_read.AmazonEgyptOffers": 4180,
+    "lead_read.AmazonEgyptOffers": 4200,
     "lead_new.AmazonEgyptOffers": 92,
     "lead_published.AmazonEgyptOffers": 20,
     "direct_deferred_run_cap": 65,
@@ -21257,7 +21259,7 @@
     "skip_on_channel": 67,
     "direct_split": 81,
     "direct_image_source_split": 14,
-    "lead_published.Deals3alMashy": 40,
+    "lead_published.Deals3alMashy": 41,
     "direct_grouped": 7,
     "direct_skip_review": 11,
     "direct_skip_old": 2,
@@ -21269,13 +21271,13 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T17:05:50+02:00",
+   "at": "2026-12-30T17:10:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
     "lead_published.Deals3alMashy": 1,
     "direct_single": 1,
     "fb_skipped_cap": 1,
@@ -31522,6 +31524,10 @@
    "Deals3alMashy/20195": {
     "h": "29a3602f82a059be",
     "t": 1798643132.0532606
+   },
+   "Deals3alMashy/20196": {
+    "h": "291c6d08bb7a0ee7",
+    "t": 1798643445.5636766
    }
   },
   "done": {
@@ -47976,6 +47982,15 @@
       "price": 288.0
      }
     }
+   },
+   "Deals3alMashy/20196": {
+    "t": 1798643445.5636766,
+    "deals": {
+     "B0FVFSWD3M": {
+      "seg": "e9a1b8769758a949",
+      "price": 250.0
+     }
+    }
    }
   },
   "repairs": {
@@ -48009,17 +48024,6 @@
    }
   },
   "published": {
-   "4247": {
-    "fp": "شيبسي تايجر اكسيلانس فلفل حلو|12.00",
-    "hash": "b13ed039449676a4",
-    "t": 1798374644.660381,
-    "asin": "B0DTKB1JYN",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0DTKB1JYN?th=1&tag=offershunte0f-21",
-    "price": 12.0,
-    "list_price": 15.0,
-    "disc": 19
-   },
    "4248": {
     "fp": "ثلاث اكياس|36.00",
     "hash": "5302c3a9e567a0e2",
@@ -53508,6 +53512,17 @@
     "price": 288.0,
     "list_price": 560.0,
     "disc": 48
+   },
+   "4747": {
+    "fp": "سويت شيرت واسع بغطاء للراس مع طبعات علي|250.00",
+    "hash": "b4f26dadc7624d49",
+    "t": 1798643445.5636766,
+    "asin": "B0FVFSWD3M",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FVFSWD3M?th=1&psc=1&tag=offershunte0f-21",
+    "price": 250.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -71569,6 +71584,26 @@
    "price": 288.0,
    "t": 1798643132.0532606,
    "asin": "B0G2HBX8VF"
+  },
+  "B0FVFSWD3M": {
+   "tokens": [
+    "سويت",
+    "شيرت",
+    "واسع",
+    "بغطاء",
+    "للراس",
+    "مع",
+    "طبعات",
+    "علي",
+    "الصدر",
+    "والظهر",
+    "للرجال",
+    "من",
+    "سيزر"
+   ],
+   "price": 250.0,
+   "t": 1798643445.5636766,
+   "asin": "B0FVFSWD3M"
   }
  },
  "price_history": {
