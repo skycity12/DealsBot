@@ -15343,6 +15343,14 @@
   "B0FHKQNF6F": {
    "price": 47.0,
    "t": 1798666846.7579541
+  },
+  "B0DRTGJTPR": {
+   "price": 45.0,
+   "t": 1798667435.6789465
+  },
+  "B0BS45MR4N": {
+   "price": 135.0,
+   "t": 1798667452.1094508
   }
  },
  "fps": {
@@ -18867,12 +18875,13 @@
   "غسول الوجه ومزيل المكياج، مع الزبادي والخيار من|40.00": 1798665030.9129229,
   "غسول الوجه ناتشورال جلو للبشره العاديه الي الجافه|37.00": 1798665628.111643,
   "علبتين مناديل سحب 3 طبقات 500 منديل من|45.00": 1798666231.1408377,
-  "الو ايفا كيس ماسك تقويه الشعر بخلاصه الصبار|47.00": 1798666827.6283627
+  "الو ايفا كيس ماسك تقويه الشعر بخلاصه الصبار|47.00": 1798666827.6283627,
+  "تمر بالقرنفل 500 جم من زاري|45.00": 1798667430.0985088,
+  "ايڤا سكين كلينيك سيرم للوجه بالنياسيناميد 30 مل|135.00": 1798667430.0985088
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14622": 1798415136.269829,
-   "AmazonEgyptOffers/24617": 1798408228.1004877,
    "Mego_Reviews/35104": 1798408528.901179,
    "EgyDiscounts/14626": 1798408834.6298745,
    "EgyDiscounts/14627": 1798408834.6298745,
@@ -19566,7 +19575,9 @@
    "EgyDiscounts/14724": 1798665628.111643,
    "Mego_Reviews/35250": 1798666231.1408377,
    "EgyDiscounts/14725": 1798666827.6283627,
-   "EgyDiscounts/14726": 1798667130.3761525
+   "EgyDiscounts/14726": 1798667130.3761525,
+   "Mego_Reviews/35251": 1798667430.0985088,
+   "Mego_Reviews/35252": 1798667430.0985088
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21592,24 +21603,24 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 5657,
-    "lead_new.Mego_Reviews": 55,
-    "direct_image_source": 135,
-    "lead_published.Mego_Reviews": 41,
-    "direct_single": 163,
-    "fb_skipped_cap": 166,
-    "lead_read.Deals3alMashy": 5865,
+    "lead_read.Mego_Reviews": 5677,
+    "lead_new.Mego_Reviews": 57,
+    "direct_image_source": 136,
+    "lead_published.Mego_Reviews": 42,
+    "direct_single": 165,
+    "fb_skipped_cap": 168,
+    "lead_read.Deals3alMashy": 5885,
     "lead_new.Deals3alMashy": 115,
-    "lead_read.EgyDiscounts": 4991,
-    "lead_new.EgyDiscounts": 52,
-    "lead_read.AmazonEgyptOffers": 5800,
+    "lead_read.EgyDiscounts": 5009,
+    "lead_new.EgyDiscounts": 53,
+    "lead_read.AmazonEgyptOffers": 5820,
     "lead_new.AmazonEgyptOffers": 128,
     "lead_published.AmazonEgyptOffers": 36,
-    "direct_deferred_run_cap": 98,
+    "direct_deferred_run_cap": 99,
     "direct_edited_reprocess": 15,
-    "skip_on_channel": 113,
-    "direct_split": 163,
-    "direct_image_source_split": 37,
+    "skip_on_channel": 114,
+    "direct_split": 165,
+    "direct_image_source_split": 38,
     "lead_published.Deals3alMashy": 67,
     "direct_grouped": 9,
     "direct_skip_review": 26,
@@ -21617,7 +21628,7 @@
     "direct_skip_duplicate_product": 14,
     "direct_skip_quiet": 3,
     "direct_image_ok": 2,
-    "lead_published.EgyDiscounts": 28,
+    "lead_published.EgyDiscounts": 29,
     "direct_skip_duplicate_caption": 11,
     "direct_skip_no_product": 1,
     "direct_image_none": 1,
@@ -21626,16 +21637,23 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T23:45:34+02:00",
+   "at": "2026-12-30T23:51:01+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "skip_on_channel": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 1,
     "direct_split": 2,
-    "skip_on_channel": 2,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -32293,6 +32311,14 @@
    "EgyDiscounts/14726": {
     "h": "25e90c22ca94fb92",
     "t": 1798667130.3761525
+   },
+   "Mego_Reviews/35251": {
+    "h": "7d193f778bde68a2",
+    "t": 1798667430.0985088
+   },
+   "Mego_Reviews/35252": {
+    "h": "b0b1021f9635bd8e",
+    "t": 1798667430.0985088
    }
   },
   "done": {
@@ -49802,6 +49828,33 @@
       "price": 47.0
      }
     }
+   },
+   "Mego_Reviews/35251": {
+    "t": 1798667430.0985088,
+    "deals": {
+     "B0DRTGJTPR": {
+      "seg": "4aff8fb37ea2e683",
+      "price": 45.0
+     }
+    }
+   },
+   "Mego_Reviews/35252": {
+    "t": 1798667430.0985088,
+    "deals": {
+     "B0FSKWMT1X": {
+      "seg": "a90fd146e8d4d407",
+      "price": 13498.0
+     }
+    }
+   },
+   "EgyDiscounts/14727": {
+    "t": 1798667430.0985088,
+    "deals": {
+     "B0BS45MR4N": {
+      "seg": "ba2ccd8ff9589b5d",
+      "price": 135.0
+     }
+    }
    }
   },
   "repairs": {
@@ -49841,28 +49894,6 @@
    }
   },
   "published": {
-   "4325": {
-    "fp": "بطانيه منزليه فلانيل للاريكه من مينترا، بطانيه صوف|592.00",
-    "hash": "1ab488e5a05dca9c",
-    "t": 1798401341.133269,
-    "asin": "B08SG67GH8",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08SG67GH8?th=1&tag=offershunte0f-21",
-    "price": 592.0,
-    "list_price": 740.0,
-    "disc": 19
-   },
-   "4326": {
-    "fp": "رف احذيه بلاستيكي من 5 مستويات قابل للتكديس|321.00",
-    "hash": "330bd0ec0446fa4f",
-    "t": 1798401928.5688252,
-    "asin": "B0HF12JKR2",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HF12JKR2?tag=offershunte0f-21",
-    "price": 321.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4327": {
     "fp": null,
     "hash": "45da23628b425b1e",
@@ -55338,6 +55369,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0FHKQNF6F?tag=offershunte0f-21",
     "price": 47.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4825": {
+    "fp": "تمر بالقرنفل 500 جم من زاري|45.00",
+    "hash": "4256e138e0116f22",
+    "t": 1798667430.0985088,
+    "asin": "B0DRTGJTPR",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DRTGJTPR?tag=offershunte0f-21",
+    "price": 45.0,
+    "list_price": 92.0,
+    "disc": 51
+   },
+   "4826": {
+    "fp": "ايڤا سكين كلينيك سيرم للوجه بالنياسيناميد 30 مل|135.00",
+    "hash": "a96823ba0516bb17",
+    "t": 1798667430.0985088,
+    "asin": "B0BS45MR4N",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0BS45MR4N?th=1&tag=offershunte0f-21",
+    "price": 135.0,
     "list_price": null,
     "disc": 0
    }
@@ -74496,6 +74549,34 @@
    "price": 47.0,
    "t": 1798666827.6283627,
    "asin": "B0FHKQNF6F"
+  },
+  "B0DRTGJTPR": {
+   "tokens": [
+    "تمر",
+    "بالقرنفل",
+    "500",
+    "جم",
+    "من",
+    "زاري"
+   ],
+   "price": 45.0,
+   "t": 1798667430.0985088,
+   "asin": "B0DRTGJTPR"
+  },
+  "B0BS45MR4N": {
+   "tokens": [
+    "ايڤا",
+    "سكين",
+    "كلينيك",
+    "سيرم",
+    "للوجه",
+    "بالنياسيناميد",
+    "30",
+    "مل"
+   ],
+   "price": 135.0,
+   "t": 1798667430.0985088,
+   "asin": "B0BS45MR4N"
   }
  },
  "price_history": {
