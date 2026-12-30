@@ -4597,8 +4597,8 @@
    "t": 1796462430.9486172
   },
   "B0CL4NSLWP": {
-   "price": 1.0,
-   "t": 1797592848.0848258
+   "price": 100.0,
+   "t": 1798637137.8848467
   },
   "B0C99PT84T": {
    "price": 120.7,
@@ -18430,12 +18430,11 @@
   "مشروب فانتا برتقال 300 مل|11.99": 1798636232.002002,
   "طقم اواني طهي جرانيت من الامل ايليت، 15|4443.00": 1798636530.5292273,
   "مكنسه كهرباييه 4 في 1 مع مساحه موب|2628.00": 1798636839.761437,
-  "مبيض اصلي من كلوريل 1 كجم مع غسول|54.00": 1798636839.761437
+  "مبيض اصلي من كلوريل 1 كجم مع غسول|54.00": 1798636839.761437,
+  "جل غسيل اوتوماتيك برايحه اللافندر من فيلفيت، 1|100.00": 1798637129.7065897
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19896": 1798377929.1826477,
-   "EgyDiscounts/14606": 1798377929.1826477,
    "Deals3alMashy/19897": 1798378230.6184735,
    "Mego_Reviews/35080": 1798378556.5916994,
    "Mego_Reviews/35081": 1798378556.5916994,
@@ -19096,7 +19095,9 @@
    "Deals3alMashy/20174": 1798636530.5292273,
    "Deals3alMashy/20175": 1798636530.5292273,
    "AmazonEgyptOffers/24765": 1798636530.5292273,
-   "Mego_Reviews/35222": 1798636839.761437
+   "Mego_Reviews/35222": 1798636839.761437,
+   "Mego_Reviews/35223": 1798637129.7065897,
+   "EgyDiscounts/14706": 1798637129.7065897
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21122,24 +21123,24 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3597,
-    "lead_new.Mego_Reviews": 24,
+    "lead_read.Mego_Reviews": 3617,
+    "lead_new.Mego_Reviews": 25,
     "direct_image_source": 58,
-    "lead_published.Mego_Reviews": 17,
-    "direct_single": 64,
-    "fb_skipped_cap": 65,
-    "lead_read.Deals3alMashy": 3585,
+    "lead_published.Mego_Reviews": 18,
+    "direct_single": 65,
+    "fb_skipped_cap": 66,
+    "lead_read.Deals3alMashy": 3605,
     "lead_new.Deals3alMashy": 42,
-    "lead_read.EgyDiscounts": 3291,
-    "lead_new.EgyDiscounts": 17,
-    "lead_read.AmazonEgyptOffers": 3740,
+    "lead_read.EgyDiscounts": 3307,
+    "lead_new.EgyDiscounts": 18,
+    "lead_read.AmazonEgyptOffers": 3760,
     "lead_new.AmazonEgyptOffers": 66,
     "lead_published.AmazonEgyptOffers": 14,
     "direct_deferred_run_cap": 51,
     "direct_edited_reprocess": 6,
-    "skip_on_channel": 38,
-    "direct_split": 59,
-    "direct_image_source_split": 10,
+    "skip_on_channel": 46,
+    "direct_split": 68,
+    "direct_image_source_split": 11,
     "lead_published.Deals3alMashy": 27,
     "direct_grouped": 5,
     "direct_skip_review": 11,
@@ -21152,22 +21153,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T15:21:10+02:00",
+   "at": "2026-12-30T15:25:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
+    "direct_split": 9,
+    "direct_image_source_split": 1,
     "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "skip_on_channel": 8,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 1,
-    "direct_split": 4,
-    "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 1,
-    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -31257,6 +31256,14 @@
    "Mego_Reviews/35222": {
     "h": "f43cd63d748606de",
     "t": 1798636839.761437
+   },
+   "Mego_Reviews/35223": {
+    "h": "458f688316563c70",
+    "t": 1798637129.7065897
+   },
+   "EgyDiscounts/14706": {
+    "h": "9dbf6641882d7385",
+    "t": 1798637129.7065897
    }
   },
   "done": {
@@ -47327,11 +47334,48 @@
     }
    },
    "EgyDiscounts/14706": {
-    "t": 1798636839.761437,
+    "t": 1798637129.7065897,
     "deals": {
      "B08WJMZB2C": {
-      "seg": "d5f5ea32acef6d6a",
+      "seg": "3e44cb3316a676ae",
       "price": 54.0
+     },
+     "B08WJMQCW2": {
+      "seg": "8f287f0d1636f27b",
+      "price": 115.0
+     },
+     "B08YY2GZLS": {
+      "seg": "700199052a1c1acb",
+      "price": 130.0
+     },
+     "B0FHQH4PLD": {
+      "seg": "b80d91175fb0b696",
+      "price": 76.0
+     }
+    }
+   },
+   "Mego_Reviews/35223": {
+    "t": 1798637129.7065897,
+    "deals": {
+     "B0CL4NSLWP": {
+      "seg": "181910b1c0d04bf7",
+      "price": 100.0
+     },
+     "B08WJMZB2C": {
+      "seg": "8aa7dac1b37fe3e3",
+      "price": 54.0
+     },
+     "B08YY2GZLS": {
+      "seg": "c92080a427bee4b0",
+      "price": 129.0
+     },
+     "B08WJMQCW2": {
+      "seg": "5e178644625787c8",
+      "price": 115.0
+     },
+     "B0FHQH4PLD": {
+      "seg": "b4aefe5bca2b18e3",
+      "price": 66.0
      }
     }
    }
@@ -47367,17 +47411,6 @@
    }
   },
   "published": {
-   "4222": {
-    "fp": "ماوس العاب سلكي rapoo n500|177.00",
-    "hash": "040f8a95186db6c9",
-    "t": 1798349131.2275107,
-    "asin": "B0C6YMCYH9",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0C6YMCYH9?th=1&tag=offershunte0f-21",
-    "price": 177.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4223": {
     "fp": "منظف ارضيات برايحه الجريب فروت والاعشاب من ماكسيل|45.00",
     "hash": "c189693130d1d144",
@@ -52864,6 +52897,17 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B08WJMZB2C?tag=offershunte0f-21",
     "price": 54.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4722": {
+    "fp": "جل غسيل اوتوماتيك برايحه اللافندر من فيلفيت، 1|100.00",
+    "hash": "570fec3f714ba1c4",
+    "t": 1798637129.7065897,
+    "asin": "B0CL4NSLWP",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0CL4NSLWP?tag=offershunte0f-21",
+    "price": 100.0,
     "list_price": null,
     "disc": 0
    }
@@ -70518,6 +70562,21 @@
    "price": 2628.0,
    "t": 1798636839.761437,
    "asin": "B0GXH1PBKH"
+  },
+  "B0CL4NSLWP": {
+   "tokens": [
+    "جل",
+    "غسيل",
+    "اوتوماتيك",
+    "برايحه",
+    "اللافندر",
+    "من",
+    "فيلفيت",
+    "لتر"
+   ],
+   "price": 100.0,
+   "t": 1798637129.7065897,
+   "asin": "B0CL4NSLWP"
   }
  },
  "price_history": {
