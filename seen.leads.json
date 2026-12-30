@@ -15003,6 +15003,14 @@
   "B0GXH1PBKH": {
    "price": 2628.0,
    "t": 1798636846.2019496
+  },
+  "B0HT6ZJXCR": {
+   "price": 145.0,
+   "t": 1798637736.8646493
+  },
+  "B0GKVVF5C4": {
+   "price": 166.0,
+   "t": 1798637747.0823572
   }
  },
  "fps": {
@@ -18431,12 +18439,12 @@
   "طقم اواني طهي جرانيت من الامل ايليت، 15|4443.00": 1798636530.5292273,
   "مكنسه كهرباييه 4 في 1 مع مساحه موب|2628.00": 1798636839.761437,
   "مبيض اصلي من كلوريل 1 كجم مع غسول|54.00": 1798636839.761437,
-  "جل غسيل اوتوماتيك برايحه اللافندر من فيلفيت، 1|100.00": 1798637129.7065897
+  "جل غسيل اوتوماتيك برايحه اللافندر من فيلفيت، 1|100.00": 1798637129.7065897,
+  "قلم تحديد شفاه من روز بيري 117 blush|145.00": 1798637728.7023842,
+  "جل حلاقه فوم للنساء من ميس جي لو،|166.00": 1798637728.7023842
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35080": 1798378556.5916994,
-   "Mego_Reviews/35081": 1798378556.5916994,
    "Deals3alMashy/19898": 1798378827.531325,
    "Deals3alMashy/19899": 1798378827.531325,
    "Deals3alMashy/19900": 1798379128.8464758,
@@ -19097,7 +19105,9 @@
    "Mego_Reviews/35222": 1798636839.761437,
    "Mego_Reviews/35223": 1798637129.7065897,
    "EgyDiscounts/14706": 1798637129.7065897,
-   "AmazonEgyptOffers/24766": 1798637430.2224686
+   "AmazonEgyptOffers/24766": 1798637430.2224686,
+   "Deals3alMashy/20176": 1798637728.7023842,
+   "Deals3alMashy/20177": 1798637728.7023842
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21123,47 +21133,54 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3637,
+    "lead_read.Mego_Reviews": 3657,
     "lead_new.Mego_Reviews": 25,
     "direct_image_source": 58,
     "lead_published.Mego_Reviews": 18,
-    "direct_single": 65,
-    "fb_skipped_cap": 66,
-    "lead_read.Deals3alMashy": 3625,
-    "lead_new.Deals3alMashy": 42,
-    "lead_read.EgyDiscounts": 3323,
+    "direct_single": 67,
+    "fb_skipped_cap": 68,
+    "lead_read.Deals3alMashy": 3645,
+    "lead_new.Deals3alMashy": 44,
+    "lead_read.EgyDiscounts": 3339,
     "lead_new.EgyDiscounts": 18,
-    "lead_read.AmazonEgyptOffers": 3780,
-    "lead_new.AmazonEgyptOffers": 67,
+    "lead_read.AmazonEgyptOffers": 3800,
+    "lead_new.AmazonEgyptOffers": 68,
     "lead_published.AmazonEgyptOffers": 14,
-    "direct_deferred_run_cap": 51,
+    "direct_deferred_run_cap": 52,
     "direct_edited_reprocess": 6,
-    "skip_on_channel": 47,
-    "direct_split": 68,
-    "direct_image_source_split": 11,
-    "lead_published.Deals3alMashy": 27,
+    "skip_on_channel": 48,
+    "direct_split": 70,
+    "direct_image_source_split": 12,
+    "lead_published.Deals3alMashy": 29,
     "direct_grouped": 5,
     "direct_skip_review": 11,
     "direct_skip_old": 2,
     "direct_skip_duplicate_product": 4,
     "direct_skip_quiet": 3,
-    "direct_image_ok": 1,
+    "direct_image_ok": 2,
     "lead_published.EgyDiscounts": 11,
     "direct_skip_duplicate_caption": 4
    }
   },
   "last_run": {
-   "at": "2026-12-30T15:30:34+02:00",
+   "at": "2026-12-30T15:35:57+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "skip_on_channel": 1,
+    "direct_split": 2,
+    "direct_image_source_split": 1,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_image_ok": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 1,
-    "skip_on_channel": 1
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -31263,6 +31280,14 @@
    "AmazonEgyptOffers/24766": {
     "h": "ce2b8d7743fb7127",
     "t": 1798637430.2224686
+   },
+   "Deals3alMashy/20176": {
+    "h": "8150f0eb4a7ae5ef",
+    "t": 1798637728.7023842
+   },
+   "Deals3alMashy/20177": {
+    "h": "69b534675b38201d",
+    "t": 1798637728.7023842
    }
   },
   "done": {
@@ -47386,6 +47411,28 @@
       "price": 100.0
      }
     }
+   },
+   "Deals3alMashy/20176": {
+    "t": 1798637728.7023842,
+    "deals": {
+     "B0CL4NSLWP": {
+      "seg": "4c98efbfec0ccd26",
+      "price": 100.0
+     }
+    }
+   },
+   "Deals3alMashy/20177": {
+    "t": 1798637728.7023842,
+    "deals": {
+     "B0HT6ZJXCR": {
+      "seg": "730450d1d4a8ae84",
+      "price": 145.0
+     },
+     "B0GKVVF5C4": {
+      "seg": "d026841c3757d495",
+      "price": 166.0
+     }
+    }
    }
   },
   "repairs": {
@@ -47419,28 +47466,6 @@
    }
   },
   "published": {
-   "4223": {
-    "fp": "منظف ارضيات برايحه الجريب فروت والاعشاب من ماكسيل|45.00",
-    "hash": "c189693130d1d144",
-    "t": 1798359328.099309,
-    "asin": "B08WJMVT9Y",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJMVT9Y?th=1&tag=offershunte0f-21",
-    "price": 45.0,
-    "list_price": 62.0,
-    "disc": 27
-   },
-   "4224": {
-    "fp": "برسيل جل بلاك 900 جرام مع باور ،|485.00",
-    "hash": "b48b47d3fb137fc3",
-    "t": 1798359328.099309,
-    "asin": "B08X6FJY3F",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08X6FJY3F?tag=offershunte0f-21",
-    "price": 485.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4225": {
     "fp": null,
     "hash": "6be0258ee449c849",
@@ -52918,6 +52943,28 @@
     "price": 100.0,
     "list_price": null,
     "disc": 0
+   },
+   "4723": {
+    "fp": "قلم تحديد شفاه من روز بيري 117 blush|145.00",
+    "hash": "448b0fe0b0552a64",
+    "t": 1798637728.7023842,
+    "asin": "B0HT6ZJXCR",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0HT6ZJXCR?th=1&tag=offershunte0f-21",
+    "price": 145.0,
+    "list_price": 189.0,
+    "disc": 23
+   },
+   "4724": {
+    "fp": "جل حلاقه فوم للنساء من ميس جي لو،|166.00",
+    "hash": "b7a48e511986479e",
+    "t": 1798637728.7023842,
+    "asin": "B0GKVVF5C4",
+    "img": "amazon",
+    "link": "https://www.amazon.eg/dp/B0GKVVF5C4?psc=1&tag=offershunte0f-21",
+    "price": 166.0,
+    "list_price": 249.0,
+    "disc": 33
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -70585,6 +70632,39 @@
    "price": 100.0,
    "t": 1798637129.7065897,
    "asin": "B0CL4NSLWP"
+  },
+  "B0HT6ZJXCR": {
+   "tokens": [
+    "قلم",
+    "تحديد",
+    "شفاه",
+    "من",
+    "روز",
+    "بيري",
+    "117",
+    "blush",
+    "hour"
+   ],
+   "price": 145.0,
+   "t": 1798637728.7023842,
+   "asin": "B0HT6ZJXCR"
+  },
+  "B0GKVVF5C4": {
+   "tokens": [
+    "جل",
+    "حلاقه",
+    "فوم",
+    "للنساء",
+    "من",
+    "ميس",
+    "جي",
+    "لو",
+    "200",
+    "مل"
+   ],
+   "price": 166.0,
+   "t": 1798637728.7023842,
+   "asin": "B0GKVVF5C4"
   }
  },
  "price_history": {
