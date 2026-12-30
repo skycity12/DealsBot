@@ -12117,8 +12117,8 @@
    "t": 1798051241.7956288
   },
   "B00BHHMGTI": {
-   "price": 754.0,
-   "t": 1798051545.003491
+   "price": 736.0,
+   "t": 1798628448.6452467
   },
   "B083B5P2X7": {
    "price": 768.0,
@@ -14927,6 +14927,10 @@
   "B09N72NVTN": {
    "price": 351.0,
    "t": 1798628159.109233
+  },
+  "B0C6B55S42": {
+   "price": 88.0,
+   "t": 1798628436.759058
   }
  },
  "fps": {
@@ -18329,11 +18333,12 @@
   "مناشف الوجه اليوميه من ديلفا، 3 قطع، 150|28.00": 1798627530.899505,
   "sk 2304 ماكينه زبادي 7كوب|904.00": 1798627530.899505,
   "سمن نباتي من كريستال، صلب بنكهه محايده، ابيض|142.00": 1798628142.819302,
-  "مجموعه علاج الحجامه من ديكاكو علاج تدليك احترافي|351.00": 1798628142.819302
+  "مجموعه علاج الحجامه من ديكاكو علاج تدليك احترافي|351.00": 1798628142.819302,
+  "لوشن للجسم من بوديليشس|88.00": 1798628431.0909634,
+  "طقم تيل فرامل امامي من بوش موديل 0986494315|736.00": 1798628431.0909634
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19882": 1798369230.710863,
    "EgyDiscounts/14596": 1798369828.0598047,
    "EgyDiscounts/14597": 1798369828.0598047,
    "EgyDiscounts/14598": 1798370141.9692965,
@@ -18981,7 +18986,9 @@
    "Deals3alMashy/20153": 1798627530.899505,
    "Deals3alMashy/20154": 1798627530.899505,
    "Deals3alMashy/20155": 1798628142.819302,
-   "Deals3alMashy/20156": 1798628142.819302
+   "Deals3alMashy/20156": 1798628142.819302,
+   "Mego_Reviews/35217": 1798628431.0909634,
+   "EgyDiscounts/14698": 1798628431.0909634
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21007,17 +21014,17 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3017,
-    "lead_new.Mego_Reviews": 18,
-    "direct_image_source": 31,
-    "lead_published.Mego_Reviews": 12,
-    "direct_single": 35,
-    "fb_skipped_cap": 36,
-    "lead_read.Deals3alMashy": 3005,
+    "lead_read.Mego_Reviews": 3037,
+    "lead_new.Mego_Reviews": 19,
+    "direct_image_source": 33,
+    "lead_published.Mego_Reviews": 13,
+    "direct_single": 37,
+    "fb_skipped_cap": 38,
+    "lead_read.Deals3alMashy": 3025,
     "lead_new.Deals3alMashy": 20,
-    "lead_read.EgyDiscounts": 2822,
-    "lead_new.EgyDiscounts": 6,
-    "lead_read.AmazonEgyptOffers": 3160,
+    "lead_read.EgyDiscounts": 2838,
+    "lead_new.EgyDiscounts": 7,
+    "lead_read.AmazonEgyptOffers": 3180,
     "lead_new.AmazonEgyptOffers": 51,
     "lead_published.AmazonEgyptOffers": 10,
     "direct_deferred_run_cap": 42,
@@ -21032,23 +21039,23 @@
     "direct_skip_duplicate_product": 1,
     "direct_skip_quiet": 3,
     "direct_image_ok": 1,
-    "lead_published.EgyDiscounts": 4
+    "lead_published.EgyDiscounts": 5
    }
   },
   "last_run": {
-   "at": "2026-12-30T12:56:08+02:00",
+   "at": "2026-12-30T13:00:56+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
+    "lead_new.Mego_Reviews": 1,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
+    "lead_published.Mego_Reviews": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 1,
-    "direct_deferred_run_cap": 1,
+    "lead_published.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -30966,6 +30973,14 @@
    "Deals3alMashy/20156": {
     "h": "97b442f121415e04",
     "t": 1798628142.819302
+   },
+   "Mego_Reviews/35217": {
+    "h": "dd248bbae7bf0b51",
+    "t": 1798628431.0909634
+   },
+   "EgyDiscounts/14698": {
+    "h": "18a2906de7ac9215",
+    "t": 1798628431.0909634
    }
   },
   "done": {
@@ -46575,6 +46590,24 @@
       "price": 351.0
      }
     }
+   },
+   "Mego_Reviews/35217": {
+    "t": 1798628431.0909634,
+    "deals": {
+     "B0C6B55S42": {
+      "seg": "1e6e877850fbe2b7",
+      "price": 88.0
+     }
+    }
+   },
+   "EgyDiscounts/14698": {
+    "t": 1798628431.0909634,
+    "deals": {
+     "B00BHHMGTI": {
+      "seg": "6901535b5dab9481",
+      "price": 736.0
+     }
+    }
    }
   },
   "repairs": {
@@ -46608,28 +46641,6 @@
    }
   },
   "published": {
-   "4192": {
-    "fp": "قميص للرجال من astk|223.00",
-    "hash": "88bd5fff0000af5e",
-    "t": 1798317355.7572248,
-    "asin": "B0FD8V8CM2",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FD8V8CM2?th=1&psc=1&tag=offershunte0f-21",
-    "price": 223.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4193": {
-    "fp": "زجاجه مياه اكريليك مع علامات توقيت مبتكره مانعه|80.00",
-    "hash": "5c08fe678010093f",
-    "t": 1798317641.6312559,
-    "asin": "B0CYCCZS9G",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CYCCZS9G?tag=offershunte0f-21",
-    "price": 80.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4194": {
     "fp": "الماس او دي بارفان مسك مارشميلو للنساء 100|840.00",
     "hash": "bb32bafcaa75b7ea",
@@ -52107,6 +52118,28 @@
     "price": 351.0,
     "list_price": 445.0,
     "disc": 21
+   },
+   "4692": {
+    "fp": "لوشن للجسم من بوديليشس|88.00",
+    "hash": "638d4fa4fa632a8a",
+    "t": 1798628431.0909634,
+    "asin": "B0C6B55S42",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0C6B55S42?tag=offershunte0f-21",
+    "price": 88.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4693": {
+    "fp": "طقم تيل فرامل امامي من بوش موديل 0986494315|736.00",
+    "hash": "e5ba97e04c037753",
+    "t": 1798628431.0909634,
+    "asin": "B00BHHMGTI",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B00BHHMGTI?tag=offershunte0f-21",
+    "price": 736.0,
+    "list_price": 1380.0,
+    "disc": 46
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -54591,8 +54624,8 @@
     "موديل",
     "0986494315"
    ],
-   "price": 754.0,
-   "t": 1798051533.2116609,
+   "price": 736.0,
+   "t": 1798628431.0909634,
    "asin": "B00BHHMGTI"
   },
   "B083B5P2X7": {
@@ -69448,6 +69481,17 @@
    "price": 351.0,
    "t": 1798628142.819302,
    "asin": "B09N72NVTN"
+  },
+  "B0C6B55S42": {
+   "tokens": [
+    "لوشن",
+    "للجسم",
+    "من",
+    "بوديليشس"
+   ],
+   "price": 88.0,
+   "t": 1798628431.0909634,
+   "asin": "B0C6B55S42"
   }
  },
  "price_history": {
