@@ -15319,6 +15319,14 @@
   "B0GFFHWFPD": {
    "price": 660.0,
    "t": 1798664738.4972441
+  },
+  "B07XB1HP63": {
+   "price": 182.0,
+   "t": 1798665038.2190015
+  },
+  "B00GKT9WKE": {
+   "price": 40.0,
+   "t": 1798665050.9170165
   }
  },
  "fps": {
@@ -18838,12 +18846,13 @@
   "مسحوق 8كجم تايد|660.00": 1798664129.6637058,
   "10 1 بوصه ips lcd، بدقه hd 1280|3939.00": 1798664129.6637058,
   "كريم حلاقه من تمارا 30 جم|44.00": 1798664431.00424,
-  "جل غسيل 3 6 كيلوجرام|660.00": 1798664730.5950446
+  "جل غسيل 3 6 كيلوجرام|660.00": 1798664730.5950446,
+  "3 بانتي نسايي من ديفاكتو|182.00": 1798665030.9129229,
+  "غسول الوجه ومزيل المكياج، مع الزبادي والخيار من|40.00": 1798665030.9129229
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14622": 1798415136.269829,
-   "Mego_Reviews/35102": 1798405842.4347298,
    "Mego_Reviews/35103": 1798406425.6228027,
    "AmazonEgyptOffers/24610": 1798407041.9282668,
    "AmazonEgyptOffers/24611": 1798407331.5476441,
@@ -19540,7 +19549,9 @@
    "AmazonEgyptOffers/24799": 1798664431.00424,
    "AmazonEgyptOffers/24800": 1798664431.00424,
    "AmazonEgyptOffers/24801": 1798664730.5950446,
-   "AmazonEgyptOffers/24802": 1798664730.5950446
+   "AmazonEgyptOffers/24802": 1798664730.5950446,
+   "Mego_Reviews/35249": 1798665030.9129229,
+   "EgyDiscounts/14722": 1798665030.9129229
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21566,20 +21577,20 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 5477,
-    "lead_new.Mego_Reviews": 52,
-    "direct_image_source": 130,
-    "lead_published.Mego_Reviews": 39,
-    "direct_single": 158,
-    "fb_skipped_cap": 160,
-    "lead_read.Deals3alMashy": 5685,
+    "lead_read.Mego_Reviews": 5497,
+    "lead_new.Mego_Reviews": 53,
+    "direct_image_source": 132,
+    "lead_published.Mego_Reviews": 40,
+    "direct_single": 160,
+    "fb_skipped_cap": 162,
+    "lead_read.Deals3alMashy": 5705,
     "lead_new.Deals3alMashy": 115,
-    "lead_read.EgyDiscounts": 4832,
-    "lead_new.EgyDiscounts": 45,
-    "lead_read.AmazonEgyptOffers": 5620,
+    "lead_read.EgyDiscounts": 4849,
+    "lead_new.EgyDiscounts": 47,
+    "lead_read.AmazonEgyptOffers": 5640,
     "lead_new.AmazonEgyptOffers": 128,
     "lead_published.AmazonEgyptOffers": 36,
-    "direct_deferred_run_cap": 96,
+    "direct_deferred_run_cap": 97,
     "direct_edited_reprocess": 14,
     "skip_on_channel": 110,
     "direct_split": 154,
@@ -21591,7 +21602,7 @@
     "direct_skip_duplicate_product": 14,
     "direct_skip_quiet": 3,
     "direct_image_ok": 2,
-    "lead_published.EgyDiscounts": 24,
+    "lead_published.EgyDiscounts": 25,
     "direct_skip_duplicate_caption": 11,
     "direct_skip_no_product": 1,
     "direct_image_none": 1,
@@ -21599,24 +21610,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T23:05:50+02:00",
+   "at": "2026-12-30T23:10:59+02:00",
    "stats": {
-    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "direct_split": 3,
-    "skip_on_channel": 3,
-    "direct_image_source_split": 1,
+    "direct_image_source": 2,
     "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 2,
+    "lead_published.EgyDiscounts": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "direct_skip_duplicate_product": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -32244,6 +32253,14 @@
    "AmazonEgyptOffers/24802": {
     "h": "7599be10d8497cbb",
     "t": 1798664730.5950446
+   },
+   "Mego_Reviews/35249": {
+    "h": "7ba2d3bc434e42f1",
+    "t": 1798665030.9129229
+   },
+   "EgyDiscounts/14722": {
+    "h": "1bb218735734fc15",
+    "t": 1798665030.9129229
    }
   },
   "done": {
@@ -49682,6 +49699,24 @@
       "price": 809.0
      }
     }
+   },
+   "Mego_Reviews/35249": {
+    "t": 1798665030.9129229,
+    "deals": {
+     "B07XB1HP63": {
+      "seg": "e19b7bd2c2cb7b29",
+      "price": 182.0
+     }
+    }
+   },
+   "EgyDiscounts/14722": {
+    "t": 1798665030.9129229,
+    "deals": {
+     "B00GKT9WKE": {
+      "seg": "3749e194c4ef1bce",
+      "price": 40.0
+     }
+    }
    }
   },
   "repairs": {
@@ -49721,28 +49756,6 @@
    }
   },
   "published": {
-   "4319": {
-    "fp": "منشر تجفيف من جوهار، معدن، احمر واصفر، للملابس،|849.00",
-    "hash": "05f42bb51e353d16",
-    "t": 1798398930.4066355,
-    "asin": "B0B6STD6KN",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0B6STD6KN?tag=offershunte0f-21",
-    "price": 849.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4320": {
-    "fp": "طقم دقايه من جونيور للاولاد|221.00",
-    "hash": "a5db97cc66815c4e",
-    "t": 1798399836.7030566,
-    "asin": "B0BPC98KRK",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0BPC98KRK?th=1&psc=1&tag=offershunte0f-21",
-    "price": 221.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4321": {
     "fp": "13 14 سنه من قطونيل بناتي|254.00",
     "hash": "9c62c495159a7f87",
@@ -55218,6 +55231,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0GFFHWFPD?tag=offershunte0f-21",
     "price": 660.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4819": {
+    "fp": "3 بانتي نسايي من ديفاكتو|182.00",
+    "hash": "eb85320b5512c7d3",
+    "t": 1798665030.9129229,
+    "asin": "B07XB1HP63",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07XB1HP63?th=1&psc=1&tag=offershunte0f-21",
+    "price": 182.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4820": {
+    "fp": "غسول الوجه ومزيل المكياج، مع الزبادي والخيار من|40.00",
+    "hash": "1beee37cc71029f9",
+    "t": 1798665030.9129229,
+    "asin": "B00GKT9WKE",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B00GKT9WKE?th=1&tag=offershunte0f-21",
+    "price": 40.0,
     "list_price": null,
     "disc": 0
    }
@@ -74290,6 +74325,35 @@
    "price": 660.0,
    "t": 1798664730.5950446,
    "asin": "B0GFFHWFPD"
+  },
+  "B07XB1HP63": {
+   "tokens": [
+    "بانتي",
+    "نسايي",
+    "من",
+    "ديفاكتو"
+   ],
+   "price": 182.0,
+   "t": 1798665030.9129229,
+   "asin": "B07XB1HP63"
+  },
+  "B00GKT9WKE": {
+   "tokens": [
+    "غسول",
+    "الوجه",
+    "ومزيل",
+    "المكياج",
+    "مع",
+    "الزبادي",
+    "والخيار",
+    "من",
+    "ايفا",
+    "150",
+    "مل"
+   ],
+   "price": 40.0,
+   "t": 1798665030.9129229,
+   "asin": "B00GKT9WKE"
   }
  },
  "price_history": {
