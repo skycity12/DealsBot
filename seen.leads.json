@@ -7410,7 +7410,7 @@
   },
   "B08WJJP9N3": {
    "price": 67.0,
-   "t": 1798188048.3378048
+   "t": 1798631135.9148629
   },
   "B0B2L9MH5F": {
    "price": 134.0,
@@ -17698,7 +17698,7 @@
   "شوكولاته داكنه بالبندق الفرعوني من ايفري مومنت|37.00": 1798185645.510418,
   "شاشه 43 بوصه led سمارت موديل h43k75ffx من|10999.00": 1798185928.8236141,
   "اقراص غساله الاطباق لودفيك الكل في واحد ماكس|247.00": 1798483831.0519624,
-  "فيبا نزلت|67.00": 1798188041.2331963,
+  "فيبا نزلت|67.00": 1798631130.7737336,
   "خزنه معدنيه كبيره cb 2 مع قفل ولوحه|1756.00": 1798189528.8584535,
   "جل ملابس ملون من فيلفيتا 3 لتر|120.00": 1798191328.5572748,
   "جهاز بدالات تمرين صغير بشاشه lcd لتمارين الذراعين|1530.00": 1798191328.5572748,
@@ -19022,7 +19022,8 @@
    "Deals3alMashy/20162": 1798630244.0875533,
    "Deals3alMashy/20163": 1798630529.3443792,
    "Deals3alMashy/20164": 1798630529.3443792,
-   "EgyDiscounts/14699": 1798630839.0067265
+   "EgyDiscounts/14699": 1798630839.0067265,
+   "Mego_Reviews/35218": 1798631130.7737336
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21048,17 +21049,17 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3197,
-    "lead_new.Mego_Reviews": 19,
-    "direct_image_source": 41,
-    "lead_published.Mego_Reviews": 13,
-    "direct_single": 45,
-    "fb_skipped_cap": 46,
-    "lead_read.Deals3alMashy": 3185,
+    "lead_read.Mego_Reviews": 3217,
+    "lead_new.Mego_Reviews": 20,
+    "direct_image_source": 42,
+    "lead_published.Mego_Reviews": 14,
+    "direct_single": 46,
+    "fb_skipped_cap": 47,
+    "lead_read.Deals3alMashy": 3205,
     "lead_new.Deals3alMashy": 28,
-    "lead_read.EgyDiscounts": 2966,
+    "lead_read.EgyDiscounts": 2982,
     "lead_new.EgyDiscounts": 8,
-    "lead_read.AmazonEgyptOffers": 3340,
+    "lead_read.AmazonEgyptOffers": 3360,
     "lead_new.AmazonEgyptOffers": 51,
     "lead_published.AmazonEgyptOffers": 10,
     "direct_deferred_run_cap": 42,
@@ -21077,18 +21078,18 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T13:40:58+02:00",
+   "at": "2026-12-30T13:45:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 1,
-    "direct_image_source": 1,
-    "lead_published.EgyDiscounts": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -31050,6 +31051,10 @@
    "EgyDiscounts/14699": {
     "h": "4724aa1c040035bb",
     "t": 1798630839.0067265
+   },
+   "Mego_Reviews/35218": {
+    "h": "b68b379e15de4874",
+    "t": 1798631130.7737336
    }
   },
   "done": {
@@ -46758,6 +46763,15 @@
       "price": 6419.0
      }
     }
+   },
+   "Mego_Reviews/35218": {
+    "t": 1798631130.7737336,
+    "deals": {
+     "B08WJJP9N3": {
+      "seg": "68bacba0608a1579",
+      "price": 67.0
+     }
+    }
    }
   },
   "repairs": {
@@ -46791,17 +46805,6 @@
    }
   },
   "published": {
-   "4202": {
-    "fp": "ماكينه صنع الساندويتشات 3 في 1 من كينوود،|1699.00",
-    "hash": "7b228db2a8c59512",
-    "t": 1798320929.114036,
-    "asin": "B08XRRVVVX",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08XRRVVVX?th=1&tag=offershunte0f-21",
-    "price": 1699.0,
-    "list_price": 2735.0,
-    "disc": 37
-   },
    "4203": {
     "fp": "زيت زيتون من شانا 250 مليلتر|134.00",
     "hash": "dfed0493f8510140",
@@ -52288,6 +52291,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0101S4RCM?tag=offershunte0f-21",
     "price": 6419.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4702": {
+    "fp": "فيبا نزلت|67.00",
+    "hash": "dfbb63693e7eabb6",
+    "t": 1798631130.7737336,
+    "asin": "B08WJJP9N3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJJP9N3?th=1&tag=offershunte0f-21",
+    "price": 67.0,
     "list_price": null,
     "disc": 0
    }
@@ -58837,7 +58851,7 @@
     "نزلت"
    ],
    "price": 67.0,
-   "t": 1798188041.2331963,
+   "t": 1798631130.7737336,
    "asin": "B08WJJP9N3"
   },
   "B008N4JKIS": {
