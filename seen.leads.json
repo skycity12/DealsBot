@@ -15299,6 +15299,10 @@
   "B0GX6TT53S": {
    "price": 93.0,
    "t": 1798663552.4978857
+  },
+  "B0GWXN2DPR": {
+   "price": 93.0,
+   "t": 1798663834.3181229
   }
  },
  "fps": {
@@ -18813,7 +18817,8 @@
   "ماكينه صنع القهوه قابله للبرمجه بشاشه ال سي|2881.00": 1798663233.4652011,
   "كريم ليلي ناتشورال جلو من ايفا للعنايه بالبشره،|45.00": 1798663233.4652011,
   "فيبا نزلت|120.00": 1798663533.1113384,
-  "ببلاااش بلوزه بدون اكمام للاولاد من جونيور|93.00": 1798663533.1113384
+  "ببلاااش بلوزه بدون اكمام للاولاد من جونيور|93.00": 1798663533.1113384,
+  "ببلاش قميص للاولاد الصغار|93.00": 1798663828.509813
  },
  "leads": {
   "posts": {
@@ -19506,7 +19511,9 @@
    "Deals3alMashy/20232": 1798663233.4652011,
    "AmazonEgyptOffers/24798": 1798663233.4652011,
    "Mego_Reviews/35246": 1798663533.1113384,
-   "Deals3alMashy/20233": 1798663533.1113384
+   "Deals3alMashy/20233": 1798663533.1113384,
+   "Deals3alMashy/20234": 1798663828.509813,
+   "Deals3alMashy/20235": 1798663828.509813
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21532,17 +21539,17 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 5397,
+    "lead_read.Mego_Reviews": 5417,
     "lead_new.Mego_Reviews": 49,
-    "direct_image_source": 128,
+    "direct_image_source": 129,
     "lead_published.Mego_Reviews": 37,
-    "direct_single": 153,
-    "fb_skipped_cap": 155,
-    "lead_read.Deals3alMashy": 5545,
-    "lead_new.Deals3alMashy": 113,
-    "lead_read.EgyDiscounts": 4764,
+    "direct_single": 154,
+    "fb_skipped_cap": 156,
+    "lead_read.Deals3alMashy": 5585,
+    "lead_new.Deals3alMashy": 115,
+    "lead_read.EgyDiscounts": 4781,
     "lead_new.EgyDiscounts": 43,
-    "lead_read.AmazonEgyptOffers": 5540,
+    "lead_read.AmazonEgyptOffers": 5560,
     "lead_new.AmazonEgyptOffers": 122,
     "lead_published.AmazonEgyptOffers": 35,
     "direct_deferred_run_cap": 93,
@@ -21550,11 +21557,11 @@
     "skip_on_channel": 104,
     "direct_split": 145,
     "direct_image_source_split": 33,
-    "lead_published.Deals3alMashy": 66,
+    "lead_published.Deals3alMashy": 67,
     "direct_grouped": 8,
     "direct_skip_review": 25,
     "direct_skip_old": 2,
-    "direct_skip_duplicate_product": 12,
+    "direct_skip_duplicate_product": 13,
     "direct_skip_quiet": 3,
     "direct_image_ok": 2,
     "lead_published.EgyDiscounts": 23,
@@ -21564,20 +21571,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T22:46:02+02:00",
+   "at": "2026-12-30T22:50:42+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_split": 2,
-    "direct_image_source_split": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 40,
-    "lead_new.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 2,
     "direct_image_source": 1,
     "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "direct_skip_duplicate_product": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -32173,6 +32177,14 @@
    "Deals3alMashy/20233": {
     "h": "06574efb9ee3ce2a",
     "t": 1798663533.1113384
+   },
+   "Deals3alMashy/20234": {
+    "h": "6389387c03e47dba",
+    "t": 1798663828.509813
+   },
+   "Deals3alMashy/20235": {
+    "h": "593aff3e6724f01a",
+    "t": 1798663828.509813
    }
   },
   "done": {
@@ -49518,6 +49530,24 @@
       "price": 93.0
      }
     }
+   },
+   "Deals3alMashy/20234": {
+    "t": 1798663828.509813,
+    "deals": {
+     "B0GWXN2DPR": {
+      "seg": "3b98025f61b32f69",
+      "price": 93.0
+     }
+    }
+   },
+   "Deals3alMashy/20235": {
+    "t": 1798663828.509813,
+    "deals": {
+     "B0GWY19DZF": {
+      "seg": "96da2c3e4da643a5",
+      "price": 186.0
+     }
+    }
    }
   },
   "repairs": {
@@ -49557,17 +49587,6 @@
    }
   },
   "published": {
-   "4314": {
-    "fp": null,
-    "hash": "d72ce50c12faafdf",
-    "t": 1798396828.5694256,
-    "asin": "grp:8106bcf5558dbc58",
-    "img": "source",
-    "link": "https://www.amazon.eg/-/en/promotion/psp/A3CLO6T2717ZKO?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4315": {
     "fp": "طقم دفايه للرجال دايس|325.00",
     "hash": "605c047a7b374111",
@@ -55053,6 +55072,17 @@
     "asin": "B0GX6TT53S",
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0GX6TT53S?th=1&psc=1&tag=offershunte0f-21",
+    "price": 93.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4814": {
+    "fp": "ببلاش قميص للاولاد الصغار|93.00",
+    "hash": "7a3250af6afe0418",
+    "t": 1798663828.509813,
+    "asin": "B0GWXN2DPR",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GWXN2DPR?th=1&psc=1&tag=offershunte0f-21",
     "price": 93.0,
     "list_price": null,
     "disc": 0
@@ -74065,6 +74095,17 @@
    "price": 93.0,
    "t": 1798663533.1113384,
    "asin": "B0GX6TT53S"
+  },
+  "B0GWXN2DPR": {
+   "tokens": [
+    "ببلاش",
+    "قميص",
+    "للاولاد",
+    "الصغار"
+   ],
+   "price": 93.0,
+   "t": 1798663828.509813,
+   "asin": "B0GWXN2DPR"
   }
  },
  "price_history": {
