@@ -14951,6 +14951,10 @@
   "B08L51DWNB": {
    "price": 12.0,
    "t": 1798630534.023185
+  },
+  "B0101S4RCM": {
+   "price": 6419.0,
+   "t": 1798630849.659737
   }
  },
  "fps": {
@@ -18361,11 +18365,11 @@
   "الصياد تيشيرت باكمام صغيره مطبوع للاولاد|95.00": 1798629338.9367669,
   "كتر من توتال تولز tht511816|120.00": 1798630244.0875533,
   "زيت زيتون من شانا، سايل بنكهه الزيتون، خام|120.00": 1798630244.0875533,
-  "ملعقه حامل اواني المطبخ 1 قطعه ابيض ،|12.00": 1798630529.3443792
+  "ملعقه حامل اواني المطبخ 1 قطعه ابيض ،|12.00": 1798630529.3443792,
+  "سخان مياه تورنيدو مالتي باور ديجيتال غاز طبيعي|6419.00": 1798630839.0067265
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19885": 1798371632.9508057,
    "Mego_Reviews/35074": 1798372226.794565,
    "Deals3alMashy/19886": 1798372531.1695619,
    "Deals3alMashy/19887": 1798372531.1695619,
@@ -19017,7 +19021,8 @@
    "Deals3alMashy/20161": 1798630244.0875533,
    "Deals3alMashy/20162": 1798630244.0875533,
    "Deals3alMashy/20163": 1798630529.3443792,
-   "Deals3alMashy/20164": 1798630529.3443792
+   "Deals3alMashy/20164": 1798630529.3443792,
+   "EgyDiscounts/14699": 1798630839.0067265
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21043,17 +21048,17 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3177,
+    "lead_read.Mego_Reviews": 3197,
     "lead_new.Mego_Reviews": 19,
-    "direct_image_source": 40,
+    "direct_image_source": 41,
     "lead_published.Mego_Reviews": 13,
-    "direct_single": 44,
-    "fb_skipped_cap": 45,
-    "lead_read.Deals3alMashy": 3165,
+    "direct_single": 45,
+    "fb_skipped_cap": 46,
+    "lead_read.Deals3alMashy": 3185,
     "lead_new.Deals3alMashy": 28,
-    "lead_read.EgyDiscounts": 2950,
-    "lead_new.EgyDiscounts": 7,
-    "lead_read.AmazonEgyptOffers": 3320,
+    "lead_read.EgyDiscounts": 2966,
+    "lead_new.EgyDiscounts": 8,
+    "lead_read.AmazonEgyptOffers": 3340,
     "lead_new.AmazonEgyptOffers": 51,
     "lead_published.AmazonEgyptOffers": 10,
     "direct_deferred_run_cap": 42,
@@ -21068,23 +21073,22 @@
     "direct_skip_duplicate_product": 1,
     "direct_skip_quiet": 3,
     "direct_image_ok": 1,
-    "lead_published.EgyDiscounts": 5
+    "lead_published.EgyDiscounts": 6
    }
   },
   "last_run": {
-   "at": "2026-12-30T13:35:43+02:00",
+   "at": "2026-12-30T13:40:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "skip_on_channel": 1,
+    "lead_new.Deals3alMashy": 0,
+    "lead_read.EgyDiscounts": 16,
+    "lead_new.EgyDiscounts": 1,
     "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
+    "lead_published.EgyDiscounts": 1,
     "direct_single": 1,
     "fb_skipped_cap": 1,
-    "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -31042,6 +31046,10 @@
    "Deals3alMashy/20164": {
     "h": "5499b95258801ea6",
     "t": 1798630529.3443792
+   },
+   "EgyDiscounts/14699": {
+    "h": "4724aa1c040035bb",
+    "t": 1798630839.0067265
    }
   },
   "done": {
@@ -46741,6 +46749,15 @@
       "price": 12.0
      }
     }
+   },
+   "EgyDiscounts/14699": {
+    "t": 1798630839.0067265,
+    "deals": {
+     "B0101S4RCM": {
+      "seg": "91f28c3a05d7d14a",
+      "price": 6419.0
+     }
+    }
    }
   },
   "repairs": {
@@ -46774,17 +46791,6 @@
    }
   },
   "published": {
-   "4201": {
-    "fp": "مكفيتيز بسكويت دايجستيف اوريجينال 384 جم|54.00",
-    "hash": "8ac4bc3a5e895dc9",
-    "t": 1798320929.114036,
-    "asin": "B07G88G1WW",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07G88G1WW?tag=offershunte0f-21",
-    "price": 54.0,
-    "list_price": 70.0,
-    "disc": 22
-   },
    "4202": {
     "fp": "ماكينه صنع الساندويتشات 3 في 1 من كينوود،|1699.00",
     "hash": "7b228db2a8c59512",
@@ -52273,6 +52279,17 @@
     "price": 12.0,
     "list_price": 57.0,
     "disc": 78
+   },
+   "4701": {
+    "fp": "سخان مياه تورنيدو مالتي باور ديجيتال غاز طبيعي|6419.00",
+    "hash": "2171ae307b997ace",
+    "t": 1798630839.0067265,
+    "asin": "B0101S4RCM",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0101S4RCM?tag=offershunte0f-21",
+    "price": 6419.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -69712,6 +69729,26 @@
    "price": 12.0,
    "t": 1798630529.3443792,
    "asin": "B08L51DWNB"
+  },
+  "B0101S4RCM": {
+   "tokens": [
+    "سخان",
+    "مياه",
+    "تورنيدو",
+    "مالتي",
+    "باور",
+    "ديجيتال",
+    "غاز",
+    "طبيعي",
+    "10",
+    "لتر",
+    "موديل",
+    "gh",
+    "mp10sn"
+   ],
+   "price": 6419.0,
+   "t": 1798630839.0067265,
+   "asin": "B0101S4RCM"
   }
  },
  "price_history": {
