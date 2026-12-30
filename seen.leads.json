@@ -15115,6 +15115,14 @@
   "B09WB1MVR3": {
    "price": 161.88,
    "t": 1798646484.5387878
+  },
+  "B0CGPYWVZ3": {
+   "price": 163.1,
+   "t": 1798646739.4053826
+  },
+  "B07WZMDYTM": {
+   "price": 318.0,
+   "t": 1798646756.7846165
   }
  },
  "fps": {
@@ -18574,13 +18582,12 @@
   "كيك ارز بالكمون من 15 قطعه من هالو|44.00": 1798645827.245573,
   "حلويات لذيذه تمور ، 300 جم|96.00": 1798645827.245573,
   "مضخه ثدي كهرباييه مزدوجه ميد فور مي من|6115.00": 1798646462.3781376,
-  "شامبو كيرلي للعنايه بالشعر للاطفال من بيندولين، 300|161.88": 1798646462.3781376
+  "شامبو كيرلي للعنايه بالشعر للاطفال من بيندولين، 300|161.88": 1798646462.3781376,
+  "سايل من بندولين للشعر العادي 300 مل|163.10": 1798646728.2900982,
+  "قميص كاجوال طويل من ديفاكتو|318.00": 1798646728.2900982
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35086": 1798387545.428028,
-   "Mego_Reviews/35087": 1798387545.428028,
-   "Deals3alMashy/19917": 1798387545.428028,
    "Deals3alMashy/19918": 1798387827.9491308,
    "Deals3alMashy/19919": 1798387827.9491308,
    "AmazonEgyptOffers/24595": 1798388131.2925425,
@@ -19254,7 +19261,8 @@
    "Mego_Reviews/35228": 1798645529.571183,
    "Deals3alMashy/20202": 1798645827.245573,
    "Deals3alMashy/20203": 1798645827.245573,
-   "EgyDiscounts/14710": 1798646462.3781376
+   "EgyDiscounts/14710": 1798646462.3781376,
+   "AmazonEgyptOffers/24783": 1798646728.2900982
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21280,24 +21288,24 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 4257,
+    "lead_read.Mego_Reviews": 4277,
     "lead_new.Mego_Reviews": 30,
-    "direct_image_source": 88,
+    "direct_image_source": 89,
     "lead_published.Mego_Reviews": 21,
-    "direct_single": 96,
-    "fb_skipped_cap": 98,
-    "lead_read.Deals3alMashy": 4385,
+    "direct_single": 98,
+    "fb_skipped_cap": 100,
+    "lead_read.Deals3alMashy": 4405,
     "lead_new.Deals3alMashy": 71,
-    "lead_read.EgyDiscounts": 3815,
+    "lead_read.EgyDiscounts": 3831,
     "lead_new.EgyDiscounts": 23,
-    "lead_read.AmazonEgyptOffers": 4400,
-    "lead_new.AmazonEgyptOffers": 97,
-    "lead_published.AmazonEgyptOffers": 23,
+    "lead_read.AmazonEgyptOffers": 4420,
+    "lead_new.AmazonEgyptOffers": 99,
+    "lead_published.AmazonEgyptOffers": 25,
     "direct_deferred_run_cap": 67,
     "direct_edited_reprocess": 8,
-    "skip_on_channel": 74,
-    "direct_split": 86,
-    "direct_image_source_split": 15,
+    "skip_on_channel": 75,
+    "direct_split": 89,
+    "direct_image_source_split": 17,
     "lead_published.Deals3alMashy": 45,
     "direct_grouped": 7,
     "direct_skip_review": 11,
@@ -21310,24 +21318,23 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T18:01:32+02:00",
+   "at": "2026-12-30T18:06:04+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 1,
-    "direct_image_source": 1,
-    "lead_published.EgyDiscounts": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 2,
     "direct_split": 3,
-    "direct_image_source_split": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 2
+    "skip_on_channel": 1,
+    "direct_image_source_split": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_image_source": 1
    }
   },
   "block_log": [
@@ -31623,6 +31630,10 @@
    "EgyDiscounts/14710": {
     "h": "1dc936d1b5f947f7",
     "t": 1798646462.3781376
+   },
+   "AmazonEgyptOffers/24783": {
+    "h": "c9c6b92ea44ec795",
+    "t": 1798646728.2900982
    }
   },
   "done": {
@@ -48209,11 +48220,24 @@
     }
    },
    "AmazonEgyptOffers/24782": {
-    "t": 1798646462.3781376,
+    "t": 1798646728.2900982,
     "deals": {
      "B09WB1MVR3": {
-      "seg": "06670b349f3d63e4",
+      "seg": "bbb89aceb33d520b",
       "price": 161.88
+     },
+     "B0CGPYWVZ3": {
+      "seg": "bacc1340069067b2",
+      "price": 163.1
+     }
+    }
+   },
+   "AmazonEgyptOffers/24783": {
+    "t": 1798646728.2900982,
+    "deals": {
+     "B07WZMDYTM": {
+      "seg": "6be6d01d2d6d2ef2",
+      "price": 318.0
      }
     }
    }
@@ -48249,28 +48273,6 @@
    }
   },
   "published": {
-   "4256": {
-    "fp": "و 90 الف|75999.00",
-    "hash": "f4dbf9dbf0857ccf",
-    "t": 1798375841.7331262,
-    "asin": "B0HMNQ22SG",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HMNQ22SG?th=1&tag=offershunte0f-21",
-    "price": 75999.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4257": {
-    "fp": "ضمان دولي خزان مياه 220 مل مع وظيفه|1534.00",
-    "hash": "d194a7d57b96cd0d",
-    "t": 1798376129.8076386,
-    "asin": "B086KFNMG3",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B086KFNMG3?tag=offershunte0f-21",
-    "price": 1534.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4258": {
     "fp": "سمارت واتش infinix xwatch h4 موديل xw4l|839.00",
     "hash": "f8ad1deb7fd2b174",
@@ -53746,6 +53748,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B09WB1MVR3?th=1&tag=offershunte0f-21",
     "price": 161.88,
+    "list_price": null,
+    "disc": 0
+   },
+   "4756": {
+    "fp": "سايل من بندولين للشعر العادي 300 مل|163.10",
+    "hash": "2a587685b9f8d250",
+    "t": 1798646728.2900982,
+    "asin": "B0CGPYWVZ3",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0CGPYWVZ3?th=1&tag=offershunte0f-21",
+    "price": 163.1,
+    "list_price": null,
+    "disc": 0
+   },
+   "4757": {
+    "fp": "قميص كاجوال طويل من ديفاكتو|318.00",
+    "hash": "2c61114dda1420de",
+    "t": 1798646728.2900982,
+    "asin": "B07WZMDYTM",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07WZMDYTM?th=1&psc=1&tag=offershunte0f-21",
+    "price": 318.0,
     "list_price": null,
     "disc": 0
    }
@@ -71971,6 +71995,32 @@
    "price": 161.88,
    "t": 1798646462.3781376,
    "asin": "B09WB1MVR3"
+  },
+  "B0CGPYWVZ3": {
+   "tokens": [
+    "سايل",
+    "من",
+    "بندولين",
+    "للشعر",
+    "العادي",
+    "300",
+    "مل"
+   ],
+   "price": 163.1,
+   "t": 1798646728.2900982,
+   "asin": "B0CGPYWVZ3"
+  },
+  "B07WZMDYTM": {
+   "tokens": [
+    "قميص",
+    "كاجوال",
+    "طويل",
+    "من",
+    "ديفاكتو"
+   ],
+   "price": 318.0,
+   "t": 1798646728.2900982,
+   "asin": "B07WZMDYTM"
   }
  },
  "price_history": {
