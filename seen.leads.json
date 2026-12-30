@@ -6717,8 +6717,8 @@
    "t": 1797098943.1474078
   },
   "B0016LO48Q": {
-   "price": 559.2,
-   "t": 1796757979.8402386
+   "price": 559.0,
+   "t": 1798670428.529962
   },
   "B082F1C247": {
    "price": 3436.1,
@@ -15367,6 +15367,10 @@
   "B0FJ8VS4GJ": {
    "price": 270.0,
    "t": 1798670158.0768096
+  },
+  "B000HAOZOK": {
+   "price": 1582.14,
+   "t": 1798670440.2860165
   }
  },
  "fps": {
@@ -18898,7 +18902,9 @@
   "مقاس xl xxl|436.00": 1798669530.6122854,
   "باور بانك انيرفيل بشاشه رقميه مع كابلين usb|1470.00": 1798669530.6122854,
   "اكتيف بنطلون رياضي بيسيك جينز للرجال من اكتيف|580.00": 1798670143.2274523,
-  "سيروم نياسيناميد للوجه من ايفا، 30 ملليلتر عبوه|270.00": 1798670143.2274523
+  "سيروم نياسيناميد للوجه من ايفا، 30 ملليلتر عبوه|270.00": 1798670143.2274523,
+  "طقم صواني فرن بيضاويه من مارينكس بسعه 4|559.00": 1798670422.8651576,
+  "لاكي براند بنطلون جينز 181 بقصه مستقيمه مريحه|1582.14": 1798670422.8651576
  },
  "leads": {
   "posts": {
@@ -19600,7 +19606,9 @@
    "Deals3alMashy/20236": 1798669530.6122854,
    "Deals3alMashy/20237": 1798669530.6122854,
    "Deals3alMashy/20238": 1798670143.2274523,
-   "Deals3alMashy/20239": 1798670143.2274523
+   "Deals3alMashy/20239": 1798670143.2274523,
+   "Deals3alMashy/20240": 1798670422.8651576,
+   "AmazonEgyptOffers/24803": 1798670422.8651576
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21628,40 +21636,42 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 160,
+    "lead_read.Mego_Reviews": 180,
     "lead_new.Mego_Reviews": 2,
     "skip_on_channel": 2,
-    "lead_read.Deals3alMashy": 160,
-    "lead_new.Deals3alMashy": 4,
-    "lead_read.EgyDiscounts": 140,
+    "lead_read.Deals3alMashy": 180,
+    "lead_new.Deals3alMashy": 5,
+    "lead_read.EgyDiscounts": 157,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 160,
-    "lead_new.AmazonEgyptOffers": 3,
+    "lead_read.AmazonEgyptOffers": 180,
+    "lead_new.AmazonEgyptOffers": 6,
     "direct_skip_duplicate_product": 10,
     "direct_split": 10,
-    "direct_image_source": 4,
-    "lead_published.Deals3alMashy": 4,
-    "direct_single": 4,
-    "fb_skipped_cap": 4,
-    "direct_deferred_run_cap": 3
+    "direct_image_source": 6,
+    "lead_published.Deals3alMashy": 5,
+    "direct_single": 6,
+    "fb_skipped_cap": 6,
+    "direct_deferred_run_cap": 5,
+    "lead_published.AmazonEgyptOffers": 1
    }
   },
   "last_run": {
-   "at": "2026-12-31T00:36:08+02:00",
+   "at": "2026-12-31T00:40:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
+    "lead_new.Deals3alMashy": 1,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
+    "lead_published.Deals3alMashy": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 3,
-    "direct_deferred_run_cap": 3
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -32357,6 +32367,14 @@
    "Deals3alMashy/20239": {
     "h": "8a72be32dac14253",
     "t": 1798670143.2274523
+   },
+   "Deals3alMashy/20240": {
+    "h": "325c4458a0fc05d8",
+    "t": 1798670422.8651576
+   },
+   "AmazonEgyptOffers/24803": {
+    "h": "951eb6601ba65f0b",
+    "t": 1798670422.8651576
    }
   },
   "done": {
@@ -49996,6 +50014,24 @@
       "price": 270.0
      }
     }
+   },
+   "Deals3alMashy/20240": {
+    "t": 1798670422.8651576,
+    "deals": {
+     "B0016LO48Q": {
+      "seg": "94a25622bbdc0ada",
+      "price": 559.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24803": {
+    "t": 1798670422.8651576,
+    "deals": {
+     "B000HAOZOK": {
+      "seg": "aebcce4d10646a03",
+      "price": 1582.14
+     }
+    }
    }
   },
   "repairs": {
@@ -50035,28 +50071,6 @@
    }
   },
   "published": {
-   "4332": {
-    "fp": "رقايق شوفان سريعه التحضير من تريجو 350 جم|44.56",
-    "hash": "79a3c4eb12cb2e11",
-    "t": 1798407331.5476441,
-    "asin": "B08WJPR6T6",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJPR6T6?tag=offershunte0f-21",
-    "price": 44.56,
-    "list_price": null,
-    "disc": 0
-   },
-   "4333": {
-    "fp": "رقايق الشوفان حبوب كبيره من تريجو 350 جم|36.09",
-    "hash": "a67633810a77db63",
-    "t": 1798407331.5476441,
-    "asin": "B08WJLG7SM",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJLG7SM?tag=offershunte0f-21",
-    "price": 36.09,
-    "list_price": null,
-    "disc": 0
-   },
    "4334": {
     "fp": "حبوب الفطار بالشوفان من لينو، 500 جرام|69.85",
     "hash": "a3e0c0309e465795",
@@ -55534,6 +55548,28 @@
     "price": 270.0,
     "list_price": 484.0,
     "disc": 44
+   },
+   "4832": {
+    "fp": "طقم صواني فرن بيضاويه من مارينكس بسعه 4|559.00",
+    "hash": "9c0ad203d82419ab",
+    "t": 1798670422.8651576,
+    "asin": "B0016LO48Q",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0016LO48Q?th=1&psc=1&tag=offershunte0f-21",
+    "price": 559.0,
+    "list_price": 699.0,
+    "disc": 20
+   },
+   "4833": {
+    "fp": "لاكي براند بنطلون جينز 181 بقصه مستقيمه مريحه|1582.14",
+    "hash": "0ba0f476c5a94f24",
+    "t": 1798670422.8651576,
+    "asin": "B000HAOZOK",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B000HAOZOK?tag=offershunte0f-21",
+    "price": 1582.14,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -74819,6 +74855,48 @@
    "price": 270.0,
    "t": 1798670143.2274523,
    "asin": "B0FJ8VS4GJ"
+  },
+  "B0016LO48Q": {
+   "tokens": [
+    "طقم",
+    "صواني",
+    "فرن",
+    "بيضاويه",
+    "من",
+    "مارينكس",
+    "بسعه",
+    "لتر",
+    "مصنوعه",
+    "من",
+    "الزجاج",
+    "لون",
+    "مزرق"
+   ],
+   "price": 559.0,
+   "t": 1798670422.8651576,
+   "asin": "B0016LO48Q"
+  },
+  "B000HAOZOK": {
+   "tokens": [
+    "لاكي",
+    "براند",
+    "بنطلون",
+    "جينز",
+    "181",
+    "بقصه",
+    "مستقيمه",
+    "مريحه",
+    "للرجال",
+    "من",
+    "ديلوود",
+    "ديلوود",
+    "29",
+    "30",
+    "طول"
+   ],
+   "price": 1582.14,
+   "t": 1798670422.8651576,
+   "asin": "B000HAOZOK"
   }
  },
  "price_history": {
