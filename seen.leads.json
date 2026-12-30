@@ -15011,6 +15011,10 @@
   "B0GKVVF5C4": {
    "price": 166.0,
    "t": 1798637747.0823572
+  },
+  "grp:b065820192146a22": {
+   "price": 1.0,
+   "t": 1798638035.3527293
   }
  },
  "fps": {
@@ -18445,8 +18449,6 @@
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19898": 1798378827.531325,
-   "Deals3alMashy/19899": 1798378827.531325,
    "Deals3alMashy/19900": 1798379128.8464758,
    "Deals3alMashy/19901": 1798379128.8464758,
    "Deals3alMashy/19902": 1798379128.8464758,
@@ -19107,7 +19109,10 @@
    "EgyDiscounts/14706": 1798637129.7065897,
    "AmazonEgyptOffers/24766": 1798637430.2224686,
    "Deals3alMashy/20176": 1798637728.7023842,
-   "Deals3alMashy/20177": 1798637728.7023842
+   "Deals3alMashy/20177": 1798637728.7023842,
+   "Deals3alMashy/20178": 1798638028.5471332,
+   "AmazonEgyptOffers/24767": 1798638028.5471332,
+   "AmazonEgyptOffers/24768": 1798638028.5471332
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21133,26 +21138,26 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3657,
+    "lead_read.Mego_Reviews": 3677,
     "lead_new.Mego_Reviews": 25,
-    "direct_image_source": 58,
+    "direct_image_source": 59,
     "lead_published.Mego_Reviews": 18,
     "direct_single": 67,
-    "fb_skipped_cap": 68,
-    "lead_read.Deals3alMashy": 3645,
-    "lead_new.Deals3alMashy": 44,
-    "lead_read.EgyDiscounts": 3339,
+    "fb_skipped_cap": 69,
+    "lead_read.Deals3alMashy": 3665,
+    "lead_new.Deals3alMashy": 45,
+    "lead_read.EgyDiscounts": 3355,
     "lead_new.EgyDiscounts": 18,
-    "lead_read.AmazonEgyptOffers": 3800,
-    "lead_new.AmazonEgyptOffers": 68,
-    "lead_published.AmazonEgyptOffers": 14,
+    "lead_read.AmazonEgyptOffers": 3820,
+    "lead_new.AmazonEgyptOffers": 70,
+    "lead_published.AmazonEgyptOffers": 15,
     "direct_deferred_run_cap": 52,
     "direct_edited_reprocess": 6,
-    "skip_on_channel": 48,
+    "skip_on_channel": 50,
     "direct_split": 70,
     "direct_image_source_split": 12,
     "lead_published.Deals3alMashy": 29,
-    "direct_grouped": 5,
+    "direct_grouped": 6,
     "direct_skip_review": 11,
     "direct_skip_old": 2,
     "direct_skip_duplicate_product": 4,
@@ -21163,24 +21168,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T15:35:57+02:00",
+   "at": "2026-12-30T15:40:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "skip_on_channel": 1,
-    "direct_split": 2,
-    "direct_image_source_split": 1,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_image_ok": 1,
+    "lead_new.Deals3alMashy": 1,
+    "skip_on_channel": 2,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 1
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -31288,6 +31290,18 @@
    "Deals3alMashy/20177": {
     "h": "69b534675b38201d",
     "t": 1798637728.7023842
+   },
+   "Deals3alMashy/20178": {
+    "h": "7263377c25ffed2b",
+    "t": 1798638028.5471332
+   },
+   "AmazonEgyptOffers/24767": {
+    "h": "1f791ad6c9dc96d7",
+    "t": 1798638028.5471332
+   },
+   "AmazonEgyptOffers/24768": {
+    "h": "55a7b37518dd06d3",
+    "t": 1798638028.5471332
    }
   },
   "done": {
@@ -47433,6 +47447,33 @@
       "price": 166.0
      }
     }
+   },
+   "Deals3alMashy/20178": {
+    "t": 1798638028.5471332,
+    "deals": {
+     "B08WJMQCW2": {
+      "seg": "dc8833836f9738fd",
+      "price": 128.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24767": {
+    "t": 1798638028.5471332,
+    "deals": {
+     "grp:b065820192146a22": {
+      "seg": "d15691334be26371",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24768": {
+    "t": 1798638028.5471332,
+    "deals": {
+     "B08WJMZB2C": {
+      "seg": "2700fe0ee6e1f01c",
+      "price": 54.0
+     }
+    }
    }
   },
   "repairs": {
@@ -47466,17 +47507,6 @@
    }
   },
   "published": {
-   "4225": {
-    "fp": null,
-    "hash": "6be0258ee449c849",
-    "t": 1798359644.8248396,
-    "asin": "grp:f352fb56ada40bb6",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=B0B37QFHPN%7CB0BQGNW267%7CB0BQGLS746%7CB0B3Y9G7CB%7CB0CVHX5WMX%7CB0GZFBP9HS%7CB0BQGM3B73%7CB0CVJ45XT8%7CB0BQGM2BFF%7CB0BQGLSKGX%7CB0BQGNN834%7CB0BQGKN2HF%7CB0BQGMKT2X%7CB0B3YFNPRT&rh=p_6%3AA1ZVRGNO5AYLOV&hidden-keywords=B0B37QFHPN%7CB0BQGNW267%7CB0BQGLS746%7CB0B3Y9G7CB%7CB0CVHX5WMX%7CB0GZFBP9HS%7CB0BQGM3B73%7CB0CVJ45XT8%7CB0BQGM2BFF%7CB0BQGLSKGX%7CB0BQGNN834%7CB0BQGKN2HF%7CB0BQGMKT2X%7CB0B3YFNPRT&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4226": {
     "fp": "حفاضات هاجيز مقاس 2 ، 21 حفاضه|105.00",
     "hash": "e10f38dbb5776ea3",
@@ -52965,6 +52995,17 @@
     "price": 166.0,
     "list_price": 249.0,
     "disc": 33
+   },
+   "4725": {
+    "fp": null,
+    "hash": "f772370f2cd3691c",
+    "t": 1798638028.5471332,
+    "asin": "grp:b065820192146a22",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=top+chef+granite+cookware+set+12&rh=p_6%3AA1ZVRGNO5AYLOV%2Cp_123%3A1000751%2Cp_36%3A740000-800000&dc=&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
