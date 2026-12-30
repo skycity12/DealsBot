@@ -14995,6 +14995,10 @@
   "B098PJMC16": {
    "price": 11.99,
    "t": 1798636248.694588
+  },
+  "B096L5WRFB": {
+   "price": 4443.0,
+   "t": 1798636535.8906767
   }
  },
  "fps": {
@@ -18419,7 +18423,8 @@
   "دفايه ستايل مروحه 2000 واط اسود|854.00": 1798635930.1286101,
   "محول نانو لاسلكي usb mw150us من ميركوسيس، ابيض،|155.00": 1798635930.1286101,
   "تمارا 660 منديل|36.00": 1798636232.002002,
-  "مشروب فانتا برتقال 300 مل|11.99": 1798636232.002002
+  "مشروب فانتا برتقال 300 مل|11.99": 1798636232.002002,
+  "طقم اواني طهي جرانيت من الامل ايليت، 15|4443.00": 1798636530.5292273
  },
  "leads": {
   "posts": {
@@ -19083,7 +19088,10 @@
    "Deals3alMashy/20171": 1798635930.1286101,
    "Deals3alMashy/20172": 1798636232.002002,
    "Deals3alMashy/20173": 1798636232.002002,
-   "AmazonEgyptOffers/24764": 1798636232.002002
+   "AmazonEgyptOffers/24764": 1798636232.002002,
+   "Deals3alMashy/20174": 1798636530.5292273,
+   "Deals3alMashy/20175": 1798636530.5292273,
+   "AmazonEgyptOffers/24765": 1798636530.5292273
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21109,25 +21117,25 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3557,
+    "lead_read.Mego_Reviews": 3577,
     "lead_new.Mego_Reviews": 23,
-    "direct_image_source": 56,
+    "direct_image_source": 57,
     "lead_published.Mego_Reviews": 16,
-    "direct_single": 61,
-    "fb_skipped_cap": 62,
-    "lead_read.Deals3alMashy": 3545,
-    "lead_new.Deals3alMashy": 40,
-    "lead_read.EgyDiscounts": 3259,
+    "direct_single": 62,
+    "fb_skipped_cap": 63,
+    "lead_read.Deals3alMashy": 3565,
+    "lead_new.Deals3alMashy": 42,
+    "lead_read.EgyDiscounts": 3275,
     "lead_new.EgyDiscounts": 16,
-    "lead_read.AmazonEgyptOffers": 3700,
-    "lead_new.AmazonEgyptOffers": 65,
+    "lead_read.AmazonEgyptOffers": 3720,
+    "lead_new.AmazonEgyptOffers": 66,
     "lead_published.AmazonEgyptOffers": 14,
     "direct_deferred_run_cap": 50,
     "direct_edited_reprocess": 6,
-    "skip_on_channel": 36,
+    "skip_on_channel": 38,
     "direct_split": 55,
     "direct_image_source_split": 9,
-    "lead_published.Deals3alMashy": 26,
+    "lead_published.Deals3alMashy": 27,
     "direct_grouped": 5,
     "direct_skip_review": 11,
     "direct_skip_old": 2,
@@ -21139,23 +21147,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T15:10:57+02:00",
+   "at": "2026-12-30T15:15:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
+    "skip_on_channel": 2,
+    "direct_image_source": 1,
     "lead_published.Deals3alMashy": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "skip_on_channel": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 1
+    "lead_new.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -31227,6 +31233,18 @@
    "AmazonEgyptOffers/24764": {
     "h": "ed0c4072a32f3fa4",
     "t": 1798636232.002002
+   },
+   "Deals3alMashy/20174": {
+    "h": "0bef60c4e55dca90",
+    "t": 1798636530.5292273
+   },
+   "Deals3alMashy/20175": {
+    "h": "13ad314c32295195",
+    "t": 1798636530.5292273
+   },
+   "AmazonEgyptOffers/24765": {
+    "h": "40f7d3a1a71792d0",
+    "t": 1798636530.5292273
    }
   },
   "done": {
@@ -47259,6 +47277,33 @@
       "price": 11.99
      }
     }
+   },
+   "Deals3alMashy/20174": {
+    "t": 1798636530.5292273,
+    "deals": {
+     "B07XG97K9F": {
+      "seg": "b0349b50298f82ec",
+      "price": 390.0
+     }
+    }
+   },
+   "Deals3alMashy/20175": {
+    "t": 1798636530.5292273,
+    "deals": {
+     "B096L5WRFB": {
+      "seg": "542d8442c9ce80d7",
+      "price": 4443.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24765": {
+    "t": 1798636530.5292273,
+    "deals": {
+     "B091CZ8LJ8": {
+      "seg": "14c01b35b59df10f",
+      "price": 854.0
+     }
+    }
    }
   },
   "repairs": {
@@ -47292,17 +47337,6 @@
    }
   },
   "published": {
-   "4219": {
-    "fp": "مروحه شفاط زجاج من هيرفي فينتو، 220 240|470.00",
-    "hash": "6dc398818d1fa236",
-    "t": 1798329040.5185368,
-    "asin": "B0DQ8QTYGV",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DQ8QTYGV?tag=offershunte0f-21",
-    "price": 470.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4220": {
     "fp": "ماوس لاسلكي m100 من rapoo|299.00",
     "hash": "77ea98a20c17f385",
@@ -52791,6 +52825,17 @@
     "price": 11.99,
     "list_price": 17.0,
     "disc": 29
+   },
+   "4719": {
+    "fp": "طقم اواني طهي جرانيت من الامل ايليت، 15|4443.00",
+    "hash": "571791b977b2836f",
+    "t": 1798636530.5292273,
+    "asin": "B096L5WRFB",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B096L5WRFB?th=1&tag=offershunte0f-21",
+    "price": 4443.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -70408,6 +70453,23 @@
    "price": 11.99,
    "t": 1798636232.002002,
    "asin": "B098PJMC16"
+  },
+  "B096L5WRFB": {
+   "tokens": [
+    "طقم",
+    "اواني",
+    "طهي",
+    "جرانيت",
+    "من",
+    "الامل",
+    "ايليت",
+    "15",
+    "قطعه",
+    "رمادي"
+   ],
+   "price": 4443.0,
+   "t": 1798636530.5292273,
+   "asin": "B096L5WRFB"
   }
  },
  "price_history": {
