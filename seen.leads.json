@@ -15155,6 +15155,10 @@
   "B0F6Y57P9L": {
    "price": 88.0,
    "t": 1798648865.7744236
+  },
+  "B0CGPWGCLJ": {
+   "price": 39.0,
+   "t": 1798649155.1482983
   }
  },
  "fps": {
@@ -18624,11 +18628,11 @@
   "لاف فيم 6 كووس مشروبات|420.00": 1798648544.1864328,
   "جليس حزمه اكوا ريفايف شامبو قناع 400 مل|282.40": 1798648544.1864328,
   "نص كيلو شاي سايب فاخر من كوفتي 500|85.50": 1798648844.2528038,
-  "ستيك جل مزيل عرق كير اند مور برايحه|88.00": 1798648844.2528038
+  "ستيك جل مزيل عرق كير اند مور برايحه|88.00": 1798648844.2528038,
+  "غسول يدين من دوش 450 مل ارجواني|39.00": 1798649147.495059
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24600": 1798389942.9046178,
    "Deals3alMashy/19920": 1798390835.536813,
    "Deals3alMashy/19921": 1798390835.536813,
    "Deals3alMashy/19922": 1798391129.4117074,
@@ -19304,7 +19308,8 @@
    "AmazonEgyptOffers/24786": 1798648544.1864328,
    "AmazonEgyptOffers/24787": 1798648844.2528038,
    "AmazonEgyptOffers/24788": 1798648844.2528038,
-   "AmazonEgyptOffers/24789": 1798648844.2528038
+   "AmazonEgyptOffers/24789": 1798648844.2528038,
+   "AmazonEgyptOffers/24790": 1798649147.495059
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21330,19 +21335,19 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 4417,
+    "lead_read.Mego_Reviews": 4437,
     "lead_new.Mego_Reviews": 31,
-    "direct_image_source": 95,
+    "direct_image_source": 96,
     "lead_published.Mego_Reviews": 22,
-    "direct_single": 106,
-    "fb_skipped_cap": 108,
-    "lead_read.Deals3alMashy": 4545,
+    "direct_single": 107,
+    "fb_skipped_cap": 109,
+    "lead_read.Deals3alMashy": 4565,
     "lead_new.Deals3alMashy": 72,
-    "lead_read.EgyDiscounts": 3943,
+    "lead_read.EgyDiscounts": 3959,
     "lead_new.EgyDiscounts": 24,
-    "lead_read.AmazonEgyptOffers": 4560,
-    "lead_new.AmazonEgyptOffers": 110,
-    "lead_published.AmazonEgyptOffers": 31,
+    "lead_read.AmazonEgyptOffers": 4580,
+    "lead_new.AmazonEgyptOffers": 111,
+    "lead_published.AmazonEgyptOffers": 32,
     "direct_deferred_run_cap": 71,
     "direct_edited_reprocess": 8,
     "skip_on_channel": 78,
@@ -21360,7 +21365,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T18:41:13+02:00",
+   "at": "2026-12-30T18:46:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -21369,13 +21374,11 @@
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4,
-    "skip_on_channel": 1,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -31715,6 +31718,10 @@
    "AmazonEgyptOffers/24789": {
     "h": "e281387492ace5e6",
     "t": 1798648844.2528038
+   },
+   "AmazonEgyptOffers/24790": {
+    "h": "564f863546e5f5be",
+    "t": 1798649147.495059
    }
   },
   "done": {
@@ -48414,6 +48421,15 @@
       "price": 88.0
      }
     }
+   },
+   "AmazonEgyptOffers/24790": {
+    "t": 1798649147.495059,
+    "deals": {
+     "B0CGPWGCLJ": {
+      "seg": "462ba34d4910f411",
+      "price": 39.0
+     }
+    }
    }
   },
   "repairs": {
@@ -48447,17 +48463,6 @@
    }
   },
   "published": {
-   "4266": {
-    "fp": "مكنسه كهرباييه بعصا لاسلكيه نمك اوروبي osv 102b|4703.00",
-    "hash": "483531910ed2a3ae",
-    "t": 1798379128.8464758,
-    "asin": "B0GBTYLYSW",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GBTYLYSW?tag=offershunte0f-21",
-    "price": 4703.0,
-    "list_price": 6205.0,
-    "disc": 24
-   },
    "4267": {
     "fp": "ماكينه تشذيب الحواجب وازاله شعر الوجه للنساء 2|125.00",
     "hash": "a9f3892c03ab7a44",
@@ -53944,6 +53949,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0F6Y57P9L?tag=offershunte0f-21",
     "price": 88.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4766": {
+    "fp": "غسول يدين من دوش 450 مل ارجواني|39.00",
+    "hash": "aa6509edff14793e",
+    "t": 1798649147.495059,
+    "asin": "B0CGPWGCLJ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CGPWGCLJ?tag=offershunte0f-21",
+    "price": 39.0,
     "list_price": null,
     "disc": 0
    }
@@ -72308,6 +72324,20 @@
    "price": 88.0,
    "t": 1798648844.2528038,
    "asin": "B0F6Y57P9L"
+  },
+  "B0CGPWGCLJ": {
+   "tokens": [
+    "غسول",
+    "يدين",
+    "من",
+    "دوش",
+    "450",
+    "مل",
+    "ارجواني"
+   ],
+   "price": 39.0,
+   "t": 1798649147.495059,
+   "asin": "B0CGPWGCLJ"
   }
  },
  "price_history": {
