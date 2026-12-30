@@ -14903,6 +14903,10 @@
   "B09N7D2R6T": {
    "price": 152.0,
    "t": 1798618548.762517
+  },
+  "B0FNP57TXV": {
+   "price": 25.0,
+   "t": 1798621235.4651415
   }
  },
  "fps": {
@@ -18298,7 +18302,8 @@
   "3 بوكسرات تركي من lcw|299.00": 1798610739.6523354,
   "اكياس مخده بخامه محترمه من نجيب سليم|64.00": 1798612525.5889266,
   "16 كجم اريال|865.00": 1798614330.1748316,
-  "شنطه تبريد 8l من مينترا|152.00": 1798618530.6448295
+  "شنطه تبريد 8l من مينترا|152.00": 1798618530.6448295,
+  "كيس احذيه للسفر شفاف من كيدزون|25.00": 1798621230.393103
  },
  "leads": {
   "posts": {
@@ -18954,7 +18959,8 @@
    "Mego_Reviews/35210": 1798614330.1748316,
    "Mego_Reviews/35211": 1798618530.6448295,
    "Mego_Reviews/35212": 1798618530.6448295,
-   "EgyDiscounts/14694": 1798620327.2660835
+   "EgyDiscounts/14694": 1798620327.2660835,
+   "Mego_Reviews/35213": 1798621230.393103
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -20980,17 +20986,17 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 2546,
-    "lead_new.Mego_Reviews": 14,
-    "direct_image_source": 24,
-    "lead_published.Mego_Reviews": 9,
-    "direct_single": 24,
+    "lead_read.Mego_Reviews": 2565,
+    "lead_new.Mego_Reviews": 15,
+    "direct_image_source": 25,
+    "lead_published.Mego_Reviews": 10,
+    "direct_single": 25,
     "fb_skipped_cap": 27,
-    "lead_read.Deals3alMashy": 2546,
+    "lead_read.Deals3alMashy": 2565,
     "lead_new.Deals3alMashy": 16,
-    "lead_read.EgyDiscounts": 2408,
+    "lead_read.EgyDiscounts": 2426,
     "lead_new.EgyDiscounts": 2,
-    "lead_read.AmazonEgyptOffers": 2680,
+    "lead_read.AmazonEgyptOffers": 2700,
     "lead_new.AmazonEgyptOffers": 51,
     "lead_published.AmazonEgyptOffers": 10,
     "direct_deferred_run_cap": 40,
@@ -21008,10 +21014,13 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T10:55:29+02:00",
+   "at": "2026-12-30T11:01:16+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 19,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
     "lead_read.Deals3alMashy": 19,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
@@ -30897,6 +30906,10 @@
    "EgyDiscounts/14694": {
     "h": "ca108d4f5abab941",
     "t": 1798620327.2660835
+   },
+   "Mego_Reviews/35213": {
+    "h": "4c29b303dbc71315",
+    "t": 1798621230.393103
    }
   },
   "done": {
@@ -46409,6 +46422,15 @@
       "price": 404.0
      }
     }
+   },
+   "Mego_Reviews/35213": {
+    "t": 1798621230.393103,
+    "deals": {
+     "B0FNP57TXV": {
+      "seg": "42466d05998f4dee",
+      "price": 25.0
+     }
+    }
    }
   },
   "repairs": {
@@ -46442,17 +46464,6 @@
    }
   },
   "published": {
-   "4181": {
-    "fp": "بكرات مطبخ وايت ماجيك 6 لفافات، طبقتان قويه|71.00",
-    "hash": "4da313c5e961f9d2",
-    "t": 1798314037.8467374,
-    "asin": "B0DKD3917T",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DKD3917T?psc=1&tag=offershunte0f-21",
-    "price": 71.0,
-    "list_price": 91.0,
-    "disc": 21
-   },
    "4182": {
     "fp": "حلاوه سبريد بالشوكولاته من الرشيدي الميزان 150 جم|36.00",
     "hash": "7d25cb89ffaf344c",
@@ -51941,6 +51952,17 @@
     "price": 152.0,
     "list_price": 300.0,
     "disc": 49
+   },
+   "4681": {
+    "fp": "كيس احذيه للسفر شفاف من كيدزون|25.00",
+    "hash": "6f138cf1bcd7c7e3",
+    "t": 1798621230.393103,
+    "asin": "B0FNP57TXV",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FNP57TXV?th=1&tag=offershunte0f-21",
+    "price": 25.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -69176,6 +69198,19 @@
    "price": 152.0,
    "t": 1798618530.6448295,
    "asin": "B09N7D2R6T"
+  },
+  "B0FNP57TXV": {
+   "tokens": [
+    "كيس",
+    "احذيه",
+    "للسفر",
+    "شفاف",
+    "من",
+    "كيدزون"
+   ],
+   "price": 25.0,
+   "t": 1798621230.393103,
+   "asin": "B0FNP57TXV"
   }
  },
  "price_history": {
