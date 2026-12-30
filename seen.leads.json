@@ -15195,6 +15195,10 @@
   "B0FJ8ZS3X5": {
    "price": 30.0,
    "t": 1798656336.752551
+  },
+  "B0H6GMWV5R": {
+   "price": 130.0,
+   "t": 1798656633.046081
   }
  },
  "fps": {
@@ -18679,7 +18683,8 @@
   "شاشه هاير 50 بوصه 4k uhd 60hz موديل|15200.00": 1798654531.7342167,
   "باور بانك سلكي من راف باور بقوه 20|1319.00": 1798655430.711135,
   "طقم بانتي بيكيني كوكيز 3 قطع من كارينا|115.00": 1798656033.2208378,
-  "كريم عين ناتشورال جلو للعنايه بالبشره من ايفا،|30.00": 1798656331.369793
+  "كريم عين ناتشورال جلو للعنايه بالبشره من ايفا،|30.00": 1798656331.369793,
+  "3 بانتي كارينا اصلي|130.00": 1798656627.267672
  },
  "leads": {
   "posts": {
@@ -19348,7 +19353,10 @@
    "Mego_Reviews/35232": 1798655430.711135,
    "Mego_Reviews/35233": 1798656033.2208378,
    "AmazonEgyptOffers/24791": 1798656033.2208378,
-   "Mego_Reviews/35234": 1798656331.369793
+   "Mego_Reviews/35234": 1798656331.369793,
+   "Mego_Reviews/35235": 1798656627.267672,
+   "AmazonEgyptOffers/24792": 1798656627.267672,
+   "AmazonEgyptOffers/24793": 1798656627.267672
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21374,22 +21382,22 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 4917,
-    "lead_new.Mego_Reviews": 36,
-    "direct_image_source": 106,
-    "lead_published.Mego_Reviews": 26,
-    "direct_single": 122,
-    "fb_skipped_cap": 124,
-    "lead_read.Deals3alMashy": 5045,
+    "lead_read.Mego_Reviews": 4937,
+    "lead_new.Mego_Reviews": 37,
+    "direct_image_source": 107,
+    "lead_published.Mego_Reviews": 27,
+    "direct_single": 123,
+    "fb_skipped_cap": 125,
+    "lead_read.Deals3alMashy": 5065,
     "lead_new.Deals3alMashy": 84,
-    "lead_read.EgyDiscounts": 4350,
+    "lead_read.EgyDiscounts": 4367,
     "lead_new.EgyDiscounts": 32,
-    "lead_read.AmazonEgyptOffers": 5060,
-    "lead_new.AmazonEgyptOffers": 112,
+    "lead_read.AmazonEgyptOffers": 5080,
+    "lead_new.AmazonEgyptOffers": 114,
     "lead_published.AmazonEgyptOffers": 32,
     "direct_deferred_run_cap": 76,
     "direct_edited_reprocess": 10,
-    "skip_on_channel": 87,
+    "skip_on_channel": 89,
     "direct_split": 107,
     "direct_image_source_split": 24,
     "lead_published.Deals3alMashy": 52,
@@ -21406,7 +21414,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T20:45:47+02:00",
+   "at": "2026-12-30T20:50:41+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
@@ -21419,7 +21427,8 @@
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2,
+    "skip_on_channel": 2
    }
   },
   "block_log": [
@@ -31839,6 +31848,18 @@
    "Mego_Reviews/35234": {
     "h": "2185d39b49e8b22c",
     "t": 1798656331.369793
+   },
+   "Mego_Reviews/35235": {
+    "h": "93ee632222a10287",
+    "t": 1798656627.267672
+   },
+   "AmazonEgyptOffers/24792": {
+    "h": "03ba65f8340795fe",
+    "t": 1798656627.267672
+   },
+   "AmazonEgyptOffers/24793": {
+    "h": "2733a94b007fa99c",
+    "t": 1798656627.267672
    }
   },
   "done": {
@@ -48721,6 +48742,33 @@
       "price": 30.0
      }
     }
+   },
+   "Mego_Reviews/35235": {
+    "t": 1798656627.267672,
+    "deals": {
+     "B0H6GMWV5R": {
+      "seg": "1602d41794feb5dd",
+      "price": 130.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24792": {
+    "t": 1798656627.267672,
+    "deals": {
+     "B0FJ8ZS3X5": {
+      "seg": "116fca6ba4aac852",
+      "price": 60.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24793": {
+    "t": 1798656627.267672,
+    "deals": {
+     "B0D5DLSLMC": {
+      "seg": "3c10d78f681a47c0",
+      "price": 1319.0
+     }
+    }
    }
   },
   "repairs": {
@@ -48760,17 +48808,6 @@
    }
   },
   "published": {
-   "4283": {
-    "fp": "طقم اواني الطبخ من ماستر الزنوكي، مطلي بالجرانيت|9283.00",
-    "hash": "54abab37cd74d389",
-    "t": 1798385130.5420642,
-    "asin": "B0B2JWMD6R",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0B2JWMD6R?tag=offershunte0f-21",
-    "price": 9283.0,
-    "list_price": 11999.0,
-    "disc": 22
-   },
    "4284": {
     "fp": "طاسات قلي تفلون من تروفال، طقم مكون من|677.00",
     "hash": "d96fbc82ac187e00",
@@ -54259,6 +54296,17 @@
     "price": 30.0,
     "list_price": 55.0,
     "disc": 45
+   },
+   "4783": {
+    "fp": "3 بانتي كارينا اصلي|130.00",
+    "hash": "6bac9962af680fa5",
+    "t": 1798656627.267672,
+    "asin": "B0H6GMWV5R",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H6GMWV5R?th=1&psc=1&tag=offershunte0f-21",
+    "price": 130.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -72823,6 +72871,15 @@
    "price": 30.0,
    "t": 1798656331.369793,
    "asin": "B0FJ8ZS3X5"
+  },
+  "B0H6GMWV5R": {
+   "tokens": [
+    "بانتي",
+    "كارينا"
+   ],
+   "price": 130.0,
+   "t": 1798656627.267672,
+   "asin": "B0H6GMWV5R"
   }
  },
  "price_history": {
