@@ -2633,8 +2633,8 @@
    "t": 1797274119.547519
   },
   "B08WJJJ8H4": {
-   "price": 165.0,
-   "t": 1798231535.1558075
+   "price": 135.0,
+   "t": 1798632050.0562055
   },
   "B0BTMFFQDC": {
    "price": 599.0,
@@ -14959,6 +14959,10 @@
   "B0DFMC21MF": {
    "price": 490.0,
    "t": 1798631734.6676602
+  },
+  "B0FL9ZL2HQ": {
+   "price": 112.0,
+   "t": 1798632034.8211033
   }
  },
  "fps": {
@@ -18371,13 +18375,12 @@
   "زيت زيتون من شانا، سايل بنكهه الزيتون، خام|120.00": 1798630244.0875533,
   "ملعقه حامل اواني المطبخ 1 قطعه ابيض ،|12.00": 1798630529.3443792,
   "سخان مياه تورنيدو مالتي باور ديجيتال غاز طبيعي|6419.00": 1798630839.0067265,
-  "قميص ساجو باكمام قصيره ونسيج بارز بتصميم مستوحي|490.00": 1798631729.051903
+  "قميص ساجو باكمام قصيره ونسيج بارز بتصميم مستوحي|490.00": 1798631729.051903,
+  "فيبا نزلت|112.00": 1798632029.0296683,
+  "صابون تنظيف فيبا 2 كجم برايحه تفاح اخضر|135.00": 1798632029.0296683
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35075": 1798372832.6027756,
-   "EgyDiscounts/14599": 1798372832.6027756,
-   "EgyDiscounts/14600": 1798372832.6027756,
    "Mego_Reviews/35076": 1798373728.923227,
    "Deals3alMashy/19888": 1798374929.6315742,
    "Deals3alMashy/19889": 1798375227.8036344,
@@ -19027,7 +19030,9 @@
    "EgyDiscounts/14699": 1798630839.0067265,
    "Mego_Reviews/35218": 1798631130.7737336,
    "Deals3alMashy/20165": 1798631729.051903,
-   "AmazonEgyptOffers/24755": 1798631729.051903
+   "AmazonEgyptOffers/24755": 1798631729.051903,
+   "Mego_Reviews/35219": 1798632029.0296683,
+   "EgyDiscounts/14700": 1798632029.0296683
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21053,20 +21058,20 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3257,
-    "lead_new.Mego_Reviews": 20,
-    "direct_image_source": 43,
-    "lead_published.Mego_Reviews": 14,
-    "direct_single": 47,
-    "fb_skipped_cap": 48,
-    "lead_read.Deals3alMashy": 3245,
+    "lead_read.Mego_Reviews": 3277,
+    "lead_new.Mego_Reviews": 21,
+    "direct_image_source": 45,
+    "lead_published.Mego_Reviews": 15,
+    "direct_single": 49,
+    "fb_skipped_cap": 50,
+    "lead_read.Deals3alMashy": 3265,
     "lead_new.Deals3alMashy": 29,
-    "lead_read.EgyDiscounts": 3014,
-    "lead_new.EgyDiscounts": 8,
-    "lead_read.AmazonEgyptOffers": 3400,
-    "lead_new.AmazonEgyptOffers": 52,
+    "lead_read.EgyDiscounts": 3030,
+    "lead_new.EgyDiscounts": 9,
+    "lead_read.AmazonEgyptOffers": 3420,
+    "lead_new.AmazonEgyptOffers": 53,
     "lead_published.AmazonEgyptOffers": 10,
-    "direct_deferred_run_cap": 42,
+    "direct_deferred_run_cap": 43,
     "direct_edited_reprocess": 4,
     "skip_on_channel": 20,
     "direct_split": 22,
@@ -21078,25 +21083,26 @@
     "direct_skip_duplicate_product": 1,
     "direct_skip_quiet": 3,
     "direct_image_ok": 1,
-    "lead_published.EgyDiscounts": 6
+    "lead_published.EgyDiscounts": 7
    }
   },
   "last_run": {
-   "at": "2026-12-30T13:55:43+02:00",
+   "at": "2026-12-30T14:00:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "lead_published.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 1,
-    "skip_on_channel": 1
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -31068,6 +31074,14 @@
    "AmazonEgyptOffers/24755": {
     "h": "98827191b22f99e1",
     "t": 1798631729.051903
+   },
+   "Mego_Reviews/35219": {
+    "h": "9d9e888c354a9fcd",
+    "t": 1798632029.0296683
+   },
+   "EgyDiscounts/14700": {
+    "h": "c5727be01b2830e7",
+    "t": 1798632029.0296683
    }
   },
   "done": {
@@ -46803,6 +46817,24 @@
       "price": 88.0
      }
     }
+   },
+   "Mego_Reviews/35219": {
+    "t": 1798632029.0296683,
+    "deals": {
+     "B0FL9ZL2HQ": {
+      "seg": "265dd10777eb439d",
+      "price": 112.0
+     }
+    }
+   },
+   "EgyDiscounts/14700": {
+    "t": 1798632029.0296683,
+    "deals": {
+     "B08WJJJ8H4": {
+      "seg": "b111aba2f682e17f",
+      "price": 135.0
+     }
+    }
    }
   },
   "repairs": {
@@ -46836,28 +46868,6 @@
    }
   },
   "published": {
-   "4204": {
-    "fp": "مبرد مايي redragon ccw 3014 360mm|2947.00",
-    "hash": "d0b071c863f43819",
-    "t": 1798321833.7446084,
-    "asin": "B0CJ29Y5YM",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CJ29Y5YM?th=1&tag=offershunte0f-21",
-    "price": 2947.0,
-    "list_price": 3810.0,
-    "disc": 22
-   },
-   "4205": {
-    "fp": "شامبو جراند كلير المضاد للقشره|290.00",
-    "hash": "fa8a630a7d0c72f1",
-    "t": 1798322729.8597856,
-    "asin": "B0H5DRB4XN",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H5DRB4XN?tag=offershunte0f-21",
-    "price": 290.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4206": {
     "fp": "مسحوق غسيل جل فيلفيتا 1 5 كجم|65.00",
     "hash": "5c17ca5ea59cae29",
@@ -52333,6 +52343,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DFMC21MF?th=1&psc=1&tag=offershunte0f-21",
     "price": 490.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4704": {
+    "fp": "فيبا نزلت|112.00",
+    "hash": "725c376278dea69d",
+    "t": 1798632029.0296683,
+    "asin": "B0FL9ZL2HQ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FL9ZL2HQ?tag=offershunte0f-21",
+    "price": 112.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4705": {
+    "fp": "صابون تنظيف فيبا 2 كجم برايحه تفاح اخضر|135.00",
+    "hash": "975d61162ba3e5a6",
+    "t": 1798632029.0296683,
+    "asin": "B08WJJJ8H4",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJJJ8H4?th=1&tag=offershunte0f-21",
+    "price": 135.0,
     "list_price": null,
     "disc": 0
    }
@@ -60799,18 +60831,17 @@
   },
   "B08WJJJ8H4": {
    "tokens": [
-    "سايل",
+    "صابون",
     "تنظيف",
-    "لجميع",
-    "الاغراض",
-    "من",
     "فيبا",
     "كجم",
+    "برايحه",
     "تفاح",
-    "اخضر"
+    "اخضر",
+    "قطعتين"
    ],
-   "price": 165.0,
-   "t": 1798231529.029184,
+   "price": 135.0,
+   "t": 1798632029.0296683,
    "asin": "B08WJJJ8H4"
   },
   "B0G1YS2Q8B": {
@@ -69821,6 +69852,15 @@
    "price": 490.0,
    "t": 1798631729.051903,
    "asin": "B0DFMC21MF"
+  },
+  "B0FL9ZL2HQ": {
+   "tokens": [
+    "فيبا",
+    "نزلت"
+   ],
+   "price": 112.0,
+   "t": 1798632029.0296683,
+   "asin": "B0FL9ZL2HQ"
   }
  },
  "price_history": {
