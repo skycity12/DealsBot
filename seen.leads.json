@@ -9198,7 +9198,7 @@
   },
   "B0FT8XJQ4W": {
    "price": 1470.0,
-   "t": 1797327640.2232752
+   "t": 1798669547.2599914
   },
   "B084645KXH": {
    "price": 7808.0,
@@ -15355,6 +15355,10 @@
   "B00GFBDEWE": {
    "price": 130.0,
    "t": 1798667735.8587153
+  },
+  "B0H4FY5882": {
+   "price": 436.0,
+   "t": 1798669536.1958354
   }
  },
  "fps": {
@@ -18882,7 +18886,9 @@
   "الو ايفا كيس ماسك تقويه الشعر بخلاصه الصبار|47.00": 1798666827.6283627,
   "تمر بالقرنفل 500 جم من زاري|45.00": 1798667430.0985088,
   "ايڤا سكين كلينيك سيرم للوجه بالنياسيناميد 30 مل|135.00": 1798667430.0985088,
-  "كريم للوجه والرقبه من ايفا لملء الخطوط الرفيعه|130.00": 1798667729.101678
+  "كريم للوجه والرقبه من ايفا لملء الخطوط الرفيعه|130.00": 1798667729.101678,
+  "مقاس xl xxl|436.00": 1798669530.6122854,
+  "باور بانك انيرفيل بشاشه رقميه مع كابلين usb|1470.00": 1798669530.6122854
  },
  "leads": {
   "posts": {
@@ -19581,7 +19587,9 @@
    "EgyDiscounts/14727": 1798667729.101678,
    "Mego_Reviews/35253": 1798668036.9421144,
    "Mego_Reviews/35254": 1798668330.2324615,
-   "EgyDiscounts/14729": 1798669243.1546712
+   "EgyDiscounts/14729": 1798669243.1546712,
+   "Deals3alMashy/20236": 1798669530.6122854,
+   "Deals3alMashy/20237": 1798669530.6122854
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21609,31 +21617,36 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 100,
+    "lead_read.Mego_Reviews": 120,
     "lead_new.Mego_Reviews": 2,
     "skip_on_channel": 2,
-    "lead_read.Deals3alMashy": 100,
-    "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 89,
+    "lead_read.Deals3alMashy": 120,
+    "lead_new.Deals3alMashy": 2,
+    "lead_read.EgyDiscounts": 106,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 100,
+    "lead_read.AmazonEgyptOffers": 120,
     "lead_new.AmazonEgyptOffers": 0,
     "direct_skip_duplicate_product": 10,
-    "direct_split": 10
+    "direct_split": 10,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2
    }
   },
   "last_run": {
-   "at": "2026-12-31T00:20:48+02:00",
+   "at": "2026-12-31T00:25:56+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 10,
-    "direct_skip_duplicate_product": 9,
-    "skip_on_channel": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -32315,6 +32328,14 @@
    "EgyDiscounts/14729": {
     "h": "9e8f2716e09e71b1",
     "t": 1798669243.1546712
+   },
+   "Deals3alMashy/20236": {
+    "h": "226f19fa09ad3de6",
+    "t": 1798669530.6122854
+   },
+   "Deals3alMashy/20237": {
+    "h": "118c15712f31023e",
+    "t": 1798669530.6122854
    }
   },
   "done": {
@@ -49918,6 +49939,24 @@
       "price": 116.0
      }
     }
+   },
+   "Deals3alMashy/20236": {
+    "t": 1798669530.6122854,
+    "deals": {
+     "B0H4FY5882": {
+      "seg": "5d7a3ea7dcd033aa",
+      "price": 436.0
+     }
+    }
+   },
+   "Deals3alMashy/20237": {
+    "t": 1798669530.6122854,
+    "deals": {
+     "B0FT8XJQ4W": {
+      "seg": "8dab2da73a168eaa",
+      "price": 1470.0
+     }
+    }
    }
   },
   "repairs": {
@@ -49957,28 +49996,6 @@
    }
   },
   "published": {
-   "4328": {
-    "fp": "جهاز قياس السكر يويل 660|150.00",
-    "hash": "fc3fe382087698dc",
-    "t": 1798403733.3046026,
-    "asin": "B0H5RJ6F91",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H5RJ6F91?tag=offershunte0f-21",
-    "price": 150.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4329": {
-    "fp": "خلاط يدوي من ويننج ستار، st 5554|582.05",
-    "hash": "dbf4b0beb701d293",
-    "t": 1798404030.2707384,
-    "asin": "B0DVTB4R18",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DVTB4R18?tag=offershunte0f-21",
-    "price": 582.05,
-    "list_price": null,
-    "disc": 0
-   },
    "4330": {
     "fp": "طقم بيجامه من سيزر|180.00",
     "hash": "186156af6c1bb999",
@@ -55456,6 +55473,28 @@
     "price": 130.0,
     "list_price": null,
     "disc": 0
+   },
+   "4828": {
+    "fp": "مقاس xl xxl|436.00",
+    "hash": "c4cac69fa9747733",
+    "t": 1798669530.6122854,
+    "asin": "B0H4FY5882",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H4FY5882?th=1&psc=1&tag=offershunte0f-21",
+    "price": 436.0,
+    "list_price": 699.0,
+    "disc": 37
+   },
+   "4829": {
+    "fp": "باور بانك انيرفيل بشاشه رقميه مع كابلين usb|1470.00",
+    "hash": "c9dee877f13dfe49",
+    "t": 1798669530.6122854,
+    "asin": "B0FT8XJQ4W",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FT8XJQ4W?th=1&psc=1&tag=offershunte0f-21",
+    "price": 1470.0,
+    "list_price": 1799.0,
+    "disc": 18
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -74663,6 +74702,53 @@
    "price": 130.0,
    "t": 1798667729.101678,
    "asin": "B00GFBDEWE"
+  },
+  "B0H4FY5882": {
+   "tokens": [
+    "مقاس",
+    "xl",
+    "xxl"
+   ],
+   "price": 436.0,
+   "t": 1798669530.6122854,
+   "asin": "B0H4FY5882"
+  },
+  "B0FT8XJQ4W": {
+   "tokens": [
+    "باور",
+    "بانك",
+    "انيرفيل",
+    "بشاشه",
+    "رقميه",
+    "مع",
+    "كابلين",
+    "usb",
+    "من",
+    "نوع",
+    "سي",
+    "مدمجين",
+    "بقدره",
+    "45",
+    "واط",
+    "وسعه",
+    "10000",
+    "ميلي",
+    "امبير",
+    "في",
+    "الساعه",
+    "من",
+    "او",
+    "اس",
+    "باسيوس",
+    "ابيض",
+    "moon",
+    "white",
+    "طراز",
+    "fc31"
+   ],
+   "price": 1470.0,
+   "t": 1798669530.6122854,
+   "asin": "B0FT8XJQ4W"
   }
  },
  "price_history": {
