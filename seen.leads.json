@@ -14947,6 +14947,10 @@
   "B0922TVXX3": {
    "price": 120.0,
    "t": 1798630251.112849
+  },
+  "B08L51DWNB": {
+   "price": 12.0,
+   "t": 1798630534.023185
   }
  },
  "fps": {
@@ -18356,7 +18360,8 @@
   "فستق طبيعي محمص مملح 150 جرام من اوسكار|210.00": 1798629025.173912,
   "الصياد تيشيرت باكمام صغيره مطبوع للاولاد|95.00": 1798629338.9367669,
   "كتر من توتال تولز tht511816|120.00": 1798630244.0875533,
-  "زيت زيتون من شانا، سايل بنكهه الزيتون، خام|120.00": 1798630244.0875533
+  "زيت زيتون من شانا، سايل بنكهه الزيتون، خام|120.00": 1798630244.0875533,
+  "ملعقه حامل اواني المطبخ 1 قطعه ابيض ،|12.00": 1798630529.3443792
  },
  "leads": {
   "posts": {
@@ -19010,7 +19015,9 @@
    "Deals3alMashy/20159": 1798629338.9367669,
    "Deals3alMashy/20160": 1798629927.221021,
    "Deals3alMashy/20161": 1798630244.0875533,
-   "Deals3alMashy/20162": 1798630244.0875533
+   "Deals3alMashy/20162": 1798630244.0875533,
+   "Deals3alMashy/20163": 1798630529.3443792,
+   "Deals3alMashy/20164": 1798630529.3443792
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21036,25 +21043,25 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3157,
+    "lead_read.Mego_Reviews": 3177,
     "lead_new.Mego_Reviews": 19,
-    "direct_image_source": 39,
+    "direct_image_source": 40,
     "lead_published.Mego_Reviews": 13,
-    "direct_single": 43,
-    "fb_skipped_cap": 44,
-    "lead_read.Deals3alMashy": 3145,
-    "lead_new.Deals3alMashy": 26,
-    "lead_read.EgyDiscounts": 2934,
+    "direct_single": 44,
+    "fb_skipped_cap": 45,
+    "lead_read.Deals3alMashy": 3165,
+    "lead_new.Deals3alMashy": 28,
+    "lead_read.EgyDiscounts": 2950,
     "lead_new.EgyDiscounts": 7,
-    "lead_read.AmazonEgyptOffers": 3300,
+    "lead_read.AmazonEgyptOffers": 3320,
     "lead_new.AmazonEgyptOffers": 51,
     "lead_published.AmazonEgyptOffers": 10,
     "direct_deferred_run_cap": 42,
     "direct_edited_reprocess": 4,
-    "skip_on_channel": 18,
+    "skip_on_channel": 19,
     "direct_split": 22,
     "direct_image_source_split": 7,
-    "lead_published.Deals3alMashy": 19,
+    "lead_published.Deals3alMashy": 20,
     "direct_grouped": 4,
     "direct_skip_review": 2,
     "direct_skip_old": 2,
@@ -21065,16 +21072,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T13:31:11+02:00",
+   "at": "2026-12-30T13:35:43+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "skip_on_channel": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -31026,6 +31034,14 @@
    "Deals3alMashy/20162": {
     "h": "7a25371e4b96a6b9",
     "t": 1798630244.0875533
+   },
+   "Deals3alMashy/20163": {
+    "h": "944cb7509e5f361a",
+    "t": 1798630529.3443792
+   },
+   "Deals3alMashy/20164": {
+    "h": "5499b95258801ea6",
+    "t": 1798630529.3443792
    }
   },
   "done": {
@@ -46707,6 +46723,24 @@
       "price": 120.0
      }
     }
+   },
+   "Deals3alMashy/20163": {
+    "t": 1798630529.3443792,
+    "deals": {
+     "B0BC9XB9ZH": {
+      "seg": "3bfe3e28ff32c122",
+      "price": 1730.0
+     }
+    }
+   },
+   "Deals3alMashy/20164": {
+    "t": 1798630529.3443792,
+    "deals": {
+     "B08L51DWNB": {
+      "seg": "eff95ad0ef8969ca",
+      "price": 12.0
+     }
+    }
    }
   },
   "repairs": {
@@ -46740,17 +46774,6 @@
    }
   },
   "published": {
-   "4200": {
-    "fp": "شمع تصفيف الشعر فاتيكا ناتشورالز 140 جم ملمع|68.50",
-    "hash": "67a5a794bc761437",
-    "t": 1798320331.439608,
-    "asin": "B0C439VNJ3",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0C439VNJ3?tag=offershunte0f-21",
-    "price": 68.5,
-    "list_price": null,
-    "disc": 0
-   },
    "4201": {
     "fp": "مكفيتيز بسكويت دايجستيف اوريجينال 384 جم|54.00",
     "hash": "8ac4bc3a5e895dc9",
@@ -52239,6 +52262,17 @@
     "price": 120.0,
     "list_price": null,
     "disc": 0
+   },
+   "4700": {
+    "fp": "ملعقه حامل اواني المطبخ 1 قطعه ابيض ،|12.00",
+    "hash": "13fbe60c72b05799",
+    "t": 1798630529.3443792,
+    "asin": "B08L51DWNB",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08L51DWNB?tag=offershunte0f-21",
+    "price": 12.0,
+    "list_price": 57.0,
+    "disc": 78
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -69658,6 +69692,26 @@
    "price": 120.0,
    "t": 1798630244.0875533,
    "asin": "B0922TVXX3"
+  },
+  "B08L51DWNB": {
+   "tokens": [
+    "ملعقه",
+    "حامل",
+    "اواني",
+    "المطبخ",
+    "قطعه",
+    "ابيض",
+    "ملحق",
+    "ابداعي",
+    "مقاوم",
+    "للحراره",
+    "يدعم",
+    "ادوات",
+    "الطبخ"
+   ],
+   "price": 12.0,
+   "t": 1798630529.3443792,
+   "asin": "B08L51DWNB"
   }
  },
  "price_history": {
