@@ -15375,6 +15375,14 @@
   "B0058YR2O0": {
    "price": 852.9,
    "t": 1798670733.602573
+  },
+  "grp:6fc070a9c8349c66": {
+   "price": 1.0,
+   "t": 1798671034.230104
+  },
+  "B011IY4MVY": {
+   "price": 6677.86,
+   "t": 1798671045.8899207
   }
  },
  "fps": {
@@ -18910,7 +18918,8 @@
   "طقم صواني فرن بيضاويه من مارينكس بسعه 4|559.00": 1798670422.8651576,
   "لاكي براند بنطلون جينز 181 بقصه مستقيمه مريحه|1582.14": 1798670422.8651576,
   "كولومبيا قميص باكمام طويله للرجال من بي اف|852.90": 1798670726.2306826,
-  "مسحوق غسيل برسيل يونيفرسال جل 35 غسله ،|280.70": 1798670726.2306826
+  "مسحوق غسيل برسيل يونيفرسال جل 35 غسله ،|280.70": 1798670726.2306826,
+  "نيسبريسو ماكينه تحضير القهوه d40 من انيسيا بلون|6677.86": 1798671026.209371
  },
  "leads": {
   "posts": {
@@ -19616,7 +19625,9 @@
    "Deals3alMashy/20240": 1798670422.8651576,
    "AmazonEgyptOffers/24803": 1798670422.8651576,
    "AmazonEgyptOffers/24804": 1798670726.2306826,
-   "AmazonEgyptOffers/24805": 1798670726.2306826
+   "AmazonEgyptOffers/24805": 1798670726.2306826,
+   "AmazonEgyptOffers/24806": 1798671026.209371,
+   "AmazonEgyptOffers/24807": 1798671026.209371
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21644,27 +21655,28 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 200,
+    "lead_read.Mego_Reviews": 220,
     "lead_new.Mego_Reviews": 2,
     "skip_on_channel": 2,
-    "lead_read.Deals3alMashy": 200,
+    "lead_read.Deals3alMashy": 220,
     "lead_new.Deals3alMashy": 5,
-    "lead_read.EgyDiscounts": 174,
+    "lead_read.EgyDiscounts": 191,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 200,
-    "lead_new.AmazonEgyptOffers": 13,
+    "lead_read.AmazonEgyptOffers": 220,
+    "lead_new.AmazonEgyptOffers": 18,
     "direct_skip_duplicate_product": 10,
     "direct_split": 10,
-    "direct_image_source": 8,
+    "direct_image_source": 10,
     "lead_published.Deals3alMashy": 5,
-    "direct_single": 8,
-    "fb_skipped_cap": 8,
-    "direct_deferred_run_cap": 10,
-    "lead_published.AmazonEgyptOffers": 3
+    "direct_single": 9,
+    "fb_skipped_cap": 10,
+    "direct_deferred_run_cap": 13,
+    "lead_published.AmazonEgyptOffers": 5,
+    "direct_grouped": 1
    }
   },
   "last_run": {
-   "at": "2026-12-31T00:45:52+02:00",
+   "at": "2026-12-31T00:50:56+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -21673,12 +21685,13 @@
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 7,
+    "lead_new.AmazonEgyptOffers": 5,
     "direct_image_source": 2,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
+    "direct_grouped": 1,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 5
+    "direct_single": 1,
+    "direct_deferred_run_cap": 3
    }
   },
   "block_log": [
@@ -32390,6 +32403,14 @@
    "AmazonEgyptOffers/24805": {
     "h": "009980044648a5e3",
     "t": 1798670726.2306826
+   },
+   "AmazonEgyptOffers/24806": {
+    "h": "8d93dbb69c67d773",
+    "t": 1798671026.209371
+   },
+   "AmazonEgyptOffers/24807": {
+    "h": "3cad474b53a4d783",
+    "t": 1798671026.209371
    }
   },
   "done": {
@@ -50065,6 +50086,24 @@
       "price": 280.7
      }
     }
+   },
+   "AmazonEgyptOffers/24806": {
+    "t": 1798671026.209371,
+    "deals": {
+     "grp:6fc070a9c8349c66": {
+      "seg": "19262104cf4fc94d",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24807": {
+    "t": 1798671026.209371,
+    "deals": {
+     "B011IY4MVY": {
+      "seg": "a63fb084e99ec769",
+      "price": 6677.86
+     }
+    }
    }
   },
   "repairs": {
@@ -50104,28 +50143,6 @@
    }
   },
   "published": {
-   "4336": {
-    "fp": "غساله صحون ديجيتال من اوشن، 13 اعداد، 8|16222.00",
-    "hash": "646bdca3fcefa584",
-    "t": 1798407925.792628,
-    "asin": "B0D6RY1XGN",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D6RY1XGN?tag=offershunte0f-21",
-    "price": 16222.0,
-    "list_price": 20490.0,
-    "disc": 20
-   },
-   "4337": {
-    "fp": "مكنسه كهرباييه بحاويه من بلاك اند ديكر 1600|3937.72",
-    "hash": "d01ffac1784fa646",
-    "t": 1798407925.792628,
-    "asin": "B07PVK6KF2",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07PVK6KF2?tag=offershunte0f-21",
-    "price": 3937.72,
-    "list_price": null,
-    "disc": 0
-   },
    "4338": {
     "fp": "صابون سايل عالي الجوده ومتعدد الاغراض استيكه 8|182.40",
     "hash": "2fb2e861e8c3fbbb",
@@ -55601,6 +55618,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B09X4D56V7?psc=1&tag=offershunte0f-21",
     "price": 280.7,
+    "list_price": null,
+    "disc": 0
+   },
+   "4836": {
+    "fp": null,
+    "hash": "45da23628b425b1e",
+    "t": 1798671026.209371,
+    "asin": "grp:6fc070a9c8349c66",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?i=fashion&rh=n%3A18018165031%2Cp_123%3A198664%2Cp_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4837": {
+    "fp": "نيسبريسو ماكينه تحضير القهوه d40 من انيسيا بلون|6677.86",
+    "hash": "df2e1ffb3d1d8303",
+    "t": 1798671026.209371,
+    "asin": "B011IY4MVY",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B011IY4MVY?th=1&tag=offershunte0f-21",
+    "price": 6677.86,
     "list_price": null,
     "disc": 0
    }
@@ -74949,6 +74988,23 @@
    "price": 852.9,
    "t": 1798670726.2306826,
    "asin": "B0058YR2O0"
+  },
+  "B011IY4MVY": {
+   "tokens": [
+    "نيسبريسو",
+    "ماكينه",
+    "تحضير",
+    "القهوه",
+    "d40",
+    "من",
+    "انيسيا",
+    "بلون",
+    "ابيض",
+    "كريمي"
+   ],
+   "price": 6677.86,
+   "t": 1798671026.209371,
+   "asin": "B011IY4MVY"
   }
  },
  "price_history": {
