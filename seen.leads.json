@@ -15187,6 +15187,10 @@
   "B0D5DLSLMC": {
    "price": 1319.0,
    "t": 1798655435.7183616
+  },
+  "B0H6GP5MYH": {
+   "price": 115.0,
+   "t": 1798656039.5153213
   }
  },
  "fps": {
@@ -18669,15 +18673,12 @@
   "مكمل بروتين الشوفان بكريمه الفراوله 900 جم من|576.00": 1798653630.8327765,
   "مكمل غذايي فيتا كير magnecalm عدد 30 كبسوله|510.00": 1798653630.8327765,
   "شاشه هاير 50 بوصه 4k uhd 60hz موديل|15200.00": 1798654531.7342167,
-  "باور بانك سلكي من راف باور بقوه 20|1319.00": 1798655430.711135
+  "باور بانك سلكي من راف باور بقوه 20|1319.00": 1798655430.711135,
+  "طقم بانتي بيكيني كوكيز 3 قطع من كارينا|115.00": 1798656033.2208378
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14622": 1798415136.269829,
-   "Deals3alMashy/19933": 1798396540.898501,
-   "Deals3alMashy/19934": 1798396540.898501,
-   "Deals3alMashy/19935": 1798396540.898501,
-   "Mego_Reviews/35095": 1798396828.5694256,
    "Mego_Reviews/35096": 1798398026.243132,
    "Mego_Reviews/35097": 1798398026.243132,
    "Deals3alMashy/19936": 1798398628.9874644,
@@ -19339,7 +19340,9 @@
    "EgyDiscounts/14714": 1798653630.8327765,
    "Mego_Reviews/35231": 1798654239.5935836,
    "EgyDiscounts/14715": 1798654831.0645978,
-   "Mego_Reviews/35232": 1798655430.711135
+   "Mego_Reviews/35232": 1798655430.711135,
+   "Mego_Reviews/35233": 1798656033.2208378,
+   "AmazonEgyptOffers/24791": 1798656033.2208378
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21365,22 +21368,22 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 4877,
-    "lead_new.Mego_Reviews": 34,
-    "direct_image_source": 104,
-    "lead_published.Mego_Reviews": 24,
-    "direct_single": 120,
-    "fb_skipped_cap": 122,
-    "lead_read.Deals3alMashy": 5005,
+    "lead_read.Mego_Reviews": 4897,
+    "lead_new.Mego_Reviews": 35,
+    "direct_image_source": 105,
+    "lead_published.Mego_Reviews": 25,
+    "direct_single": 121,
+    "fb_skipped_cap": 123,
+    "lead_read.Deals3alMashy": 5025,
     "lead_new.Deals3alMashy": 84,
-    "lead_read.EgyDiscounts": 4316,
+    "lead_read.EgyDiscounts": 4333,
     "lead_new.EgyDiscounts": 32,
-    "lead_read.AmazonEgyptOffers": 5020,
-    "lead_new.AmazonEgyptOffers": 111,
+    "lead_read.AmazonEgyptOffers": 5040,
+    "lead_new.AmazonEgyptOffers": 112,
     "lead_published.AmazonEgyptOffers": 32,
     "direct_deferred_run_cap": 76,
     "direct_edited_reprocess": 10,
-    "skip_on_channel": 86,
+    "skip_on_channel": 87,
     "direct_split": 107,
     "direct_image_source_split": 24,
     "lead_published.Deals3alMashy": 52,
@@ -21397,16 +21400,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T20:35:29+02:00",
+   "at": "2026-12-30T20:40:54+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "skip_on_channel": 1
    }
   },
   "block_log": [
@@ -31814,6 +31822,14 @@
    "Mego_Reviews/35232": {
     "h": "981f6dae4398cee2",
     "t": 1798655430.711135
+   },
+   "Mego_Reviews/35233": {
+    "h": "ee9dbfb3e7a0678b",
+    "t": 1798656033.2208378
+   },
+   "AmazonEgyptOffers/24791": {
+    "h": "07cae4dc7b75081b",
+    "t": 1798656033.2208378
    }
   },
   "done": {
@@ -48669,6 +48685,24 @@
       "price": 1319.0
      }
     }
+   },
+   "Mego_Reviews/35233": {
+    "t": 1798656033.2208378,
+    "deals": {
+     "B0H6GP5MYH": {
+      "seg": "787653993d0d990a",
+      "price": 115.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24791": {
+    "t": 1798656033.2208378,
+    "deals": {
+     "grp:166b16aa1751b3ef": {
+      "seg": "bab0087f21e97c79",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -48708,17 +48742,6 @@
    }
   },
   "published": {
-   "4281": {
-    "fp": "منظم مطبخ 3 ادوار منظم ادوات متعدد الاستخدام|198.00",
-    "hash": "d975f5fb0cf7cf7e",
-    "t": 1798384530.1394196,
-    "asin": "B0HKJSWS75",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HKJSWS75?th=1&tag=offershunte0f-21",
-    "price": 198.0,
-    "list_price": 248.0,
-    "disc": 20
-   },
    "4282": {
     "fp": "ستاير تعتيم عازله للحراره بملمس قطيفه ناعم مع|881.00",
     "hash": "339433d42b17d8ec",
@@ -54205,6 +54228,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0D5DLSLMC?th=1&tag=offershunte0f-21",
     "price": 1319.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4781": {
+    "fp": "طقم بانتي بيكيني كوكيز 3 قطع من كارينا|115.00",
+    "hash": "498e4228b6e591e9",
+    "t": 1798656033.2208378,
+    "asin": "B0H6GP5MYH",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H6GP5MYH?th=1&psc=1&tag=offershunte0f-21",
+    "price": 115.0,
     "list_price": null,
     "disc": 0
    }
@@ -72740,6 +72774,20 @@
    "price": 1319.0,
    "t": 1798655430.711135,
    "asin": "B0D5DLSLMC"
+  },
+  "B0H6GP5MYH": {
+   "tokens": [
+    "طقم",
+    "بانتي",
+    "بيكيني",
+    "كوكيز",
+    "قطع",
+    "من",
+    "كارينا"
+   ],
+   "price": 115.0,
+   "t": 1798656033.2208378,
+   "asin": "B0H6GP5MYH"
   }
  },
  "price_history": {
