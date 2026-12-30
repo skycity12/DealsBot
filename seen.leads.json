@@ -3797,8 +3797,8 @@
    "t": 1796325149.1063876
   },
   "B00MTCORQU": {
-   "price": 5572.0,
-   "t": 1798473034.7547143
+   "price": 5499.0,
+   "t": 1798662049.031436
   },
   "B01KXFJY9O": {
    "price": 16280.42,
@@ -15267,6 +15267,10 @@
   "B0F443KCK7": {
    "price": 213.0,
    "t": 1798661736.8713846
+  },
+  "B0976DPWLJ": {
+   "price": 86.0,
+   "t": 1798662037.2154596
   }
  },
  "fps": {
@@ -18770,7 +18774,9 @@
   "ملابس داخليه حراريه مصنوعه من قماش انترلوك قطني|259.00": 1798661138.3095677,
   "قميص منسوج بقصه عاديه وتفاصيل رباط موديل twoaw25go00067|267.00": 1798661430.5704927,
   "مكنسه بلاك اند ديكر لاسلكيه موديل pv1420l b5|3024.00": 1798661430.5704927,
-  "بيجامه بناتي من سيزر|213.00": 1798661729.4795108
+  "بيجامه بناتي من سيزر|213.00": 1798661729.4795108,
+  "فانله داخليه من قطونيل|86.00": 1798662029.2826984,
+  "مكنسه كهرباييه بدون كيس متعدده الاعصار من بلاك|5499.00": 1798662029.2826984
  },
  "leads": {
   "posts": {
@@ -19453,7 +19459,8 @@
    "Deals3alMashy/20226": 1798661430.5704927,
    "EgyDiscounts/14717": 1798661430.5704927,
    "Mego_Reviews/35242": 1798661729.4795108,
-   "EgyDiscounts/14718": 1798661729.4795108
+   "Mego_Reviews/35243": 1798662029.2826984,
+   "Mego_Reviews/35244": 1798662029.2826984
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21479,24 +21486,24 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 5277,
-    "lead_new.Mego_Reviews": 45,
-    "direct_image_source": 120,
-    "lead_published.Mego_Reviews": 33,
-    "direct_single": 141,
-    "fb_skipped_cap": 143,
-    "lead_read.Deals3alMashy": 5405,
-    "lead_new.Deals3alMashy": 103,
-    "lead_read.EgyDiscounts": 4661,
-    "lead_new.EgyDiscounts": 39,
-    "lead_read.AmazonEgyptOffers": 5420,
+    "lead_read.Mego_Reviews": 5297,
+    "lead_new.Mego_Reviews": 47,
+    "direct_image_source": 121,
+    "lead_published.Mego_Reviews": 35,
+    "direct_single": 143,
+    "fb_skipped_cap": 145,
+    "lead_read.Deals3alMashy": 5425,
+    "lead_new.Deals3alMashy": 105,
+    "lead_read.EgyDiscounts": 4679,
+    "lead_new.EgyDiscounts": 40,
+    "lead_read.AmazonEgyptOffers": 5440,
     "lead_new.AmazonEgyptOffers": 119,
     "lead_published.AmazonEgyptOffers": 34,
-    "direct_deferred_run_cap": 86,
-    "direct_edited_reprocess": 12,
+    "direct_deferred_run_cap": 89,
+    "direct_edited_reprocess": 13,
     "skip_on_channel": 101,
-    "direct_split": 134,
-    "direct_image_source_split": 29,
+    "direct_split": 139,
+    "direct_image_source_split": 30,
     "lead_published.Deals3alMashy": 61,
     "direct_grouped": 8,
     "direct_skip_review": 25,
@@ -21505,27 +21512,29 @@
     "direct_skip_quiet": 3,
     "direct_image_ok": 2,
     "lead_published.EgyDiscounts": 21,
-    "direct_skip_duplicate_caption": 7,
+    "direct_skip_duplicate_caption": 11,
     "direct_skip_no_product": 1,
     "direct_image_none": 1
    }
   },
   "last_run": {
-   "at": "2026-12-30T22:15:44+02:00",
+   "at": "2026-12-30T22:20:57+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_split": 2,
+    "lead_new.Mego_Reviews": 2,
+    "direct_split": 5,
     "direct_image_source_split": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
-    "direct_skip_review": 1,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_skip_duplicate_caption": 4,
+    "direct_image_source": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "direct_deferred_run_cap": 3,
+    "direct_edited_reprocess": 1,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 1,
-    "skip_on_channel": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -32067,6 +32076,14 @@
    "EgyDiscounts/14718": {
     "h": "715756e9da3f3088",
     "t": 1798661729.4795108
+   },
+   "Mego_Reviews/35243": {
+    "h": "760d3936bd58e49f",
+    "t": 1798662029.2826984
+   },
+   "Mego_Reviews/35244": {
+    "h": "599ffa11eb6787c1",
+    "t": 1798662029.2826984
    }
   },
   "done": {
@@ -49271,6 +49288,40 @@
       "price": 100.0
      }
     }
+   },
+   "Mego_Reviews/35243": {
+    "t": 1798662029.2826984,
+    "deals": {
+     "B0976DPWLJ": {
+      "seg": "1d1db22884366ef0",
+      "price": 86.0
+     },
+     "B0F6YM36DZ": {
+      "seg": "8fddc7a10be627fa",
+      "price": 86.0
+     },
+     "B0FXH631B3": {
+      "seg": "450bc2604c15b963",
+      "price": 86.0
+     },
+     "B0BD98NVNC": {
+      "seg": "01f142f06ce26e8e",
+      "price": 86.0
+     },
+     "B096L6MFTQ": {
+      "seg": "ecb9543393480a9c",
+      "price": 86.0
+     }
+    }
+   },
+   "Mego_Reviews/35244": {
+    "t": 1798662029.2826984,
+    "deals": {
+     "B00MTCORQU": {
+      "seg": "84ac5b1520323d7c",
+      "price": 5499.0
+     }
+    }
    }
   },
   "repairs": {
@@ -49310,28 +49361,6 @@
    }
   },
   "published": {
-   "4302": {
-    "fp": "جل استحمام ديفا بيوتي 2 لتر|119.00",
-    "hash": "af297260a18366cc",
-    "t": 1798393227.1420777,
-    "asin": "B0CGFC1JNF",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CGFC1JNF?tag=offershunte0f-21",
-    "price": 119.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4303": {
-    "fp": "قطعتين مزيل عرق برايحه العود العربي من فاكيشن،|137.00",
-    "hash": "5ea9406279456640",
-    "t": 1798394430.5799577,
-    "asin": "B0GPNS62KQ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GPNS62KQ?tag=offershunte0f-21",
-    "price": 137.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4304": {
     "fp": "وسادات ما بعد الولاده فايقه الامتصاص من دراي|60.76",
     "hash": "fe4f8eeb766c499c",
@@ -54807,6 +54836,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0F443KCK7?tag=offershunte0f-21",
     "price": 213.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4802": {
+    "fp": "فانله داخليه من قطونيل|86.00",
+    "hash": "7b6b5b3ace7ac5e8",
+    "t": 1798662029.2826984,
+    "asin": "B0976DPWLJ",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0976DPWLJ?th=1&psc=1&tag=offershunte0f-21",
+    "price": 86.0,
+    "list_price": 150.0,
+    "disc": 42
+   },
+   "4803": {
+    "fp": "مكنسه كهرباييه بدون كيس متعدده الاعصار من بلاك|5499.00",
+    "hash": "58383467de0803f1",
+    "t": 1798662029.2826984,
+    "asin": "B00MTCORQU",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B00MTCORQU?tag=offershunte0f-21",
+    "price": 5499.0,
     "list_price": null,
     "disc": 0
    }
@@ -68160,23 +68211,29 @@
   },
   "B00MTCORQU": {
    "tokens": [
-    "ثلاجه",
-    "تركيه",
+    "مكنسه",
+    "كهرباييه",
     "بدون",
-    "جليد",
+    "كيس",
+    "متعدده",
+    "الاعصار",
     "من",
-    "واي",
-    "لاين",
-    "491",
+    "بلاك",
+    "اند",
+    "ديكر",
+    "مع",
+    "مراحل",
+    "تنقيه",
+    "2000",
+    "وات",
     "لتر",
-    "الستانلس",
-    "ستيل",
-    "wlr",
-    "266fk",
-    "مكونات"
+    "ازرق",
+    "اسود",
+    "vm2825",
+    "b5"
    ],
-   "price": 5572.0,
-   "t": 1798473027.9730742,
+   "price": 5499.0,
+   "t": 1798662029.2826984,
    "asin": "B00MTCORQU"
   },
   "B0DF6JYD5X": {
@@ -73680,6 +73737,17 @@
    "price": 213.0,
    "t": 1798661729.4795108,
    "asin": "B0F443KCK7"
+  },
+  "B0976DPWLJ": {
+   "tokens": [
+    "فانله",
+    "داخليه",
+    "من",
+    "قطونيل"
+   ],
+   "price": 86.0,
+   "t": 1798662029.2826984,
+   "asin": "B0976DPWLJ"
   }
  },
  "price_history": {
