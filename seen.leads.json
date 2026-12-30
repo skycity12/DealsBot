@@ -15327,6 +15327,10 @@
   "B00GKT9WKE": {
    "price": 40.0,
    "t": 1798665050.9170165
+  },
+  "B0CL37V1YH": {
+   "price": 37.0,
+   "t": 1798665636.6840127
   }
  },
  "fps": {
@@ -18848,12 +18852,12 @@
   "كريم حلاقه من تمارا 30 جم|44.00": 1798664431.00424,
   "جل غسيل 3 6 كيلوجرام|660.00": 1798664730.5950446,
   "3 بانتي نسايي من ديفاكتو|182.00": 1798665030.9129229,
-  "غسول الوجه ومزيل المكياج، مع الزبادي والخيار من|40.00": 1798665030.9129229
+  "غسول الوجه ومزيل المكياج، مع الزبادي والخيار من|40.00": 1798665030.9129229,
+  "غسول الوجه ناتشورال جلو للبشره العاديه الي الجافه|37.00": 1798665628.111643
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14622": 1798415136.269829,
-   "Mego_Reviews/35103": 1798406425.6228027,
    "AmazonEgyptOffers/24610": 1798407041.9282668,
    "AmazonEgyptOffers/24611": 1798407331.5476441,
    "AmazonEgyptOffers/24612": 1798407331.5476441,
@@ -19527,7 +19531,7 @@
    "Deals3alMashy/20226": 1798661430.5704927,
    "EgyDiscounts/14717": 1798661430.5704927,
    "Mego_Reviews/35242": 1798661729.4795108,
-   "Mego_Reviews/35243": 1798662029.2826984,
+   "Mego_Reviews/35243": 1798665628.111643,
    "Mego_Reviews/35244": 1798662029.2826984,
    "Deals3alMashy/20227": 1798662330.681208,
    "Deals3alMashy/20228": 1798662330.681208,
@@ -19552,7 +19556,8 @@
    "AmazonEgyptOffers/24802": 1798664730.5950446,
    "Mego_Reviews/35249": 1798665030.9129229,
    "EgyDiscounts/14722": 1798665030.9129229,
-   "EgyDiscounts/14723": 1798665298.4334505
+   "EgyDiscounts/14723": 1798665298.4334505,
+   "EgyDiscounts/14724": 1798665628.111643
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21578,23 +21583,23 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 5537,
-    "lead_new.Mego_Reviews": 53,
-    "direct_image_source": 132,
+    "lead_read.Mego_Reviews": 5557,
+    "lead_new.Mego_Reviews": 54,
+    "direct_image_source": 133,
     "lead_published.Mego_Reviews": 40,
-    "direct_single": 160,
-    "fb_skipped_cap": 162,
-    "lead_read.Deals3alMashy": 5745,
+    "direct_single": 161,
+    "fb_skipped_cap": 163,
+    "lead_read.Deals3alMashy": 5765,
     "lead_new.Deals3alMashy": 115,
-    "lead_read.EgyDiscounts": 4883,
-    "lead_new.EgyDiscounts": 48,
-    "lead_read.AmazonEgyptOffers": 5680,
+    "lead_read.EgyDiscounts": 4901,
+    "lead_new.EgyDiscounts": 49,
+    "lead_read.AmazonEgyptOffers": 5700,
     "lead_new.AmazonEgyptOffers": 128,
     "lead_published.AmazonEgyptOffers": 36,
     "direct_deferred_run_cap": 97,
-    "direct_edited_reprocess": 14,
+    "direct_edited_reprocess": 15,
     "skip_on_channel": 111,
-    "direct_split": 154,
+    "direct_split": 159,
     "direct_image_source_split": 36,
     "lead_published.Deals3alMashy": 67,
     "direct_grouped": 8,
@@ -21603,22 +21608,30 @@
     "direct_skip_duplicate_product": 14,
     "direct_skip_quiet": 3,
     "direct_image_ok": 2,
-    "lead_published.EgyDiscounts": 25,
+    "lead_published.EgyDiscounts": 26,
     "direct_skip_duplicate_caption": 11,
     "direct_skip_no_product": 1,
     "direct_image_none": 1,
-    "direct_skip_no_title": 1
+    "direct_skip_no_title": 1,
+    "direct_skip_fingerprint": 5
    }
   },
   "last_run": {
-   "at": "2026-12-30T23:15:52+02:00",
+   "at": "2026-12-30T23:20:44+02:00",
    "stats": {
+    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_split": 5,
+    "direct_skip_fingerprint": 5,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 0,
+    "lead_read.EgyDiscounts": 18,
+    "lead_new.EgyDiscounts": 1,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -32162,8 +32175,8 @@
     "t": 1798662330.681208
    },
    "Mego_Reviews/35243": {
-    "h": "760d3936bd58e49f",
-    "t": 1798662029.2826984
+    "h": "fb78db671a19124c",
+    "t": 1798665628.111643
    },
    "Mego_Reviews/35244": {
     "h": "599ffa11eb6787c1",
@@ -32260,6 +32273,10 @@
    "EgyDiscounts/14723": {
     "h": "26fb3120c2350a6c",
     "t": 1798665298.4334505
+   },
+   "EgyDiscounts/14724": {
+    "h": "0692f160ae07169a",
+    "t": 1798665628.111643
    }
   },
   "done": {
@@ -49466,26 +49483,30 @@
     }
    },
    "Mego_Reviews/35243": {
-    "t": 1798662029.2826984,
+    "t": 1798665628.111643,
     "deals": {
      "B0976DPWLJ": {
       "seg": "1d1db22884366ef0",
       "price": 86.0
      },
      "B0F6YM36DZ": {
-      "seg": "8fddc7a10be627fa",
+      "seg": "bad2f351602a3c11",
       "price": 86.0
      },
      "B0FXH631B3": {
-      "seg": "450bc2604c15b963",
+      "seg": "6e6f76563f0627c5",
       "price": 86.0
      },
      "B0BD98NVNC": {
-      "seg": "01f142f06ce26e8e",
+      "seg": "3c5247864fa7f00b",
       "price": 86.0
      },
      "B096L6MFTQ": {
-      "seg": "ecb9543393480a9c",
+      "seg": "8403b673889204b8",
+      "price": 86.0
+     },
+     "B096L6P4NH": {
+      "seg": "16e31c25c35f3f07",
       "price": 86.0
      }
     }
@@ -49725,6 +49746,15 @@
       "price": 45.0
      }
     }
+   },
+   "EgyDiscounts/14724": {
+    "t": 1798665628.111643,
+    "deals": {
+     "B0CL37V1YH": {
+      "seg": "c30d7487f9bd91ea",
+      "price": 37.0
+     }
+    }
    }
   },
   "repairs": {
@@ -49764,17 +49794,6 @@
    }
   },
   "published": {
-   "4321": {
-    "fp": "13 14 سنه من قطونيل بناتي|254.00",
-    "hash": "9c62c495159a7f87",
-    "t": 1798399836.7030566,
-    "asin": "B0FXC6K18X",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0FXC6K18X?th=1&psc=1&tag=offershunte0f-21",
-    "price": 254.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4322": {
     "fp": "جهاز ستيم شوت من بيسيل جهاز تنظيف بالبخار|4550.00",
     "hash": "16428d59346170ae",
@@ -55261,6 +55280,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B00GKT9WKE?th=1&tag=offershunte0f-21",
     "price": 40.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4821": {
+    "fp": "غسول الوجه ناتشورال جلو للبشره العاديه الي الجافه|37.00",
+    "hash": "3c820fb6c23829f0",
+    "t": 1798665628.111643,
+    "asin": "B0CL37V1YH",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CL37V1YH?tag=offershunte0f-21",
+    "price": 37.0,
     "list_price": null,
     "disc": 0
    }
@@ -74362,6 +74392,25 @@
    "price": 40.0,
    "t": 1798665030.9129229,
    "asin": "B00GKT9WKE"
+  },
+  "B0CL37V1YH": {
+   "tokens": [
+    "غسول",
+    "الوجه",
+    "ناتشورال",
+    "جلو",
+    "للبشره",
+    "العاديه",
+    "الي",
+    "الجافه",
+    "من",
+    "ايفا",
+    "100",
+    "مل"
+   ],
+   "price": 37.0,
+   "t": 1798665628.111643,
+   "asin": "B0CL37V1YH"
   }
  },
  "price_history": {
