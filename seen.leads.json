@@ -15183,6 +15183,10 @@
   "B0H68K79S7": {
    "price": 15200.0,
    "t": 1798654538.9464917
+  },
+  "B0D5DLSLMC": {
+   "price": 1319.0,
+   "t": 1798655435.7183616
   }
  },
  "fps": {
@@ -18664,13 +18668,11 @@
   "ميكروفون لاسلكي مزدوج من بويا موديل by wm4|2783.00": 1798652430.5116131,
   "مكمل بروتين الشوفان بكريمه الفراوله 900 جم من|576.00": 1798653630.8327765,
   "مكمل غذايي فيتا كير magnecalm عدد 30 كبسوله|510.00": 1798653630.8327765,
-  "شاشه هاير 50 بوصه 4k uhd 60hz موديل|15200.00": 1798654531.7342167
+  "شاشه هاير 50 بوصه 4k uhd 60hz موديل|15200.00": 1798654531.7342167,
+  "باور بانك سلكي من راف باور بقوه 20|1319.00": 1798655430.711135
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35094": 1798395932.8758888,
-   "Deals3alMashy/19931": 1798395932.8758888,
-   "Deals3alMashy/19932": 1798396228.5877128,
    "EgyDiscounts/14622": 1798415136.269829,
    "Deals3alMashy/19933": 1798396540.898501,
    "Deals3alMashy/19934": 1798396540.898501,
@@ -19336,7 +19338,8 @@
    "EgyDiscounts/14713": 1798652727.0616238,
    "EgyDiscounts/14714": 1798653630.8327765,
    "Mego_Reviews/35231": 1798654239.5935836,
-   "EgyDiscounts/14715": 1798654831.0645978
+   "EgyDiscounts/14715": 1798654831.0645978,
+   "Mego_Reviews/35232": 1798655430.711135
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21362,17 +21365,17 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 4837,
-    "lead_new.Mego_Reviews": 33,
-    "direct_image_source": 103,
-    "lead_published.Mego_Reviews": 23,
-    "direct_single": 119,
+    "lead_read.Mego_Reviews": 4857,
+    "lead_new.Mego_Reviews": 34,
+    "direct_image_source": 104,
+    "lead_published.Mego_Reviews": 24,
+    "direct_single": 120,
     "fb_skipped_cap": 122,
-    "lead_read.Deals3alMashy": 4965,
+    "lead_read.Deals3alMashy": 4985,
     "lead_new.Deals3alMashy": 84,
-    "lead_read.EgyDiscounts": 4282,
+    "lead_read.EgyDiscounts": 4299,
     "lead_new.EgyDiscounts": 32,
-    "lead_read.AmazonEgyptOffers": 4980,
+    "lead_read.AmazonEgyptOffers": 5000,
     "lead_new.AmazonEgyptOffers": 111,
     "lead_published.AmazonEgyptOffers": 32,
     "direct_deferred_run_cap": 76,
@@ -21394,10 +21397,13 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T20:25:31+02:00",
+   "at": "2026-12-30T20:31:16+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
@@ -31807,6 +31813,10 @@
    "EgyDiscounts/14715": {
     "h": "81455e7c8e12c40f",
     "t": 1798654831.0645978
+   },
+   "Mego_Reviews/35232": {
+    "h": "981f6dae4398cee2",
+    "t": 1798655430.711135
    }
   },
   "done": {
@@ -48653,6 +48663,15 @@
       "price": 15200.0
      }
     }
+   },
+   "Mego_Reviews/35232": {
+    "t": 1798655430.711135,
+    "deals": {
+     "B0D5DLSLMC": {
+      "seg": "7781c0fdf504c884",
+      "price": 1319.0
+     }
+    }
    }
   },
   "repairs": {
@@ -48692,17 +48711,6 @@
    }
   },
   "published": {
-   "4280": {
-    "fp": "رف لتبريد الخبز 51 37 سم، من نيوفلام|228.00",
-    "hash": "a83bb0850757493d",
-    "t": 1798384229.537301,
-    "asin": "B095PXCLKW",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B095PXCLKW?tag=offershunte0f-21",
-    "price": 228.0,
-    "list_price": 735.0,
-    "disc": 68
-   },
    "4281": {
     "fp": "منظم مطبخ 3 ادوار منظم ادوات متعدد الاستخدام|198.00",
     "hash": "d975f5fb0cf7cf7e",
@@ -54189,6 +54197,17 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0H68K79S7?tag=offershunte0f-21",
     "price": 15200.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4780": {
+    "fp": "باور بانك سلكي من راف باور بقوه 20|1319.00",
+    "hash": "d543750ab57923f1",
+    "t": 1798655430.711135,
+    "asin": "B0D5DLSLMC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D5DLSLMC?th=1&tag=offershunte0f-21",
+    "price": 1319.0,
     "list_price": null,
     "disc": 0
    }
@@ -72704,6 +72723,26 @@
    "price": 15200.0,
    "t": 1798654531.7342167,
    "asin": "B0H68K79S7"
+  },
+  "B0D5DLSLMC": {
+   "tokens": [
+    "باور",
+    "بانك",
+    "سلكي",
+    "من",
+    "راف",
+    "باور",
+    "بقوه",
+    "20",
+    "وات",
+    "سعه",
+    "10000",
+    "مللي",
+    "امبير"
+   ],
+   "price": 1319.0,
+   "t": 1798655430.711135,
+   "asin": "B0D5DLSLMC"
   }
  },
  "price_history": {
