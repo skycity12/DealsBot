@@ -15423,6 +15423,14 @@
   "B0DBG73XW9": {
    "price": 233.0,
    "t": 1798673146.164664
+  },
+  "B0HMXCW1Y9": {
+   "price": 221.0,
+   "t": 1798673462.746069
+  },
+  "B07S493JYY": {
+   "price": 298.0,
+   "t": 1798673475.4787767
   }
  },
  "fps": {
@@ -18970,15 +18978,13 @@
   "تيشرت بتصميم عصري بطبعه جرافيك لكلمه redloop بخلفيه|341.00": 1798672844.5248907,
   "صابون سايل لليدين مع مضخه من فريدا هاندز،|85.00": 1798672844.5248907,
   "فستان تي شيرت بيرفكت للنساء من لي فايس|312.00": 1798673131.295434,
-  "ببلاش تيشرت عصري برقبه دايريه ضيقه للنساء من|233.00": 1798673131.295434
+  "ببلاش تيشرت عصري برقبه دايريه ضيقه للنساء من|233.00": 1798673131.295434,
+  "سيكا جل كريم من سورالون|221.00": 1798673456.0745826,
+  "ببلاش تيشيرت مزين برسومات للنساء من لي فايس|298.00": 1798673456.0745826
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14622": 1798415136.269829,
-   "EgyDiscounts/14631": 1798414231.0629265,
-   "AmazonEgyptOffers/24622": 1798414231.0629265,
-   "AmazonEgyptOffers/24623": 1798414231.0629265,
-   "AmazonEgyptOffers/24624": 1798414231.0629265,
    "AmazonEgyptOffers/24625": 1798414539.890759,
    "EgyDiscounts/14632": 1798415728.494603,
    "AmazonEgyptOffers/24626": 1798418128.9791472,
@@ -19685,7 +19691,11 @@
    "Deals3alMashy/20247": 1798672844.5248907,
    "Deals3alMashy/20248": 1798672844.5248907,
    "Deals3alMashy/20249": 1798673131.295434,
-   "Deals3alMashy/20250": 1798673131.295434
+   "Deals3alMashy/20250": 1798673131.295434,
+   "Deals3alMashy/20251": 1798673456.0745826,
+   "Deals3alMashy/20252": 1798673456.0745826,
+   "Deals3alMashy/20253": 1798673456.0745826,
+   "Deals3alMashy/20254": 1798673456.0745826
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21713,38 +21723,39 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 360,
+    "lead_read.Mego_Reviews": 380,
     "lead_new.Mego_Reviews": 2,
-    "skip_on_channel": 4,
-    "lead_read.Deals3alMashy": 360,
-    "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 310,
+    "skip_on_channel": 9,
+    "lead_read.Deals3alMashy": 380,
+    "lead_new.Deals3alMashy": 21,
+    "lead_read.EgyDiscounts": 327,
     "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 360,
+    "lead_read.AmazonEgyptOffers": 380,
     "lead_new.AmazonEgyptOffers": 22,
     "direct_skip_duplicate_product": 10,
-    "direct_split": 10,
-    "direct_image_source": 21,
-    "lead_published.Deals3alMashy": 13,
-    "direct_single": 20,
-    "fb_skipped_cap": 21,
+    "direct_split": 14,
+    "direct_image_source": 23,
+    "lead_published.Deals3alMashy": 15,
+    "direct_single": 22,
+    "fb_skipped_cap": 23,
     "direct_deferred_run_cap": 16,
     "lead_published.AmazonEgyptOffers": 8,
     "direct_grouped": 1
    }
   },
   "last_run": {
-   "at": "2026-12-31T01:25:55+02:00",
+   "at": "2026-12-31T01:31:25+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
+    "lead_new.Deals3alMashy": 4,
     "direct_image_source": 2,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1,
+    "skip_on_channel": 5,
+    "direct_split": 4,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -32520,6 +32531,22 @@
    "Deals3alMashy/20250": {
     "h": "e9b21e83f06cfef1",
     "t": 1798673131.295434
+   },
+   "Deals3alMashy/20251": {
+    "h": "5287d60871e69d34",
+    "t": 1798673456.0745826
+   },
+   "Deals3alMashy/20252": {
+    "h": "4b58c70dc379752c",
+    "t": 1798673456.0745826
+   },
+   "Deals3alMashy/20253": {
+    "h": "ea79e8874e1c640a",
+    "t": 1798673456.0745826
+   },
+   "Deals3alMashy/20254": {
+    "h": "2914f1e32461ec1f",
+    "t": 1798673456.0745826
    }
   },
   "done": {
@@ -50330,6 +50357,54 @@
       "price": 233.0
      }
     }
+   },
+   "Deals3alMashy/20251": {
+    "t": 1798673456.0745826,
+    "deals": {
+     "B0HMXCW1Y9": {
+      "seg": "750c31fa66b020bd",
+      "price": 221.0
+     }
+    }
+   },
+   "Deals3alMashy/20252": {
+    "t": 1798673456.0745826,
+    "deals": {
+     "B0FM8GDXKW": {
+      "seg": "6f78c428d31ffb32",
+      "price": 155.0
+     }
+    }
+   },
+   "Deals3alMashy/20253": {
+    "t": 1798673456.0745826,
+    "deals": {
+     "B0DJJP2K81": {
+      "seg": "bce2d1a63ae18849",
+      "price": 120.0
+     },
+     "B08FTZNBSJ": {
+      "seg": "1c76a1ccfc2106f2",
+      "price": 49.0
+     },
+     "B09BDFXDVK": {
+      "seg": "3b006fc3cb06d371",
+      "price": 48.0
+     },
+     "B09QYVD1SV": {
+      "seg": "b3363484c90f4187",
+      "price": 50.0
+     }
+    }
+   },
+   "Deals3alMashy/20254": {
+    "t": 1798673456.0745826,
+    "deals": {
+     "B07S493JYY": {
+      "seg": "97bb0675652922c6",
+      "price": 298.0
+     }
+    }
    }
   },
   "repairs": {
@@ -50369,28 +50444,6 @@
    }
   },
   "published": {
-   "4349": {
-    "fp": "جونسون سايل استحمام وقت النوم للاطفال، 300 مل،|92.57",
-    "hash": "832489a39df04965",
-    "t": 1798414231.0629265,
-    "asin": "B08WJJNGWH",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJJNGWH?tag=offershunte0f-21",
-    "price": 92.57,
-    "list_price": null,
-    "disc": 0
-   },
-   "4350": {
-    "fp": "سايل تنظيف لجميع الاغراض من فيبا، 3 كجم،|116.55",
-    "hash": "92a75707a11f0142",
-    "t": 1798414539.890759,
-    "asin": "B08WJL9LYJ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJL9LYJ?tag=offershunte0f-21",
-    "price": 116.55,
-    "list_price": null,
-    "disc": 0
-   },
    "4351": {
     "fp": "مكرونه بالبيستو سوز بالكريمه 158 جرام من الضحي|18.00",
     "hash": "8e76a4b4ee354ab8",
@@ -55866,6 +55919,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DBG73XW9?th=1&psc=1&tag=offershunte0f-21",
     "price": 233.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4849": {
+    "fp": "سيكا جل كريم من سورالون|221.00",
+    "hash": "1c3cbe844d795f16",
+    "t": 1798673456.0745826,
+    "asin": "B0HMXCW1Y9",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HMXCW1Y9?tag=offershunte0f-21",
+    "price": 221.0,
+    "list_price": 295.0,
+    "disc": 25
+   },
+   "4850": {
+    "fp": "ببلاش تيشيرت مزين برسومات للنساء من لي فايس|298.00",
+    "hash": "044b22830fd7a036",
+    "t": 1798673456.0745826,
+    "asin": "B07S493JYY",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07S493JYY?th=1&psc=1&tag=offershunte0f-21",
+    "price": 298.0,
     "list_price": null,
     "disc": 0
    }
@@ -75423,6 +75498,33 @@
    "price": 233.0,
    "t": 1798673131.295434,
    "asin": "B0DBG73XW9"
+  },
+  "B0HMXCW1Y9": {
+   "tokens": [
+    "سيكا",
+    "جل",
+    "كريم",
+    "من",
+    "سورالون"
+   ],
+   "price": 221.0,
+   "t": 1798673456.0745826,
+   "asin": "B0HMXCW1Y9"
+  },
+  "B07S493JYY": {
+   "tokens": [
+    "ببلاش",
+    "تيشيرت",
+    "مزين",
+    "برسومات",
+    "للنساء",
+    "من",
+    "لي",
+    "فايس"
+   ],
+   "price": 298.0,
+   "t": 1798673456.0745826,
+   "asin": "B07S493JYY"
   }
  },
  "price_history": {
