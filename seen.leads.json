@@ -15211,6 +15211,14 @@
   "B0FJ8R5M95": {
    "price": 80.0,
    "t": 1798658451.6165524
+  },
+  "B0BCGP27RG": {
+   "price": 413.0,
+   "t": 1798659334.0876012
+  },
+  "B0BPC5N3G5": {
+   "price": 221.0,
+   "t": 1798659350.773318
   }
  },
  "fps": {
@@ -18699,12 +18707,13 @@
   "3 بانتي كارينا اصلي|130.00": 1798656627.267672,
   "لو كاريتيه جل زيت للجسم بزبده الشيا 200|147.00": 1798656928.7728407,
   "بادي اسبلاش ايفا|100.00": 1798658430.4598646,
-  "غسول الوجه ومزيل المكياج للعنايه بالبشره من ايفا|80.00": 1798658430.4598646
+  "غسول الوجه ومزيل المكياج للعنايه بالبشره من ايفا|80.00": 1798658430.4598646,
+  "بنطلون رياضي twoaw22ea0426 بقصه واسعه وخصر عادي مصنوع|413.00": 1798659327.3607585,
+  "طقم ملابس داخليه للطفل الصغير والبيبي جونيور بويز|221.00": 1798659327.3607585
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14622": 1798415136.269829,
-   "Mego_Reviews/35100": 1798399836.7030566,
    "Deals3alMashy/19938": 1798400731.976815,
    "Deals3alMashy/19939": 1798400731.976815,
    "Deals3alMashy/19940": 1798401032.141467,
@@ -19370,7 +19379,12 @@
    "AmazonEgyptOffers/24795": 1798657229.245422,
    "Mego_Reviews/35237": 1798658430.4598646,
    "AmazonEgyptOffers/24796": 1798658430.4598646,
-   "Deals3alMashy/20214": 1798659030.6276808
+   "Deals3alMashy/20214": 1798659030.6276808,
+   "Mego_Reviews/35238": 1798659327.3607585,
+   "Deals3alMashy/20215": 1798659327.3607585,
+   "Deals3alMashy/20216": 1798659327.3607585,
+   "EgyDiscounts/14716": 1798659327.3607585,
+   "AmazonEgyptOffers/24797": 1798659327.3607585
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21396,27 +21410,27 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 5097,
-    "lead_new.Mego_Reviews": 39,
-    "direct_image_source": 110,
+    "lead_read.Mego_Reviews": 5117,
+    "lead_new.Mego_Reviews": 40,
+    "direct_image_source": 112,
     "lead_published.Mego_Reviews": 29,
-    "direct_single": 126,
-    "fb_skipped_cap": 128,
-    "lead_read.Deals3alMashy": 5225,
-    "lead_new.Deals3alMashy": 85,
-    "lead_read.EgyDiscounts": 4503,
-    "lead_new.EgyDiscounts": 32,
-    "lead_read.AmazonEgyptOffers": 5240,
-    "lead_new.AmazonEgyptOffers": 118,
-    "lead_published.AmazonEgyptOffers": 33,
+    "direct_single": 128,
+    "fb_skipped_cap": 130,
+    "lead_read.Deals3alMashy": 5245,
+    "lead_new.Deals3alMashy": 87,
+    "lead_read.EgyDiscounts": 4520,
+    "lead_new.EgyDiscounts": 33,
+    "lead_read.AmazonEgyptOffers": 5260,
+    "lead_new.AmazonEgyptOffers": 119,
+    "lead_published.AmazonEgyptOffers": 34,
     "direct_deferred_run_cap": 76,
     "direct_edited_reprocess": 11,
-    "skip_on_channel": 91,
-    "direct_split": 107,
+    "skip_on_channel": 92,
+    "direct_split": 114,
     "direct_image_source_split": 24,
-    "lead_published.Deals3alMashy": 52,
+    "lead_published.Deals3alMashy": 53,
     "direct_grouped": 8,
-    "direct_skip_review": 12,
+    "direct_skip_review": 19,
     "direct_skip_old": 2,
     "direct_skip_duplicate_product": 10,
     "direct_skip_quiet": 3,
@@ -21428,17 +21442,24 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T21:30:34+02:00",
+   "at": "2026-12-30T21:36:00+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_split": 7,
+    "direct_skip_review": 7,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_skip_duplicate_product": 1,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "lead_published.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -31894,6 +31915,26 @@
    "Deals3alMashy/20214": {
     "h": "bbed8b7629b4a5ea",
     "t": 1798659030.6276808
+   },
+   "Mego_Reviews/35238": {
+    "h": "a255dd441be1c92f",
+    "t": 1798659327.3607585
+   },
+   "Deals3alMashy/20215": {
+    "h": "2d9f887fcc5b9bcb",
+    "t": 1798659327.3607585
+   },
+   "Deals3alMashy/20216": {
+    "h": "dbd260694e46ab9f",
+    "t": 1798659327.3607585
+   },
+   "EgyDiscounts/14716": {
+    "h": "bddd733987a240be",
+    "t": 1798659327.3607585
+   },
+   "AmazonEgyptOffers/24797": {
+    "h": "4ba406843568d86a",
+    "t": 1798659327.3607585
    }
   },
   "done": {
@@ -48857,6 +48898,71 @@
       "price": 638.0
      }
     }
+   },
+   "Mego_Reviews/35238": {
+    "t": 1798659327.3607585,
+    "deals": {
+     "B0BPC5N3G5": {
+      "seg": "0b370e7cefd7e365",
+      "price": 221.0
+     },
+     "B0BPC4XHNR": {
+      "seg": "666ee7e98cc29cc3",
+      "price": 221.0
+     },
+     "B0BPC9CQRR": {
+      "seg": "dad2bcb7db7c7393",
+      "price": 221.0
+     },
+     "B0BPC98KRK": {
+      "seg": "95456533ed7847b2",
+      "price": 221.0
+     },
+     "B0FXC6K18X": {
+      "seg": "b75de0f18b6155c2",
+      "price": 221.0
+     }
+    }
+   },
+   "Deals3alMashy/20215": {
+    "t": 1798659327.3607585,
+    "deals": {
+     "B0BCGP27RG": {
+      "seg": "1d126f3c05e4818a",
+      "price": 413.0
+     }
+    }
+   },
+   "Deals3alMashy/20216": {
+    "t": 1798659327.3607585,
+    "deals": {
+     "B0D5DLSLMC": {
+      "seg": "a1d3c9a1dd33bb54",
+      "price": 1319.0
+     }
+    }
+   },
+   "EgyDiscounts/14716": {
+    "t": 1798659327.3607585,
+    "deals": {
+     "B0DD3DZ5MB": {
+      "seg": "827396e1ad2f8afd",
+      "price": 68.0
+     },
+     "B0DG64ZH48": {
+      "seg": "aa5099baf1256189",
+      "price": 152.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24797": {
+    "t": 1798659327.3607585,
+    "deals": {
+     "B0BPC5N3G5": {
+      "seg": "a9887bd76d766cf0",
+      "price": 221.0
+     }
+    }
    }
   },
   "repairs": {
@@ -48896,28 +49002,6 @@
    }
   },
   "published": {
-   "4287": {
-    "fp": "قطاعه طعام اكسبرس 120 سعه 350 مل من|625.00",
-    "hash": "92412b7983110b55",
-    "t": 1798387545.428028,
-    "asin": "B09DPZPPS6",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09DPZPPS6?tag=offershunte0f-21",
-    "price": 625.0,
-    "list_price": 1104.0,
-    "disc": 43
-   },
-   "4288": {
-    "fp": "شاي اسود خرز من العروسه 250 جرام|60.00",
-    "hash": "654b6132c1384892",
-    "t": 1798387827.9491308,
-    "asin": "B07FZPPXHQ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07FZPPXHQ?tag=offershunte0f-21",
-    "price": 60.0,
-    "list_price": 79.0,
-    "disc": 24
-   },
    "4289": {
     "fp": "ميزان بشاشه lcd مصنوع من ستانلس ستيل فضي|174.00",
     "hash": "68908b2ba83bc2dc",
@@ -54393,6 +54477,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FJ8R5M95?tag=offershunte0f-21",
     "price": 80.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4787": {
+    "fp": "بنطلون رياضي twoaw22ea0426 بقصه واسعه وخصر عادي مصنوع|413.00",
+    "hash": "c16e00e6145f0257",
+    "t": 1798659327.3607585,
+    "asin": "B0BCGP27RG",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BCGP27RG?tag=offershunte0f-21",
+    "price": 413.0,
+    "list_price": 998.0,
+    "disc": 58
+   },
+   "4788": {
+    "fp": "طقم ملابس داخليه للطفل الصغير والبيبي جونيور بويز|221.00",
+    "hash": "d1fdb3c96ee4bec3",
+    "t": 1798659327.3607585,
+    "asin": "B0BPC5N3G5",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BPC5N3G5?tag=offershunte0f-21",
+    "price": 221.0,
     "list_price": null,
     "disc": 0
    }
@@ -73014,6 +73120,49 @@
    "price": 80.0,
    "t": 1798658430.4598646,
    "asin": "B0FJ8R5M95"
+  },
+  "B0BCGP27RG": {
+   "tokens": [
+    "بنطلون",
+    "رياضي",
+    "twoaw22ea0426",
+    "بقصه",
+    "واسعه",
+    "وخصر",
+    "عادي",
+    "مصنوع",
+    "من",
+    "قماش",
+    "منسوج",
+    "للنساء",
+    "من",
+    "ترينديول",
+    "لون",
+    "ازرق",
+    "indigo",
+    "قطعه",
+    "واحده"
+   ],
+   "price": 413.0,
+   "t": 1798659327.3607585,
+   "asin": "B0BCGP27RG"
+  },
+  "B0BPC5N3G5": {
+   "tokens": [
+    "طقم",
+    "ملابس",
+    "داخليه",
+    "للطفل",
+    "الصغير",
+    "والبيبي",
+    "جونيور",
+    "بويز",
+    "4761",
+    "02"
+   ],
+   "price": 221.0,
+   "t": 1798659327.3607585,
+   "asin": "B0BPC5N3G5"
   }
  },
  "price_history": {
