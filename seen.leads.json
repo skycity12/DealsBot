@@ -14971,6 +14971,14 @@
   "B0F6NC5TGM": {
    "price": 95.0,
    "t": 1798634739.7210474
+  },
+  "B0C6ZCKPVJ": {
+   "price": 105.0,
+   "t": 1798635335.0675108
+  },
+  "B0H68FFM8D": {
+   "price": 95.5,
+   "t": 1798635347.7452054
   }
  },
  "fps": {
@@ -18389,11 +18397,12 @@
   "حليب كومبي من بيتي، 900 مل|44.65": 1798632929.4977126,
   "الحق توفر من جديد|86.00": 1798633531.352164,
   "كوفي ميكس 2 1 من بونجورنو، علبه 12|71.00": 1798634724.7370677,
-  "ديدوس كوكيز الفواكه بالشوفان 16 قطعه|95.00": 1798634724.7370677
+  "ديدوس كوكيز الفواكه بالشوفان 16 قطعه|95.00": 1798634724.7370677,
+  "شنط ادوات الزينه شنطه غسيل شفافه، شنط مستحضرات|105.00": 1798635329.5047526,
+  "مشروب جوز الهند جهينه باريستا 1 لتر|95.50": 1798635329.5047526
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14604": 1798376129.8076386,
    "Mego_Reviews/35077": 1798376431.6567488,
    "EgyDiscounts/14605": 1798376431.6567488,
    "Deals3alMashy/19895": 1798377043.2246866,
@@ -19048,7 +19057,9 @@
    "Deals3alMashy/20168": 1798635032.8588333,
    "EgyDiscounts/14700": 1798635032.8588333,
    "EgyDiscounts/14704": 1798635032.8588333,
-   "AmazonEgyptOffers/24761": 1798635032.8588333
+   "AmazonEgyptOffers/24761": 1798635032.8588333,
+   "Deals3alMashy/20169": 1798635329.5047526,
+   "AmazonEgyptOffers/24762": 1798635329.5047526
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21074,25 +21085,25 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 3477,
+    "lead_read.Mego_Reviews": 3497,
     "lead_new.Mego_Reviews": 22,
-    "direct_image_source": 49,
+    "direct_image_source": 51,
     "lead_published.Mego_Reviews": 15,
-    "direct_single": 55,
-    "fb_skipped_cap": 56,
-    "lead_read.Deals3alMashy": 3465,
-    "lead_new.Deals3alMashy": 33,
-    "lead_read.EgyDiscounts": 3195,
+    "direct_single": 57,
+    "fb_skipped_cap": 58,
+    "lead_read.Deals3alMashy": 3485,
+    "lead_new.Deals3alMashy": 34,
+    "lead_read.EgyDiscounts": 3211,
     "lead_new.EgyDiscounts": 16,
-    "lead_read.AmazonEgyptOffers": 3620,
-    "lead_new.AmazonEgyptOffers": 59,
-    "lead_published.AmazonEgyptOffers": 11,
+    "lead_read.AmazonEgyptOffers": 3640,
+    "lead_new.AmazonEgyptOffers": 60,
+    "lead_published.AmazonEgyptOffers": 12,
     "direct_deferred_run_cap": 45,
     "direct_edited_reprocess": 6,
     "skip_on_channel": 33,
     "direct_split": 52,
     "direct_image_source_split": 9,
-    "lead_published.Deals3alMashy": 23,
+    "lead_published.Deals3alMashy": 24,
     "direct_grouped": 4,
     "direct_skip_review": 10,
     "direct_skip_old": 2,
@@ -21104,24 +21115,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-30T14:50:49+02:00",
+   "at": "2026-12-30T14:55:56+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "skip_on_channel": 5,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 2,
-    "direct_split": 6,
-    "direct_skip_duplicate_product": 1,
-    "direct_skip_review": 1,
-    "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1
+    "lead_new.AmazonEgyptOffers": 1,
+    "lead_published.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -31157,6 +31165,14 @@
    "AmazonEgyptOffers/24761": {
     "h": "52f6754c9b616004",
     "t": 1798635032.8588333
+   },
+   "Deals3alMashy/20169": {
+    "h": "0ff2dc8f3a88e8ae",
+    "t": 1798635329.5047526
+   },
+   "AmazonEgyptOffers/24762": {
+    "h": "3f8f4a3e4c677c2d",
+    "t": 1798635329.5047526
    }
   },
   "done": {
@@ -47100,6 +47116,24 @@
       "price": null
      }
     }
+   },
+   "Deals3alMashy/20169": {
+    "t": 1798635329.5047526,
+    "deals": {
+     "B0C6ZCKPVJ": {
+      "seg": "1837c489a4942e35",
+      "price": 105.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24762": {
+    "t": 1798635329.5047526,
+    "deals": {
+     "B0H68FFM8D": {
+      "seg": "9cc506a66858aa97",
+      "price": 95.5
+     }
+    }
    }
   },
   "repairs": {
@@ -47133,28 +47167,6 @@
    }
   },
   "published": {
-   "4212": {
-    "fp": "دقيق الضحي كامل الحبه 1 كيلو|35.00",
-    "hash": "30d77a9e49d074c3",
-    "t": 1798326636.5506968,
-    "asin": "B0HP2581QK",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0HP2581QK?tag=offershunte0f-21",
-    "price": 35.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4213": {
-    "fp": "رز السوهاجي 5 كيلو|38.00",
-    "hash": "c162de7bf292d248",
-    "t": 1798326636.5506968,
-    "asin": "B0093053V4",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0093053V4?th=1&tag=offershunte0f-21",
-    "price": 38.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4214": {
     "fp": "ستاره ساده من الكتان العضوي ميستيف بلون كحلي|788.00",
     "hash": "15e3aa7598cd878b",
@@ -52632,6 +52644,28 @@
     "price": 81.0,
     "list_price": 195.0,
     "disc": 58
+   },
+   "4712": {
+    "fp": "شنط ادوات الزينه شنطه غسيل شفافه، شنط مستحضرات|105.00",
+    "hash": "755c70781d173acf",
+    "t": 1798635329.5047526,
+    "asin": "B0C6ZCKPVJ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0C6ZCKPVJ?th=1&tag=offershunte0f-21",
+    "price": 105.0,
+    "list_price": 155.0,
+    "disc": 32
+   },
+   "4713": {
+    "fp": "مشروب جوز الهند جهينه باريستا 1 لتر|95.50",
+    "hash": "0e4277c4d85b98e0",
+    "t": 1798635329.5047526,
+    "asin": "B0H68FFM8D",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H68FFM8D?th=1&tag=offershunte0f-21",
+    "price": 95.5,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -70165,6 +70199,52 @@
    "price": 95.0,
    "t": 1798634724.7370677,
    "asin": "B0F6NC5TGM"
+  },
+  "B0C6ZCKPVJ": {
+   "tokens": [
+    "شنط",
+    "ادوات",
+    "الزينه",
+    "شنطه",
+    "غسيل",
+    "شفافه",
+    "شنط",
+    "مستحضرات",
+    "تجميل",
+    "شفافه",
+    "جزييا",
+    "مقاومه",
+    "للماء",
+    "شنط",
+    "مكياج",
+    "بسوسته",
+    "للنساء",
+    "والبنات",
+    "قطع",
+    "بينك",
+    "اكسسوارات",
+    "السفر",
+    "ومستلزمات",
+    "العطلات",
+    "شفافه",
+    "وبينك"
+   ],
+   "price": 105.0,
+   "t": 1798635329.5047526,
+   "asin": "B0C6ZCKPVJ"
+  },
+  "B0H68FFM8D": {
+   "tokens": [
+    "مشروب",
+    "جوز",
+    "الهند",
+    "جهينه",
+    "باريستا",
+    "لتر"
+   ],
+   "price": 95.5,
+   "t": 1798635329.5047526,
+   "asin": "B0H68FFM8D"
   }
  },
  "price_history": {
