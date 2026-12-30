@@ -2674,7 +2674,7 @@
   },
   "B07FZPPXHQ": {
    "price": 60.0,
-   "t": 1798387833.897274
+   "t": 1798625763.1130044
   },
   "B0FTXHLV8Y": {
    "price": 268.0,
@@ -4714,7 +4714,7 @@
   },
   "B0CF1Z9JLM": {
    "price": 19.0,
-   "t": 1798410951.6612935
+   "t": 1798625750.7494113
   },
   "B0DVQ3Y475": {
    "price": 48.0,
@@ -17972,7 +17972,7 @@
   "غسول وجه بالفحم من بوبانا، عبوه 50 جم|26.00": 1798385428.5175803,
   "10 فوط ميكروفايبر للمطبخ والسياره|99.00": 1798387545.428028,
   "قطاعه طعام اكسبرس 120 سعه 350 مل من|625.00": 1798387545.428028,
-  "شاي اسود خرز من العروسه 250 جرام|60.00": 1798387827.9491308,
+  "شاي اسود خرز من العروسه 250 جرام|60.00": 1798625741.0731475,
   "ميزان بشاشه lcd مصنوع من ستانلس ستيل فضي|174.00": 1798387827.9491308,
   "سكر زمزم 1 كجم|33.95": 1798389330.1445527,
   "منظف زجاج السيارات المدمج من ليكوي مولي|116.00": 1798390835.536813,
@@ -18015,7 +18015,7 @@
   "2 بادي من سيلفي|95.00": 1798408528.901179,
   "موبايل samsung galaxy a17 5g نسخه 8 256|17799.00": 1798408528.901179,
   "كاري اصفر 400 جرام من j lek|115.00": 1798410934.135092,
-  "زعتر باب الشام 15 جرام|19.00": 1798410934.135092,
+  "زعتر باب الشام 15 جرام|19.00": 1798625741.0731475,
   "محضر الطعام من كينوود بقوه 750 وات، متعدد|3139.09": 1798412131.7711725,
   "مكمل غذايي ثاندر جاين، فراوله، 5 44 كجم|1840.08": 1798412131.7711725,
   "موزع ماء بخزان من سبيد، حار وبارد، 2|4704.91": 1798412253.6148114,
@@ -18308,7 +18308,6 @@
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19880": 1798366524.3171325,
    "Mego_Reviews/35072": 1798367435.4982643,
    "EgyDiscounts/14592": 1798367730.317491,
    "EgyDiscounts/14593": 1798368029.3303487,
@@ -20983,42 +20982,49 @@
     "direct_skip_fingerprint": 3
    },
    "2026-12-30": {
-    "lead_read.Mego_Reviews": 2837,
+    "lead_read.Mego_Reviews": 2857,
     "lead_new.Mego_Reviews": 17,
     "direct_image_source": 26,
     "lead_published.Mego_Reviews": 11,
-    "direct_single": 26,
-    "fb_skipped_cap": 28,
-    "lead_read.Deals3alMashy": 2831,
+    "direct_single": 28,
+    "fb_skipped_cap": 30,
+    "lead_read.Deals3alMashy": 2850,
     "lead_new.Deals3alMashy": 16,
-    "lead_read.EgyDiscounts": 2678,
-    "lead_new.EgyDiscounts": 3,
-    "lead_read.AmazonEgyptOffers": 2980,
+    "lead_read.EgyDiscounts": 2694,
+    "lead_new.EgyDiscounts": 4,
+    "lead_read.AmazonEgyptOffers": 3000,
     "lead_new.AmazonEgyptOffers": 51,
     "lead_published.AmazonEgyptOffers": 10,
-    "direct_deferred_run_cap": 40,
+    "direct_deferred_run_cap": 41,
     "direct_edited_reprocess": 4,
     "skip_on_channel": 15,
-    "direct_split": 12,
-    "direct_image_source_split": 3,
+    "direct_split": 17,
+    "direct_image_source_split": 5,
     "lead_published.Deals3alMashy": 9,
     "direct_grouped": 4,
     "direct_skip_review": 2,
     "direct_skip_old": 2,
     "direct_skip_duplicate_product": 1,
     "direct_skip_quiet": 3,
-    "direct_image_ok": 1
+    "direct_image_ok": 1,
+    "lead_published.EgyDiscounts": 2
    }
   },
   "last_run": {
-   "at": "2026-12-30T12:10:34+02:00",
+   "at": "2026-12-30T12:16:13+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 19,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 0,
+    "lead_read.EgyDiscounts": 16,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 5,
+    "direct_image_source_split": 2,
+    "lead_published.EgyDiscounts": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -46451,6 +46457,19 @@
       "price": 150.0
      }
     }
+   },
+   "EgyDiscounts/14695": {
+    "t": 1798625741.0731475,
+    "deals": {
+     "B0CF1Z9JLM": {
+      "seg": "872bd16ce68e4d9c",
+      "price": 19.0
+     },
+     "B07FZPPXHQ": {
+      "seg": "1b8ce31ebc13be22",
+      "price": 60.0
+     }
+    }
    }
   },
   "repairs": {
@@ -46484,28 +46503,6 @@
    }
   },
   "published": {
-   "4183": {
-    "fp": "بيكو مفرمه طعام 500 واط سعه 1 1|990.00",
-    "hash": "357a557212eb1ace",
-    "t": 1798314352.8085754,
-    "asin": "B0G2YHPF2P",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0G2YHPF2P?tag=offershunte0f-21",
-    "price": 990.0,
-    "list_price": 1299.0,
-    "disc": 23
-   },
-   "4184": {
-    "fp": "قلايه هواييه ذكيه 5 5 لتر من شاومي|5979.00",
-    "hash": "77db95c535a4cb0f",
-    "t": 1798314352.8085754,
-    "asin": "B0D8WKC1HW",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D8WKC1HW?th=1&tag=offershunte0f-21",
-    "price": 5979.0,
-    "list_price": 9367.0,
-    "disc": 36
-   },
    "4185": {
     "fp": "امازون ناو|230.00",
     "hash": "d22f100cd28292e3",
@@ -51983,6 +51980,28 @@
     "price": 150.0,
     "list_price": null,
     "disc": 0
+   },
+   "4683": {
+    "fp": "زعتر باب الشام 15 جرام|19.00",
+    "hash": "f6e63fc72c242387",
+    "t": 1798625741.0731475,
+    "asin": "B0CF1Z9JLM",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0CF1Z9JLM?tag=offershunte0f-21",
+    "price": 19.0,
+    "list_price": 43.0,
+    "disc": 55
+   },
+   "4684": {
+    "fp": "شاي اسود خرز من العروسه 250 جرام|60.00",
+    "hash": "09f7b2032989dc26",
+    "t": 1798625741.0731475,
+    "asin": "B07FZPPXHQ",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B07FZPPXHQ?th=1&tag=offershunte0f-21",
+    "price": 60.0,
+    "list_price": 81.0,
+    "disc": 25
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -57731,7 +57750,7 @@
     "جرام"
    ],
    "price": 60.0,
-   "t": 1798387827.9491308,
+   "t": 1798625741.0731475,
    "asin": "B07FZPPXHQ"
   },
   "B0DWTD7YVV": {
@@ -64422,7 +64441,7 @@
     "جرام"
    ],
    "price": 19.0,
-   "t": 1798410934.135092,
+   "t": 1798625741.0731475,
    "asin": "B0CF1Z9JLM"
   },
   "B08728J8GL": {
