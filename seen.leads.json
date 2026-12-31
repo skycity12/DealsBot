@@ -15459,6 +15459,14 @@
   "B0BRQ2L3QQ": {
    "price": 250.0,
    "t": 1798709138.3801188
+  },
+  "B0BYYY5R4M": {
+   "price": 36.0,
+   "t": 1798710052.5132837
+  },
+  "B0CKBYLRX3": {
+   "price": 38.0,
+   "t": 1798710064.3342953
   }
  },
  "fps": {
@@ -19019,11 +19027,12 @@
   "اكسترا هايجين مناديل مبلله كول ميست 80 منديل|50.00": 1798708227.951369,
   "فانلات مرنه من القطن للرجال مجموعه 3 قطع|318.00": 1798708227.951369,
   "ميزان رقمي 5 كجم 1 جم من المطبخ|188.00": 1798708536.2458534,
-  "من وانجيرو حامل شموع للزفاف و عيد الميلاد|250.00": 1798709132.547835
+  "من وانجيرو حامل شموع للزفاف و عيد الميلاد|250.00": 1798709132.547835,
+  "معجون تنظيف للفرن واواني الطهي المصنوعه من الفولاذ|36.00": 1798710042.9735029,
+  "منظف ارضيات بريكس برايحه الياسمين من اوكسي 730|38.00": 1798710042.9735029
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35119": 1798450535.3458984,
    "Mego_Reviews/35120": 1798452333.8268306,
    "Deals3alMashy/19946": 1798454128.8911395,
    "Deals3alMashy/19947": 1798454128.8911395,
@@ -21769,25 +21778,25 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 2840,
+    "lead_read.Mego_Reviews": 2860,
     "lead_new.Mego_Reviews": 13,
-    "skip_on_channel": 18,
-    "lead_read.Deals3alMashy": 2940,
-    "lead_new.Deals3alMashy": 41,
-    "lead_read.EgyDiscounts": 2418,
+    "skip_on_channel": 19,
+    "lead_read.Deals3alMashy": 2960,
+    "lead_new.Deals3alMashy": 43,
+    "lead_read.EgyDiscounts": 2435,
     "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 2840,
+    "lead_read.AmazonEgyptOffers": 2860,
     "lead_new.AmazonEgyptOffers": 25,
     "direct_skip_duplicate_product": 11,
-    "direct_split": 22,
+    "direct_split": 26,
     "direct_image_source": 37,
-    "lead_published.Deals3alMashy": 27,
-    "direct_single": 36,
-    "fb_skipped_cap": 38,
-    "direct_deferred_run_cap": 21,
+    "lead_published.Deals3alMashy": 29,
+    "direct_single": 38,
+    "fb_skipped_cap": 40,
+    "direct_deferred_run_cap": 23,
     "lead_published.AmazonEgyptOffers": 8,
     "direct_grouped": 3,
-    "direct_image_source_split": 2,
+    "direct_image_source_split": 4,
     "direct_skip_quiet": 10,
     "direct_edited_reprocess": 4,
     "lead_published.Mego_Reviews": 4,
@@ -21795,12 +21804,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T11:35:28+02:00",
+   "at": "2026-12-31T11:41:13+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "direct_split": 4,
+    "skip_on_channel": 1,
+    "direct_image_source_split": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 2,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -50762,6 +50778,23 @@
       "price": 60.0
      }
     }
+   },
+   "Deals3alMashy/20269": {
+    "t": 1798710042.9735029,
+    "deals": {
+     "B0DJJP2K81": {
+      "seg": "69f9274235c8c985",
+      "price": 120.0
+     },
+     "B0BYYY5R4M": {
+      "seg": "198a281b5a115673",
+      "price": 36.0
+     },
+     "B0CKBYLRX3": {
+      "seg": "fe781bcb05b3d5c9",
+      "price": 38.0
+     }
+    }
    }
   },
   "repairs": {
@@ -50801,28 +50834,6 @@
    }
   },
   "published": {
-   "4367": {
-    "fp": "فيتامين ماجنيكالم غليسينات المغنيسيوم من فيتا كير، 200|510.00",
-    "hash": "70f9682679be0472",
-    "t": 1798456241.932095,
-    "asin": "B0DPVGLXF4",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DPVGLXF4?tag=offershunte0f-21",
-    "price": 510.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4368": {
-    "fp": "مناديل سحب زينه الترا 4 طبقات عدد 3|78.00",
-    "hash": "006c82bf1f1e61d9",
-    "t": 1798456529.8870592,
-    "asin": "B0H1YXNNMK",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0H1YXNNMK?tag=offershunte0f-21",
-    "price": 78.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4369": {
     "fp": "مناديل بيضاء فليكسي عبوه من 3 قطع 500|72.00",
     "hash": "ec717626e90de905",
@@ -56300,6 +56311,28 @@
     "price": 250.0,
     "list_price": 385.0,
     "disc": 35
+   },
+   "4867": {
+    "fp": "معجون تنظيف للفرن واواني الطهي المصنوعه من الفولاذ|36.00",
+    "hash": "8b7259998edbeaac",
+    "t": 1798710042.9735029,
+    "asin": "B0BYYY5R4M",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0BYYY5R4M?tag=offershunte0f-21",
+    "price": 36.0,
+    "list_price": 50.0,
+    "disc": 28
+   },
+   "4868": {
+    "fp": "منظف ارضيات بريكس برايحه الياسمين من اوكسي 730|38.00",
+    "hash": "df2e5965a918baef",
+    "t": 1798710042.9735029,
+    "asin": "B0CKBYLRX3",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0CKBYLRX3?tag=offershunte0f-21",
+    "price": 38.0,
+    "list_price": 49.0,
+    "disc": 22
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -76034,6 +76067,43 @@
    "price": 250.0,
    "t": 1798709132.547835,
    "asin": "B0BRQ2L3QQ"
+  },
+  "B0BYYY5R4M": {
+   "tokens": [
+    "معجون",
+    "تنظيف",
+    "للفرن",
+    "واواني",
+    "الطهي",
+    "المصنوعه",
+    "من",
+    "الفولاذ",
+    "المقاوم",
+    "للصدا",
+    "من",
+    "بي",
+    "ام",
+    "اتش"
+   ],
+   "price": 36.0,
+   "t": 1798710042.9735029,
+   "asin": "B0BYYY5R4M"
+  },
+  "B0CKBYLRX3": {
+   "tokens": [
+    "منظف",
+    "ارضيات",
+    "بريكس",
+    "برايحه",
+    "الياسمين",
+    "من",
+    "اوكسي",
+    "730",
+    "مل"
+   ],
+   "price": 38.0,
+   "t": 1798710042.9735029,
+   "asin": "B0CKBYLRX3"
   }
  },
  "price_history": {
