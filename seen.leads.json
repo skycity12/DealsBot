@@ -15595,6 +15595,14 @@
   "B0DF6KKTTT": {
    "price": 542.0,
    "t": 1798726535.4418712
+  },
+  "B0C19HF8Y9": {
+   "price": 127.0,
+   "t": 1798728932.4446914
+  },
+  "B09SM5G1D3": {
+   "price": 1029.0,
+   "t": 1798728971.4416256
   }
  },
  "fps": {
@@ -19190,11 +19198,12 @@
   "كريم كراميل من حلو الشام 160 جم|49.45": 1798725643.591434,
   "كريم بلسم سكاي من هربل ايسنسز 1 لتر|101.65": 1798725928.6995358,
   "حذاء التيميت شو 2 0 للرجال من اديداس|1905.00": 1798726225.3673556,
-  "ستاير تعتيم من انتكس كارتنز هاوس ستاير عازله|542.00": 1798726529.5540698
+  "ستاير تعتيم من انتكس كارتنز هاوس ستاير عازله|542.00": 1798726529.5540698,
+  "لانش بوكس ماجيك من بابلز|127.00": 1798728925.6914642,
+  "حله طهي جرانيت عميقه طاسه ووك من توب|1029.00": 1798728925.6914642
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14648": 1798469431.3526094,
    "Deals3alMashy/19982": 1798470929.8038664,
    "Deals3alMashy/19983": 1798470929.8038664,
    "Deals3alMashy/19984": 1798471227.165471,
@@ -19877,7 +19886,9 @@
    "EgyDiscounts/14741": 1798726824.1504326,
    "Mego_Reviews/35269": 1798727137.4026437,
    "EgyDiscounts/14742": 1798727137.4026437,
-   "AmazonEgyptOffers/24835": 1798728620.2171042
+   "AmazonEgyptOffers/24835": 1798728620.2171042,
+   "EgyDiscounts/14743": 1798728925.6914642,
+   "AmazonEgyptOffers/24836": 1798728925.6914642
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21905,47 +21916,54 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 4100,
+    "lead_read.Mego_Reviews": 4120,
     "lead_new.Mego_Reviews": 22,
     "skip_on_channel": 44,
-    "lead_read.Deals3alMashy": 4260,
+    "lead_read.Deals3alMashy": 4280,
     "lead_new.Deals3alMashy": 65,
-    "lead_read.EgyDiscounts": 3512,
-    "lead_new.EgyDiscounts": 16,
-    "lead_read.AmazonEgyptOffers": 4100,
-    "lead_new.AmazonEgyptOffers": 62,
-    "direct_skip_duplicate_product": 12,
-    "direct_split": 54,
-    "direct_image_source": 71,
+    "lead_read.EgyDiscounts": 3530,
+    "lead_new.EgyDiscounts": 17,
+    "lead_read.AmazonEgyptOffers": 4120,
+    "lead_new.AmazonEgyptOffers": 63,
+    "direct_skip_duplicate_product": 13,
+    "direct_split": 56,
+    "direct_image_source": 72,
     "lead_published.Deals3alMashy": 42,
-    "direct_single": 74,
-    "fb_skipped_cap": 78,
+    "direct_single": 76,
+    "fb_skipped_cap": 79,
     "direct_deferred_run_cap": 41,
-    "lead_published.AmazonEgyptOffers": 24,
+    "lead_published.AmazonEgyptOffers": 25,
     "direct_grouped": 7,
-    "direct_image_source_split": 10,
+    "direct_image_source_split": 11,
     "direct_skip_quiet": 10,
     "direct_edited_reprocess": 8,
     "lead_published.Mego_Reviews": 10,
     "direct_skip_review": 8,
     "direct_skip_fingerprint": 1,
     "direct_skip_no_product": 1,
-    "lead_published.EgyDiscounts": 5,
+    "lead_published.EgyDiscounts": 6,
     "direct_skip_duplicate_caption": 1
    }
   },
   "last_run": {
-   "at": "2026-12-31T16:50:24+02:00",
+   "at": "2026-12-31T16:56:21+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 2,
+    "direct_skip_duplicate_product": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 1,
-    "skip_on_channel": 1
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -33077,6 +33095,14 @@
    "AmazonEgyptOffers/24835": {
     "h": "d439723bade1546a",
     "t": 1798728620.2171042
+   },
+   "EgyDiscounts/14743": {
+    "h": "01eb4f2929ad02fb",
+    "t": 1798728925.6914642
+   },
+   "AmazonEgyptOffers/24836": {
+    "h": "697d565d418630eb",
+    "t": 1798728925.6914642
    }
   },
   "done": {
@@ -51696,6 +51722,28 @@
       "price": 119.0
      }
     }
+   },
+   "EgyDiscounts/14743": {
+    "t": 1798728925.6914642,
+    "deals": {
+     "B0C19HF8Y9": {
+      "seg": "9b46fb573b157edc",
+      "price": 127.0
+     },
+     "B0HFG6C615": {
+      "seg": "e8772d18b2653a46",
+      "price": 133.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24836": {
+    "t": 1798728925.6914642,
+    "deals": {
+     "B09SM5G1D3": {
+      "seg": "29e18002bd0d0ca3",
+      "price": 1029.0
+     }
+    }
    }
   },
   "repairs": {
@@ -51735,28 +51783,6 @@
    }
   },
   "published": {
-   "4409": {
-    "fp": "منظف مراحيض باور بلس برايحه الليمون من هاربيك،|92.00",
-    "hash": "7d67d4551d79caaa",
-    "t": 1798471536.0177743,
-    "asin": "B0GPKJQ634",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GPKJQ634?tag=offershunte0f-21",
-    "price": 92.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4410": {
-    "fp": "بطاريه ليثيوم ايون 20 فولت 2 امبير في|664.00",
-    "hash": "fc78c2de9bb88d24",
-    "t": 1798472430.5702949,
-    "asin": "B09LS2QSLF",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09LS2QSLF?tag=offershunte0f-21",
-    "price": 664.0,
-    "list_price": 1043.0,
-    "disc": 36
-   },
    "4411": {
     "fp": "كمبرويسور هواء اوتوماتيك ttac2506 من توتال|1650.00",
     "hash": "885654c4d508d314",
@@ -57234,6 +57260,28 @@
     "price": 801.0,
     "list_price": 1499.0,
     "disc": 46
+   },
+   "4909": {
+    "fp": "لانش بوكس ماجيك من بابلز|127.00",
+    "hash": "0e7f5609ea9496b4",
+    "t": 1798728925.6914642,
+    "asin": "B0C19HF8Y9",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0C19HF8Y9?tag=offershunte0f-21",
+    "price": 127.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4910": {
+    "fp": "حله طهي جرانيت عميقه طاسه ووك من توب|1029.00",
+    "hash": "4e447df22ecbff77",
+    "t": 1798728925.6914642,
+    "asin": "B09SM5G1D3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09SM5G1D3?th=1&tag=offershunte0f-21",
+    "price": 1029.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -77594,6 +77642,38 @@
    "price": 542.0,
    "t": 1798726529.5540698,
    "asin": "B0DF6KKTTT"
+  },
+  "B0C19HF8Y9": {
+   "tokens": [
+    "لانش",
+    "بوكس",
+    "ماجيك",
+    "من",
+    "بابلز"
+   ],
+   "price": 127.0,
+   "t": 1798728925.6914642,
+   "asin": "B0C19HF8Y9"
+  },
+  "B09SM5G1D3": {
+   "tokens": [
+    "حله",
+    "طهي",
+    "جرانيت",
+    "عميقه",
+    "طاسه",
+    "ووك",
+    "من",
+    "توب",
+    "شيف",
+    "لون",
+    "بيج",
+    "مقاس",
+    "28"
+   ],
+   "price": 1029.0,
+   "t": 1798728925.6914642,
+   "asin": "B09SM5G1D3"
   }
  },
  "price_history": {
