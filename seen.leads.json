@@ -15471,6 +15471,14 @@
   "B07CH6RKNZ": {
    "price": 1888.0,
    "t": 1798710337.9370675
+  },
+  "B07NF3MDBT": {
+   "price": 67.0,
+   "t": 1798710626.2000067
+  },
+  "B0CN17S8SQ": {
+   "price": 42.0,
+   "t": 1798710637.2560656
   }
  },
  "fps": {
@@ -19034,7 +19042,9 @@
   "من وانجيرو حامل شموع للزفاف و عيد الميلاد|250.00": 1798709132.547835,
   "معجون تنظيف للفرن واواني الطهي المصنوعه من الفولاذ|36.00": 1798710042.9735029,
   "منظف ارضيات بريكس برايحه الياسمين من اوكسي 730|38.00": 1798710042.9735029,
-  "مكواه تجعيد الشعر ستايل كير اسنشيال من فيليبس|1888.00": 1798710331.4546547
+  "مكواه تجعيد الشعر ستايل كير اسنشيال من فيليبس|1888.00": 1798710331.4546547,
+  "شامبو وبلسم من ايكيراتين مغذي ومقوي 230 مل|67.00": 1798710617.762245,
+  "ايڤا سكين كير سنسيز مرطب الشفاه بنكهه الڤانيليا|42.00": 1798710617.762245
  },
  "leads": {
   "posts": {
@@ -21788,51 +21798,49 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 2880,
+    "lead_read.Mego_Reviews": 2900,
     "lead_new.Mego_Reviews": 13,
     "skip_on_channel": 23,
-    "lead_read.Deals3alMashy": 2980,
+    "lead_read.Deals3alMashy": 3000,
     "lead_new.Deals3alMashy": 48,
-    "lead_read.EgyDiscounts": 2452,
-    "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 2880,
+    "lead_read.EgyDiscounts": 2469,
+    "lead_new.EgyDiscounts": 5,
+    "lead_read.AmazonEgyptOffers": 2900,
     "lead_new.AmazonEgyptOffers": 25,
     "direct_skip_duplicate_product": 11,
-    "direct_split": 30,
+    "direct_split": 33,
     "direct_image_source": 38,
     "lead_published.Deals3alMashy": 30,
-    "direct_single": 39,
-    "fb_skipped_cap": 41,
-    "direct_deferred_run_cap": 23,
+    "direct_single": 41,
+    "fb_skipped_cap": 43,
+    "direct_deferred_run_cap": 24,
     "lead_published.AmazonEgyptOffers": 8,
     "direct_grouped": 3,
-    "direct_image_source_split": 4,
+    "direct_image_source_split": 6,
     "direct_skip_quiet": 10,
     "direct_edited_reprocess": 4,
     "lead_published.Mego_Reviews": 4,
     "direct_skip_review": 2,
     "direct_skip_fingerprint": 1,
-    "direct_skip_no_product": 1
+    "direct_skip_no_product": 1,
+    "lead_published.EgyDiscounts": 2
    }
   },
   "last_run": {
-   "at": "2026-12-31T11:45:48+02:00",
+   "at": "2026-12-31T11:50:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 5,
-    "direct_split": 4,
-    "skip_on_channel": 4,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
-    "direct_skip_review": 1,
-    "direct_skip_fingerprint": 1,
-    "direct_skip_no_product": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 3,
+    "direct_image_source_split": 2,
+    "lead_published.EgyDiscounts": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -50860,6 +50868,19 @@
       "price": 221.0
      }
     }
+   },
+   "EgyDiscounts/14734": {
+    "t": 1798710617.762245,
+    "deals": {
+     "B07NF3MDBT": {
+      "seg": "eb2086fc8ed43392",
+      "price": 67.0
+     },
+     "B0CN17S8SQ": {
+      "seg": "ba539cea3b89378f",
+      "price": 42.0
+     }
+    }
    }
   },
   "repairs": {
@@ -50899,28 +50920,6 @@
    }
   },
   "published": {
-   "4370": {
-    "fp": "زيت عباد الشمس عافيه 2 2 لتر عبوه|203.00",
-    "hash": "5c88dbe50dccdfaa",
-    "t": 1798456827.7277203,
-    "asin": "B0FKK4R9TR",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FKK4R9TR?th=1&tag=offershunte0f-21",
-    "price": 203.0,
-    "list_price": 266.0,
-    "disc": 23
-   },
-   "4371": {
-    "fp": "مكرونه سباجيتي ايطاليانو 400 جرام|16.00",
-    "hash": "029d0053fe0abea2",
-    "t": 1798456827.7277203,
-    "asin": "B08Z7G7FMJ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08Z7G7FMJ?th=1&tag=offershunte0f-21",
-    "price": 16.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4372": {
     "fp": null,
     "hash": "ab2a3b1607ae80d6",
@@ -56396,6 +56395,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B07CH6RKNZ?th=1&psc=1&tag=offershunte0f-21",
     "price": 1888.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4870": {
+    "fp": "شامبو وبلسم من ايكيراتين مغذي ومقوي 230 مل|67.00",
+    "hash": "114647450ebb6658",
+    "t": 1798710617.762245,
+    "asin": "B07NF3MDBT",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B07NF3MDBT?tag=offershunte0f-21",
+    "price": 67.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4871": {
+    "fp": "ايڤا سكين كير سنسيز مرطب الشفاه بنكهه الڤانيليا|42.00",
+    "hash": "eb45372ad369030d",
+    "t": 1798710617.762245,
+    "asin": "B0CN17S8SQ",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0CN17S8SQ?tag=offershunte0f-21",
+    "price": 42.0,
     "list_price": null,
     "disc": 0
    }
@@ -76202,6 +76223,39 @@
    "price": 1888.0,
    "t": 1798710331.4546547,
    "asin": "B07CH6RKNZ"
+  },
+  "B07NF3MDBT": {
+   "tokens": [
+    "شامبو",
+    "وبلسم",
+    "من",
+    "ايكيراتين",
+    "مغذي",
+    "ومقوي",
+    "230",
+    "مل"
+   ],
+   "price": 67.0,
+   "t": 1798710617.762245,
+   "asin": "B07NF3MDBT"
+  },
+  "B0CN17S8SQ": {
+   "tokens": [
+    "ايڤا",
+    "سكين",
+    "كير",
+    "سنسيز",
+    "مرطب",
+    "الشفاه",
+    "بنكهه",
+    "الڤانيليا",
+    "جوز",
+    "الهند",
+    "جم"
+   ],
+   "price": 42.0,
+   "t": 1798710617.762245,
+   "asin": "B0CN17S8SQ"
   }
  },
  "price_history": {
