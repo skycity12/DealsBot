@@ -12658,7 +12658,7 @@
   },
   "B07P6YN5DG": {
    "price": 90.0,
-   "t": 1798141849.1774197
+   "t": 1798710953.3961465
   },
   "B0DCVYHPD1": {
    "price": 735.0,
@@ -15479,6 +15479,10 @@
   "B0CN17S8SQ": {
    "price": 42.0,
    "t": 1798710637.2560656
+  },
+  "B0B6JQG245": {
+   "price": 369.0,
+   "t": 1798710939.160339
   }
  },
  "fps": {
@@ -19044,7 +19048,9 @@
   "منظف ارضيات بريكس برايحه الياسمين من اوكسي 730|38.00": 1798710042.9735029,
   "مكواه تجعيد الشعر ستايل كير اسنشيال من فيليبس|1888.00": 1798710331.4546547,
   "شامبو وبلسم من ايكيراتين مغذي ومقوي 230 مل|67.00": 1798710617.762245,
-  "ايڤا سكين كير سنسيز مرطب الشفاه بنكهه الڤانيليا|42.00": 1798710617.762245
+  "ايڤا سكين كير سنسيز مرطب الشفاه بنكهه الڤانيليا|42.00": 1798710617.762245,
+  "كبسولات كريم بورليه ساخن دولتشي غوستو 12 قطعه|369.00": 1798710931.6930761,
+  "صن اند سي مع عامل حمايه من الشمس|90.00": 1798710931.6930761
  },
  "leads": {
   "posts": {
@@ -19770,7 +19776,9 @@
    "Deals3alMashy/20270": 1798710331.4546547,
    "Deals3alMashy/20271": 1798710331.4546547,
    "Deals3alMashy/20272": 1798710331.4546547,
-   "Deals3alMashy/20273": 1798710331.4546547
+   "Deals3alMashy/20273": 1798710331.4546547,
+   "Deals3alMashy/20274": 1798710931.6930761,
+   "EgyDiscounts/14734": 1798710931.6930761
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21798,51 +21806,54 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 2900,
+    "lead_read.Mego_Reviews": 2920,
     "lead_new.Mego_Reviews": 13,
-    "skip_on_channel": 23,
-    "lead_read.Deals3alMashy": 3000,
-    "lead_new.Deals3alMashy": 48,
-    "lead_read.EgyDiscounts": 2469,
-    "lead_new.EgyDiscounts": 5,
-    "lead_read.AmazonEgyptOffers": 2900,
-    "lead_new.AmazonEgyptOffers": 25,
+    "skip_on_channel": 25,
+    "lead_read.Deals3alMashy": 3020,
+    "lead_new.Deals3alMashy": 49,
+    "lead_read.EgyDiscounts": 2486,
+    "lead_new.EgyDiscounts": 6,
+    "lead_read.AmazonEgyptOffers": 2920,
+    "lead_new.AmazonEgyptOffers": 28,
     "direct_skip_duplicate_product": 11,
-    "direct_split": 33,
-    "direct_image_source": 38,
-    "lead_published.Deals3alMashy": 30,
-    "direct_single": 41,
-    "fb_skipped_cap": 43,
-    "direct_deferred_run_cap": 24,
+    "direct_split": 36,
+    "direct_image_source": 39,
+    "lead_published.Deals3alMashy": 31,
+    "direct_single": 43,
+    "fb_skipped_cap": 45,
+    "direct_deferred_run_cap": 27,
     "lead_published.AmazonEgyptOffers": 8,
     "direct_grouped": 3,
-    "direct_image_source_split": 6,
+    "direct_image_source_split": 7,
     "direct_skip_quiet": 10,
     "direct_edited_reprocess": 4,
     "lead_published.Mego_Reviews": 4,
     "direct_skip_review": 2,
     "direct_skip_fingerprint": 1,
     "direct_skip_no_product": 1,
-    "lead_published.EgyDiscounts": 2
+    "lead_published.EgyDiscounts": 3
    }
   },
   "last_run": {
-   "at": "2026-12-31T11:50:45+02:00",
+   "at": "2026-12-31T11:56:05+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 1,
     "direct_split": 3,
-    "direct_image_source_split": 2,
-    "lead_published.EgyDiscounts": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1,
+    "skip_on_channel": 2,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 3,
+    "direct_deferred_run_cap": 3
    }
   },
   "block_log": [
@@ -32762,6 +32773,14 @@
    "Deals3alMashy/20273": {
     "h": "6c31525997ebf57d",
     "t": 1798710331.4546547
+   },
+   "Deals3alMashy/20274": {
+    "h": "a8c564afe8de73ba",
+    "t": 1798710931.6930761
+   },
+   "EgyDiscounts/14734": {
+    "h": "147ab14865137e58",
+    "t": 1798710931.6930761
    }
   },
   "done": {
@@ -50870,15 +50889,28 @@
     }
    },
    "EgyDiscounts/14734": {
-    "t": 1798710617.762245,
+    "t": 1798710931.6930761,
     "deals": {
      "B07NF3MDBT": {
-      "seg": "eb2086fc8ed43392",
+      "seg": "a09c7f1c787bdccd",
       "price": 67.0
      },
      "B0CN17S8SQ": {
-      "seg": "ba539cea3b89378f",
+      "seg": "8c56ff4569578b7c",
       "price": 42.0
+     },
+     "B07P6YN5DG": {
+      "seg": "6d1cdbd407cc70b7",
+      "price": 90.0
+     }
+    }
+   },
+   "Deals3alMashy/20274": {
+    "t": 1798710931.6930761,
+    "deals": {
+     "B0B6JQG245": {
+      "seg": "76f3f3a523b0de9e",
+      "price": 369.0
      }
     }
    }
@@ -50920,28 +50952,6 @@
    }
   },
   "published": {
-   "4372": {
-    "fp": null,
-    "hash": "ab2a3b1607ae80d6",
-    "t": 1798457137.709976,
-    "asin": "grp:c459012e637d51c4",
-    "img": "source",
-    "link": "https://www.amazon.eg/promotion/psp/A3N4XOF1QVELBJ?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
-   "4373": {
-    "fp": "2 مزيل عرق سايل من بوديليشس برايحه وردي|65.00",
-    "hash": "c5627028b74378fb",
-    "t": 1798457137.709976,
-    "asin": "B0DJFMDC45",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DJFMDC45?tag=offershunte0f-21",
-    "price": 65.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4374": {
     "fp": "حزام رجالي تكتيكي من قماش مقاس موحد قابل|120.00",
     "hash": "48c27d55bc66f2c3",
@@ -56417,6 +56427,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0CN17S8SQ?tag=offershunte0f-21",
     "price": 42.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4872": {
+    "fp": "كبسولات كريم بورليه ساخن دولتشي غوستو 12 قطعه|369.00",
+    "hash": "8fa28dfc4fac78b2",
+    "t": 1798710931.6930761,
+    "asin": "B0B6JQG245",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0B6JQG245?psc=1&tag=offershunte0f-21",
+    "price": 369.0,
+    "list_price": 570.0,
+    "disc": 35
+   },
+   "4873": {
+    "fp": "صن اند سي مع عامل حمايه من الشمس|90.00",
+    "hash": "d2ed689694b6f466",
+    "t": 1798710931.6930761,
+    "asin": "B07P6YN5DG",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B07P6YN5DG?th=1&tag=offershunte0f-21",
+    "price": 90.0,
     "list_price": null,
     "disc": 0
    }
@@ -62005,23 +62037,24 @@
   },
   "B07P6YN5DG": {
    "tokens": [
-    "ايڤا",
     "صن",
     "اند",
     "سي",
-    "كريم",
-    "واقي",
+    "مع",
+    "عامل",
+    "حمايه",
     "من",
     "الشمس",
-    "للوجه",
-    "بمعامل",
-    "حمايه",
+    "spf",
     "50",
+    "بلس",
     "40",
-    "مل"
+    "مل",
+    "من",
+    "ايفا"
    ],
    "price": 90.0,
-   "t": 1798141839.2331648,
+   "t": 1798710931.6930761,
    "asin": "B07P6YN5DG"
   },
   "B0DCVYHPD1": {
@@ -76256,6 +76289,24 @@
    "price": 42.0,
    "t": 1798710617.762245,
    "asin": "B0CN17S8SQ"
+  },
+  "B0B6JQG245": {
+   "tokens": [
+    "كبسولات",
+    "كريم",
+    "بورليه",
+    "ساخن",
+    "دولتشي",
+    "غوستو",
+    "12",
+    "قطعه",
+    "من",
+    "101",
+    "كافيه"
+   ],
+   "price": 369.0,
+   "t": 1798710931.6930761,
+   "asin": "B0B6JQG245"
   }
  },
  "price_history": {
