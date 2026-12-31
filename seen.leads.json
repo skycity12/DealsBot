@@ -15499,6 +15499,14 @@
   "B0C586FF7P": {
    "price": 2365.1,
    "t": 1798711566.3863695
+  },
+  "B0B5LF6HJ3": {
+   "price": 2584.51,
+   "t": 1798711837.969756
+  },
+  "B09C13PZX7": {
+   "price": 3149.0,
+   "t": 1798711849.9111404
   }
  },
  "fps": {
@@ -19070,7 +19078,9 @@
   "كونسيلر اينستانت ايج ريويند متعدد الاستخدامات لمعالجه الهالات|300.00": 1798711226.6014025,
   "ماكينه تحضير القهوه من ميانتا cm31416a، 300 وات،|940.38": 1798711226.6014025,
   "تيشرت بيسيك برقبه دايريه عصري للرجال من اكتيف|180.00": 1798711544.2909677,
-  "طقم سرير من بالاسيو جرين مصنوع من القطن|2365.10": 1798711544.2909677
+  "طقم سرير من بالاسيو جرين مصنوع من القطن|2365.10": 1798711544.2909677,
+  "طقم لحاف سرير wdcozy باللون البيج مقاس كاليفورنيا|2584.51": 1798711828.7117083,
+  "العاب مريح قابل للتخصيص v3 باسيليسك من ريزر|3149.00": 1798711828.7117083
  },
  "leads": {
   "posts": {
@@ -19802,7 +19812,10 @@
    "AmazonEgyptOffers/24816": 1798711226.6014025,
    "Deals3alMashy/20275": 1798711544.2909677,
    "AmazonEgyptOffers/24817": 1798711544.2909677,
-   "AmazonEgyptOffers/24818": 1798711544.2909677
+   "AmazonEgyptOffers/24818": 1798711544.2909677,
+   "Deals3alMashy/20276": 1798711828.7117083,
+   "AmazonEgyptOffers/24819": 1798711828.7117083,
+   "AmazonEgyptOffers/24820": 1798711828.7117083
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21830,23 +21843,23 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 2960,
+    "lead_read.Mego_Reviews": 2980,
     "lead_new.Mego_Reviews": 13,
     "skip_on_channel": 26,
-    "lead_read.Deals3alMashy": 3060,
-    "lead_new.Deals3alMashy": 50,
-    "lead_read.EgyDiscounts": 2520,
+    "lead_read.Deals3alMashy": 3080,
+    "lead_new.Deals3alMashy": 51,
+    "lead_read.EgyDiscounts": 2537,
     "lead_new.EgyDiscounts": 6,
-    "lead_read.AmazonEgyptOffers": 2960,
-    "lead_new.AmazonEgyptOffers": 41,
-    "direct_skip_duplicate_product": 11,
-    "direct_split": 38,
-    "direct_image_source": 43,
+    "lead_read.AmazonEgyptOffers": 2980,
+    "lead_new.AmazonEgyptOffers": 45,
+    "direct_skip_duplicate_product": 12,
+    "direct_split": 40,
+    "direct_image_source": 45,
     "lead_published.Deals3alMashy": 32,
-    "direct_single": 47,
-    "fb_skipped_cap": 49,
-    "direct_deferred_run_cap": 36,
-    "lead_published.AmazonEgyptOffers": 11,
+    "direct_single": 49,
+    "fb_skipped_cap": 51,
+    "direct_deferred_run_cap": 38,
+    "lead_published.AmazonEgyptOffers": 13,
     "direct_grouped": 3,
     "direct_image_source_split": 7,
     "direct_skip_quiet": 10,
@@ -21859,23 +21872,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T12:06:17+02:00",
+   "at": "2026-12-31T12:11:03+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "direct_skip_duplicate_product": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 6,
-    "skip_on_channel": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 4,
+    "lead_new.AmazonEgyptOffers": 4,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 2,
     "direct_split": 2
    }
   },
@@ -32824,6 +32836,18 @@
    "AmazonEgyptOffers/24818": {
     "h": "97838496da8d089e",
     "t": 1798711544.2909677
+   },
+   "Deals3alMashy/20276": {
+    "h": "6d9e9b19befd39bc",
+    "t": 1798711828.7117083
+   },
+   "AmazonEgyptOffers/24819": {
+    "h": "04a22192b94cfe22",
+    "t": 1798711828.7117083
+   },
+   "AmazonEgyptOffers/24820": {
+    "h": "58d81cc1faf1722b",
+    "t": 1798711828.7117083
    }
   },
   "done": {
@@ -51001,6 +51025,33 @@
       "price": 2365.1
      }
     }
+   },
+   "Deals3alMashy/20276": {
+    "t": 1798711828.7117083,
+    "deals": {
+     "B07X92TJB2": {
+      "seg": "35a647a9200d84b5",
+      "price": 243.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24819": {
+    "t": 1798711828.7117083,
+    "deals": {
+     "B0B5LF6HJ3": {
+      "seg": "69c051c0e8d1a303",
+      "price": 2584.51
+     }
+    }
+   },
+   "AmazonEgyptOffers/24820": {
+    "t": 1798711828.7117083,
+    "deals": {
+     "B09C13PZX7": {
+      "seg": "1223c94ca7d52937",
+      "price": 3149.0
+     }
+    }
    }
   },
   "repairs": {
@@ -51040,28 +51091,6 @@
    }
   },
   "published": {
-   "4378": {
-    "fp": "منظف التواليت من بريكس، 450 ملليلتر، ازرق|51.00",
-    "hash": "852135bfdf5f438d",
-    "t": 1798461035.1347697,
-    "asin": "B0CKBX33SW",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CKBX33SW?tag=offershunte0f-21",
-    "price": 51.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4379": {
-    "fp": null,
-    "hash": "74e958b4f3b67bd0",
-    "t": 1798462227.7840521,
-    "asin": "grp:7d10d5fd0b5bc75e",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=B07CF4CKSH%7CB07BYDJ3L6%7CB0HP2581QK%7CB018QZ9HHM%7CB0DTKB1JYN&rh=p_6%3AA1ZVRGNO5AYLOV&s=relevanceblender&hidden-keywords=B07CF4CKSH%7CB07BYDJ3L6%7CB0HP2581QK%7CB018QZ9HHM%7CB0DTKB1JYN&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4380": {
     "fp": "حذاء جلد كلاسيكي للجنسين من ريبوك|1874.00",
     "hash": "7bbedcb1dbb93f7d",
@@ -56537,6 +56566,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0C586FF7P?tag=offershunte0f-21",
     "price": 2365.1,
+    "list_price": null,
+    "disc": 0
+   },
+   "4878": {
+    "fp": "طقم لحاف سرير wdcozy باللون البيج مقاس كاليفورنيا|2584.51",
+    "hash": "f71446c73538c768",
+    "t": 1798711828.7117083,
+    "asin": "B0B5LF6HJ3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0B5LF6HJ3?tag=offershunte0f-21",
+    "price": 2584.51,
+    "list_price": null,
+    "disc": 0
+   },
+   "4879": {
+    "fp": "العاب مريح قابل للتخصيص v3 باسيليسك من ريزر|3149.00",
+    "hash": "211b27560fb1127f",
+    "t": 1798711828.7117083,
+    "asin": "B09C13PZX7",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09C13PZX7?tag=offershunte0f-21",
+    "price": 3149.0,
     "list_price": null,
     "disc": 0
    }
@@ -76493,6 +76544,64 @@
    "price": 2365.1,
    "t": 1798711544.2909677,
    "asin": "B0C586FF7P"
+  },
+  "B0B5LF6HJ3": {
+   "tokens": [
+    "طقم",
+    "لحاف",
+    "سرير",
+    "wdcozy",
+    "باللون",
+    "البيج",
+    "مقاس",
+    "كاليفورنيا",
+    "كينغ",
+    "california",
+    "cal",
+    "king"
+   ],
+   "price": 2584.51,
+   "t": 1798711828.7117083,
+   "asin": "B0B5LF6HJ3"
+  },
+  "B09C13PZX7": {
+   "tokens": [
+    "العاب",
+    "مريح",
+    "قابل",
+    "للتخصيص",
+    "v3",
+    "باسيليسك",
+    "من",
+    "ريزر",
+    "ماوس",
+    "اسرع",
+    "مفتاح",
+    "ماوس",
+    "للالعاب",
+    "اضاءه",
+    "كروما",
+    "rgb",
+    "مستشعر",
+    "بصري",
+    "26k",
+    "نقطه",
+    "لكل",
+    "بوصه",
+    "11",
+    "زر",
+    "قابل",
+    "للبرمجه",
+    "عجله",
+    "اماله",
+    "هايبر",
+    "سكرول",
+    "اسود",
+    "كلاسيكي"
+   ],
+   "price": 3149.0,
+   "t": 1798711828.7117083,
+   "asin": "B09C13PZX7"
   }
  },
  "price_history": {
