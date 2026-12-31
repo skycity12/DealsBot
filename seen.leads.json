@@ -10854,7 +10854,7 @@
   },
   "B0G2YHPF2P": {
    "price": 990.0,
-   "t": 1798314363.5824635
+   "t": 1798738229.1852248
   },
   "B0CYTBMXL8": {
    "price": 1421.0,
@@ -18610,7 +18610,7 @@
   "منظف ارضيات ماجيك من ماكسيل 1 8 وينتر|70.00": 1798313425.7981007,
   "بكرات مطبخ وايت ماجيك 6 لفافات، طبقتان قويه|71.00": 1798737923.2623565,
   "حلاوه سبريد بالشوكولاته من الرشيدي الميزان 150 جم|36.00": 1798737923.2623565,
-  "بيكو مفرمه طعام 500 واط سعه 1 1|990.00": 1798314352.8085754,
+  "بيكو مفرمه طعام 500 واط سعه 1 1|990.00": 1798738222.90874,
   "قلايه هواييه ذكيه 5 5 لتر من شاومي|5979.00": 1798314352.8085754,
   "امازون ناو|230.00": 1798315254.1354167,
   "ناجتس دجاج من اطياب، 1 كجم، مصر|226.00": 1798315254.1354167,
@@ -19926,7 +19926,8 @@
    "Deals3alMashy/20298": 1798737626.2213638,
    "Deals3alMashy/20299": 1798737923.2623565,
    "Deals3alMashy/20300": 1798737923.2623565,
-   "Deals3alMashy/20301": 1798737923.2623565
+   "Deals3alMashy/20301": 1798737923.2623565,
+   "Deals3alMashy/20302": 1798738222.90874
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21954,21 +21955,21 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 4720,
+    "lead_read.Mego_Reviews": 4740,
     "lead_new.Mego_Reviews": 26,
     "skip_on_channel": 51,
-    "lead_read.Deals3alMashy": 4880,
-    "lead_new.Deals3alMashy": 82,
-    "lead_read.EgyDiscounts": 4070,
+    "lead_read.Deals3alMashy": 4900,
+    "lead_new.Deals3alMashy": 83,
+    "lead_read.EgyDiscounts": 4088,
     "lead_new.EgyDiscounts": 26,
-    "lead_read.AmazonEgyptOffers": 4720,
+    "lead_read.AmazonEgyptOffers": 4740,
     "lead_new.AmazonEgyptOffers": 66,
     "direct_skip_duplicate_product": 14,
     "direct_split": 65,
-    "direct_image_source": 91,
-    "lead_published.Deals3alMashy": 52,
-    "direct_single": 95,
-    "fb_skipped_cap": 98,
+    "direct_image_source": 92,
+    "lead_published.Deals3alMashy": 53,
+    "direct_single": 96,
+    "fb_skipped_cap": 99,
     "direct_deferred_run_cap": 49,
     "lead_published.AmazonEgyptOffers": 27,
     "direct_grouped": 8,
@@ -21984,18 +21985,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T19:25:50+02:00",
+   "at": "2026-12-31T19:30:39+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 4,
-    "skip_on_channel": 1,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -33231,6 +33230,10 @@
    "Deals3alMashy/20301": {
     "h": "9c7e2ccf8de9e35d",
     "t": 1798737923.2623565
+   },
+   "Deals3alMashy/20302": {
+    "h": "6ae9dac3013f554e",
+    "t": 1798738222.90874
    }
   },
   "done": {
@@ -52087,6 +52090,15 @@
       "price": 36.0
      }
     }
+   },
+   "Deals3alMashy/20302": {
+    "t": 1798738222.90874,
+    "deals": {
+     "B0G2YHPF2P": {
+      "seg": "ed192dc459c6930f",
+      "price": 990.0
+     }
+    }
    }
   },
   "repairs": {
@@ -52126,17 +52138,6 @@
    }
   },
   "published": {
-   "4431": {
-    "fp": "شاحن من ويدبليويو بمنفذ usb متوافق مع ايفون|159.00",
-    "hash": "721318ff5cb0aa88",
-    "t": 1798482627.79922,
-    "asin": "B0CKFFXL28",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CKFFXL28?th=1&tag=offershunte0f-21",
-    "price": 159.0,
-    "list_price": 275.0,
-    "disc": 42
-   },
    "4432": {
     "fp": "مجموعه شنط تخزين للسفر مكونه من 6 قطع|106.00",
     "hash": "4a9c54f89461d364",
@@ -57625,6 +57626,17 @@
     "price": 36.0,
     "list_price": 46.0,
     "disc": 21
+   },
+   "4931": {
+    "fp": "بيكو مفرمه طعام 500 واط سعه 1 1|990.00",
+    "hash": "357a557212eb1ace",
+    "t": 1798738222.90874,
+    "asin": "B0G2YHPF2P",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0G2YHPF2P?tag=offershunte0f-21",
+    "price": 990.0,
+    "list_price": 1299.0,
+    "disc": 23
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -60457,7 +60469,7 @@
     "chp34546w"
    ],
    "price": 990.0,
-   "t": 1798314352.8085754,
+   "t": 1798738222.90874,
    "asin": "B0G2YHPF2P"
   },
   "B0DGDNJHQL": {
