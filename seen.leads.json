@@ -15467,6 +15467,10 @@
   "B0CKBYLRX3": {
    "price": 38.0,
    "t": 1798710064.3342953
+  },
+  "B07CH6RKNZ": {
+   "price": 1888.0,
+   "t": 1798710337.9370675
   }
  },
  "fps": {
@@ -19029,7 +19033,8 @@
   "ميزان رقمي 5 كجم 1 جم من المطبخ|188.00": 1798708536.2458534,
   "من وانجيرو حامل شموع للزفاف و عيد الميلاد|250.00": 1798709132.547835,
   "معجون تنظيف للفرن واواني الطهي المصنوعه من الفولاذ|36.00": 1798710042.9735029,
-  "منظف ارضيات بريكس برايحه الياسمين من اوكسي 730|38.00": 1798710042.9735029
+  "منظف ارضيات بريكس برايحه الياسمين من اوكسي 730|38.00": 1798710042.9735029,
+  "مكواه تجعيد الشعر ستايل كير اسنشيال من فيليبس|1888.00": 1798710331.4546547
  },
  "leads": {
   "posts": {
@@ -19750,7 +19755,12 @@
    "Deals3alMashy/20267": 1798708823.6463032,
    "Deals3alMashy/20268": 1798709132.547835,
    "EgyDiscounts/14732": 1798709440.6460485,
-   "EgyDiscounts/14733": 1798709440.6460485
+   "EgyDiscounts/14733": 1798709440.6460485,
+   "Deals3alMashy/20269": 1798710331.4546547,
+   "Deals3alMashy/20270": 1798710331.4546547,
+   "Deals3alMashy/20271": 1798710331.4546547,
+   "Deals3alMashy/20272": 1798710331.4546547,
+   "Deals3alMashy/20273": 1798710331.4546547
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21778,21 +21788,21 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 2860,
+    "lead_read.Mego_Reviews": 2880,
     "lead_new.Mego_Reviews": 13,
-    "skip_on_channel": 19,
-    "lead_read.Deals3alMashy": 2960,
-    "lead_new.Deals3alMashy": 43,
-    "lead_read.EgyDiscounts": 2435,
+    "skip_on_channel": 23,
+    "lead_read.Deals3alMashy": 2980,
+    "lead_new.Deals3alMashy": 48,
+    "lead_read.EgyDiscounts": 2452,
     "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 2860,
+    "lead_read.AmazonEgyptOffers": 2880,
     "lead_new.AmazonEgyptOffers": 25,
     "direct_skip_duplicate_product": 11,
-    "direct_split": 26,
-    "direct_image_source": 37,
-    "lead_published.Deals3alMashy": 29,
-    "direct_single": 38,
-    "fb_skipped_cap": 40,
+    "direct_split": 30,
+    "direct_image_source": 38,
+    "lead_published.Deals3alMashy": 30,
+    "direct_single": 39,
+    "fb_skipped_cap": 41,
     "direct_deferred_run_cap": 23,
     "lead_published.AmazonEgyptOffers": 8,
     "direct_grouped": 3,
@@ -21800,23 +21810,27 @@
     "direct_skip_quiet": 10,
     "direct_edited_reprocess": 4,
     "lead_published.Mego_Reviews": 4,
-    "direct_skip_review": 1
+    "direct_skip_review": 2,
+    "direct_skip_fingerprint": 1,
+    "direct_skip_no_product": 1
    }
   },
   "last_run": {
-   "at": "2026-12-31T11:41:13+02:00",
+   "at": "2026-12-31T11:45:48+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
+    "lead_new.Deals3alMashy": 5,
     "direct_split": 4,
-    "skip_on_channel": 1,
-    "direct_image_source_split": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 2,
+    "skip_on_channel": 4,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "direct_skip_review": 1,
+    "direct_skip_fingerprint": 1,
+    "direct_skip_no_product": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -32720,6 +32734,26 @@
    "EgyDiscounts/14733": {
     "h": "47a9bea885882f84",
     "t": 1798709440.6460485
+   },
+   "Deals3alMashy/20269": {
+    "h": "cae0ac0d842d8ea9",
+    "t": 1798710331.4546547
+   },
+   "Deals3alMashy/20270": {
+    "h": "6419a99948e9ea8d",
+    "t": 1798710331.4546547
+   },
+   "Deals3alMashy/20271": {
+    "h": "65e23eef7287c6d5",
+    "t": 1798710331.4546547
+   },
+   "Deals3alMashy/20272": {
+    "h": "7c3fc5b3cf5a6a8f",
+    "t": 1798710331.4546547
+   },
+   "Deals3alMashy/20273": {
+    "h": "6c31525997ebf57d",
+    "t": 1798710331.4546547
    }
   },
   "done": {
@@ -50780,19 +50814,50 @@
     }
    },
    "Deals3alMashy/20269": {
-    "t": 1798710042.9735029,
+    "t": 1798710331.4546547,
     "deals": {
      "B0DJJP2K81": {
-      "seg": "69f9274235c8c985",
+      "seg": "6225024b0acd96db",
       "price": 120.0
      },
      "B0BYYY5R4M": {
-      "seg": "198a281b5a115673",
+      "seg": "79fed7ccbea08211",
       "price": 36.0
      },
      "B0CKBYLRX3": {
-      "seg": "fe781bcb05b3d5c9",
+      "seg": "eb76ca8334a558d9",
       "price": 38.0
+     },
+     "B08WJMQCW2": {
+      "seg": "200fb750978f9d18",
+      "price": 128.0
+     }
+    }
+   },
+   "Deals3alMashy/20270": {
+    "t": 1798710331.4546547,
+    "deals": {
+     "B07CH6RKNZ": {
+      "seg": "46274dd00f4ed78a",
+      "price": 1888.0
+     }
+    }
+   },
+   "Deals3alMashy/20271": {
+    "t": 1798710331.4546547,
+    "deals": {
+     "B0D19K1QXC": {
+      "seg": "26252ee26553aa6d",
+      "price": 349.0
+     }
+    }
+   },
+   "Deals3alMashy/20272": {
+    "t": 1798710331.4546547,
+    "deals": {
+     "B0BPC98KRK": {
+      "seg": "c1b2f45944d4d47c",
+      "price": 221.0
      }
     }
    }
@@ -50834,17 +50899,6 @@
    }
   },
   "published": {
-   "4369": {
-    "fp": "مناديل بيضاء فليكسي عبوه من 3 قطع 500|72.00",
-    "hash": "ec717626e90de905",
-    "t": 1798456529.8870592,
-    "asin": "B0D967CXLX",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0D967CXLX?tag=offershunte0f-21",
-    "price": 72.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4370": {
     "fp": "زيت عباد الشمس عافيه 2 2 لتر عبوه|203.00",
     "hash": "5c88dbe50dccdfaa",
@@ -56333,6 +56387,17 @@
     "price": 38.0,
     "list_price": 49.0,
     "disc": 22
+   },
+   "4869": {
+    "fp": "مكواه تجعيد الشعر ستايل كير اسنشيال من فيليبس|1888.00",
+    "hash": "2a9ffc2b2db599be",
+    "t": 1798710331.4546547,
+    "asin": "B07CH6RKNZ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07CH6RKNZ?th=1&psc=1&tag=offershunte0f-21",
+    "price": 1888.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -76104,6 +76169,39 @@
    "price": 38.0,
    "t": 1798710042.9735029,
    "asin": "B0CKBYLRX3"
+  },
+  "B07CH6RKNZ": {
+   "tokens": [
+    "مكواه",
+    "تجعيد",
+    "الشعر",
+    "ستايل",
+    "كير",
+    "اسنشيال",
+    "من",
+    "فيليبس",
+    "اسطوانه",
+    "تمويج",
+    "16",
+    "ملم",
+    "مطليه",
+    "بطبقه",
+    "سيراميك",
+    "للحمايه",
+    "طرف",
+    "بارد",
+    "بكر",
+    "bhb862",
+    "03",
+    "ضمان",
+    "لمده",
+    "عامين",
+    "متعدد",
+    "الالوان"
+   ],
+   "price": 1888.0,
+   "t": 1798710331.4546547,
+   "asin": "B07CH6RKNZ"
   }
  },
  "price_history": {
