@@ -11282,7 +11282,7 @@
   },
   "B0GSRM9LQN": {
    "price": 399.0,
-   "t": 1798542655.7330265
+   "t": 1798724431.915094
   },
   "B084H379N4": {
    "price": 1250.0,
@@ -19155,11 +19155,11 @@
   "شاحن 30 وات من wiwu|220.00": 1798721725.654595,
   "طقم اواني الطبخ من توب شيف، مصنوع من|7780.00": 1798721725.654595,
   "خصومات مميزه علي اطقم توب شيف 12 قطعه|7780.00": 1798722028.3532426,
-  "غسول وجه بحمض الهيالورونيك، 50 جم، من بوبانا|26.00": 1798723824.4517496
+  "غسول وجه بحمض الهيالورونيك، 50 جم، من بوبانا|26.00": 1798723824.4517496,
+  "زجاجي 2 2 لتر 1500 وات من prime|399.00": 1798724425.0606802
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14647": 1798465228.1802607,
    "Deals3alMashy/19969": 1798465552.8507628,
    "Mego_Reviews/35136": 1798465830.3570828,
    "Deals3alMashy/19970": 1798465830.3570828,
@@ -19857,7 +19857,8 @@
    "EgyDiscounts/14739": 1798722028.3532426,
    "AmazonEgyptOffers/24824": 1798722337.469904,
    "AmazonEgyptOffers/24825": 1798722337.469904,
-   "Mego_Reviews/35268": 1798723824.4517496
+   "Mego_Reviews/35268": 1798723824.4517496,
+   "AmazonEgyptOffers/24826": 1798724425.0606802
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21885,23 +21886,23 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 3800,
+    "lead_read.Mego_Reviews": 3820,
     "lead_new.Mego_Reviews": 21,
     "skip_on_channel": 37,
-    "lead_read.Deals3alMashy": 3960,
+    "lead_read.Deals3alMashy": 3980,
     "lead_new.Deals3alMashy": 61,
-    "lead_read.EgyDiscounts": 3242,
+    "lead_read.EgyDiscounts": 3260,
     "lead_new.EgyDiscounts": 13,
-    "lead_read.AmazonEgyptOffers": 3800,
-    "lead_new.AmazonEgyptOffers": 51,
+    "lead_read.AmazonEgyptOffers": 3820,
+    "lead_new.AmazonEgyptOffers": 52,
     "direct_skip_duplicate_product": 12,
     "direct_split": 52,
-    "direct_image_source": 61,
+    "direct_image_source": 62,
     "lead_published.Deals3alMashy": 38,
-    "direct_single": 65,
-    "fb_skipped_cap": 68,
+    "direct_single": 66,
+    "fb_skipped_cap": 69,
     "direct_deferred_run_cap": 39,
-    "lead_published.AmazonEgyptOffers": 18,
+    "lead_published.AmazonEgyptOffers": 19,
     "direct_grouped": 6,
     "direct_image_source_split": 10,
     "direct_skip_quiet": 10,
@@ -21915,7 +21916,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T15:35:31+02:00",
+   "at": "2026-12-31T15:40:40+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -21924,7 +21925,11 @@
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -32988,6 +32993,10 @@
    "Mego_Reviews/35268": {
     "h": "34a4056615a4b0d8",
     "t": 1798723824.4517496
+   },
+   "AmazonEgyptOffers/24826": {
+    "h": "f5634df78fb52266",
+    "t": 1798724425.0606802
    }
   },
   "done": {
@@ -51450,6 +51459,15 @@
       "price": 26.0
      }
     }
+   },
+   "AmazonEgyptOffers/24826": {
+    "t": 1798724425.0606802,
+    "deals": {
+     "B0GSRM9LQN": {
+      "seg": "a078b31e7abd672a",
+      "price": 399.0
+     }
+    }
    }
   },
   "repairs": {
@@ -51489,17 +51507,6 @@
    }
   },
   "published": {
-   "4399": {
-    "fp": "جل الصبار من امتنان، 140 مل|67.00",
-    "hash": "a61620135c4104c7",
-    "t": 1798467944.3931768,
-    "asin": "B085PYR91M",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B085PYR91M?th=1&tag=offershunte0f-21",
-    "price": 67.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4400": {
     "fp": "خل تفاح من ثمار 250 مل|27.00",
     "hash": "de530fa4f8cac8f8",
@@ -56986,6 +56993,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0114DOD5Y?th=1&tag=offershunte0f-21",
     "price": 26.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4899": {
+    "fp": "زجاجي 2 2 لتر 1500 وات من prime|399.00",
+    "hash": "f10d68dabddce025",
+    "t": 1798724425.0606802,
+    "asin": "B0GSRM9LQN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GSRM9LQN?tag=offershunte0f-21",
+    "price": 399.0,
     "list_price": null,
     "disc": 0
    }
@@ -71211,18 +71229,16 @@
   },
   "B0GSRM9LQN": {
    "tokens": [
-    "غلايه",
-    "كهرباييه",
-    "زجاجيه",
+    "زجاجي",
     "لتر",
     "1500",
-    "واط",
+    "وات",
     "من",
-    "برايم",
-    "تك"
+    "prime",
+    "tech"
    ],
    "price": 399.0,
-   "t": 1798542648.121917,
+   "t": 1798724425.0606802,
    "asin": "B0GSRM9LQN"
   },
   "B087TTC9SN": {
