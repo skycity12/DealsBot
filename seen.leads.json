@@ -15683,6 +15683,10 @@
   "B0FL19SJK6": {
    "price": 21.0,
    "t": 1798750239.053589
+  },
+  "grp:96904bdea1e6f4f0": {
+   "price": 1.0,
+   "t": 1798755590.1705852
   }
  },
  "fps": {
@@ -20008,7 +20012,8 @@
    "Mego_Reviews/35282": 1798750534.0963843,
    "Deals3alMashy/20318": 1798750828.4165182,
    "EgyDiscounts/14760": 1798751123.5784333,
-   "Mego_Reviews/35283": 1798753822.7452765
+   "Mego_Reviews/35283": 1798753822.7452765,
+   "Deals3alMashy/20319": 1798755585.3165174
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22036,23 +22041,31 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 80,
+    "lead_read.Mego_Reviews": 100,
     "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 80,
-    "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 72,
+    "lead_read.Deals3alMashy": 100,
+    "lead_new.Deals3alMashy": 1,
+    "lead_read.EgyDiscounts": 90,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 80,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_read.AmazonEgyptOffers": 100,
+    "lead_new.AmazonEgyptOffers": 0,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 1
    }
   },
   "last_run": {
-   "at": "2027-01-01T00:15:24+02:00",
+   "at": "2027-01-01T00:19:57+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -33476,6 +33489,10 @@
    "Mego_Reviews/35283": {
     "h": "ff6fe6c77bab9c3b",
     "t": 1798753822.7452765
+   },
+   "Deals3alMashy/20319": {
+    "h": "a7e07b919d39ccec",
+    "t": 1798755585.3165174
    }
   },
   "done": {
@@ -52815,6 +52832,15 @@
       "price": 1254.0
      }
     }
+   },
+   "Deals3alMashy/20319": {
+    "t": 1798755585.3165174,
+    "deals": {
+     "grp:96904bdea1e6f4f0": {
+      "seg": "fc8198367cc37819",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -52854,17 +52880,6 @@
    }
   },
   "published": {
-   "4463": {
-    "fp": "كبسولات قهوه جراند انتنسو من نسكافيه دولتشي جوستو|425.00",
-    "hash": "9aee04791874243d",
-    "t": 1798498255.0882165,
-    "asin": "B06XYHMGB8",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B06XYHMGB8?tag=offershunte0f-21",
-    "price": 425.0,
-    "list_price": 850.0,
-    "disc": 50
-   },
    "4464": {
     "fp": "عطر ماء الذهب فلاوري n134 ايلي صعب للنساء|510.00",
     "hash": "17ccc781109b9d17",
@@ -58351,6 +58366,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0F99VSGNR?tag=offershunte0f-21",
     "price": 1254.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4963": {
+    "fp": null,
+    "hash": "45da23628b425b1e",
+    "t": 1798755585.3165174,
+    "asin": "grp:96904bdea1e6f4f0",
+    "img": "source",
+    "link": "https://www.amazon.eg/-/ar/promotion/psp/A2OFA8GRY72QPX?tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
