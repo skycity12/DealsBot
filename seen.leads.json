@@ -11661,8 +11661,8 @@
    "t": 1798209936.8010662
   },
   "B0FY2YDSQY": {
-   "price": 3499.0,
-   "t": 1798013474.9068253
+   "price": 3500.0,
+   "t": 1798758025.6579168
   },
   "B0FGJ2KXH5": {
    "price": 118.0,
@@ -19320,11 +19320,11 @@
   "شاحن wiwu essen 30w gan كابل موديل wi|249.00": 1798749036.3359911,
   "مقص امن للاطفال 503، الوان متنوعه، غطاء بلاستيكي|21.00": 1798750231.5520535,
   "ساعه كاسيو الاصليه موديل mtp vd02g 1eudf|2392.00": 1798751123.5784333,
-  "بينجوين مروحه ستاند دواره رايعه 5 شفرات 18|1254.00": 1798753822.7452765
+  "بينجوين مروحه ستاند دواره رايعه 5 شفرات 18|1254.00": 1798753822.7452765,
+  "ميكرويف اورايمو انفرتر 20 لتر|3500.00": 1798758020.0664947
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20019": 1798498530.412113,
    "Deals3alMashy/20020": 1798499128.1839595,
    "Deals3alMashy/20021": 1798499128.1839595,
    "Deals3alMashy/20022": 1798499431.108247,
@@ -20000,7 +20000,8 @@
    "Deals3alMashy/20318": 1798750828.4165182,
    "EgyDiscounts/14760": 1798751123.5784333,
    "Mego_Reviews/35283": 1798753822.7452765,
-   "Deals3alMashy/20319": 1798755585.3165174
+   "Deals3alMashy/20319": 1798755585.3165174,
+   "Mego_Reviews/35284": 1798758020.0664947
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22028,25 +22029,31 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 260,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 260,
+    "lead_read.Mego_Reviews": 280,
+    "lead_new.Mego_Reviews": 1,
+    "lead_read.Deals3alMashy": 280,
     "lead_new.Deals3alMashy": 1,
-    "lead_read.EgyDiscounts": 234,
+    "lead_read.EgyDiscounts": 252,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 260,
+    "lead_read.AmazonEgyptOffers": 280,
     "lead_new.AmazonEgyptOffers": 0,
-    "direct_image_source": 1,
+    "direct_image_source": 2,
     "lead_published.Deals3alMashy": 1,
     "direct_grouped": 1,
-    "fb_skipped_cap": 1
+    "fb_skipped_cap": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1
    }
   },
   "last_run": {
-   "at": "2027-01-01T00:55:30+02:00",
+   "at": "2027-01-01T01:00:36+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
@@ -33476,6 +33483,10 @@
    "Deals3alMashy/20319": {
     "h": "a7e07b919d39ccec",
     "t": 1798755585.3165174
+   },
+   "Mego_Reviews/35284": {
+    "h": "c43a50d725400357",
+    "t": 1798758020.0664947
    }
   },
   "done": {
@@ -52824,6 +52835,15 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35284": {
+    "t": 1798758020.0664947,
+    "deals": {
+     "B0FY2YDSQY": {
+      "seg": "5dc58f6589a64435",
+      "price": 3500.0
+     }
+    }
    }
   },
   "repairs": {
@@ -52863,17 +52883,6 @@
    }
   },
   "published": {
-   "4464": {
-    "fp": "عطر ماء الذهب فلاوري n134 ايلي صعب للنساء|510.00",
-    "hash": "17ccc781109b9d17",
-    "t": 1798498530.412113,
-    "asin": "B0CFW4Q2GC",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CFW4Q2GC?tag=offershunte0f-21",
-    "price": 510.0,
-    "list_price": 937.0,
-    "disc": 45
-   },
    "4465": {
     "fp": "روب استحمام قطن للرجال من روزا هوم، مقاس|279.00",
     "hash": "b8104c96726f8667",
@@ -58362,6 +58371,17 @@
     "price": null,
     "list_price": null,
     "disc": 0
+   },
+   "4964": {
+    "fp": "ميكرويف اورايمو انفرتر 20 لتر|3500.00",
+    "hash": "12451ba297c54cd7",
+    "t": 1798758020.0664947,
+    "asin": "B0FY2YDSQY",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FY2YDSQY?tag=offershunte0f-21",
+    "price": 3500.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -58653,19 +58673,14 @@
   },
   "B0FY2YDSQY": {
    "tokens": [
-    "فرن",
-    "مايكرو",
-    "اوريمو",
-    "انفيويف",
-    "لايت",
-    "بتشغيل",
-    "منخفض",
-    "الضوضاء",
-    "omo",
-    "221a"
+    "ميكرويف",
+    "اورايمو",
+    "انفرتر",
+    "20",
+    "لتر"
    ],
-   "price": 3499.0,
-   "t": 1798013430.640161,
+   "price": 3500.0,
+   "t": 1798758020.0664947,
    "asin": "B0FY2YDSQY"
   },
   "B0BJ7BKF8F": {
