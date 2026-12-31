@@ -11501,8 +11501,8 @@
    "t": 1797961889.5258558
   },
   "B0CL4Q9GMY": {
-   "price": 135.0,
-   "t": 1798493435.6270034
+   "price": 150.0,
+   "t": 1798730131.544964
   },
   "B07JNHWV1F": {
    "price": 239.0,
@@ -15611,6 +15611,10 @@
   "B0FHG1M1NF": {
    "price": 5899.0,
    "t": 1798729831.759277
+  },
+  "grp:085bef5e5cead76d": {
+   "price": 1.0,
+   "t": 1798730146.8213873
   }
  },
  "fps": {
@@ -19210,12 +19214,11 @@
   "لانش بوكس ماجيك من بابلز|127.00": 1798728925.6914642,
   "حله طهي جرانيت عميقه طاسه ووك من توب|1029.00": 1798728925.6914642,
   "حذاء دي ان ايه الترا دريم للرجال من|2293.00": 1798729222.1493242,
-  "مبرد مياه كولدير كلاسيك تحميل علوي تصميم نحيف|5899.00": 1798729824.6538255
+  "مبرد مياه كولدير كلاسيك تحميل علوي تصميم نحيف|5899.00": 1798729824.6538255,
+  "مسحوق غسيل من فيلفيتا، سايل برايحه اللافندر، سعه|150.00": 1798730125.0174248
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19982": 1798470929.8038664,
-   "Deals3alMashy/19983": 1798470929.8038664,
    "Deals3alMashy/19984": 1798471227.165471,
    "AmazonEgyptOffers/24661": 1798471536.0177743,
    "Deals3alMashy/19985": 1798472430.5702949,
@@ -19900,7 +19903,9 @@
    "EgyDiscounts/14743": 1798728925.6914642,
    "AmazonEgyptOffers/24836": 1798728925.6914642,
    "AmazonEgyptOffers/24837": 1798729222.1493242,
-   "AmazonEgyptOffers/24838": 1798729824.6538255
+   "AmazonEgyptOffers/24838": 1798729824.6538255,
+   "Deals3alMashy/20291": 1798730125.0174248,
+   "EgyDiscounts/14745": 1798730125.0174248
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21928,24 +21933,24 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 4180,
+    "lead_read.Mego_Reviews": 4200,
     "lead_new.Mego_Reviews": 22,
     "skip_on_channel": 44,
-    "lead_read.Deals3alMashy": 4340,
-    "lead_new.Deals3alMashy": 65,
-    "lead_read.EgyDiscounts": 3584,
-    "lead_new.EgyDiscounts": 17,
-    "lead_read.AmazonEgyptOffers": 4180,
+    "lead_read.Deals3alMashy": 4360,
+    "lead_new.Deals3alMashy": 66,
+    "lead_read.EgyDiscounts": 3602,
+    "lead_new.EgyDiscounts": 18,
+    "lead_read.AmazonEgyptOffers": 4200,
     "lead_new.AmazonEgyptOffers": 65,
     "direct_skip_duplicate_product": 13,
     "direct_split": 56,
-    "direct_image_source": 74,
-    "lead_published.Deals3alMashy": 42,
-    "direct_single": 78,
-    "fb_skipped_cap": 81,
+    "direct_image_source": 76,
+    "lead_published.Deals3alMashy": 43,
+    "direct_single": 79,
+    "fb_skipped_cap": 83,
     "direct_deferred_run_cap": 41,
     "lead_published.AmazonEgyptOffers": 27,
-    "direct_grouped": 7,
+    "direct_grouped": 8,
     "direct_image_source_split": 11,
     "direct_skip_quiet": 10,
     "direct_edited_reprocess": 8,
@@ -21953,25 +21958,27 @@
     "direct_skip_review": 8,
     "direct_skip_fingerprint": 1,
     "direct_skip_no_product": 1,
-    "lead_published.EgyDiscounts": 6,
+    "lead_published.EgyDiscounts": 7,
     "direct_skip_duplicate_caption": 1
    }
   },
   "last_run": {
-   "at": "2026-12-31T17:10:41+02:00",
+   "at": "2026-12-31T17:15:56+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 1,
     "direct_single": 1,
-    "fb_skipped_cap": 1
+    "fb_skipped_cap": 2,
+    "lead_read.EgyDiscounts": 18,
+    "lead_new.EgyDiscounts": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_grouped": 1,
+    "lead_read.AmazonEgyptOffers": 20,
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -33119,6 +33126,14 @@
    "AmazonEgyptOffers/24838": {
     "h": "15cfd42d57b44686",
     "t": 1798729824.6538255
+   },
+   "Deals3alMashy/20291": {
+    "h": "cefd7980c50c47d0",
+    "t": 1798730125.0174248
+   },
+   "EgyDiscounts/14745": {
+    "h": "07ca37a01d5d62c9",
+    "t": 1798730125.0174248
    }
   },
   "done": {
@@ -51778,6 +51793,24 @@
       "price": 5899.0
      }
     }
+   },
+   "Deals3alMashy/20291": {
+    "t": 1798730125.0174248,
+    "deals": {
+     "B0CL4Q9GMY": {
+      "seg": "7b9d3f4de8329d47",
+      "price": 150.0
+     }
+    }
+   },
+   "EgyDiscounts/14745": {
+    "t": 1798730125.0174248,
+    "deals": {
+     "grp:085bef5e5cead76d": {
+      "seg": "f9752a1967bf1345",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -51817,28 +51850,6 @@
    }
   },
   "published": {
-   "4413": {
-    "fp": "مكمل غذايي ماجبليند خليط مغنيسيوم 5 في 1|175.00",
-    "hash": "a53ce7e978110e63",
-    "t": 1798472727.9257352,
-    "asin": "B0GCX1KPYW",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0GCX1KPYW?tag=offershunte0f-21",
-    "price": 175.0,
-    "list_price": 250.0,
-    "disc": 30
-   },
-   "4414": {
-    "fp": "ثلاجه تركيه بدون جليد من واي لاين 491|5572.00",
-    "hash": "41d427c996207656",
-    "t": 1798473027.9730742,
-    "asin": "B00MTCORQU",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B00MTCORQU?tag=offershunte0f-21",
-    "price": 5572.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4415": {
     "fp": "مكمل غذايي جامبو ماس جينر من سايتك نوتريشن|1523.00",
     "hash": "5b5430853dd1a3f7",
@@ -57314,6 +57325,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FHG1M1NF?tag=offershunte0f-21",
     "price": 5899.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4913": {
+    "fp": "مسحوق غسيل من فيلفيتا، سايل برايحه اللافندر، سعه|150.00",
+    "hash": "1196584bfa5b0e72",
+    "t": 1798730125.0174248,
+    "asin": "B0CL4Q9GMY",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CL4Q9GMY?th=1&psc=1&tag=offershunte0f-21",
+    "price": 150.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4914": {
+    "fp": null,
+    "hash": "13b675a68350039e",
+    "t": 1798730125.0174248,
+    "asin": "grp:085bef5e5cead76d",
+    "img": "source",
+    "link": "https://www.amazon.eg/-/ar/promotion/psp/A2851BP2KD4NSA?tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
@@ -71184,16 +71217,23 @@
   },
   "B0CL4Q9GMY": {
    "tokens": [
-    "جل",
-    "اوتوماتيك",
+    "مسحوق",
+    "غسيل",
+    "من",
+    "فيلفيتا",
+    "سايل",
     "برايحه",
     "اللافندر",
+    "سعه",
     "لتر",
-    "من",
-    "فيلفيتا"
+    "مخصص",
+    "للغسيل",
+    "بالغساله",
+    "عبوه",
+    "واحده"
    ],
-   "price": 135.0,
-   "t": 1798493429.9654198,
+   "price": 150.0,
+   "t": 1798730125.0174248,
    "asin": "B0CL4Q9GMY"
   },
   "B0DX852MDF": {
