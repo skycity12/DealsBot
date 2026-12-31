@@ -10838,7 +10838,7 @@
   },
   "B0CYY61S2V": {
    "price": 1799.0,
-   "t": 1798492836.2859366
+   "t": 1798712428.1804698
   },
   "B0CKF5S65P": {
    "price": 90.0,
@@ -15515,6 +15515,10 @@
   "B0HJT1TLV2": {
    "price": 119.99,
    "t": 1798712158.159276
+  },
+  "B0HJSRWK1F": {
+   "price": 119.99,
+   "t": 1798712446.9095612
   }
  },
  "fps": {
@@ -18711,7 +18715,7 @@
   "غسول رغوي للوجه من ديرماسي لابز، 200 مل|177.00": 1798492239.9222178,
   "lc واكيكي بنطلون بكسرات بقصه عاديه للنساء|199.00": 1798492239.9222178,
   "كاميرا مراقبه منزليه c110 2k 3mp من تابو،|999.00": 1798492530.506955,
-  "شاحن نكسود برو سريع بقدره 100 واط و3|1799.00": 1798492829.2612772,
+  "شاحن نكسود برو سريع بقدره 100 واط و3|1799.00": 1798712422.761683,
   "جل اوتوماتيك برايحه اللافندر 3 لتر من فيلفيتا|135.00": 1798493429.9654198,
   "خرطوشه بديله لمنقي المياه من باناسونيك طراز tk|845.00": 1798496429.2921731,
   "بلوزه للنساء من اندورا، موديل 35s23w30330|249.00": 1798496429.2921731,
@@ -19090,7 +19094,8 @@
   "طقم لحاف سرير wdcozy باللون البيج مقاس كاليفورنيا|2584.51": 1798711828.7117083,
   "العاب مريح قابل للتخصيص v3 باسيليسك من ريزر|3149.00": 1798711828.7117083,
   "طقم لحاف سرير utopia bedding باللون الاخضر المريمي|1503.77": 1798712130.3687897,
-  "فاتيكا بخاخ جسم سبايس هيز 240 مل من|119.99": 1798712130.3687897
+  "فاتيكا بخاخ جسم سبايس هيز 240 مل من|119.99": 1798712130.3687897,
+  "معطر جسم بيرلز بودي سبلاش برايحه الزهور المنعشه،|119.99": 1798712422.761683
  },
  "leads": {
   "posts": {
@@ -19827,8 +19832,10 @@
    "AmazonEgyptOffers/24819": 1798711828.7117083,
    "AmazonEgyptOffers/24820": 1798711828.7117083,
    "Deals3alMashy/20277": 1798712130.3687897,
-   "EgyDiscounts/14735": 1798712130.3687897,
-   "AmazonEgyptOffers/24821": 1798712130.3687897
+   "EgyDiscounts/14735": 1798712422.761683,
+   "AmazonEgyptOffers/24821": 1798712130.3687897,
+   "Mego_Reviews/35263": 1798712422.761683,
+   "AmazonEgyptOffers/24822": 1798712422.761683
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21856,28 +21863,28 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 3000,
-    "lead_new.Mego_Reviews": 13,
-    "skip_on_channel": 28,
-    "lead_read.Deals3alMashy": 3120,
+    "lead_read.Mego_Reviews": 3020,
+    "lead_new.Mego_Reviews": 14,
+    "skip_on_channel": 29,
+    "lead_read.Deals3alMashy": 3160,
     "lead_new.Deals3alMashy": 52,
-    "lead_read.EgyDiscounts": 2554,
-    "lead_new.EgyDiscounts": 7,
-    "lead_read.AmazonEgyptOffers": 3000,
-    "lead_new.AmazonEgyptOffers": 47,
+    "lead_read.EgyDiscounts": 2571,
+    "lead_new.EgyDiscounts": 8,
+    "lead_read.AmazonEgyptOffers": 3020,
+    "lead_new.AmazonEgyptOffers": 48,
     "direct_skip_duplicate_product": 12,
-    "direct_split": 42,
-    "direct_image_source": 46,
+    "direct_split": 44,
+    "direct_image_source": 47,
     "lead_published.Deals3alMashy": 32,
-    "direct_single": 51,
-    "fb_skipped_cap": 53,
+    "direct_single": 53,
+    "fb_skipped_cap": 55,
     "direct_deferred_run_cap": 39,
-    "lead_published.AmazonEgyptOffers": 15,
+    "lead_published.AmazonEgyptOffers": 16,
     "direct_grouped": 3,
-    "direct_image_source_split": 8,
+    "direct_image_source_split": 9,
     "direct_skip_quiet": 10,
-    "direct_edited_reprocess": 4,
-    "lead_published.Mego_Reviews": 4,
+    "direct_edited_reprocess": 5,
+    "lead_published.Mego_Reviews": 5,
     "direct_skip_review": 2,
     "direct_skip_fingerprint": 1,
     "direct_skip_no_product": 1,
@@ -21885,24 +21892,25 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T12:16:05+02:00",
+   "at": "2026-12-31T12:20:53+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 40,
-    "lead_new.Deals3alMashy": 1,
-    "skip_on_channel": 2,
-    "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
+    "lead_new.Mego_Reviews": 1,
     "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 2,
+    "lead_published.Mego_Reviews": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
+    "lead_read.Deals3alMashy": 40,
+    "lead_new.Deals3alMashy": 0,
+    "direct_edited_reprocess": 1,
+    "lead_read.EgyDiscounts": 17,
+    "lead_new.EgyDiscounts": 1,
+    "skip_on_channel": 1,
+    "lead_read.AmazonEgyptOffers": 20,
+    "lead_new.AmazonEgyptOffers": 1,
     "direct_split": 2,
     "direct_image_source_split": 1,
-    "direct_deferred_run_cap": 1
+    "lead_published.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -32868,12 +32876,20 @@
     "t": 1798712130.3687897
    },
    "EgyDiscounts/14735": {
-    "h": "f45ce2436f3f0456",
-    "t": 1798712130.3687897
+    "h": "ac32675c2b8b4ea1",
+    "t": 1798712422.761683
    },
    "AmazonEgyptOffers/24821": {
     "h": "750b8984ffa773f2",
     "t": 1798712130.3687897
+   },
+   "Mego_Reviews/35263": {
+    "h": "46d70c61bbe64258",
+    "t": 1798712422.761683
+   },
+   "AmazonEgyptOffers/24822": {
+    "h": "c45963d0845a6750",
+    "t": 1798712422.761683
    }
   },
   "done": {
@@ -51089,10 +51105,10 @@
     }
    },
    "EgyDiscounts/14735": {
-    "t": 1798712130.3687897,
+    "t": 1798712422.761683,
     "deals": {
      "B0F9X6QZKM": {
-      "seg": "c36a95b97dcfc88e",
+      "seg": "8f6033fb76f4d8b7",
       "price": 2000.0
      }
     }
@@ -51107,11 +51123,24 @@
     }
    },
    "AmazonEgyptOffers/24822": {
-    "t": 1798712130.3687897,
+    "t": 1798712422.761683,
     "deals": {
      "B0HJT1TLV2": {
       "seg": "5bf2769cbf490927",
       "price": 119.99
+     },
+     "B0HJSRWK1F": {
+      "seg": "d0c3c8168bb5bad1",
+      "price": 119.99
+     }
+    }
+   },
+   "Mego_Reviews/35263": {
+    "t": 1798712422.761683,
+    "deals": {
+     "B0CYY61S2V": {
+      "seg": "e4994c4e1f1dee90",
+      "price": 1799.0
      }
     }
    }
@@ -51153,28 +51182,6 @@
    }
   },
   "published": {
-   "4382": {
-    "fp": "قلايه هواييه 4 5 لتر af4500 b5 بشاشه|4888.00",
-    "hash": "62ace4a32a19e678",
-    "t": 1798462527.6051877,
-    "asin": "B0D6WHHJCW",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D6WHHJCW?tag=offershunte0f-21",
-    "price": 4888.0,
-    "list_price": 6999.0,
-    "disc": 30
-   },
-   "4383": {
-    "fp": "بعد الخصم تطبيق الكوبون اسفل المنتج|535.00",
-    "hash": "c40b17665a11f194",
-    "t": 1798462830.9530356,
-    "asin": "B0FX41SW7T",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FX41SW7T?tag=offershunte0f-21",
-    "price": 535.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4384": {
     "fp": null,
     "hash": "45da23628b425b1e",
@@ -56649,6 +56656,28 @@
     "asin": "B0HJT1TLV2",
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0HJT1TLV2?tag=offershunte0f-21",
+    "price": 119.99,
+    "list_price": null,
+    "disc": 0
+   },
+   "4882": {
+    "fp": "شاحن نكسود برو سريع بقدره 100 واط و3|1799.00",
+    "hash": "4aa90f7367b8cabf",
+    "t": 1798712422.761683,
+    "asin": "B0CYY61S2V",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CYY61S2V?tag=offershunte0f-21",
+    "price": 1799.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4883": {
+    "fp": "معطر جسم بيرلز بودي سبلاش برايحه الزهور المنعشه،|119.99",
+    "hash": "ef09b4264a54a113",
+    "t": 1798712422.761683,
+    "asin": "B0HJSRWK1F",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0HJSRWK1F?tag=offershunte0f-21",
     "price": 119.99,
     "list_price": null,
     "disc": 0
@@ -65511,21 +65540,14 @@
     "واط",
     "و3",
     "منافذ",
-    "بتقنيه",
-    "نيتريد",
-    "الغاليوم",
-    "مع",
-    "كابل",
-    "usb",
     "بقدره",
     "100",
     "واط",
     "من",
-    "يوجرين",
-    "رمادي"
+    "يوجرين"
    ],
    "price": 1799.0,
-   "t": 1798492829.2612772,
+   "t": 1798712422.761683,
    "asin": "B0CYY61S2V"
   },
   "B00XHWTK36": {
@@ -76714,6 +76736,24 @@
    "price": 119.99,
    "t": 1798712130.3687897,
    "asin": "B0HJT1TLV2"
+  },
+  "B0HJSRWK1F": {
+   "tokens": [
+    "معطر",
+    "جسم",
+    "بيرلز",
+    "بودي",
+    "سبلاش",
+    "برايحه",
+    "الزهور",
+    "المنعشه",
+    "عطر",
+    "يدوم",
+    "طويلا"
+   ],
+   "price": 119.99,
+   "t": 1798712422.761683,
+   "asin": "B0HJSRWK1F"
   }
  },
  "price_history": {
