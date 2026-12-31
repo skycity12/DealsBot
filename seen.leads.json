@@ -15659,6 +15659,14 @@
   "B0HMNM9MRV": {
    "price": 37.95,
    "t": 1798745441.6530972
+  },
+  "B0G6KNC9ZZ": {
+   "price": 6499.0,
+   "t": 1798746333.2587745
+  },
+  "B0CQG534VT": {
+   "price": 287.0,
+   "t": 1798746345.8942814
   }
  },
  "fps": {
@@ -19282,7 +19290,9 @@
   "صابون تنظيف فيبا 2 كجم برايحه الليمون|67.00": 1798745420.9701898,
   "valley greens mushroom 200g|37.95": 1798745420.9701898,
   "سانيتا مناديل الوجه 3 قطع|77.00": 1798745725.7343411,
-  "طقم فانلات بدون اكمام من قطونيل، 6 قطع،|624.78": 1798745725.7343411
+  "طقم فانلات بدون اكمام من قطونيل، 6 قطع،|624.78": 1798745725.7343411,
+  "موبايل سبارك جو 3 برام 4 جيجا تخزين|6499.00": 1798746328.690071,
+  "كوب شوب لوزيا من باسباتشي، طقم 6 قطع،|287.00": 1798746328.690071
  },
  "leads": {
   "posts": {
@@ -19972,7 +19982,9 @@
    "Mego_Reviews/35275": 1798745725.7343411,
    "AmazonEgyptOffers/24849": 1798745725.7343411,
    "AmazonEgyptOffers/24850": 1798745725.7343411,
-   "AmazonEgyptOffers/24851": 1798745725.7343411
+   "AmazonEgyptOffers/24851": 1798745725.7343411,
+   "Deals3alMashy/20311": 1798746328.690071,
+   "Deals3alMashy/20312": 1798746328.690071
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22000,22 +22012,22 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 5260,
+    "lead_read.Mego_Reviews": 5280,
     "lead_new.Mego_Reviews": 28,
     "skip_on_channel": 58,
-    "lead_read.Deals3alMashy": 5420,
-    "lead_new.Deals3alMashy": 92,
-    "lead_read.EgyDiscounts": 4579,
+    "lead_read.Deals3alMashy": 5440,
+    "lead_new.Deals3alMashy": 97,
+    "lead_read.EgyDiscounts": 4598,
     "lead_new.EgyDiscounts": 32,
-    "lead_read.AmazonEgyptOffers": 5260,
+    "lead_read.AmazonEgyptOffers": 5280,
     "lead_new.AmazonEgyptOffers": 86,
     "direct_skip_duplicate_product": 15,
     "direct_split": 82,
-    "direct_image_source": 110,
-    "lead_published.Deals3alMashy": 59,
-    "direct_single": 115,
-    "fb_skipped_cap": 118,
-    "direct_deferred_run_cap": 57,
+    "direct_image_source": 112,
+    "lead_published.Deals3alMashy": 61,
+    "direct_single": 117,
+    "fb_skipped_cap": 120,
+    "direct_deferred_run_cap": 60,
     "lead_published.AmazonEgyptOffers": 36,
     "direct_grouped": 9,
     "direct_image_source_split": 14,
@@ -22031,18 +22043,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T21:40:25+02:00",
+   "at": "2026-12-31T21:45:53+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
-    "direct_edited_reprocess": 1,
+    "lead_new.Deals3alMashy": 5,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 3,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 2,
-    "skip_on_channel": 1,
-    "direct_skip_duplicate_product": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -33388,6 +33401,14 @@
    "AmazonEgyptOffers/24851": {
     "h": "7aa19cee8fd98990",
     "t": 1798745725.7343411
+   },
+   "Deals3alMashy/20311": {
+    "h": "19a6b51e037fa86d",
+    "t": 1798746328.690071
+   },
+   "Deals3alMashy/20312": {
+    "h": "e49414300210df06",
+    "t": 1798746328.690071
    }
   },
   "done": {
@@ -52548,6 +52569,24 @@
       "price": 624.78
      }
     }
+   },
+   "Deals3alMashy/20311": {
+    "t": 1798746328.690071,
+    "deals": {
+     "B0G6KNC9ZZ": {
+      "seg": "89577b877d5425f5",
+      "price": 6499.0
+     }
+    }
+   },
+   "Deals3alMashy/20312": {
+    "t": 1798746328.690071,
+    "deals": {
+     "B0CQG534VT": {
+      "seg": "e3953804f83f06b7",
+      "price": 287.0
+     }
+    }
    }
   },
   "repairs": {
@@ -52587,28 +52626,6 @@
    }
   },
   "published": {
-   "4452": {
-    "fp": "جل اوتوماتيك برايحه اللافندر 3 لتر من فيلفيتا|135.00",
-    "hash": "dbbaace3c508e517",
-    "t": 1798493429.9654198,
-    "asin": "B0CL4Q9GMY",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CL4Q9GMY?tag=offershunte0f-21",
-    "price": 135.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4453": {
-    "fp": "خرطوشه بديله لمنقي المياه من باناسونيك طراز tk|845.00",
-    "hash": "fa43abd37dfd7c41",
-    "t": 1798496429.2921731,
-    "asin": "B0DX852MDF",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DX852MDF?tag=offershunte0f-21",
-    "price": 845.0,
-    "list_price": 1384.0,
-    "disc": 38
-   },
    "4454": {
     "fp": "بلوزه للنساء من اندورا، موديل 35s23w30330|249.00",
     "hash": "096fe24b1d6162b9",
@@ -58086,6 +58103,28 @@
     "price": 624.78,
     "list_price": null,
     "disc": 0
+   },
+   "4952": {
+    "fp": "موبايل سبارك جو 3 برام 4 جيجا تخزين|6499.00",
+    "hash": "56f8b48bda8cc8e3",
+    "t": 1798746328.690071,
+    "asin": "B0G6KNC9ZZ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0G6KNC9ZZ?th=1&tag=offershunte0f-21",
+    "price": 6499.0,
+    "list_price": 7999.0,
+    "disc": 18
+   },
+   "4953": {
+    "fp": "كوب شوب لوزيا من باسباتشي، طقم 6 قطع،|287.00",
+    "hash": "de24c13598c7287e",
+    "t": 1798746328.690071,
+    "asin": "B0CQG534VT",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CQG534VT?th=1&psc=1&tag=offershunte0f-21",
+    "price": 287.0,
+    "list_price": 322.0,
+    "disc": 10
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -78791,6 +78830,64 @@
    "price": 37.95,
    "t": 1798745420.9701898,
    "asin": "B0HMNM9MRV"
+  },
+  "B0G6KNC9ZZ": {
+   "tokens": [
+    "موبايل",
+    "سبارك",
+    "جو",
+    "برام",
+    "جيجا",
+    "تخزين",
+    "64",
+    "جيجا",
+    "مقاوم",
+    "للسقوط",
+    "والماء",
+    "بمعيار",
+    "ip64",
+    "مع",
+    "اجراء",
+    "المكالمات",
+    "دون",
+    "شبكه",
+    "ومساعد",
+    "ايلا",
+    "بلغتك",
+    "شاشه",
+    "فايقه",
+    "السلاسه",
+    "120",
+    "هرتز",
+    "74",
+    "بوصه",
+    "بطاريه",
+    "5000mah",
+    "من",
+    "تكنو",
+    "لون",
+    "اسود"
+   ],
+   "price": 6499.0,
+   "t": 1798746328.690071,
+   "asin": "B0G6KNC9ZZ"
+  },
+  "B0CQG534VT": {
+   "tokens": [
+    "كوب",
+    "شوب",
+    "لوزيا",
+    "من",
+    "باسباتشي",
+    "طقم",
+    "قطع",
+    "سعه",
+    "350",
+    "مل"
+   ],
+   "price": 287.0,
+   "t": 1798746328.690071,
+   "asin": "B0CQG534VT"
   }
  },
  "price_history": {
