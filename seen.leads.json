@@ -15535,6 +15535,14 @@
   "B0FMRN1VF9": {
    "price": 1313.0,
    "t": 1798718446.2136586
+  },
+  "B0HT4TTLVN": {
+   "price": 114.0,
+   "t": 1798719947.1931956
+  },
+  "B0FRN1D6DN": {
+   "price": 115.0,
+   "t": 1798719985.1319063
   }
  },
  "fps": {
@@ -19116,13 +19124,12 @@
   "طقم سكاكين كامل من ترامونتينا 9 قطع شفرات|999.00": 1798716028.6867807,
   "ساعه يد سمارت للاطفال|48.00": 1798717519.6823373,
   "كوتشي اديداس رن فالكون 6 بكلاود فوم مريح|1992.00": 1798718129.0995057,
-  "ابيض ب 1 313ج|1313.00": 1798718439.152719
+  "ابيض ب 1 313ج|1313.00": 1798718439.152719,
+  "مشط توزيع زيت الشعر مع موزع زيت قابل|114.00": 1798719940.3895636,
+  "جل مرطب ليلك 50 مل|115.00": 1798719940.3895636
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35130": 1798460731.1923313,
-   "AmazonEgyptOffers/24641": 1798460731.1923313,
-   "AmazonEgyptOffers/24642": 1798460731.1923313,
    "AmazonEgyptOffers/24643": 1798461035.1347697,
    "AmazonEgyptOffers/24644": 1798461035.1347697,
    "Mego_Reviews/35131": 1798461327.5302138,
@@ -19832,7 +19839,9 @@
    "Mego_Reviews/35265": 1798717519.6823373,
    "Mego_Reviews/35266": 1798718439.152719,
    "EgyDiscounts/14738": 1798718439.152719,
-   "Deals3alMashy/20279": 1798719328.7010996
+   "Deals3alMashy/20279": 1798719328.7010996,
+   "Deals3alMashy/20280": 1798719940.3895636,
+   "Deals3alMashy/20281": 1798719940.3895636
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21860,21 +21869,21 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 3500,
+    "lead_read.Mego_Reviews": 3520,
     "lead_new.Mego_Reviews": 19,
     "skip_on_channel": 34,
-    "lead_read.Deals3alMashy": 3660,
-    "lead_new.Deals3alMashy": 54,
-    "lead_read.EgyDiscounts": 2979,
+    "lead_read.Deals3alMashy": 3680,
+    "lead_new.Deals3alMashy": 56,
+    "lead_read.EgyDiscounts": 2996,
     "lead_new.EgyDiscounts": 12,
-    "lead_read.AmazonEgyptOffers": 3500,
+    "lead_read.AmazonEgyptOffers": 3520,
     "lead_new.AmazonEgyptOffers": 49,
     "direct_skip_duplicate_product": 12,
     "direct_split": 50,
-    "direct_image_source": 52,
-    "lead_published.Deals3alMashy": 33,
-    "direct_single": 58,
-    "fb_skipped_cap": 60,
+    "direct_image_source": 54,
+    "lead_published.Deals3alMashy": 35,
+    "direct_single": 60,
+    "fb_skipped_cap": 61,
     "direct_deferred_run_cap": 39,
     "lead_published.AmazonEgyptOffers": 17,
     "direct_grouped": 4,
@@ -21890,12 +21899,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T14:20:30+02:00",
+   "at": "2026-12-31T14:26:33+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -32915,6 +32928,14 @@
    "Deals3alMashy/20279": {
     "h": "4acc1d550ba0cbcb",
     "t": 1798719328.7010996
+   },
+   "Deals3alMashy/20280": {
+    "h": "86c0c5a56abd3ade",
+    "t": 1798719940.3895636
+   },
+   "Deals3alMashy/20281": {
+    "h": "74901e6e0386477f",
+    "t": 1798719940.3895636
    }
   },
   "done": {
@@ -51265,6 +51286,24 @@
       "price": 1799.0
      }
     }
+   },
+   "Deals3alMashy/20280": {
+    "t": 1798719940.3895636,
+    "deals": {
+     "B0HT4TTLVN": {
+      "seg": "5308973664a0bd0d",
+      "price": 114.0
+     }
+    }
+   },
+   "Deals3alMashy/20281": {
+    "t": 1798719940.3895636,
+    "deals": {
+     "B0FRN1D6DN": {
+      "seg": "ced73f3795513262",
+      "price": 115.0
+     }
+    }
    }
   },
   "repairs": {
@@ -51304,28 +51343,6 @@
    }
   },
   "published": {
-   "4390": {
-    "fp": "شوكولاته فيريرو روشيه 8 قطع، 100 غرام|250.00",
-    "hash": "a4398aa047084ee7",
-    "t": 1798465830.3570828,
-    "asin": "B00XUMGA6S",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B00XUMGA6S?th=1&psc=1&tag=offershunte0f-21",
-    "price": 250.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4391": {
-    "fp": "زجاجه مياه ستانلس ستيل معزوله بتفريغ الهواء من|230.00",
-    "hash": "4f085f3a65641c6f",
-    "t": 1798466143.6025078,
-    "asin": "B0CJG35F47",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CJG35F47?th=1&psc=1&tag=offershunte0f-21",
-    "price": 230.0,
-    "list_price": 414.0,
-    "disc": 44
-   },
    "4392": {
     "fp": "منخل دقيق من الفولاذ المقاوم للصدا للخبز مزدوج|87.00",
     "hash": "eef7e3dc7effb991",
@@ -56803,6 +56820,28 @@
     "price": 1313.0,
     "list_price": 2000.0,
     "disc": 34
+   },
+   "4890": {
+    "fp": "مشط توزيع زيت الشعر مع موزع زيت قابل|114.00",
+    "hash": "20be9f5dbe8a8af0",
+    "t": 1798719940.3895636,
+    "asin": "B0HT4TTLVN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HT4TTLVN?tag=offershunte0f-21",
+    "price": 114.0,
+    "list_price": 149.0,
+    "disc": 23
+   },
+   "4891": {
+    "fp": "جل مرطب ليلك 50 مل|115.00",
+    "hash": "dd778b7d2e06ff4c",
+    "t": 1798719940.3895636,
+    "asin": "B0FRN1D6DN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FRN1D6DN?th=1&tag=offershunte0f-21",
+    "price": 115.0,
+    "list_price": 329.0,
+    "disc": 65
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -76929,6 +76968,46 @@
    "price": 1313.0,
    "t": 1798718439.152719,
    "asin": "B0FMRN1VF9"
+  },
+  "B0HT4TTLVN": {
+   "tokens": [
+    "مشط",
+    "توزيع",
+    "زيت",
+    "الشعر",
+    "مع",
+    "موزع",
+    "زيت",
+    "قابل",
+    "لاعاده",
+    "التعبيه",
+    "لتدليك",
+    "فروه",
+    "الراس",
+    "مع",
+    "اطراف",
+    "توزيع",
+    "لزيوت",
+    "السيروم",
+    "الشعر",
+    "الوان",
+    "متنوعه"
+   ],
+   "price": 114.0,
+   "t": 1798719940.3895636,
+   "asin": "B0HT4TTLVN"
+  },
+  "B0FRN1D6DN": {
+   "tokens": [
+    "جل",
+    "مرطب",
+    "ليلك",
+    "50",
+    "مل"
+   ],
+   "price": 115.0,
+   "t": 1798719940.3895636,
+   "asin": "B0FRN1D6DN"
   }
  },
  "price_history": {
