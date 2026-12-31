@@ -15519,6 +15519,10 @@
   "B0HJSRWK1F": {
    "price": 119.99,
    "t": 1798712446.9095612
+  },
+  "B0HN3FMYZN": {
+   "price": 250.0,
+   "t": 1798712733.1683743
   }
  },
  "fps": {
@@ -19095,7 +19099,8 @@
   "العاب مريح قابل للتخصيص v3 باسيليسك من ريزر|3149.00": 1798711828.7117083,
   "طقم لحاف سرير utopia bedding باللون الاخضر المريمي|1503.77": 1798712130.3687897,
   "فاتيكا بخاخ جسم سبايس هيز 240 مل من|119.99": 1798712130.3687897,
-  "معطر جسم بيرلز بودي سبلاش برايحه الزهور المنعشه،|119.99": 1798712422.761683
+  "معطر جسم بيرلز بودي سبلاش برايحه الزهور المنعشه،|119.99": 1798712422.761683,
+  "جلاميفيل انابيل بخاخ سيبم للبشره المعرضه للحبوب 200|250.00": 1798712726.226476
  },
  "leads": {
   "posts": {
@@ -19832,10 +19837,11 @@
    "AmazonEgyptOffers/24819": 1798711828.7117083,
    "AmazonEgyptOffers/24820": 1798711828.7117083,
    "Deals3alMashy/20277": 1798712130.3687897,
-   "EgyDiscounts/14735": 1798712422.761683,
+   "EgyDiscounts/14735": 1798712726.226476,
    "AmazonEgyptOffers/24821": 1798712130.3687897,
    "Mego_Reviews/35263": 1798712422.761683,
-   "AmazonEgyptOffers/24822": 1798712422.761683
+   "AmazonEgyptOffers/24822": 1798712422.761683,
+   "Deals3alMashy/20278": 1798712726.226476
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21863,27 +21869,27 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 3020,
+    "lead_read.Mego_Reviews": 3040,
     "lead_new.Mego_Reviews": 14,
-    "skip_on_channel": 29,
-    "lead_read.Deals3alMashy": 3160,
-    "lead_new.Deals3alMashy": 52,
-    "lead_read.EgyDiscounts": 2571,
-    "lead_new.EgyDiscounts": 8,
-    "lead_read.AmazonEgyptOffers": 3020,
+    "skip_on_channel": 30,
+    "lead_read.Deals3alMashy": 3200,
+    "lead_new.Deals3alMashy": 53,
+    "lead_read.EgyDiscounts": 2588,
+    "lead_new.EgyDiscounts": 9,
+    "lead_read.AmazonEgyptOffers": 3040,
     "lead_new.AmazonEgyptOffers": 48,
     "direct_skip_duplicate_product": 12,
     "direct_split": 44,
-    "direct_image_source": 47,
-    "lead_published.Deals3alMashy": 32,
-    "direct_single": 53,
-    "fb_skipped_cap": 55,
+    "direct_image_source": 48,
+    "lead_published.Deals3alMashy": 33,
+    "direct_single": 54,
+    "fb_skipped_cap": 56,
     "direct_deferred_run_cap": 39,
     "lead_published.AmazonEgyptOffers": 16,
     "direct_grouped": 3,
     "direct_image_source_split": 9,
     "direct_skip_quiet": 10,
-    "direct_edited_reprocess": 5,
+    "direct_edited_reprocess": 6,
     "lead_published.Mego_Reviews": 5,
     "direct_skip_review": 2,
     "direct_skip_fingerprint": 1,
@@ -21892,25 +21898,22 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T12:20:53+02:00",
+   "at": "2026-12-31T12:25:43+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 40,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "direct_edited_reprocess": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 1,
     "skip_on_channel": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_split": 2,
-    "direct_image_source_split": 1,
-    "lead_published.AmazonEgyptOffers": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -32876,8 +32879,8 @@
     "t": 1798712130.3687897
    },
    "EgyDiscounts/14735": {
-    "h": "ac32675c2b8b4ea1",
-    "t": 1798712422.761683
+    "h": "2db004f626a6ddc0",
+    "t": 1798712726.226476
    },
    "AmazonEgyptOffers/24821": {
     "h": "750b8984ffa773f2",
@@ -32890,6 +32893,10 @@
    "AmazonEgyptOffers/24822": {
     "h": "c45963d0845a6750",
     "t": 1798712422.761683
+   },
+   "Deals3alMashy/20278": {
+    "h": "0950c58af1612ded",
+    "t": 1798712726.226476
    }
   },
   "done": {
@@ -51105,10 +51112,10 @@
     }
    },
    "EgyDiscounts/14735": {
-    "t": 1798712422.761683,
+    "t": 1798712726.226476,
     "deals": {
      "B0F9X6QZKM": {
-      "seg": "8f6033fb76f4d8b7",
+      "seg": "34adcba20bc547e6",
       "price": 2000.0
      }
     }
@@ -51141,6 +51148,15 @@
      "B0CYY61S2V": {
       "seg": "e4994c4e1f1dee90",
       "price": 1799.0
+     }
+    }
+   },
+   "Deals3alMashy/20278": {
+    "t": 1798712726.226476,
+    "deals": {
+     "B0HN3FMYZN": {
+      "seg": "a61eb7bc81f8298d",
+      "price": 250.0
      }
     }
    }
@@ -51182,17 +51198,6 @@
    }
   },
   "published": {
-   "4384": {
-    "fp": null,
-    "hash": "45da23628b425b1e",
-    "t": 1798462830.9530356,
-    "asin": "grp:4577355ca6790a23",
-    "img": "source",
-    "link": "https://www.amazon.eg/promotion/psp/A1UFFGKTXFXUGJ?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4385": {
     "fp": "ثلاجه بفريزر سفلي سلسله 6 قايمه بذاتها kgn56lb3e9|53499.00",
     "hash": "25266b4d0341f5f0",
@@ -56681,6 +56686,17 @@
     "price": 119.99,
     "list_price": null,
     "disc": 0
+   },
+   "4884": {
+    "fp": "جلاميفيل انابيل بخاخ سيبم للبشره المعرضه للحبوب 200|250.00",
+    "hash": "1885c2effe4c31b7",
+    "t": 1798712726.226476,
+    "asin": "B0HN3FMYZN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HN3FMYZN?psc=1&tag=offershunte0f-21",
+    "price": 250.0,
+    "list_price": 400.0,
+    "disc": 37
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -76754,6 +76770,22 @@
    "price": 119.99,
    "t": 1798712422.761683,
    "asin": "B0HJSRWK1F"
+  },
+  "B0HN3FMYZN": {
+   "tokens": [
+    "جلاميفيل",
+    "انابيل",
+    "بخاخ",
+    "سيبم",
+    "للبشره",
+    "المعرضه",
+    "للحبوب",
+    "200",
+    "مل"
+   ],
+   "price": 250.0,
+   "t": 1798712726.226476,
+   "asin": "B0HN3FMYZN"
   }
  },
  "price_history": {
