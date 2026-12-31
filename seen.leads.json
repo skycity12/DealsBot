@@ -15635,6 +15635,10 @@
   "B0C19HMH71": {
    "price": 699.0,
    "t": 1798739463.2480915
+  },
+  "B07FXRK543": {
+   "price": 1999.0,
+   "t": 1798744237.295617
   }
  },
  "fps": {
@@ -19250,7 +19254,8 @@
   "طقم مفكات 37 قطعه من apt حامل ah148078|423.00": 1798741222.7013614,
   "حلو الشام ام علي بالمكسرات 150 جم|49.00": 1798741222.7013614,
   "مروحه كهرباييه حايط من ميديا تك بمقاس 46|1749.00": 1798743923.489711,
-  "مكواه من فيليبس بتدفق بخار مستمر و قاعده|1534.85": 1798743923.489711
+  "مكواه من فيليبس بتدفق بخار مستمر و قاعده|1534.85": 1798743923.489711,
+  "مطحنه طعام كهرباييه من بوش كهربايي، مطحنه طعام|1999.00": 1798744229.6804361
  },
  "leads": {
   "posts": {
@@ -19929,7 +19934,9 @@
    "Deals3alMashy/20310": 1798742418.3028598,
    "EgyDiscounts/14753": 1798743628.0479045,
    "AmazonEgyptOffers/24840": 1798743923.489711,
-   "AmazonEgyptOffers/24841": 1798743923.489711
+   "AmazonEgyptOffers/24841": 1798743923.489711,
+   "AmazonEgyptOffers/24842": 1798744229.6804361,
+   "AmazonEgyptOffers/24843": 1798744229.6804361
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21957,23 +21964,23 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 5120,
+    "lead_read.Mego_Reviews": 5140,
     "lead_new.Mego_Reviews": 27,
-    "skip_on_channel": 52,
-    "lead_read.Deals3alMashy": 5280,
+    "skip_on_channel": 53,
+    "lead_read.Deals3alMashy": 5300,
     "lead_new.Deals3alMashy": 92,
-    "lead_read.EgyDiscounts": 4446,
+    "lead_read.EgyDiscounts": 4465,
     "lead_new.EgyDiscounts": 29,
-    "lead_read.AmazonEgyptOffers": 5120,
-    "lead_new.AmazonEgyptOffers": 69,
+    "lead_read.AmazonEgyptOffers": 5140,
+    "lead_new.AmazonEgyptOffers": 71,
     "direct_skip_duplicate_product": 14,
     "direct_split": 80,
-    "direct_image_source": 101,
+    "direct_image_source": 102,
     "lead_published.Deals3alMashy": 59,
-    "direct_single": 107,
-    "fb_skipped_cap": 109,
+    "direct_single": 108,
+    "fb_skipped_cap": 110,
     "direct_deferred_run_cap": 51,
-    "lead_published.AmazonEgyptOffers": 29,
+    "lead_published.AmazonEgyptOffers": 30,
     "direct_grouped": 8,
     "direct_image_source_split": 14,
     "direct_skip_quiet": 10,
@@ -21988,7 +21995,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T21:05:58+02:00",
+   "at": "2026-12-31T21:10:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -21997,12 +22004,12 @@
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "skip_on_channel": 1
    }
   },
   "block_log": [
@@ -33294,6 +33301,14 @@
    "AmazonEgyptOffers/24841": {
     "h": "3fa3609c8cf16bda",
     "t": 1798743923.489711
+   },
+   "AmazonEgyptOffers/24842": {
+    "h": "030d8ce599cddd87",
+    "t": 1798744229.6804361
+   },
+   "AmazonEgyptOffers/24843": {
+    "h": "d213a52ed7ada697",
+    "t": 1798744229.6804361
    }
   },
   "done": {
@@ -52333,6 +52348,24 @@
       "price": 1534.85
      }
     }
+   },
+   "AmazonEgyptOffers/24842": {
+    "t": 1798744229.6804361,
+    "deals": {
+     "B07FXRK543": {
+      "seg": "b57c41e29bd02459",
+      "price": 1999.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24843": {
+    "t": 1798744229.6804361,
+    "deals": {
+     "B0B3Y9G7CB": {
+      "seg": "b90429bc4cfa3aae",
+      "price": 423.0
+     }
+    }
    }
   },
   "repairs": {
@@ -52372,17 +52405,6 @@
    }
   },
   "published": {
-   "4443": {
-    "fp": "حبوب قمح الشيكولاته شوكابيك من نستله 375 جم|121.90",
-    "hash": "5f5a72676277e226",
-    "t": 1798487725.807379,
-    "asin": "B0998JC3XR",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0998JC3XR?tag=offershunte0f-21",
-    "price": 121.9,
-    "list_price": null,
-    "disc": 0
-   },
    "4444": {
     "fp": "شاي اسود من العروسه 40 جم عبوه من|17.98",
     "hash": "4c6f081f4d6f7ce6",
@@ -57869,6 +57891,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B086KFNMG3?tag=offershunte0f-21",
     "price": 1534.85,
+    "list_price": null,
+    "disc": 0
+   },
+   "4943": {
+    "fp": "مطحنه طعام كهرباييه من بوش كهربايي، مطحنه طعام|1999.00",
+    "hash": "39d3683880aea716",
+    "t": 1798744229.6804361,
+    "asin": "B07FXRK543",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07FXRK543?tag=offershunte0f-21",
+    "price": 1999.0,
     "list_price": null,
     "disc": 0
    }
@@ -78476,6 +78509,23 @@
    "price": 1749.0,
    "t": 1798743923.489711,
    "asin": "B0H2HXCRB1"
+  },
+  "B07FXRK543": {
+   "tokens": [
+    "مطحنه",
+    "طعام",
+    "كهرباييه",
+    "من",
+    "بوش",
+    "كهربايي",
+    "مطحنه",
+    "طعام",
+    "كهرباييه",
+    "اسود"
+   ],
+   "price": 1999.0,
+   "t": 1798744229.6804361,
+   "asin": "B07FXRK543"
   }
  },
  "price_history": {
