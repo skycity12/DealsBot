@@ -6474,7 +6474,7 @@
   },
   "B0H2HXCRB1": {
    "price": 1749.0,
-   "t": 1797805555.2260926
+   "t": 1798743933.8746135
   },
   "B07Q2GWNG1": {
    "price": 170.95,
@@ -13785,8 +13785,8 @@
    "t": 1798375866.0857818
   },
   "B086KFNMG3": {
-   "price": 1534.0,
-   "t": 1798376136.7418787
+   "price": 1534.85,
+   "t": 1798743946.1107104
   },
   "B0DTKNCVY8": {
    "price": 12.0,
@@ -19248,7 +19248,9 @@
   "زمزميه سمارت 1 لتر من بابلز|179.00": 1798736121.5209339,
   "غلايه كهرباييه زجاجيه من فريش 1 7 لتر|699.00": 1798739455.5049098,
   "طقم مفكات 37 قطعه من apt حامل ah148078|423.00": 1798741222.7013614,
-  "حلو الشام ام علي بالمكسرات 150 جم|49.00": 1798741222.7013614
+  "حلو الشام ام علي بالمكسرات 150 جم|49.00": 1798741222.7013614,
+  "مروحه كهرباييه حايط من ميديا تك بمقاس 46|1749.00": 1798743923.489711,
+  "مكواه من فيليبس بتدفق بخار مستمر و قاعده|1534.85": 1798743923.489711
  },
  "leads": {
   "posts": {
@@ -19925,7 +19927,9 @@
    "Deals3alMashy/20308": 1798742128.9547095,
    "Deals3alMashy/20309": 1798742128.9547095,
    "Deals3alMashy/20310": 1798742418.3028598,
-   "EgyDiscounts/14753": 1798743628.0479045
+   "EgyDiscounts/14753": 1798743628.0479045,
+   "AmazonEgyptOffers/24840": 1798743923.489711,
+   "AmazonEgyptOffers/24841": 1798743923.489711
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21953,23 +21957,23 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 5100,
+    "lead_read.Mego_Reviews": 5120,
     "lead_new.Mego_Reviews": 27,
     "skip_on_channel": 52,
-    "lead_read.Deals3alMashy": 5260,
+    "lead_read.Deals3alMashy": 5280,
     "lead_new.Deals3alMashy": 92,
-    "lead_read.EgyDiscounts": 4427,
+    "lead_read.EgyDiscounts": 4446,
     "lead_new.EgyDiscounts": 29,
-    "lead_read.AmazonEgyptOffers": 5100,
-    "lead_new.AmazonEgyptOffers": 66,
+    "lead_read.AmazonEgyptOffers": 5120,
+    "lead_new.AmazonEgyptOffers": 69,
     "direct_skip_duplicate_product": 14,
     "direct_split": 80,
-    "direct_image_source": 99,
+    "direct_image_source": 101,
     "lead_published.Deals3alMashy": 59,
-    "direct_single": 105,
-    "fb_skipped_cap": 107,
-    "direct_deferred_run_cap": 50,
-    "lead_published.AmazonEgyptOffers": 27,
+    "direct_single": 107,
+    "fb_skipped_cap": 109,
+    "direct_deferred_run_cap": 51,
+    "lead_published.AmazonEgyptOffers": 29,
     "direct_grouped": 8,
     "direct_image_source_split": 14,
     "direct_skip_quiet": 10,
@@ -21984,22 +21988,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T21:00:44+02:00",
+   "at": "2026-12-31T21:05:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 8,
-    "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
-    "direct_skip_duplicate_caption": 7,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 3,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -33283,6 +33286,14 @@
    "EgyDiscounts/14753": {
     "h": "c4953e31e9a70a83",
     "t": 1798743628.0479045
+   },
+   "AmazonEgyptOffers/24840": {
+    "h": "92e77ce7c62596ed",
+    "t": 1798743923.489711
+   },
+   "AmazonEgyptOffers/24841": {
+    "h": "3fa3609c8cf16bda",
+    "t": 1798743923.489711
    }
   },
   "done": {
@@ -52304,6 +52315,24 @@
       "price": 40.0
      }
     }
+   },
+   "AmazonEgyptOffers/24840": {
+    "t": 1798743923.489711,
+    "deals": {
+     "B0H2HXCRB1": {
+      "seg": "441a17342e82ae9c",
+      "price": 1749.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24841": {
+    "t": 1798743923.489711,
+    "deals": {
+     "B086KFNMG3": {
+      "seg": "f2276c79325281d7",
+      "price": 1534.85
+     }
+    }
    }
   },
   "repairs": {
@@ -52343,28 +52372,6 @@
    }
   },
   "published": {
-   "4441": {
-    "fp": null,
-    "hash": "fec0992bd9054645",
-    "t": 1798487433.0081913,
-    "asin": "grp:d3b04bac99dc7363",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=B006N23MBS%7CB006QV7H1M%7CB006QVAGVK%7CB006T98QDO%7CB006T9AMMM%7CB006T9ANBW%7CB006T9DHGU%7CB006T9DRKG%7CB00J4KEI6E%7CB07PBCRT8F%7CB0FXH9N788&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&hidden-keywords=B006N23MBS%7CB006QV7H1M%7CB006QVAGVK%7CB006T98QDO%7CB006T9AMMM%7CB006T9ANBW%7CB006T9DHGU%7CB006T9DRKG%7CB00J4KEI6E%7CB07PBCRT8F%7CB0FXH9N788&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
-   "4442": {
-    "fp": "مكواه بخار للملابس سويفت من سوكاني|1316.90",
-    "hash": "b30e7a1a397f9bb9",
-    "t": 1798487433.0081913,
-    "asin": "B0922ZC1NZ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0922ZC1NZ?tag=offershunte0f-21",
-    "price": 1316.9,
-    "list_price": null,
-    "disc": 0
-   },
    "4443": {
     "fp": "حبوب قمح الشيكولاته شوكابيك من نستله 375 جم|121.90",
     "hash": "5f5a72676277e226",
@@ -57840,6 +57847,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B08WJLB7GP?th=1&tag=offershunte0f-21",
     "price": 40.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4941": {
+    "fp": "مروحه كهرباييه حايط من ميديا تك بمقاس 46|1749.00",
+    "hash": "4ab9a283091aa7bf",
+    "t": 1798743923.489711,
+    "asin": "B0H2HXCRB1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H2HXCRB1?tag=offershunte0f-21",
+    "price": 1749.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4942": {
+    "fp": "مكواه من فيليبس بتدفق بخار مستمر و قاعده|1534.85",
+    "hash": "c01e309b258fbb62",
+    "t": 1798743923.489711,
+    "asin": "B086KFNMG3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B086KFNMG3?tag=offershunte0f-21",
+    "price": 1534.85,
     "list_price": null,
     "disc": 0
    }
@@ -69102,19 +69131,21 @@
   },
   "B086KFNMG3": {
    "tokens": [
-    "ضمان",
-    "دولي",
-    "خزان",
-    "مياه",
-    "220",
-    "مل",
-    "مع",
+    "مكواه",
+    "من",
+    "فيليبس",
+    "بتدفق",
+    "بخار",
+    "مستمر",
+    "قاعده",
+    "غير",
+    "لاصقه",
     "وظيفه",
-    "كالك",
-    "كلين"
+    "تنظيف",
+    "الكلس"
    ],
-   "price": 1534.0,
-   "t": 1798376129.8076386,
+   "price": 1534.85,
+   "t": 1798743923.489711,
    "asin": "B086KFNMG3"
   },
   "B0BVMX2YP5": {
@@ -78419,6 +78450,32 @@
    "price": 699.0,
    "t": 1798739455.5049098,
    "asin": "B0C19HMH71"
+  },
+  "B0H2HXCRB1": {
+   "tokens": [
+    "مروحه",
+    "كهرباييه",
+    "حايط",
+    "من",
+    "ميديا",
+    "تك",
+    "بمقاس",
+    "46",
+    "سم",
+    "مع",
+    "تحكم",
+    "عن",
+    "بعد",
+    "و3",
+    "سرعات",
+    "ودوران",
+    "تلقايي",
+    "باللون",
+    "الابيض"
+   ],
+   "price": 1749.0,
+   "t": 1798743923.489711,
+   "asin": "B0H2HXCRB1"
   }
  },
  "price_history": {
