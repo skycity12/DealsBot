@@ -14094,7 +14094,7 @@
   },
   "B08WJLBSD8": {
    "price": 260.0,
-   "t": 1798458659.1129034
+   "t": 1798760129.5829115
   },
   "B08DJMJQSQ": {
    "price": 841.0,
@@ -19326,7 +19326,8 @@
   "ساعه كاسيو الاصليه موديل mtp vd02g 1eudf|2392.00": 1798751123.5784333,
   "بينجوين مروحه ستاند دواره رايعه 5 شفرات 18|1254.00": 1798753822.7452765,
   "ميكرويف اورايمو انفرتر 20 لتر|3500.00": 1798758020.0664947,
-  "قلم ميكرونيدلينج قابل للتعديل من بولتيكس 140 دبوس|2000.00": 1798759520.540974
+  "قلم ميكرونيدلينج قابل للتعديل من بولتيكس 140 دبوس|2000.00": 1798759520.540974,
+  "اقراص لغسالات الاطباق من ماكسيل ماجيك 30 قرص|260.00": 1798760123.9232774
  },
  "leads": {
   "posts": {
@@ -19998,7 +19999,9 @@
    "Mego_Reviews/35283": 1798753822.7452765,
    "Deals3alMashy/20319": 1798755585.3165174,
    "Mego_Reviews/35284": 1798758020.0664947,
-   "AmazonEgyptOffers/24853": 1798759520.540974
+   "AmazonEgyptOffers/24853": 1798759520.540974,
+   "Deals3alMashy/20320": 1798760123.9232774,
+   "Deals3alMashy/20321": 1798760123.9232774
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22026,30 +22029,36 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 400,
+    "lead_read.Mego_Reviews": 420,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 400,
-    "lead_new.Deals3alMashy": 1,
-    "lead_read.EgyDiscounts": 360,
+    "lead_read.Deals3alMashy": 420,
+    "lead_new.Deals3alMashy": 3,
+    "lead_read.EgyDiscounts": 378,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 400,
+    "lead_read.AmazonEgyptOffers": 420,
     "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 3,
-    "lead_published.Deals3alMashy": 1,
+    "direct_image_source": 4,
+    "lead_published.Deals3alMashy": 2,
     "direct_grouped": 1,
-    "fb_skipped_cap": 3,
+    "fb_skipped_cap": 4,
     "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "lead_published.AmazonEgyptOffers": 1
+    "direct_single": 3,
+    "lead_published.AmazonEgyptOffers": 1,
+    "skip_on_channel": 1
    }
   },
   "last_run": {
-   "at": "2027-01-01T01:30:26+02:00",
+   "at": "2027-01-01T01:35:37+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "skip_on_channel": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -33485,6 +33494,14 @@
    "AmazonEgyptOffers/24853": {
     "h": "e9a8174254858331",
     "t": 1798759520.540974
+   },
+   "Deals3alMashy/20320": {
+    "h": "7a25371e4b96a6b9",
+    "t": 1798760123.9232774
+   },
+   "Deals3alMashy/20321": {
+    "h": "f9260cc3b69ae684",
+    "t": 1798760123.9232774
    }
   },
   "done": {
@@ -52851,6 +52868,24 @@
       "price": 2000.0
      }
     }
+   },
+   "Deals3alMashy/20320": {
+    "t": 1798760123.9232774,
+    "deals": {
+     "B08WLBKCLK": {
+      "seg": "28df7a869f1eea7f",
+      "price": 120.0
+     }
+    }
+   },
+   "Deals3alMashy/20321": {
+    "t": 1798760123.9232774,
+    "deals": {
+     "B08WJLBSD8": {
+      "seg": "cf4be0d5bb806839",
+      "price": 260.0
+     }
+    }
    }
   },
   "repairs": {
@@ -52890,17 +52925,6 @@
    }
   },
   "published": {
-   "4466": {
-    "fp": "كيس مكرونه اسباجيتي من لمتنا، 1 كجم|29.00",
-    "hash": "f031877d75402c7e",
-    "t": 1798499128.1839595,
-    "asin": "B09SFGV51J",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09SFGV51J?th=1&tag=offershunte0f-21",
-    "price": 29.0,
-    "list_price": 42.0,
-    "disc": 30
-   },
    "4467": {
     "fp": "تيشرت بولو كرودني باكمام قصيره للرجال من جاك|432.00",
     "hash": "846e1c11ec7daed2",
@@ -58389,6 +58413,17 @@
     "price": 2000.0,
     "list_price": null,
     "disc": 0
+   },
+   "4966": {
+    "fp": "اقراص لغسالات الاطباق من ماكسيل ماجيك 30 قرص|260.00",
+    "hash": "a5ba81073c5004a2",
+    "t": 1798760123.9232774,
+    "asin": "B08WJLBSD8",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJLBSD8?tag=offershunte0f-21",
+    "price": 260.0,
+    "list_price": 459.0,
+    "disc": 43
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -71265,16 +71300,17 @@
   },
   "B08WJLBSD8": {
    "tokens": [
+    "اقراص",
+    "لغسالات",
+    "الاطباق",
+    "من",
+    "ماكسيل",
+    "ماجيك",
     "30",
-    "قرص",
-    "غسالات",
-    "اطباق",
-    "maxell",
-    "magic",
-    "30"
+    "قرص"
    ],
    "price": 260.0,
-   "t": 1798458641.461455,
+   "t": 1798760123.9232774,
    "asin": "B08WJLBSD8"
   },
   "B08DJMJQSQ": {
