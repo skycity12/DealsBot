@@ -7405,8 +7405,8 @@
    "t": 1796850442.8427703
   },
   "B08WJJG76M": {
-   "price": 67.5,
-   "t": 1797495078.3504367
+   "price": 67.0,
+   "t": 1798745427.4438343
   },
   "B08WJJP9N3": {
    "price": 67.0,
@@ -15655,6 +15655,10 @@
   "B0DDY7LZVQ": {
    "price": 55.0,
    "t": 1798745147.6404657
+  },
+  "B0HMNM9MRV": {
+   "price": 37.95,
+   "t": 1798745441.6530972
   }
  },
  "fps": {
@@ -19274,7 +19278,9 @@
   "مطحنه طعام كهرباييه من بوش كهربايي، مطحنه طعام|1999.00": 1798744229.6804361,
   "محول ديسبلاي بورت الي hdmi 4k 60 هرتز|369.00": 1798744835.4195213,
   "جاكيت جبردين مبطن بياقه مطويه لاسفل للرجال من|855.00": 1798744835.4195213,
-  "كريم الاستحمام المرطب سمر تويست 250 مل من|55.00": 1798745121.8712275
+  "كريم الاستحمام المرطب سمر تويست 250 مل من|55.00": 1798745121.8712275,
+  "صابون تنظيف فيبا 2 كجم برايحه الليمون|67.00": 1798745420.9701898,
+  "valley greens mushroom 200g|37.95": 1798745420.9701898
  },
  "leads": {
   "posts": {
@@ -19959,7 +19965,9 @@
    "AmazonEgyptOffers/24845": 1798744835.4195213,
    "EgyDiscounts/14754": 1798745121.8712275,
    "AmazonEgyptOffers/24846": 1798745121.8712275,
-   "AmazonEgyptOffers/24847": 1798745121.8712275
+   "AmazonEgyptOffers/24847": 1798745121.8712275,
+   "EgyDiscounts/14755": 1798745420.9701898,
+   "AmazonEgyptOffers/24848": 1798745420.9701898
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21987,23 +21995,23 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 5200,
+    "lead_read.Mego_Reviews": 5220,
     "lead_new.Mego_Reviews": 27,
     "skip_on_channel": 55,
-    "lead_read.Deals3alMashy": 5360,
+    "lead_read.Deals3alMashy": 5380,
     "lead_new.Deals3alMashy": 92,
-    "lead_read.EgyDiscounts": 4522,
-    "lead_new.EgyDiscounts": 30,
-    "lead_read.AmazonEgyptOffers": 5200,
-    "lead_new.AmazonEgyptOffers": 79,
+    "lead_read.EgyDiscounts": 4541,
+    "lead_new.EgyDiscounts": 31,
+    "lead_read.AmazonEgyptOffers": 5220,
+    "lead_new.AmazonEgyptOffers": 83,
     "direct_skip_duplicate_product": 14,
     "direct_split": 80,
-    "direct_image_source": 106,
+    "direct_image_source": 108,
     "lead_published.Deals3alMashy": 59,
-    "direct_single": 111,
-    "fb_skipped_cap": 114,
-    "direct_deferred_run_cap": 54,
-    "lead_published.AmazonEgyptOffers": 33,
+    "direct_single": 113,
+    "fb_skipped_cap": 116,
+    "direct_deferred_run_cap": 57,
+    "lead_published.AmazonEgyptOffers": 34,
     "direct_grouped": 9,
     "direct_image_source_split": 14,
     "direct_skip_quiet": 10,
@@ -22012,13 +22020,13 @@
     "direct_skip_review": 13,
     "direct_skip_fingerprint": 1,
     "direct_skip_no_product": 1,
-    "lead_published.EgyDiscounts": 14,
+    "lead_published.EgyDiscounts": 15,
     "direct_skip_duplicate_caption": 9,
     "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2026-12-31T21:25:55+02:00",
+   "at": "2026-12-31T21:30:53+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -22028,14 +22036,12 @@
     "lead_new.EgyDiscounts": 1,
     "direct_image_source": 2,
     "lead_published.EgyDiscounts": 1,
-    "direct_grouped": 1,
+    "direct_single": 2,
     "fb_skipped_cap": 2,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
-    "skip_on_channel": 1,
+    "lead_new.AmazonEgyptOffers": 4,
     "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "direct_deferred_run_cap": 1
+    "direct_deferred_run_cap": 3
    }
   },
   "block_log": [
@@ -33355,6 +33361,14 @@
    "AmazonEgyptOffers/24847": {
     "h": "28573424a5942dfa",
     "t": 1798745121.8712275
+   },
+   "EgyDiscounts/14755": {
+    "h": "eec21e037ddb4e5b",
+    "t": 1798745420.9701898
+   },
+   "AmazonEgyptOffers/24848": {
+    "h": "cd7021a26f919eb2",
+    "t": 1798745420.9701898
    }
   },
   "done": {
@@ -52457,6 +52471,24 @@
       "price": 55.0
      }
     }
+   },
+   "EgyDiscounts/14755": {
+    "t": 1798745420.9701898,
+    "deals": {
+     "B08WJJG76M": {
+      "seg": "9df1fe653107e4d5",
+      "price": 67.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24848": {
+    "t": 1798745420.9701898,
+    "deals": {
+     "B0HMNM9MRV": {
+      "seg": "db9fd8807c896765",
+      "price": 37.95
+     }
+    }
    }
   },
   "repairs": {
@@ -52496,28 +52528,6 @@
    }
   },
   "published": {
-   "4448": {
-    "fp": "lc واكيكي بنطلون بكسرات بقصه عاديه للنساء|199.00",
-    "hash": "bbf5502a5bddbe8e",
-    "t": 1798492239.9222178,
-    "asin": "B0GXGXNML3",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GXGXNML3?tag=offershunte0f-21",
-    "price": 199.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4449": {
-    "fp": "كاميرا مراقبه منزليه c110 2k 3mp من تابو،|999.00",
-    "hash": "ba977a196aba9f14",
-    "t": 1798492530.506955,
-    "asin": "B08ZNRFQBM",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08ZNRFQBM?tag=offershunte0f-21",
-    "price": 999.0,
-    "list_price": 1918.0,
-    "disc": 47
-   },
    "4450": {
     "fp": "وعاء غسيل ارز فولاذ مقاوم للصدا، 180 سم،|210.00",
     "hash": "38790ba77586b54f",
@@ -57993,6 +58003,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DDY7LZVQ?tag=offershunte0f-21",
     "price": 55.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4948": {
+    "fp": "صابون تنظيف فيبا 2 كجم برايحه الليمون|67.00",
+    "hash": "71539362e92e108d",
+    "t": 1798745420.9701898,
+    "asin": "B08WJJG76M",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJJG76M?th=1&tag=offershunte0f-21",
+    "price": 67.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4949": {
+    "fp": "valley greens mushroom 200g|37.95",
+    "hash": "d39835c602dea216",
+    "t": 1798745420.9701898,
+    "asin": "B0HMNM9MRV",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HMNM9MRV?tag=offershunte0f-21",
+    "price": 37.95,
     "list_price": null,
     "disc": 0
    }
@@ -78682,6 +78714,30 @@
    "price": 55.0,
    "t": 1798745121.8712275,
    "asin": "B0DDY7LZVQ"
+  },
+  "B08WJJG76M": {
+   "tokens": [
+    "صابون",
+    "تنظيف",
+    "فيبا",
+    "كجم",
+    "برايحه",
+    "الليمون"
+   ],
+   "price": 67.0,
+   "t": 1798745420.9701898,
+   "asin": "B08WJJG76M"
+  },
+  "B0HMNM9MRV": {
+   "tokens": [
+    "valley",
+    "greens",
+    "mushroom",
+    "200g"
+   ],
+   "price": 37.95,
+   "t": 1798745420.9701898,
+   "asin": "B0HMNM9MRV"
   }
  },
  "price_history": {
