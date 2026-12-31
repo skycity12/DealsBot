@@ -126,7 +126,7 @@
   },
   "B0DWLVD4HN": {
    "price": 48.0,
-   "t": 1796389892.41484
+   "t": 1798717524.4480698
   },
   "B09DG9YK7G": {
    "price": 69.0,
@@ -19105,7 +19105,8 @@
   "فاتيكا بخاخ جسم سبايس هيز 240 مل من|119.99": 1798712130.3687897,
   "معطر جسم بيرلز بودي سبلاش برايحه الزهور المنعشه،|119.99": 1798712422.761683,
   "جلاميفيل انابيل بخاخ سيبم للبشره المعرضه للحبوب 200|250.00": 1798712726.226476,
-  "طقم سكاكين كامل من ترامونتينا 9 قطع شفرات|999.00": 1798716028.6867807
+  "طقم سكاكين كامل من ترامونتينا 9 قطع شفرات|999.00": 1798716028.6867807,
+  "ساعه يد سمارت للاطفال|48.00": 1798717519.6823373
  },
  "leads": {
   "posts": {
@@ -19827,7 +19828,8 @@
    "EgyDiscounts/14736": 1798713039.0525277,
    "EgyDiscounts/14737": 1798714825.8958771,
    "Mego_Reviews/35264": 1798716928.5064557,
-   "AmazonEgyptOffers/24823": 1798716028.6867807
+   "AmazonEgyptOffers/24823": 1798716028.6867807,
+   "Mego_Reviews/35265": 1798717519.6823373
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21855,28 +21857,28 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 3340,
-    "lead_new.Mego_Reviews": 16,
+    "lead_read.Mego_Reviews": 3360,
+    "lead_new.Mego_Reviews": 17,
     "skip_on_channel": 32,
-    "lead_read.Deals3alMashy": 3500,
+    "lead_read.Deals3alMashy": 3520,
     "lead_new.Deals3alMashy": 53,
-    "lead_read.EgyDiscounts": 2843,
+    "lead_read.EgyDiscounts": 2860,
     "lead_new.EgyDiscounts": 11,
-    "lead_read.AmazonEgyptOffers": 3340,
+    "lead_read.AmazonEgyptOffers": 3360,
     "lead_new.AmazonEgyptOffers": 49,
     "direct_skip_duplicate_product": 12,
     "direct_split": 48,
-    "direct_image_source": 50,
+    "direct_image_source": 51,
     "lead_published.Deals3alMashy": 33,
-    "direct_single": 55,
-    "fb_skipped_cap": 57,
+    "direct_single": 56,
+    "fb_skipped_cap": 58,
     "direct_deferred_run_cap": 39,
     "lead_published.AmazonEgyptOffers": 17,
     "direct_grouped": 4,
     "direct_image_source_split": 9,
     "direct_skip_quiet": 10,
     "direct_edited_reprocess": 7,
-    "lead_published.Mego_Reviews": 6,
+    "lead_published.Mego_Reviews": 7,
     "direct_skip_review": 6,
     "direct_skip_fingerprint": 1,
     "direct_skip_no_product": 1,
@@ -21884,10 +21886,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T13:40:30+02:00",
+   "at": "2026-12-31T13:45:33+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
@@ -32893,6 +32899,10 @@
    "AmazonEgyptOffers/24823": {
     "h": "3836c5ae9eb118f5",
     "t": 1798716028.6867807
+   },
+   "Mego_Reviews/35265": {
+    "h": "4a2606eb01d87de8",
+    "t": 1798717519.6823373
    }
   },
   "done": {
@@ -51203,6 +51213,15 @@
       "price": 999.0
      }
     }
+   },
+   "Mego_Reviews/35265": {
+    "t": 1798717519.6823373,
+    "deals": {
+     "B0DWLVD4HN": {
+      "seg": "2539e42eee2bf71a",
+      "price": 48.0
+     }
+    }
    }
   },
   "repairs": {
@@ -51242,17 +51261,6 @@
    }
   },
   "published": {
-   "4387": {
-    "fp": "فريكه الضحي 500 جرام|63.00",
-    "hash": "40f122b3e2ffcddc",
-    "t": 1798464632.1303275,
-    "asin": "B087CNRD8W",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B087CNRD8W?th=1&tag=offershunte0f-21",
-    "price": 63.0,
-    "list_price": 79.0,
-    "disc": 20
-   },
    "4388": {
     "fp": null,
     "hash": "45da23628b425b1e",
@@ -56739,6 +56747,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08B8YJHGQ?tag=offershunte0f-21",
     "price": 999.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4887": {
+    "fp": "ساعه يد سمارت للاطفال|48.00",
+    "hash": "a3c0442a171fd0e2",
+    "t": 1798717519.6823373,
+    "asin": "B0DWLVD4HN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DWLVD4HN?th=1&tag=offershunte0f-21",
+    "price": 48.0,
     "list_price": null,
     "disc": 0
    }
@@ -76833,6 +76852,17 @@
    "price": 250.0,
    "t": 1798712726.226476,
    "asin": "B0HN3FMYZN"
+  },
+  "B0DWLVD4HN": {
+   "tokens": [
+    "ساعه",
+    "يد",
+    "سمارت",
+    "للاطفال"
+   ],
+   "price": 48.0,
+   "t": 1798717519.6823373,
+   "asin": "B0DWLVD4HN"
   }
  },
  "price_history": {
