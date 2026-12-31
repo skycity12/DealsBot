@@ -15639,6 +15639,14 @@
   "B07FXRK543": {
    "price": 1999.0,
    "t": 1798744237.295617
+  },
+  "B08DNQGHWM": {
+   "price": 369.0,
+   "t": 1798744850.4666939
+  },
+  "B0DK3MXPRZ": {
+   "price": 855.0,
+   "t": 1798744861.0703986
   }
  },
  "fps": {
@@ -19255,11 +19263,12 @@
   "حلو الشام ام علي بالمكسرات 150 جم|49.00": 1798741222.7013614,
   "مروحه كهرباييه حايط من ميديا تك بمقاس 46|1749.00": 1798743923.489711,
   "مكواه من فيليبس بتدفق بخار مستمر و قاعده|1534.85": 1798743923.489711,
-  "مطحنه طعام كهرباييه من بوش كهربايي، مطحنه طعام|1999.00": 1798744229.6804361
+  "مطحنه طعام كهرباييه من بوش كهربايي، مطحنه طعام|1999.00": 1798744229.6804361,
+  "محول ديسبلاي بورت الي hdmi 4k 60 هرتز|369.00": 1798744835.4195213,
+  "جاكيت جبردين مبطن بياقه مطويه لاسفل للرجال من|855.00": 1798744835.4195213
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35148": 1798485328.8152509,
    "EgyDiscounts/14660": 1798486532.6465433,
    "AmazonEgyptOffers/24668": 1798487433.0081913,
    "AmazonEgyptOffers/24669": 1798487433.0081913,
@@ -19936,7 +19945,9 @@
    "AmazonEgyptOffers/24840": 1798743923.489711,
    "AmazonEgyptOffers/24841": 1798743923.489711,
    "AmazonEgyptOffers/24842": 1798744229.6804361,
-   "AmazonEgyptOffers/24843": 1798744229.6804361
+   "AmazonEgyptOffers/24843": 1798744835.4195213,
+   "AmazonEgyptOffers/24844": 1798744835.4195213,
+   "AmazonEgyptOffers/24845": 1798744835.4195213
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21964,27 +21975,27 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 5160,
+    "lead_read.Mego_Reviews": 5180,
     "lead_new.Mego_Reviews": 27,
-    "skip_on_channel": 53,
-    "lead_read.Deals3alMashy": 5320,
+    "skip_on_channel": 54,
+    "lead_read.Deals3alMashy": 5340,
     "lead_new.Deals3alMashy": 92,
-    "lead_read.EgyDiscounts": 4484,
+    "lead_read.EgyDiscounts": 4503,
     "lead_new.EgyDiscounts": 29,
-    "lead_read.AmazonEgyptOffers": 5160,
-    "lead_new.AmazonEgyptOffers": 71,
+    "lead_read.AmazonEgyptOffers": 5180,
+    "lead_new.AmazonEgyptOffers": 76,
     "direct_skip_duplicate_product": 14,
     "direct_split": 80,
-    "direct_image_source": 102,
+    "direct_image_source": 104,
     "lead_published.Deals3alMashy": 59,
-    "direct_single": 108,
-    "fb_skipped_cap": 110,
-    "direct_deferred_run_cap": 51,
-    "lead_published.AmazonEgyptOffers": 30,
+    "direct_single": 110,
+    "fb_skipped_cap": 112,
+    "direct_deferred_run_cap": 53,
+    "lead_published.AmazonEgyptOffers": 32,
     "direct_grouped": 8,
     "direct_image_source_split": 14,
     "direct_skip_quiet": 10,
-    "direct_edited_reprocess": 10,
+    "direct_edited_reprocess": 11,
     "lead_published.Mego_Reviews": 14,
     "direct_skip_review": 13,
     "direct_skip_fingerprint": 1,
@@ -21995,7 +22006,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T21:15:28+02:00",
+   "at": "2026-12-31T21:21:10+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -22003,8 +22014,15 @@
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
+    "direct_edited_reprocess": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 5,
+    "skip_on_channel": 1,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -33302,8 +33320,16 @@
     "t": 1798744229.6804361
    },
    "AmazonEgyptOffers/24843": {
-    "h": "d213a52ed7ada697",
-    "t": 1798744229.6804361
+    "h": "0baef983ba5beab2",
+    "t": 1798744835.4195213
+   },
+   "AmazonEgyptOffers/24844": {
+    "h": "4c538715d79de512",
+    "t": 1798744835.4195213
+   },
+   "AmazonEgyptOffers/24845": {
+    "h": "372be425d3cfd7e2",
+    "t": 1798744835.4195213
    }
   },
   "done": {
@@ -52354,11 +52380,29 @@
     }
    },
    "AmazonEgyptOffers/24843": {
-    "t": 1798744229.6804361,
+    "t": 1798744835.4195213,
     "deals": {
      "B0B3Y9G7CB": {
-      "seg": "b90429bc4cfa3aae",
+      "seg": "0e4cca6718fade5b",
       "price": 423.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24844": {
+    "t": 1798744835.4195213,
+    "deals": {
+     "B08DNQGHWM": {
+      "seg": "88ae620999b21ed6",
+      "price": 369.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24845": {
+    "t": 1798744835.4195213,
+    "deals": {
+     "B0DK3MXPRZ": {
+      "seg": "1d2677fe67085bc7",
+      "price": 855.0
      }
     }
    }
@@ -52400,28 +52444,6 @@
    }
   },
   "published": {
-   "4444": {
-    "fp": "شاي اسود من العروسه 40 جم عبوه من|17.98",
-    "hash": "4c6f081f4d6f7ce6",
-    "t": 1798487725.807379,
-    "asin": "B0FKK54DTQ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FKK54DTQ?tag=offershunte0f-21",
-    "price": 17.98,
-    "list_price": null,
-    "disc": 0
-   },
-   "4445": {
-    "fp": "بنطلون رياضي نسايي كلاسيك من وايت كلاسيك ستور|240.00",
-    "hash": "f1895230d19f06db",
-    "t": 1798488029.313671,
-    "asin": "B0HP6D19WY",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0HP6D19WY?th=1&psc=1&tag=offershunte0f-21",
-    "price": 240.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4446": {
     "fp": "فلاشه بسعه 64 جيجابايت من هيكسيمي ضمان لمده|269.00",
     "hash": "efdcb7e5ad8ed607",
@@ -57897,6 +57919,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B07FXRK543?tag=offershunte0f-21",
     "price": 1999.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4944": {
+    "fp": "محول ديسبلاي بورت الي hdmi 4k 60 هرتز|369.00",
+    "hash": "822df15f3591a26f",
+    "t": 1798744835.4195213,
+    "asin": "B08DNQGHWM",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08DNQGHWM?tag=offershunte0f-21",
+    "price": 369.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4945": {
+    "fp": "جاكيت جبردين مبطن بياقه مطويه لاسفل للرجال من|855.00",
+    "hash": "b963aa4a7ba2db67",
+    "t": 1798744835.4195213,
+    "asin": "B0DK3MXPRZ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DK3MXPRZ?tag=offershunte0f-21",
+    "price": 855.0,
     "list_price": null,
     "disc": 0
    }
@@ -78521,6 +78565,53 @@
    "price": 1999.0,
    "t": 1798744229.6804361,
    "asin": "B07FXRK543"
+  },
+  "B08DNQGHWM": {
+   "tokens": [
+    "محول",
+    "ديسبلاي",
+    "بورت",
+    "الي",
+    "hdmi",
+    "4k",
+    "60",
+    "هرتز",
+    "ذكر",
+    "انثي",
+    "توصيل",
+    "طاقه",
+    "سلك",
+    "فيديو",
+    "لشاشه",
+    "التلفزيون",
+    "hd",
+    "عاليه",
+    "الدقه",
+    "وجهاز",
+    "العرض",
+    "عدد",
+    "المنافذ",
+    "نحاس"
+   ],
+   "price": 369.0,
+   "t": 1798744835.4195213,
+   "asin": "B08DNQGHWM"
+  },
+  "B0DK3MXPRZ": {
+   "tokens": [
+    "جاكيت",
+    "جبردين",
+    "مبطن",
+    "بياقه",
+    "مطويه",
+    "لاسفل",
+    "للرجال",
+    "من",
+    "اندورا"
+   ],
+   "price": 855.0,
+   "t": 1798744835.4195213,
+   "asin": "B0DK3MXPRZ"
   }
  },
  "price_history": {
