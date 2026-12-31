@@ -15583,6 +15583,14 @@
   "B0BXLRJHCH": {
    "price": 101.65,
    "t": 1798725935.246082
+  },
+  "B0F2G41HBT": {
+   "price": 1905.0,
+   "t": 1798726231.45978
+  },
+  "grp:946255c0886ba37d": {
+   "price": 1.0,
+   "t": 1798726242.000016
   }
  },
  "fps": {
@@ -19176,12 +19184,11 @@
   "ملح سبا بالزبادي من بوبانا، 300 جم|34.00": 1798725049.669008,
   "سماعه wiwu airbuds pro 2f|699.00": 1798725643.591434,
   "كريم كراميل من حلو الشام 160 جم|49.45": 1798725643.591434,
-  "كريم بلسم سكاي من هربل ايسنسز 1 لتر|101.65": 1798725928.6995358
+  "كريم بلسم سكاي من هربل ايسنسز 1 لتر|101.65": 1798725928.6995358,
+  "حذاء التيميت شو 2 0 للرجال من اديداس|1905.00": 1798726225.3673556
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19975": 1798466744.5562997,
-   "AmazonEgyptOffers/24650": 1798466744.5562997,
    "Deals3alMashy/19976": 1798467360.9990857,
    "Deals3alMashy/19977": 1798467360.9990857,
    "Deals3alMashy/19978": 1798467645.9358015,
@@ -19874,7 +19881,9 @@
    "AmazonEgyptOffers/24831": 1798725643.591434,
    "AmazonEgyptOffers/24832": 1798725643.591434,
    "AmazonEgyptOffers/24833": 1798725928.6995358,
-   "AmazonEgyptOffers/24834": 1798725928.6995358
+   "AmazonEgyptOffers/24834": 1798725928.6995358,
+   "Deals3alMashy/20287": 1798726225.3673556,
+   "Deals3alMashy/20288": 1798726225.3673556
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21902,24 +21911,24 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 3920,
+    "lead_read.Mego_Reviews": 3940,
     "lead_new.Mego_Reviews": 21,
     "skip_on_channel": 40,
-    "lead_read.Deals3alMashy": 4080,
-    "lead_new.Deals3alMashy": 61,
-    "lead_read.EgyDiscounts": 3350,
+    "lead_read.Deals3alMashy": 4100,
+    "lead_new.Deals3alMashy": 63,
+    "lead_read.EgyDiscounts": 3368,
     "lead_new.EgyDiscounts": 13,
-    "lead_read.AmazonEgyptOffers": 3920,
+    "lead_read.AmazonEgyptOffers": 3940,
     "lead_new.AmazonEgyptOffers": 61,
     "direct_skip_duplicate_product": 12,
     "direct_split": 52,
-    "direct_image_source": 67,
-    "lead_published.Deals3alMashy": 38,
-    "direct_single": 71,
-    "fb_skipped_cap": 74,
+    "direct_image_source": 69,
+    "lead_published.Deals3alMashy": 40,
+    "direct_single": 72,
+    "fb_skipped_cap": 76,
     "direct_deferred_run_cap": 40,
     "lead_published.AmazonEgyptOffers": 24,
-    "direct_grouped": 6,
+    "direct_grouped": 7,
     "direct_image_source_split": 10,
     "direct_skip_quiet": 10,
     "direct_edited_reprocess": 8,
@@ -21932,21 +21941,21 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T16:05:42+02:00",
+   "at": "2026-12-31T16:10:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 1,
+    "fb_skipped_cap": 2,
+    "direct_grouped": 1,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "skip_on_channel": 1,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -33046,6 +33055,14 @@
    "AmazonEgyptOffers/24834": {
     "h": "3e0a884378acf815",
     "t": 1798725928.6995358
+   },
+   "Deals3alMashy/20287": {
+    "h": "9d9bbd6d10994020",
+    "t": 1798726225.3673556
+   },
+   "Deals3alMashy/20288": {
+    "h": "c0062e732973df72",
+    "t": 1798726225.3673556
    }
   },
   "done": {
@@ -51589,6 +51606,24 @@
       "price": 101.65
      }
     }
+   },
+   "Deals3alMashy/20287": {
+    "t": 1798726225.3673556,
+    "deals": {
+     "B0F2G41HBT": {
+      "seg": "da1a6bf83ac376bb",
+      "price": 1905.0
+     }
+    }
+   },
+   "Deals3alMashy/20288": {
+    "t": 1798726225.3673556,
+    "deals": {
+     "grp:946255c0886ba37d": {
+      "seg": "566c1b4fa9a57b4b",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -51628,28 +51663,6 @@
    }
   },
   "published": {
-   "4405": {
-    "fp": "منظف ارضيات ماكسيل ماجيك 1 لتر|40.00",
-    "hash": "81384863a3ac0ccc",
-    "t": 1798469431.3526094,
-    "asin": "B08WJLB7GP",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B08WJLB7GP?th=1&tag=offershunte0f-21",
-    "price": 40.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4406": {
-    "fp": "فوج نابليون عطر بخاخ للجسم للرجال يدوم طويلا|100.00",
-    "hash": "27e403143aabb477",
-    "t": 1798470929.8038664,
-    "asin": "B00G4UHN3C",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B00G4UHN3C?th=1&tag=offershunte0f-21",
-    "price": 100.0,
-    "list_price": 142.0,
-    "disc": 29
-   },
    "4407": {
     "fp": "مكمل ميلاتونين 60 قطعه من مايفي سليب لنوم|308.00",
     "hash": "b7eddc9e1b33bf43",
@@ -57125,6 +57138,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0BXLRJHCH?tag=offershunte0f-21",
     "price": 101.65,
+    "list_price": null,
+    "disc": 0
+   },
+   "4905": {
+    "fp": "حذاء التيميت شو 2 0 للرجال من اديداس|1905.00",
+    "hash": "175681fe7fccb1f9",
+    "t": 1798726225.3673556,
+    "asin": "B0F2G41HBT",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F2G41HBT?th=1&psc=1&tag=offershunte0f-21",
+    "price": 1905.0,
+    "list_price": 4559.0,
+    "disc": 58
+   },
+   "4906": {
+    "fp": null,
+    "hash": "ab2a3b1607ae80d6",
+    "t": 1798726225.3673556,
+    "asin": "grp:946255c0886ba37d",
+    "img": "source",
+    "link": "https://www.amazon.eg/-/en/promotion/psp/A3N4XOF1QVELBJ?tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
@@ -77436,6 +77471,19 @@
    "price": 101.65,
    "t": 1798725928.6995358,
    "asin": "B0BXLRJHCH"
+  },
+  "B0F2G41HBT": {
+   "tokens": [
+    "حذاء",
+    "التيميت",
+    "شو",
+    "للرجال",
+    "من",
+    "اديداس"
+   ],
+   "price": 1905.0,
+   "t": 1798726225.3673556,
+   "asin": "B0F2G41HBT"
   }
  },
  "price_history": {
