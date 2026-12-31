@@ -15695,6 +15695,14 @@
   "B0FJ2F3DDC": {
    "price": 1543.92,
    "t": 1798760744.3963175
+  },
+  "B0D9HSFN4J": {
+   "price": 2986.56,
+   "t": 1798761033.443281
+  },
+  "B084QZ2RSL": {
+   "price": 2637.32,
+   "t": 1798761044.8295004
   }
  },
  "fps": {
@@ -19332,12 +19340,12 @@
   "ميكرويف اورايمو انفرتر 20 لتر|3500.00": 1798758020.0664947,
   "قلم ميكرونيدلينج قابل للتعديل من بولتيكس 140 دبوس|2000.00": 1798759520.540974,
   "اقراص لغسالات الاطباق من ماكسيل ماجيك 30 قرص|260.00": 1798760123.9232774,
-  "lattafa fire on ice eau de parfum for|1543.92": 1798760722.8360946
+  "lattafa fire on ice eau de parfum for|1543.92": 1798760722.8360946,
+  "بيبي ليس كيرل سيكريت لايت مكواه تجعيد الي،|2986.56": 1798761023.6823463,
+  "بيبي ليس مكواه موجات عميقه طلاء سيراميك، 3|2637.32": 1798761023.6823463
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20029": 1798501828.4853635,
-   "AmazonEgyptOffers/24684": 1798501828.4853635,
    "Deals3alMashy/20030": 1798502142.0930047,
    "Deals3alMashy/20031": 1798502142.0930047,
    "Deals3alMashy/20032": 1798502142.0930047,
@@ -20007,7 +20015,10 @@
    "Deals3alMashy/20322": 1798760426.4346428,
    "Deals3alMashy/20323": 1798760426.4346428,
    "Deals3alMashy/20324": 1798760722.8360946,
-   "AmazonEgyptOffers/24854": 1798760722.8360946
+   "AmazonEgyptOffers/24854": 1798760722.8360946,
+   "AmazonEgyptOffers/24855": 1798761023.6823463,
+   "AmazonEgyptOffers/24856": 1798761023.6823463,
+   "AmazonEgyptOffers/24857": 1798761023.6823463
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22035,42 +22046,43 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 460,
+    "lead_read.Mego_Reviews": 480,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 460,
+    "lead_read.Deals3alMashy": 480,
     "lead_new.Deals3alMashy": 7,
-    "lead_read.EgyDiscounts": 414,
+    "lead_read.EgyDiscounts": 432,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 460,
-    "lead_new.AmazonEgyptOffers": 8,
-    "direct_image_source": 8,
+    "lead_read.AmazonEgyptOffers": 480,
+    "lead_new.AmazonEgyptOffers": 12,
+    "direct_image_source": 10,
     "lead_published.Deals3alMashy": 5,
     "direct_grouped": 1,
-    "fb_skipped_cap": 8,
+    "fb_skipped_cap": 10,
     "lead_published.Mego_Reviews": 1,
-    "direct_single": 7,
-    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 9,
+    "lead_published.AmazonEgyptOffers": 4,
     "skip_on_channel": 1,
-    "direct_deferred_run_cap": 7
+    "direct_deferred_run_cap": 8,
+    "direct_skip_duplicate_product": 1
    }
   },
   "last_run": {
-   "at": "2027-01-01T01:46:01+02:00",
+   "at": "2027-01-01T01:50:54+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 5,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 4
+    "lead_new.AmazonEgyptOffers": 4,
+    "direct_skip_duplicate_product": 1,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -33526,6 +33538,18 @@
    "AmazonEgyptOffers/24854": {
     "h": "43eb93ac5cde6887",
     "t": 1798760722.8360946
+   },
+   "AmazonEgyptOffers/24855": {
+    "h": "c8be6ee57d7c370a",
+    "t": 1798761023.6823463
+   },
+   "AmazonEgyptOffers/24856": {
+    "h": "c08886680e5f1aa9",
+    "t": 1798761023.6823463
+   },
+   "AmazonEgyptOffers/24857": {
+    "h": "93cc17ee1fc0bedc",
+    "t": 1798761023.6823463
    }
   },
   "done": {
@@ -52946,6 +52970,33 @@
       "price": 1543.92
      }
     }
+   },
+   "AmazonEgyptOffers/24855": {
+    "t": 1798761023.6823463,
+    "deals": {
+     "B0CH91DD6H": {
+      "seg": "10f70b14b00ea38d",
+      "price": 2436.48
+     }
+    }
+   },
+   "AmazonEgyptOffers/24856": {
+    "t": 1798761023.6823463,
+    "deals": {
+     "B0D9HSFN4J": {
+      "seg": "94f1dcdaa3af2e48",
+      "price": 2986.56
+     }
+    }
+   },
+   "AmazonEgyptOffers/24857": {
+    "t": 1798761023.6823463,
+    "deals": {
+     "B084QZ2RSL": {
+      "seg": "482997095add85a0",
+      "price": 2637.32
+     }
+    }
    }
   },
   "repairs": {
@@ -52985,28 +53036,6 @@
    }
   },
   "published": {
-   "4471": {
-    "fp": "قميص كاجوال بقصه عاديه منسوج برقبه بولو واكمام|417.00",
-    "hash": "119a786697fe523a",
-    "t": 1798501528.5046158,
-    "asin": "B07XG97K9F",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07XG97K9F?th=1&psc=1&tag=offershunte0f-21",
-    "price": 417.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4472": {
-    "fp": "ديفاكتو تيشرت بولو كاجوال للرجال بقصه عاديه ورقبه|437.00",
-    "hash": "6bf7671cc9268082",
-    "t": 1798501528.5046158,
-    "asin": "B07X41YS7P",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07X41YS7P?tag=offershunte0f-21",
-    "price": 437.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4473": {
     "fp": "بن العبد ساده فاتح، 40 جرام|287.97",
     "hash": "3ebeb2e622cd0289",
@@ -58482,6 +58511,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FJ2F3DDC?tag=offershunte0f-21",
     "price": 1543.92,
+    "list_price": null,
+    "disc": 0
+   },
+   "4971": {
+    "fp": "بيبي ليس كيرل سيكريت لايت مكواه تجعيد الي،|2986.56",
+    "hash": "0354ccb2b959ccc7",
+    "t": 1798761023.6823463,
+    "asin": "B0D9HSFN4J",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D9HSFN4J?tag=offershunte0f-21",
+    "price": 2986.56,
+    "list_price": null,
+    "disc": 0
+   },
+   "4972": {
+    "fp": "بيبي ليس مكواه موجات عميقه طلاء سيراميك، 3|2637.32",
+    "hash": "9673b64405413a91",
+    "t": 1798761023.6823463,
+    "asin": "B084QZ2RSL",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B084QZ2RSL?tag=offershunte0f-21",
+    "price": 2637.32,
     "list_price": null,
     "disc": 0
    }
@@ -79403,6 +79454,43 @@
    "price": 1543.92,
    "t": 1798760722.8360946,
    "asin": "B0FJ2F3DDC"
+  },
+  "B0D9HSFN4J": {
+   "tokens": [
+    "بيبي",
+    "ليس",
+    "كيرل",
+    "سيكريت",
+    "لايت",
+    "مكواه",
+    "تجعيد",
+    "الي",
+    "اداه",
+    "تصفيف",
+    "شعر",
+    "سريعه",
+    "وسهله"
+   ],
+   "price": 2986.56,
+   "t": 1798761023.6823463,
+   "asin": "B0D9HSFN4J"
+  },
+  "B084QZ2RSL": {
+   "tokens": [
+    "بيبي",
+    "ليس",
+    "مكواه",
+    "موجات",
+    "عميقه",
+    "طلاء",
+    "سيراميك",
+    "اعدادات",
+    "لدرجه",
+    "الحراره"
+   ],
+   "price": 2637.32,
+   "t": 1798761023.6823463,
+   "asin": "B084QZ2RSL"
   }
  },
  "price_history": {
