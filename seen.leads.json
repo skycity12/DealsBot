@@ -2949,8 +2949,8 @@
    "t": 1796223271.4434237
   },
   "B08WJS8BD1": {
-   "price": 65.0,
-   "t": 1798303564.785058
+   "price": 64.0,
+   "t": 1798697451.3606617
   },
   "B0HHP3RYG1": {
    "price": 177.99,
@@ -18985,7 +18985,8 @@
   "ببلاش تيشرت عصري برقبه دايريه ضيقه للنساء من|233.00": 1798673131.295434,
   "سيكا جل كريم من سورالون|221.00": 1798673456.0745826,
   "ببلاش تيشيرت مزين برسومات للنساء من لي فايس|298.00": 1798673456.0745826,
-  "شاحن من انكر بمنفذ usb متوافق مع ايفون|399.00": 1798673739.868654
+  "شاحن من انكر بمنفذ usb متوافق مع ايفون|399.00": 1798673739.868654,
+  "لبن خالي الدسم من جهينه، 1 5 لتر|64.00": 1798697445.2041502
  },
  "leads": {
   "posts": {
@@ -19699,7 +19700,8 @@
    "Mego_Reviews/35256": 1798684227.3240213,
    "Mego_Reviews/35257": 1798685130.9693608,
    "Mego_Reviews/35258": 1798686928.534628,
-   "Mego_Reviews/35259": 1798693533.9533947
+   "Mego_Reviews/35259": 1798693533.9533947,
+   "Mego_Reviews/35260": 1798697445.2041502
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21727,35 +21729,39 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 1980,
-    "lead_new.Mego_Reviews": 9,
+    "lead_read.Mego_Reviews": 2000,
+    "lead_new.Mego_Reviews": 10,
     "skip_on_channel": 10,
-    "lead_read.Deals3alMashy": 2080,
+    "lead_read.Deals3alMashy": 2100,
     "lead_new.Deals3alMashy": 26,
-    "lead_read.EgyDiscounts": 1687,
+    "lead_read.EgyDiscounts": 1704,
     "lead_new.EgyDiscounts": 2,
-    "lead_read.AmazonEgyptOffers": 1980,
+    "lead_read.AmazonEgyptOffers": 2000,
     "lead_new.AmazonEgyptOffers": 25,
     "direct_skip_duplicate_product": 10,
     "direct_split": 16,
-    "direct_image_source": 25,
+    "direct_image_source": 26,
     "lead_published.Deals3alMashy": 18,
-    "direct_single": 25,
-    "fb_skipped_cap": 27,
+    "direct_single": 26,
+    "fb_skipped_cap": 28,
     "direct_deferred_run_cap": 18,
     "lead_published.AmazonEgyptOffers": 8,
     "direct_grouped": 2,
     "direct_image_source_split": 2,
     "direct_skip_quiet": 10,
     "direct_edited_reprocess": 2,
-    "lead_published.Mego_Reviews": 1
+    "lead_published.Mego_Reviews": 2
    }
   },
   "last_run": {
-   "at": "2026-12-31T08:05:43+02:00",
+   "at": "2026-12-31T08:11:00+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
@@ -32597,6 +32603,10 @@
    "Mego_Reviews/35259": {
     "h": "f004a8fde1dcc2e7",
     "t": 1798693533.9533947
+   },
+   "Mego_Reviews/35260": {
+    "h": "a71e600d53a3fd65",
+    "t": 1798697445.2041502
    }
   },
   "done": {
@@ -50495,6 +50505,15 @@
       "price": 252.0
      }
     }
+   },
+   "Mego_Reviews/35260": {
+    "t": 1798697445.2041502,
+    "deals": {
+     "B08WJS8BD1": {
+      "seg": "922d496734f0ef6f",
+      "price": 64.0
+     }
+    }
    }
   },
   "repairs": {
@@ -50534,17 +50553,6 @@
    }
   },
   "published": {
-   "4355": {
-    "fp": "شاور جل ديفا 4 لتر|234.00",
-    "hash": "cff1a2f37f3e4bff",
-    "t": 1798438527.3951674,
-    "asin": "B0D6TMC1BZ",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0D6TMC1BZ?tag=offershunte0f-21",
-    "price": 234.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4356": {
     "fp": "12 8 4 سنه اتوفر كميه|221.00",
     "hash": "95aeb911bec49802",
@@ -56031,6 +56039,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FL9QHZ43?th=1&tag=offershunte0f-21",
     "price": 252.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4855": {
+    "fp": "لبن خالي الدسم من جهينه، 1 5 لتر|64.00",
+    "hash": "370c382c470bb6bf",
+    "t": 1798697445.2041502,
+    "asin": "B08WJS8BD1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJS8BD1?th=1&tag=offershunte0f-21",
+    "price": 64.0,
     "list_price": null,
     "disc": 0
    }
@@ -65936,13 +65955,14 @@
   "B08WJS8BD1": {
    "tokens": [
     "لبن",
-    "جهينه",
     "خالي",
     "الدسم",
+    "من",
+    "جهينه",
     "لتر"
    ],
-   "price": 65.0,
-   "t": 1798303540.0965729,
+   "price": 64.0,
+   "t": 1798697445.2041502,
    "asin": "B08WJS8BD1"
   },
   "B0FL9SMK3K": {
