@@ -15551,6 +15551,14 @@
   "B0BPS4RNWW": {
    "price": 6999.0,
    "t": 1798720534.111152
+  },
+  "B0DGV2SVVJ": {
+   "price": 220.0,
+   "t": 1798721731.2222998
+  },
+  "B0CN9NZGP3": {
+   "price": 7780.0,
+   "t": 1798721745.2447627
   }
  },
  "fps": {
@@ -19135,15 +19143,12 @@
   "ابيض ب 1 313ج|1313.00": 1798718439.152719,
   "مشط توزيع زيت الشعر مع موزع زيت قابل|114.00": 1798719940.3895636,
   "جل مرطب ليلك 50 مل|115.00": 1798719940.3895636,
-  "جهاز طهي ارز رقمي 5000 سيريز سعه 1|6999.00": 1798720528.7165158
+  "جهاز طهي ارز رقمي 5000 سيريز سعه 1|6999.00": 1798720528.7165158,
+  "شاحن 30 وات من wiwu|220.00": 1798721725.654595,
+  "طقم اواني الطبخ من توب شيف، مصنوع من|7780.00": 1798721725.654595
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35133": 1798462227.7840521,
-   "Deals3alMashy/19956": 1798462227.7840521,
-   "Deals3alMashy/19957": 1798462527.6051877,
-   "Deals3alMashy/19958": 1798462527.6051877,
-   "Deals3alMashy/19959": 1798462527.6051877,
    "Deals3alMashy/19960": 1798462830.9530356,
    "Deals3alMashy/19961": 1798462830.9530356,
    "EgyDiscounts/14643": 1798463129.5972552,
@@ -19847,7 +19852,9 @@
    "Deals3alMashy/20281": 1798719940.3895636,
    "Deals3alMashy/20282": 1798720243.680391,
    "Deals3alMashy/20283": 1798720243.680391,
-   "Deals3alMashy/20284": 1798720528.7165158
+   "Deals3alMashy/20284": 1798720528.7165158,
+   "Mego_Reviews/35267": 1798721725.654595,
+   "Deals3alMashy/20285": 1798721725.654595
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21875,28 +21882,28 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 3620,
-    "lead_new.Mego_Reviews": 19,
+    "lead_read.Mego_Reviews": 3640,
+    "lead_new.Mego_Reviews": 20,
     "skip_on_channel": 35,
-    "lead_read.Deals3alMashy": 3780,
-    "lead_new.Deals3alMashy": 59,
-    "lead_read.EgyDiscounts": 3081,
+    "lead_read.Deals3alMashy": 3800,
+    "lead_new.Deals3alMashy": 60,
+    "lead_read.EgyDiscounts": 3098,
     "lead_new.EgyDiscounts": 12,
-    "lead_read.AmazonEgyptOffers": 3620,
+    "lead_read.AmazonEgyptOffers": 3640,
     "lead_new.AmazonEgyptOffers": 49,
     "direct_skip_duplicate_product": 12,
     "direct_split": 50,
-    "direct_image_source": 56,
-    "lead_published.Deals3alMashy": 37,
-    "direct_single": 61,
-    "fb_skipped_cap": 63,
+    "direct_image_source": 58,
+    "lead_published.Deals3alMashy": 38,
+    "direct_single": 63,
+    "fb_skipped_cap": 65,
     "direct_deferred_run_cap": 39,
     "lead_published.AmazonEgyptOffers": 17,
     "direct_grouped": 5,
     "direct_image_source_split": 10,
     "direct_skip_quiet": 10,
     "direct_edited_reprocess": 8,
-    "lead_published.Mego_Reviews": 8,
+    "lead_published.Mego_Reviews": 9,
     "direct_skip_review": 6,
     "direct_skip_fingerprint": 1,
     "direct_skip_no_product": 1,
@@ -21905,12 +21912,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T14:50:27+02:00",
+   "at": "2026-12-31T14:55:52+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "lead_published.Deals3alMashy": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -32950,6 +32962,14 @@
    "Deals3alMashy/20284": {
     "h": "65bfdf46cb8e7596",
     "t": 1798720528.7165158
+   },
+   "Mego_Reviews/35267": {
+    "h": "05cd37e08d459a62",
+    "t": 1798721725.654595
+   },
+   "Deals3alMashy/20285": {
+    "h": "7eb52a3cbff249fb",
+    "t": 1798721725.654595
    }
   },
   "done": {
@@ -51345,6 +51365,24 @@
       "price": 6999.0
      }
     }
+   },
+   "Mego_Reviews/35267": {
+    "t": 1798721725.654595,
+    "deals": {
+     "B0DGV2SVVJ": {
+      "seg": "fed345644702ec99",
+      "price": 220.0
+     }
+    }
+   },
+   "Deals3alMashy/20285": {
+    "t": 1798721725.654595,
+    "deals": {
+     "B0CN9NZGP3": {
+      "seg": "56495d3608a4e470",
+      "price": 7780.0
+     }
+    }
    }
   },
   "repairs": {
@@ -51384,28 +51422,6 @@
    }
   },
   "published": {
-   "4394": {
-    "fp": "بلوزه جيرسي برقبه دايريه ضيقه للرجال من ال|179.00",
-    "hash": "006d67fc777d3a51",
-    "t": 1798467360.9990857,
-    "asin": "B0HJWF7B5K",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HJWF7B5K?th=1&psc=1&tag=offershunte0f-21",
-    "price": 179.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4395": {
-    "fp": "junior boys 4761 07 baby and toddler underwear|260.00",
-    "hash": "1e3ecb98143def74",
-    "t": 1798467360.9990857,
-    "asin": "B0BPC67SKL",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BPC67SKL?tag=offershunte0f-21",
-    "price": 260.0,
-    "list_price": 400.0,
-    "disc": 35
-   },
    "4396": {
     "fp": "ابل ايفون air 256 جيجابايت ابيض سحابي مع|67116.00",
     "hash": "ed439bc1640d8577",
@@ -56883,6 +56899,28 @@
     "price": 6999.0,
     "list_price": 8408.0,
     "disc": 16
+   },
+   "4894": {
+    "fp": "شاحن 30 وات من wiwu|220.00",
+    "hash": "30cd90856f308d46",
+    "t": 1798721725.654595,
+    "asin": "B0DGV2SVVJ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DGV2SVVJ?th=1&tag=offershunte0f-21",
+    "price": 220.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4895": {
+    "fp": "طقم اواني الطبخ من توب شيف، مصنوع من|7780.00",
+    "hash": "4a0892e1cc15b5f4",
+    "t": 1798721725.654595,
+    "asin": "B0CN9NZGP3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CN9NZGP3?tag=offershunte0f-21",
+    "price": 7780.0,
+    "list_price": 10465.0,
+    "disc": 25
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -77068,6 +77106,48 @@
    "price": 6999.0,
    "t": 1798720528.7165158,
    "asin": "B0BPS4RNWW"
+  },
+  "B0DGV2SVVJ": {
+   "tokens": [
+    "شاحن",
+    "30",
+    "وات",
+    "من",
+    "wiwu"
+   ],
+   "price": 220.0,
+   "t": 1798721725.654595,
+   "asin": "B0DGV2SVVJ"
+  },
+  "B0CN9NZGP3": {
+   "tokens": [
+    "طقم",
+    "اواني",
+    "الطبخ",
+    "من",
+    "توب",
+    "شيف",
+    "مصنوع",
+    "من",
+    "الجرانيت",
+    "باللون",
+    "الاسود",
+    "يتميز",
+    "بطلاء",
+    "غير",
+    "لاصق",
+    "ومقبض",
+    "ارجونومك",
+    "وسعه",
+    "عميقه",
+    "مكون",
+    "من",
+    "12",
+    "قطعه"
+   ],
+   "price": 7780.0,
+   "t": 1798721725.654595,
+   "asin": "B0CN9NZGP3"
   }
  },
  "price_history": {
