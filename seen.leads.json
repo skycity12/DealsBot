@@ -15579,6 +15579,10 @@
   "B0G4XVLHV5": {
    "price": 49.45,
    "t": 1798725663.8204222
+  },
+  "B0BXLRJHCH": {
+   "price": 101.65,
+   "t": 1798725935.246082
   }
  },
  "fps": {
@@ -19171,7 +19175,8 @@
   "زجاجي 2 2 لتر 1500 وات من prime|399.00": 1798724425.0606802,
   "ملح سبا بالزبادي من بوبانا، 300 جم|34.00": 1798725049.669008,
   "سماعه wiwu airbuds pro 2f|699.00": 1798725643.591434,
-  "كريم كراميل من حلو الشام 160 جم|49.45": 1798725643.591434
+  "كريم كراميل من حلو الشام 160 جم|49.45": 1798725643.591434,
+  "كريم بلسم سكاي من هربل ايسنسز 1 لتر|101.65": 1798725928.6995358
  },
  "leads": {
   "posts": {
@@ -19867,7 +19872,9 @@
    "AmazonEgyptOffers/24829": 1798725327.0430517,
    "AmazonEgyptOffers/24830": 1798725327.0430517,
    "AmazonEgyptOffers/24831": 1798725643.591434,
-   "AmazonEgyptOffers/24832": 1798725643.591434
+   "AmazonEgyptOffers/24832": 1798725643.591434,
+   "AmazonEgyptOffers/24833": 1798725928.6995358,
+   "AmazonEgyptOffers/24834": 1798725928.6995358
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21895,23 +21902,23 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 3900,
+    "lead_read.Mego_Reviews": 3920,
     "lead_new.Mego_Reviews": 21,
-    "skip_on_channel": 39,
-    "lead_read.Deals3alMashy": 4060,
+    "skip_on_channel": 40,
+    "lead_read.Deals3alMashy": 4080,
     "lead_new.Deals3alMashy": 61,
-    "lead_read.EgyDiscounts": 3332,
+    "lead_read.EgyDiscounts": 3350,
     "lead_new.EgyDiscounts": 13,
-    "lead_read.AmazonEgyptOffers": 3900,
-    "lead_new.AmazonEgyptOffers": 59,
+    "lead_read.AmazonEgyptOffers": 3920,
+    "lead_new.AmazonEgyptOffers": 61,
     "direct_skip_duplicate_product": 12,
     "direct_split": 52,
-    "direct_image_source": 66,
+    "direct_image_source": 67,
     "lead_published.Deals3alMashy": 38,
-    "direct_single": 70,
-    "fb_skipped_cap": 73,
+    "direct_single": 71,
+    "fb_skipped_cap": 74,
     "direct_deferred_run_cap": 40,
-    "lead_published.AmazonEgyptOffers": 23,
+    "lead_published.AmazonEgyptOffers": 24,
     "direct_grouped": 6,
     "direct_image_source_split": 10,
     "direct_skip_quiet": 10,
@@ -21925,7 +21932,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T16:01:12+02:00",
+   "at": "2026-12-31T16:05:42+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -21934,12 +21941,12 @@
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1
+    "lead_new.AmazonEgyptOffers": 2,
+    "skip_on_channel": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -33031,6 +33038,14 @@
    "AmazonEgyptOffers/24832": {
     "h": "b30d3a9915e3bcaf",
     "t": 1798725643.591434
+   },
+   "AmazonEgyptOffers/24833": {
+    "h": "f88cd343c91c2bb8",
+    "t": 1798725928.6995358
+   },
+   "AmazonEgyptOffers/24834": {
+    "h": "3e0a884378acf815",
+    "t": 1798725928.6995358
    }
   },
   "done": {
@@ -51556,6 +51571,24 @@
       "price": 49.45
      }
     }
+   },
+   "AmazonEgyptOffers/24833": {
+    "t": 1798725928.6995358,
+    "deals": {
+     "grp:034c77ff5d2f1c10": {
+      "seg": "0300673994fa4a0d",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24834": {
+    "t": 1798725928.6995358,
+    "deals": {
+     "B0BXLRJHCH": {
+      "seg": "c727651aca050e8c",
+      "price": 101.65
+     }
+    }
    }
   },
   "repairs": {
@@ -51595,17 +51628,6 @@
    }
   },
   "published": {
-   "4404": {
-    "fp": "ديفا سايل الاستحمام 250 مل عطر الطبيعه|30.00",
-    "hash": "833c0ec960b29c04",
-    "t": 1798468843.601182,
-    "asin": "B0DWLZ36R2",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DWLZ36R2?tag=offershunte0f-21",
-    "price": 30.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4405": {
     "fp": "منظف ارضيات ماكسيل ماجيك 1 لتر|40.00",
     "hash": "81384863a3ac0ccc",
@@ -57092,6 +57114,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0G4XVLHV5?tag=offershunte0f-21",
     "price": 49.45,
+    "list_price": null,
+    "disc": 0
+   },
+   "4904": {
+    "fp": "كريم بلسم سكاي من هربل ايسنسز 1 لتر|101.65",
+    "hash": "d9a1deed8a744dc1",
+    "t": 1798725928.6995358,
+    "asin": "B0BXLRJHCH",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BXLRJHCH?tag=offershunte0f-21",
+    "price": 101.65,
     "list_price": null,
     "disc": 0
    }
@@ -77389,6 +77422,20 @@
    "price": 49.45,
    "t": 1798725643.591434,
    "asin": "B0G4XVLHV5"
+  },
+  "B0BXLRJHCH": {
+   "tokens": [
+    "كريم",
+    "بلسم",
+    "سكاي",
+    "من",
+    "هربل",
+    "ايسنسز",
+    "لتر"
+   ],
+   "price": 101.65,
+   "t": 1798725928.6995358,
+   "asin": "B0BXLRJHCH"
   }
  },
  "price_history": {
