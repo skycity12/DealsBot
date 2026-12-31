@@ -15687,6 +15687,10 @@
   "grp:96904bdea1e6f4f0": {
    "price": 1.0,
    "t": 1798755590.1705852
+  },
+  "B0FG7K8HPR": {
+   "price": 2000.0,
+   "t": 1798759529.9386163
   }
  },
  "fps": {
@@ -19321,15 +19325,11 @@
   "مقص امن للاطفال 503، الوان متنوعه، غطاء بلاستيكي|21.00": 1798750231.5520535,
   "ساعه كاسيو الاصليه موديل mtp vd02g 1eudf|2392.00": 1798751123.5784333,
   "بينجوين مروحه ستاند دواره رايعه 5 شفرات 18|1254.00": 1798753822.7452765,
-  "ميكرويف اورايمو انفرتر 20 لتر|3500.00": 1798758020.0664947
+  "ميكرويف اورايمو انفرتر 20 لتر|3500.00": 1798758020.0664947,
+  "قلم ميكرونيدلينج قابل للتعديل من بولتيكس 140 دبوس|2000.00": 1798759520.540974
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20024": 1798500028.1305282,
-   "Deals3alMashy/20025": 1798500028.1305282,
-   "AmazonEgyptOffers/24681": 1798500331.4617155,
-   "AmazonEgyptOffers/24682": 1798500331.4617155,
-   "AmazonEgyptOffers/24683": 1798500331.4617155,
    "Deals3alMashy/20026": 1798501239.2703133,
    "Deals3alMashy/20027": 1798501528.5046158,
    "Deals3alMashy/20028": 1798501528.5046158,
@@ -19997,7 +19997,8 @@
    "EgyDiscounts/14760": 1798751123.5784333,
    "Mego_Reviews/35283": 1798753822.7452765,
    "Deals3alMashy/20319": 1798755585.3165174,
-   "Mego_Reviews/35284": 1798758020.0664947
+   "Mego_Reviews/35284": 1798758020.0664947,
+   "AmazonEgyptOffers/24853": 1798759520.540974
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22025,24 +22026,25 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 360,
+    "lead_read.Mego_Reviews": 380,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 360,
+    "lead_read.Deals3alMashy": 380,
     "lead_new.Deals3alMashy": 1,
-    "lead_read.EgyDiscounts": 324,
+    "lead_read.EgyDiscounts": 342,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 360,
-    "lead_new.AmazonEgyptOffers": 0,
-    "direct_image_source": 2,
+    "lead_read.AmazonEgyptOffers": 380,
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 3,
     "lead_published.Deals3alMashy": 1,
     "direct_grouped": 1,
-    "fb_skipped_cap": 2,
+    "fb_skipped_cap": 3,
     "lead_published.Mego_Reviews": 1,
-    "direct_single": 1
+    "direct_single": 2,
+    "lead_published.AmazonEgyptOffers": 1
    }
   },
   "last_run": {
-   "at": "2027-01-01T01:20:24+02:00",
+   "at": "2027-01-01T01:25:36+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -22051,7 +22053,11 @@
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -33479,6 +33485,10 @@
    "Mego_Reviews/35284": {
     "h": "c43a50d725400357",
     "t": 1798758020.0664947
+   },
+   "AmazonEgyptOffers/24853": {
+    "h": "e9a8174254858331",
+    "t": 1798759520.540974
    }
   },
   "done": {
@@ -52836,6 +52846,15 @@
       "price": 3500.0
      }
     }
+   },
+   "AmazonEgyptOffers/24853": {
+    "t": 1798759520.540974,
+    "deals": {
+     "B0FG7K8HPR": {
+      "seg": "2e022fc8fe29df13",
+      "price": 2000.0
+     }
+    }
    }
   },
   "repairs": {
@@ -52875,17 +52894,6 @@
    }
   },
   "published": {
-   "4465": {
-    "fp": "روب استحمام قطن للرجال من روزا هوم، مقاس|279.00",
-    "hash": "b8104c96726f8667",
-    "t": 1798499128.1839595,
-    "asin": "B096L5N51Q",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B096L5N51Q?tag=offershunte0f-21",
-    "price": 279.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4466": {
     "fp": "كيس مكرونه اسباجيتي من لمتنا، 1 كجم|29.00",
     "hash": "f031877d75402c7e",
@@ -58372,6 +58380,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FY2YDSQY?tag=offershunte0f-21",
     "price": 3500.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4965": {
+    "fp": "قلم ميكرونيدلينج قابل للتعديل من بولتيكس 140 دبوس|2000.00",
+    "hash": "f09930174b13d3b5",
+    "t": 1798759520.540974,
+    "asin": "B0FG7K8HPR",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FG7K8HPR?tag=offershunte0f-21",
+    "price": 2000.0,
     "list_price": null,
     "disc": 0
    }
@@ -79256,6 +79275,24 @@
    "price": 2392.0,
    "t": 1798751123.5784333,
    "asin": "B09P5H5YNY"
+  },
+  "B0FG7K8HPR": {
+   "tokens": [
+    "قلم",
+    "ميكرونيدلينج",
+    "قابل",
+    "للتعديل",
+    "من",
+    "بولتيكس",
+    "140",
+    "دبوس",
+    "من",
+    "الستانلس",
+    "ستيل"
+   ],
+   "price": 2000.0,
+   "t": 1798759520.540974,
+   "asin": "B0FG7K8HPR"
   }
  },
  "price_history": {
