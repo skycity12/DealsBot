@@ -15543,6 +15543,10 @@
   "B0FRN1D6DN": {
    "price": 115.0,
    "t": 1798719985.1319063
+  },
+  "grp:6514b437c279c98b": {
+   "price": 1.0,
+   "t": 1798720250.2740984
   }
  },
  "fps": {
@@ -19130,8 +19134,6 @@
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24643": 1798461035.1347697,
-   "AmazonEgyptOffers/24644": 1798461035.1347697,
    "Mego_Reviews/35131": 1798461327.5302138,
    "Mego_Reviews/35132": 1798461631.5852942,
    "EgyDiscounts/14641": 1798461631.5852942,
@@ -19841,7 +19843,9 @@
    "EgyDiscounts/14738": 1798718439.152719,
    "Deals3alMashy/20279": 1798719328.7010996,
    "Deals3alMashy/20280": 1798719940.3895636,
-   "Deals3alMashy/20281": 1798719940.3895636
+   "Deals3alMashy/20281": 1798719940.3895636,
+   "Deals3alMashy/20282": 1798720243.680391,
+   "Deals3alMashy/20283": 1798720243.680391
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21869,24 +21873,24 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 3520,
+    "lead_read.Mego_Reviews": 3540,
     "lead_new.Mego_Reviews": 19,
-    "skip_on_channel": 34,
-    "lead_read.Deals3alMashy": 3680,
-    "lead_new.Deals3alMashy": 56,
-    "lead_read.EgyDiscounts": 2996,
+    "skip_on_channel": 35,
+    "lead_read.Deals3alMashy": 3700,
+    "lead_new.Deals3alMashy": 58,
+    "lead_read.EgyDiscounts": 3013,
     "lead_new.EgyDiscounts": 12,
-    "lead_read.AmazonEgyptOffers": 3520,
+    "lead_read.AmazonEgyptOffers": 3540,
     "lead_new.AmazonEgyptOffers": 49,
     "direct_skip_duplicate_product": 12,
     "direct_split": 50,
-    "direct_image_source": 54,
-    "lead_published.Deals3alMashy": 35,
+    "direct_image_source": 55,
+    "lead_published.Deals3alMashy": 36,
     "direct_single": 60,
-    "fb_skipped_cap": 61,
+    "fb_skipped_cap": 62,
     "direct_deferred_run_cap": 39,
     "lead_published.AmazonEgyptOffers": 17,
-    "direct_grouped": 4,
+    "direct_grouped": 5,
     "direct_image_source_split": 10,
     "direct_skip_quiet": 10,
     "direct_edited_reprocess": 8,
@@ -21899,16 +21903,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T14:26:33+02:00",
+   "at": "2026-12-31T14:31:00+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_grouped": 1,
     "fb_skipped_cap": 1,
+    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -32936,6 +32941,14 @@
    "Deals3alMashy/20281": {
     "h": "74901e6e0386477f",
     "t": 1798719940.3895636
+   },
+   "Deals3alMashy/20282": {
+    "h": "36e6a0d4a33e4bf1",
+    "t": 1798720243.680391
+   },
+   "Deals3alMashy/20283": {
+    "h": "05020cf83c04dcfd",
+    "t": 1798720243.680391
    }
   },
   "done": {
@@ -51304,6 +51317,24 @@
       "price": 115.0
      }
     }
+   },
+   "Deals3alMashy/20282": {
+    "t": 1798720243.680391,
+    "deals": {
+     "grp:6514b437c279c98b": {
+      "seg": "682a575dd6669ee5",
+      "price": null
+     }
+    }
+   },
+   "Deals3alMashy/20283": {
+    "t": 1798720243.680391,
+    "deals": {
+     "B08WJS8BD1": {
+      "seg": "4db05479d3846dc2",
+      "price": 64.0
+     }
+    }
    }
   },
   "repairs": {
@@ -51343,17 +51374,6 @@
    }
   },
   "published": {
-   "4392": {
-    "fp": "منخل دقيق من الفولاذ المقاوم للصدا للخبز مزدوج|87.00",
-    "hash": "eef7e3dc7effb991",
-    "t": 1798466447.4621863,
-    "asin": "B09L6XZ3ZK",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09L6XZ3ZK?tag=offershunte0f-21",
-    "price": 87.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4393": {
     "fp": "صندل يوني بامب سريع الجفاف للاستخدام الداخلي والخارجي|116.00",
     "hash": "3129ec48c7f9a181",
@@ -56842,6 +56862,17 @@
     "price": 115.0,
     "list_price": 329.0,
     "disc": 65
+   },
+   "4892": {
+    "fp": null,
+    "hash": "1074592691b15779",
+    "t": 1798720243.680391,
+    "asin": "grp:6514b437c279c98b",
+    "img": "source",
+    "link": "https://www.amazon.eg/stores/LEYLAK/page/32FE376B-1661-4255-BDBA-AD66321B6777?tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
