@@ -15523,6 +15523,10 @@
   "B0HN3FMYZN": {
    "price": 250.0,
    "t": 1798712733.1683743
+  },
+  "grp:4fe5c8d15c0b9237": {
+   "price": 1.0,
+   "t": 1798715138.7678185
   }
  },
  "fps": {
@@ -19104,9 +19108,6 @@
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35122": 1798455631.0512347,
-   "Mego_Reviews/35123": 1798455943.7183168,
-   "EgyDiscounts/14634": 1798455943.7183168,
    "Mego_Reviews/35124": 1798456241.932095,
    "AmazonEgyptOffers/24632": 1798456241.932095,
    "Mego_Reviews/35125": 1798456827.7277203,
@@ -19838,7 +19839,8 @@
    "AmazonEgyptOffers/24822": 1798712422.761683,
    "Deals3alMashy/20278": 1798712726.226476,
    "EgyDiscounts/14736": 1798713039.0525277,
-   "EgyDiscounts/14737": 1798714825.8958771
+   "EgyDiscounts/14737": 1798714825.8958771,
+   "Mego_Reviews/35264": 1798715131.7970595
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21866,28 +21868,28 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 3180,
-    "lead_new.Mego_Reviews": 14,
+    "lead_read.Mego_Reviews": 3200,
+    "lead_new.Mego_Reviews": 15,
     "skip_on_channel": 31,
-    "lead_read.Deals3alMashy": 3340,
+    "lead_read.Deals3alMashy": 3360,
     "lead_new.Deals3alMashy": 53,
-    "lead_read.EgyDiscounts": 2707,
+    "lead_read.EgyDiscounts": 2724,
     "lead_new.EgyDiscounts": 11,
-    "lead_read.AmazonEgyptOffers": 3180,
+    "lead_read.AmazonEgyptOffers": 3200,
     "lead_new.AmazonEgyptOffers": 48,
     "direct_skip_duplicate_product": 12,
     "direct_split": 48,
-    "direct_image_source": 48,
+    "direct_image_source": 49,
     "lead_published.Deals3alMashy": 33,
     "direct_single": 54,
     "fb_skipped_cap": 56,
     "direct_deferred_run_cap": 39,
     "lead_published.AmazonEgyptOffers": 16,
-    "direct_grouped": 3,
+    "direct_grouped": 4,
     "direct_image_source_split": 9,
     "direct_skip_quiet": 10,
     "direct_edited_reprocess": 6,
-    "lead_published.Mego_Reviews": 5,
+    "lead_published.Mego_Reviews": 6,
     "direct_skip_review": 6,
     "direct_skip_fingerprint": 1,
     "direct_skip_no_product": 1,
@@ -21895,15 +21897,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T13:00:30+02:00",
+   "at": "2026-12-31T13:06:18+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_grouped": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 1,
-    "skip_on_channel": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -32897,6 +32901,10 @@
    "EgyDiscounts/14737": {
     "h": "9201ba08abf5c2e4",
     "t": 1798714825.8958771
+   },
+   "Mego_Reviews/35264": {
+    "h": "7bfbc742612dfe95",
+    "t": 1798715131.7970595
    }
   },
   "done": {
@@ -51189,6 +51197,15 @@
       "price": 249.0
      }
     }
+   },
+   "Mego_Reviews/35264": {
+    "t": 1798715131.7970595,
+    "deals": {
+     "grp:4fe5c8d15c0b9237": {
+      "seg": "19d059f8a3323cbe",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -51228,17 +51245,6 @@
    }
   },
   "published": {
-   "4385": {
-    "fp": "ثلاجه بفريزر سفلي سلسله 6 قايمه بذاتها kgn56lb3e9|53499.00",
-    "hash": "25266b4d0341f5f0",
-    "t": 1798463449.4287531,
-    "asin": "B0C547P5LJ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0C547P5LJ?tag=offershunte0f-21",
-    "price": 53499.0,
-    "list_price": 73918.0,
-    "disc": 27
-   },
    "4386": {
     "fp": "كونتيجو مج حراري بايرون 2 0 للبالغين من،|805.00",
     "hash": "e529ddc1b524dd98",
@@ -56727,6 +56733,17 @@
     "price": 250.0,
     "list_price": 400.0,
     "disc": 37
+   },
+   "4885": {
+    "fp": null,
+    "hash": "da6d833fab54180d",
+    "t": 1798715131.7970595,
+    "asin": "grp:4fe5c8d15c0b9237",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=%D8%B1%D8%A7%D9%81%D9%8A%D9%86&rh=p_n_g-101015233022111%3A96332615031&s=price-asc-rank&dc=&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
