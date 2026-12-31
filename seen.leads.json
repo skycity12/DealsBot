@@ -15647,6 +15647,14 @@
   "B0DK3MXPRZ": {
    "price": 855.0,
    "t": 1798744861.0703986
+  },
+  "grp:4d900ae0555b38bb": {
+   "price": 1.0,
+   "t": 1798745128.0542874
+  },
+  "B0DDY7LZVQ": {
+   "price": 55.0,
+   "t": 1798745147.6404657
   }
  },
  "fps": {
@@ -19265,7 +19273,8 @@
   "مكواه من فيليبس بتدفق بخار مستمر و قاعده|1534.85": 1798743923.489711,
   "مطحنه طعام كهرباييه من بوش كهربايي، مطحنه طعام|1999.00": 1798744229.6804361,
   "محول ديسبلاي بورت الي hdmi 4k 60 هرتز|369.00": 1798744835.4195213,
-  "جاكيت جبردين مبطن بياقه مطويه لاسفل للرجال من|855.00": 1798744835.4195213
+  "جاكيت جبردين مبطن بياقه مطويه لاسفل للرجال من|855.00": 1798744835.4195213,
+  "كريم الاستحمام المرطب سمر تويست 250 مل من|55.00": 1798745121.8712275
  },
  "leads": {
   "posts": {
@@ -19947,7 +19956,10 @@
    "AmazonEgyptOffers/24842": 1798744229.6804361,
    "AmazonEgyptOffers/24843": 1798744835.4195213,
    "AmazonEgyptOffers/24844": 1798744835.4195213,
-   "AmazonEgyptOffers/24845": 1798744835.4195213
+   "AmazonEgyptOffers/24845": 1798744835.4195213,
+   "EgyDiscounts/14754": 1798745121.8712275,
+   "AmazonEgyptOffers/24846": 1798745121.8712275,
+   "AmazonEgyptOffers/24847": 1798745121.8712275
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21975,24 +21987,24 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 5180,
+    "lead_read.Mego_Reviews": 5200,
     "lead_new.Mego_Reviews": 27,
-    "skip_on_channel": 54,
-    "lead_read.Deals3alMashy": 5340,
+    "skip_on_channel": 55,
+    "lead_read.Deals3alMashy": 5360,
     "lead_new.Deals3alMashy": 92,
-    "lead_read.EgyDiscounts": 4503,
-    "lead_new.EgyDiscounts": 29,
-    "lead_read.AmazonEgyptOffers": 5180,
-    "lead_new.AmazonEgyptOffers": 76,
+    "lead_read.EgyDiscounts": 4522,
+    "lead_new.EgyDiscounts": 30,
+    "lead_read.AmazonEgyptOffers": 5200,
+    "lead_new.AmazonEgyptOffers": 79,
     "direct_skip_duplicate_product": 14,
     "direct_split": 80,
-    "direct_image_source": 104,
+    "direct_image_source": 106,
     "lead_published.Deals3alMashy": 59,
-    "direct_single": 110,
-    "fb_skipped_cap": 112,
-    "direct_deferred_run_cap": 53,
-    "lead_published.AmazonEgyptOffers": 32,
-    "direct_grouped": 8,
+    "direct_single": 111,
+    "fb_skipped_cap": 114,
+    "direct_deferred_run_cap": 54,
+    "lead_published.AmazonEgyptOffers": 33,
+    "direct_grouped": 9,
     "direct_image_source_split": 14,
     "direct_skip_quiet": 10,
     "direct_edited_reprocess": 11,
@@ -22000,29 +22012,30 @@
     "direct_skip_review": 13,
     "direct_skip_fingerprint": 1,
     "direct_skip_no_product": 1,
-    "lead_published.EgyDiscounts": 13,
+    "lead_published.EgyDiscounts": 14,
     "direct_skip_duplicate_caption": 9,
     "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2026-12-31T21:21:10+02:00",
+   "at": "2026-12-31T21:25:55+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
-    "direct_edited_reprocess": 1,
-    "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 5,
-    "skip_on_channel": 1,
+    "lead_new.EgyDiscounts": 1,
     "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
+    "lead_published.EgyDiscounts": 1,
+    "direct_grouped": 1,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 2
+    "lead_read.AmazonEgyptOffers": 20,
+    "lead_new.AmazonEgyptOffers": 3,
+    "skip_on_channel": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -33330,6 +33343,18 @@
    "AmazonEgyptOffers/24845": {
     "h": "372be425d3cfd7e2",
     "t": 1798744835.4195213
+   },
+   "EgyDiscounts/14754": {
+    "h": "3ac93e73e2e5789b",
+    "t": 1798745121.8712275
+   },
+   "AmazonEgyptOffers/24846": {
+    "h": "b28835fe54f86ce1",
+    "t": 1798745121.8712275
+   },
+   "AmazonEgyptOffers/24847": {
+    "h": "28573424a5942dfa",
+    "t": 1798745121.8712275
    }
   },
   "done": {
@@ -52405,6 +52430,33 @@
       "price": 855.0
      }
     }
+   },
+   "EgyDiscounts/14754": {
+    "t": 1798745121.8712275,
+    "deals": {
+     "grp:4d900ae0555b38bb": {
+      "seg": "9cb25de0b14ca0b1",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24846": {
+    "t": 1798745121.8712275,
+    "deals": {
+     "B00GKT9WKE": {
+      "seg": "7734ce08e2adbc84",
+      "price": 40.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24847": {
+    "t": 1798745121.8712275,
+    "deals": {
+     "B0DDY7LZVQ": {
+      "seg": "99baa63735cb6fc1",
+      "price": 55.0
+     }
+    }
    }
   },
   "repairs": {
@@ -52444,28 +52496,6 @@
    }
   },
   "published": {
-   "4446": {
-    "fp": "فلاشه بسعه 64 جيجابايت من هيكسيمي ضمان لمده|269.00",
-    "hash": "efdcb7e5ad8ed607",
-    "t": 1798489238.5079536,
-    "asin": "B0C5VVNBLV",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0C5VVNBLV?tag=offershunte0f-21",
-    "price": 269.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4447": {
-    "fp": "غسول رغوي للوجه من ديرماسي لابز، 200 مل|177.00",
-    "hash": "0ef8b5ca7ad40e4e",
-    "t": 1798492239.9222178,
-    "asin": "B0D873C5HR",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D873C5HR?th=1&psc=1&tag=offershunte0f-21",
-    "price": 177.0,
-    "list_price": 355.0,
-    "disc": 50
-   },
    "4448": {
     "fp": "lc واكيكي بنطلون بكسرات بقصه عاديه للنساء|199.00",
     "hash": "bbf5502a5bddbe8e",
@@ -57941,6 +57971,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DK3MXPRZ?tag=offershunte0f-21",
     "price": 855.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4946": {
+    "fp": null,
+    "hash": "e09567a8cb0fe0b9",
+    "t": 1798745121.8712275,
+    "asin": "grp:4d900ae0555b38bb",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=B0B74JWMQ6%7CB0CL37V1YH%7CB00GFBDEWE%7CB0B74J1KYK%7CB0CL35ZLYR%7CB0CL35ZLYR&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4947": {
+    "fp": "كريم الاستحمام المرطب سمر تويست 250 مل من|55.00",
+    "hash": "d9ac5f3a49eccb70",
+    "t": 1798745121.8712275,
+    "asin": "B0DDY7LZVQ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DDY7LZVQ?tag=offershunte0f-21",
+    "price": 55.0,
     "list_price": null,
     "disc": 0
    }
@@ -78612,6 +78664,24 @@
    "price": 855.0,
    "t": 1798744835.4195213,
    "asin": "B0DK3MXPRZ"
+  },
+  "B0DDY7LZVQ": {
+   "tokens": [
+    "كريم",
+    "الاستحمام",
+    "المرطب",
+    "سمر",
+    "تويست",
+    "250",
+    "مل",
+    "من",
+    "مجموعه",
+    "العنايه",
+    "بالبشره"
+   ],
+   "price": 55.0,
+   "t": 1798745121.8712275,
+   "asin": "B0DDY7LZVQ"
   }
  },
  "price_history": {
