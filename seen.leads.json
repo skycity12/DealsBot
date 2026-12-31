@@ -15615,6 +15615,10 @@
   "grp:085bef5e5cead76d": {
    "price": 1.0,
    "t": 1798730146.8213873
+  },
+  "B0GV4MV7T1": {
+   "price": 22999.0,
+   "t": 1798730735.5200057
   }
  },
  "fps": {
@@ -19215,11 +19219,11 @@
   "حله طهي جرانيت عميقه طاسه ووك من توب|1029.00": 1798728925.6914642,
   "حذاء دي ان ايه الترا دريم للرجال من|2293.00": 1798729222.1493242,
   "مبرد مياه كولدير كلاسيك تحميل علوي تصميم نحيف|5899.00": 1798729824.6538255,
-  "مسحوق غسيل من فيلفيتا، سايل برايحه اللافندر، سعه|150.00": 1798730125.0174248
+  "مسحوق غسيل من فيلفيتا، سايل برايحه اللافندر، سعه|150.00": 1798730125.0174248,
+  "موبايل infinix note 60 pro نسخه 12 256|22999.00": 1798730729.8667207
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24661": 1798471536.0177743,
    "Deals3alMashy/19985": 1798472430.5702949,
    "Deals3alMashy/19986": 1798472430.5702949,
    "Deals3alMashy/19987": 1798472727.9257352,
@@ -19904,7 +19908,8 @@
    "AmazonEgyptOffers/24837": 1798729222.1493242,
    "AmazonEgyptOffers/24838": 1798729824.6538255,
    "Deals3alMashy/20291": 1798730125.0174248,
-   "EgyDiscounts/14745": 1798730430.3573596
+   "EgyDiscounts/14745": 1798730430.3573596,
+   "EgyDiscounts/14746": 1798730729.8667207
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21932,21 +21937,21 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 4220,
+    "lead_read.Mego_Reviews": 4240,
     "lead_new.Mego_Reviews": 22,
     "skip_on_channel": 45,
-    "lead_read.Deals3alMashy": 4380,
+    "lead_read.Deals3alMashy": 4400,
     "lead_new.Deals3alMashy": 66,
-    "lead_read.EgyDiscounts": 3620,
-    "lead_new.EgyDiscounts": 19,
-    "lead_read.AmazonEgyptOffers": 4220,
+    "lead_read.EgyDiscounts": 3638,
+    "lead_new.EgyDiscounts": 20,
+    "lead_read.AmazonEgyptOffers": 4240,
     "lead_new.AmazonEgyptOffers": 65,
     "direct_skip_duplicate_product": 13,
     "direct_split": 56,
-    "direct_image_source": 76,
+    "direct_image_source": 77,
     "lead_published.Deals3alMashy": 43,
-    "direct_single": 79,
-    "fb_skipped_cap": 83,
+    "direct_single": 80,
+    "fb_skipped_cap": 84,
     "direct_deferred_run_cap": 41,
     "lead_published.AmazonEgyptOffers": 27,
     "direct_grouped": 8,
@@ -21957,21 +21962,23 @@
     "direct_skip_review": 8,
     "direct_skip_fingerprint": 1,
     "direct_skip_no_product": 1,
-    "lead_published.EgyDiscounts": 7,
+    "lead_published.EgyDiscounts": 8,
     "direct_skip_duplicate_caption": 1
    }
   },
   "last_run": {
-   "at": "2026-12-31T17:20:36+02:00",
+   "at": "2026-12-31T17:25:43+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "direct_edited_reprocess": 1,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 1,
-    "skip_on_channel": 1,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -33129,6 +33136,10 @@
    "EgyDiscounts/14745": {
     "h": "57a64f228d692364",
     "t": 1798730430.3573596
+   },
+   "EgyDiscounts/14746": {
+    "h": "18aa5ab6b4c3afd3",
+    "t": 1798730729.8667207
    }
   },
   "done": {
@@ -51806,6 +51817,15 @@
       "price": null
      }
     }
+   },
+   "EgyDiscounts/14746": {
+    "t": 1798730729.8667207,
+    "deals": {
+     "B0GV4MV7T1": {
+      "seg": "720d78298848e4e8",
+      "price": 22999.0
+     }
+    }
    }
   },
   "repairs": {
@@ -51845,17 +51865,6 @@
    }
   },
   "published": {
-   "4415": {
-    "fp": "مكمل غذايي جامبو ماس جينر من سايتك نوتريشن|1523.00",
-    "hash": "5b5430853dd1a3f7",
-    "t": 1798473027.9730742,
-    "asin": "B09SPXJQYY",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B09SPXJQYY?tag=offershunte0f-21",
-    "price": 1523.0,
-    "list_price": 3200.0,
-    "disc": 52
-   },
    "4416": {
     "fp": "لوشن للجسم من ايفا كوزمتكس مرطب للبشره العاديه|119.00",
     "hash": "46a94d705cdff21f",
@@ -57342,6 +57351,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/-/ar/promotion/psp/A2851BP2KD4NSA?tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4915": {
+    "fp": "موبايل infinix note 60 pro نسخه 12 256|22999.00",
+    "hash": "4b4f99962bddab0d",
+    "t": 1798730729.8667207,
+    "asin": "B0GV4MV7T1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GV4MV7T1?tag=offershunte0f-21",
+    "price": 22999.0,
     "list_price": null,
     "disc": 0
    }
@@ -77777,6 +77797,22 @@
    "price": 5899.0,
    "t": 1798729824.6538255,
    "asin": "B0FHG1M1NF"
+  },
+  "B0GV4MV7T1": {
+   "tokens": [
+    "موبايل",
+    "infinix",
+    "note",
+    "60",
+    "pro",
+    "نسخه",
+    "12",
+    "256",
+    "جيجا"
+   ],
+   "price": 22999.0,
+   "t": 1798730729.8667207,
+   "asin": "B0GV4MV7T1"
   }
  },
  "price_history": {
