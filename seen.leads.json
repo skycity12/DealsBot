@@ -15507,6 +15507,14 @@
   "B09C13PZX7": {
    "price": 3149.0,
    "t": 1798711849.9111404
+  },
+  "B0DNQZLNRQ": {
+   "price": 1503.77,
+   "t": 1798712141.0592284
+  },
+  "B0HJT1TLV2": {
+   "price": 119.99,
+   "t": 1798712158.159276
   }
  },
  "fps": {
@@ -19080,7 +19088,9 @@
   "تيشرت بيسيك برقبه دايريه عصري للرجال من اكتيف|180.00": 1798711544.2909677,
   "طقم سرير من بالاسيو جرين مصنوع من القطن|2365.10": 1798711544.2909677,
   "طقم لحاف سرير wdcozy باللون البيج مقاس كاليفورنيا|2584.51": 1798711828.7117083,
-  "العاب مريح قابل للتخصيص v3 باسيليسك من ريزر|3149.00": 1798711828.7117083
+  "العاب مريح قابل للتخصيص v3 باسيليسك من ريزر|3149.00": 1798711828.7117083,
+  "طقم لحاف سرير utopia bedding باللون الاخضر المريمي|1503.77": 1798712130.3687897,
+  "فاتيكا بخاخ جسم سبايس هيز 240 مل من|119.99": 1798712130.3687897
  },
  "leads": {
   "posts": {
@@ -19815,7 +19825,10 @@
    "AmazonEgyptOffers/24818": 1798711544.2909677,
    "Deals3alMashy/20276": 1798711828.7117083,
    "AmazonEgyptOffers/24819": 1798711828.7117083,
-   "AmazonEgyptOffers/24820": 1798711828.7117083
+   "AmazonEgyptOffers/24820": 1798711828.7117083,
+   "Deals3alMashy/20277": 1798712130.3687897,
+   "EgyDiscounts/14735": 1798712130.3687897,
+   "AmazonEgyptOffers/24821": 1798712130.3687897
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21843,25 +21856,25 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 2980,
+    "lead_read.Mego_Reviews": 3000,
     "lead_new.Mego_Reviews": 13,
-    "skip_on_channel": 26,
-    "lead_read.Deals3alMashy": 3080,
-    "lead_new.Deals3alMashy": 51,
-    "lead_read.EgyDiscounts": 2537,
-    "lead_new.EgyDiscounts": 6,
-    "lead_read.AmazonEgyptOffers": 2980,
-    "lead_new.AmazonEgyptOffers": 45,
+    "skip_on_channel": 28,
+    "lead_read.Deals3alMashy": 3120,
+    "lead_new.Deals3alMashy": 52,
+    "lead_read.EgyDiscounts": 2554,
+    "lead_new.EgyDiscounts": 7,
+    "lead_read.AmazonEgyptOffers": 3000,
+    "lead_new.AmazonEgyptOffers": 47,
     "direct_skip_duplicate_product": 12,
-    "direct_split": 40,
-    "direct_image_source": 45,
+    "direct_split": 42,
+    "direct_image_source": 46,
     "lead_published.Deals3alMashy": 32,
-    "direct_single": 49,
-    "fb_skipped_cap": 51,
-    "direct_deferred_run_cap": 38,
-    "lead_published.AmazonEgyptOffers": 13,
+    "direct_single": 51,
+    "fb_skipped_cap": 53,
+    "direct_deferred_run_cap": 39,
+    "lead_published.AmazonEgyptOffers": 15,
     "direct_grouped": 3,
-    "direct_image_source_split": 7,
+    "direct_image_source_split": 8,
     "direct_skip_quiet": 10,
     "direct_edited_reprocess": 4,
     "lead_published.Mego_Reviews": 4,
@@ -21872,23 +21885,24 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T12:11:03+02:00",
+   "at": "2026-12-31T12:16:05+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
+    "lead_read.Deals3alMashy": 40,
     "lead_new.Deals3alMashy": 1,
-    "direct_skip_duplicate_product": 1,
+    "skip_on_channel": 2,
     "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4,
-    "direct_image_source": 2,
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 1,
     "lead_published.AmazonEgyptOffers": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 2,
-    "direct_split": 2
+    "direct_split": 2,
+    "direct_image_source_split": 1,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -32848,6 +32862,18 @@
    "AmazonEgyptOffers/24820": {
     "h": "58d81cc1faf1722b",
     "t": 1798711828.7117083
+   },
+   "Deals3alMashy/20277": {
+    "h": "245518d514827747",
+    "t": 1798712130.3687897
+   },
+   "EgyDiscounts/14735": {
+    "h": "f45ce2436f3f0456",
+    "t": 1798712130.3687897
+   },
+   "AmazonEgyptOffers/24821": {
+    "h": "750b8984ffa773f2",
+    "t": 1798712130.3687897
    }
   },
   "done": {
@@ -51052,6 +51078,42 @@
       "price": 3149.0
      }
     }
+   },
+   "Deals3alMashy/20277": {
+    "t": 1798712130.3687897,
+    "deals": {
+     "B0F3XMB9XF": {
+      "seg": "fdda579f8b4c5c70",
+      "price": 171.0
+     }
+    }
+   },
+   "EgyDiscounts/14735": {
+    "t": 1798712130.3687897,
+    "deals": {
+     "B0F9X6QZKM": {
+      "seg": "c36a95b97dcfc88e",
+      "price": 2000.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24821": {
+    "t": 1798712130.3687897,
+    "deals": {
+     "B0DNQZLNRQ": {
+      "seg": "764cc292ade606a7",
+      "price": 1503.77
+     }
+    }
+   },
+   "AmazonEgyptOffers/24822": {
+    "t": 1798712130.3687897,
+    "deals": {
+     "B0HJT1TLV2": {
+      "seg": "5bf2769cbf490927",
+      "price": 119.99
+     }
+    }
    }
   },
   "repairs": {
@@ -51091,28 +51153,6 @@
    }
   },
   "published": {
-   "4380": {
-    "fp": "حذاء جلد كلاسيكي للجنسين من ريبوك|1874.00",
-    "hash": "7bbedcb1dbb93f7d",
-    "t": 1798462227.7840521,
-    "asin": "B0CQSRWGX3",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CQSRWGX3?th=1&psc=1&tag=offershunte0f-21",
-    "price": 1874.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4381": {
-    "fp": null,
-    "hash": "45da23628b425b1e",
-    "t": 1798462527.6051877,
-    "asin": "grp:3a0e0468b7c450bb",
-    "img": "source",
-    "link": "https://www.amazon.eg/promotion/psp/A27EWWWD9M99P8?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4382": {
     "fp": "قلايه هواييه 4 5 لتر af4500 b5 بشاشه|4888.00",
     "hash": "62ace4a32a19e678",
@@ -56588,6 +56628,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B09C13PZX7?tag=offershunte0f-21",
     "price": 3149.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4880": {
+    "fp": "طقم لحاف سرير utopia bedding باللون الاخضر المريمي|1503.77",
+    "hash": "9467a9988d1a7a76",
+    "t": 1798712130.3687897,
+    "asin": "B0DNQZLNRQ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DNQZLNRQ?tag=offershunte0f-21",
+    "price": 1503.77,
+    "list_price": null,
+    "disc": 0
+   },
+   "4881": {
+    "fp": "فاتيكا بخاخ جسم سبايس هيز 240 مل من|119.99",
+    "hash": "063583112fe4b84d",
+    "t": 1798712130.3687897,
+    "asin": "B0HJT1TLV2",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0HJT1TLV2?tag=offershunte0f-21",
+    "price": 119.99,
     "list_price": null,
     "disc": 0
    }
@@ -76602,6 +76664,56 @@
    "price": 3149.0,
    "t": 1798711828.7117083,
    "asin": "B09C13PZX7"
+  },
+  "B0DNQZLNRQ": {
+   "tokens": [
+    "طقم",
+    "لحاف",
+    "سرير",
+    "utopia",
+    "bedding",
+    "باللون",
+    "الاخضر",
+    "المريمي",
+    "sage",
+    "green",
+    "مقاس",
+    "كوين",
+    "queen"
+   ],
+   "price": 1503.77,
+   "t": 1798712130.3687897,
+   "asin": "B0DNQZLNRQ"
+  },
+  "B0HJT1TLV2": {
+   "tokens": [
+    "فاتيكا",
+    "بخاخ",
+    "جسم",
+    "سبايس",
+    "هيز",
+    "240",
+    "مل",
+    "من",
+    "بيرلز",
+    "بخاخ",
+    "جسم",
+    "شرقي",
+    "دافي",
+    "حار",
+    "للنساء",
+    "بخاخ",
+    "عطر",
+    "يدوم",
+    "طويلا",
+    "رذاذ",
+    "عطر",
+    "غني",
+    "بالعنبر"
+   ],
+   "price": 119.99,
+   "t": 1798712130.3687897,
+   "asin": "B0HJT1TLV2"
   }
  },
  "price_history": {
