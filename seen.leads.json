@@ -15559,6 +15559,10 @@
   "B0CN9NZGP3": {
    "price": 7780.0,
    "t": 1798721745.2447627
+  },
+  "B0CN9NBR8C": {
+   "price": 7780.0,
+   "t": 1798722036.4381566
   }
  },
  "fps": {
@@ -19145,12 +19149,11 @@
   "جل مرطب ليلك 50 مل|115.00": 1798719940.3895636,
   "جهاز طهي ارز رقمي 5000 سيريز سعه 1|6999.00": 1798720528.7165158,
   "شاحن 30 وات من wiwu|220.00": 1798721725.654595,
-  "طقم اواني الطبخ من توب شيف، مصنوع من|7780.00": 1798721725.654595
+  "طقم اواني الطبخ من توب شيف، مصنوع من|7780.00": 1798721725.654595,
+  "خصومات مميزه علي اطقم توب شيف 12 قطعه|7780.00": 1798722028.3532426
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19960": 1798462830.9530356,
-   "Deals3alMashy/19961": 1798462830.9530356,
    "EgyDiscounts/14643": 1798463129.5972552,
    "Deals3alMashy/19962": 1798463449.4287531,
    "Deals3alMashy/19963": 1798463731.909059,
@@ -19854,7 +19857,9 @@
    "Deals3alMashy/20283": 1798720243.680391,
    "Deals3alMashy/20284": 1798720528.7165158,
    "Mego_Reviews/35267": 1798721725.654595,
-   "Deals3alMashy/20285": 1798721725.654595
+   "Deals3alMashy/20285": 1798721725.654595,
+   "Deals3alMashy/20286": 1798722028.3532426,
+   "EgyDiscounts/14739": 1798722028.3532426
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21882,21 +21887,21 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 3640,
+    "lead_read.Mego_Reviews": 3660,
     "lead_new.Mego_Reviews": 20,
-    "skip_on_channel": 35,
-    "lead_read.Deals3alMashy": 3800,
-    "lead_new.Deals3alMashy": 60,
-    "lead_read.EgyDiscounts": 3098,
-    "lead_new.EgyDiscounts": 12,
-    "lead_read.AmazonEgyptOffers": 3640,
+    "skip_on_channel": 36,
+    "lead_read.Deals3alMashy": 3820,
+    "lead_new.Deals3alMashy": 61,
+    "lead_read.EgyDiscounts": 3116,
+    "lead_new.EgyDiscounts": 13,
+    "lead_read.AmazonEgyptOffers": 3660,
     "lead_new.AmazonEgyptOffers": 49,
     "direct_skip_duplicate_product": 12,
     "direct_split": 50,
-    "direct_image_source": 58,
+    "direct_image_source": 59,
     "lead_published.Deals3alMashy": 38,
-    "direct_single": 63,
-    "fb_skipped_cap": 65,
+    "direct_single": 64,
+    "fb_skipped_cap": 66,
     "direct_deferred_run_cap": 39,
     "lead_published.AmazonEgyptOffers": 17,
     "direct_grouped": 5,
@@ -21907,24 +21912,24 @@
     "direct_skip_review": 6,
     "direct_skip_fingerprint": 1,
     "direct_skip_no_product": 1,
-    "lead_published.EgyDiscounts": 4,
+    "lead_published.EgyDiscounts": 5,
     "direct_skip_duplicate_caption": 1
    }
   },
   "last_run": {
-   "at": "2026-12-31T14:55:52+02:00",
+   "at": "2026-12-31T15:00:43+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
-    "lead_published.Deals3alMashy": 1,
-    "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 0,
+    "skip_on_channel": 1,
+    "lead_read.EgyDiscounts": 18,
+    "lead_new.EgyDiscounts": 1,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -32970,6 +32975,14 @@
    "Deals3alMashy/20285": {
     "h": "7eb52a3cbff249fb",
     "t": 1798721725.654595
+   },
+   "Deals3alMashy/20286": {
+    "h": "68d86c882c393e76",
+    "t": 1798722028.3532426
+   },
+   "EgyDiscounts/14739": {
+    "h": "2f620f99b1928a5f",
+    "t": 1798722028.3532426
    }
   },
   "done": {
@@ -51383,6 +51396,24 @@
       "price": 7780.0
      }
     }
+   },
+   "Deals3alMashy/20286": {
+    "t": 1798722028.3532426,
+    "deals": {
+     "B0GBXHMMNR": {
+      "seg": "eb430118c8f713b3",
+      "price": 171.0
+     }
+    }
+   },
+   "EgyDiscounts/14739": {
+    "t": 1798722028.3532426,
+    "deals": {
+     "B0CN9NBR8C": {
+      "seg": "ba7cd8581d968799",
+      "price": 7780.0
+     }
+    }
    }
   },
   "repairs": {
@@ -51422,17 +51453,6 @@
    }
   },
   "published": {
-   "4396": {
-    "fp": "ابل ايفون air 256 جيجابايت ابيض سحابي مع|67116.00",
-    "hash": "ed439bc1640d8577",
-    "t": 1798467645.9358015,
-    "asin": "B0FQFJJTHG",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FQFJJTHG?th=1&tag=offershunte0f-21",
-    "price": 67116.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4397": {
     "fp": "بخاخ كوردو بلس لتهديه البشره، 60 مل|70.00",
     "hash": "aa95f79a05979b6c",
@@ -56921,6 +56941,17 @@
     "price": 7780.0,
     "list_price": 10465.0,
     "disc": 25
+   },
+   "4896": {
+    "fp": "خصومات مميزه علي اطقم توب شيف 12 قطعه|7780.00",
+    "hash": "2bc8e26006d0fa1d",
+    "t": 1798722028.3532426,
+    "asin": "B0CN9NBR8C",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CN9NBR8C?tag=offershunte0f-21",
+    "price": 7780.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -77148,6 +77179,21 @@
    "price": 7780.0,
    "t": 1798721725.654595,
    "asin": "B0CN9NZGP3"
+  },
+  "B0CN9NBR8C": {
+   "tokens": [
+    "خصومات",
+    "مميزه",
+    "علي",
+    "اطقم",
+    "توب",
+    "شيف",
+    "12",
+    "قطعه"
+   ],
+   "price": 7780.0,
+   "t": 1798722028.3532426,
+   "asin": "B0CN9NBR8C"
   }
  },
  "price_history": {
