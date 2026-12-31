@@ -11598,7 +11598,7 @@
   },
   "grp:034c77ff5d2f1c10": {
    "price": 1.0,
-   "t": 1798535135.6891239
+   "t": 1798722345.4029796
   },
   "B0BYZVWMPF": {
    "price": 20.0,
@@ -19154,7 +19154,6 @@
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14643": 1798463129.5972552,
    "Deals3alMashy/19962": 1798463449.4287531,
    "Deals3alMashy/19963": 1798463731.909059,
    "Deals3alMashy/19964": 1798463731.909059,
@@ -19859,7 +19858,9 @@
    "Mego_Reviews/35267": 1798721725.654595,
    "Deals3alMashy/20285": 1798721725.654595,
    "Deals3alMashy/20286": 1798722028.3532426,
-   "EgyDiscounts/14739": 1798722028.3532426
+   "EgyDiscounts/14739": 1798722028.3532426,
+   "AmazonEgyptOffers/24824": 1798722337.469904,
+   "AmazonEgyptOffers/24825": 1798722337.469904
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21887,29 +21888,29 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 3660,
+    "lead_read.Mego_Reviews": 3680,
     "lead_new.Mego_Reviews": 20,
-    "skip_on_channel": 36,
-    "lead_read.Deals3alMashy": 3820,
+    "skip_on_channel": 37,
+    "lead_read.Deals3alMashy": 3840,
     "lead_new.Deals3alMashy": 61,
-    "lead_read.EgyDiscounts": 3116,
+    "lead_read.EgyDiscounts": 3134,
     "lead_new.EgyDiscounts": 13,
-    "lead_read.AmazonEgyptOffers": 3660,
-    "lead_new.AmazonEgyptOffers": 49,
+    "lead_read.AmazonEgyptOffers": 3680,
+    "lead_new.AmazonEgyptOffers": 51,
     "direct_skip_duplicate_product": 12,
-    "direct_split": 50,
-    "direct_image_source": 59,
+    "direct_split": 52,
+    "direct_image_source": 60,
     "lead_published.Deals3alMashy": 38,
     "direct_single": 64,
-    "fb_skipped_cap": 66,
+    "fb_skipped_cap": 67,
     "direct_deferred_run_cap": 39,
-    "lead_published.AmazonEgyptOffers": 17,
-    "direct_grouped": 5,
+    "lead_published.AmazonEgyptOffers": 18,
+    "direct_grouped": 6,
     "direct_image_source_split": 10,
     "direct_skip_quiet": 10,
     "direct_edited_reprocess": 8,
     "lead_published.Mego_Reviews": 9,
-    "direct_skip_review": 6,
+    "direct_skip_review": 7,
     "direct_skip_fingerprint": 1,
     "direct_skip_no_product": 1,
     "lead_published.EgyDiscounts": 5,
@@ -21917,21 +21918,23 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T15:00:43+02:00",
+   "at": "2026-12-31T15:05:54+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "skip_on_channel": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 1,
-    "direct_image_source": 1,
-    "lead_published.EgyDiscounts": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_split": 2,
+    "direct_skip_review": 1,
+    "skip_on_channel": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -32983,6 +32986,14 @@
    "EgyDiscounts/14739": {
     "h": "2f620f99b1928a5f",
     "t": 1798722028.3532426
+   },
+   "AmazonEgyptOffers/24824": {
+    "h": "ca3f39d27161aa50",
+    "t": 1798722337.469904
+   },
+   "AmazonEgyptOffers/24825": {
+    "h": "039c28d120f70f8e",
+    "t": 1798722337.469904
    }
   },
   "done": {
@@ -51414,6 +51425,28 @@
       "price": 7780.0
      }
     }
+   },
+   "AmazonEgyptOffers/24824": {
+    "t": 1798722337.469904,
+    "deals": {
+     "B0B74JWMQ6": {
+      "seg": "d9e1ef64e265ac82",
+      "price": 47.5
+     },
+     "B0CL35ZLYR": {
+      "seg": "89ff388c8ff99dac",
+      "price": 47.5
+     }
+    }
+   },
+   "AmazonEgyptOffers/24825": {
+    "t": 1798722337.469904,
+    "deals": {
+     "grp:034c77ff5d2f1c10": {
+      "seg": "ac55a0307963bb41",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -51453,17 +51486,6 @@
    }
   },
   "published": {
-   "4397": {
-    "fp": "بخاخ كوردو بلس لتهديه البشره، 60 مل|70.00",
-    "hash": "aa95f79a05979b6c",
-    "t": 1798467645.9358015,
-    "asin": "B084WW48B3",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B084WW48B3?psc=1&tag=offershunte0f-21",
-    "price": 70.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4398": {
     "fp": "مزيل عرق سايل من يوليشس برايحه لاكتيك اسيد|123.00",
     "hash": "0c4320bf3c0f6bc5",
@@ -56950,6 +56972,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CN9NBR8C?tag=offershunte0f-21",
     "price": 7780.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4897": {
+    "fp": null,
+    "hash": "0eeeb42aabeea34a",
+    "t": 1798722337.469904,
+    "asin": "grp:034c77ff5d2f1c10",
+    "img": "source",
+    "link": "https://www.amazon.eg/gp/goldbox?tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
