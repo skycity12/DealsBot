@@ -19858,7 +19858,8 @@
    "AmazonEgyptOffers/24824": 1798722337.469904,
    "AmazonEgyptOffers/24825": 1798722337.469904,
    "Mego_Reviews/35268": 1798723824.4517496,
-   "AmazonEgyptOffers/24826": 1798724425.0606802
+   "AmazonEgyptOffers/24826": 1798724425.0606802,
+   "AmazonEgyptOffers/24827": 1798724724.1095655
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21886,15 +21887,15 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 3820,
+    "lead_read.Mego_Reviews": 3840,
     "lead_new.Mego_Reviews": 21,
-    "skip_on_channel": 37,
-    "lead_read.Deals3alMashy": 3980,
+    "skip_on_channel": 38,
+    "lead_read.Deals3alMashy": 4000,
     "lead_new.Deals3alMashy": 61,
-    "lead_read.EgyDiscounts": 3260,
+    "lead_read.EgyDiscounts": 3278,
     "lead_new.EgyDiscounts": 13,
-    "lead_read.AmazonEgyptOffers": 3820,
-    "lead_new.AmazonEgyptOffers": 52,
+    "lead_read.AmazonEgyptOffers": 3840,
+    "lead_new.AmazonEgyptOffers": 53,
     "direct_skip_duplicate_product": 12,
     "direct_split": 52,
     "direct_image_source": 62,
@@ -21916,7 +21917,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T15:40:40+02:00",
+   "at": "2026-12-31T15:45:27+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -21926,10 +21927,7 @@
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1
+    "skip_on_channel": 1
    }
   },
   "block_log": [
@@ -32997,6 +32995,10 @@
    "AmazonEgyptOffers/24826": {
     "h": "f5634df78fb52266",
     "t": 1798724425.0606802
+   },
+   "AmazonEgyptOffers/24827": {
+    "h": "0b3407367fee494e",
+    "t": 1798724724.1095655
    }
   },
   "done": {
@@ -51466,6 +51468,15 @@
      "B0GSRM9LQN": {
       "seg": "a078b31e7abd672a",
       "price": 399.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24827": {
+    "t": 1798724724.1095655,
+    "deals": {
+     "B0114DOD5Y": {
+      "seg": "45e8ee93d134d2d0",
+      "price": 26.0
      }
     }
    }
