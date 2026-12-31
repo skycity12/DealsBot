@@ -11150,7 +11150,7 @@
   },
   "B09P5H5YNY": {
    "price": 2392.0,
-   "t": 1797933340.9766097
+   "t": 1798751130.47018
   },
   "B07XTV3N6W": {
    "price": 5302.0,
@@ -19314,7 +19314,8 @@
   "موزع wiwu cyber 7 in 1 usb c|920.00": 1798747822.8889363,
   "بسكويت بالشيكولاته من كوكو لافرز، 12 قطعه|74.00": 1798748133.284042,
   "شاحن wiwu essen 30w gan كابل موديل wi|249.00": 1798749036.3359911,
-  "مقص امن للاطفال 503، الوان متنوعه، غطاء بلاستيكي|21.00": 1798750231.5520535
+  "مقص امن للاطفال 503، الوان متنوعه، غطاء بلاستيكي|21.00": 1798750231.5520535,
+  "ساعه كاسيو الاصليه موديل mtp vd02g 1eudf|2392.00": 1798751123.5784333
  },
  "leads": {
   "posts": {
@@ -20013,7 +20014,8 @@
    "Mego_Reviews/35280": 1798749922.032037,
    "AmazonEgyptOffers/24852": 1798750231.5520535,
    "Mego_Reviews/35282": 1798750534.0963843,
-   "Deals3alMashy/20318": 1798750828.4165182
+   "Deals3alMashy/20318": 1798750828.4165182,
+   "EgyDiscounts/14760": 1798751123.5784333
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22041,46 +22043,51 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 5580,
+    "lead_read.Mego_Reviews": 5600,
     "lead_new.Mego_Reviews": 34,
     "skip_on_channel": 63,
-    "lead_read.Deals3alMashy": 5740,
+    "lead_read.Deals3alMashy": 5760,
     "lead_new.Deals3alMashy": 104,
-    "lead_read.EgyDiscounts": 4876,
-    "lead_new.EgyDiscounts": 34,
-    "lead_read.AmazonEgyptOffers": 5580,
+    "lead_read.EgyDiscounts": 4894,
+    "lead_new.EgyDiscounts": 35,
+    "lead_read.AmazonEgyptOffers": 5600,
     "lead_new.AmazonEgyptOffers": 87,
     "direct_skip_duplicate_product": 18,
-    "direct_split": 84,
+    "direct_split": 86,
     "direct_image_source": 118,
     "lead_published.Deals3alMashy": 63,
-    "direct_single": 123,
-    "fb_skipped_cap": 127,
+    "direct_single": 124,
+    "fb_skipped_cap": 128,
     "direct_deferred_run_cap": 61,
     "lead_published.AmazonEgyptOffers": 37,
     "direct_grouped": 10,
-    "direct_image_source_split": 15,
+    "direct_image_source_split": 16,
     "direct_skip_quiet": 10,
     "direct_edited_reprocess": 12,
     "lead_published.Mego_Reviews": 16,
-    "direct_skip_review": 13,
+    "direct_skip_review": 14,
     "direct_skip_fingerprint": 2,
     "direct_skip_no_product": 1,
-    "lead_published.EgyDiscounts": 17,
+    "lead_published.EgyDiscounts": 18,
     "direct_skip_duplicate_caption": 9,
     "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2026-12-31T23:00:32+02:00",
+   "at": "2026-12-31T23:05:39+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "skip_on_channel": 1,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
+    "direct_skip_review": 1,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -33494,6 +33501,10 @@
    "Deals3alMashy/20318": {
     "h": "cefd7980c50c47d0",
     "t": 1798750828.4165182
+   },
+   "EgyDiscounts/14760": {
+    "h": "6ebd778297f9662b",
+    "t": 1798751123.5784333
    }
   },
   "done": {
@@ -52811,6 +52822,19 @@
       "price": 150.0
      }
     }
+   },
+   "EgyDiscounts/14760": {
+    "t": 1798751123.5784333,
+    "deals": {
+     "B0C8J4PSFD": {
+      "seg": "fa32d49855a99068",
+      "price": 3955.0
+     },
+     "B09P5H5YNY": {
+      "seg": "50c9d9bc88f49b7c",
+      "price": 2392.0
+     }
+    }
    }
   },
   "repairs": {
@@ -52850,17 +52874,6 @@
    }
   },
   "published": {
-   "4461": {
-    "fp": "مضرب يدوي st 5534 من ويننج ستار|595.00",
-    "hash": "cd24885697fbf9b3",
-    "t": 1798497947.432528,
-    "asin": "B0DVTKGX4T",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DVTKGX4T?th=1&psc=1&tag=offershunte0f-21",
-    "price": 595.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4462": {
     "fp": "مقاس 2xl|495.00",
     "hash": "a5865c2bf1a0ca1b",
@@ -58347,6 +58360,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FL19SJK6?tag=offershunte0f-21",
     "price": 21.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4961": {
+    "fp": "ساعه كاسيو الاصليه موديل mtp vd02g 1eudf|2392.00",
+    "hash": "ac284e9e78fcb8e9",
+    "t": 1798751123.5784333,
+    "asin": "B09P5H5YNY",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B09P5H5YNY?tag=offershunte0f-21",
+    "price": 2392.0,
     "list_price": null,
     "disc": 0
    }
@@ -79225,6 +79249,20 @@
    "price": 21.0,
    "t": 1798750231.5520535,
    "asin": "B0FL19SJK6"
+  },
+  "B09P5H5YNY": {
+   "tokens": [
+    "ساعه",
+    "كاسيو",
+    "الاصليه",
+    "موديل",
+    "mtp",
+    "vd02g",
+    "1eudf"
+   ],
+   "price": 2392.0,
+   "t": 1798751123.5784333,
+   "asin": "B09P5H5YNY"
   }
  },
  "price_history": {
