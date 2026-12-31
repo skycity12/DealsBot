@@ -4310,7 +4310,7 @@
   },
   "B0GKCXJ337": {
    "price": 14155.0,
-   "t": 1798570846.7327561
+   "t": 1798760444.4267154
   },
   "B08WJMZMJN": {
    "price": 88.0,
@@ -14682,7 +14682,7 @@
   },
   "B0CTKFNLL9": {
    "price": 75.0,
-   "t": 1798572662.627792
+   "t": 1798760432.0375123
   },
   "B091J6LNKM": {
    "price": 116.0,
@@ -19009,7 +19009,7 @@
   "ايسيس شاي عشبي طبيعي بالكركم 20 ظرف|45.00": 1798570228.3613145,
   "جهاز اومني بوك 5 جيل مقبل من الذكاء|49999.00": 1798570530.394422,
   "مكنسه كهرباييه بقوه 2000 وات من توتال، موديل|4377.00": 1798570530.394422,
-  "غساله اطباق 13 فرد من ليفون سيلفر مع|14155.00": 1798570839.4837115,
+  "غساله اطباق 13 فرد من ليفون سيلفر مع|14155.00": 1798760426.4346428,
   "جالون مياه شرب طبيعيه 18 9 لتر، من|115.00": 1798570839.4837115,
   "ساعه هواوي باند 10 الذكيه، اسود|1499.00": 1798571152.7771802,
   "طقم طاسات قلي تفلون من تروفال 4 قطع،|731.00": 1798571433.6353428,
@@ -19018,7 +19018,7 @@
   "تمر صحاري بالشوكولاته الغمقه ومحشي باللوز من ابو|173.00": 1798572030.4877527,
   "صابون بوبانا المغربي بزيت الزيتون الطبيعي 500 جرام|48.00": 1798572331.533795,
   "مقلاه هواييه محموله كريسبي، 3 8 لتر، 4|11399.00": 1798572642.1820147,
-  "ولاعه ميكانيكيه من سبيلويش مصنوعه من المعدن بتصميم|75.00": 1798572642.1820147,
+  "ولاعه ميكانيكيه من سبيلويش مصنوعه من المعدن بتصميم|75.00": 1798760426.4346428,
   "حلقه موس من الفولاذ المقاوم للصدا لتقطيع طبقات|116.00": 1798572959.4750738,
   "طاوله جانبيه متحركه 80 سم من كارل هوم،|1018.00": 1798573227.7946086,
   "حذاء باليه فلات 1123 للنساء من فورتين|222.00": 1798573227.7946086,
@@ -19331,7 +19331,6 @@
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20026": 1798501239.2703133,
    "Deals3alMashy/20027": 1798501528.5046158,
    "Deals3alMashy/20028": 1798501528.5046158,
    "Deals3alMashy/20029": 1798501828.4853635,
@@ -20001,7 +20000,9 @@
    "Mego_Reviews/35284": 1798758020.0664947,
    "AmazonEgyptOffers/24853": 1798759520.540974,
    "Deals3alMashy/20320": 1798760123.9232774,
-   "Deals3alMashy/20321": 1798760123.9232774
+   "Deals3alMashy/20321": 1798760123.9232774,
+   "Deals3alMashy/20322": 1798760426.4346428,
+   "Deals3alMashy/20323": 1798760426.4346428
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22029,40 +22030,41 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 420,
+    "lead_read.Mego_Reviews": 440,
     "lead_new.Mego_Reviews": 1,
-    "lead_read.Deals3alMashy": 420,
-    "lead_new.Deals3alMashy": 3,
-    "lead_read.EgyDiscounts": 378,
+    "lead_read.Deals3alMashy": 440,
+    "lead_new.Deals3alMashy": 6,
+    "lead_read.EgyDiscounts": 396,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 420,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 4,
-    "lead_published.Deals3alMashy": 2,
+    "lead_read.AmazonEgyptOffers": 440,
+    "lead_new.AmazonEgyptOffers": 3,
+    "direct_image_source": 6,
+    "lead_published.Deals3alMashy": 4,
     "direct_grouped": 1,
-    "fb_skipped_cap": 4,
+    "fb_skipped_cap": 6,
     "lead_published.Mego_Reviews": 1,
-    "direct_single": 3,
+    "direct_single": 5,
     "lead_published.AmazonEgyptOffers": 1,
-    "skip_on_channel": 1
+    "skip_on_channel": 1,
+    "direct_deferred_run_cap": 3
    }
   },
   "last_run": {
-   "at": "2027-01-01T01:35:37+02:00",
+   "at": "2027-01-01T01:41:00+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "skip_on_channel": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 3,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2
    }
   },
   "block_log": [
@@ -33502,6 +33504,14 @@
    "Deals3alMashy/20321": {
     "h": "f9260cc3b69ae684",
     "t": 1798760123.9232774
+   },
+   "Deals3alMashy/20322": {
+    "h": "a09f0e6c791e8ad1",
+    "t": 1798760426.4346428
+   },
+   "Deals3alMashy/20323": {
+    "h": "69b7171f99433049",
+    "t": 1798760426.4346428
    }
   },
   "done": {
@@ -52886,6 +52896,24 @@
       "price": 260.0
      }
     }
+   },
+   "Deals3alMashy/20322": {
+    "t": 1798760426.4346428,
+    "deals": {
+     "B0CTKFNLL9": {
+      "seg": "6201ed80d13ffec1",
+      "price": 75.0
+     }
+    }
+   },
+   "Deals3alMashy/20323": {
+    "t": 1798760426.4346428,
+    "deals": {
+     "B0GKCXJ337": {
+      "seg": "4493e6069ad56dd9",
+      "price": 14155.0
+     }
+    }
    }
   },
   "repairs": {
@@ -52925,28 +52953,6 @@
    }
   },
   "published": {
-   "4467": {
-    "fp": "تيشرت بولو كرودني باكمام قصيره للرجال من جاك|432.00",
-    "hash": "846e1c11ec7daed2",
-    "t": 1798500028.1305282,
-    "asin": "B0CXQ7N8KM",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CXQ7N8KM?th=1&psc=1&tag=offershunte0f-21",
-    "price": 432.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4468": {
-    "fp": "طقم سكاكين ستيك بيد حمراء من بيدريني، 6|308.00",
-    "hash": "610fe9cb7644996c",
-    "t": 1798500028.1305282,
-    "asin": "B073VSNS18",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B073VSNS18?tag=offershunte0f-21",
-    "price": 308.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4469": {
     "fp": "تكييف هايسنس اسبليت 2 25 حصان بارد ساخن|28698.81",
     "hash": "a4e221201beb22f8",
@@ -58424,6 +58430,28 @@
     "price": 260.0,
     "list_price": 459.0,
     "disc": 43
+   },
+   "4967": {
+    "fp": "ولاعه ميكانيكيه من سبيلويش مصنوعه من المعدن بتصميم|75.00",
+    "hash": "43bab6668a8a65c5",
+    "t": 1798760426.4346428,
+    "asin": "B0CTKFNLL9",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CTKFNLL9?tag=offershunte0f-21",
+    "price": 75.0,
+    "list_price": 191.0,
+    "disc": 60
+   },
+   "4968": {
+    "fp": "غساله اطباق 13 فرد من ليفون سيلفر مع|14155.00",
+    "hash": "dbda992bd32fc850",
+    "t": 1798760426.4346428,
+    "asin": "B0GKCXJ337",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GKCXJ337?th=1&psc=1&tag=offershunte0f-21",
+    "price": 14155.0,
+    "list_price": 17899.0,
+    "disc": 20
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -74408,7 +74436,7 @@
     "s13"
    ],
    "price": 14155.0,
-   "t": 1798570839.4837115,
+   "t": 1798760426.4346428,
    "asin": "B0GKCXJ337"
   },
   "B08Z48211M": {
@@ -74575,7 +74603,7 @@
     "الالوان"
    ],
    "price": 75.0,
-   "t": 1798572642.1820147,
+   "t": 1798760426.4346428,
    "asin": "B0CTKFNLL9"
   },
   "B091J6LNKM": {
