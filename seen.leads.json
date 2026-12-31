@@ -10865,8 +10865,8 @@
    "t": 1797849344.3583865
   },
   "B0F99VSGNR": {
-   "price": 1160.0,
-   "t": 1798116031.0409741
+   "price": 1254.0,
+   "t": 1798753827.3750544
   },
   "B09692D6PX": {
    "price": 86.0,
@@ -19315,7 +19315,8 @@
   "بسكويت بالشيكولاته من كوكو لافرز، 12 قطعه|74.00": 1798748133.284042,
   "شاحن wiwu essen 30w gan كابل موديل wi|249.00": 1798749036.3359911,
   "مقص امن للاطفال 503، الوان متنوعه، غطاء بلاستيكي|21.00": 1798750231.5520535,
-  "ساعه كاسيو الاصليه موديل mtp vd02g 1eudf|2392.00": 1798751123.5784333
+  "ساعه كاسيو الاصليه موديل mtp vd02g 1eudf|2392.00": 1798751123.5784333,
+  "بينجوين مروحه ستاند دواره رايعه 5 شفرات 18|1254.00": 1798753822.7452765
  },
  "leads": {
   "posts": {
@@ -20008,7 +20009,8 @@
    "AmazonEgyptOffers/24852": 1798750231.5520535,
    "Mego_Reviews/35282": 1798750534.0963843,
    "Deals3alMashy/20318": 1798750828.4165182,
-   "EgyDiscounts/14760": 1798751123.5784333
+   "EgyDiscounts/14760": 1798751123.5784333,
+   "Mego_Reviews/35283": 1798753822.7452765
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22036,28 +22038,28 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 5760,
-    "lead_new.Mego_Reviews": 34,
+    "lead_read.Mego_Reviews": 5780,
+    "lead_new.Mego_Reviews": 35,
     "skip_on_channel": 63,
-    "lead_read.Deals3alMashy": 5920,
+    "lead_read.Deals3alMashy": 5940,
     "lead_new.Deals3alMashy": 104,
-    "lead_read.EgyDiscounts": 5038,
+    "lead_read.EgyDiscounts": 5056,
     "lead_new.EgyDiscounts": 35,
-    "lead_read.AmazonEgyptOffers": 5760,
+    "lead_read.AmazonEgyptOffers": 5780,
     "lead_new.AmazonEgyptOffers": 87,
     "direct_skip_duplicate_product": 18,
     "direct_split": 86,
-    "direct_image_source": 118,
+    "direct_image_source": 119,
     "lead_published.Deals3alMashy": 63,
-    "direct_single": 124,
-    "fb_skipped_cap": 128,
+    "direct_single": 125,
+    "fb_skipped_cap": 129,
     "direct_deferred_run_cap": 61,
     "lead_published.AmazonEgyptOffers": 37,
     "direct_grouped": 10,
     "direct_image_source_split": 16,
     "direct_skip_quiet": 10,
     "direct_edited_reprocess": 12,
-    "lead_published.Mego_Reviews": 16,
+    "lead_published.Mego_Reviews": 17,
     "direct_skip_review": 14,
     "direct_skip_fingerprint": 2,
     "direct_skip_no_product": 1,
@@ -22067,10 +22069,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T23:45:41+02:00",
+   "at": "2026-12-31T23:50:37+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
@@ -33492,6 +33498,10 @@
    "EgyDiscounts/14760": {
     "h": "6ebd778297f9662b",
     "t": 1798751123.5784333
+   },
+   "Mego_Reviews/35283": {
+    "h": "ff6fe6c77bab9c3b",
+    "t": 1798753822.7452765
    }
   },
   "done": {
@@ -52822,6 +52832,15 @@
       "price": 2392.0
      }
     }
+   },
+   "Mego_Reviews/35283": {
+    "t": 1798753822.7452765,
+    "deals": {
+     "B0F99VSGNR": {
+      "seg": "a5d33f93159a68ce",
+      "price": 1254.0
+     }
+    }
    }
   },
   "repairs": {
@@ -52861,17 +52880,6 @@
    }
   },
   "published": {
-   "4462": {
-    "fp": "مقاس 2xl|495.00",
-    "hash": "a5865c2bf1a0ca1b",
-    "t": 1798497947.432528,
-    "asin": "B0DWT98T4H",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DWT98T4H?th=1&psc=1&tag=offershunte0f-21",
-    "price": 495.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4463": {
     "fp": "كبسولات قهوه جراند انتنسو من نسكافيه دولتشي جوستو|425.00",
     "hash": "9aee04791874243d",
@@ -58360,6 +58368,17 @@
     "price": 2392.0,
     "list_price": null,
     "disc": 0
+   },
+   "4962": {
+    "fp": "بينجوين مروحه ستاند دواره رايعه 5 شفرات 18|1254.00",
+    "hash": "28275077a3f59829",
+    "t": 1798753822.7452765,
+    "asin": "B0F99VSGNR",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F99VSGNR?tag=offershunte0f-21",
+    "price": 1254.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -62585,13 +62604,10 @@
     "بوصه",
     "اسود",
     "75",
-    "واط",
-    "محرك",
-    "تيربو",
-    "نحاسي"
+    "واط"
    ],
-   "price": 1160.0,
-   "t": 1798116025.7038097,
+   "price": 1254.0,
+   "t": 1798753822.7452765,
    "asin": "B0F99VSGNR"
   },
   "B09SPXJQYY": {
