@@ -20012,7 +20012,8 @@
    "Mego_Reviews/35279": 1798749922.032037,
    "Mego_Reviews/35280": 1798749922.032037,
    "AmazonEgyptOffers/24852": 1798750231.5520535,
-   "Mego_Reviews/35282": 1798750534.0963843
+   "Mego_Reviews/35282": 1798750534.0963843,
+   "Deals3alMashy/20318": 1798750828.4165182
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22040,14 +22041,14 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 5560,
+    "lead_read.Mego_Reviews": 5580,
     "lead_new.Mego_Reviews": 34,
-    "skip_on_channel": 62,
-    "lead_read.Deals3alMashy": 5720,
-    "lead_new.Deals3alMashy": 103,
-    "lead_read.EgyDiscounts": 4858,
+    "skip_on_channel": 63,
+    "lead_read.Deals3alMashy": 5740,
+    "lead_new.Deals3alMashy": 104,
+    "lead_read.EgyDiscounts": 4876,
     "lead_new.EgyDiscounts": 34,
-    "lead_read.AmazonEgyptOffers": 5560,
+    "lead_read.AmazonEgyptOffers": 5580,
     "lead_new.AmazonEgyptOffers": 87,
     "direct_skip_duplicate_product": 18,
     "direct_split": 84,
@@ -22071,13 +22072,13 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T22:55:36+02:00",
+   "at": "2026-12-31T23:00:32+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -33489,6 +33490,10 @@
    "Mego_Reviews/35282": {
     "h": "ba038da64ec22933",
     "t": 1798750534.0963843
+   },
+   "Deals3alMashy/20318": {
+    "h": "cefd7980c50c47d0",
+    "t": 1798750828.4165182
    }
   },
   "done": {
@@ -52795,6 +52800,15 @@
      "B0CL4Q9GMY": {
       "seg": "64c316f13408a08e",
       "price": 135.0
+     }
+    }
+   },
+   "Deals3alMashy/20318": {
+    "t": 1798750828.4165182,
+    "deals": {
+     "B0CL4Q9GMY": {
+      "seg": "6b39221bdd9ab39f",
+      "price": 150.0
      }
     }
    }
