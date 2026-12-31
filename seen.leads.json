@@ -15563,6 +15563,10 @@
   "B0CN9NBR8C": {
    "price": 7780.0,
    "t": 1798722036.4381566
+  },
+  "B0114DOD5Y": {
+   "price": 26.0,
+   "t": 1798723829.0350237
   }
  },
  "fps": {
@@ -19150,14 +19154,11 @@
   "جهاز طهي ارز رقمي 5000 سيريز سعه 1|6999.00": 1798720528.7165158,
   "شاحن 30 وات من wiwu|220.00": 1798721725.654595,
   "طقم اواني الطبخ من توب شيف، مصنوع من|7780.00": 1798721725.654595,
-  "خصومات مميزه علي اطقم توب شيف 12 قطعه|7780.00": 1798722028.3532426
+  "خصومات مميزه علي اطقم توب شيف 12 قطعه|7780.00": 1798722028.3532426,
+  "غسول وجه بحمض الهيالورونيك، 50 جم، من بوبانا|26.00": 1798723824.4517496
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35134": 1798464332.3497846,
-   "Mego_Reviews/35135": 1798464332.3497846,
-   "Deals3alMashy/19965": 1798464332.3497846,
-   "Deals3alMashy/19966": 1798464632.1303275,
    "Deals3alMashy/19967": 1798464930.9199421,
    "Deals3alMashy/19968": 1798464930.9199421,
    "EgyDiscounts/14647": 1798465228.1802607,
@@ -19857,7 +19858,8 @@
    "Deals3alMashy/20286": 1798722028.3532426,
    "EgyDiscounts/14739": 1798722028.3532426,
    "AmazonEgyptOffers/24824": 1798722337.469904,
-   "AmazonEgyptOffers/24825": 1798722337.469904
+   "AmazonEgyptOffers/24825": 1798722337.469904,
+   "Mego_Reviews/35268": 1798723824.4517496
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21885,28 +21887,28 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 3760,
-    "lead_new.Mego_Reviews": 20,
+    "lead_read.Mego_Reviews": 3780,
+    "lead_new.Mego_Reviews": 21,
     "skip_on_channel": 37,
-    "lead_read.Deals3alMashy": 3920,
+    "lead_read.Deals3alMashy": 3940,
     "lead_new.Deals3alMashy": 61,
-    "lead_read.EgyDiscounts": 3206,
+    "lead_read.EgyDiscounts": 3224,
     "lead_new.EgyDiscounts": 13,
-    "lead_read.AmazonEgyptOffers": 3760,
+    "lead_read.AmazonEgyptOffers": 3780,
     "lead_new.AmazonEgyptOffers": 51,
     "direct_skip_duplicate_product": 12,
     "direct_split": 52,
-    "direct_image_source": 60,
+    "direct_image_source": 61,
     "lead_published.Deals3alMashy": 38,
-    "direct_single": 64,
-    "fb_skipped_cap": 67,
+    "direct_single": 65,
+    "fb_skipped_cap": 68,
     "direct_deferred_run_cap": 39,
     "lead_published.AmazonEgyptOffers": 18,
     "direct_grouped": 6,
     "direct_image_source_split": 10,
     "direct_skip_quiet": 10,
     "direct_edited_reprocess": 8,
-    "lead_published.Mego_Reviews": 9,
+    "lead_published.Mego_Reviews": 10,
     "direct_skip_review": 7,
     "direct_skip_fingerprint": 1,
     "direct_skip_no_product": 1,
@@ -21915,10 +21917,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T15:25:31+02:00",
+   "at": "2026-12-31T15:30:39+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
@@ -32984,6 +32990,10 @@
    "AmazonEgyptOffers/24825": {
     "h": "039c28d120f70f8e",
     "t": 1798722337.469904
+   },
+   "Mego_Reviews/35268": {
+    "h": "34a4056615a4b0d8",
+    "t": 1798723824.4517496
    }
   },
   "done": {
@@ -51437,6 +51447,15 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35268": {
+    "t": 1798723824.4517496,
+    "deals": {
+     "B0114DOD5Y": {
+      "seg": "fe2a6024d116f955",
+      "price": 26.0
+     }
+    }
    }
   },
   "repairs": {
@@ -51476,17 +51495,6 @@
    }
   },
   "published": {
-   "4398": {
-    "fp": "مزيل عرق سايل من يوليشس برايحه لاكتيك اسيد|123.00",
-    "hash": "0c4320bf3c0f6bc5",
-    "t": 1798467944.3931768,
-    "asin": "B0DSLRGF1Q",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DSLRGF1Q?tag=offershunte0f-21",
-    "price": 123.0,
-    "list_price": 190.0,
-    "disc": 35
-   },
    "4399": {
     "fp": "جل الصبار من امتنان، 140 مل|67.00",
     "hash": "a61620135c4104c7",
@@ -56973,6 +56981,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/gp/goldbox?tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4898": {
+    "fp": "غسول وجه بحمض الهيالورونيك، 50 جم، من بوبانا|26.00",
+    "hash": "6bc6d3114b0baccb",
+    "t": 1798723824.4517496,
+    "asin": "B0114DOD5Y",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0114DOD5Y?th=1&tag=offershunte0f-21",
+    "price": 26.0,
     "list_price": null,
     "disc": 0
    }
@@ -77217,6 +77236,21 @@
    "price": 7780.0,
    "t": 1798722028.3532426,
    "asin": "B0CN9NBR8C"
+  },
+  "B0114DOD5Y": {
+   "tokens": [
+    "غسول",
+    "وجه",
+    "بحمض",
+    "الهيالورونيك",
+    "50",
+    "جم",
+    "من",
+    "بوبانا"
+   ],
+   "price": 26.0,
+   "t": 1798723824.4517496,
+   "asin": "B0114DOD5Y"
   }
  },
  "price_history": {
