@@ -19827,7 +19827,7 @@
    "Deals3alMashy/20278": 1798712726.226476,
    "EgyDiscounts/14736": 1798713039.0525277,
    "EgyDiscounts/14737": 1798714825.8958771,
-   "Mego_Reviews/35264": 1798715131.7970595,
+   "Mego_Reviews/35264": 1798716928.5064557,
    "AmazonEgyptOffers/24823": 1798716028.6867807
   },
   "asins": {
@@ -21856,14 +21856,14 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 3300,
-    "lead_new.Mego_Reviews": 15,
-    "skip_on_channel": 31,
-    "lead_read.Deals3alMashy": 3460,
+    "lead_read.Mego_Reviews": 3320,
+    "lead_new.Mego_Reviews": 16,
+    "skip_on_channel": 32,
+    "lead_read.Deals3alMashy": 3480,
     "lead_new.Deals3alMashy": 53,
-    "lead_read.EgyDiscounts": 2809,
+    "lead_read.EgyDiscounts": 2826,
     "lead_new.EgyDiscounts": 11,
-    "lead_read.AmazonEgyptOffers": 3300,
+    "lead_read.AmazonEgyptOffers": 3320,
     "lead_new.AmazonEgyptOffers": 49,
     "direct_skip_duplicate_product": 12,
     "direct_split": 48,
@@ -21876,7 +21876,7 @@
     "direct_grouped": 4,
     "direct_image_source_split": 9,
     "direct_skip_quiet": 10,
-    "direct_edited_reprocess": 6,
+    "direct_edited_reprocess": 7,
     "lead_published.Mego_Reviews": 6,
     "direct_skip_review": 6,
     "direct_skip_fingerprint": 1,
@@ -21885,10 +21885,12 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T13:30:31+02:00",
+   "at": "2026-12-31T13:35:31+02:00",
    "stats": {
+    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "skip_on_channel": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
@@ -32888,8 +32890,8 @@
     "t": 1798714825.8958771
    },
    "Mego_Reviews/35264": {
-    "h": "7bfbc742612dfe95",
-    "t": 1798715131.7970595
+    "h": "12989f17776998e7",
+    "t": 1798716928.5064557
    },
    "AmazonEgyptOffers/24823": {
     "h": "3836c5ae9eb118f5",
@@ -51188,10 +51190,10 @@
     }
    },
    "Mego_Reviews/35264": {
-    "t": 1798715131.7970595,
+    "t": 1798716928.5064557,
     "deals": {
      "grp:4fe5c8d15c0b9237": {
-      "seg": "19d059f8a3323cbe",
+      "seg": "9d1e58a5de2c700a",
       "price": null
      }
     }
