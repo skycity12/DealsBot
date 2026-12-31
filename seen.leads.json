@@ -14426,7 +14426,7 @@
   },
   "B08WJLG52N": {
    "price": 353.0,
-   "t": 1798547447.8839252
+   "t": 1798742423.6468825
   },
   "B0H18F4F7S": {
    "price": 197.0,
@@ -18865,7 +18865,7 @@
   "سويت شيرت للاولاد من اندورا|161.00": 1798546234.471415,
   "قهوه تركي وسط بالحبهان من توركيش كوفي، حجم|145.00": 1798547131.278424,
   "سويت شيرت بغطاء للراس للنساء من كوتون مقاس|517.00": 1798547131.278424,
-  "منظف متعدد الاغراض اكوا من ديتول، 1 3|353.00": 1798547433.3092208,
+  "منظف متعدد الاغراض اكوا من ديتول، 1 3|353.00": 1798742418.3028598,
   "شريط اضاءه led من اكسوافا، مع مقبس كهربايي|197.00": 1798742128.9547095,
   "بلوفر بيسيك برقبه دايريه وقصه عادي ه للرجال|299.00": 1798547742.3399804,
   "جل ملابس اول رينول 2 كجم|99.00": 1798548028.9094253,
@@ -19252,7 +19252,6 @@
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24667": 1798483231.5821097,
    "EgyDiscounts/14659": 1798483530.7546327,
    "Mego_Reviews/35147": 1798483831.0519624,
    "Mego_Reviews/35148": 1798485328.8152509,
@@ -19930,7 +19929,8 @@
    "Mego_Reviews/35274": 1798741222.7013614,
    "Deals3alMashy/20307": 1798741222.7013614,
    "Deals3alMashy/20308": 1798742128.9547095,
-   "Deals3alMashy/20309": 1798742128.9547095
+   "Deals3alMashy/20309": 1798742128.9547095,
+   "Deals3alMashy/20310": 1798742418.3028598
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21958,21 +21958,21 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 5000,
+    "lead_read.Mego_Reviews": 5020,
     "lead_new.Mego_Reviews": 27,
     "skip_on_channel": 52,
-    "lead_read.Deals3alMashy": 5160,
-    "lead_new.Deals3alMashy": 91,
-    "lead_read.EgyDiscounts": 4332,
+    "lead_read.Deals3alMashy": 5180,
+    "lead_new.Deals3alMashy": 92,
+    "lead_read.EgyDiscounts": 4351,
     "lead_new.EgyDiscounts": 28,
-    "lead_read.AmazonEgyptOffers": 5000,
+    "lead_read.AmazonEgyptOffers": 5020,
     "lead_new.AmazonEgyptOffers": 66,
     "direct_skip_duplicate_product": 14,
     "direct_split": 72,
-    "direct_image_source": 98,
-    "lead_published.Deals3alMashy": 58,
-    "direct_single": 103,
-    "fb_skipped_cap": 105,
+    "direct_image_source": 99,
+    "lead_published.Deals3alMashy": 59,
+    "direct_single": 104,
+    "fb_skipped_cap": 106,
     "direct_deferred_run_cap": 50,
     "lead_published.AmazonEgyptOffers": 27,
     "direct_grouped": 8,
@@ -21989,17 +21989,16 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T20:35:58+02:00",
+   "at": "2026-12-31T20:40:32+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -33279,6 +33278,10 @@
    "Deals3alMashy/20309": {
     "h": "5cc5771f9dca067e",
     "t": 1798742128.9547095
+   },
+   "Deals3alMashy/20310": {
+    "h": "f51d97f5a654ec87",
+    "t": 1798742418.3028598
    }
   },
   "done": {
@@ -52254,6 +52257,15 @@
       "price": 197.0
      }
     }
+   },
+   "Deals3alMashy/20310": {
+    "t": 1798742418.3028598,
+    "deals": {
+     "B08WJLG52N": {
+      "seg": "2bf80818967d57f5",
+      "price": 353.0
+     }
+    }
    }
   },
   "repairs": {
@@ -52293,17 +52305,6 @@
    }
   },
   "published": {
-   "4439": {
-    "fp": "نفس الطقم السابق بدون كبه|2155.00",
-    "hash": "2d4c197ba45c5bf7",
-    "t": 1798486532.6465433,
-    "asin": "B0FK55DQ3P",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0FK55DQ3P?tag=offershunte0f-21",
-    "price": 2155.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4440": {
     "fp": "طقم اواني تروفال ستانلس ستيل غير لاصق 9|2082.00",
     "hash": "0dd1a2ce50e7ac75",
@@ -57792,6 +57793,17 @@
     "price": 197.0,
     "list_price": 699.0,
     "disc": 71
+   },
+   "4939": {
+    "fp": "منظف متعدد الاغراض اكوا من ديتول، 1 3|353.00",
+    "hash": "942f73f31d70b9af",
+    "t": 1798742418.3028598,
+    "asin": "B08WJLG52N",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJLG52N?tag=offershunte0f-21",
+    "price": 353.0,
+    "list_price": 460.0,
+    "disc": 23
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -72222,7 +72234,7 @@
     "قطعتين"
    ],
    "price": 353.0,
-   "t": 1798547433.3092208,
+   "t": 1798742418.3028598,
    "asin": "B08WJLG52N"
   },
   "B0H18F4F7S": {
