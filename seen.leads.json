@@ -9841,8 +9841,8 @@
    "t": 1797510034.505844
   },
   "B0HM1XWT9V": {
-   "price": 247.0,
-   "t": 1798483848.3047986
+   "price": 238.0,
+   "t": 1798731934.0029492
   },
   "B0F3327NFR": {
    "price": 1605.0,
@@ -19226,11 +19226,11 @@
   "مسحوق غسيل من فيلفيتا، سايل برايحه اللافندر، سعه|150.00": 1798730125.0174248,
   "موبايل infinix note 60 pro نسخه 12 256|22999.00": 1798730729.8667207,
   "شاشه سمارت led بحجم 85 بوصه بدقه 4k|66999.00": 1798731326.3264666,
-  "موبايل infinix note edge 5g نسخه 8 256|15799.00": 1798731326.3264666
+  "موبايل infinix note edge 5g نسخه 8 256|15799.00": 1798731326.3264666,
+  "اقراص غساله الاطباق لودفيك الكل في واحد ماكس|238.00": 1798731927.788842
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19987": 1798472727.9257352,
    "Mego_Reviews/35138": 1798473027.9730742,
    "Deals3alMashy/19988": 1798473338.7104812,
    "Deals3alMashy/19989": 1798473338.7104812,
@@ -19916,7 +19916,8 @@
    "EgyDiscounts/14746": 1798731029.168113,
    "Mego_Reviews/35270": 1798731326.3264666,
    "EgyDiscounts/14747": 1798731326.3264666,
-   "Mego_Reviews/35271": 1798731643.573936
+   "Mego_Reviews/35271": 1798731643.573936,
+   "Mego_Reviews/35272": 1798731927.788842
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21944,28 +21945,28 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 4300,
-    "lead_new.Mego_Reviews": 24,
+    "lead_read.Mego_Reviews": 4320,
+    "lead_new.Mego_Reviews": 25,
     "skip_on_channel": 47,
-    "lead_read.Deals3alMashy": 4460,
+    "lead_read.Deals3alMashy": 4480,
     "lead_new.Deals3alMashy": 66,
-    "lead_read.EgyDiscounts": 3692,
+    "lead_read.EgyDiscounts": 3710,
     "lead_new.EgyDiscounts": 22,
-    "lead_read.AmazonEgyptOffers": 4300,
+    "lead_read.AmazonEgyptOffers": 4320,
     "lead_new.AmazonEgyptOffers": 65,
     "direct_skip_duplicate_product": 13,
     "direct_split": 56,
-    "direct_image_source": 79,
+    "direct_image_source": 80,
     "lead_published.Deals3alMashy": 43,
-    "direct_single": 82,
-    "fb_skipped_cap": 86,
+    "direct_single": 83,
+    "fb_skipped_cap": 87,
     "direct_deferred_run_cap": 41,
     "lead_published.AmazonEgyptOffers": 27,
     "direct_grouped": 8,
     "direct_image_source_split": 11,
     "direct_skip_quiet": 10,
     "direct_edited_reprocess": 10,
-    "lead_published.Mego_Reviews": 11,
+    "lead_published.Mego_Reviews": 12,
     "direct_skip_review": 8,
     "direct_skip_fingerprint": 1,
     "direct_skip_no_product": 1,
@@ -21974,11 +21975,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T17:40:47+02:00",
+   "at": "2026-12-31T17:45:44+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
@@ -33156,6 +33160,10 @@
    "Mego_Reviews/35271": {
     "h": "f5bd3e584ba428df",
     "t": 1798731643.573936
+   },
+   "Mego_Reviews/35272": {
+    "h": "e0b8285855a33384",
+    "t": 1798731927.788842
    }
   },
   "done": {
@@ -51869,6 +51877,15 @@
       "price": 22999.0
      }
     }
+   },
+   "Mego_Reviews/35272": {
+    "t": 1798731927.788842,
+    "deals": {
+     "B0HM1XWT9V": {
+      "seg": "6584f09368acdf7e",
+      "price": 238.0
+     }
+    }
    }
   },
   "repairs": {
@@ -51908,17 +51925,6 @@
    }
   },
   "published": {
-   "4418": {
-    "fp": null,
-    "hash": "a7e44e0ed0efdb2a",
-    "t": 1798477243.3209627,
-    "asin": "grp:b5149a24fe5a8598",
-    "img": "source",
-    "link": "https://www.amazon.eg/-/en/promotion/psp/AIHCIWU7DTEBN?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4419": {
     "fp": "احمر خدود سايل لوريال باريس لومي لو ليكويد|347.00",
     "hash": "58e1fb1ab27c30a7",
@@ -57407,6 +57413,17 @@
     "price": 15799.0,
     "list_price": null,
     "disc": 0
+   },
+   "4918": {
+    "fp": "اقراص غساله الاطباق لودفيك الكل في واحد ماكس|238.00",
+    "hash": "6abd0339312b4ef0",
+    "t": 1798731927.788842,
+    "asin": "B0HM1XWT9V",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HM1XWT9V?psc=1&tag=offershunte0f-21",
+    "price": 238.0,
+    "list_price": 432.0,
+    "disc": 44
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -57739,8 +57756,8 @@
     "30",
     "قرص"
    ],
-   "price": 247.0,
-   "t": 1798483831.0519624,
+   "price": 238.0,
+   "t": 1798731927.788842,
    "asin": "B0HM1XWT9V"
   },
   "B0FGJ2KXH5": {
