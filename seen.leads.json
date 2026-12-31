@@ -15607,6 +15607,10 @@
   "B0FCHL3V7B": {
    "price": 2293.0,
    "t": 1798729230.5382729
+  },
+  "B0FHG1M1NF": {
+   "price": 5899.0,
+   "t": 1798729831.759277
   }
  },
  "fps": {
@@ -19205,7 +19209,8 @@
   "ستاير تعتيم من انتكس كارتنز هاوس ستاير عازله|542.00": 1798726529.5540698,
   "لانش بوكس ماجيك من بابلز|127.00": 1798728925.6914642,
   "حله طهي جرانيت عميقه طاسه ووك من توب|1029.00": 1798728925.6914642,
-  "حذاء دي ان ايه الترا دريم للرجال من|2293.00": 1798729222.1493242
+  "حذاء دي ان ايه الترا دريم للرجال من|2293.00": 1798729222.1493242,
+  "مبرد مياه كولدير كلاسيك تحميل علوي تصميم نحيف|5899.00": 1798729824.6538255
  },
  "leads": {
   "posts": {
@@ -19894,7 +19899,8 @@
    "AmazonEgyptOffers/24835": 1798728620.2171042,
    "EgyDiscounts/14743": 1798728925.6914642,
    "AmazonEgyptOffers/24836": 1798728925.6914642,
-   "AmazonEgyptOffers/24837": 1798729222.1493242
+   "AmazonEgyptOffers/24837": 1798729222.1493242,
+   "AmazonEgyptOffers/24838": 1798729824.6538255
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21922,23 +21928,23 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 4160,
+    "lead_read.Mego_Reviews": 4180,
     "lead_new.Mego_Reviews": 22,
     "skip_on_channel": 44,
-    "lead_read.Deals3alMashy": 4320,
+    "lead_read.Deals3alMashy": 4340,
     "lead_new.Deals3alMashy": 65,
-    "lead_read.EgyDiscounts": 3566,
+    "lead_read.EgyDiscounts": 3584,
     "lead_new.EgyDiscounts": 17,
-    "lead_read.AmazonEgyptOffers": 4160,
-    "lead_new.AmazonEgyptOffers": 64,
+    "lead_read.AmazonEgyptOffers": 4180,
+    "lead_new.AmazonEgyptOffers": 65,
     "direct_skip_duplicate_product": 13,
     "direct_split": 56,
-    "direct_image_source": 73,
+    "direct_image_source": 74,
     "lead_published.Deals3alMashy": 42,
-    "direct_single": 77,
-    "fb_skipped_cap": 80,
+    "direct_single": 78,
+    "fb_skipped_cap": 81,
     "direct_deferred_run_cap": 41,
-    "lead_published.AmazonEgyptOffers": 26,
+    "lead_published.AmazonEgyptOffers": 27,
     "direct_grouped": 7,
     "direct_image_source_split": 11,
     "direct_skip_quiet": 10,
@@ -21952,7 +21958,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T17:05:34+02:00",
+   "at": "2026-12-31T17:10:41+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -21961,7 +21967,11 @@
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -33105,6 +33115,10 @@
    "AmazonEgyptOffers/24837": {
     "h": "6cb386d246a8b8a1",
     "t": 1798729222.1493242
+   },
+   "AmazonEgyptOffers/24838": {
+    "h": "15cfd42d57b44686",
+    "t": 1798729824.6538255
    }
   },
   "done": {
@@ -51755,6 +51769,15 @@
       "price": 2293.0
      }
     }
+   },
+   "AmazonEgyptOffers/24838": {
+    "t": 1798729824.6538255,
+    "deals": {
+     "B0FHG1M1NF": {
+      "seg": "e0d39abe6301caba",
+      "price": 5899.0
+     }
+    }
    }
   },
   "repairs": {
@@ -51794,17 +51817,6 @@
    }
   },
   "published": {
-   "4412": {
-    "fp": "لفه مفارش سيليكون للادراج بطانه منقوشه عمليه للمطبخ|177.00",
-    "hash": "5d327813eaedb040",
-    "t": 1798472727.9257352,
-    "asin": "B0FVW3RZD5",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FVW3RZD5?tag=offershunte0f-21",
-    "price": 177.0,
-    "list_price": 295.0,
-    "disc": 40
-   },
    "4413": {
     "fp": "مكمل غذايي ماجبليند خليط مغنيسيوم 5 في 1|175.00",
     "hash": "a53ce7e978110e63",
@@ -57291,6 +57303,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FCHL3V7B?th=1&psc=1&tag=offershunte0f-21",
     "price": 2293.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4912": {
+    "fp": "مبرد مياه كولدير كلاسيك تحميل علوي تصميم نحيف|5899.00",
+    "hash": "fbbc2de02cdab8ca",
+    "t": 1798729824.6538255,
+    "asin": "B0FHG1M1NF",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FHG1M1NF?tag=offershunte0f-21",
+    "price": 5899.0,
     "list_price": null,
     "disc": 0
    }
@@ -77701,6 +77724,24 @@
    "price": 2293.0,
    "t": 1798729222.1493242,
    "asin": "B0FCHL3V7B"
+  },
+  "B0FHG1M1NF": {
+   "tokens": [
+    "مبرد",
+    "مياه",
+    "كولدير",
+    "كلاسيك",
+    "تحميل",
+    "علوي",
+    "تصميم",
+    "نحيف",
+    "بارد",
+    "ساخن",
+    "اسود"
+   ],
+   "price": 5899.0,
+   "t": 1798729824.6538255,
+   "asin": "B0FHG1M1NF"
   }
  },
  "price_history": {
