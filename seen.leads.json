@@ -3377,8 +3377,8 @@
    "t": 1796307953.9535546
   },
   "B018PPGH26": {
-   "price": 49.5,
-   "t": 1798496763.916604
+   "price": 49.0,
+   "t": 1798741242.1837816
   },
   "B0FVY3RPRN": {
    "price": 93.0,
@@ -4222,7 +4222,7 @@
   },
   "B0B3Y9G7CB": {
    "price": 423.0,
-   "t": 1798125939.480291
+   "t": 1798741228.429714
   },
   "B0D45R7S4X": {
    "price": 94.0,
@@ -19246,7 +19246,9 @@
   "هوفر موقد مدمج 90 سم مع 5 شعلات|15199.00": 1798735821.9350235,
   "spicekick سمسم محمص 450 جرام بجوده ممتازه، محمص|195.00": 1798736121.5209339,
   "زمزميه سمارت 1 لتر من بابلز|179.00": 1798736121.5209339,
-  "غلايه كهرباييه زجاجيه من فريش 1 7 لتر|699.00": 1798739455.5049098
+  "غلايه كهرباييه زجاجيه من فريش 1 7 لتر|699.00": 1798739455.5049098,
+  "طقم مفكات 37 قطعه من apt حامل ah148078|423.00": 1798741222.7013614,
+  "حلو الشام ام علي بالمكسرات 150 جم|49.00": 1798741222.7013614
  },
  "leads": {
   "posts": {
@@ -19927,7 +19929,9 @@
    "Deals3alMashy/20303": 1798740927.8173244,
    "Deals3alMashy/20304": 1798740927.8173244,
    "Deals3alMashy/20305": 1798740927.8173244,
-   "Deals3alMashy/20306": 1798740927.8173244
+   "Deals3alMashy/20306": 1798740927.8173244,
+   "Mego_Reviews/35274": 1798741222.7013614,
+   "Deals3alMashy/20307": 1798741222.7013614
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21955,28 +21959,28 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 4920,
-    "lead_new.Mego_Reviews": 26,
+    "lead_read.Mego_Reviews": 4940,
+    "lead_new.Mego_Reviews": 27,
     "skip_on_channel": 52,
-    "lead_read.Deals3alMashy": 5080,
-    "lead_new.Deals3alMashy": 87,
-    "lead_read.EgyDiscounts": 4256,
+    "lead_read.Deals3alMashy": 5100,
+    "lead_new.Deals3alMashy": 88,
+    "lead_read.EgyDiscounts": 4275,
     "lead_new.EgyDiscounts": 28,
-    "lead_read.AmazonEgyptOffers": 4920,
+    "lead_read.AmazonEgyptOffers": 4940,
     "lead_new.AmazonEgyptOffers": 66,
     "direct_skip_duplicate_product": 14,
     "direct_split": 72,
-    "direct_image_source": 94,
-    "lead_published.Deals3alMashy": 55,
-    "direct_single": 99,
-    "fb_skipped_cap": 101,
+    "direct_image_source": 96,
+    "lead_published.Deals3alMashy": 56,
+    "direct_single": 101,
+    "fb_skipped_cap": 103,
     "direct_deferred_run_cap": 49,
     "lead_published.AmazonEgyptOffers": 27,
     "direct_grouped": 8,
     "direct_image_source_split": 13,
     "direct_skip_quiet": 10,
     "direct_edited_reprocess": 10,
-    "lead_published.Mego_Reviews": 13,
+    "lead_published.Mego_Reviews": 14,
     "direct_skip_review": 13,
     "direct_skip_fingerprint": 1,
     "direct_skip_no_product": 1,
@@ -21986,18 +21990,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T20:16:20+02:00",
+   "at": "2026-12-31T20:20:50+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 4,
-    "skip_on_channel": 1,
-    "direct_skip_no_title": 1,
+    "lead_new.Mego_Reviews": 1,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
+    "lead_published.Mego_Reviews": 1,
     "direct_single": 2,
-    "fb_skipped_cap": 1,
+    "fb_skipped_cap": 2,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 1,
+    "lead_published.Deals3alMashy": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -33261,6 +33264,14 @@
    "Deals3alMashy/20306": {
     "h": "60f75d2e412644bb",
     "t": 1798740927.8173244
+   },
+   "Mego_Reviews/35274": {
+    "h": "0883294e9fc4633c",
+    "t": 1798741222.7013614
+   },
+   "Deals3alMashy/20307": {
+    "h": "061bee30e68ed711",
+    "t": 1798741222.7013614
    }
   },
   "done": {
@@ -52200,6 +52211,24 @@
       "price": 612.0
      }
     }
+   },
+   "Mego_Reviews/35274": {
+    "t": 1798741222.7013614,
+    "deals": {
+     "B0B3Y9G7CB": {
+      "seg": "8a94308ccc86ac0a",
+      "price": 423.0
+     }
+    }
+   },
+   "Deals3alMashy/20307": {
+    "t": 1798741222.7013614,
+    "deals": {
+     "B018PPGH26": {
+      "seg": "e1e1ed135b43aeee",
+      "price": 49.0
+     }
+    }
    }
   },
   "repairs": {
@@ -52239,28 +52268,6 @@
    }
   },
   "published": {
-   "4435": {
-    "fp": "اقراص غساله الاطباق لودفيك الكل في واحد ماكس|247.00",
-    "hash": "361a65f0214fd504",
-    "t": 1798483831.0519624,
-    "asin": "B0HM1XWT9V",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0HM1XWT9V?psc=1&tag=offershunte0f-21",
-    "price": 247.0,
-    "list_price": 432.0,
-    "disc": 42
-   },
-   "4436": {
-    "fp": "2 توب حريمي من سيلفي|77.00",
-    "hash": "626b01f5d918a214",
-    "t": 1798484129.705519,
-    "asin": "B08BWW5BVP",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08BWW5BVP?th=1&psc=1&tag=offershunte0f-21",
-    "price": 77.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4437": {
     "fp": "طقم نسايي كاجوال من ريد سيركل يتكون من|311.00",
     "hash": "8a23deca55ba83d8",
@@ -57738,6 +57745,28 @@
     "price": 612.0,
     "list_price": 1755.0,
     "disc": 65
+   },
+   "4935": {
+    "fp": "طقم مفكات 37 قطعه من apt حامل ah148078|423.00",
+    "hash": "ea9dc847decca450",
+    "t": 1798741222.7013614,
+    "asin": "B0B3Y9G7CB",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0B3Y9G7CB?tag=offershunte0f-21",
+    "price": 423.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4936": {
+    "fp": "حلو الشام ام علي بالمكسرات 150 جم|49.00",
+    "hash": "7e316c4e8a34dcab",
+    "t": 1798741222.7013614,
+    "asin": "B018PPGH26",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B018PPGH26?tag=offershunte0f-21",
+    "price": 49.0,
+    "list_price": 71.0,
+    "disc": 30
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -62439,18 +62468,16 @@
    "tokens": [
     "طقم",
     "مفكات",
-    "من",
-    "ايه",
-    "بي",
-    "تي",
     "37",
     "قطعه",
+    "من",
+    "apt",
     "حامل",
     "ah148078",
     "37"
    ],
    "price": 423.0,
-   "t": 1798125932.4114017,
+   "t": 1798741222.7013614,
    "asin": "B0B3Y9G7CB"
   },
   "B07YFFJ5G5": {
@@ -71703,8 +71730,8 @@
     "150",
     "جم"
    ],
-   "price": 49.5,
-   "t": 1798496742.8133218,
+   "price": 49.0,
+   "t": 1798741222.7013614,
    "asin": "B018PPGH26"
   },
   "B0H589X7T9": {
