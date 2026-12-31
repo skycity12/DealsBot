@@ -15571,6 +15571,14 @@
   "B07Y8JTWT3": {
    "price": 34.0,
    "t": 1798725060.9711213
+  },
+  "B0BNNNDN7S": {
+   "price": 699.0,
+   "t": 1798725651.3243465
+  },
+  "B0G4XVLHV5": {
+   "price": 49.45,
+   "t": 1798725663.8204222
   }
  },
  "fps": {
@@ -19161,19 +19169,12 @@
   "خصومات مميزه علي اطقم توب شيف 12 قطعه|7780.00": 1798722028.3532426,
   "غسول وجه بحمض الهيالورونيك، 50 جم، من بوبانا|26.00": 1798723824.4517496,
   "زجاجي 2 2 لتر 1500 وات من prime|399.00": 1798724425.0606802,
-  "ملح سبا بالزبادي من بوبانا، 300 جم|34.00": 1798725049.669008
+  "ملح سبا بالزبادي من بوبانا، 300 جم|34.00": 1798725049.669008,
+  "سماعه wiwu airbuds pro 2f|699.00": 1798725643.591434,
+  "كريم كراميل من حلو الشام 160 جم|49.45": 1798725643.591434
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19971": 1798466143.6025078,
-   "Deals3alMashy/19972": 1798466143.6025078,
-   "Deals3alMashy/19973": 1798466143.6025078,
-   "AmazonEgyptOffers/24645": 1798466143.6025078,
-   "AmazonEgyptOffers/24646": 1798466143.6025078,
-   "Deals3alMashy/19974": 1798466447.4621863,
-   "AmazonEgyptOffers/24647": 1798466447.4621863,
-   "AmazonEgyptOffers/24648": 1798466447.4621863,
-   "AmazonEgyptOffers/24649": 1798466447.4621863,
    "Deals3alMashy/19975": 1798466744.5562997,
    "AmazonEgyptOffers/24650": 1798466744.5562997,
    "Deals3alMashy/19976": 1798467360.9990857,
@@ -19864,7 +19865,9 @@
    "AmazonEgyptOffers/24827": 1798724724.1095655,
    "AmazonEgyptOffers/24828": 1798725049.669008,
    "AmazonEgyptOffers/24829": 1798725327.0430517,
-   "AmazonEgyptOffers/24830": 1798725327.0430517
+   "AmazonEgyptOffers/24830": 1798725327.0430517,
+   "AmazonEgyptOffers/24831": 1798725643.591434,
+   "AmazonEgyptOffers/24832": 1798725643.591434
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21892,23 +21895,23 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 3880,
+    "lead_read.Mego_Reviews": 3900,
     "lead_new.Mego_Reviews": 21,
     "skip_on_channel": 39,
-    "lead_read.Deals3alMashy": 4040,
+    "lead_read.Deals3alMashy": 4060,
     "lead_new.Deals3alMashy": 61,
-    "lead_read.EgyDiscounts": 3314,
+    "lead_read.EgyDiscounts": 3332,
     "lead_new.EgyDiscounts": 13,
-    "lead_read.AmazonEgyptOffers": 3880,
-    "lead_new.AmazonEgyptOffers": 56,
+    "lead_read.AmazonEgyptOffers": 3900,
+    "lead_new.AmazonEgyptOffers": 59,
     "direct_skip_duplicate_product": 12,
     "direct_split": 52,
-    "direct_image_source": 64,
+    "direct_image_source": 66,
     "lead_published.Deals3alMashy": 38,
-    "direct_single": 68,
-    "fb_skipped_cap": 71,
-    "direct_deferred_run_cap": 39,
-    "lead_published.AmazonEgyptOffers": 21,
+    "direct_single": 70,
+    "fb_skipped_cap": 73,
+    "direct_deferred_run_cap": 40,
+    "lead_published.AmazonEgyptOffers": 23,
     "direct_grouped": 6,
     "direct_image_source_split": 10,
     "direct_skip_quiet": 10,
@@ -21922,7 +21925,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T15:55:41+02:00",
+   "at": "2026-12-31T16:01:12+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -21931,12 +21934,12 @@
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "skip_on_channel": 1,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1
+    "lead_new.AmazonEgyptOffers": 3,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -33020,6 +33023,14 @@
    "AmazonEgyptOffers/24830": {
     "h": "d14e996d4a1bc8c4",
     "t": 1798725327.0430517
+   },
+   "AmazonEgyptOffers/24831": {
+    "h": "3ba917bf438850f7",
+    "t": 1798725643.591434
+   },
+   "AmazonEgyptOffers/24832": {
+    "h": "b30d3a9915e3bcaf",
+    "t": 1798725643.591434
    }
   },
   "done": {
@@ -51527,6 +51538,24 @@
       "price": 32.0
      }
     }
+   },
+   "AmazonEgyptOffers/24831": {
+    "t": 1798725643.591434,
+    "deals": {
+     "B0BNNNDN7S": {
+      "seg": "04422d7db975107a",
+      "price": 699.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24832": {
+    "t": 1798725643.591434,
+    "deals": {
+     "B0G4XVLHV5": {
+      "seg": "14a75ae9a2e0ad65",
+      "price": 49.45
+     }
+    }
    }
   },
   "repairs": {
@@ -51566,28 +51595,6 @@
    }
   },
   "published": {
-   "4402": {
-    "fp": null,
-    "hash": "d07a292e2d4e2739",
-    "t": 1798468534.2791784,
-    "asin": "grp:92e59e103391d4cb",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=B0DWLZ36R2%7CB0DWLXZZV5&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
-   "4403": {
-    "fp": null,
-    "hash": "45da23628b425b1e",
-    "t": 1798468534.2791784,
-    "asin": "grp:001ce8f9c4d4a1b2",
-    "img": "source",
-    "link": "https://www.amazon.eg/-/en/promotion/psp/A1CU1R6U6CJZ9?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4404": {
     "fp": "ديفا سايل الاستحمام 250 مل عطر الطبيعه|30.00",
     "hash": "833c0ec960b29c04",
@@ -57063,6 +57070,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08WJLG1P7?tag=offershunte0f-21",
     "price": 32.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4902": {
+    "fp": "سماعه wiwu airbuds pro 2f|699.00",
+    "hash": "494b48455bc70f2d",
+    "t": 1798725643.591434,
+    "asin": "B0BNNNDN7S",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BNNNDN7S?th=1&tag=offershunte0f-21",
+    "price": 699.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4903": {
+    "fp": "كريم كراميل من حلو الشام 160 جم|49.45",
+    "hash": "54ed473640a1758b",
+    "t": 1798725643.591434,
+    "asin": "B0G4XVLHV5",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0G4XVLHV5?tag=offershunte0f-21",
+    "price": 49.45,
     "list_price": null,
     "disc": 0
    }
@@ -77334,6 +77363,32 @@
    "price": 34.0,
    "t": 1798725049.669008,
    "asin": "B07Y8JTWT3"
+  },
+  "B0BNNNDN7S": {
+   "tokens": [
+    "سماعه",
+    "wiwu",
+    "airbuds",
+    "pro",
+    "2f"
+   ],
+   "price": 699.0,
+   "t": 1798725643.591434,
+   "asin": "B0BNNNDN7S"
+  },
+  "B0G4XVLHV5": {
+   "tokens": [
+    "كريم",
+    "كراميل",
+    "من",
+    "حلو",
+    "الشام",
+    "160",
+    "جم"
+   ],
+   "price": 49.45,
+   "t": 1798725643.591434,
+   "asin": "B0G4XVLHV5"
   }
  },
  "price_history": {
