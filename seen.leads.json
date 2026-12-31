@@ -12450,7 +12450,7 @@
   },
   "B08WJLG1P7": {
    "price": 32.0,
-   "t": 1798122643.448828
+   "t": 1798725333.8789763
   },
   "B09KM6ZL3W": {
    "price": 43.86,
@@ -18203,7 +18203,7 @@
   "بستله 30 لتر موف مع ابيض|199.00": 1798122052.5335884,
   "سايل كابيكسي للجنسين للشعر الخفيف 70 مل لتقويه|497.50": 1798122331.3514245,
   "مسحوق غسيل من فيلفيتا، جل برايحه منعشه، سعه|76.00": 1798122331.3514245,
-  "فاصوليا حمراء من دريا 400 جم|32.00": 1798122630.703949,
+  "فاصوليا حمراء من دريا 400 جم|32.00": 1798725327.0430517,
   "قلم احمر شفاه ديزاير من سيبيل، لون كرانبيري|113.00": 1798123529.4445095,
   "القصيم شطه 130 جرام|43.86": 1798124130.7752247,
   "عود اسنان 2 في 1 عدد 30 قطعه|16.00": 1798124435.215701,
@@ -19862,7 +19862,9 @@
    "Mego_Reviews/35268": 1798723824.4517496,
    "AmazonEgyptOffers/24826": 1798724425.0606802,
    "AmazonEgyptOffers/24827": 1798724724.1095655,
-   "AmazonEgyptOffers/24828": 1798725049.669008
+   "AmazonEgyptOffers/24828": 1798725049.669008,
+   "AmazonEgyptOffers/24829": 1798725327.0430517,
+   "AmazonEgyptOffers/24830": 1798725327.0430517
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21890,23 +21892,23 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 3860,
+    "lead_read.Mego_Reviews": 3880,
     "lead_new.Mego_Reviews": 21,
-    "skip_on_channel": 38,
-    "lead_read.Deals3alMashy": 4020,
+    "skip_on_channel": 39,
+    "lead_read.Deals3alMashy": 4040,
     "lead_new.Deals3alMashy": 61,
-    "lead_read.EgyDiscounts": 3296,
+    "lead_read.EgyDiscounts": 3314,
     "lead_new.EgyDiscounts": 13,
-    "lead_read.AmazonEgyptOffers": 3860,
-    "lead_new.AmazonEgyptOffers": 54,
+    "lead_read.AmazonEgyptOffers": 3880,
+    "lead_new.AmazonEgyptOffers": 56,
     "direct_skip_duplicate_product": 12,
     "direct_split": 52,
-    "direct_image_source": 63,
+    "direct_image_source": 64,
     "lead_published.Deals3alMashy": 38,
-    "direct_single": 67,
-    "fb_skipped_cap": 70,
+    "direct_single": 68,
+    "fb_skipped_cap": 71,
     "direct_deferred_run_cap": 39,
-    "lead_published.AmazonEgyptOffers": 20,
+    "lead_published.AmazonEgyptOffers": 21,
     "direct_grouped": 6,
     "direct_image_source_split": 10,
     "direct_skip_quiet": 10,
@@ -21920,7 +21922,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T15:51:10+02:00",
+   "at": "2026-12-31T15:55:41+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -21929,7 +21931,8 @@
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
+    "lead_new.AmazonEgyptOffers": 2,
+    "skip_on_channel": 1,
     "direct_image_source": 1,
     "lead_published.AmazonEgyptOffers": 1,
     "direct_single": 1,
@@ -33009,6 +33012,14 @@
    "AmazonEgyptOffers/24828": {
     "h": "f4a8dc1277378523",
     "t": 1798725049.669008
+   },
+   "AmazonEgyptOffers/24829": {
+    "h": "e261d3307b620b63",
+    "t": 1798725327.0430517
+   },
+   "AmazonEgyptOffers/24830": {
+    "h": "d14e996d4a1bc8c4",
+    "t": 1798725327.0430517
    }
   },
   "done": {
@@ -51498,6 +51509,24 @@
       "price": 34.0
      }
     }
+   },
+   "AmazonEgyptOffers/24829": {
+    "t": 1798725327.0430517,
+    "deals": {
+     "B08WJN65HC": {
+      "seg": "a8b52ffbbedf1216",
+      "price": 36.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24830": {
+    "t": 1798725327.0430517,
+    "deals": {
+     "B08WJLG1P7": {
+      "seg": "5ae56b31dbdafdc8",
+      "price": 32.0
+     }
+    }
    }
   },
   "repairs": {
@@ -51537,17 +51566,6 @@
    }
   },
   "published": {
-   "4401": {
-    "fp": "لعبه مطابقه اشكال والوان البيض للاطفال الصغار، العاب|112.00",
-    "hash": "27d5371f5fc3fde1",
-    "t": 1798468247.2941017,
-    "asin": "B09XXLJKX5",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09XXLJKX5?th=1&tag=offershunte0f-21",
-    "price": 112.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4402": {
     "fp": null,
     "hash": "d07a292e2d4e2739",
@@ -57036,6 +57054,17 @@
     "price": 34.0,
     "list_price": null,
     "disc": 0
+   },
+   "4901": {
+    "fp": "فاصوليا حمراء من دريا 400 جم|32.00",
+    "hash": "b68826c1166c5dd7",
+    "t": 1798725327.0430517,
+    "asin": "B08WJLG1P7",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJLG1P7?tag=offershunte0f-21",
+    "price": 32.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -61610,7 +61639,7 @@
     "جم"
    ],
    "price": 32.0,
-   "t": 1798122630.703949,
+   "t": 1798725327.0430517,
    "asin": "B08WJLG1P7"
   },
   "B091CVKV93": {
