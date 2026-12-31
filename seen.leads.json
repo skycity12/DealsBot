@@ -15527,6 +15527,10 @@
   "grp:4fe5c8d15c0b9237": {
    "price": 1.0,
    "t": 1798715138.7678185
+  },
+  "B0FT36KCHW": {
+   "price": 1992.0,
+   "t": 1798718134.0959423
   }
  },
  "fps": {
@@ -19106,16 +19110,11 @@
   "معطر جسم بيرلز بودي سبلاش برايحه الزهور المنعشه،|119.99": 1798712422.761683,
   "جلاميفيل انابيل بخاخ سيبم للبشره المعرضه للحبوب 200|250.00": 1798712726.226476,
   "طقم سكاكين كامل من ترامونتينا 9 قطع شفرات|999.00": 1798716028.6867807,
-  "ساعه يد سمارت للاطفال|48.00": 1798717519.6823373
+  "ساعه يد سمارت للاطفال|48.00": 1798717519.6823373,
+  "كوتشي اديداس رن فالكون 6 بكلاود فوم مريح|1992.00": 1798718129.0995057
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35127": 1798458641.461455,
-   "Mego_Reviews/35128": 1798458641.461455,
-   "Deals3alMashy/19952": 1798458936.163341,
-   "Deals3alMashy/19953": 1798458936.163341,
-   "Deals3alMashy/19954": 1798458936.163341,
-   "EgyDiscounts/14638": 1798458936.163341,
    "Deals3alMashy/19955": 1798459245.845466,
    "EgyDiscounts/14639": 1798459532.0013392,
    "Mego_Reviews/35129": 1798460128.8899984,
@@ -19829,7 +19828,8 @@
    "EgyDiscounts/14737": 1798714825.8958771,
    "Mego_Reviews/35264": 1798716928.5064557,
    "AmazonEgyptOffers/24823": 1798716028.6867807,
-   "Mego_Reviews/35265": 1798717519.6823373
+   "Mego_Reviews/35265": 1798717519.6823373,
+   "Mego_Reviews/35266": 1798718129.0995057
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21857,28 +21857,28 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 3380,
-    "lead_new.Mego_Reviews": 17,
+    "lead_read.Mego_Reviews": 3400,
+    "lead_new.Mego_Reviews": 18,
     "skip_on_channel": 32,
-    "lead_read.Deals3alMashy": 3540,
+    "lead_read.Deals3alMashy": 3560,
     "lead_new.Deals3alMashy": 53,
-    "lead_read.EgyDiscounts": 2877,
+    "lead_read.EgyDiscounts": 2894,
     "lead_new.EgyDiscounts": 11,
-    "lead_read.AmazonEgyptOffers": 3380,
+    "lead_read.AmazonEgyptOffers": 3400,
     "lead_new.AmazonEgyptOffers": 49,
     "direct_skip_duplicate_product": 12,
     "direct_split": 48,
-    "direct_image_source": 51,
+    "direct_image_source": 52,
     "lead_published.Deals3alMashy": 33,
-    "direct_single": 56,
-    "fb_skipped_cap": 58,
+    "direct_single": 57,
+    "fb_skipped_cap": 59,
     "direct_deferred_run_cap": 39,
     "lead_published.AmazonEgyptOffers": 17,
     "direct_grouped": 4,
     "direct_image_source_split": 9,
     "direct_skip_quiet": 10,
     "direct_edited_reprocess": 7,
-    "lead_published.Mego_Reviews": 7,
+    "lead_published.Mego_Reviews": 8,
     "direct_skip_review": 6,
     "direct_skip_fingerprint": 1,
     "direct_skip_no_product": 1,
@@ -21886,10 +21886,14 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T13:50:28+02:00",
+   "at": "2026-12-31T13:55:42+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
@@ -32899,6 +32903,10 @@
    "Mego_Reviews/35265": {
     "h": "4a2606eb01d87de8",
     "t": 1798717519.6823373
+   },
+   "Mego_Reviews/35266": {
+    "h": "f1eb770c02df2218",
+    "t": 1798718129.0995057
    }
   },
   "done": {
@@ -51218,6 +51226,15 @@
       "price": 48.0
      }
     }
+   },
+   "Mego_Reviews/35266": {
+    "t": 1798718129.0995057,
+    "deals": {
+     "B0FT36KCHW": {
+      "seg": "df2f3c856a2a627d",
+      "price": 1992.0
+     }
+    }
    }
   },
   "repairs": {
@@ -51257,17 +51274,6 @@
    }
   },
   "published": {
-   "4388": {
-    "fp": null,
-    "hash": "45da23628b425b1e",
-    "t": 1798464930.9199421,
-    "asin": "grp:6c5832031540d413",
-    "img": "source",
-    "link": "https://www.amazon.eg/promotion/psp/AIHCIWU7DTEBN?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4389": {
     "fp": "دباسه من الفولاذ المقاوم للصدا من ام اند|79.00",
     "hash": "1c7cd27dfc373f5a",
@@ -56754,6 +56760,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DWLVD4HN?th=1&tag=offershunte0f-21",
     "price": 48.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4888": {
+    "fp": "كوتشي اديداس رن فالكون 6 بكلاود فوم مريح|1992.00",
+    "hash": "67ef625492974046",
+    "t": 1798718129.0995057,
+    "asin": "B0FT36KCHW",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FT36KCHW?th=1&psc=1&tag=offershunte0f-21",
+    "price": 1992.0,
     "list_price": null,
     "disc": 0
    }
@@ -76859,6 +76876,20 @@
    "price": 48.0,
    "t": 1798717519.6823373,
    "asin": "B0DWLVD4HN"
+  },
+  "B0FT36KCHW": {
+   "tokens": [
+    "كوتشي",
+    "اديداس",
+    "رن",
+    "فالكون",
+    "بكلاود",
+    "فوم",
+    "مريح"
+   ],
+   "price": 1992.0,
+   "t": 1798718129.0995057,
+   "asin": "B0FT36KCHW"
   }
  },
  "price_history": {
