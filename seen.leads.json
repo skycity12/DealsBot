@@ -12158,7 +12158,7 @@
   },
   "B08WJMPFLR": {
    "price": 74.0,
-   "t": 1798054840.0409613
+   "t": 1798748139.2691731
   },
   "B0BWC4MV6V": {
    "price": 96.0,
@@ -19303,11 +19303,11 @@
   "كوب شوب لوزيا من باسباتشي، طقم 6 قطع،|287.00": 1798746328.690071,
   "مكواه بخار احترافيه عموديه رقميه للملابس من سوكاني،|6999.00": 1798746637.7999747,
   "موبايل ريدمي 17 ذكي شاشه 6 9 بوصه|12499.00": 1798746637.7999747,
-  "موزع wiwu cyber 7 in 1 usb c|920.00": 1798747822.8889363
+  "موزع wiwu cyber 7 in 1 usb c|920.00": 1798747822.8889363,
+  "بسكويت بالشيكولاته من كوكو لافرز، 12 قطعه|74.00": 1798748133.284042
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35150": 1798488931.8215592,
    "Mego_Reviews/35151": 1798489238.5079536,
    "Deals3alMashy/20006": 1798492239.9222178,
    "Deals3alMashy/20007": 1798492239.9222178,
@@ -19996,7 +19996,9 @@
    "Deals3alMashy/20316": 1798746637.7999747,
    "Deals3alMashy/20317": 1798746919.0794575,
    "Mego_Reviews/35276": 1798747224.9722905,
-   "EgyDiscounts/14757": 1798747822.8889363
+   "EgyDiscounts/14757": 1798747822.8889363,
+   "Mego_Reviews/35277": 1798748133.284042,
+   "Mego_Reviews/35278": 1798748133.284042
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22024,28 +22026,28 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 5380,
-    "lead_new.Mego_Reviews": 29,
+    "lead_read.Mego_Reviews": 5400,
+    "lead_new.Mego_Reviews": 31,
     "skip_on_channel": 59,
-    "lead_read.Deals3alMashy": 5540,
+    "lead_read.Deals3alMashy": 5560,
     "lead_new.Deals3alMashy": 103,
-    "lead_read.EgyDiscounts": 4693,
+    "lead_read.EgyDiscounts": 4712,
     "lead_new.EgyDiscounts": 33,
-    "lead_read.AmazonEgyptOffers": 5380,
+    "lead_read.AmazonEgyptOffers": 5400,
     "lead_new.AmazonEgyptOffers": 86,
-    "direct_skip_duplicate_product": 17,
+    "direct_skip_duplicate_product": 18,
     "direct_split": 82,
-    "direct_image_source": 115,
+    "direct_image_source": 116,
     "lead_published.Deals3alMashy": 63,
-    "direct_single": 120,
-    "fb_skipped_cap": 123,
+    "direct_single": 121,
+    "fb_skipped_cap": 124,
     "direct_deferred_run_cap": 61,
     "lead_published.AmazonEgyptOffers": 36,
     "direct_grouped": 9,
     "direct_image_source_split": 14,
     "direct_skip_quiet": 10,
     "direct_edited_reprocess": 12,
-    "lead_published.Mego_Reviews": 14,
+    "lead_published.Mego_Reviews": 15,
     "direct_skip_review": 13,
     "direct_skip_fingerprint": 2,
     "direct_skip_no_product": 1,
@@ -22055,18 +22057,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T22:10:39+02:00",
+   "at": "2026-12-31T22:15:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "direct_skip_duplicate_product": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 1,
-    "direct_image_source": 1,
-    "lead_published.EgyDiscounts": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -33448,6 +33451,14 @@
    "EgyDiscounts/14757": {
     "h": "de163c93a6b123c2",
     "t": 1798747822.8889363
+   },
+   "Mego_Reviews/35277": {
+    "h": "9db04864172f4383",
+    "t": 1798748133.284042
+   },
+   "Mego_Reviews/35278": {
+    "h": "f2858c0b124a14f1",
+    "t": 1798748133.284042
    }
   },
   "done": {
@@ -52689,6 +52700,24 @@
       "price": 920.0
      }
     }
+   },
+   "Mego_Reviews/35277": {
+    "t": 1798748133.284042,
+    "deals": {
+     "B08WJMPFLR": {
+      "seg": "aa89dbfbbdf08208",
+      "price": 74.0
+     }
+    }
+   },
+   "Mego_Reviews/35278": {
+    "t": 1798748133.284042,
+    "deals": {
+     "B0FGWVDZ49": {
+      "seg": "9971bbb68dd97127",
+      "price": 58.0
+     }
+    }
    }
   },
   "repairs": {
@@ -52728,17 +52757,6 @@
    }
   },
   "published": {
-   "4457": {
-    "fp": "سالوبيت بكباسين باكمام طويله للاولاد من جوكي ام|201.31",
-    "hash": "7b4d885c4c3a64b3",
-    "t": 1798497027.7788587,
-    "asin": "B0H589X7T9",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H589X7T9?tag=offershunte0f-21",
-    "price": 201.31,
-    "list_price": null,
-    "disc": 0
-   },
    "4458": {
     "fp": null,
     "hash": "a52c3a99ecdd1daf",
@@ -58227,6 +58245,17 @@
     "price": 920.0,
     "list_price": null,
     "disc": 0
+   },
+   "4957": {
+    "fp": "بسكويت بالشيكولاته من كوكو لافرز، 12 قطعه|74.00",
+    "hash": "cf5d0e240c02c3cd",
+    "t": 1798748133.284042,
+    "asin": "B08WJMPFLR",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJMPFLR?tag=offershunte0f-21",
+    "price": 74.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -60880,11 +60909,8 @@
   },
   "B08WJMPFLR": {
    "tokens": [
-    "ساندويتش",
     "بسكويت",
-    "كاكاو",
-    "بكريمه",
-    "الكاكاو",
+    "بالشيكولاته",
     "من",
     "كوكو",
     "لافرز",
@@ -60892,7 +60918,7 @@
     "قطعه"
    ],
    "price": 74.0,
-   "t": 1798054831.7923367,
+   "t": 1798748133.284042,
    "asin": "B08WJMPFLR"
   },
   "B0BWC4MV6V": {
