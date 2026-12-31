@@ -12090,7 +12090,7 @@
   },
   "B0GMCLT976": {
    "price": 15199.0,
-   "t": 1798228838.0336132
+   "t": 1798735840.6636772
   },
   "B0F194DNX7": {
    "price": 23279.0,
@@ -15623,6 +15623,10 @@
   "B0GP979QXV": {
    "price": 15799.0,
    "t": 1798731341.3214445
+  },
+  "B08Y8Z8BGG": {
+   "price": 110.0,
+   "t": 1798735827.6674128
   }
  },
  "fps": {
@@ -19229,7 +19233,9 @@
   "موبايل infinix note edge 5g نسخه 8 256|15799.00": 1798731326.3264666,
   "اقراص غساله الاطباق لودفيك الكل في واحد ماكس|238.00": 1798731927.788842,
   "سماعات infinix buds xe28 earbuds بخاصيه الغاء الضوضاء|1055.00": 1798732542.4122982,
-  "مزيل بقع بودره 500 جم من فيلفيتا|86.00": 1798734626.9620218
+  "مزيل بقع بودره 500 جم من فيلفيتا|86.00": 1798734626.9620218,
+  "اكسترا هايجين مناديل مبلله ماييه للاطفال اكسترا نظافه|110.00": 1798735821.9350235,
+  "هوفر موقد مدمج 90 سم مع 5 شعلات|15199.00": 1798735821.9350235
  },
  "leads": {
   "posts": {
@@ -19912,7 +19918,9 @@
    "EgyDiscounts/14748": 1798732542.4122982,
    "Mego_Reviews/35273": 1798734626.9620218,
    "Deals3alMashy/20292": 1798735542.147645,
-   "Deals3alMashy/20293": 1798735542.147645
+   "Deals3alMashy/20293": 1798735542.147645,
+   "Deals3alMashy/20294": 1798735821.9350235,
+   "Deals3alMashy/20295": 1798735821.9350235
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21940,22 +21948,22 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 4560,
+    "lead_read.Mego_Reviews": 4580,
     "lead_new.Mego_Reviews": 26,
     "skip_on_channel": 47,
-    "lead_read.Deals3alMashy": 4720,
-    "lead_new.Deals3alMashy": 69,
-    "lead_read.EgyDiscounts": 3926,
-    "lead_new.EgyDiscounts": 23,
-    "lead_read.AmazonEgyptOffers": 4560,
+    "lead_read.Deals3alMashy": 4740,
+    "lead_new.Deals3alMashy": 72,
+    "lead_read.EgyDiscounts": 3944,
+    "lead_new.EgyDiscounts": 24,
+    "lead_read.AmazonEgyptOffers": 4580,
     "lead_new.AmazonEgyptOffers": 65,
     "direct_skip_duplicate_product": 13,
-    "direct_split": 56,
-    "direct_image_source": 84,
-    "lead_published.Deals3alMashy": 45,
-    "direct_single": 87,
-    "fb_skipped_cap": 90,
-    "direct_deferred_run_cap": 42,
+    "direct_split": 59,
+    "direct_image_source": 86,
+    "lead_published.Deals3alMashy": 47,
+    "direct_single": 89,
+    "fb_skipped_cap": 92,
+    "direct_deferred_run_cap": 44,
     "lead_published.AmazonEgyptOffers": 27,
     "direct_grouped": 8,
     "direct_image_source_split": 11,
@@ -21970,7 +21978,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T18:46:11+02:00",
+   "at": "2026-12-31T18:50:52+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -21980,9 +21988,10 @@
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1,
+    "direct_deferred_run_cap": 2,
     "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 3,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -33176,6 +33185,14 @@
    "Deals3alMashy/20293": {
     "h": "706adc5ad478bebc",
     "t": 1798735542.147645
+   },
+   "Deals3alMashy/20294": {
+    "h": "6fe17b597188acf8",
+    "t": 1798735821.9350235
+   },
+   "Deals3alMashy/20295": {
+    "h": "7b9d3bec17e949af",
+    "t": 1798735821.9350235
    }
   },
   "done": {
@@ -51934,6 +51951,24 @@
       "price": 1969.0
      }
     }
+   },
+   "Deals3alMashy/20294": {
+    "t": 1798735821.9350235,
+    "deals": {
+     "B08Y8Z8BGG": {
+      "seg": "ead03b312415af26",
+      "price": 110.0
+     }
+    }
+   },
+   "Deals3alMashy/20295": {
+    "t": 1798735821.9350235,
+    "deals": {
+     "B0GMCLT976": {
+      "seg": "ea44b0932e6b6c39",
+      "price": 15199.0
+     }
+    }
    }
   },
   "repairs": {
@@ -51973,28 +52008,6 @@
    }
   },
   "published": {
-   "4423": {
-    "fp": "لقطه عرض علي بناطيل لجينجز مصنوعه من القطن|209.00",
-    "hash": "6a80f024f210e44d",
-    "t": 1798479632.4158945,
-    "asin": "B08WJJDJJM",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJJDJJM?th=1&psc=1&tag=offershunte0f-21",
-    "price": 209.0,
-    "list_price": 400.0,
-    "disc": 47
-   },
-   "4424": {
-    "fp": "ديفا جل استحمام 250 مل برايحه منعشه|30.00",
-    "hash": "060935576bd44404",
-    "t": 1798479931.055273,
-    "asin": "B0DWLXZZV5",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DWLXZZV5?tag=offershunte0f-21",
-    "price": 30.0,
-    "list_price": 52.0,
-    "disc": 42
-   },
    "4425": {
     "fp": "اكتيف شورت سباحه اكتيف اف كوفر للاولاد|227.00",
     "hash": "29088d6ab602f050",
@@ -57472,6 +57485,28 @@
     "price": 1969.0,
     "list_price": 2906.0,
     "disc": 32
+   },
+   "4923": {
+    "fp": "اكسترا هايجين مناديل مبلله ماييه للاطفال اكسترا نظافه|110.00",
+    "hash": "381abfcb446a05c9",
+    "t": 1798735821.9350235,
+    "asin": "B08Y8Z8BGG",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08Y8Z8BGG?tag=offershunte0f-21",
+    "price": 110.0,
+    "list_price": 155.0,
+    "disc": 29
+   },
+   "4924": {
+    "fp": "هوفر موقد مدمج 90 سم مع 5 شعلات|15199.00",
+    "hash": "7fe611df22710c91",
+    "t": 1798735821.9350235,
+    "asin": "B0GMCLT976",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GMCLT976?psc=1&tag=offershunte0f-21",
+    "price": 15199.0,
+    "list_price": 20649.0,
+    "disc": 26
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -59819,21 +59854,38 @@
   },
   "B0GMCLT976": {
    "tokens": [
-    "بوتاجاز",
     "هوفر",
-    "بلت",
-    "ان",
+    "موقد",
+    "مدمج",
     "90",
-    "60",
+    "سم",
+    "مع",
+    "شعلات",
+    "ساباف",
+    "ايطاليه",
+    "امان",
+    "كامل",
+    "اشعال",
+    "ذاتي",
+    "مقابض",
+    "معدنيه",
+    "حديد",
+    "مصبوب",
+    "شديد",
+    "التحمل",
     "شعله",
-    "غاز",
-    "استانلس",
-    "موديل",
+    "ثلاثيه",
+    "الحلقات",
+    "كيلو",
+    "واط",
+    "ايطاليا",
+    "ستانلس",
+    "ستيل",
     "hhg94k3x",
     "egy"
    ],
    "price": 15199.0,
-   "t": 1798228830.792368,
+   "t": 1798735821.9350235,
    "asin": "B0GMCLT976"
   },
   "B0F194DNX7": {
@@ -77985,6 +78037,24 @@
    "price": 86.0,
    "t": 1798734626.9620218,
    "asin": "B08WJMQQZH"
+  },
+  "B08Y8Z8BGG": {
+   "tokens": [
+    "اكسترا",
+    "هايجين",
+    "مناديل",
+    "مبلله",
+    "ماييه",
+    "للاطفال",
+    "اكسترا",
+    "نظافه",
+    "120",
+    "منديل",
+    "قطع60x2"
+   ],
+   "price": 110.0,
+   "t": 1798735821.9350235,
+   "asin": "B08Y8Z8BGG"
   }
  },
  "price_history": {
