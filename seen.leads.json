@@ -7817,8 +7817,8 @@
    "t": 1796932744.833121
   },
   "B0HDZTNB6B": {
-   "price": 12599.0,
-   "t": 1796932775.2952743
+   "price": 12499.0,
+   "t": 1798746662.0154202
   },
   "B08WJMTYYF": {
    "price": 187.0,
@@ -15667,6 +15667,10 @@
   "B0CQG534VT": {
    "price": 287.0,
    "t": 1798746345.8942814
+  },
+  "B0H29B5Q8D": {
+   "price": 6999.0,
+   "t": 1798746644.6060402
   }
  },
  "fps": {
@@ -19292,12 +19296,12 @@
   "سانيتا مناديل الوجه 3 قطع|77.00": 1798745725.7343411,
   "طقم فانلات بدون اكمام من قطونيل، 6 قطع،|624.78": 1798745725.7343411,
   "موبايل سبارك جو 3 برام 4 جيجا تخزين|6499.00": 1798746328.690071,
-  "كوب شوب لوزيا من باسباتشي، طقم 6 قطع،|287.00": 1798746328.690071
+  "كوب شوب لوزيا من باسباتشي، طقم 6 قطع،|287.00": 1798746328.690071,
+  "مكواه بخار احترافيه عموديه رقميه للملابس من سوكاني،|6999.00": 1798746637.7999747,
+  "موبايل ريدمي 17 ذكي شاشه 6 9 بوصه|12499.00": 1798746637.7999747
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24668": 1798487433.0081913,
-   "AmazonEgyptOffers/24669": 1798487433.0081913,
    "AmazonEgyptOffers/24670": 1798487725.807379,
    "AmazonEgyptOffers/24671": 1798487725.807379,
    "EgyDiscounts/14661": 1798488029.313671,
@@ -19984,7 +19988,11 @@
    "AmazonEgyptOffers/24850": 1798745725.7343411,
    "AmazonEgyptOffers/24851": 1798745725.7343411,
    "Deals3alMashy/20311": 1798746328.690071,
-   "Deals3alMashy/20312": 1798746328.690071
+   "Deals3alMashy/20312": 1798746328.690071,
+   "Deals3alMashy/20313": 1798746637.7999747,
+   "Deals3alMashy/20314": 1798746637.7999747,
+   "Deals3alMashy/20315": 1798746637.7999747,
+   "Deals3alMashy/20316": 1798746637.7999747
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22012,22 +22020,22 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 5280,
+    "lead_read.Mego_Reviews": 5300,
     "lead_new.Mego_Reviews": 28,
-    "skip_on_channel": 58,
-    "lead_read.Deals3alMashy": 5440,
-    "lead_new.Deals3alMashy": 97,
-    "lead_read.EgyDiscounts": 4598,
+    "skip_on_channel": 59,
+    "lead_read.Deals3alMashy": 5460,
+    "lead_new.Deals3alMashy": 102,
+    "lead_read.EgyDiscounts": 4617,
     "lead_new.EgyDiscounts": 32,
-    "lead_read.AmazonEgyptOffers": 5280,
+    "lead_read.AmazonEgyptOffers": 5300,
     "lead_new.AmazonEgyptOffers": 86,
-    "direct_skip_duplicate_product": 15,
+    "direct_skip_duplicate_product": 16,
     "direct_split": 82,
-    "direct_image_source": 112,
-    "lead_published.Deals3alMashy": 61,
-    "direct_single": 117,
-    "fb_skipped_cap": 120,
-    "direct_deferred_run_cap": 60,
+    "direct_image_source": 114,
+    "lead_published.Deals3alMashy": 63,
+    "direct_single": 119,
+    "fb_skipped_cap": 122,
+    "direct_deferred_run_cap": 61,
     "lead_published.AmazonEgyptOffers": 36,
     "direct_grouped": 9,
     "direct_image_source_split": 14,
@@ -22043,17 +22051,19 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T21:45:53+02:00",
+   "at": "2026-12-31T21:51:10+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 5,
+    "skip_on_channel": 1,
     "direct_image_source": 2,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 3,
+    "direct_skip_duplicate_product": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -33409,6 +33419,22 @@
    "Deals3alMashy/20312": {
     "h": "e49414300210df06",
     "t": 1798746328.690071
+   },
+   "Deals3alMashy/20313": {
+    "h": "3e0d57b7844213d8",
+    "t": 1798746637.7999747
+   },
+   "Deals3alMashy/20314": {
+    "h": "e32e49aed5e19dc2",
+    "t": 1798746637.7999747
+   },
+   "Deals3alMashy/20315": {
+    "h": "61e86001472cd8f6",
+    "t": 1798746637.7999747
+   },
+   "Deals3alMashy/20316": {
+    "h": "16accc4734315af3",
+    "t": 1798746637.7999747
    }
   },
   "done": {
@@ -52587,6 +52613,42 @@
       "price": 287.0
      }
     }
+   },
+   "Deals3alMashy/20313": {
+    "t": 1798746637.7999747,
+    "deals": {
+     "B09LMNRMB5": {
+      "seg": "af1a6ce29c353acf",
+      "price": 624.0
+     }
+    }
+   },
+   "Deals3alMashy/20314": {
+    "t": 1798746637.7999747,
+    "deals": {
+     "B0H29B5Q8D": {
+      "seg": "61213214a7b06fff",
+      "price": 6999.0
+     }
+    }
+   },
+   "Deals3alMashy/20315": {
+    "t": 1798746637.7999747,
+    "deals": {
+     "B0BPC57YW3": {
+      "seg": "4c011619b3dd1ab0",
+      "price": 269.0
+     }
+    }
+   },
+   "Deals3alMashy/20316": {
+    "t": 1798746637.7999747,
+    "deals": {
+     "B0HDZTNB6B": {
+      "seg": "03e4f6c8e6131422",
+      "price": 12499.0
+     }
+    }
    }
   },
   "repairs": {
@@ -52626,28 +52688,6 @@
    }
   },
   "published": {
-   "4454": {
-    "fp": "بلوزه للنساء من اندورا، موديل 35s23w30330|249.00",
-    "hash": "096fe24b1d6162b9",
-    "t": 1798496429.2921731,
-    "asin": "B0C61X6ZV4",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0C61X6ZV4?tag=offershunte0f-21",
-    "price": 249.0,
-    "list_price": 450.0,
-    "disc": 44
-   },
-   "4455": {
-    "fp": "طقم ملابس داخليه لوسي مكون من توب بنصف|123.05",
-    "hash": "03b8979e7214bbcb",
-    "t": 1798496742.8133218,
-    "asin": "B08BWVTQ9V",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08BWVTQ9V?tag=offershunte0f-21",
-    "price": 123.05,
-    "list_price": null,
-    "disc": 0
-   },
    "4456": {
     "fp": "حلو الشام ام علي بالمكسرات 150 جم|49.50",
     "hash": "1d34e1c1d7b91358",
@@ -58125,6 +58165,28 @@
     "price": 287.0,
     "list_price": 322.0,
     "disc": 10
+   },
+   "4954": {
+    "fp": "مكواه بخار احترافيه عموديه رقميه للملابس من سوكاني،|6999.00",
+    "hash": "477f8cfeb952639b",
+    "t": 1798746637.7999747,
+    "asin": "B0H29B5Q8D",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H29B5Q8D?th=1&psc=1&tag=offershunte0f-21",
+    "price": 6999.0,
+    "list_price": 11250.0,
+    "disc": 37
+   },
+   "4955": {
+    "fp": "موبايل ريدمي 17 ذكي شاشه 6 9 بوصه|12499.00",
+    "hash": "0c5bf527e50a366e",
+    "t": 1798746637.7999747,
+    "asin": "B0HDZTNB6B",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HDZTNB6B?th=1&tag=offershunte0f-21",
+    "price": 12499.0,
+    "list_price": 14999.0,
+    "disc": 16
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -78888,6 +78950,71 @@
    "price": 287.0,
    "t": 1798746328.690071,
    "asin": "B0CQG534VT"
+  },
+  "B0H29B5Q8D": {
+   "tokens": [
+    "مكواه",
+    "بخار",
+    "احترافيه",
+    "عموديه",
+    "رقميه",
+    "للملابس",
+    "من",
+    "سوكاني",
+    "سعه",
+    "لتر",
+    "وقدره",
+    "6000",
+    "واط",
+    "طراز",
+    "sk",
+    "11063"
+   ],
+   "price": 6999.0,
+   "t": 1798746637.7999747,
+   "asin": "B0H29B5Q8D"
+  },
+  "B0HDZTNB6B": {
+   "tokens": [
+    "موبايل",
+    "ريدمي",
+    "17",
+    "ذكي",
+    "شاشه",
+    "بوصه",
+    "بمعدل",
+    "تحديث",
+    "120hz",
+    "رام",
+    "6gb",
+    "تخزين",
+    "256gb",
+    "بطاريه",
+    "7500mah",
+    "كاميرا",
+    "50mp",
+    "بذكاء",
+    "الصناعي",
+    "معالج",
+    "هيليو",
+    "g91",
+    "الترا",
+    "مستشعر",
+    "بصمه",
+    "جانبي",
+    "فتح",
+    "قفل",
+    "بالوجه",
+    "عبر",
+    "ذكاء",
+    "صناعي",
+    "من",
+    "شاومي",
+    "اسود"
+   ],
+   "price": 12499.0,
+   "t": 1798746637.7999747,
+   "asin": "B0HDZTNB6B"
   }
  },
  "price_history": {
