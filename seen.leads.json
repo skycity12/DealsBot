@@ -12238,7 +12238,7 @@
   },
   "B0DYJYHNGQ": {
    "price": 2650.0,
-   "t": 1798066231.8814113
+   "t": 1798707938.0903018
   },
   "B09W4FRCG2": {
    "price": 98.0,
@@ -15439,6 +15439,10 @@
   "B0D6726435": {
    "price": 240.0,
    "t": 1798707639.243498
+  },
+  "B0HFRNSYQC": {
+   "price": 38799.0,
+   "t": 1798707950.2809925
   }
  },
  "fps": {
@@ -18993,7 +18997,9 @@
   "لبن خالي الدسم من جهينه، 1 5 لتر|64.00": 1798697445.2041502,
   "ساعه ذكيه اكس اوربيت بشاشه اموليد دايريه 1|2000.00": 1798707326.1221392,
   "بنطلون رياضي مريح بجيوب للنساء من ايه تي|240.00": 1798707631.001638,
-  "قطاعه طعام اكسبرس 120 سعه 350 مل من|645.00": 1798707631.001638
+  "قطاعه طعام اكسبرس 120 سعه 350 مل من|645.00": 1798707631.001638,
+  "soundcore by anker c40i سماعات اذن مفتوحه بتصميم|2650.00": 1798707932.0643253,
+  "لينوفو لابتوب ايديا باد سليم 3 15irh10 انتل|38799.00": 1798707932.0643253
  },
  "leads": {
   "posts": {
@@ -19709,7 +19715,9 @@
    "Mego_Reviews/35261": 1798707631.001638,
    "Deals3alMashy/20258": 1798707631.001638,
    "Deals3alMashy/20259": 1798707631.001638,
-   "Deals3alMashy/20260": 1798707631.001638
+   "Deals3alMashy/20260": 1798707631.001638,
+   "Deals3alMashy/20261": 1798707932.0643253,
+   "Deals3alMashy/20262": 1798707932.0643253
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21737,22 +21745,22 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 2700,
+    "lead_read.Mego_Reviews": 2720,
     "lead_new.Mego_Reviews": 12,
     "skip_on_channel": 12,
-    "lead_read.Deals3alMashy": 2800,
-    "lead_new.Deals3alMashy": 30,
-    "lead_read.EgyDiscounts": 2299,
+    "lead_read.Deals3alMashy": 2820,
+    "lead_new.Deals3alMashy": 33,
+    "lead_read.EgyDiscounts": 2316,
     "lead_new.EgyDiscounts": 2,
-    "lead_read.AmazonEgyptOffers": 2700,
+    "lead_read.AmazonEgyptOffers": 2720,
     "lead_new.AmazonEgyptOffers": 25,
     "direct_skip_duplicate_product": 10,
     "direct_split": 16,
-    "direct_image_source": 29,
-    "lead_published.Deals3alMashy": 20,
-    "direct_single": 29,
-    "fb_skipped_cap": 30,
-    "direct_deferred_run_cap": 19,
+    "direct_image_source": 31,
+    "lead_published.Deals3alMashy": 22,
+    "direct_single": 31,
+    "fb_skipped_cap": 32,
+    "direct_deferred_run_cap": 20,
     "lead_published.AmazonEgyptOffers": 8,
     "direct_grouped": 2,
     "direct_image_source_split": 2,
@@ -21762,14 +21770,12 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T11:01:03+02:00",
+   "at": "2026-12-31T11:05:58+02:00",
    "stats": {
-    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 4,
+    "lead_new.Deals3alMashy": 3,
     "direct_image_source": 2,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
@@ -32634,6 +32640,14 @@
    "Deals3alMashy/20260": {
     "h": "1ab94c7aef204984",
     "t": 1798707631.001638
+   },
+   "Deals3alMashy/20261": {
+    "h": "3133f3bceb3b376c",
+    "t": 1798707932.0643253
+   },
+   "Deals3alMashy/20262": {
+    "h": "44495619cb0b1a8b",
+    "t": 1798707932.0643253
    }
   },
   "done": {
@@ -50577,6 +50591,24 @@
       "price": 645.0
      }
     }
+   },
+   "Deals3alMashy/20261": {
+    "t": 1798707932.0643253,
+    "deals": {
+     "B0DYJYHNGQ": {
+      "seg": "d06ba453c683c428",
+      "price": 2650.0
+     }
+    }
+   },
+   "Deals3alMashy/20262": {
+    "t": 1798707932.0643253,
+    "deals": {
+     "B0HFRNSYQC": {
+      "seg": "d4b69e15f66ac1b1",
+      "price": 38799.0
+     }
+    }
    }
   },
   "repairs": {
@@ -50616,28 +50648,6 @@
    }
   },
   "published": {
-   "4359": {
-    "fp": "علبه اقلام من بريما|17.00",
-    "hash": "278e1495199f6990",
-    "t": 1798452333.8268306,
-    "asin": "B093G46BMW",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B093G46BMW?tag=offershunte0f-21",
-    "price": 17.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4360": {
-    "fp": "قميص شورت منسوج بنسيج محبوك باكمام قصيره ورقبه|281.00",
-    "hash": "29470b4f51dca0bc",
-    "t": 1798454128.8911395,
-    "asin": "B07XGGVNTJ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07XGGVNTJ?tag=offershunte0f-21",
-    "price": 281.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4361": {
     "fp": "مروحه ستاند جامبو من بريفيكس 21 بوصه sfj|2279.00",
     "hash": "e7214269681ba354",
@@ -56115,6 +56125,28 @@
     "price": 645.0,
     "list_price": 1104.0,
     "disc": 41
+   },
+   "4859": {
+    "fp": "soundcore by anker c40i سماعات اذن مفتوحه بتصميم|2650.00",
+    "hash": "7fadd0d97dc9ebe7",
+    "t": 1798707932.0643253,
+    "asin": "B0DYJYHNGQ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DYJYHNGQ?th=1&tag=offershunte0f-21",
+    "price": 2650.0,
+    "list_price": 4999.0,
+    "disc": 46
+   },
+   "4860": {
+    "fp": "لينوفو لابتوب ايديا باد سليم 3 15irh10 انتل|38799.00",
+    "hash": "d60feb48b6a518f4",
+    "t": 1798707932.0643253,
+    "asin": "B0HFRNSYQC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HFRNSYQC?th=1&psc=1&tag=offershunte0f-21",
+    "price": 38799.0,
+    "list_price": 44444.0,
+    "disc": 12
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -59350,12 +59382,20 @@
   },
   "B0DYJYHNGQ": {
    "tokens": [
-    "قطعه",
-    "لكل",
-    "حساب"
+    "soundcore",
+    "by",
+    "anker",
+    "c40i",
+    "سماعات",
+    "اذن",
+    "مفتوحه",
+    "بتصميم",
+    "مشبك",
+    "اسود",
+    "clarity"
    ],
    "price": 2650.0,
-   "t": 1798066225.9450243,
+   "t": 1798707932.0643253,
    "asin": "B0DYJYHNGQ"
   },
   "B0DYKZF2PJ": {
@@ -75735,6 +75775,37 @@
    "price": 240.0,
    "t": 1798707631.001638,
    "asin": "B0D6726435"
+  },
+  "B0HFRNSYQC": {
+   "tokens": [
+    "لينوفو",
+    "لابتوب",
+    "ايديا",
+    "باد",
+    "سليم",
+    "15irh10",
+    "انتل",
+    "كور",
+    "i5",
+    "13420h",
+    "16gb",
+    "ddr5",
+    "4800",
+    "ram",
+    "512gb",
+    "ssd",
+    "15",
+    "انش",
+    "wuxga",
+    "قاعده",
+    "دوس",
+    "ازرق",
+    "كوزميك",
+    "83k101eted"
+   ],
+   "price": 38799.0,
+   "t": 1798707932.0643253,
+   "asin": "B0HFRNSYQC"
   }
  },
  "price_history": {
