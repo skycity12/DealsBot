@@ -15443,6 +15443,14 @@
   "B0HFRNSYQC": {
    "price": 38799.0,
    "t": 1798707950.2809925
+  },
+  "B08WJKY3PK": {
+   "price": 50.0,
+   "t": 1798708233.2335744
+  },
+  "B09WK9MQ8R": {
+   "price": 318.0,
+   "t": 1798708244.3522408
   }
  },
  "fps": {
@@ -18999,11 +19007,12 @@
   "بنطلون رياضي مريح بجيوب للنساء من ايه تي|240.00": 1798707631.001638,
   "قطاعه طعام اكسبرس 120 سعه 350 مل من|645.00": 1798707631.001638,
   "soundcore by anker c40i سماعات اذن مفتوحه بتصميم|2650.00": 1798707932.0643253,
-  "لينوفو لابتوب ايديا باد سليم 3 15irh10 انتل|38799.00": 1798707932.0643253
+  "لينوفو لابتوب ايديا باد سليم 3 15irh10 انتل|38799.00": 1798707932.0643253,
+  "اكسترا هايجين مناديل مبلله كول ميست 80 منديل|50.00": 1798708227.951369,
+  "فانلات مرنه من القطن للرجال مجموعه 3 قطع|318.00": 1798708227.951369
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35114": 1798449038.325886,
    "Mego_Reviews/35115": 1798449339.2195425,
    "Mego_Reviews/35116": 1798449339.2195425,
    "Mego_Reviews/35117": 1798449629.4087052,
@@ -19717,7 +19726,10 @@
    "Deals3alMashy/20259": 1798707631.001638,
    "Deals3alMashy/20260": 1798707631.001638,
    "Deals3alMashy/20261": 1798707932.0643253,
-   "Deals3alMashy/20262": 1798707932.0643253
+   "Deals3alMashy/20262": 1798707932.0643253,
+   "Deals3alMashy/20263": 1798708227.951369,
+   "Deals3alMashy/20264": 1798708227.951369,
+   "Deals3alMashy/20265": 1798708227.951369
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21745,21 +21757,21 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 2720,
+    "lead_read.Mego_Reviews": 2740,
     "lead_new.Mego_Reviews": 12,
     "skip_on_channel": 12,
-    "lead_read.Deals3alMashy": 2820,
-    "lead_new.Deals3alMashy": 33,
-    "lead_read.EgyDiscounts": 2316,
+    "lead_read.Deals3alMashy": 2840,
+    "lead_new.Deals3alMashy": 36,
+    "lead_read.EgyDiscounts": 2333,
     "lead_new.EgyDiscounts": 2,
-    "lead_read.AmazonEgyptOffers": 2720,
+    "lead_read.AmazonEgyptOffers": 2740,
     "lead_new.AmazonEgyptOffers": 25,
-    "direct_skip_duplicate_product": 10,
+    "direct_skip_duplicate_product": 11,
     "direct_split": 16,
-    "direct_image_source": 31,
-    "lead_published.Deals3alMashy": 22,
-    "direct_single": 31,
-    "fb_skipped_cap": 32,
+    "direct_image_source": 33,
+    "lead_published.Deals3alMashy": 24,
+    "direct_single": 33,
+    "fb_skipped_cap": 34,
     "direct_deferred_run_cap": 20,
     "lead_published.AmazonEgyptOffers": 8,
     "direct_grouped": 2,
@@ -21770,17 +21782,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T11:05:58+02:00",
+   "at": "2026-12-31T11:10:53+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 3,
+    "direct_skip_duplicate_product": 1,
     "direct_image_source": 2,
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -32648,6 +32660,18 @@
    "Deals3alMashy/20262": {
     "h": "44495619cb0b1a8b",
     "t": 1798707932.0643253
+   },
+   "Deals3alMashy/20263": {
+    "h": "bb80e0a004895ccc",
+    "t": 1798708227.951369
+   },
+   "Deals3alMashy/20264": {
+    "h": "3b091a0dc02ce5c8",
+    "t": 1798708227.951369
+   },
+   "Deals3alMashy/20265": {
+    "h": "bd79a42acef68aae",
+    "t": 1798708227.951369
    }
   },
   "done": {
@@ -50609,6 +50633,33 @@
       "price": 38799.0
      }
     }
+   },
+   "Deals3alMashy/20263": {
+    "t": 1798708227.951369,
+    "deals": {
+     "B096L8484T": {
+      "seg": "42867aed9c8669c9",
+      "price": 169.0
+     }
+    }
+   },
+   "Deals3alMashy/20264": {
+    "t": 1798708227.951369,
+    "deals": {
+     "B08WJKY3PK": {
+      "seg": "7ffcc834f927c0ec",
+      "price": 50.0
+     }
+    }
+   },
+   "Deals3alMashy/20265": {
+    "t": 1798708227.951369,
+    "deals": {
+     "B09WK9MQ8R": {
+      "seg": "47772766394370c9",
+      "price": 318.0
+     }
+    }
    }
   },
   "repairs": {
@@ -50648,28 +50699,6 @@
    }
   },
   "published": {
-   "4361": {
-    "fp": "مروحه ستاند جامبو من بريفيكس 21 بوصه sfj|2279.00",
-    "hash": "e7214269681ba354",
-    "t": 1798454128.8911395,
-    "asin": "B09BDW7YKJ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09BDW7YKJ?tag=offershunte0f-21",
-    "price": 2279.0,
-    "list_price": 2835.0,
-    "disc": 19
-   },
-   "4362": {
-    "fp": null,
-    "hash": "d63777637bcdc5cd",
-    "t": 1798454428.13127,
-    "asin": "grp:c858951411fda46d",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=B0B1C1Q7CK%7CB0B1C1Q7CK%7CB0B1C1Q7CK%7CB0B1BWZPFB%7CB0B1C1MKB7&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&hidden-keywords=B0B1C1Q7CK%7CB0B1C1Q7CK%7CB0B1C1Q7CK%7CB0B1BWZPFB%7CB0B1C1MKB7&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4363": {
     "fp": "توتال اله غسيل بالضغط العالي من تولز 120|3444.00",
     "hash": "faa92827f6a1f47a",
@@ -56147,6 +56176,28 @@
     "price": 38799.0,
     "list_price": 44444.0,
     "disc": 12
+   },
+   "4861": {
+    "fp": "اكسترا هايجين مناديل مبلله كول ميست 80 منديل|50.00",
+    "hash": "4cd84d833fb1a072",
+    "t": 1798708227.951369,
+    "asin": "B08WJKY3PK",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJKY3PK?tag=offershunte0f-21",
+    "price": 50.0,
+    "list_price": 82.0,
+    "disc": 39
+   },
+   "4862": {
+    "fp": "فانلات مرنه من القطن للرجال مجموعه 3 قطع|318.00",
+    "hash": "d22240566b0d4386",
+    "t": 1798708227.951369,
+    "asin": "B09WK9MQ8R",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09WK9MQ8R?th=1&psc=1&tag=offershunte0f-21",
+    "price": 318.0,
+    "list_price": 354.0,
+    "disc": 10
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -75806,6 +75857,35 @@
    "price": 38799.0,
    "t": 1798707932.0643253,
    "asin": "B0HFRNSYQC"
+  },
+  "B08WJKY3PK": {
+   "tokens": [
+    "اكسترا",
+    "هايجين",
+    "مناديل",
+    "مبلله",
+    "كول",
+    "ميست",
+    "80",
+    "منديل"
+   ],
+   "price": 50.0,
+   "t": 1798708227.951369,
+   "asin": "B08WJKY3PK"
+  },
+  "B09WK9MQ8R": {
+   "tokens": [
+    "فانلات",
+    "مرنه",
+    "من",
+    "القطن",
+    "للرجال",
+    "مجموعه",
+    "قطع"
+   ],
+   "price": 318.0,
+   "t": 1798708227.951369,
+   "asin": "B09WK9MQ8R"
   }
  },
  "price_history": {
