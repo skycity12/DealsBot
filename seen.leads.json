@@ -15679,6 +15679,10 @@
   "grp:0e1d4d1ed5206d76": {
    "price": 1.0,
    "t": 1798749928.5878785
+  },
+  "B0FL19SJK6": {
+   "price": 21.0,
+   "t": 1798750239.053589
   }
  },
  "fps": {
@@ -19309,7 +19313,8 @@
   "موبايل ريدمي 17 ذكي شاشه 6 9 بوصه|12499.00": 1798746637.7999747,
   "موزع wiwu cyber 7 in 1 usb c|920.00": 1798747822.8889363,
   "بسكويت بالشيكولاته من كوكو لافرز، 12 قطعه|74.00": 1798748133.284042,
-  "شاحن wiwu essen 30w gan كابل موديل wi|249.00": 1798749036.3359911
+  "شاحن wiwu essen 30w gan كابل موديل wi|249.00": 1798749036.3359911,
+  "مقص امن للاطفال 503، الوان متنوعه، غطاء بلاستيكي|21.00": 1798750231.5520535
  },
  "leads": {
   "posts": {
@@ -20005,7 +20010,8 @@
    "Mego_Reviews/35278": 1798748133.284042,
    "EgyDiscounts/14758": 1798749036.3359911,
    "Mego_Reviews/35279": 1798749922.032037,
-   "Mego_Reviews/35280": 1798749922.032037
+   "Mego_Reviews/35280": 1798749922.032037,
+   "AmazonEgyptOffers/24852": 1798750231.5520535
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22033,23 +22039,23 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 5520,
+    "lead_read.Mego_Reviews": 5540,
     "lead_new.Mego_Reviews": 33,
     "skip_on_channel": 61,
-    "lead_read.Deals3alMashy": 5680,
+    "lead_read.Deals3alMashy": 5700,
     "lead_new.Deals3alMashy": 103,
-    "lead_read.EgyDiscounts": 4822,
+    "lead_read.EgyDiscounts": 4840,
     "lead_new.EgyDiscounts": 34,
-    "lead_read.AmazonEgyptOffers": 5520,
-    "lead_new.AmazonEgyptOffers": 86,
+    "lead_read.AmazonEgyptOffers": 5540,
+    "lead_new.AmazonEgyptOffers": 87,
     "direct_skip_duplicate_product": 18,
     "direct_split": 84,
-    "direct_image_source": 117,
+    "direct_image_source": 118,
     "lead_published.Deals3alMashy": 63,
-    "direct_single": 122,
-    "fb_skipped_cap": 126,
+    "direct_single": 123,
+    "fb_skipped_cap": 127,
     "direct_deferred_run_cap": 61,
-    "lead_published.AmazonEgyptOffers": 36,
+    "lead_published.AmazonEgyptOffers": 37,
     "direct_grouped": 10,
     "direct_image_source_split": 15,
     "direct_skip_quiet": 10,
@@ -22064,21 +22070,20 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T22:45:37+02:00",
+   "at": "2026-12-31T22:50:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 2,
-    "skip_on_channel": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_grouped": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -33478,6 +33483,10 @@
    "Mego_Reviews/35280": {
     "h": "9fe0de98526e2437",
     "t": 1798749922.032037
+   },
+   "AmazonEgyptOffers/24852": {
+    "h": "cf76e6dfa3d7dbb6",
+    "t": 1798750231.5520535
    }
   },
   "done": {
@@ -52768,6 +52777,15 @@
       "price": null
      }
     }
+   },
+   "AmazonEgyptOffers/24852": {
+    "t": 1798750231.5520535,
+    "deals": {
+     "B0FL19SJK6": {
+      "seg": "d6577016e6e5c16e",
+      "price": 21.0
+     }
+    }
    }
   },
   "repairs": {
@@ -52807,17 +52825,6 @@
    }
   },
   "published": {
-   "4460": {
-    "fp": "كريم تبييض وندرلاست من هيرباميد 50 مل|114.00",
-    "hash": "0ed508db368139e2",
-    "t": 1798497637.3905134,
-    "asin": "B0DYZS7XZ7",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DYZS7XZ7?tag=offershunte0f-21",
-    "price": 114.0,
-    "list_price": 212.0,
-    "disc": 46
-   },
    "4461": {
     "fp": "مضرب يدوي st 5534 من ويننج ستار|595.00",
     "hash": "cd24885697fbf9b3",
@@ -58304,6 +58311,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/-/en/promotion/psp/A2K5OVR59YYSH9?tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4960": {
+    "fp": "مقص امن للاطفال 503، الوان متنوعه، غطاء بلاستيكي|21.00",
+    "hash": "2cc53db306162436",
+    "t": 1798750231.5520535,
+    "asin": "B0FL19SJK6",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FL19SJK6?tag=offershunte0f-21",
+    "price": 21.0,
     "list_price": null,
     "disc": 0
    }
@@ -79165,6 +79183,23 @@
    "price": 249.0,
    "t": 1798749036.3359911,
    "asin": "B0FRN8J85X"
+  },
+  "B0FL19SJK6": {
+   "tokens": [
+    "مقص",
+    "امن",
+    "للاطفال",
+    "503",
+    "الوان",
+    "متنوعه",
+    "غطاء",
+    "بلاستيكي",
+    "من",
+    "فيرتكس"
+   ],
+   "price": 21.0,
+   "t": 1798750231.5520535,
+   "asin": "B0FL19SJK6"
   }
  },
  "price_history": {
