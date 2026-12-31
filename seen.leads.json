@@ -15567,6 +15567,10 @@
   "B0114DOD5Y": {
    "price": 26.0,
    "t": 1798723829.0350237
+  },
+  "B07Y8JTWT3": {
+   "price": 34.0,
+   "t": 1798725060.9711213
   }
  },
  "fps": {
@@ -19156,13 +19160,11 @@
   "طقم اواني الطبخ من توب شيف، مصنوع من|7780.00": 1798721725.654595,
   "خصومات مميزه علي اطقم توب شيف 12 قطعه|7780.00": 1798722028.3532426,
   "غسول وجه بحمض الهيالورونيك، 50 جم، من بوبانا|26.00": 1798723824.4517496,
-  "زجاجي 2 2 لتر 1500 وات من prime|399.00": 1798724425.0606802
+  "زجاجي 2 2 لتر 1500 وات من prime|399.00": 1798724425.0606802,
+  "ملح سبا بالزبادي من بوبانا، 300 جم|34.00": 1798725049.669008
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/19969": 1798465552.8507628,
-   "Mego_Reviews/35136": 1798465830.3570828,
-   "Deals3alMashy/19970": 1798465830.3570828,
    "Deals3alMashy/19971": 1798466143.6025078,
    "Deals3alMashy/19972": 1798466143.6025078,
    "Deals3alMashy/19973": 1798466143.6025078,
@@ -19859,7 +19861,8 @@
    "AmazonEgyptOffers/24825": 1798722337.469904,
    "Mego_Reviews/35268": 1798723824.4517496,
    "AmazonEgyptOffers/24826": 1798724425.0606802,
-   "AmazonEgyptOffers/24827": 1798724724.1095655
+   "AmazonEgyptOffers/24827": 1798724724.1095655,
+   "AmazonEgyptOffers/24828": 1798725049.669008
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21887,23 +21890,23 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 3840,
+    "lead_read.Mego_Reviews": 3860,
     "lead_new.Mego_Reviews": 21,
     "skip_on_channel": 38,
-    "lead_read.Deals3alMashy": 4000,
+    "lead_read.Deals3alMashy": 4020,
     "lead_new.Deals3alMashy": 61,
-    "lead_read.EgyDiscounts": 3278,
+    "lead_read.EgyDiscounts": 3296,
     "lead_new.EgyDiscounts": 13,
-    "lead_read.AmazonEgyptOffers": 3840,
-    "lead_new.AmazonEgyptOffers": 53,
+    "lead_read.AmazonEgyptOffers": 3860,
+    "lead_new.AmazonEgyptOffers": 54,
     "direct_skip_duplicate_product": 12,
     "direct_split": 52,
-    "direct_image_source": 62,
+    "direct_image_source": 63,
     "lead_published.Deals3alMashy": 38,
-    "direct_single": 66,
-    "fb_skipped_cap": 69,
+    "direct_single": 67,
+    "fb_skipped_cap": 70,
     "direct_deferred_run_cap": 39,
-    "lead_published.AmazonEgyptOffers": 19,
+    "lead_published.AmazonEgyptOffers": 20,
     "direct_grouped": 6,
     "direct_image_source_split": 10,
     "direct_skip_quiet": 10,
@@ -21917,7 +21920,7 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T15:45:27+02:00",
+   "at": "2026-12-31T15:51:10+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -21927,7 +21930,10 @@
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 1,
-    "skip_on_channel": 1
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -32999,6 +33005,10 @@
    "AmazonEgyptOffers/24827": {
     "h": "0b3407367fee494e",
     "t": 1798724724.1095655
+   },
+   "AmazonEgyptOffers/24828": {
+    "h": "f4a8dc1277378523",
+    "t": 1798725049.669008
    }
   },
   "done": {
@@ -51479,6 +51489,15 @@
       "price": 26.0
      }
     }
+   },
+   "AmazonEgyptOffers/24828": {
+    "t": 1798725049.669008,
+    "deals": {
+     "B07Y8JTWT3": {
+      "seg": "195ea5d78611b4e9",
+      "price": 34.0
+     }
+    }
    }
   },
   "repairs": {
@@ -51518,17 +51537,6 @@
    }
   },
   "published": {
-   "4400": {
-    "fp": "خل تفاح من ثمار 250 مل|27.00",
-    "hash": "de530fa4f8cac8f8",
-    "t": 1798468247.2941017,
-    "asin": "B0D1LC4SHC",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D1LC4SHC?tag=offershunte0f-21",
-    "price": 27.0,
-    "list_price": 39.0,
-    "disc": 30
-   },
    "4401": {
     "fp": "لعبه مطابقه اشكال والوان البيض للاطفال الصغار، العاب|112.00",
     "hash": "27d5371f5fc3fde1",
@@ -57015,6 +57023,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0GSRM9LQN?tag=offershunte0f-21",
     "price": 399.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4900": {
+    "fp": "ملح سبا بالزبادي من بوبانا، 300 جم|34.00",
+    "hash": "09e32aa59c533455",
+    "t": 1798725049.669008,
+    "asin": "B07Y8JTWT3",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07Y8JTWT3?th=1&tag=offershunte0f-21",
+    "price": 34.0,
     "list_price": null,
     "disc": 0
    }
@@ -77272,6 +77291,20 @@
    "price": 26.0,
    "t": 1798723824.4517496,
    "asin": "B0114DOD5Y"
+  },
+  "B07Y8JTWT3": {
+   "tokens": [
+    "ملح",
+    "سبا",
+    "بالزبادي",
+    "من",
+    "بوبانا",
+    "300",
+    "جم"
+   ],
+   "price": 34.0,
+   "t": 1798725049.669008,
+   "asin": "B07Y8JTWT3"
   }
  },
  "price_history": {
