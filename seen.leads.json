@@ -3942,7 +3942,7 @@
   },
   "B0C1ZHD658": {
    "price": 2753.0,
-   "t": 1798290049.6159582
+   "t": 1798735548.3596702
   },
   "B0D4WFGF9T": {
    "price": 479.66,
@@ -13398,7 +13398,7 @@
   },
   "B0D4ZH85YW": {
    "price": 1969.0,
-   "t": 1798290652.8070266
+   "t": 1798735561.4506497
   },
   "B0DD3DZ5MB": {
    "price": 73.0,
@@ -18532,9 +18532,9 @@
   "ايرفراير من بلاك اند ديكر 220 فولت 50|4299.00": 1798287939.6435833,
   "سبلاش للجسم لوف تيل من ايفا سينسيز، 85|85.00": 1798289124.308488,
   "برفيوم emanuel ungaro diva rouge eau de 100ml|3858.00": 1798289726.4496949,
-  "مقلاه هواييه رويال اسينشال من سيلفر كريست، af|2753.00": 1798290043.1564612,
+  "مقلاه هواييه رويال اسينشال من سيلفر كريست، af|2753.00": 1798735542.147645,
   "محدد عيون جل طراز rb 0922، مقاوم للماء|99.00": 1798290043.1564612,
-  "الوطنيه برايم دولاب ميني ايليت 5 دور ابيض|1969.00": 1798290646.128235,
+  "الوطنيه برايم دولاب ميني ايليت 5 دور ابيض|1969.00": 1798735542.147645,
   "ب اقل من ثلث|73.00": 1798290646.128235,
   "bobs bake سكيني بار بروتين شوكولاته بالحليب 6|225.00": 1798291833.5459604,
   "ميني بليندر كوب عصير المنزليه المحموله خلاط لاسلكي|450.00": 1798292132.2219212,
@@ -19910,7 +19910,9 @@
    "Mego_Reviews/35271": 1798731643.573936,
    "Mego_Reviews/35272": 1798731927.788842,
    "EgyDiscounts/14748": 1798732542.4122982,
-   "Mego_Reviews/35273": 1798734626.9620218
+   "Mego_Reviews/35273": 1798734626.9620218,
+   "Deals3alMashy/20292": 1798735542.147645,
+   "Deals3alMashy/20293": 1798735542.147645
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21938,22 +21940,22 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 4540,
+    "lead_read.Mego_Reviews": 4560,
     "lead_new.Mego_Reviews": 26,
     "skip_on_channel": 47,
-    "lead_read.Deals3alMashy": 4700,
-    "lead_new.Deals3alMashy": 66,
-    "lead_read.EgyDiscounts": 3908,
+    "lead_read.Deals3alMashy": 4720,
+    "lead_new.Deals3alMashy": 69,
+    "lead_read.EgyDiscounts": 3926,
     "lead_new.EgyDiscounts": 23,
-    "lead_read.AmazonEgyptOffers": 4540,
+    "lead_read.AmazonEgyptOffers": 4560,
     "lead_new.AmazonEgyptOffers": 65,
     "direct_skip_duplicate_product": 13,
     "direct_split": 56,
-    "direct_image_source": 82,
-    "lead_published.Deals3alMashy": 43,
-    "direct_single": 85,
-    "fb_skipped_cap": 88,
-    "direct_deferred_run_cap": 41,
+    "direct_image_source": 84,
+    "lead_published.Deals3alMashy": 45,
+    "direct_single": 87,
+    "fb_skipped_cap": 90,
+    "direct_deferred_run_cap": 42,
     "lead_published.AmazonEgyptOffers": 27,
     "direct_grouped": 8,
     "direct_image_source_split": 11,
@@ -21968,12 +21970,17 @@
    }
   },
   "last_run": {
-   "at": "2026-12-31T18:40:32+02:00",
+   "at": "2026-12-31T18:46:11+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 18,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -33161,6 +33168,14 @@
    "Mego_Reviews/35273": {
     "h": "ba0f19264beb0339",
     "t": 1798734626.9620218
+   },
+   "Deals3alMashy/20292": {
+    "h": "50ec55ae75ba5d86",
+    "t": 1798735542.147645
+   },
+   "Deals3alMashy/20293": {
+    "h": "706adc5ad478bebc",
+    "t": 1798735542.147645
    }
   },
   "done": {
@@ -51901,6 +51916,24 @@
       "price": 86.0
      }
     }
+   },
+   "Deals3alMashy/20292": {
+    "t": 1798735542.147645,
+    "deals": {
+     "B0C1ZHD658": {
+      "seg": "2b2b31fb6fbc37e3",
+      "price": 2753.0
+     }
+    }
+   },
+   "Deals3alMashy/20293": {
+    "t": 1798735542.147645,
+    "deals": {
+     "B0D4ZH85YW": {
+      "seg": "bed8befc9060576b",
+      "price": 1969.0
+     }
+    }
    }
   },
   "repairs": {
@@ -51940,28 +51973,6 @@
    }
   },
   "published": {
-   "4421": {
-    "fp": null,
-    "hash": "4c3e465817305883",
-    "t": 1798478429.6647906,
-    "asin": "grp:f59b828b01e38943",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?i=fashion&rh=n%3A21845624031%2Cp_123%3A391024&s=price-asc-rank&dc=&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
-   "4422": {
-    "fp": "علبه تونه قطع سهله الفتح من دولفين، 185|185.00",
-    "hash": "bba75c1062917f58",
-    "t": 1798479329.4204373,
-    "asin": "B07M6HLBG8",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07M6HLBG8?th=1&tag=offershunte0f-21",
-    "price": 185.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4423": {
     "fp": "لقطه عرض علي بناطيل لجينجز مصنوعه من القطن|209.00",
     "hash": "6a80f024f210e44d",
@@ -57439,6 +57450,28 @@
     "price": 86.0,
     "list_price": null,
     "disc": 0
+   },
+   "4921": {
+    "fp": "مقلاه هواييه رويال اسينشال من سيلفر كريست، af|2753.00",
+    "hash": "3b028afe661dd893",
+    "t": 1798735542.147645,
+    "asin": "B0C1ZHD658",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0C1ZHD658?tag=offershunte0f-21",
+    "price": 2753.0,
+    "list_price": 3977.0,
+    "disc": 30
+   },
+   "4922": {
+    "fp": "الوطنيه برايم دولاب ميني ايليت 5 دور ابيض|1969.00",
+    "hash": "f52e66f68b6534d0",
+    "t": 1798735542.147645,
+    "asin": "B0D4ZH85YW",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D4ZH85YW?th=1&tag=offershunte0f-21",
+    "price": 1969.0,
+    "list_price": 2906.0,
+    "disc": 32
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -66765,7 +66798,7 @@
     "اسود"
    ],
    "price": 2753.0,
-   "t": 1798290043.1564612,
+   "t": 1798735542.147645,
    "asin": "B0C1ZHD658"
   },
   "B0HFG5F7X9": {
@@ -66811,7 +66844,7 @@
     "بلاستيك"
    ],
    "price": 1969.0,
-   "t": 1798290646.128235,
+   "t": 1798735542.147645,
    "asin": "B0D4ZH85YW"
   },
   "B0DD3DZ5MB": {
