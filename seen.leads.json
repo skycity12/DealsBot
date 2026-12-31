@@ -262,7 +262,7 @@
   },
   "B08CVSN8T1": {
    "price": 250.0,
-   "t": 1798564545.6995425
+   "t": 1798740934.098349
   },
   "B0G2YB63SG": {
    "price": 1880.45,
@@ -14562,7 +14562,7 @@
   },
   "B06Y15D1LH": {
    "price": 612.0,
-   "t": 1798564533.3607032
+   "t": 1798740972.4327264
   },
   "B0DWSRGNCF": {
    "price": 364.0,
@@ -18921,8 +18921,8 @@
   "ارز بسمتي ابيض طويل الحبه 500 جرام من|61.00": 1798562130.6589572,
   "سوار من الستانلس ستيل المطلي بالذهب عيار 18|58.00": 1798562130.6589572,
   "سالوبيت باكمام طويله مطبوع للجنسين من جونيور 6213|315.00": 1798562430.494075,
-  "سكين1004 سيروم للوجه سينتيلا اسياتيكا من مدغشقر، 3|612.00": 1798564528.1065562,
-  "مجموعه ادوات مطبخ سيليكون مكونه من ملعقه سباتولا|250.00": 1798564528.1065562,
+  "سكين1004 سيروم للوجه سينتيلا اسياتيكا من مدغشقر، 3|612.00": 1798740927.8173244,
+  "مجموعه ادوات مطبخ سيليكون مكونه من ملعقه سباتولا|250.00": 1798740927.8173244,
   "تونيك باكمام طويله وقصه فضفاضه تقليديه وياقه قميص|364.00": 1798564837.7353265,
   "كارينا طقم بيجامه للنساء بحواف من الدانتيل|728.00": 1798564837.7353265,
   "بطاقه ذاكره d1 128gb مايكرو sd عاليه السرعه|999.00": 1798565143.7667387,
@@ -19250,7 +19250,6 @@
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35146": 1798481748.0109453,
    "Deals3alMashy/20000": 1798482627.79922,
    "Deals3alMashy/20001": 1798482627.79922,
    "Deals3alMashy/20002": 1798482929.7083652,
@@ -19924,7 +19923,11 @@
    "Deals3alMashy/20301": 1798737923.2623565,
    "Deals3alMashy/20302": 1798738222.90874,
    "EgyDiscounts/14751": 1798739455.5049098,
-   "EgyDiscounts/14752": 1798740033.444788
+   "EgyDiscounts/14752": 1798740033.444788,
+   "Deals3alMashy/20303": 1798740927.8173244,
+   "Deals3alMashy/20304": 1798740927.8173244,
+   "Deals3alMashy/20305": 1798740927.8173244,
+   "Deals3alMashy/20306": 1798740927.8173244
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -21952,21 +21955,21 @@
     "direct_skip_fingerprint": 5
    },
    "2026-12-31": {
-    "lead_read.Mego_Reviews": 4900,
+    "lead_read.Mego_Reviews": 4920,
     "lead_new.Mego_Reviews": 26,
-    "skip_on_channel": 51,
-    "lead_read.Deals3alMashy": 5060,
-    "lead_new.Deals3alMashy": 83,
-    "lead_read.EgyDiscounts": 4237,
+    "skip_on_channel": 52,
+    "lead_read.Deals3alMashy": 5080,
+    "lead_new.Deals3alMashy": 87,
+    "lead_read.EgyDiscounts": 4256,
     "lead_new.EgyDiscounts": 28,
-    "lead_read.AmazonEgyptOffers": 4900,
+    "lead_read.AmazonEgyptOffers": 4920,
     "lead_new.AmazonEgyptOffers": 66,
     "direct_skip_duplicate_product": 14,
     "direct_split": 72,
-    "direct_image_source": 92,
-    "lead_published.Deals3alMashy": 53,
-    "direct_single": 97,
-    "fb_skipped_cap": 100,
+    "direct_image_source": 94,
+    "lead_published.Deals3alMashy": 55,
+    "direct_single": 99,
+    "fb_skipped_cap": 101,
     "direct_deferred_run_cap": 49,
     "lead_published.AmazonEgyptOffers": 27,
     "direct_grouped": 8,
@@ -21978,16 +21981,23 @@
     "direct_skip_fingerprint": 1,
     "direct_skip_no_product": 1,
     "lead_published.EgyDiscounts": 12,
-    "direct_skip_duplicate_caption": 2
+    "direct_skip_duplicate_caption": 2,
+    "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2026-12-31T20:10:32+02:00",
+   "at": "2026-12-31T20:16:20+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 4,
+    "skip_on_channel": 1,
+    "direct_skip_no_title": 1,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -33235,6 +33245,22 @@
    "EgyDiscounts/14752": {
     "h": "740a0f43fe3d623f",
     "t": 1798740033.444788
+   },
+   "Deals3alMashy/20303": {
+    "h": "5a4f98be14c8ac28",
+    "t": 1798740927.8173244
+   },
+   "Deals3alMashy/20304": {
+    "h": "db8e3c3d65663a95",
+    "t": 1798740927.8173244
+   },
+   "Deals3alMashy/20305": {
+    "h": "1eeb189d7c0ce77e",
+    "t": 1798740927.8173244
+   },
+   "Deals3alMashy/20306": {
+    "h": "60f75d2e412644bb",
+    "t": 1798740927.8173244
    }
   },
   "done": {
@@ -52138,6 +52164,42 @@
       "price": 160.0
      }
     }
+   },
+   "Deals3alMashy/20303": {
+    "t": 1798740927.8173244,
+    "deals": {
+     "B0BS1K37D1": {
+      "seg": "7adf26fb925e5d58",
+      "price": 249.0
+     }
+    }
+   },
+   "Deals3alMashy/20304": {
+    "t": 1798740927.8173244,
+    "deals": {
+     "B0DGKWTQQC": {
+      "seg": "4574c03cf5beb04b",
+      "price": 2200.0
+     }
+    }
+   },
+   "Deals3alMashy/20305": {
+    "t": 1798740927.8173244,
+    "deals": {
+     "B08CVSN8T1": {
+      "seg": "0d6188e267100bb2",
+      "price": 250.0
+     }
+    }
+   },
+   "Deals3alMashy/20306": {
+    "t": 1798740927.8173244,
+    "deals": {
+     "B06Y15D1LH": {
+      "seg": "20dd493f1695bb72",
+      "price": 612.0
+     }
+    }
    }
   },
   "repairs": {
@@ -52177,28 +52239,6 @@
    }
   },
   "published": {
-   "4433": {
-    "fp": "صابون القرطم 90 جرام من حاج عرفه|56.00",
-    "hash": "5ed92b184b33f0a3",
-    "t": 1798483231.5821097,
-    "asin": "B0CK2PT27Q",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CK2PT27Q?tag=offershunte0f-21",
-    "price": 56.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4434": {
-    "fp": "مبيض اوريجينال من كلوريل، 2 كجم مع منظف|123.00",
-    "hash": "db1e9c9e617cbe7b",
-    "t": 1798483831.0519624,
-    "asin": "B08YY2GZLS",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08YY2GZLS?tag=offershunte0f-21",
-    "price": 123.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4435": {
     "fp": "اقراص غساله الاطباق لودفيك الكل في واحد ماكس|247.00",
     "hash": "361a65f0214fd504",
@@ -57676,6 +57716,28 @@
     "price": 699.0,
     "list_price": null,
     "disc": 0
+   },
+   "4933": {
+    "fp": "مجموعه ادوات مطبخ سيليكون مكونه من ملعقه سباتولا|250.00",
+    "hash": "420bb5da169d6292",
+    "t": 1798740927.8173244,
+    "asin": "B08CVSN8T1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08CVSN8T1?th=1&tag=offershunte0f-21",
+    "price": 250.0,
+    "list_price": 901.0,
+    "disc": 72
+   },
+   "4934": {
+    "fp": "سكين1004 سيروم للوجه سينتيلا اسياتيكا من مدغشقر، 3|612.00",
+    "hash": "fe083877f818200f",
+    "t": 1798740927.8173244,
+    "asin": "B06Y15D1LH",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B06Y15D1LH?th=1&tag=offershunte0f-21",
+    "price": 612.0,
+    "list_price": 1755.0,
+    "disc": 65
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -73042,7 +73104,7 @@
     "مل"
    ],
    "price": 612.0,
-   "t": 1798564528.1065562,
+   "t": 1798740927.8173244,
    "asin": "B06Y15D1LH"
   },
   "B08CVSN8T1": {
@@ -73069,7 +73131,7 @@
     "قطعه"
    ],
    "price": 250.0,
-   "t": 1798564528.1065562,
+   "t": 1798740927.8173244,
    "asin": "B08CVSN8T1"
   },
   "B0DWSRGNCF": {
