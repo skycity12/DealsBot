@@ -15879,6 +15879,10 @@
   "B0D3YYQXYB": {
    "price": 70.0,
    "t": 1798823755.0307267
+  },
+  "B0FHBN9D4R": {
+   "price": 99.0,
+   "t": 1798824937.8092651
   }
  },
  "fps": {
@@ -19581,16 +19585,11 @@
   "جونيور بطانيه اطفال مطبوعه بالكامل للبنات البيبي، ابيض|194.00": 1798823120.1405537,
   "تشيرت رياضي حريمي|97.00": 1798823421.0828063,
   "تشيرت رجالي|70.00": 1798823748.651414,
-  "الحق بسعر ممتاز|2549.00": 1798823748.651414
+  "الحق بسعر ممتاز|2549.00": 1798823748.651414,
+  "سايل غسيل الصحون برايحه الليمون من باسيل 5|99.00": 1798824931.680841
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20085": 1798565431.3061182,
-   "AmazonEgyptOffers/24708": 1798565431.3061182,
-   "Mego_Reviews/35179": 1798565733.8099146,
-   "Deals3alMashy/20086": 1798565733.8099146,
-   "AmazonEgyptOffers/24709": 1798565733.8099146,
-   "AmazonEgyptOffers/24710": 1798565733.8099146,
    "Mego_Reviews/35180": 1798566031.211544,
    "Deals3alMashy/20087": 1798566031.211544,
    "Deals3alMashy/20088": 1798566031.211544,
@@ -20244,7 +20243,9 @@
    "Mego_Reviews/35314": 1798823421.0828063,
    "EgyDiscounts/14781": 1798823421.0828063,
    "Mego_Reviews/35315": 1798823748.651414,
-   "EgyDiscounts/14782": 1798823748.651414
+   "EgyDiscounts/14782": 1798823748.651414,
+   "Mego_Reviews/35316": 1798824931.680841,
+   "Mego_Reviews/35317": 1798824931.680841
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22272,22 +22273,22 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4740,
-    "lead_new.Mego_Reviews": 33,
-    "lead_read.Deals3alMashy": 4740,
+    "lead_read.Mego_Reviews": 4760,
+    "lead_new.Mego_Reviews": 35,
+    "lead_read.Deals3alMashy": 4760,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 4174,
+    "lead_read.EgyDiscounts": 4193,
     "lead_new.EgyDiscounts": 25,
-    "lead_read.AmazonEgyptOffers": 4740,
+    "lead_read.AmazonEgyptOffers": 4760,
     "lead_new.AmazonEgyptOffers": 85,
-    "direct_image_source": 73,
+    "direct_image_source": 74,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 8,
     "fb_skipped_cap": 79,
-    "lead_published.Mego_Reviews": 26,
-    "direct_single": 75,
+    "lead_published.Mego_Reviews": 27,
+    "direct_single": 76,
     "lead_published.AmazonEgyptOffers": 38,
-    "skip_on_channel": 42,
+    "skip_on_channel": 43,
     "direct_deferred_run_cap": 35,
     "direct_skip_duplicate_product": 5,
     "direct_skip_quiet": 1,
@@ -22302,10 +22303,14 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T19:30:22+02:00",
+   "at": "2027-01-01T19:36:18+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "skip_on_channel": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -34215,6 +34220,14 @@
    "EgyDiscounts/14782": {
     "h": "30418b3204d20b54",
     "t": 1798823748.651414
+   },
+   "Mego_Reviews/35316": {
+    "h": "36d161c73ff855df",
+    "t": 1798824931.680841
+   },
+   "Mego_Reviews/35317": {
+    "h": "4ab8c13c895e6bd9",
+    "t": 1798824931.680841
    }
   },
   "done": {
@@ -54687,6 +54700,24 @@
       "price": 2549.0
      }
     }
+   },
+   "Mego_Reviews/35316": {
+    "t": 1798824931.680841,
+    "deals": {
+     "B0FHBN9D4R": {
+      "seg": "2e706e487dd9b583",
+      "price": 99.0
+     }
+    }
+   },
+   "Mego_Reviews/35317": {
+    "t": 1798824931.680841,
+    "deals": {
+     "B0F2G41HBT": {
+      "seg": "d5394827d7a5cc4a",
+      "price": 1905.0
+     }
+    }
    }
   },
   "repairs": {
@@ -54726,17 +54757,6 @@
    }
   },
   "published": {
-   "4546": {
-    "fp": "بنطلون جينز طراز e9122ax بارجل واسعه بنمط التسعينيات|774.00",
-    "hash": "058d0dc68f5d219b",
-    "t": 1798560948.289965,
-    "asin": "B0FWRQ55YV",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FWRQ55YV?th=1&psc=1&tag=offershunte0f-21",
-    "price": 774.0,
-    "list_price": 1484.0,
-    "disc": 47
-   },
    "4547": {
     "fp": "جل باور بالاكسجين من فيلفيتا، وزن 1 5|100.00",
     "hash": "425c6d8f21e41fe9",
@@ -60225,6 +60245,17 @@
     "price": 2549.0,
     "list_price": 4460.0,
     "disc": 42
+   },
+   "5046": {
+    "fp": "سايل غسيل الصحون برايحه الليمون من باسيل 5|99.00",
+    "hash": "0ad8e63dc7628f1f",
+    "t": 1798824931.680841,
+    "asin": "B0FHBN9D4R",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FHBN9D4R?language=ar_AE&tag=offershunte0f-21",
+    "price": 99.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -81868,6 +81899,21 @@
    "price": 70.0,
    "t": 1798823748.651414,
    "asin": "B0D3YYQXYB"
+  },
+  "B0FHBN9D4R": {
+   "tokens": [
+    "سايل",
+    "غسيل",
+    "الصحون",
+    "برايحه",
+    "الليمون",
+    "من",
+    "باسيل",
+    "لتر"
+   ],
+   "price": 99.0,
+   "t": 1798824931.680841,
+   "asin": "B0FHBN9D4R"
   }
  },
  "price_history": {
