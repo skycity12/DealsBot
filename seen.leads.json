@@ -6365,8 +6365,8 @@
    "t": 1796719839.1373692
   },
   "B08F7H8P96": {
-   "price": 419.95,
-   "t": 1797087150.3033879
+   "price": 399.99,
+   "t": 1798802138.95941
   },
   "B0GF9VMZT2": {
    "price": 88.0,
@@ -15727,6 +15727,10 @@
   "grp:558948559dda17d7": {
    "price": 1.0,
    "t": 1798801827.1892626
+  },
+  "B08WJLG7SQ": {
+   "price": 66.99,
+   "t": 1798802152.2836037
   }
  },
  "fps": {
@@ -19375,11 +19379,12 @@
   "فوج سلبريت عطر بخاخ للجسم للرجال يدوم طويلا|99.99": 1798800920.6448367,
   "نيفيا كريم مرطب، منعش ناعم، برطمان 100 مل|99.98": 1798800920.6448367,
   "بخاخ عطر مونارك للرجال من فوج 120 مل،|199.98": 1798801234.1633022,
-  "لطافه بخاخ او دي بارفان برايد كاشان للجنسين،|1828.94": 1798801234.1633022
+  "لطافه بخاخ او دي بارفان برايد كاشان للجنسين،|1828.94": 1798801234.1633022,
+  "مسحوق للغسالات الاوتوماتيك تاتش اوف داوني معطر من|399.99": 1798802128.78998,
+  "مربي بنكهه التين من فيتراك، وزن 850 جم|66.99": 1798802128.78998
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14665": 1798542648.121917,
    "Mego_Reviews/35164": 1798543528.7785735,
    "Mego_Reviews/35165": 1798543528.7785735,
    "EgyDiscounts/14666": 1798543528.7785735,
@@ -20047,7 +20052,11 @@
    "AmazonEgyptOffers/24862": 1798801234.1633022,
    "AmazonEgyptOffers/24863": 1798801234.1633022,
    "AmazonEgyptOffers/24864": 1798801234.1633022,
-   "Mego_Reviews/35290": 1798801821.3085127
+   "Mego_Reviews/35290": 1798801821.3085127,
+   "AmazonEgyptOffers/24865": 1798802128.78998,
+   "AmazonEgyptOffers/24866": 1798802128.78998,
+   "AmazonEgyptOffers/24867": 1798802128.78998,
+   "AmazonEgyptOffers/24868": 1798802128.78998
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22075,24 +22084,24 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 3220,
+    "lead_read.Mego_Reviews": 3240,
     "lead_new.Mego_Reviews": 7,
-    "lead_read.Deals3alMashy": 3220,
+    "lead_read.Deals3alMashy": 3240,
     "lead_new.Deals3alMashy": 7,
-    "lead_read.EgyDiscounts": 2893,
+    "lead_read.EgyDiscounts": 2910,
     "lead_new.EgyDiscounts": 3,
-    "lead_read.AmazonEgyptOffers": 3220,
-    "lead_new.AmazonEgyptOffers": 22,
-    "direct_image_source": 20,
+    "lead_read.AmazonEgyptOffers": 3240,
+    "lead_new.AmazonEgyptOffers": 27,
+    "direct_image_source": 22,
     "lead_published.Deals3alMashy": 5,
     "direct_grouped": 2,
-    "fb_skipped_cap": 18,
+    "fb_skipped_cap": 20,
     "lead_published.Mego_Reviews": 6,
-    "direct_single": 18,
-    "lead_published.AmazonEgyptOffers": 9,
-    "skip_on_channel": 4,
-    "direct_deferred_run_cap": 11,
-    "direct_skip_duplicate_product": 2,
+    "direct_single": 20,
+    "lead_published.AmazonEgyptOffers": 11,
+    "skip_on_channel": 5,
+    "direct_deferred_run_cap": 12,
+    "direct_skip_duplicate_product": 3,
     "direct_skip_quiet": 1,
     "direct_split": 2,
     "direct_skip_review": 1,
@@ -22100,20 +22109,23 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T13:10:38+02:00",
+   "at": "2027-01-01T13:16:01+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_grouped": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 5,
+    "direct_skip_duplicate_product": 1,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "skip_on_channel": 1,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -33645,6 +33657,22 @@
    "Mego_Reviews/35290": {
     "h": "bd2e43008212eb69",
     "t": 1798801821.3085127
+   },
+   "AmazonEgyptOffers/24865": {
+    "h": "344b86637131e1e5",
+    "t": 1798802128.78998
+   },
+   "AmazonEgyptOffers/24866": {
+    "h": "8b9ae7743316d25f",
+    "t": 1798802128.78998
+   },
+   "AmazonEgyptOffers/24867": {
+    "h": "ce1e121af6f528ab",
+    "t": 1798802128.78998
+   },
+   "AmazonEgyptOffers/24868": {
+    "h": "6502db85aca64436",
+    "t": 1798802128.78998
    }
   },
   "done": {
@@ -53222,6 +53250,42 @@
       "price": null
      }
     }
+   },
+   "AmazonEgyptOffers/24865": {
+    "t": 1798802128.78998,
+    "deals": {
+     "B08F6XLZ4S": {
+      "seg": "003e5abcff47785b",
+      "price": 399.99
+     }
+    }
+   },
+   "AmazonEgyptOffers/24866": {
+    "t": 1798802128.78998,
+    "deals": {
+     "B08F7H8P96": {
+      "seg": "8218016e8098e708",
+      "price": 399.99
+     }
+    }
+   },
+   "AmazonEgyptOffers/24867": {
+    "t": 1798802128.78998,
+    "deals": {
+     "B0D967CXLX": {
+      "seg": "d46dc05236d2050d",
+      "price": 71.99
+     }
+    }
+   },
+   "AmazonEgyptOffers/24868": {
+    "t": 1798802128.78998,
+    "deals": {
+     "B08WJLG7SQ": {
+      "seg": "deee9481071a17b9",
+      "price": 66.99
+     }
+    }
    }
   },
   "repairs": {
@@ -53261,28 +53325,6 @@
    }
   },
   "published": {
-   "4483": {
-    "fp": "طقم اكل الصيني من تيفال مقاس 18 20|4999.00",
-    "hash": "24abee2169961eb8",
-    "t": 1798544728.8782008,
-    "asin": "B09QMQ7778",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09QMQ7778?th=1&tag=offershunte0f-21",
-    "price": 4999.0,
-    "list_price": 6499.0,
-    "disc": 23
-   },
-   "4484": {
-    "fp": "ب تقنيات ganprime pd poweriq 4 0 activeshield|1550.00",
-    "hash": "4e594f9d92102ebd",
-    "t": 1798545039.6369774,
-    "asin": "B09W2N774C",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B09W2N774C?tag=offershunte0f-21",
-    "price": 1550.0,
-    "list_price": 2900.0,
-    "disc": 46
-   },
    "4485": {
     "fp": "طاسه قلي الومنيوم بقطر 20 سم من بيدريني|1100.00",
     "hash": "ed1a26c7a19b0483",
@@ -58758,6 +58800,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/s?k=B08WJJMDB6%7CB08WJJMDB6%7CB08WJJMDB6%7CB0FTXRYST7%7CB089CX78BZ&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&hidden-keywords=B08WJJMDB6%7CB08WJJMDB6%7CB08WJJMDB6%7CB0FTXRYST7%7CB089CX78BZ&tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4983": {
+    "fp": "مسحوق للغسالات الاوتوماتيك تاتش اوف داوني معطر من|399.99",
+    "hash": "aca7d037a6745cc3",
+    "t": 1798802128.78998,
+    "asin": "B08F7H8P96",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08F7H8P96?tag=offershunte0f-21",
+    "price": 399.99,
+    "list_price": null,
+    "disc": 0
+   },
+   "4984": {
+    "fp": "مربي بنكهه التين من فيتراك، وزن 850 جم|66.99",
+    "hash": "67bda8ce45d68f12",
+    "t": 1798802128.78998,
+    "asin": "B08WJLG7SQ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJLG7SQ?tag=offershunte0f-21",
+    "price": 66.99,
     "list_price": null,
     "disc": 0
    }
@@ -79814,6 +79878,39 @@
    "price": 1828.94,
    "t": 1798801234.1633022,
    "asin": "B0DJZD3BSJ"
+  },
+  "B08F7H8P96": {
+   "tokens": [
+    "مسحوق",
+    "للغسالات",
+    "الاوتوماتيك",
+    "تاتش",
+    "اوف",
+    "داوني",
+    "معطر",
+    "من",
+    "تايد",
+    "كجم",
+    "ابيض"
+   ],
+   "price": 399.99,
+   "t": 1798802128.78998,
+   "asin": "B08F7H8P96"
+  },
+  "B08WJLG7SQ": {
+   "tokens": [
+    "مربي",
+    "بنكهه",
+    "التين",
+    "من",
+    "فيتراك",
+    "وزن",
+    "850",
+    "جم"
+   ],
+   "price": 66.99,
+   "t": 1798802128.78998,
+   "asin": "B08WJLG7SQ"
   }
  },
  "price_history": {
