@@ -5389,8 +5389,8 @@
    "t": 1796743266.6366405
   },
   "B0DPWT5MZD": {
-   "price": 274.95,
-   "t": 1796922643.6478624
+   "price": 289.0,
+   "t": 1798821325.785901
   },
   "B0976YBWYY": {
    "price": 204.0,
@@ -19522,13 +19522,12 @@
   "مجموعه مسحوق تنظيف لغساله الاطباق من فينيش، 1|779.00": 1798818919.9721055,
   "شامبو ضد القشره من هيد اند شولدرز 600|175.00": 1798819534.465941,
   "صابون استحمام فانتازي 110 جم، عبوه من 4|49.99": 1798820435.4268353,
-  "سخان مياه كهربايي ريلاكس من فريش 50 لتر|3070.00": 1798821042.3786137
+  "سخان مياه كهربايي ريلاكس من فريش 50 لتر|3070.00": 1798821042.3786137,
+  "مسحوق اريال جل 3 6 لتر|289.00": 1798821320.392819
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14677": 1798562731.247263,
-   "Mego_Reviews/35176": 1798562130.6589572,
-   "Deals3alMashy/20075": 1798562130.6589572,
    "Deals3alMashy/20076": 1798562430.494075,
    "Deals3alMashy/20077": 1798562430.494075,
    "EgyDiscounts/14684": 1798562430.494075,
@@ -20183,7 +20182,10 @@
    "Mego_Reviews/35311": 1798819534.465941,
    "EgyDiscounts/14778": 1798820120.5395744,
    "AmazonEgyptOffers/24895": 1798820435.4268353,
-   "AmazonEgyptOffers/24896": 1798821042.3786137
+   "AmazonEgyptOffers/24896": 1798821042.3786137,
+   "Mego_Reviews/35312": 1798821320.392819,
+   "AmazonEgyptOffers/24897": 1798821320.392819,
+   "AmazonEgyptOffers/24898": 1798821320.392819
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22211,22 +22213,22 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4500,
-    "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 4500,
+    "lead_read.Mego_Reviews": 4520,
+    "lead_new.Mego_Reviews": 30,
+    "lead_read.Deals3alMashy": 4520,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 3957,
+    "lead_read.EgyDiscounts": 3974,
     "lead_new.EgyDiscounts": 21,
-    "lead_read.AmazonEgyptOffers": 4500,
-    "lead_new.AmazonEgyptOffers": 65,
-    "direct_image_source": 58,
+    "lead_read.AmazonEgyptOffers": 4520,
+    "lead_new.AmazonEgyptOffers": 67,
+    "direct_image_source": 59,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 8,
-    "fb_skipped_cap": 63,
-    "lead_published.Mego_Reviews": 22,
-    "direct_single": 59,
+    "fb_skipped_cap": 64,
+    "lead_published.Mego_Reviews": 23,
+    "direct_single": 60,
     "lead_published.AmazonEgyptOffers": 29,
-    "skip_on_channel": 37,
+    "skip_on_channel": 39,
     "direct_deferred_run_cap": 28,
     "direct_skip_duplicate_product": 5,
     "direct_skip_quiet": 1,
@@ -22241,20 +22243,21 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T18:30:58+02:00",
+   "at": "2027-01-01T18:35:37+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1
+    "lead_new.AmazonEgyptOffers": 2,
+    "skip_on_channel": 2
    }
   },
   "block_log": [
@@ -34074,6 +34077,18 @@
    "AmazonEgyptOffers/24896": {
     "h": "84fc2a94813513bd",
     "t": 1798821042.3786137
+   },
+   "Mego_Reviews/35312": {
+    "h": "df7b3533e85274c9",
+    "t": 1798821320.392819
+   },
+   "AmazonEgyptOffers/24897": {
+    "h": "b907963273897743",
+    "t": 1798821320.392819
+   },
+   "AmazonEgyptOffers/24898": {
+    "h": "2d89f3a773d2f199",
+    "t": 1798821320.392819
    }
   },
   "done": {
@@ -54353,6 +54368,33 @@
       "price": 3070.0
      }
     }
+   },
+   "Mego_Reviews/35312": {
+    "t": 1798821320.392819,
+    "deals": {
+     "B0DPWT5MZD": {
+      "seg": "95b85ec0626601ad",
+      "price": 289.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24897": {
+    "t": 1798821320.392819,
+    "deals": {
+     "B07T4Y3CZB": {
+      "seg": "00a4e13bf9598a76",
+      "price": 184.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24898": {
+    "t": 1798821320.392819,
+    "deals": {
+     "B0DPWT5MZD": {
+      "seg": "a1331588069b8800",
+      "price": 289.0
+     }
+    }
    }
   },
   "repairs": {
@@ -54392,17 +54434,6 @@
    }
   },
   "published": {
-   "4530": {
-    "fp": "منظف ومطهر ارضيات فريدا 4 لتر|188.00",
-    "hash": "7b7c1a7d8fc31039",
-    "t": 1798555840.9923897,
-    "asin": "B08YY1F31V",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B08YY1F31V?th=1&tag=offershunte0f-21",
-    "price": 188.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4531": {
     "fp": "توت ب 189ج|189.00",
     "hash": "8971ca129fcfe174",
@@ -59889,6 +59920,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B01KVAXKAU?th=1&psc=1&tag=offershunte0f-21",
     "price": 3070.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5030": {
+    "fp": "مسحوق اريال جل 3 6 لتر|289.00",
+    "hash": "923be184d5f404f1",
+    "t": 1798821320.392819,
+    "asin": "B0DPWT5MZD",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DPWT5MZD?th=1&tag=offershunte0f-21",
+    "price": 289.0,
     "list_price": null,
     "disc": 0
    }
@@ -81405,6 +81447,17 @@
    "price": 3070.0,
    "t": 1798821042.3786137,
    "asin": "B01KVAXKAU"
+  },
+  "B0DPWT5MZD": {
+   "tokens": [
+    "مسحوق",
+    "اريال",
+    "جل",
+    "لتر"
+   ],
+   "price": 289.0,
+   "t": 1798821320.392819,
+   "asin": "B0DPWT5MZD"
   }
  },
  "price_history": {
