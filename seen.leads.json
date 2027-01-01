@@ -9690,7 +9690,7 @@
   },
   "B08WJJH2RL": {
    "price": 89.0,
-   "t": 1798456247.0931091
+   "t": 1798816526.595816
   },
   "B0923YWDH7": {
    "price": 280.0,
@@ -19485,7 +19485,8 @@
   "لو مقاسك 40|1834.00": 1798813819.2790956,
   "قلايه هواييه مزدوجه 8 لتر 2500 وات موديل|5999.00": 1798814427.6291227,
   "قطاعه من تورنيدو ch 400b ابيض احمر 400|1049.00": 1798815319.3987577,
-  "شامبو اطفال من جونسون 500 مل|119.99": 1798816222.338739
+  "شامبو اطفال من جونسون 500 مل|119.99": 1798816222.338739,
+  "حليب للنمو نستوجين 200 جرام 1 3 سنوات|89.00": 1798816520.2740924
  },
  "leads": {
   "posts": {
@@ -20143,7 +20144,8 @@
    "AmazonEgyptOffers/24885": 1798815020.4349349,
    "AmazonEgyptOffers/24886": 1798815319.3987577,
    "AmazonEgyptOffers/24887": 1798815319.3987577,
-   "AmazonEgyptOffers/24888": 1798816222.338739
+   "AmazonEgyptOffers/24888": 1798816222.338739,
+   "AmazonEgyptOffers/24889": 1798816520.2740924
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22171,21 +22173,21 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4180,
+    "lead_read.Mego_Reviews": 4200,
     "lead_new.Mego_Reviews": 25,
-    "lead_read.Deals3alMashy": 4180,
+    "lead_read.Deals3alMashy": 4200,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 3685,
+    "lead_read.EgyDiscounts": 3702,
     "lead_new.EgyDiscounts": 11,
-    "lead_read.AmazonEgyptOffers": 4180,
-    "lead_new.AmazonEgyptOffers": 56,
-    "direct_image_source": 49,
+    "lead_read.AmazonEgyptOffers": 4200,
+    "lead_new.AmazonEgyptOffers": 57,
+    "direct_image_source": 50,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 7,
-    "fb_skipped_cap": 53,
+    "fb_skipped_cap": 54,
     "lead_published.Mego_Reviews": 19,
-    "direct_single": 50,
-    "lead_published.AmazonEgyptOffers": 23,
+    "direct_single": 51,
+    "lead_published.AmazonEgyptOffers": 24,
     "skip_on_channel": 30,
     "direct_deferred_run_cap": 27,
     "direct_skip_duplicate_product": 5,
@@ -22200,7 +22202,7 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T17:11:07+02:00",
+   "at": "2027-01-01T17:15:33+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -22212,7 +22214,8 @@
     "lead_new.AmazonEgyptOffers": 1,
     "direct_image_source": 1,
     "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -33956,6 +33959,10 @@
    "AmazonEgyptOffers/24888": {
     "h": "77c2ac89035d9530",
     "t": 1798816222.338739
+   },
+   "AmazonEgyptOffers/24889": {
+    "h": "cd7a5607c395cff2",
+    "t": 1798816520.2740924
    }
   },
   "done": {
@@ -54065,6 +54072,15 @@
       "price": 119.99
      }
     }
+   },
+   "AmazonEgyptOffers/24889": {
+    "t": 1798816520.2740924,
+    "deals": {
+     "B08WJJH2RL": {
+      "seg": "b4d6e372139bc3af",
+      "price": 89.0
+     }
+    }
    }
   },
   "repairs": {
@@ -54104,17 +54120,6 @@
    }
   },
   "published": {
-   "4520": {
-    "fp": "دفايه كهرباييه كوارتز بمقبض سهل الحمل من فيرست،|265.05",
-    "hash": "63a8a6441e6e5274",
-    "t": 1798552831.3535643,
-    "asin": "B0DQ5N493R",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DQ5N493R?tag=offershunte0f-21",
-    "price": 265.05,
-    "list_price": null,
-    "disc": 0
-   },
    "4521": {
     "fp": "ماكينه صنع القهوه ديكا ستايل موديل ec 685|8399.00",
     "hash": "90f3079744b53066",
@@ -59603,6 +59608,17 @@
     "price": 119.99,
     "list_price": null,
     "disc": 0
+   },
+   "5020": {
+    "fp": "حليب للنمو نستوجين 200 جرام 1 3 سنوات|89.00",
+    "hash": "145251bda66c302f",
+    "t": 1798816520.2740924,
+    "asin": "B08WJJH2RL",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJJH2RL?tag=offershunte0f-21",
+    "price": 89.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -63532,21 +63548,14 @@
   "B08WJJH2RL": {
    "tokens": [
     "حليب",
-    "رقم",
-    "لنمو",
-    "للاطفال",
-    "من",
-    "عمر",
-    "12",
-    "شهرا",
-    "فصاعدا",
+    "للنمو",
+    "نستوجين",
     "200",
-    "غرام",
-    "من",
-    "نستوجين"
+    "جرام",
+    "سنوات"
    ],
    "price": 89.0,
-   "t": 1798456241.932095,
+   "t": 1798816520.2740924,
    "asin": "B08WJJH2RL"
   },
   "B0CKRWFVP3": {
