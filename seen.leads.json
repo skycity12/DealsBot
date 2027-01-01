@@ -15891,6 +15891,10 @@
   "B0CT62PF4F": {
    "price": 159.0,
    "t": 1798825537.0347855
+  },
+  "grp:e5f33a951a14681a": {
+   "price": 1.0,
+   "t": 1798825836.3805156
   }
  },
  "fps": {
@@ -19599,7 +19603,6 @@
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20090": 1798566632.711948,
    "Deals3alMashy/20091": 1798566943.9842346,
    "Deals3alMashy/20092": 1798567232.7933278,
    "AmazonEgyptOffers/24713": 1798567546.4226627,
@@ -20249,7 +20252,8 @@
    "Mego_Reviews/35316": 1798825228.406093,
    "Mego_Reviews/35317": 1798824931.680841,
    "Mego_Reviews/35318": 1798825520.481666,
-   "Mego_Reviews/35319": 1798825520.481666
+   "Mego_Reviews/35319": 1798825520.481666,
+   "Mego_Reviews/35320": 1798825830.7131958
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22277,19 +22281,19 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4800,
-    "lead_new.Mego_Reviews": 39,
-    "lead_read.Deals3alMashy": 4800,
+    "lead_read.Mego_Reviews": 4820,
+    "lead_new.Mego_Reviews": 40,
+    "lead_read.Deals3alMashy": 4820,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 4231,
+    "lead_read.EgyDiscounts": 4250,
     "lead_new.EgyDiscounts": 25,
-    "lead_read.AmazonEgyptOffers": 4800,
+    "lead_read.AmazonEgyptOffers": 4820,
     "lead_new.AmazonEgyptOffers": 85,
-    "direct_image_source": 76,
+    "direct_image_source": 77,
     "lead_published.Deals3alMashy": 8,
-    "direct_grouped": 8,
-    "fb_skipped_cap": 81,
-    "lead_published.Mego_Reviews": 29,
+    "direct_grouped": 9,
+    "fb_skipped_cap": 82,
+    "lead_published.Mego_Reviews": 30,
     "direct_single": 78,
     "lead_published.AmazonEgyptOffers": 38,
     "skip_on_channel": 44,
@@ -22307,15 +22311,14 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T19:45:48+02:00",
+   "at": "2027-01-01T19:50:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 3,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -34241,6 +34244,10 @@
    "Mego_Reviews/35319": {
     "h": "dfb19f05e2fd1126",
     "t": 1798825520.481666
+   },
+   "Mego_Reviews/35320": {
+    "h": "176a24dd3650eeca",
+    "t": 1798825830.7131958
    }
   },
   "done": {
@@ -54749,6 +54756,15 @@
       "price": 159.0
      }
     }
+   },
+   "Mego_Reviews/35320": {
+    "t": 1798825830.7131958,
+    "deals": {
+     "grp:e5f33a951a14681a": {
+      "seg": "cb8da44f9ec1b254",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -54788,17 +54804,6 @@
    }
   },
   "published": {
-   "4549": {
-    "fp": "غساله اوتوماتيك بيرلاماكس ، تحميل امامي، الاصدار الجديد،|16099.00",
-    "hash": "fbd1d09c300e0dd5",
-    "t": 1798561850.8578966,
-    "asin": "B0FPFSK7P5",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FPFSK7P5?tag=offershunte0f-21",
-    "price": 16099.0,
-    "list_price": 18052.0,
-    "disc": 10
-   },
    "4550": {
     "fp": "عطر كلوب دي نوي انتنس للرجال من ارماف|1432.00",
     "hash": "fa180e0d3abc37f3",
@@ -60285,6 +60290,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CT62PF4F?th=1&tag=offershunte0f-21",
     "price": 159.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5049": {
+    "fp": null,
+    "hash": "091ea6ab57b89e55",
+    "t": 1798825830.7131958,
+    "asin": "grp:e5f33a951a14681a",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=B089CX78BZ%7CB0FTXRL9VD%7CB0FTXP7JDX%7CB08Z7CYDCY%7CB0FTXTH494%7CB08WJJMDB6&rh=p_6%3AA1ZVRGNO5AYLOV&s=relevanceblender&hidden-keywords=B089CX78BZ%7CB0FTXRL9VD%7CB0FTXP7JDX%7CB08Z7CYDCY%7CB0FTXTH494%7CB08WJJMDB6&tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
