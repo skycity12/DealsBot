@@ -12089,8 +12089,8 @@
    "t": 1798049174.2336466
   },
   "B0GMCLT976": {
-   "price": 15199.0,
-   "t": 1798735840.6636772
+   "price": 12919.0,
+   "t": 1798822845.266999
   },
   "B0F194DNX7": {
    "price": 23279.0,
@@ -15859,6 +15859,10 @@
   "B0HJP48KRN": {
    "price": 39999.0,
    "t": 1798822539.5499837
+  },
+  "B0HBYPYRDV": {
+   "price": 149.0,
+   "t": 1798822857.5708418
   }
  },
  "fps": {
@@ -19554,11 +19558,12 @@
   "بضمان سنتين|22999.00": 1798822238.5417066,
   "ضمان سنه الشاحن معاه الكابل الخاص بيه usb|1400.00": 1798822238.5417066,
   "معطر هواء بيندولين اطفال 400 مل|84.00": 1798822520.2173893,
-  "توشيبا تلفزيون فيدا ذكي qled uhd 4k مقاس|39999.00": 1798822520.2173893
+  "توشيبا تلفزيون فيدا ذكي qled uhd 4k مقاس|39999.00": 1798822520.2173893,
+  "بوتاجاز هوفر بلت ان 90 60 5 شعله|12919.00": 1798822838.5400283,
+  "او اكس اي منعم معطر مركز 1 5|149.00": 1798822838.5400283
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14685": 1798563629.1887312,
    "EgyDiscounts/14686": 1798564233.1231937,
    "Mego_Reviews/35178": 1798563947.217013,
    "AmazonEgyptOffers/24706": 1798564233.1231937,
@@ -20221,7 +20226,9 @@
    "AmazonEgyptOffers/24903": 1798822520.2173893,
    "AmazonEgyptOffers/24904": 1798822520.2173893,
    "AmazonEgyptOffers/24905": 1798822520.2173893,
-   "AmazonEgyptOffers/24906": 1798822520.2173893
+   "AmazonEgyptOffers/24906": 1798822520.2173893,
+   "EgyDiscounts/14780": 1798822838.5400283,
+   "AmazonEgyptOffers/24907": 1798822838.5400283
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22249,52 +22256,52 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4600,
+    "lead_read.Mego_Reviews": 4620,
     "lead_new.Mego_Reviews": 31,
-    "lead_read.Deals3alMashy": 4600,
+    "lead_read.Deals3alMashy": 4620,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 4044,
-    "lead_new.EgyDiscounts": 22,
-    "lead_read.AmazonEgyptOffers": 4600,
-    "lead_new.AmazonEgyptOffers": 81,
-    "direct_image_source": 66,
+    "lead_read.EgyDiscounts": 4062,
+    "lead_new.EgyDiscounts": 23,
+    "lead_read.AmazonEgyptOffers": 4620,
+    "lead_new.AmazonEgyptOffers": 83,
+    "direct_image_source": 68,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 8,
-    "fb_skipped_cap": 72,
+    "fb_skipped_cap": 74,
     "lead_published.Mego_Reviews": 24,
-    "direct_single": 68,
-    "lead_published.AmazonEgyptOffers": 35,
+    "direct_single": 70,
+    "lead_published.AmazonEgyptOffers": 36,
     "skip_on_channel": 41,
-    "direct_deferred_run_cap": 34,
+    "direct_deferred_run_cap": 35,
     "direct_skip_duplicate_product": 5,
     "direct_skip_quiet": 1,
     "direct_split": 52,
     "direct_skip_review": 12,
     "direct_skip_no_product": 4,
     "direct_image_source_split": 10,
-    "lead_published.EgyDiscounts": 9,
+    "lead_published.EgyDiscounts": 10,
     "direct_skip_duplicate_caption": 4,
     "direct_edited_reprocess": 4,
     "direct_skip_fingerprint": 1
    }
   },
   "last_run": {
-   "at": "2027-01-01T18:55:48+02:00",
+   "at": "2027-01-01T19:01:06+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 6,
-    "skip_on_channel": 2,
+    "lead_new.EgyDiscounts": 1,
     "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
+    "lead_published.EgyDiscounts": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 2
+    "lead_read.AmazonEgyptOffers": 20,
+    "lead_new.AmazonEgyptOffers": 2,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -34166,6 +34173,14 @@
    "AmazonEgyptOffers/24906": {
     "h": "ed06a0820fff98dd",
     "t": 1798822520.2173893
+   },
+   "EgyDiscounts/14780": {
+    "h": "2f7d564733c3fdb6",
+    "t": 1798822838.5400283
+   },
+   "AmazonEgyptOffers/24907": {
+    "h": "7195563037ce80dc",
+    "t": 1798822838.5400283
    }
   },
   "done": {
@@ -54566,6 +54581,24 @@
       "price": 39999.0
      }
     }
+   },
+   "EgyDiscounts/14780": {
+    "t": 1798822838.5400283,
+    "deals": {
+     "B0GMCLT976": {
+      "seg": "7a6184572709211f",
+      "price": 12919.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24907": {
+    "t": 1798822838.5400283,
+    "deals": {
+     "B0HBYPYRDV": {
+      "seg": "a123238d52f7694e",
+      "price": 149.0
+     }
+    }
    }
   },
   "repairs": {
@@ -54605,28 +54638,6 @@
    }
   },
   "published": {
-   "4539": {
-    "fp": "تيشيرت بولو من قماش منسوج للرجال، تيشيرت كاجوال|305.00",
-    "hash": "e719687b48619fa0",
-    "t": 1798559729.8061674,
-    "asin": "B0FFN1D61Y",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FFN1D61Y?th=1&psc=1&tag=offershunte0f-21",
-    "price": 305.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4540": {
-    "fp": "شاور كريم|88.00",
-    "hash": "9e4dc1ae7d67fd10",
-    "t": 1798560036.1058457,
-    "asin": "B0F7GDVVFP",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0F7GDVVFP?tag=offershunte0f-21",
-    "price": 88.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4541": {
     "fp": "للبشره الحساسه برايحه الفانيليا|88.00",
     "hash": "09ca20a100010792",
@@ -60104,6 +60115,28 @@
     "price": 39999.0,
     "list_price": null,
     "disc": 0
+   },
+   "5039": {
+    "fp": "بوتاجاز هوفر بلت ان 90 60 5 شعله|12919.00",
+    "hash": "541aea43092c21da",
+    "t": 1798822838.5400283,
+    "asin": "B0GMCLT976",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GMCLT976?tag=offershunte0f-21",
+    "price": 12919.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5040": {
+    "fp": "او اكس اي منعم معطر مركز 1 5|149.00",
+    "hash": "d58556563d798561",
+    "t": 1798822838.5400283,
+    "asin": "B0HBYPYRDV",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HBYPYRDV?tag=offershunte0f-21",
+    "price": 149.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -62445,38 +62478,21 @@
   },
   "B0GMCLT976": {
    "tokens": [
+    "بوتاجاز",
     "هوفر",
-    "موقد",
-    "مدمج",
+    "بلت",
+    "ان",
     "90",
-    "سم",
-    "مع",
-    "شعلات",
-    "ساباف",
-    "ايطاليه",
-    "امان",
-    "كامل",
-    "اشعال",
-    "ذاتي",
-    "مقابض",
-    "معدنيه",
-    "حديد",
-    "مصبوب",
-    "شديد",
-    "التحمل",
+    "60",
     "شعله",
-    "ثلاثيه",
-    "الحلقات",
-    "كيلو",
-    "واط",
-    "ايطاليا",
-    "ستانلس",
-    "ستيل",
+    "غاز",
+    "استانلس",
+    "موديل",
     "hhg94k3x",
     "egy"
    ],
-   "price": 15199.0,
-   "t": 1798735821.9350235,
+   "price": 12919.0,
+   "t": 1798822838.5400283,
    "asin": "B0GMCLT976"
   },
   "B0F194DNX7": {
@@ -81718,6 +81734,20 @@
    "price": 39999.0,
    "t": 1798822520.2173893,
    "asin": "B0HJP48KRN"
+  },
+  "B0HBYPYRDV": {
+   "tokens": [
+    "او",
+    "اكس",
+    "اي",
+    "منعم",
+    "معطر",
+    "مركز",
+    "لتر"
+   ],
+   "price": 149.0,
+   "t": 1798822838.5400283,
+   "asin": "B0HBYPYRDV"
   }
  },
  "price_history": {
