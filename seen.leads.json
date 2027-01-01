@@ -15795,6 +15795,10 @@
   "B0CLKQB375": {
    "price": 119.0,
    "t": 1798813524.1242273
+  },
+  "B0FCHVDGCQ": {
+   "price": 1834.0,
+   "t": 1798813824.3373392
   }
  },
  "fps": {
@@ -19469,11 +19473,11 @@
   "واقي شمس من ميلاتايم ، 150 مليلتر|149.00": 1798812920.0161746,
   "لوشن الشمس للاطفال وللبشره الحساسه بحمايه عاليه 50|261.00": 1798812920.0161746,
   "مشترك كهرباء يونيفرسال|371.00": 1798813216.4039073,
-  "مشترك طاقه 3 منافذ من اي لوك|119.00": 1798813518.8975742
+  "مشترك طاقه 3 منافذ من اي لوك|119.00": 1798813518.8975742,
+  "لو مقاسك 40|1834.00": 1798813819.2790956
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20061": 1798554343.7395833,
    "Deals3alMashy/20062": 1798554933.692028,
    "Mego_Reviews/35171": 1798555840.9923897,
    "Deals3alMashy/20063": 1798555229.2447555,
@@ -20128,7 +20132,8 @@
    "AmazonEgyptOffers/24882": 1798813216.4039073,
    "AmazonEgyptOffers/24883": 1798813216.4039073,
    "AmazonEgyptOffers/24884": 1798813216.4039073,
-   "Mego_Reviews/35304": 1798813518.8975742
+   "Mego_Reviews/35304": 1798813518.8975742,
+   "Mego_Reviews/35305": 1798813819.2790956
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22156,20 +22161,20 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4000,
-    "lead_new.Mego_Reviews": 21,
-    "lead_read.Deals3alMashy": 4000,
+    "lead_read.Mego_Reviews": 4020,
+    "lead_new.Mego_Reviews": 22,
+    "lead_read.Deals3alMashy": 4020,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 3532,
+    "lead_read.EgyDiscounts": 3549,
     "lead_new.EgyDiscounts": 11,
-    "lead_read.AmazonEgyptOffers": 4000,
+    "lead_read.AmazonEgyptOffers": 4020,
     "lead_new.AmazonEgyptOffers": 52,
-    "direct_image_source": 46,
+    "direct_image_source": 47,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 7,
-    "fb_skipped_cap": 50,
-    "lead_published.Mego_Reviews": 17,
-    "direct_single": 46,
+    "fb_skipped_cap": 51,
+    "lead_published.Mego_Reviews": 18,
+    "direct_single": 47,
     "lead_published.AmazonEgyptOffers": 21,
     "skip_on_channel": 26,
     "direct_deferred_run_cap": 27,
@@ -22185,7 +22190,7 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T16:25:31+02:00",
+   "at": "2027-01-01T16:30:34+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
@@ -33910,6 +33915,10 @@
    "Mego_Reviews/35304": {
     "h": "9d3b8bfe3ca4f7e4",
     "t": 1798813518.8975742
+   },
+   "Mego_Reviews/35305": {
+    "h": "e10a8d303f9f6fa8",
+    "t": 1798813819.2790956
    }
   },
   "done": {
@@ -53944,6 +53953,15 @@
       "price": 119.0
      }
     }
+   },
+   "Mego_Reviews/35305": {
+    "t": 1798813819.2790956,
+    "deals": {
+     "B0FCHVDGCQ": {
+      "seg": "a99369019fc4a94b",
+      "price": 1834.0
+     }
+    }
    }
   },
   "repairs": {
@@ -53983,17 +54001,6 @@
    }
   },
   "published": {
-   "4516": {
-    "fp": "جل غسيل من فيلفيتا للملابس الرياضيه 1 5|76.00",
-    "hash": "878b3090894aa1f8",
-    "t": 1798551630.7966907,
-    "asin": "B0FHQH4PLD",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0FHQH4PLD?tag=offershunte0f-21",
-    "price": 76.0,
-    "list_price": 150.0,
-    "disc": 49
-   },
    "4517": {
     "fp": null,
     "hash": "6e7c91213a35a8a8",
@@ -59480,6 +59487,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CLKQB375?th=1&tag=offershunte0f-21",
     "price": 119.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5016": {
+    "fp": "لو مقاسك 40|1834.00",
+    "hash": "c962ed0ab16c5ad8",
+    "t": 1798813819.2790956,
+    "asin": "B0FCHVDGCQ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FCHVDGCQ?th=1&psc=1&tag=offershunte0f-21",
+    "price": 1834.0,
     "list_price": null,
     "disc": 0
    }
@@ -80842,6 +80860,16 @@
    "price": 119.0,
    "t": 1798813518.8975742,
    "asin": "B0CLKQB375"
+  },
+  "B0FCHVDGCQ": {
+   "tokens": [
+    "لو",
+    "مقاسك",
+    "40"
+   ],
+   "price": 1834.0,
+   "t": 1798813819.2790956,
+   "asin": "B0FCHVDGCQ"
   }
  },
  "price_history": {
