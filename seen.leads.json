@@ -3693,8 +3693,8 @@
    "t": 1796323183.0247712
   },
   "B0DHGKKN2Q": {
-   "price": 1587.61,
-   "t": 1796323206.523467
+   "price": 2065.0,
+   "t": 1798810226.8581316
   },
   "B0B66RHD7B": {
    "price": 1098.95,
@@ -10121,8 +10121,8 @@
    "t": 1797585944.428608
   },
   "B08WJMQCW2": {
-   "price": 115.0,
-   "t": 1798551637.3424692
+   "price": 128.0,
+   "t": 1798810240.3537507
   },
   "B0FX38XKLD": {
    "price": 1554.44,
@@ -19442,7 +19442,9 @@
   "مفرمه متعدده الاستخدامات مولينيت 3 في 1 500|1199.00": 1798809037.3093936,
   "تيشرت اولاد عصري باكمام قصيره|68.41": 1798809320.8612204,
   "شويبس كانز 320 مل|12.00": 1798809621.87843,
-  "طقم حلل جرانيت جلوري، 11قطعه، 9 5 كجم،|4999.00": 1798809933.172627
+  "طقم حلل جرانيت جلوري، 11قطعه، 9 5 كجم،|4999.00": 1798809933.172627,
+  "كوتشي لايت ريسر 4 0 من اديداس بنعل|2065.00": 1798810219.534838,
+  "منظف ارضيات مع بقوه الاكسجين ومنظف الملابس ضد|128.00": 1798810219.534838
  },
  "leads": {
   "posts": {
@@ -20095,7 +20097,9 @@
    "AmazonEgyptOffers/24877": 1798809621.87843,
    "AmazonEgyptOffers/24878": 1798809621.87843,
    "Mego_Reviews/35298": 1798809933.172627,
-   "Mego_Reviews/35299": 1798809933.172627
+   "Mego_Reviews/35299": 1798809933.172627,
+   "Mego_Reviews/35300": 1798810219.534838,
+   "Deals3alMashy/20326": 1798810219.534838
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22123,23 +22127,23 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 3760,
-    "lead_new.Mego_Reviews": 15,
-    "lead_read.Deals3alMashy": 3760,
-    "lead_new.Deals3alMashy": 8,
-    "lead_read.EgyDiscounts": 3334,
+    "lead_read.Mego_Reviews": 3780,
+    "lead_new.Mego_Reviews": 16,
+    "lead_read.Deals3alMashy": 3780,
+    "lead_new.Deals3alMashy": 9,
+    "lead_read.EgyDiscounts": 3350,
     "lead_new.EgyDiscounts": 7,
-    "lead_read.AmazonEgyptOffers": 3760,
-    "lead_new.AmazonEgyptOffers": 39,
-    "direct_image_source": 37,
-    "lead_published.Deals3alMashy": 5,
+    "lead_read.AmazonEgyptOffers": 3780,
+    "lead_new.AmazonEgyptOffers": 40,
+    "direct_image_source": 39,
+    "lead_published.Deals3alMashy": 6,
     "direct_grouped": 7,
-    "fb_skipped_cap": 37,
-    "lead_published.Mego_Reviews": 13,
-    "direct_single": 33,
+    "fb_skipped_cap": 39,
+    "lead_published.Mego_Reviews": 14,
+    "direct_single": 35,
     "lead_published.AmazonEgyptOffers": 19,
     "skip_on_channel": 9,
-    "direct_deferred_run_cap": 14,
+    "direct_deferred_run_cap": 15,
     "direct_skip_duplicate_product": 4,
     "direct_skip_quiet": 1,
     "direct_split": 12,
@@ -22151,17 +22155,17 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T15:26:03+02:00",
+   "at": "2027-01-01T15:30:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 2,
+    "lead_new.Mego_Reviews": 1,
     "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 2,
-    "direct_single": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_grouped": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "lead_published.Deals3alMashy": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -33806,6 +33810,14 @@
    "Mego_Reviews/35299": {
     "h": "faed25b236839481",
     "t": 1798809933.172627
+   },
+   "Mego_Reviews/35300": {
+    "h": "bcf5a62a9150cbda",
+    "t": 1798810219.534838
+   },
+   "Deals3alMashy/20326": {
+    "h": "7263377c25ffed2b",
+    "t": 1798810219.534838
    }
   },
   "done": {
@@ -53650,6 +53662,24 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35300": {
+    "t": 1798810219.534838,
+    "deals": {
+     "B0DHGKKN2Q": {
+      "seg": "a29317db0ed97445",
+      "price": 2065.0
+     }
+    }
+   },
+   "Deals3alMashy/20326": {
+    "t": 1798810219.534838,
+    "deals": {
+     "B08WJMQCW2": {
+      "seg": "dc8833836f9738fd",
+      "price": 128.0
+     }
+    }
    }
   },
   "repairs": {
@@ -53689,28 +53719,6 @@
    }
   },
   "published": {
-   "4503": {
-    "fp": "حذاء المشي سي ايه اي واير للرجال من|452.68",
-    "hash": "3a1dfafd7edf8c16",
-    "t": 1798548928.6944015,
-    "asin": "B0BYJW6FH3",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BYJW6FH3?tag=offershunte0f-21",
-    "price": 452.68,
-    "list_price": null,
-    "disc": 0
-   },
-   "4504": {
-    "fp": "كرياتين بدون نكهه 150 جم قد يختلف تصميم|319.00",
-    "hash": "04e1a797f9d04dd6",
-    "t": 1798548928.6944015,
-    "asin": "B0BGJGH7BF",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BGJGH7BF?tag=offershunte0f-21",
-    "price": 319.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4505": {
     "fp": "فرشاه مجفف ومصفف شعر كهرباييه وان ستيب 3|249.00",
     "hash": "87b435728acf0334",
@@ -59188,6 +59196,28 @@
     "price": null,
     "list_price": null,
     "disc": 0
+   },
+   "5003": {
+    "fp": "كوتشي لايت ريسر 4 0 من اديداس بنعل|2065.00",
+    "hash": "b2e753e4fbd6f59f",
+    "t": 1798810219.534838,
+    "asin": "B0DHGKKN2Q",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DHGKKN2Q?th=1&psc=1&tag=offershunte0f-21",
+    "price": 2065.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5004": {
+    "fp": "منظف ارضيات مع بقوه الاكسجين ومنظف الملابس ضد|128.00",
+    "hash": "42e0de9128590f7f",
+    "t": 1798810219.534838,
+    "asin": "B08WJMQCW2",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJMQCW2?tag=offershunte0f-21",
+    "price": 128.0,
+    "list_price": 191.0,
+    "disc": 32
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -73934,13 +73964,13 @@
     "ومنظف",
     "الملابس",
     "ضد",
-    "للبكتيريا",
+    "البكتيريا",
     "من",
     "كلوريل",
     "قطع"
    ],
-   "price": 115.0,
-   "t": 1798551630.7966907,
+   "price": 128.0,
+   "t": 1798810219.534838,
    "asin": "B08WJMQCW2"
   },
   "B0DT1MT4Q7": {
@@ -80457,6 +80487,21 @@
    "price": 4999.0,
    "t": 1798809933.172627,
    "asin": "B0FJ6B3TM8"
+  },
+  "B0DHGKKN2Q": {
+   "tokens": [
+    "كوتشي",
+    "لايت",
+    "ريسر",
+    "من",
+    "اديداس",
+    "بنعل",
+    "كلاود",
+    "فوم"
+   ],
+   "price": 2065.0,
+   "t": 1798810219.534838,
+   "asin": "B0DHGKKN2Q"
   }
  },
  "price_history": {
