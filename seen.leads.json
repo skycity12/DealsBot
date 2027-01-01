@@ -3477,8 +3477,8 @@
    "t": 1796315906.501058
   },
   "B0G882KMTB": {
-   "price": 192.65,
-   "t": 1796637721.3481395
+   "price": 190.0,
+   "t": 1798831255.3248868
   },
   "B0D45TTXPK": {
    "price": 1651.96,
@@ -15927,6 +15927,10 @@
   "B0D9HRWL3D": {
    "price": 299.0,
    "t": 1798830932.9136472
+  },
+  "B0FQ47W3MG": {
+   "price": 121.0,
+   "t": 1798831241.6693501
   }
  },
  "fps": {
@@ -19642,12 +19646,12 @@
   "ترمس هيليوس اليجانس اسود 1 لتر|750.00": 1798830622.9689748,
   "كابل g power usb c to lightning 27w|99.00": 1798830622.9689748,
   "شاحن g power 35w gan موديل gp c20|299.00": 1798830922.019597,
-  "كابل سريع g power type c 65w بطول|99.00": 1798830922.019597
+  "كابل سريع g power type c 65w بطول|99.00": 1798830922.019597,
+  "كابل cardoo usb c 100w pd|121.00": 1798831233.5485694,
+  "كابل سريع oraimo type c 100w بطول 1|190.00": 1798831233.5485694
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24729": 1798572030.4877527,
-   "AmazonEgyptOffers/24730": 1798572030.4877527,
    "AmazonEgyptOffers/24731": 1798572331.533795,
    "AmazonEgyptOffers/24732": 1798572331.533795,
    "Deals3alMashy/20109": 1798572642.1820147,
@@ -20274,7 +20278,8 @@
    "AmazonEgyptOffers/24914": 1798829128.3559382,
    "EgyDiscounts/14786": 1798830020.9820402,
    "Mego_Reviews/35324": 1798830622.9689748,
-   "Mego_Reviews/35325": 1798830922.019597
+   "Mego_Reviews/35325": 1798830922.019597,
+   "EgyDiscounts/14787": 1798831233.5485694
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22302,53 +22307,53 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 5180,
+    "lead_read.Mego_Reviews": 5200,
     "lead_new.Mego_Reviews": 45,
-    "lead_read.Deals3alMashy": 5180,
+    "lead_read.Deals3alMashy": 5200,
     "lead_new.Deals3alMashy": 21,
-    "lead_read.EgyDiscounts": 4594,
-    "lead_new.EgyDiscounts": 34,
-    "lead_read.AmazonEgyptOffers": 5180,
-    "lead_new.AmazonEgyptOffers": 96,
+    "lead_read.EgyDiscounts": 4614,
+    "lead_new.EgyDiscounts": 35,
+    "lead_read.AmazonEgyptOffers": 5200,
+    "lead_new.AmazonEgyptOffers": 98,
     "direct_image_source": 84,
     "lead_published.Deals3alMashy": 11,
     "direct_grouped": 10,
-    "fb_skipped_cap": 95,
+    "fb_skipped_cap": 97,
     "lead_published.Mego_Reviews": 32,
-    "direct_single": 90,
+    "direct_single": 92,
     "lead_published.AmazonEgyptOffers": 39,
-    "skip_on_channel": 54,
-    "direct_deferred_run_cap": 46,
+    "skip_on_channel": 57,
+    "direct_deferred_run_cap": 48,
     "direct_skip_duplicate_product": 7,
     "direct_skip_quiet": 1,
-    "direct_split": 70,
+    "direct_split": 75,
     "direct_skip_review": 15,
     "direct_skip_no_product": 4,
-    "direct_image_source_split": 16,
-    "lead_published.EgyDiscounts": 18,
+    "direct_image_source_split": 18,
+    "lead_published.EgyDiscounts": 20,
     "direct_skip_duplicate_caption": 4,
     "direct_edited_reprocess": 7,
     "direct_skip_fingerprint": 1
    }
   },
   "last_run": {
-   "at": "2027-01-01T21:15:54+02:00",
+   "at": "2027-01-01T21:21:03+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 1,
     "direct_split": 5,
+    "skip_on_channel": 3,
     "direct_image_source_split": 2,
     "lead_published.EgyDiscounts": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 3,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -34340,6 +34345,10 @@
    "Mego_Reviews/35325": {
     "h": "f31d6d680691ad34",
     "t": 1798830922.019597
+   },
+   "EgyDiscounts/14787": {
+    "h": "95c22c3c689d0fd0",
+    "t": 1798831233.5485694
    }
   },
   "done": {
@@ -55015,19 +55024,27 @@
     }
    },
    "EgyDiscounts/14787": {
-    "t": 1798830922.019597,
+    "t": 1798831233.5485694,
     "deals": {
      "B0D9HP4Z6S": {
-      "seg": "02c7849d956ff0ad",
+      "seg": "e3869bccde6abca6",
       "price": 99.0
      },
      "B0D9HRWL3D": {
-      "seg": "0c2e2a4952ea2e24",
+      "seg": "acdb1338b8c1e4f8",
       "price": 299.0
      },
      "B0FZV38WKM": {
-      "seg": "8db90b69274e62b6",
+      "seg": "39daddd9fe67dd74",
       "price": 99.0
+     },
+     "B0FQ47W3MG": {
+      "seg": "789fbf0faf8e7b8a",
+      "price": 121.0
+     },
+     "B0G882KMTB": {
+      "seg": "4d6a4a86c8dc29e0",
+      "price": 190.0
      }
     }
    },
@@ -55078,28 +55095,6 @@
    }
   },
   "published": {
-   "4563": {
-    "fp": "هوم جيني اكياس قمامه للمطبخ مضاده للجراثيم 15|12.00",
-    "hash": "b85d55d7e517e597",
-    "t": 1798565431.3061182,
-    "asin": "B0GK2B7YWC",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GK2B7YWC?tag=offershunte0f-21",
-    "price": 12.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4564": {
-    "fp": "شاحن سياره ldnio c106 بقوه 30 وات|162.00",
-    "hash": "70e82c919922683d",
-    "t": 1798565733.8099146,
-    "asin": "B0FH5BFB2L",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FH5BFB2L?th=1&tag=offershunte0f-21",
-    "price": 162.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4565": {
     "fp": "حفاضات اطفال من مولفيكس، 60 قطعه، مقاس 2|300.00",
     "hash": "fa45fdc058c6a145",
@@ -60575,6 +60570,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0FZV38WKM?tag=offershunte0f-21",
     "price": 99.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5063": {
+    "fp": "كابل cardoo usb c 100w pd|121.00",
+    "hash": "d105d9d463b16d44",
+    "t": 1798831233.5485694,
+    "asin": "B0FQ47W3MG",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FQ47W3MG?tag=offershunte0f-21",
+    "price": 121.0,
+    "list_price": 250.0,
+    "disc": 51
+   },
+   "5064": {
+    "fp": "كابل سريع oraimo type c 100w بطول 1|190.00",
+    "hash": "1d01086b83d5fdf3",
+    "t": 1798831233.5485694,
+    "asin": "B0G882KMTB",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0G882KMTB?tag=offershunte0f-21",
+    "price": 190.0,
     "list_price": null,
     "disc": 0
    }
@@ -82453,6 +82470,35 @@
    "price": 99.0,
    "t": 1798830922.019597,
    "asin": "B0FZV38WKM"
+  },
+  "B0FQ47W3MG": {
+   "tokens": [
+    "كابل",
+    "cardoo",
+    "usb",
+    "100w",
+    "pd"
+   ],
+   "price": 121.0,
+   "t": 1798831233.5485694,
+   "asin": "B0FQ47W3MG"
+  },
+  "B0G882KMTB": {
+   "tokens": [
+    "كابل",
+    "سريع",
+    "oraimo",
+    "type",
+    "100w",
+    "بطول",
+    "متر",
+    "موديل",
+    "ocd",
+    "175cc"
+   ],
+   "price": 190.0,
+   "t": 1798831233.5485694,
+   "asin": "B0G882KMTB"
   }
  },
  "price_history": {
