@@ -15731,6 +15731,14 @@
   "B08WJLG7SQ": {
    "price": 66.99,
    "t": 1798802152.2836037
+  },
+  "B09CF2TWZC": {
+   "price": 84.99,
+   "t": 1798802432.1642222
+  },
+  "grp:83c1be4f8835b09c": {
+   "price": 1.0,
+   "t": 1798802445.5206704
   }
  },
  "fps": {
@@ -19381,7 +19389,8 @@
   "بخاخ عطر مونارك للرجال من فوج 120 مل،|199.98": 1798801234.1633022,
   "لطافه بخاخ او دي بارفان برايد كاشان للجنسين،|1828.94": 1798801234.1633022,
   "مسحوق للغسالات الاوتوماتيك تاتش اوف داوني معطر من|399.99": 1798802128.78998,
-  "مربي بنكهه التين من فيتراك، وزن 850 جم|66.99": 1798802128.78998
+  "مربي بنكهه التين من فيتراك، وزن 850 جم|66.99": 1798802128.78998,
+  "قهوه تركيه متوسطه التحميص من ابو عوف، 100|84.99": 1798802421.757079
  },
  "leads": {
   "posts": {
@@ -20056,7 +20065,9 @@
    "AmazonEgyptOffers/24865": 1798802128.78998,
    "AmazonEgyptOffers/24866": 1798802128.78998,
    "AmazonEgyptOffers/24867": 1798802128.78998,
-   "AmazonEgyptOffers/24868": 1798802128.78998
+   "AmazonEgyptOffers/24868": 1798802128.78998,
+   "AmazonEgyptOffers/24869": 1798802421.757079,
+   "AmazonEgyptOffers/24870": 1798802421.757079
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22084,21 +22095,21 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 3240,
+    "lead_read.Mego_Reviews": 3260,
     "lead_new.Mego_Reviews": 7,
-    "lead_read.Deals3alMashy": 3240,
+    "lead_read.Deals3alMashy": 3260,
     "lead_new.Deals3alMashy": 7,
-    "lead_read.EgyDiscounts": 2910,
+    "lead_read.EgyDiscounts": 2927,
     "lead_new.EgyDiscounts": 3,
-    "lead_read.AmazonEgyptOffers": 3240,
-    "lead_new.AmazonEgyptOffers": 27,
-    "direct_image_source": 22,
+    "lead_read.AmazonEgyptOffers": 3260,
+    "lead_new.AmazonEgyptOffers": 29,
+    "direct_image_source": 24,
     "lead_published.Deals3alMashy": 5,
-    "direct_grouped": 2,
-    "fb_skipped_cap": 20,
+    "direct_grouped": 3,
+    "fb_skipped_cap": 22,
     "lead_published.Mego_Reviews": 6,
-    "direct_single": 20,
-    "lead_published.AmazonEgyptOffers": 11,
+    "direct_single": 21,
+    "lead_published.AmazonEgyptOffers": 13,
     "skip_on_channel": 5,
     "direct_deferred_run_cap": 12,
     "direct_skip_duplicate_product": 3,
@@ -22109,7 +22120,7 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T13:16:01+02:00",
+   "at": "2027-01-01T13:20:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -22118,14 +22129,12 @@
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 5,
-    "direct_skip_duplicate_product": 1,
+    "lead_new.AmazonEgyptOffers": 2,
     "direct_image_source": 2,
     "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
+    "direct_single": 1,
     "fb_skipped_cap": 2,
-    "skip_on_channel": 1,
-    "direct_deferred_run_cap": 1
+    "direct_grouped": 1
    }
   },
   "block_log": [
@@ -33673,6 +33682,14 @@
    "AmazonEgyptOffers/24868": {
     "h": "6502db85aca64436",
     "t": 1798802128.78998
+   },
+   "AmazonEgyptOffers/24869": {
+    "h": "26890d7387d4d612",
+    "t": 1798802421.757079
+   },
+   "AmazonEgyptOffers/24870": {
+    "h": "0fa4ff44b702a38c",
+    "t": 1798802421.757079
    }
   },
   "done": {
@@ -53286,6 +53303,24 @@
       "price": 66.99
      }
     }
+   },
+   "AmazonEgyptOffers/24869": {
+    "t": 1798802421.757079,
+    "deals": {
+     "B09CF2TWZC": {
+      "seg": "af658b76d20a705c",
+      "price": 84.99
+     }
+    }
+   },
+   "AmazonEgyptOffers/24870": {
+    "t": 1798802421.757079,
+    "deals": {
+     "grp:83c1be4f8835b09c": {
+      "seg": "f57638d49ffdf900",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -53325,28 +53360,6 @@
    }
   },
   "published": {
-   "4485": {
-    "fp": "طاسه قلي الومنيوم بقطر 20 سم من بيدريني|1100.00",
-    "hash": "ed1a26c7a19b0483",
-    "t": 1798545039.6369774,
-    "asin": "B0CY2QHQQP",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CY2QHQQP?tag=offershunte0f-21",
-    "price": 1100.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4486": {
-    "fp": "وحده تخزين تحت الحوض متعدده الوظايف من الستانلس|238.00",
-    "hash": "067daed0d6a80c30",
-    "t": 1798545329.9385033,
-    "asin": "B099G9QQ2T",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B099G9QQ2T?th=1&psc=1&tag=offershunte0f-21",
-    "price": 238.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4487": {
     "fp": "شامبو وبلسم من تريسيميه للتحكم بالتجعد لمده 72|343.00",
     "hash": "404678becebab1f0",
@@ -58822,6 +58835,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08WJLG7SQ?tag=offershunte0f-21",
     "price": 66.99,
+    "list_price": null,
+    "disc": 0
+   },
+   "4985": {
+    "fp": "قهوه تركيه متوسطه التحميص من ابو عوف، 100|84.99",
+    "hash": "27cbd7bc7369e0fb",
+    "t": 1798802421.757079,
+    "asin": "B09CF2TWZC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09CF2TWZC?tag=offershunte0f-21",
+    "price": 84.99,
+    "list_price": null,
+    "disc": 0
+   },
+   "4986": {
+    "fp": null,
+    "hash": "9234d108f322e712",
+    "t": 1798802421.757079,
+    "asin": "grp:83c1be4f8835b09c",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=B0FTXRYST7%7CB089CX78BZ%7CB08WJJMDB6&rh=p_6%3AA1ZVRGNO5AYLOV&tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
@@ -79911,6 +79946,24 @@
    "price": 66.99,
    "t": 1798802128.78998,
    "asin": "B08WJLG7SQ"
+  },
+  "B09CF2TWZC": {
+   "tokens": [
+    "قهوه",
+    "تركيه",
+    "متوسطه",
+    "التحميص",
+    "من",
+    "ابو",
+    "عوف",
+    "100",
+    "جم",
+    "عبوه",
+    "ساده"
+   ],
+   "price": 84.99,
+   "t": 1798802421.757079,
+   "asin": "B09CF2TWZC"
   }
  },
  "price_history": {
