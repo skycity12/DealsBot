@@ -5990,7 +5990,7 @@
   },
   "B0FZV38WKM": {
    "price": 99.0,
-   "t": 1796641874.8100033
+   "t": 1798830945.19675
   },
   "B0CMM2C1CY": {
    "price": 83.62,
@@ -15923,6 +15923,10 @@
   "B0D9HP4Z6S": {
    "price": 99.0,
    "t": 1798830643.8519094
+  },
+  "B0D9HRWL3D": {
+   "price": 299.0,
+   "t": 1798830932.9136472
   }
  },
  "fps": {
@@ -19636,12 +19640,12 @@
   "خلاط حوض بروسباريو بلس khc29 a0si مضغوط 4|7554.00": 1798828820.2351038,
   "كابل من انكر بطول 1 83 متر نوع|355.00": 1798828820.2351038,
   "ترمس هيليوس اليجانس اسود 1 لتر|750.00": 1798830622.9689748,
-  "كابل g power usb c to lightning 27w|99.00": 1798830622.9689748
+  "كابل g power usb c to lightning 27w|99.00": 1798830622.9689748,
+  "شاحن g power 35w gan موديل gp c20|299.00": 1798830922.019597,
+  "كابل سريع g power type c 65w بطول|99.00": 1798830922.019597
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24727": 1798571731.0488865,
-   "AmazonEgyptOffers/24728": 1798571731.0488865,
    "AmazonEgyptOffers/24729": 1798572030.4877527,
    "AmazonEgyptOffers/24730": 1798572030.4877527,
    "AmazonEgyptOffers/24731": 1798572331.533795,
@@ -20269,7 +20273,8 @@
    "AmazonEgyptOffers/24913": 1798829128.3559382,
    "AmazonEgyptOffers/24914": 1798829128.3559382,
    "EgyDiscounts/14786": 1798830020.9820402,
-   "Mego_Reviews/35324": 1798830622.9689748
+   "Mego_Reviews/35324": 1798830622.9689748,
+   "Mego_Reviews/35325": 1798830922.019597
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22297,51 +22302,50 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 5160,
-    "lead_new.Mego_Reviews": 44,
-    "lead_read.Deals3alMashy": 5160,
+    "lead_read.Mego_Reviews": 5180,
+    "lead_new.Mego_Reviews": 45,
+    "lead_read.Deals3alMashy": 5180,
     "lead_new.Deals3alMashy": 21,
-    "lead_read.EgyDiscounts": 4574,
-    "lead_new.EgyDiscounts": 33,
-    "lead_read.AmazonEgyptOffers": 5160,
-    "lead_new.AmazonEgyptOffers": 94,
+    "lead_read.EgyDiscounts": 4594,
+    "lead_new.EgyDiscounts": 34,
+    "lead_read.AmazonEgyptOffers": 5180,
+    "lead_new.AmazonEgyptOffers": 96,
     "direct_image_source": 84,
     "lead_published.Deals3alMashy": 11,
     "direct_grouped": 10,
-    "fb_skipped_cap": 93,
+    "fb_skipped_cap": 95,
     "lead_published.Mego_Reviews": 32,
-    "direct_single": 88,
+    "direct_single": 90,
     "lead_published.AmazonEgyptOffers": 39,
-    "skip_on_channel": 52,
-    "direct_deferred_run_cap": 43,
+    "skip_on_channel": 54,
+    "direct_deferred_run_cap": 46,
     "direct_skip_duplicate_product": 7,
     "direct_skip_quiet": 1,
-    "direct_split": 65,
+    "direct_split": 70,
     "direct_skip_review": 15,
     "direct_skip_no_product": 4,
-    "direct_image_source_split": 14,
-    "lead_published.EgyDiscounts": 16,
+    "direct_image_source_split": 16,
+    "lead_published.EgyDiscounts": 18,
     "direct_skip_duplicate_caption": 4,
     "direct_edited_reprocess": 7,
     "direct_skip_fingerprint": 1
    }
   },
   "last_run": {
-   "at": "2027-01-01T21:10:53+02:00",
+   "at": "2027-01-01T21:15:54+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "skip_on_channel": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 1,
     "direct_split": 5,
-    "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 1,
+    "direct_image_source_split": 2,
+    "lead_published.EgyDiscounts": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "direct_deferred_run_cap": 3,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 2
@@ -34332,6 +34336,10 @@
    "Mego_Reviews/35324": {
     "h": "801c29dd24f1cf49",
     "t": 1798830622.9689748
+   },
+   "Mego_Reviews/35325": {
+    "h": "f31d6d680691ad34",
+    "t": 1798830922.019597
    }
   },
   "done": {
@@ -55007,11 +55015,28 @@
     }
    },
    "EgyDiscounts/14787": {
-    "t": 1798830622.9689748,
+    "t": 1798830922.019597,
     "deals": {
      "B0D9HP4Z6S": {
-      "seg": "a2076fdcb793eda0",
+      "seg": "02c7849d956ff0ad",
       "price": 99.0
+     },
+     "B0D9HRWL3D": {
+      "seg": "0c2e2a4952ea2e24",
+      "price": 299.0
+     },
+     "B0FZV38WKM": {
+      "seg": "8db90b69274e62b6",
+      "price": 99.0
+     }
+    }
+   },
+   "Mego_Reviews/35325": {
+    "t": 1798830922.019597,
+    "deals": {
+     "grp:034c77ff5d2f1c10": {
+      "seg": "2f31b879f5e1440a",
+      "price": null
      }
     }
    }
@@ -55053,28 +55078,6 @@
    }
   },
   "published": {
-   "4561": {
-    "fp": "سماعات راس لاسلكيه فوق الاذن لايف 770nc من|6400.00",
-    "hash": "a26d6105fdb7052b",
-    "t": 1798565143.7667387,
-    "asin": "B0CHMMVHQL",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CHMMVHQL?th=1&tag=offershunte0f-21",
-    "price": 6400.0,
-    "list_price": 9599.0,
-    "disc": 33
-   },
-   "4562": {
-    "fp": "تلفزيون ذكي جوجل تي في h43k75ffx بدقه fhd،|10999.00",
-    "hash": "9941c494f16c0c15",
-    "t": 1798565431.3061182,
-    "asin": "B0FXB7GZ9L",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FXB7GZ9L?th=1&psc=1&tag=offershunte0f-21",
-    "price": 10999.0,
-    "list_price": 13999.0,
-    "disc": 21
-   },
    "4563": {
     "fp": "هوم جيني اكياس قمامه للمطبخ مضاده للجراثيم 15|12.00",
     "hash": "b85d55d7e517e597",
@@ -60549,6 +60552,28 @@
     "asin": "B0D9HP4Z6S",
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0D9HP4Z6S?th=1&tag=offershunte0f-21",
+    "price": 99.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5061": {
+    "fp": "شاحن g power 35w gan موديل gp c20|299.00",
+    "hash": "b53b2066ee779688",
+    "t": 1798830922.019597,
+    "asin": "B0D9HRWL3D",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0D9HRWL3D?th=1&tag=offershunte0f-21",
+    "price": 299.0,
+    "list_price": 700.0,
+    "disc": 57
+   },
+   "5062": {
+    "fp": "كابل سريع g power type c 65w بطول|99.00",
+    "hash": "f8ca22f12b267b29",
+    "t": 1798830922.019597,
+    "asin": "B0FZV38WKM",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FZV38WKM?tag=offershunte0f-21",
     "price": 99.0,
     "list_price": null,
     "disc": 0
@@ -82397,6 +82422,37 @@
    "price": 99.0,
    "t": 1798830622.9689748,
    "asin": "B0D9HP4Z6S"
+  },
+  "B0D9HRWL3D": {
+   "tokens": [
+    "شاحن",
+    "power",
+    "35w",
+    "gan",
+    "موديل",
+    "gp",
+    "c20"
+   ],
+   "price": 299.0,
+   "t": 1798830922.019597,
+   "asin": "B0D9HRWL3D"
+  },
+  "B0FZV38WKM": {
+   "tokens": [
+    "كابل",
+    "سريع",
+    "power",
+    "type",
+    "65w",
+    "بطول",
+    "متر",
+    "موديل",
+    "gp",
+    "c55"
+   ],
+   "price": 99.0,
+   "t": 1798830922.019597,
+   "asin": "B0FZV38WKM"
   }
  },
  "price_history": {
