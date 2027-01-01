@@ -15863,6 +15863,14 @@
   "B0HBYPYRDV": {
    "price": 149.0,
    "t": 1798822857.5708418
+  },
+  "B08WJN9VJR": {
+   "price": 149.0,
+   "t": 1798823130.6186852
+  },
+  "B0GQZGJ2YT": {
+   "price": 194.0,
+   "t": 1798823143.6997683
   }
  },
  "fps": {
@@ -19560,12 +19568,13 @@
   "معطر هواء بيندولين اطفال 400 مل|84.00": 1798822520.2173893,
   "توشيبا تلفزيون فيدا ذكي qled uhd 4k مقاس|39999.00": 1798822520.2173893,
   "بوتاجاز هوفر بلت ان 90 60 5 شعله|12919.00": 1798822838.5400283,
-  "او اكس اي منعم معطر مركز 1 5|149.00": 1798822838.5400283
+  "او اكس اي منعم معطر مركز 1 5|149.00": 1798822838.5400283,
+  "هيرو عسل زهور الموالح 650 جم|149.00": 1798823120.1405537,
+  "جونيور بطانيه اطفال مطبوعه بالكامل للبنات البيبي، ابيض|194.00": 1798823120.1405537
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14686": 1798564233.1231937,
-   "Mego_Reviews/35178": 1798563947.217013,
    "AmazonEgyptOffers/24706": 1798564233.1231937,
    "AmazonEgyptOffers/24707": 1798564233.1231937,
    "Deals3alMashy/20078": 1798564528.1065562,
@@ -20228,7 +20237,9 @@
    "AmazonEgyptOffers/24905": 1798822520.2173893,
    "AmazonEgyptOffers/24906": 1798822520.2173893,
    "EgyDiscounts/14780": 1798822838.5400283,
-   "AmazonEgyptOffers/24907": 1798822838.5400283
+   "AmazonEgyptOffers/24907": 1798822838.5400283,
+   "AmazonEgyptOffers/24908": 1798823120.1405537,
+   "AmazonEgyptOffers/24909": 1798823120.1405537
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22256,21 +22267,21 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4620,
+    "lead_read.Mego_Reviews": 4640,
     "lead_new.Mego_Reviews": 31,
-    "lead_read.Deals3alMashy": 4620,
+    "lead_read.Deals3alMashy": 4640,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 4062,
+    "lead_read.EgyDiscounts": 4080,
     "lead_new.EgyDiscounts": 23,
-    "lead_read.AmazonEgyptOffers": 4620,
-    "lead_new.AmazonEgyptOffers": 83,
-    "direct_image_source": 68,
+    "lead_read.AmazonEgyptOffers": 4640,
+    "lead_new.AmazonEgyptOffers": 85,
+    "direct_image_source": 70,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 8,
-    "fb_skipped_cap": 74,
+    "fb_skipped_cap": 76,
     "lead_published.Mego_Reviews": 24,
-    "direct_single": 70,
-    "lead_published.AmazonEgyptOffers": 36,
+    "direct_single": 72,
+    "lead_published.AmazonEgyptOffers": 38,
     "skip_on_channel": 41,
     "direct_deferred_run_cap": 35,
     "direct_skip_duplicate_product": 5,
@@ -22286,22 +22297,20 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T19:01:06+02:00",
+   "at": "2027-01-01T19:05:51+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 1,
-    "direct_image_source": 2,
-    "lead_published.EgyDiscounts": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 2,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 1
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2
    }
   },
   "block_log": [
@@ -34181,6 +34190,14 @@
    "AmazonEgyptOffers/24907": {
     "h": "7195563037ce80dc",
     "t": 1798822838.5400283
+   },
+   "AmazonEgyptOffers/24908": {
+    "h": "39238503f13eed06",
+    "t": 1798823120.1405537
+   },
+   "AmazonEgyptOffers/24909": {
+    "h": "ec65f3815684acde",
+    "t": 1798823120.1405537
    }
   },
   "done": {
@@ -54599,6 +54616,24 @@
       "price": 149.0
      }
     }
+   },
+   "AmazonEgyptOffers/24908": {
+    "t": 1798823120.1405537,
+    "deals": {
+     "B08WJN9VJR": {
+      "seg": "06dd6d513c7668ce",
+      "price": 149.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24909": {
+    "t": 1798823120.1405537,
+    "deals": {
+     "B0GQZGJ2YT": {
+      "seg": "3c8641e3b099e9ba",
+      "price": 194.0
+     }
+    }
    }
   },
   "repairs": {
@@ -54638,28 +54673,6 @@
    }
   },
   "published": {
-   "4541": {
-    "fp": "للبشره الحساسه برايحه الفانيليا|88.00",
-    "hash": "09ca20a100010792",
-    "t": 1798560036.1058457,
-    "asin": "B0F7GG8F9C",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0F7GG8F9C?tag=offershunte0f-21",
-    "price": 88.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4542": {
-    "fp": "5 كيلو من رز الضحي|152.00",
-    "hash": "b9307082fdd3e40e",
-    "t": 1798560334.0185893,
-    "asin": "B00XHWTK36",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B00XHWTK36?th=1&tag=offershunte0f-21",
-    "price": 152.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4543": {
     "fp": "كيلو سكر زمزم|29.00",
     "hash": "70c925c91f851907",
@@ -60135,6 +60148,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0HBYPYRDV?tag=offershunte0f-21",
     "price": 149.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5041": {
+    "fp": "هيرو عسل زهور الموالح 650 جم|149.00",
+    "hash": "77f4526fe3cf9a22",
+    "t": 1798823120.1405537,
+    "asin": "B08WJN9VJR",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJN9VJR?th=1&psc=1&tag=offershunte0f-21",
+    "price": 149.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5042": {
+    "fp": "جونيور بطانيه اطفال مطبوعه بالكامل للبنات البيبي، ابيض|194.00",
+    "hash": "e83ea1a159949be3",
+    "t": 1798823120.1405537,
+    "asin": "B0GQZGJ2YT",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GQZGJ2YT?tag=offershunte0f-21",
+    "price": 194.0,
     "list_price": null,
     "disc": 0
    }
@@ -81748,6 +81783,35 @@
    "price": 149.0,
    "t": 1798822838.5400283,
    "asin": "B0HBYPYRDV"
+  },
+  "B08WJN9VJR": {
+   "tokens": [
+    "هيرو",
+    "عسل",
+    "زهور",
+    "الموالح",
+    "650",
+    "جم"
+   ],
+   "price": 149.0,
+   "t": 1798823120.1405537,
+   "asin": "B08WJN9VJR"
+  },
+  "B0GQZGJ2YT": {
+   "tokens": [
+    "جونيور",
+    "بطانيه",
+    "اطفال",
+    "مطبوعه",
+    "بالكامل",
+    "للبنات",
+    "البيبي",
+    "ابيض",
+    "ورمادي"
+   ],
+   "price": 194.0,
+   "t": 1798823120.1405537,
+   "asin": "B0GQZGJ2YT"
   }
  },
  "price_history": {
