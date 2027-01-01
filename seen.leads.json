@@ -7517,8 +7517,8 @@
    "t": 1796896003.4949434
   },
   "B0BTMJ6S8J": {
-   "price": 129.0,
-   "t": 1798571175.2477293
+   "price": 119.0,
+   "t": 1798797928.5583963
   },
   "B0CRDNJ29B": {
    "price": 336.34,
@@ -19350,7 +19350,8 @@
   "مرتبه بسوست من كونيج دتوتشي ماتراتزن|7248.78": 1798761337.477518,
   "جهاز قياس السكر يويل 660|143.00": 1798792518.3490047,
   "مناديل وايت 500 منديل 3 طبقات عبوه 3|71.00": 1798796119.4181669,
-  "موبايل apple iphone 18 pro max، 256 جيجابايت،|109999.00": 1798796721.4397364
+  "موبايل apple iphone 18 pro max، 256 جيجابايت،|109999.00": 1798796721.4397364,
+  "حلاوه طحينيه من الميزان، 900 جرام|119.00": 1798797921.71227
  },
  "leads": {
   "posts": {
@@ -20016,7 +20017,8 @@
    "Mego_Reviews/35285": 1798781136.8969822,
    "Mego_Reviews/35286": 1798792518.3490047,
    "Mego_Reviews/35287": 1798796119.4181669,
-   "Mego_Reviews/35288": 1798796721.4397364
+   "Mego_Reviews/35288": 1798796721.4397364,
+   "Mego_Reviews/35289": 1798797921.71227
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22044,20 +22046,20 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 2920,
-    "lead_new.Mego_Reviews": 5,
-    "lead_read.Deals3alMashy": 2920,
+    "lead_read.Mego_Reviews": 2940,
+    "lead_new.Mego_Reviews": 6,
+    "lead_read.Deals3alMashy": 2940,
     "lead_new.Deals3alMashy": 7,
-    "lead_read.EgyDiscounts": 2628,
+    "lead_read.EgyDiscounts": 2646,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 2920,
+    "lead_read.AmazonEgyptOffers": 2940,
     "lead_new.AmazonEgyptOffers": 14,
-    "direct_image_source": 14,
+    "direct_image_source": 15,
     "lead_published.Deals3alMashy": 5,
     "direct_grouped": 1,
-    "fb_skipped_cap": 13,
-    "lead_published.Mego_Reviews": 4,
-    "direct_single": 13,
+    "fb_skipped_cap": 14,
+    "lead_published.Mego_Reviews": 5,
+    "direct_single": 14,
     "lead_published.AmazonEgyptOffers": 5,
     "skip_on_channel": 2,
     "direct_deferred_run_cap": 8,
@@ -22066,10 +22068,14 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T12:00:37+02:00",
+   "at": "2027-01-01T12:05:38+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
@@ -33567,6 +33573,10 @@
    "Mego_Reviews/35288": {
     "h": "f704460e95764c6f",
     "t": 1798796721.4397364
+   },
+   "Mego_Reviews/35289": {
+    "h": "149a7e5e5a8179ff",
+    "t": 1798797921.71227
    }
   },
   "done": {
@@ -53059,6 +53069,15 @@
       "price": 109999.0
      }
     }
+   },
+   "Mego_Reviews/35289": {
+    "t": 1798797921.71227,
+    "deals": {
+     "B0BTMJ6S8J": {
+      "seg": "07571820e2cf6371",
+      "price": 119.0
+     }
+    }
    }
   },
   "repairs": {
@@ -53098,17 +53117,6 @@
    }
   },
   "published": {
-   "4477": {
-    "fp": null,
-    "hash": "e59ea8eb26e1f426",
-    "t": 1798536929.39508,
-    "asin": "grp:59d17966b9592319",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=%D8%B1%D8%A7%D9%81%D9%8A%D9%86&rh=p_123%3A3353851%2Cp_n_g-101015233022111%3A96332615031&s=price-asc-rank&dc=&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4478": {
     "fp": null,
     "hash": "92fcdae84c08e0a0",
@@ -58597,6 +58605,17 @@
     "price": 109999.0,
     "list_price": null,
     "disc": 0
+   },
+   "4977": {
+    "fp": "حلاوه طحينيه من الميزان، 900 جرام|119.00",
+    "hash": "ca003c6822411137",
+    "t": 1798797921.71227,
+    "asin": "B0BTMJ6S8J",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BTMJ6S8J?tag=offershunte0f-21",
+    "price": 119.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -60124,8 +60143,8 @@
     "900",
     "جرام"
    ],
-   "price": 129.0,
-   "t": 1798571152.7771802,
+   "price": 119.0,
+   "t": 1798797921.71227,
    "asin": "B0BTMJ6S8J"
   },
   "B0CSZ1SKPV": {
