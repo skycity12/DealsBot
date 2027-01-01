@@ -15911,6 +15911,10 @@
   "B082BQGTMS": {
    "price": 7554.0,
    "t": 1798828825.5109532
+  },
+  "grp:a7e52adf00f3475f": {
+   "price": 1.0,
+   "t": 1798830028.2920585
   }
  },
  "fps": {
@@ -19626,8 +19630,6 @@
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20106": 1798570530.394422,
-   "Deals3alMashy/20107": 1798570530.394422,
    "Deals3alMashy/20108": 1798570839.4837115,
    "AmazonEgyptOffers/24720": 1798570839.4837115,
    "EgyDiscounts/14689": 1798571152.7771802,
@@ -20264,7 +20266,8 @@
    "Deals3alMashy/20334": 1798828820.2351038,
    "Deals3alMashy/20335": 1798829128.3559382,
    "AmazonEgyptOffers/24913": 1798829128.3559382,
-   "AmazonEgyptOffers/24914": 1798829128.3559382
+   "AmazonEgyptOffers/24914": 1798829128.3559382,
+   "EgyDiscounts/14786": 1798830020.9820402
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22292,18 +22295,18 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 5100,
+    "lead_read.Mego_Reviews": 5120,
     "lead_new.Mego_Reviews": 43,
-    "lead_read.Deals3alMashy": 5100,
+    "lead_read.Deals3alMashy": 5120,
     "lead_new.Deals3alMashy": 21,
-    "lead_read.EgyDiscounts": 4516,
-    "lead_new.EgyDiscounts": 31,
-    "lead_read.AmazonEgyptOffers": 5100,
+    "lead_read.EgyDiscounts": 4535,
+    "lead_new.EgyDiscounts": 32,
+    "lead_read.AmazonEgyptOffers": 5120,
     "lead_new.AmazonEgyptOffers": 92,
-    "direct_image_source": 82,
+    "direct_image_source": 83,
     "lead_published.Deals3alMashy": 11,
-    "direct_grouped": 9,
-    "fb_skipped_cap": 90,
+    "direct_grouped": 10,
+    "fb_skipped_cap": 91,
     "lead_published.Mego_Reviews": 31,
     "direct_single": 86,
     "lead_published.AmazonEgyptOffers": 39,
@@ -22315,21 +22318,25 @@
     "direct_skip_review": 15,
     "direct_skip_no_product": 4,
     "direct_image_source_split": 13,
-    "lead_published.EgyDiscounts": 14,
+    "lead_published.EgyDiscounts": 15,
     "direct_skip_duplicate_caption": 4,
     "direct_edited_reprocess": 7,
     "direct_skip_fingerprint": 1
    }
   },
   "last_run": {
-   "at": "2027-01-01T20:55:26+02:00",
+   "at": "2027-01-01T21:00:38+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -34311,6 +34318,10 @@
    "AmazonEgyptOffers/24914": {
     "h": "19086582f580615c",
     "t": 1798829128.3559382
+   },
+   "EgyDiscounts/14786": {
+    "h": "c6ad90405886f43d",
+    "t": 1798830020.9820402
    }
   },
   "done": {
@@ -54966,6 +54977,15 @@
       "price": 159.0
      }
     }
+   },
+   "EgyDiscounts/14786": {
+    "t": 1798830020.9820402,
+    "deals": {
+     "grp:a7e52adf00f3475f": {
+      "seg": "c7b82820a81fa4a0",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -55005,17 +55025,6 @@
    }
   },
   "published": {
-   "4558": {
-    "fp": "تونيك باكمام طويله وقصه فضفاضه تقليديه وياقه قميص|364.00",
-    "hash": "aed3d16ee47c3111",
-    "t": 1798564837.7353265,
-    "asin": "B0DWSRGNCF",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DWSRGNCF?th=1&psc=1&tag=offershunte0f-21",
-    "price": 364.0,
-    "list_price": 979.0,
-    "disc": 62
-   },
    "4559": {
     "fp": "كارينا طقم بيجامه للنساء بحواف من الدانتيل|728.00",
     "hash": "06134e5b3869ed23",
@@ -60504,6 +60513,17 @@
     "price": 42.0,
     "list_price": 55.0,
     "disc": 23
+   },
+   "5058": {
+    "fp": null,
+    "hash": "d5971adeee348120",
+    "t": 1798830020.9820402,
+    "asin": "grp:a7e52adf00f3475f",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=B00V75WDFC%7CB0H7CLFG1G%7CB0H7CSQJPG&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
