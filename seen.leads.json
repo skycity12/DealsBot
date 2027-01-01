@@ -15771,6 +15771,14 @@
   "B0GXZRPRN3": {
    "price": 68.41,
    "t": 1798809326.8425534
+  },
+  "B0FJ6B3TM8": {
+   "price": 4999.0,
+   "t": 1798809939.0908718
+  },
+  "grp:db61b51941defc3c": {
+   "price": 1.0,
+   "t": 1798809950.3191764
   }
  },
  "fps": {
@@ -19433,12 +19441,11 @@
   "جوارب طويله لمرضي السكري من ميجو، مقاس 42|481.23": 1798808719.0734818,
   "مفرمه متعدده الاستخدامات مولينيت 3 في 1 500|1199.00": 1798809037.3093936,
   "تيشرت اولاد عصري باكمام قصيره|68.41": 1798809320.8612204,
-  "شويبس كانز 320 مل|12.00": 1798809621.87843
+  "شويبس كانز 320 مل|12.00": 1798809621.87843,
+  "طقم حلل جرانيت جلوري، 11قطعه، 9 5 كجم،|4999.00": 1798809933.172627
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35170": 1798550729.4582477,
-   "Deals3alMashy/20056": 1798550729.4582477,
    "EgyDiscounts/14673": 1798551630.7966907,
    "EgyDiscounts/14675": 1798552237.2305243,
    "Deals3alMashy/20057": 1798552539.69712,
@@ -20086,7 +20093,9 @@
    "AmazonEgyptOffers/24875": 1798809037.3093936,
    "AmazonEgyptOffers/24876": 1798809320.8612204,
    "AmazonEgyptOffers/24877": 1798809621.87843,
-   "AmazonEgyptOffers/24878": 1798809621.87843
+   "AmazonEgyptOffers/24878": 1798809621.87843,
+   "Mego_Reviews/35298": 1798809933.172627,
+   "Mego_Reviews/35299": 1798809933.172627
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22114,23 +22123,23 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 3740,
-    "lead_new.Mego_Reviews": 13,
-    "lead_read.Deals3alMashy": 3740,
+    "lead_read.Mego_Reviews": 3760,
+    "lead_new.Mego_Reviews": 15,
+    "lead_read.Deals3alMashy": 3760,
     "lead_new.Deals3alMashy": 8,
-    "lead_read.EgyDiscounts": 3318,
+    "lead_read.EgyDiscounts": 3334,
     "lead_new.EgyDiscounts": 7,
-    "lead_read.AmazonEgyptOffers": 3740,
-    "lead_new.AmazonEgyptOffers": 38,
-    "direct_image_source": 35,
+    "lead_read.AmazonEgyptOffers": 3760,
+    "lead_new.AmazonEgyptOffers": 39,
+    "direct_image_source": 37,
     "lead_published.Deals3alMashy": 5,
-    "direct_grouped": 6,
-    "fb_skipped_cap": 35,
-    "lead_published.Mego_Reviews": 11,
-    "direct_single": 32,
+    "direct_grouped": 7,
+    "fb_skipped_cap": 37,
+    "lead_published.Mego_Reviews": 13,
+    "direct_single": 33,
     "lead_published.AmazonEgyptOffers": 19,
     "skip_on_channel": 9,
-    "direct_deferred_run_cap": 13,
+    "direct_deferred_run_cap": 14,
     "direct_skip_duplicate_product": 4,
     "direct_skip_quiet": 1,
     "direct_split": 12,
@@ -22142,22 +22151,22 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T15:20:35+02:00",
+   "at": "2027-01-01T15:26:03+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 1,
+    "fb_skipped_cap": 2,
+    "direct_grouped": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "direct_split": 2,
-    "direct_skip_review": 2,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -33789,6 +33798,14 @@
    "AmazonEgyptOffers/24878": {
     "h": "6d44cf4cc48cd4f0",
     "t": 1798809621.87843
+   },
+   "Mego_Reviews/35298": {
+    "h": "b44b1ed7e82744ca",
+    "t": 1798809933.172627
+   },
+   "Mego_Reviews/35299": {
+    "h": "faed25b236839481",
+    "t": 1798809933.172627
    }
   },
   "done": {
@@ -53615,6 +53632,24 @@
       "price": 12.0
      }
     }
+   },
+   "Mego_Reviews/35298": {
+    "t": 1798809933.172627,
+    "deals": {
+     "B0FJ6B3TM8": {
+      "seg": "2f614946158969bc",
+      "price": 4999.0
+     }
+    }
+   },
+   "Mego_Reviews/35299": {
+    "t": 1798809933.172627,
+    "deals": {
+     "grp:db61b51941defc3c": {
+      "seg": "b180366beb5515b9",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -53654,28 +53689,6 @@
    }
   },
   "published": {
-   "4501": {
-    "fp": "قلايه هواييه رقميه 3000 سلسله xl بنافذه عرض|6199.00",
-    "hash": "b45708252d5eb52e",
-    "t": 1798548648.4188235,
-    "asin": "B0C8NV1365",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0C8NV1365?tag=offershunte0f-21",
-    "price": 6199.0,
-    "list_price": 8521.0,
-    "disc": 27
-   },
-   "4502": {
-    "fp": "مقعد تدريب علي استخدام المرحاض مع سلم من|521.64",
-    "hash": "a668ca41e3e6779e",
-    "t": 1798548648.4188235,
-    "asin": "B0CCRJG6QJ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CCRJG6QJ?tag=offershunte0f-21",
-    "price": 521.64,
-    "list_price": null,
-    "disc": 0
-   },
    "4503": {
     "fp": "حذاء المشي سي ايه اي واير للرجال من|452.68",
     "hash": "3a1dfafd7edf8c16",
@@ -59151,6 +59164,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0H7QD8YCQ?tag=offershunte0f-21",
     "price": 12.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5001": {
+    "fp": "طقم حلل جرانيت جلوري، 11قطعه، 9 5 كجم،|4999.00",
+    "hash": "8b6f6ac761ec6c49",
+    "t": 1798809933.172627,
+    "asin": "B0FJ6B3TM8",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FJ6B3TM8?tag=offershunte0f-21",
+    "price": 4999.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5002": {
+    "fp": null,
+    "hash": "064df5e6efc2aca9",
+    "t": 1798809933.172627,
+    "asin": "grp:db61b51941defc3c",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=%D9%83%D9%88%D8%AA%D8%B4%D9%8A+%D8%A7%D8%AF%D9%8A%D8%AF%D8%A7%D8%B3&i=fashion&rh=n%3A18018165031%2Cp_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&dc=&tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
@@ -80408,6 +80443,20 @@
    "price": 68.41,
    "t": 1798809320.8612204,
    "asin": "B0GXZRPRN3"
+  },
+  "B0FJ6B3TM8": {
+   "tokens": [
+    "طقم",
+    "حلل",
+    "جرانيت",
+    "جلوري",
+    "11قطعه",
+    "كجم",
+    "68x32x28سم"
+   ],
+   "price": 4999.0,
+   "t": 1798809933.172627,
+   "asin": "B0FJ6B3TM8"
   }
  },
  "price_history": {
