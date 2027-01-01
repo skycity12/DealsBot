@@ -13098,7 +13098,7 @@
   },
   "grp:69da3295db0ae9ba": {
    "price": 1.0,
-   "t": 1798217764.6191363
+   "t": 1798805730.6720247
   },
   "grp:ead1acc1771d943f": {
    "price": 1.0,
@@ -19406,7 +19406,6 @@
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35167": 1798546234.471415,
    "Deals3alMashy/20040": 1798547131.278424,
    "Deals3alMashy/20041": 1798547131.278424,
    "Deals3alMashy/20042": 1798547433.3092208,
@@ -20070,7 +20069,9 @@
    "Mego_Reviews/35291": 1798802720.1282756,
    "AmazonEgyptOffers/24871": 1798802720.1282756,
    "EgyDiscounts/14765": 1798803919.5490985,
-   "EgyDiscounts/14766": 1798804838.4320695
+   "EgyDiscounts/14766": 1798804838.4320695,
+   "Mego_Reviews/35293": 1798805722.3558218,
+   "Mego_Reviews/35294": 1798805722.3558218
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22098,26 +22099,26 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 3460,
-    "lead_new.Mego_Reviews": 8,
-    "lead_read.Deals3alMashy": 3460,
+    "lead_read.Mego_Reviews": 3480,
+    "lead_new.Mego_Reviews": 10,
+    "lead_read.Deals3alMashy": 3480,
     "lead_new.Deals3alMashy": 7,
-    "lead_read.EgyDiscounts": 3094,
+    "lead_read.EgyDiscounts": 3110,
     "lead_new.EgyDiscounts": 5,
-    "lead_read.AmazonEgyptOffers": 3460,
+    "lead_read.AmazonEgyptOffers": 3480,
     "lead_new.AmazonEgyptOffers": 30,
-    "direct_image_source": 26,
+    "direct_image_source": 27,
     "lead_published.Deals3alMashy": 5,
-    "direct_grouped": 3,
-    "fb_skipped_cap": 26,
-    "lead_published.Mego_Reviews": 7,
+    "direct_grouped": 4,
+    "fb_skipped_cap": 27,
+    "lead_published.Mego_Reviews": 8,
     "direct_single": 25,
     "lead_published.AmazonEgyptOffers": 14,
-    "skip_on_channel": 5,
+    "skip_on_channel": 6,
     "direct_deferred_run_cap": 12,
-    "direct_skip_duplicate_product": 3,
+    "direct_skip_duplicate_product": 4,
     "direct_skip_quiet": 1,
-    "direct_split": 4,
+    "direct_split": 6,
     "direct_skip_review": 2,
     "direct_skip_no_product": 1,
     "direct_image_source_split": 2,
@@ -22125,10 +22126,17 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T14:10:25+02:00",
+   "at": "2027-01-01T14:15:39+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "direct_split": 2,
+    "direct_skip_duplicate_product": 1,
+    "skip_on_channel": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
@@ -33706,6 +33714,14 @@
    "EgyDiscounts/14766": {
     "h": "6fff6a347b41ed11",
     "t": 1798804838.4320695
+   },
+   "Mego_Reviews/35293": {
+    "h": "357427acbfadb582",
+    "t": 1798805722.3558218
+   },
+   "Mego_Reviews/35294": {
+    "h": "d2d0b2ecf6070620",
+    "t": 1798805722.3558218
    }
   },
   "done": {
@@ -53377,6 +53393,28 @@
       "price": 21828.0
      }
     }
+   },
+   "Mego_Reviews/35293": {
+    "t": 1798805722.3558218,
+    "deals": {
+     "B0FLB53R2K": {
+      "seg": "765c73581e8d0ef1",
+      "price": 135.0
+     },
+     "B0CL4Q9GMY": {
+      "seg": "7c82bc18892c8e44",
+      "price": null
+     }
+    }
+   },
+   "Mego_Reviews/35294": {
+    "t": 1798805722.3558218,
+    "deals": {
+     "grp:69da3295db0ae9ba": {
+      "seg": "fdf1060fac1a4c97",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -53416,17 +53454,6 @@
    }
   },
   "published": {
-   "4491": {
-    "fp": "قهوه تركي وسط بالحبهان من توركيش كوفي، حجم|145.00",
-    "hash": "7136797c6c0027c0",
-    "t": 1798547131.278424,
-    "asin": "B0DHXTXWTS",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DHXTXWTS?tag=offershunte0f-21",
-    "price": 145.0,
-    "list_price": 205.0,
-    "disc": 29
-   },
    "4492": {
     "fp": "سويت شيرت بغطاء للراس للنساء من كوتون مقاس|517.00",
     "hash": "359c5edb37ce894c",
@@ -58913,6 +58940,17 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0GSKTWZYH?th=1&tag=offershunte0f-21",
     "price": 21828.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4991": {
+    "fp": null,
+    "hash": "91aa371098815c13",
+    "t": 1798805722.3558218,
+    "asin": "grp:69da3295db0ae9ba",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=force+bag&i=fashion&rh=n%3A18018165031%2Cp_123%3A6465687%2Cp_n_deal_type%3A26901035031&s=price-asc-rank&dc=&tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
