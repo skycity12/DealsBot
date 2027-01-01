@@ -15827,6 +15827,10 @@
   "B07T4Y3CZB": {
    "price": 175.0,
    "t": 1798819539.1213636
+  },
+  "B0C2KJBM8X": {
+   "price": 49.99,
+   "t": 1798820441.3384302
   }
  },
  "fps": {
@@ -19512,16 +19516,12 @@
   "بيركس طقم 10 مستطيل|2999.00": 1798818019.0430477,
   "موبايل infinix hot 70 نسخه ال 6 رام|11199.00": 1798818919.9721055,
   "مجموعه مسحوق تنظيف لغساله الاطباق من فينيش، 1|779.00": 1798818919.9721055,
-  "شامبو ضد القشره من هيد اند شولدرز 600|175.00": 1798819534.465941
+  "شامبو ضد القشره من هيد اند شولدرز 600|175.00": 1798819534.465941,
+  "صابون استحمام فانتازي 110 جم، عبوه من 4|49.99": 1798820435.4268353
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14677": 1798562731.247263,
-   "Deals3alMashy/20071": 1798560948.289965,
-   "Deals3alMashy/20072": 1798560948.289965,
-   "Mego_Reviews/35175": 1798561228.2072227,
-   "EgyDiscounts/14681": 1798561228.2072227,
-   "EgyDiscounts/14682": 1798561228.2072227,
    "Deals3alMashy/20073": 1798561850.8578966,
    "Deals3alMashy/20074": 1798561850.8578966,
    "Mego_Reviews/35176": 1798562130.6589572,
@@ -20178,7 +20178,8 @@
    "AmazonEgyptOffers/24893": 1798819235.3327982,
    "AmazonEgyptOffers/24894": 1798819235.3327982,
    "Mego_Reviews/35311": 1798819534.465941,
-   "EgyDiscounts/14778": 1798820120.5395744
+   "EgyDiscounts/14778": 1798820120.5395744,
+   "AmazonEgyptOffers/24895": 1798820435.4268353
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22206,21 +22207,21 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4440,
+    "lead_read.Mego_Reviews": 4460,
     "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 4440,
+    "lead_read.Deals3alMashy": 4460,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 3906,
+    "lead_read.EgyDiscounts": 3923,
     "lead_new.EgyDiscounts": 21,
-    "lead_read.AmazonEgyptOffers": 4440,
-    "lead_new.AmazonEgyptOffers": 63,
-    "direct_image_source": 56,
+    "lead_read.AmazonEgyptOffers": 4460,
+    "lead_new.AmazonEgyptOffers": 64,
+    "direct_image_source": 57,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 8,
-    "fb_skipped_cap": 61,
+    "fb_skipped_cap": 62,
     "lead_published.Mego_Reviews": 22,
-    "direct_single": 57,
-    "lead_published.AmazonEgyptOffers": 27,
+    "direct_single": 58,
+    "lead_published.AmazonEgyptOffers": 28,
     "skip_on_channel": 37,
     "direct_deferred_run_cap": 28,
     "direct_skip_duplicate_product": 5,
@@ -22236,18 +22237,20 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T18:15:24+02:00",
+   "at": "2027-01-01T18:20:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 2,
-    "direct_skip_review": 2,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -34059,6 +34062,10 @@
    "EgyDiscounts/14778": {
     "h": "49b2811696c08194",
     "t": 1798820120.5395744
+   },
+   "AmazonEgyptOffers/24895": {
+    "h": "0c151a9e0aada7a4",
+    "t": 1798820435.4268353
    }
   },
   "done": {
@@ -54320,6 +54327,15 @@
       "price": 92.0
      }
     }
+   },
+   "AmazonEgyptOffers/24895": {
+    "t": 1798820435.4268353,
+    "deals": {
+     "B0C2KJBM8X": {
+      "seg": "5ff5b9a432aa905c",
+      "price": 49.99
+     }
+    }
    }
   },
   "repairs": {
@@ -54359,17 +54375,6 @@
    }
   },
   "published": {
-   "4528": {
-    "fp": "غطاء مقبض باب سيليكون بقاعده لاصقه، واقي مقبض|64.00",
-    "hash": "5cb73cd73886a99c",
-    "t": 1798555533.9153461,
-    "asin": "B09L7VZTSD",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09L7VZTSD?tag=offershunte0f-21",
-    "price": 64.0,
-    "list_price": 105.0,
-    "disc": 39
-   },
    "4529": {
     "fp": "لوحه مفاتيح وماوس العاب سلكيه s101 باضاءه خلفيه|1199.00",
     "hash": "6f8f6561600d7b80",
@@ -59856,6 +59861,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B07T4Y3CZB?tag=offershunte0f-21",
     "price": 175.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5028": {
+    "fp": "صابون استحمام فانتازي 110 جم، عبوه من 4|49.99",
+    "hash": "3066e38a598b9711",
+    "t": 1798820435.4268353,
+    "asin": "B0C2KJBM8X",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0C2KJBM8X?tag=offershunte0f-21",
+    "price": 49.99,
     "list_price": null,
     "disc": 0
    }
@@ -81338,6 +81354,25 @@
    "price": 175.0,
    "t": 1798819534.465941,
    "asin": "B07T4Y3CZB"
+  },
+  "B0C2KJBM8X": {
+   "tokens": [
+    "صابون",
+    "استحمام",
+    "فانتازي",
+    "110",
+    "جم",
+    "عبوه",
+    "من",
+    "قطع",
+    "قد",
+    "يختلف",
+    "اللون",
+    "والعطر"
+   ],
+   "price": 49.99,
+   "t": 1798820435.4268353,
+   "asin": "B0C2KJBM8X"
   }
  },
  "price_history": {
