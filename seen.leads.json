@@ -15959,6 +15959,10 @@
   "B0HMRXX465": {
    "price": 499.0,
    "t": 1798836044.7864888
+  },
+  "B0F9FX2FRM": {
+   "price": 156.0,
+   "t": 1798841143.829963
   }
  },
  "fps": {
@@ -19685,14 +19689,13 @@
   "معطر جو بخاخ من فريدا، تشيل اوت 460|58.00": 1798836024.8210638,
   "غلايه برايم تك 1 7 لتر 1500 واط|499.00": 1798836024.8210638,
   "قلايه هواييه 1550 وات سعه 4 لتر من|3348.00": 1798836334.2603111,
-  "لبن بيتي 0 9 لتر|37.50": 1798836921.8863623
+  "لبن بيتي 0 9 لتر|37.50": 1798836921.8863623,
+  "قميص رجالي من فايروود|156.00": 1798841137.5130177
  },
  "leads": {
   "posts": {
    "Mego_Reviews/35197": 1798586746.9290092,
    "Mego_Reviews/35198": 1798586746.9290092,
-   "Mego_Reviews/35202": 1798581931.0447054,
-   "Mego_Reviews/35203": 1798581931.0447054,
    "Deals3alMashy/20139": 1798582233.4021544,
    "Deals3alMashy/20140": 1798582233.4021544,
    "Deals3alMashy/20141": 1798582233.4021544,
@@ -20278,7 +20281,9 @@
    "Mego_Reviews/35329": 1798837821.4275858,
    "Mego_Reviews/35330": 1798838418.67124,
    "Mego_Reviews/35331": 1798838418.67124,
-   "Mego_Reviews/35332": 1798839922.8336334
+   "Mego_Reviews/35332": 1798839922.8336334,
+   "Mego_Reviews/35333": 1798841137.5130177,
+   "Mego_Reviews/35334": 1798841137.5130177
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22306,21 +22311,35 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
+    "lead_read.Mego_Reviews": 40,
+    "lead_new.Mego_Reviews": 2,
+    "lead_read.Deals3alMashy": 40,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 20,
+    "lead_read.EgyDiscounts": 40,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_read.AmazonEgyptOffers": 40,
+    "lead_new.AmazonEgyptOffers": 0,
+    "direct_split": 2,
+    "skip_on_channel": 1,
+    "direct_skip_review": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "last_run": {
-   "at": "2027-01-02T00:00:45+02:00",
+   "at": "2027-01-02T00:05:54+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "direct_split": 2,
+    "skip_on_channel": 1,
+    "direct_skip_review": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
@@ -34402,6 +34421,14 @@
    "Mego_Reviews/35332": {
     "h": "9c6063e124d95291",
     "t": 1798839922.8336334
+   },
+   "Mego_Reviews/35333": {
+    "h": "ec8911ddbddcc660",
+    "t": 1798841137.5130177
+   },
+   "Mego_Reviews/35334": {
+    "h": "26b1f81504acf454",
+    "t": 1798841137.5130177
    }
   },
   "done": {
@@ -55313,6 +55340,28 @@
       "price": 204.0
      }
     }
+   },
+   "Mego_Reviews/35333": {
+    "t": 1798841137.5130177,
+    "deals": {
+     "B08WJJG76M": {
+      "seg": "85119a98867151b9",
+      "price": 67.0
+     },
+     "B08WJJP9N3": {
+      "seg": "83271c9228b31e55",
+      "price": null
+     }
+    }
+   },
+   "Mego_Reviews/35334": {
+    "t": 1798841137.5130177,
+    "deals": {
+     "B0F9FX2FRM": {
+      "seg": "b4570b0795e9f6d9",
+      "price": 156.0
+     }
+    }
    }
   },
   "repairs": {
@@ -55352,17 +55401,6 @@
    }
   },
   "published": {
-   "4576": {
-    "fp": "الحق 3 قطع من جديد لكل رايحه|809.00",
-    "hash": "f9c63c8b5999c0b9",
-    "t": 1798568432.1268659,
-    "asin": "B0FKKRVV9V",
-    "img": "amazon",
-    "link": "https://www.amazon.eg/dp/B0FKKRVV9V?th=1&tag=offershunte0f-21",
-    "price": 809.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4577": {
     "fp": "سامسونج جالكسي a07s lte، نظام اندرويد، 64 جيجابايت،|7999.00",
     "hash": "e285539f4e283253",
@@ -60849,6 +60887,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0GZCWKQMZ?tag=offershunte0f-21",
     "price": 204.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5076": {
+    "fp": "قميص رجالي من فايروود|156.00",
+    "hash": "288593ce303f2298",
+    "t": 1798841137.5130177,
+    "asin": "B0F9FX2FRM",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F9FX2FRM?th=1&psc=1&tag=offershunte0f-21",
+    "price": 156.0,
     "list_price": null,
     "disc": 0
    }
@@ -82856,6 +82905,17 @@
    "price": 499.0,
    "t": 1798836024.8210638,
    "asin": "B0HMRXX465"
+  },
+  "B0F9FX2FRM": {
+   "tokens": [
+    "قميص",
+    "رجالي",
+    "من",
+    "فايروود"
+   ],
+   "price": 156.0,
+   "t": 1798841137.5130177,
+   "asin": "B0F9FX2FRM"
   }
  },
  "price_history": {
