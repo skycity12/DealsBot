@@ -15939,6 +15939,10 @@
   "B0FNRV11SR": {
    "price": 41.0,
    "t": 1798831542.9002502
+  },
+  "B08WJNFTMM": {
+   "price": 66.0,
+   "t": 1798833033.7257586
   }
  },
  "fps": {
@@ -19657,14 +19661,11 @@
   "كابل سريع g power type c 65w بطول|99.00": 1798830922.019597,
   "كابل cardoo usb c 100w pd|121.00": 1798831233.5485694,
   "كابل سريع oraimo type c 100w بطول 1|190.00": 1798831233.5485694,
-  "لفه ورق طعام 175 جرام، مقاس 30 سم|41.00": 1798831521.082064
+  "لفه ورق طعام 175 جرام، مقاس 30 سم|41.00": 1798831521.082064,
+  "مربي فراوله فيتراك 850 جرام|66.00": 1798833025.4855516
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20113": 1798573547.3421245,
-   "Deals3alMashy/20114": 1798573828.7122772,
-   "Deals3alMashy/20115": 1798573828.7122772,
-   "Deals3alMashy/20116": 1798573828.7122772,
    "Deals3alMashy/20117": 1798574132.228771,
    "Deals3alMashy/20118": 1798574132.228771,
    "Deals3alMashy/20119": 1798574431.8570163,
@@ -20283,7 +20284,8 @@
    "EgyDiscounts/14787": 1798831233.5485694,
    "EgyDiscounts/14788": 1798831521.082064,
    "AmazonEgyptOffers/24915": 1798831521.082064,
-   "AmazonEgyptOffers/24916": 1798831818.0853124
+   "AmazonEgyptOffers/24916": 1798831818.0853124,
+   "EgyDiscounts/14789": 1798833025.4855516
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22311,44 +22313,51 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 5300,
+    "lead_read.Mego_Reviews": 5320,
     "lead_new.Mego_Reviews": 45,
-    "lead_read.Deals3alMashy": 5300,
+    "lead_read.Deals3alMashy": 5320,
     "lead_new.Deals3alMashy": 21,
-    "lead_read.EgyDiscounts": 4714,
-    "lead_new.EgyDiscounts": 36,
-    "lead_read.AmazonEgyptOffers": 5300,
+    "lead_read.EgyDiscounts": 4734,
+    "lead_new.EgyDiscounts": 37,
+    "lead_read.AmazonEgyptOffers": 5320,
     "lead_new.AmazonEgyptOffers": 101,
     "direct_image_source": 86,
     "lead_published.Deals3alMashy": 11,
     "direct_grouped": 11,
-    "fb_skipped_cap": 99,
+    "fb_skipped_cap": 100,
     "lead_published.Mego_Reviews": 32,
-    "direct_single": 93,
+    "direct_single": 94,
     "lead_published.AmazonEgyptOffers": 40,
-    "skip_on_channel": 58,
+    "skip_on_channel": 59,
     "direct_deferred_run_cap": 49,
     "direct_skip_duplicate_product": 7,
     "direct_skip_quiet": 1,
-    "direct_split": 75,
-    "direct_skip_review": 15,
+    "direct_split": 79,
+    "direct_skip_review": 17,
     "direct_skip_no_product": 4,
-    "direct_image_source_split": 18,
-    "lead_published.EgyDiscounts": 21,
+    "direct_image_source_split": 19,
+    "lead_published.EgyDiscounts": 22,
     "direct_skip_duplicate_caption": 4,
     "direct_edited_reprocess": 7,
     "direct_skip_fingerprint": 1
    }
   },
   "last_run": {
-   "at": "2027-01-01T21:45:38+02:00",
+   "at": "2027-01-01T21:50:42+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 4,
+    "skip_on_channel": 1,
+    "direct_skip_review": 2,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -34358,6 +34367,10 @@
    "AmazonEgyptOffers/24916": {
     "h": "bb4d93e7c25ac299",
     "t": 1798831818.0853124
+   },
+   "EgyDiscounts/14789": {
+    "h": "c42b12306b0a17d4",
+    "t": 1798833025.4855516
    }
   },
   "done": {
@@ -55092,6 +55105,27 @@
       "price": 750.0
      }
     }
+   },
+   "EgyDiscounts/14789": {
+    "t": 1798833025.4855516,
+    "deals": {
+     "B08WJLG7SQ": {
+      "seg": "e6029a16878080d3",
+      "price": 66.0
+     },
+     "B0FJ8VMQ28": {
+      "seg": "dd49ffa2d7834a5f",
+      "price": 133.0
+     },
+     "B08WJNFTMM": {
+      "seg": "8e3b657457def620",
+      "price": 66.0
+     },
+     "B0FJ8XGQGH": {
+      "seg": "6bc35ea5358ef635",
+      "price": 133.0
+     }
+    }
    }
   },
   "repairs": {
@@ -55131,17 +55165,6 @@
    }
   },
   "published": {
-   "4567": {
-    "fp": "محضر طعام سلسله 5000 750 وات، سعه بوله|3900.00",
-    "hash": "e36aa71902308016",
-    "t": 1798566330.7807586,
-    "asin": "B09SF313HZ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09SF313HZ?th=1&psc=1&tag=offershunte0f-21",
-    "price": 3900.0,
-    "list_price": 8862.0,
-    "disc": 55
-   },
    "4568": {
     "fp": "ارفف تخزين قابله للطي من 5 طبقات ،|1394.00",
     "hash": "25d517418d900c73",
@@ -60628,6 +60651,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FNRV11SR?tag=offershunte0f-21",
     "price": 41.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5067": {
+    "fp": "مربي فراوله فيتراك 850 جرام|66.00",
+    "hash": "1d507b9103068939",
+    "t": 1798833025.4855516,
+    "asin": "B08WJNFTMM",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B08WJNFTMM?th=1&tag=offershunte0f-21",
+    "price": 66.0,
     "list_price": null,
     "disc": 0
    }
@@ -82553,6 +82587,18 @@
    "price": 41.0,
    "t": 1798831521.082064,
    "asin": "B0FNRV11SR"
+  },
+  "B08WJNFTMM": {
+   "tokens": [
+    "مربي",
+    "فراوله",
+    "فيتراك",
+    "850",
+    "جرام"
+   ],
+   "price": 66.0,
+   "t": 1798833025.4855516,
+   "asin": "B08WJNFTMM"
   }
  },
  "price_history": {
