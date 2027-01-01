@@ -3098,7 +3098,7 @@
   },
   "B0CV5VSX3T": {
    "price": 355.0,
-   "t": 1796277919.948743
+   "t": 1798828837.1193206
   },
   "B0F99K7DS9": {
    "price": 11399.0,
@@ -15907,6 +15907,10 @@
   "B0F199GFHV": {
    "price": 4999.0,
    "t": 1798827632.1215363
+  },
+  "B082BQGTMS": {
+   "price": 7554.0,
+   "t": 1798828825.5109532
   }
  },
  "fps": {
@@ -19616,11 +19620,12 @@
   "كابل ugreen cat6 ethernet بطول 5 متر|129.00": 1798826439.875734,
   "كابل ugreen cat8 s ftp rj45 ethernet موديل|233.00": 1798826720.5724783,
   "تورنيدو مكواه بخار ستاند 1650 1960 واط، طاوله|4999.00": 1798827622.4096465,
-  "بروتين مصل اللبن ريد ريكس بيج واي 1020|1598.00": 1798828479.305517
+  "بروتين مصل اللبن ريد ريكس بيج واي 1020|1598.00": 1798828479.305517,
+  "خلاط حوض بروسباريو بلس khc29 a0si مضغوط 4|7554.00": 1798828820.2351038,
+  "كابل من انكر بطول 1 83 متر نوع|355.00": 1798828820.2351038
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35183": 1798569627.948154,
    "Deals3alMashy/20103": 1798569935.4309459,
    "Deals3alMashy/20104": 1798569935.4309459,
    "AmazonEgyptOffers/24715": 1798569935.4309459,
@@ -20262,7 +20267,9 @@
    "AmazonEgyptOffers/24911": 1798827622.4096465,
    "AmazonEgyptOffers/24912": 1798827929.9650948,
    "EgyDiscounts/14785": 1798828228.9282362,
-   "Mego_Reviews/35323": 1798828479.305517
+   "Mego_Reviews/35323": 1798828479.305517,
+   "Deals3alMashy/20333": 1798828820.2351038,
+   "Deals3alMashy/20334": 1798828820.2351038
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22290,23 +22297,23 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 5020,
+    "lead_read.Mego_Reviews": 5040,
     "lead_new.Mego_Reviews": 43,
-    "lead_read.Deals3alMashy": 5020,
-    "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 4440,
+    "lead_read.Deals3alMashy": 5040,
+    "lead_new.Deals3alMashy": 20,
+    "lead_read.EgyDiscounts": 4459,
     "lead_new.EgyDiscounts": 31,
-    "lead_read.AmazonEgyptOffers": 5020,
-    "lead_new.AmazonEgyptOffers": 88,
-    "direct_image_source": 79,
-    "lead_published.Deals3alMashy": 8,
+    "lead_read.AmazonEgyptOffers": 5040,
+    "lead_new.AmazonEgyptOffers": 90,
+    "direct_image_source": 81,
+    "lead_published.Deals3alMashy": 10,
     "direct_grouped": 9,
-    "fb_skipped_cap": 87,
+    "fb_skipped_cap": 89,
     "lead_published.Mego_Reviews": 31,
-    "direct_single": 83,
+    "direct_single": 85,
     "lead_published.AmazonEgyptOffers": 39,
     "skip_on_channel": 50,
-    "direct_deferred_run_cap": 37,
+    "direct_deferred_run_cap": 40,
     "direct_skip_duplicate_product": 7,
     "direct_skip_quiet": 1,
     "direct_split": 60,
@@ -22320,16 +22327,21 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T20:35:38+02:00",
+   "at": "2027-01-01T20:40:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 3,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2
    }
   },
   "block_log": [
@@ -34289,6 +34301,14 @@
    "Mego_Reviews/35323": {
     "h": "2e6f12d8a9d956b1",
     "t": 1798828479.305517
+   },
+   "Deals3alMashy/20333": {
+    "h": "2eeb1a2bd46baff0",
+    "t": 1798828820.2351038
+   },
+   "Deals3alMashy/20334": {
+    "h": "9b09ac370f0b958a",
+    "t": 1798828820.2351038
    }
   },
   "done": {
@@ -54899,6 +54919,24 @@
       "price": 1598.0
      }
     }
+   },
+   "Deals3alMashy/20333": {
+    "t": 1798828820.2351038,
+    "deals": {
+     "B082BQGTMS": {
+      "seg": "7007c8612ffc3035",
+      "price": 7554.0
+     }
+    }
+   },
+   "Deals3alMashy/20334": {
+    "t": 1798828820.2351038,
+    "deals": {
+     "B0CV5VSX3T": {
+      "seg": "fa295970fda99564",
+      "price": 355.0
+     }
+    }
    }
   },
   "repairs": {
@@ -54938,28 +54976,6 @@
    }
   },
   "published": {
-   "4555": {
-    "fp": "ارز مصري من الضحي 1 كجم|35.00",
-    "hash": "7f621433309a905f",
-    "t": 1798564233.1231937,
-    "asin": "B00FFE8TDG",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B00FFE8TDG?th=1&tag=offershunte0f-21",
-    "price": 35.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4556": {
-    "fp": "سكين1004 سيروم للوجه سينتيلا اسياتيكا من مدغشقر، 3|612.00",
-    "hash": "fe083877f818200f",
-    "t": 1798564528.1065562,
-    "asin": "B06Y15D1LH",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B06Y15D1LH?th=1&tag=offershunte0f-21",
-    "price": 612.0,
-    "list_price": 1755.0,
-    "disc": 65
-   },
    "4557": {
     "fp": "مجموعه ادوات مطبخ سيليكون مكونه من ملعقه سباتولا|250.00",
     "hash": "420bb5da169d6292",
@@ -60437,6 +60453,28 @@
     "price": 1598.0,
     "list_price": 2890.0,
     "disc": 44
+   },
+   "5055": {
+    "fp": "خلاط حوض بروسباريو بلس khc29 a0si مضغوط 4|7554.00",
+    "hash": "dfb39f7a10fb618f",
+    "t": 1798828820.2351038,
+    "asin": "B082BQGTMS",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B082BQGTMS?tag=offershunte0f-21",
+    "price": 7554.0,
+    "list_price": 12999.0,
+    "disc": 41
+   },
+   "5056": {
+    "fp": "كابل من انكر بطول 1 83 متر نوع|355.00",
+    "hash": "e74e88e06f774724",
+    "t": 1798828820.2351038,
+    "asin": "B0CV5VSX3T",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CV5VSX3T?tag=offershunte0f-21",
+    "price": 355.0,
+    "list_price": 720.0,
+    "disc": 50
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -82201,6 +82239,57 @@
    "price": 1598.0,
    "t": 1798828479.305517,
    "asin": "B0D87F5DLF"
+  },
+  "B082BQGTMS": {
+   "tokens": [
+    "خلاط",
+    "حوض",
+    "بروسباريو",
+    "بلس",
+    "khc29",
+    "a0si",
+    "مضغوط",
+    "لتر",
+    "حلل",
+    "1000",
+    "وات",
+    "فضي",
+    "ضمان",
+    "دولي",
+    "من",
+    "كينوود"
+   ],
+   "price": 7554.0,
+   "t": 1798828820.2351038,
+   "asin": "B082BQGTMS"
+  },
+  "B0CV5VSX3T": {
+   "tokens": [
+    "كابل",
+    "من",
+    "انكر",
+    "بطول",
+    "83",
+    "متر",
+    "نوع",
+    "hdmi",
+    "متوافق",
+    "مع",
+    "بلايستيشن",
+    "واكس",
+    "بوكس",
+    "وتلفزيونات",
+    "سامسونج",
+    "والاجهزه",
+    "اللوحيه",
+    "واللابتوب",
+    "واجهزه",
+    "العرض",
+    "والشاشات"
+   ],
+   "price": 355.0,
+   "t": 1798828820.2351038,
+   "asin": "B0CV5VSX3T"
   }
  },
  "price_history": {
