@@ -12234,7 +12234,7 @@
   },
   "B08B8XGFGS": {
    "price": 2549.0,
-   "t": 1798065947.2194195
+   "t": 1798823771.05704
   },
   "B0DYJYHNGQ": {
    "price": 2650.0,
@@ -15875,6 +15875,10 @@
   "B0DWSYPSVH": {
    "price": 97.0,
    "t": 1798823428.5016496
+  },
+  "B0D3YYQXYB": {
+   "price": 70.0,
+   "t": 1798823755.0307267
   }
  },
  "fps": {
@@ -19575,12 +19579,12 @@
   "او اكس اي منعم معطر مركز 1 5|149.00": 1798822838.5400283,
   "هيرو عسل زهور الموالح 650 جم|149.00": 1798823120.1405537,
   "جونيور بطانيه اطفال مطبوعه بالكامل للبنات البيبي، ابيض|194.00": 1798823120.1405537,
-  "تشيرت رياضي حريمي|97.00": 1798823421.0828063
+  "تشيرت رياضي حريمي|97.00": 1798823421.0828063,
+  "تشيرت رجالي|70.00": 1798823748.651414,
+  "الحق بسعر ممتاز|2549.00": 1798823748.651414
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20078": 1798564528.1065562,
-   "Deals3alMashy/20079": 1798564528.1065562,
    "Deals3alMashy/20080": 1798564837.7353265,
    "Deals3alMashy/20081": 1798564837.7353265,
    "Deals3alMashy/20082": 1798565143.7667387,
@@ -20243,7 +20247,9 @@
    "AmazonEgyptOffers/24908": 1798823120.1405537,
    "AmazonEgyptOffers/24909": 1798823120.1405537,
    "Mego_Reviews/35314": 1798823421.0828063,
-   "EgyDiscounts/14781": 1798823421.0828063
+   "EgyDiscounts/14781": 1798823421.0828063,
+   "Mego_Reviews/35315": 1798823748.651414,
+   "EgyDiscounts/14782": 1798823748.651414
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22271,20 +22277,20 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4660,
-    "lead_new.Mego_Reviews": 32,
-    "lead_read.Deals3alMashy": 4660,
+    "lead_read.Mego_Reviews": 4680,
+    "lead_new.Mego_Reviews": 33,
+    "lead_read.Deals3alMashy": 4680,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 4098,
-    "lead_new.EgyDiscounts": 24,
-    "lead_read.AmazonEgyptOffers": 4660,
+    "lead_read.EgyDiscounts": 4117,
+    "lead_new.EgyDiscounts": 25,
+    "lead_read.AmazonEgyptOffers": 4680,
     "lead_new.AmazonEgyptOffers": 85,
-    "direct_image_source": 71,
+    "direct_image_source": 73,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 8,
-    "fb_skipped_cap": 77,
-    "lead_published.Mego_Reviews": 25,
-    "direct_single": 73,
+    "fb_skipped_cap": 79,
+    "lead_published.Mego_Reviews": 26,
+    "direct_single": 75,
     "lead_published.AmazonEgyptOffers": 38,
     "skip_on_channel": 42,
     "direct_deferred_run_cap": 35,
@@ -22294,26 +22300,26 @@
     "direct_skip_review": 12,
     "direct_skip_no_product": 4,
     "direct_image_source_split": 10,
-    "lead_published.EgyDiscounts": 10,
+    "lead_published.EgyDiscounts": 11,
     "direct_skip_duplicate_caption": 4,
     "direct_edited_reprocess": 4,
     "direct_skip_fingerprint": 1
    }
   },
   "last_run": {
-   "at": "2027-01-01T19:10:39+02:00",
+   "at": "2027-01-01T19:16:19+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
+    "direct_image_source": 2,
     "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 18,
+    "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 1,
-    "skip_on_channel": 1,
+    "lead_published.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -34211,6 +34217,14 @@
    "EgyDiscounts/14781": {
     "h": "6d3bb12c2aeceee1",
     "t": 1798823421.0828063
+   },
+   "Mego_Reviews/35315": {
+    "h": "166e9fdd938613a3",
+    "t": 1798823748.651414
+   },
+   "EgyDiscounts/14782": {
+    "h": "30418b3204d20b54",
+    "t": 1798823748.651414
    }
   },
   "done": {
@@ -54665,6 +54679,24 @@
       "price": 22999.0
      }
     }
+   },
+   "Mego_Reviews/35315": {
+    "t": 1798823748.651414,
+    "deals": {
+     "B0D3YYQXYB": {
+      "seg": "56ab3ec4670ee870",
+      "price": 70.0
+     }
+    }
+   },
+   "EgyDiscounts/14782": {
+    "t": 1798823748.651414,
+    "deals": {
+     "B08B8XGFGS": {
+      "seg": "26b2cb97053f9502",
+      "price": 2549.0
+     }
+    }
    }
   },
   "repairs": {
@@ -54704,28 +54736,6 @@
    }
   },
   "published": {
-   "4544": {
-    "fp": "فرشاه اسنان كهرباييه سونيك نيكومي usb قابله لاعاده|182.00",
-    "hash": "b3ab8829f351932c",
-    "t": 1798560628.615548,
-    "asin": "B0CRTVKTGZ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CRTVKTGZ?tag=offershunte0f-21",
-    "price": 182.0,
-    "list_price": 230.0,
-    "disc": 20
-   },
-   "4545": {
-    "fp": "اقراص تنظيف عميق 12 قرص منظف غساله بمكونات|30.00",
-    "hash": "8ebcdfa84afcb80e",
-    "t": 1798560628.615548,
-    "asin": "B0DY239W59",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DY239W59?tag=offershunte0f-21",
-    "price": 30.0,
-    "list_price": 57.0,
-    "disc": 47
-   },
    "4546": {
     "fp": "بنطلون جينز طراز e9122ax بارجل واسعه بنمط التسعينيات|774.00",
     "hash": "058d0dc68f5d219b",
@@ -60203,6 +60213,28 @@
     "price": 97.0,
     "list_price": null,
     "disc": 0
+   },
+   "5044": {
+    "fp": "تشيرت رجالي|70.00",
+    "hash": "a4cdd4eb4b9ddc4d",
+    "t": 1798823748.651414,
+    "asin": "B0D3YYQXYB",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D3YYQXYB?tag=offershunte0f-21",
+    "price": 70.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5045": {
+    "fp": "الحق بسعر ممتاز|2549.00",
+    "hash": "246bdf574518cef7",
+    "t": 1798823748.651414,
+    "asin": "B08B8XGFGS",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08B8XGFGS?tag=offershunte0f-21",
+    "price": 2549.0,
+    "list_price": 4460.0,
+    "disc": 42
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -63407,27 +63439,11 @@
   },
   "B08B8XGFGS": {
    "tokens": [
-    "خلاط",
-    "يدوي",
-    "في",
-    "من",
-    "بلاك",
-    "اند",
-    "ديكر",
-    "600",
-    "وات",
-    "مع",
-    "قطاعه",
-    "اسود",
-    "hb600",
-    "b5",
-    "ضمان",
-    "سنتان",
-    "600",
-    "واط"
+    "الحق",
+    "ممتاز"
    ],
    "price": 2549.0,
-   "t": 1798065942.7047372,
+   "t": 1798823748.651414,
    "asin": "B08B8XGFGS"
   },
   "B0DYJYHNGQ": {
@@ -81853,6 +81869,15 @@
    "price": 97.0,
    "t": 1798823421.0828063,
    "asin": "B0DWSYPSVH"
+  },
+  "B0D3YYQXYB": {
+   "tokens": [
+    "تشيرت",
+    "رجالي"
+   ],
+   "price": 70.0,
+   "t": 1798823748.651414,
+   "asin": "B0D3YYQXYB"
   }
  },
  "price_history": {
