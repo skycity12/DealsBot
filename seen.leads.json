@@ -15851,6 +15851,14 @@
   "B0FMRPPBYP": {
    "price": 1400.0,
    "t": 1798822260.962298
+  },
+  "B0D1YHGM13": {
+   "price": 84.0,
+   "t": 1798822528.7132678
+  },
+  "B0HJP48KRN": {
+   "price": 39999.0,
+   "t": 1798822539.5499837
   }
  },
  "fps": {
@@ -19544,11 +19552,12 @@
   "هايسينس موقد مدمج 90 سم غاز امان كامل|11825.00": 1798821619.2872994,
   "تيشرت شبابي من اكتيڤ|271.00": 1798821937.891764,
   "بضمان سنتين|22999.00": 1798822238.5417066,
-  "ضمان سنه الشاحن معاه الكابل الخاص بيه usb|1400.00": 1798822238.5417066
+  "ضمان سنه الشاحن معاه الكابل الخاص بيه usb|1400.00": 1798822238.5417066,
+  "معطر هواء بيندولين اطفال 400 مل|84.00": 1798822520.2173893,
+  "توشيبا تلفزيون فيدا ذكي qled uhd 4k مقاس|39999.00": 1798822520.2173893
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35177": 1798563325.994069,
    "EgyDiscounts/14685": 1798563629.1887312,
    "EgyDiscounts/14686": 1798564233.1231937,
    "Mego_Reviews/35178": 1798563947.217013,
@@ -20208,7 +20217,11 @@
    "AmazonEgyptOffers/24901": 1798821937.891764,
    "AmazonEgyptOffers/24902": 1798821937.891764,
    "Mego_Reviews/35313": 1798822238.5417066,
-   "EgyDiscounts/14779": 1798822238.5417066
+   "EgyDiscounts/14779": 1798822238.5417066,
+   "AmazonEgyptOffers/24903": 1798822520.2173893,
+   "AmazonEgyptOffers/24904": 1798822520.2173893,
+   "AmazonEgyptOffers/24905": 1798822520.2173893,
+   "AmazonEgyptOffers/24906": 1798822520.2173893
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22236,23 +22249,23 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4580,
+    "lead_read.Mego_Reviews": 4600,
     "lead_new.Mego_Reviews": 31,
-    "lead_read.Deals3alMashy": 4580,
+    "lead_read.Deals3alMashy": 4600,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 4026,
+    "lead_read.EgyDiscounts": 4044,
     "lead_new.EgyDiscounts": 22,
-    "lead_read.AmazonEgyptOffers": 4580,
-    "lead_new.AmazonEgyptOffers": 75,
-    "direct_image_source": 64,
+    "lead_read.AmazonEgyptOffers": 4600,
+    "lead_new.AmazonEgyptOffers": 81,
+    "direct_image_source": 66,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 8,
-    "fb_skipped_cap": 70,
+    "fb_skipped_cap": 72,
     "lead_published.Mego_Reviews": 24,
-    "direct_single": 66,
-    "lead_published.AmazonEgyptOffers": 33,
-    "skip_on_channel": 39,
-    "direct_deferred_run_cap": 32,
+    "direct_single": 68,
+    "lead_published.AmazonEgyptOffers": 35,
+    "skip_on_channel": 41,
+    "direct_deferred_run_cap": 34,
     "direct_skip_duplicate_product": 5,
     "direct_skip_quiet": 1,
     "direct_split": 52,
@@ -22266,25 +22279,22 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T18:51:11+02:00",
+   "at": "2027-01-01T18:55:48+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 2,
-    "direct_skip_review": 1,
-    "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 4,
-    "direct_deferred_run_cap": 4
+    "lead_new.AmazonEgyptOffers": 6,
+    "skip_on_channel": 2,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -34140,6 +34150,22 @@
    "EgyDiscounts/14779": {
     "h": "38e018d43b7cfa8c",
     "t": 1798822238.5417066
+   },
+   "AmazonEgyptOffers/24903": {
+    "h": "8b02267388a3cbca",
+    "t": 1798822520.2173893
+   },
+   "AmazonEgyptOffers/24904": {
+    "h": "76538a070f480da7",
+    "t": 1798822520.2173893
+   },
+   "AmazonEgyptOffers/24905": {
+    "h": "a3a045780645eaa4",
+    "t": 1798822520.2173893
+   },
+   "AmazonEgyptOffers/24906": {
+    "h": "ed06a0820fff98dd",
+    "t": 1798822520.2173893
    }
   },
   "done": {
@@ -54504,6 +54530,42 @@
       "price": 1400.0
      }
     }
+   },
+   "AmazonEgyptOffers/24903": {
+    "t": 1798822520.2173893,
+    "deals": {
+     "B0FM4GVBJ2": {
+      "seg": "acd13eb41592233c",
+      "price": 5888.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24904": {
+    "t": 1798822520.2173893,
+    "deals": {
+     "B0D1YHGM13": {
+      "seg": "72c21260560a2c83",
+      "price": 84.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24905": {
+    "t": 1798822520.2173893,
+    "deals": {
+     "B0F4DCJ7K6": {
+      "seg": "82a9519035ce8a5a",
+      "price": 22999.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24906": {
+    "t": 1798822520.2173893,
+    "deals": {
+     "B0HJP48KRN": {
+      "seg": "0be0dae6bec4caab",
+      "price": 39999.0
+     }
+    }
    }
   },
   "repairs": {
@@ -54543,28 +54605,6 @@
    }
   },
   "published": {
-   "4537": {
-    "fp": "بوتاجاز فريش بروفيشنال كنترول 4 شعله مقاس 65|13821.00",
-    "hash": "adbfe64a6f780946",
-    "t": 1798559428.528431,
-    "asin": "B091NZ57J9",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B091NZ57J9?tag=offershunte0f-21",
-    "price": 13821.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4538": {
-    "fp": "ديفاكتو بنطلون تشينو بقصه عاديه وجيوب وارجل مستقيمه|499.00",
-    "hash": "479bd8aafedb9684",
-    "t": 1798559729.8061674,
-    "asin": "B0HLWYR4JG",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HLWYR4JG?th=1&psc=1&tag=offershunte0f-21",
-    "price": 499.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4539": {
     "fp": "تيشيرت بولو من قماش منسوج للرجال، تيشيرت كاجوال|305.00",
     "hash": "e719687b48619fa0",
@@ -60042,6 +60082,28 @@
     "price": 1400.0,
     "list_price": 2000.0,
     "disc": 30
+   },
+   "5037": {
+    "fp": "معطر هواء بيندولين اطفال 400 مل|84.00",
+    "hash": "b15ab5e246fd24e5",
+    "t": 1798822520.2173893,
+    "asin": "B0D1YHGM13",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D1YHGM13?th=1&tag=offershunte0f-21",
+    "price": 84.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5038": {
+    "fp": "توشيبا تلفزيون فيدا ذكي qled uhd 4k مقاس|39999.00",
+    "hash": "a34e339927077100",
+    "t": 1798822520.2173893,
+    "asin": "B0HJP48KRN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HJP48KRN?tag=offershunte0f-21",
+    "price": 39999.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -81626,6 +81688,36 @@
    "price": 1400.0,
    "t": 1798822238.5417066,
    "asin": "B0FMRPPBYP"
+  },
+  "B0D1YHGM13": {
+   "tokens": [
+    "معطر",
+    "هواء",
+    "بيندولين",
+    "اطفال",
+    "400",
+    "مل"
+   ],
+   "price": 84.0,
+   "t": 1798822520.2173893,
+   "asin": "B0D1YHGM13"
+  },
+  "B0HJP48KRN": {
+   "tokens": [
+    "توشيبا",
+    "تلفزيون",
+    "فيدا",
+    "ذكي",
+    "qled",
+    "uhd",
+    "4k",
+    "مقاس",
+    "75",
+    "بوصه"
+   ],
+   "price": 39999.0,
+   "t": 1798822520.2173893,
+   "asin": "B0HJP48KRN"
   }
  },
  "price_history": {
