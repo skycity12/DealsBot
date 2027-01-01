@@ -15843,6 +15843,14 @@
   "B0H4G84JVR": {
    "price": 271.0,
    "t": 1798821955.234172
+  },
+  "B0F4DCJ7K6": {
+   "price": 22999.0,
+   "t": 1798822244.4221876
+  },
+  "B0FMRPPBYP": {
+   "price": 1400.0,
+   "t": 1798822260.962298
   }
  },
  "fps": {
@@ -19534,7 +19542,9 @@
   "مسحوق اريال جل 3 6 لتر|289.00": 1798821320.392819,
   "مصباح تخييم منزلي عصري يعمل بالبطاريه|310.00": 1798821619.2872994,
   "هايسينس موقد مدمج 90 سم غاز امان كامل|11825.00": 1798821619.2872994,
-  "تيشرت شبابي من اكتيڤ|271.00": 1798821937.891764
+  "تيشرت شبابي من اكتيڤ|271.00": 1798821937.891764,
+  "بضمان سنتين|22999.00": 1798822238.5417066,
+  "ضمان سنه الشاحن معاه الكابل الخاص بيه usb|1400.00": 1798822238.5417066
  },
  "leads": {
   "posts": {
@@ -20196,7 +20206,9 @@
    "AmazonEgyptOffers/24899": 1798821619.2872994,
    "AmazonEgyptOffers/24900": 1798821619.2872994,
    "AmazonEgyptOffers/24901": 1798821937.891764,
-   "AmazonEgyptOffers/24902": 1798821937.891764
+   "AmazonEgyptOffers/24902": 1798821937.891764,
+   "Mego_Reviews/35313": 1798822238.5417066,
+   "EgyDiscounts/14779": 1798822238.5417066
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22224,50 +22236,55 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4560,
-    "lead_new.Mego_Reviews": 30,
-    "lead_read.Deals3alMashy": 4560,
+    "lead_read.Mego_Reviews": 4580,
+    "lead_new.Mego_Reviews": 31,
+    "lead_read.Deals3alMashy": 4580,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 4008,
-    "lead_new.EgyDiscounts": 21,
-    "lead_read.AmazonEgyptOffers": 4560,
-    "lead_new.AmazonEgyptOffers": 71,
-    "direct_image_source": 63,
+    "lead_read.EgyDiscounts": 4026,
+    "lead_new.EgyDiscounts": 22,
+    "lead_read.AmazonEgyptOffers": 4580,
+    "lead_new.AmazonEgyptOffers": 75,
+    "direct_image_source": 64,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 8,
-    "fb_skipped_cap": 68,
-    "lead_published.Mego_Reviews": 23,
-    "direct_single": 64,
+    "fb_skipped_cap": 70,
+    "lead_published.Mego_Reviews": 24,
+    "direct_single": 66,
     "lead_published.AmazonEgyptOffers": 33,
     "skip_on_channel": 39,
-    "direct_deferred_run_cap": 28,
+    "direct_deferred_run_cap": 32,
     "direct_skip_duplicate_product": 5,
     "direct_skip_quiet": 1,
-    "direct_split": 50,
-    "direct_skip_review": 11,
+    "direct_split": 52,
+    "direct_skip_review": 12,
     "direct_skip_no_product": 4,
-    "direct_image_source_split": 9,
-    "lead_published.EgyDiscounts": 8,
+    "direct_image_source_split": 10,
+    "lead_published.EgyDiscounts": 9,
     "direct_skip_duplicate_caption": 4,
     "direct_edited_reprocess": 4,
     "direct_skip_fingerprint": 1
    }
   },
   "last_run": {
-   "at": "2027-01-01T18:46:02+02:00",
+   "at": "2027-01-01T18:51:11+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 0,
+    "lead_read.EgyDiscounts": 18,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
+    "direct_skip_review": 1,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2
+    "lead_new.AmazonEgyptOffers": 4,
+    "direct_deferred_run_cap": 4
    }
   },
   "block_log": [
@@ -34115,6 +34132,14 @@
    "AmazonEgyptOffers/24902": {
     "h": "362d328517357de4",
     "t": 1798821937.891764
+   },
+   "Mego_Reviews/35313": {
+    "h": "f2b6962605ef3bdc",
+    "t": 1798822238.5417066
+   },
+   "EgyDiscounts/14779": {
+    "h": "38e018d43b7cfa8c",
+    "t": 1798822238.5417066
    }
   },
   "done": {
@@ -54457,6 +54482,28 @@
       "price": 271.0
      }
     }
+   },
+   "Mego_Reviews/35313": {
+    "t": 1798822238.5417066,
+    "deals": {
+     "B0F4DCJ7K6": {
+      "seg": "abfaf48ddd89a6cb",
+      "price": 22999.0
+     }
+    }
+   },
+   "EgyDiscounts/14779": {
+    "t": 1798822238.5417066,
+    "deals": {
+     "B0GMCL43T6": {
+      "seg": "df6af42aaad73452",
+      "price": 394.0
+     },
+     "B0FMRPPBYP": {
+      "seg": "c7eff2621c314864",
+      "price": 1400.0
+     }
+    }
    }
   },
   "repairs": {
@@ -54496,28 +54543,6 @@
    }
   },
   "published": {
-   "4535": {
-    "fp": "زيت الطهي من حلوا، زيت نباتي مخلوط في|762.00",
-    "hash": "d343937bd563a50f",
-    "t": 1798557644.394542,
-    "asin": "B0FKK4S7W4",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FKK4S7W4?tag=offershunte0f-21",
-    "price": 762.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4536": {
-    "fp": "6 منهم aa|116.00",
-    "hash": "d8b98b21391056ca",
-    "t": 1798559128.239079,
-    "asin": "B0FXH9N788",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FXH9N788?tag=offershunte0f-21",
-    "price": 116.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4537": {
     "fp": "بوتاجاز فريش بروفيشنال كنترول 4 شعله مقاس 65|13821.00",
     "hash": "adbfe64a6f780946",
@@ -59995,6 +60020,28 @@
     "price": 271.0,
     "list_price": null,
     "disc": 0
+   },
+   "5035": {
+    "fp": "بضمان سنتين|22999.00",
+    "hash": "c0830429344a9c54",
+    "t": 1798822238.5417066,
+    "asin": "B0F4DCJ7K6",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F4DCJ7K6?th=1&tag=offershunte0f-21",
+    "price": 22999.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5036": {
+    "fp": "ضمان سنه الشاحن معاه الكابل الخاص بيه usb|1400.00",
+    "hash": "237dce04c51fc8c9",
+    "t": 1798822238.5417066,
+    "asin": "B0FMRPPBYP",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FMRPPBYP?th=1&tag=offershunte0f-21",
+    "price": 1400.0,
+    "list_price": 2000.0,
+    "disc": 30
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -81537,6 +81584,48 @@
    "price": 271.0,
    "t": 1798821937.891764,
    "asin": "B0H4G84JVR"
+  },
+  "B0F4DCJ7K6": {
+   "tokens": [
+    "بضمان",
+    "سنتين"
+   ],
+   "price": 22999.0,
+   "t": 1798822238.5417066,
+   "asin": "B0F4DCJ7K6"
+  },
+  "B0FMRPPBYP": {
+   "tokens": [
+    "ضمان",
+    "سنه",
+    "الشاحن",
+    "معاه",
+    "الكابل",
+    "الخاص",
+    "بيه",
+    "usb",
+    "بطول",
+    "متر",
+    "بنقل",
+    "بيانات",
+    "حتي",
+    "480mbps",
+    "الكابل",
+    "بخامه",
+    "tpe",
+    "مرنه",
+    "ومتينه",
+    "والشاحن",
+    "فيشه",
+    "ثناييه",
+    "وليس",
+    "ثلاثيه",
+    "كما",
+    "بالصوره"
+   ],
+   "price": 1400.0,
+   "t": 1798822238.5417066,
+   "asin": "B0FMRPPBYP"
   }
  },
  "price_history": {
