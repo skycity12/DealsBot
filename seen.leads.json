@@ -15751,6 +15751,10 @@
   "grp:2fd967ce985203ab": {
    "price": 1.0,
    "t": 1798806625.4108202
+  },
+  "B0976FWMXR": {
+   "price": 81.0,
+   "t": 1798806929.2127461
   }
  },
  "fps": {
@@ -19406,7 +19410,8 @@
   "الويز وسادات ناعمه 2 في 1 من دريمزز|99.00": 1798802720.1282756,
   "شريط سيلك بلاست من ميجو، عرض 5 سم|86.13": 1798802720.1282756,
   "تكييف جري 2 25 حصان بارد ساخن موديل|34562.00": 1798804838.4320695,
-  "تكييف جري انفرتر 1 5 حصان بارد فقط|21828.00": 1798804838.4320695
+  "تكييف جري انفرتر 1 5 حصان بارد فقط|21828.00": 1798804838.4320695,
+  "بوكسر داخلي مريح للرجال من قطونيل|81.00": 1798806920.0806856
  },
  "leads": {
   "posts": {
@@ -20072,7 +20077,8 @@
    "EgyDiscounts/14766": 1798804838.4320695,
    "Mego_Reviews/35293": 1798805722.3558218,
    "Mego_Reviews/35294": 1798805722.3558218,
-   "Mego_Reviews/35295": 1798806620.462451
+   "Mego_Reviews/35295": 1798806620.462451,
+   "Mego_Reviews/35296": 1798806920.0806856
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22100,41 +22106,44 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 3540,
-    "lead_new.Mego_Reviews": 11,
-    "lead_read.Deals3alMashy": 3540,
+    "lead_read.Mego_Reviews": 3560,
+    "lead_new.Mego_Reviews": 12,
+    "lead_read.Deals3alMashy": 3560,
     "lead_new.Deals3alMashy": 7,
-    "lead_read.EgyDiscounts": 3158,
+    "lead_read.EgyDiscounts": 3174,
     "lead_new.EgyDiscounts": 5,
-    "lead_read.AmazonEgyptOffers": 3540,
+    "lead_read.AmazonEgyptOffers": 3560,
     "lead_new.AmazonEgyptOffers": 30,
     "direct_image_source": 28,
     "lead_published.Deals3alMashy": 5,
     "direct_grouped": 5,
-    "fb_skipped_cap": 28,
-    "lead_published.Mego_Reviews": 9,
-    "direct_single": 25,
+    "fb_skipped_cap": 29,
+    "lead_published.Mego_Reviews": 10,
+    "direct_single": 26,
     "lead_published.AmazonEgyptOffers": 14,
     "skip_on_channel": 6,
     "direct_deferred_run_cap": 12,
     "direct_skip_duplicate_product": 4,
     "direct_skip_quiet": 1,
-    "direct_split": 6,
+    "direct_split": 10,
     "direct_skip_review": 2,
     "direct_skip_no_product": 1,
-    "direct_image_source_split": 2,
-    "lead_published.EgyDiscounts": 2
+    "direct_image_source_split": 3,
+    "lead_published.EgyDiscounts": 2,
+    "direct_skip_duplicate_caption": 3
    }
   },
   "last_run": {
-   "at": "2027-01-01T14:30:33+02:00",
+   "at": "2027-01-01T14:35:40+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
+    "direct_split": 4,
+    "direct_image_source_split": 1,
     "lead_published.Mego_Reviews": 1,
-    "direct_grouped": 1,
+    "direct_single": 1,
     "fb_skipped_cap": 1,
+    "direct_skip_duplicate_caption": 3,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
@@ -33724,6 +33733,10 @@
    "Mego_Reviews/35295": {
     "h": "8f681bba1a81c0f4",
     "t": 1798806620.462451
+   },
+   "Mego_Reviews/35296": {
+    "h": "98bc9d6ddd872a81",
+    "t": 1798806920.0806856
    }
   },
   "done": {
@@ -53426,6 +53439,27 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35296": {
+    "t": 1798806920.0806856,
+    "deals": {
+     "B0976FWMXR": {
+      "seg": "752c813d0c5a769c",
+      "price": 81.0
+     },
+     "B0F6YM36DZ": {
+      "seg": "95b748d1bd0dd1d1",
+      "price": 81.0
+     },
+     "B096L6P4NH": {
+      "seg": "fcf499455909e43e",
+      "price": 81.0
+     },
+     "B0FXH631B3": {
+      "seg": "8ae66febaff233d4",
+      "price": 81.0
+     }
+    }
    }
   },
   "repairs": {
@@ -53465,17 +53499,6 @@
    }
   },
   "published": {
-   "4493": {
-    "fp": "سكين مطبخ بشفره من الفولاذ المقاوم للصدا ومقبض|273.00",
-    "hash": "7d9ebae1e9cc869f",
-    "t": 1798547433.3092208,
-    "asin": "B0H5XGBYFL",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H5XGBYFL?tag=offershunte0f-21",
-    "price": 273.0,
-    "list_price": 320.0,
-    "disc": 14
-   },
    "4494": {
     "fp": "منظف متعدد الاغراض اكوا من ديتول، 1 3|353.00",
     "hash": "942f73f31d70b9af",
@@ -58964,6 +58987,17 @@
     "price": null,
     "list_price": null,
     "disc": 0
+   },
+   "4993": {
+    "fp": "بوكسر داخلي مريح للرجال من قطونيل|81.00",
+    "hash": "7e0c50a08af16676",
+    "t": 1798806920.0806856,
+    "asin": "B0976FWMXR",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0976FWMXR?th=1&psc=1&tag=offershunte0f-21",
+    "price": 81.0,
+    "list_price": 145.0,
+    "disc": 44
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -80130,6 +80164,19 @@
    "price": 21828.0,
    "t": 1798804838.4320695,
    "asin": "B0GSKTWZYH"
+  },
+  "B0976FWMXR": {
+   "tokens": [
+    "بوكسر",
+    "داخلي",
+    "مريح",
+    "للرجال",
+    "من",
+    "قطونيل"
+   ],
+   "price": 81.0,
+   "t": 1798806920.0806856,
+   "asin": "B0976FWMXR"
   }
  },
  "price_history": {
