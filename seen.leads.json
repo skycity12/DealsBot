@@ -15831,6 +15831,10 @@
   "B0C2KJBM8X": {
    "price": 49.99,
    "t": 1798820441.3384302
+  },
+  "B01KVAXKAU": {
+   "price": 3070.0,
+   "t": 1798821051.4788983
   }
  },
  "fps": {
@@ -19517,13 +19521,12 @@
   "موبايل infinix hot 70 نسخه ال 6 رام|11199.00": 1798818919.9721055,
   "مجموعه مسحوق تنظيف لغساله الاطباق من فينيش، 1|779.00": 1798818919.9721055,
   "شامبو ضد القشره من هيد اند شولدرز 600|175.00": 1798819534.465941,
-  "صابون استحمام فانتازي 110 جم، عبوه من 4|49.99": 1798820435.4268353
+  "صابون استحمام فانتازي 110 جم، عبوه من 4|49.99": 1798820435.4268353,
+  "سخان مياه كهربايي ريلاكس من فريش 50 لتر|3070.00": 1798821042.3786137
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14677": 1798562731.247263,
-   "Deals3alMashy/20073": 1798561850.8578966,
-   "Deals3alMashy/20074": 1798561850.8578966,
    "Mego_Reviews/35176": 1798562130.6589572,
    "Deals3alMashy/20075": 1798562130.6589572,
    "Deals3alMashy/20076": 1798562430.494075,
@@ -20179,7 +20182,8 @@
    "AmazonEgyptOffers/24894": 1798819235.3327982,
    "Mego_Reviews/35311": 1798819534.465941,
    "EgyDiscounts/14778": 1798820120.5395744,
-   "AmazonEgyptOffers/24895": 1798820435.4268353
+   "AmazonEgyptOffers/24895": 1798820435.4268353,
+   "AmazonEgyptOffers/24896": 1798821042.3786137
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22207,21 +22211,21 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4480,
+    "lead_read.Mego_Reviews": 4500,
     "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 4480,
+    "lead_read.Deals3alMashy": 4500,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 3940,
+    "lead_read.EgyDiscounts": 3957,
     "lead_new.EgyDiscounts": 21,
-    "lead_read.AmazonEgyptOffers": 4480,
-    "lead_new.AmazonEgyptOffers": 64,
-    "direct_image_source": 57,
+    "lead_read.AmazonEgyptOffers": 4500,
+    "lead_new.AmazonEgyptOffers": 65,
+    "direct_image_source": 58,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 8,
-    "fb_skipped_cap": 62,
+    "fb_skipped_cap": 63,
     "lead_published.Mego_Reviews": 22,
-    "direct_single": 58,
-    "lead_published.AmazonEgyptOffers": 28,
+    "direct_single": 59,
+    "lead_published.AmazonEgyptOffers": 29,
     "skip_on_channel": 37,
     "direct_deferred_run_cap": 28,
     "direct_skip_duplicate_product": 5,
@@ -22237,7 +22241,7 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T18:25:20+02:00",
+   "at": "2027-01-01T18:30:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -22246,7 +22250,11 @@
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -34062,6 +34070,10 @@
    "AmazonEgyptOffers/24895": {
     "h": "0c151a9e0aada7a4",
     "t": 1798820435.4268353
+   },
+   "AmazonEgyptOffers/24896": {
+    "h": "84fc2a94813513bd",
+    "t": 1798821042.3786137
    }
   },
   "done": {
@@ -54332,6 +54344,15 @@
       "price": 49.99
      }
     }
+   },
+   "AmazonEgyptOffers/24896": {
+    "t": 1798821042.3786137,
+    "deals": {
+     "B01KVAXKAU": {
+      "seg": "a4135613204b5522",
+      "price": 3070.0
+     }
+    }
    }
   },
   "repairs": {
@@ -54371,17 +54392,6 @@
    }
   },
   "published": {
-   "4529": {
-    "fp": "لوحه مفاتيح وماوس العاب سلكيه s101 باضاءه خلفيه|1199.00",
-    "hash": "6f8f6561600d7b80",
-    "t": 1798555533.9153461,
-    "asin": "B07MGZGCW3",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07MGZGCW3?tag=offershunte0f-21",
-    "price": 1199.0,
-    "list_price": 1499.0,
-    "disc": 20
-   },
    "4530": {
     "fp": "منظف ومطهر ارضيات فريدا 4 لتر|188.00",
     "hash": "7b7c1a7d8fc31039",
@@ -59868,6 +59878,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0C2KJBM8X?tag=offershunte0f-21",
     "price": 49.99,
+    "list_price": null,
+    "disc": 0
+   },
+   "5029": {
+    "fp": "سخان مياه كهربايي ريلاكس من فريش 50 لتر|3070.00",
+    "hash": "78950d834fde49a0",
+    "t": 1798821042.3786137,
+    "asin": "B01KVAXKAU",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B01KVAXKAU?th=1&psc=1&tag=offershunte0f-21",
+    "price": 3070.0,
     "list_price": null,
     "disc": 0
    }
@@ -81369,6 +81390,21 @@
    "price": 49.99,
    "t": 1798820435.4268353,
    "asin": "B0C2KJBM8X"
+  },
+  "B01KVAXKAU": {
+   "tokens": [
+    "سخان",
+    "مياه",
+    "كهربايي",
+    "ريلاكس",
+    "من",
+    "فريش",
+    "50",
+    "لتر"
+   ],
+   "price": 3070.0,
+   "t": 1798821042.3786137,
+   "asin": "B01KVAXKAU"
   }
  },
  "price_history": {
