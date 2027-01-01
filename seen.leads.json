@@ -3265,8 +3265,8 @@
    "t": 1796300132.3415337
   },
   "B07QC3H1SL": {
-   "price": 84.01,
-   "t": 1796300162.5118456
+   "price": 90.0,
+   "t": 1798826449.176315
   },
   "B0CCDMXYXW": {
    "price": 170.95,
@@ -15895,6 +15895,10 @@
   "grp:e5f33a951a14681a": {
    "price": 1.0,
    "t": 1798825836.3805156
+  },
+  "B082TDT1J3": {
+   "price": 129.0,
+   "t": 1798826460.8258324
   }
  },
  "fps": {
@@ -19599,12 +19603,12 @@
   "تشيرت رجالي|70.00": 1798823748.651414,
   "الحق بسعر ممتاز|2549.00": 1798823748.651414,
   "سايل غسيل الصحون برايحه الليمون من باسيل 5|99.00": 1798824931.680841,
-  "منعم الاقمشه المركز من داوني، فالي ديو، 1|159.00": 1798825520.481666
+  "منعم الاقمشه المركز من داوني، فالي ديو، 1|159.00": 1798825520.481666,
+  "ماوس سلكي rapoo n200 بضمان سنه|90.00": 1798826439.875734,
+  "كابل ugreen cat6 ethernet بطول 5 متر|129.00": 1798826439.875734
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20091": 1798566943.9842346,
-   "Deals3alMashy/20092": 1798567232.7933278,
    "AmazonEgyptOffers/24713": 1798567546.4226627,
    "Deals3alMashy/20093": 1798567830.5859797,
    "Deals3alMashy/20094": 1798567830.5859797,
@@ -22283,46 +22287,50 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4840,
+    "lead_read.Mego_Reviews": 4860,
     "lead_new.Mego_Reviews": 42,
-    "lead_read.Deals3alMashy": 4840,
+    "lead_read.Deals3alMashy": 4860,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 4269,
-    "lead_new.EgyDiscounts": 25,
-    "lead_read.AmazonEgyptOffers": 4840,
+    "lead_read.EgyDiscounts": 4288,
+    "lead_new.EgyDiscounts": 26,
+    "lead_read.AmazonEgyptOffers": 4860,
     "lead_new.AmazonEgyptOffers": 85,
     "direct_image_source": 77,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 9,
-    "fb_skipped_cap": 82,
+    "fb_skipped_cap": 84,
     "lead_published.Mego_Reviews": 30,
-    "direct_single": 78,
+    "direct_single": 80,
     "lead_published.AmazonEgyptOffers": 38,
     "skip_on_channel": 45,
-    "direct_deferred_run_cap": 36,
+    "direct_deferred_run_cap": 37,
     "direct_skip_duplicate_product": 6,
     "direct_skip_quiet": 1,
-    "direct_split": 52,
+    "direct_split": 55,
     "direct_skip_review": 12,
     "direct_skip_no_product": 4,
-    "direct_image_source_split": 10,
-    "lead_published.EgyDiscounts": 11,
+    "direct_image_source_split": 12,
+    "lead_published.EgyDiscounts": 13,
     "direct_skip_duplicate_caption": 4,
     "direct_edited_reprocess": 5,
     "direct_skip_fingerprint": 1
    }
   },
   "last_run": {
-   "at": "2027-01-01T19:55:21+02:00",
+   "at": "2027-01-01T20:01:11+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 2,
-    "skip_on_channel": 1,
-    "direct_skip_duplicate_product": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 3,
+    "direct_image_source_split": 2,
+    "lead_published.EgyDiscounts": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -54791,6 +54799,19 @@
       "price": 399.0
      }
     }
+   },
+   "EgyDiscounts/14783": {
+    "t": 1798826439.875734,
+    "deals": {
+     "B07QC3H1SL": {
+      "seg": "30a941d4702fe61e",
+      "price": 90.0
+     },
+     "B082TDT1J3": {
+      "seg": "02e2aac6bfcc1cf4",
+      "price": 129.0
+     }
+    }
    }
   },
   "repairs": {
@@ -54830,28 +54851,6 @@
    }
   },
   "published": {
-   "4550": {
-    "fp": "عطر كلوب دي نوي انتنس للرجال من ارماف|1432.00",
-    "hash": "fa180e0d3abc37f3",
-    "t": 1798561850.8578966,
-    "asin": "B00M3IFUMK",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B00M3IFUMK?tag=offershunte0f-21",
-    "price": 1432.0,
-    "list_price": 2240.0,
-    "disc": 36
-   },
-   "4551": {
-    "fp": "ارز بسمتي ابيض طويل الحبه 500 جرام من|61.00",
-    "hash": "85f608b0cd044ad6",
-    "t": 1798562130.6589572,
-    "asin": "B08WJJDQBS",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B08WJJDQBS?tag=offershunte0f-21",
-    "price": 61.0,
-    "list_price": 92.0,
-    "disc": 33
-   },
    "4552": {
     "fp": "سوار من الستانلس ستيل المطلي بالذهب عيار 18|58.00",
     "hash": "9104082d67d0e3a6",
@@ -60327,6 +60326,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/s?k=B089CX78BZ%7CB0FTXRL9VD%7CB0FTXP7JDX%7CB08Z7CYDCY%7CB0FTXTH494%7CB08WJJMDB6&rh=p_6%3AA1ZVRGNO5AYLOV&s=relevanceblender&hidden-keywords=B089CX78BZ%7CB0FTXRL9VD%7CB0FTXP7JDX%7CB08Z7CYDCY%7CB0FTXTH494%7CB08WJJMDB6&tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "5050": {
+    "fp": "ماوس سلكي rapoo n200 بضمان سنه|90.00",
+    "hash": "ca565c2b347545df",
+    "t": 1798826439.875734,
+    "asin": "B07QC3H1SL",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B07QC3H1SL?th=1&tag=offershunte0f-21",
+    "price": 90.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5051": {
+    "fp": "كابل ugreen cat6 ethernet بطول 5 متر|129.00",
+    "hash": "0ffcb0d0c7f61a19",
+    "t": 1798826439.875734,
+    "asin": "B082TDT1J3",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B082TDT1J3?tag=offershunte0f-21",
+    "price": 129.0,
     "list_price": null,
     "disc": 0
    }
@@ -82016,6 +82037,32 @@
    "price": 159.0,
    "t": 1798825520.481666,
    "asin": "B0CT62PF4F"
+  },
+  "B07QC3H1SL": {
+   "tokens": [
+    "ماوس",
+    "سلكي",
+    "rapoo",
+    "n200",
+    "بضمان",
+    "سنه"
+   ],
+   "price": 90.0,
+   "t": 1798826439.875734,
+   "asin": "B07QC3H1SL"
+  },
+  "B082TDT1J3": {
+   "tokens": [
+    "كابل",
+    "ugreen",
+    "cat6",
+    "ethernet",
+    "بطول",
+    "متر"
+   ],
+   "price": 129.0,
+   "t": 1798826439.875734,
+   "asin": "B082TDT1J3"
   }
  },
  "price_history": {
