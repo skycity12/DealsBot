@@ -8921,8 +8921,8 @@
    "t": 1797264718.7997396
   },
   "B0FY753YH9": {
-   "price": 111.0,
-   "t": 1797265537.6715257
+   "price": 99.0,
+   "t": 1798802725.0123577
   },
   "B0FPBH8S71": {
    "price": 2082.0,
@@ -15739,6 +15739,10 @@
   "grp:83c1be4f8835b09c": {
    "price": 1.0,
    "t": 1798802445.5206704
+  },
+  "B0D2Y2Z99J": {
+   "price": 86.13,
+   "t": 1798802740.4640517
   }
  },
  "fps": {
@@ -19390,14 +19394,12 @@
   "لطافه بخاخ او دي بارفان برايد كاشان للجنسين،|1828.94": 1798801234.1633022,
   "مسحوق للغسالات الاوتوماتيك تاتش اوف داوني معطر من|399.99": 1798802128.78998,
   "مربي بنكهه التين من فيتراك، وزن 850 جم|66.99": 1798802128.78998,
-  "قهوه تركيه متوسطه التحميص من ابو عوف، 100|84.99": 1798802421.757079
+  "قهوه تركيه متوسطه التحميص من ابو عوف، 100|84.99": 1798802421.757079,
+  "الويز وسادات ناعمه 2 في 1 من دريمزز|99.00": 1798802720.1282756,
+  "شريط سيلك بلاست من ميجو، عرض 5 سم|86.13": 1798802720.1282756
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35164": 1798543528.7785735,
-   "Mego_Reviews/35165": 1798543528.7785735,
-   "EgyDiscounts/14666": 1798543528.7785735,
-   "EgyDiscounts/14667": 1798543528.7785735,
    "Mego_Reviews/35166": 1798544430.1017277,
    "Deals3alMashy/20037": 1798544728.8782008,
    "EgyDiscounts/14668": 1798545039.6369774,
@@ -20067,7 +20069,9 @@
    "AmazonEgyptOffers/24867": 1798802128.78998,
    "AmazonEgyptOffers/24868": 1798802128.78998,
    "AmazonEgyptOffers/24869": 1798802421.757079,
-   "AmazonEgyptOffers/24870": 1798802421.757079
+   "AmazonEgyptOffers/24870": 1798802421.757079,
+   "Mego_Reviews/35291": 1798802720.1282756,
+   "AmazonEgyptOffers/24871": 1798802720.1282756
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22095,21 +22099,21 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 3260,
-    "lead_new.Mego_Reviews": 7,
-    "lead_read.Deals3alMashy": 3260,
+    "lead_read.Mego_Reviews": 3280,
+    "lead_new.Mego_Reviews": 8,
+    "lead_read.Deals3alMashy": 3280,
     "lead_new.Deals3alMashy": 7,
-    "lead_read.EgyDiscounts": 2927,
+    "lead_read.EgyDiscounts": 2944,
     "lead_new.EgyDiscounts": 3,
-    "lead_read.AmazonEgyptOffers": 3260,
-    "lead_new.AmazonEgyptOffers": 29,
-    "direct_image_source": 24,
+    "lead_read.AmazonEgyptOffers": 3280,
+    "lead_new.AmazonEgyptOffers": 30,
+    "direct_image_source": 26,
     "lead_published.Deals3alMashy": 5,
     "direct_grouped": 3,
-    "fb_skipped_cap": 22,
-    "lead_published.Mego_Reviews": 6,
-    "direct_single": 21,
-    "lead_published.AmazonEgyptOffers": 13,
+    "fb_skipped_cap": 24,
+    "lead_published.Mego_Reviews": 7,
+    "direct_single": 23,
+    "lead_published.AmazonEgyptOffers": 14,
     "skip_on_channel": 5,
     "direct_deferred_run_cap": 12,
     "direct_skip_duplicate_product": 3,
@@ -22120,21 +22124,21 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T13:20:51+02:00",
+   "at": "2027-01-01T13:25:48+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 1,
-    "fb_skipped_cap": 2,
-    "direct_grouped": 1
+    "lead_new.AmazonEgyptOffers": 1,
+    "lead_published.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -33690,6 +33694,14 @@
    "AmazonEgyptOffers/24870": {
     "h": "0fa4ff44b702a38c",
     "t": 1798802421.757079
+   },
+   "Mego_Reviews/35291": {
+    "h": "2b64d70d47b1158d",
+    "t": 1798802720.1282756
+   },
+   "AmazonEgyptOffers/24871": {
+    "h": "b246a8a5ca93df4f",
+    "t": 1798802720.1282756
    }
   },
   "done": {
@@ -53321,6 +53333,24 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35291": {
+    "t": 1798802720.1282756,
+    "deals": {
+     "B0FY753YH9": {
+      "seg": "4aee4def6512752b",
+      "price": 99.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24871": {
+    "t": 1798802720.1282756,
+    "deals": {
+     "B0D2Y2Z99J": {
+      "seg": "33fe616d40bb5d0a",
+      "price": 86.13
+     }
+    }
    }
   },
   "repairs": {
@@ -53360,28 +53390,6 @@
    }
   },
   "published": {
-   "4487": {
-    "fp": "شامبو وبلسم من تريسيميه للتحكم بالتجعد لمده 72|343.00",
-    "hash": "404678becebab1f0",
-    "t": 1798545329.9385033,
-    "asin": "B09FP18F2F",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09FP18F2F?psc=1&tag=offershunte0f-21",
-    "price": 343.0,
-    "list_price": 493.0,
-    "disc": 30
-   },
-   "4488": {
-    "fp": "نسكافيه لاتيه مثلج، 220 ملليلتر|12.00",
-    "hash": "c81b03d1f5d057e7",
-    "t": 1798545633.0913682,
-    "asin": "B0D1YJL38W",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D1YJL38W?tag=offershunte0f-21",
-    "price": 12.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4489": {
     "fp": null,
     "hash": "12ccd801c22ad03f",
@@ -58857,6 +58865,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/s?k=B0FTXRYST7%7CB089CX78BZ%7CB08WJJMDB6&rh=p_6%3AA1ZVRGNO5AYLOV&tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4987": {
+    "fp": "الويز وسادات ناعمه 2 في 1 من دريمزز|99.00",
+    "hash": "899241b9b5fccecc",
+    "t": 1798802720.1282756,
+    "asin": "B0FY753YH9",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FY753YH9?th=1&tag=offershunte0f-21",
+    "price": 99.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4988": {
+    "fp": "شريط سيلك بلاست من ميجو، عرض 5 سم|86.13",
+    "hash": "872968656d240523",
+    "t": 1798802720.1282756,
+    "asin": "B0D2Y2Z99J",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D2Y2Z99J?tag=offershunte0f-21",
+    "price": 86.13,
     "list_price": null,
     "disc": 0
    }
@@ -79964,6 +79994,35 @@
    "price": 84.99,
    "t": 1798802421.757079,
    "asin": "B09CF2TWZC"
+  },
+  "B0FY753YH9": {
+   "tokens": [
+    "الويز",
+    "وسادات",
+    "ناعمه",
+    "في",
+    "من",
+    "دريمزز"
+   ],
+   "price": 99.0,
+   "t": 1798802720.1282756,
+   "asin": "B0FY753YH9"
+  },
+  "B0D2Y2Z99J": {
+   "tokens": [
+    "شريط",
+    "سيلك",
+    "بلاست",
+    "من",
+    "ميجو",
+    "سم",
+    "وطول",
+    "57",
+    "متر"
+   ],
+   "price": 86.13,
+   "t": 1798802720.1282756,
+   "asin": "B0D2Y2Z99J"
   }
  },
  "price_history": {
