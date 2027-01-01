@@ -15755,6 +15755,14 @@
   "B0976FWMXR": {
    "price": 81.0,
    "t": 1798806929.2127461
+  },
+  "B0HRS95BL7": {
+   "price": 260.0,
+   "t": 1798808723.6079903
+  },
+  "B0D2XZ542G": {
+   "price": 481.23,
+   "t": 1798808740.5050793
   }
  },
  "fps": {
@@ -19412,15 +19420,12 @@
   "تكييف جري 2 25 حصان بارد ساخن موديل|34562.00": 1798804838.4320695,
   "تكييف جري انفرتر 1 5 حصان بارد فقط|21828.00": 1798804838.4320695,
   "بوكسر داخلي مريح للرجال من قطونيل|81.00": 1798806920.0806856,
-  "ضمان سنتين مدفوع الضريبيه|88888.00": 1798807841.2162635
+  "ضمان سنتين مدفوع الضريبيه|88888.00": 1798807841.2162635,
+  "شاحن 45 وات و gan موديل jr tcg13|260.00": 1798808719.0734818,
+  "جوارب طويله لمرضي السكري من ميجو، مقاس 42|481.23": 1798808719.0734818
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35169": 1798549249.0897229,
-   "AmazonEgyptOffers/24693": 1798549249.0897229,
-   "Deals3alMashy/20051": 1798549531.3706138,
-   "AmazonEgyptOffers/24694": 1798549531.3706138,
-   "AmazonEgyptOffers/24695": 1798549531.3706138,
    "EgyDiscounts/14672": 1798549830.4463534,
    "AmazonEgyptOffers/24696": 1798549830.4463534,
    "AmazonEgyptOffers/24698": 1798549830.4463534,
@@ -20069,7 +20074,10 @@
    "Mego_Reviews/35295": 1798806620.462451,
    "Mego_Reviews/35296": 1798806920.0806856,
    "EgyDiscounts/14768": 1798807841.2162635,
-   "EgyDiscounts/14769": 1798808421.5920773
+   "EgyDiscounts/14769": 1798808421.5920773,
+   "Mego_Reviews/35297": 1798808719.0734818,
+   "AmazonEgyptOffers/24872": 1798808719.0734818,
+   "AmazonEgyptOffers/24873": 1798808719.0734818
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22097,23 +22105,23 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 3660,
-    "lead_new.Mego_Reviews": 12,
-    "lead_read.Deals3alMashy": 3660,
+    "lead_read.Mego_Reviews": 3680,
+    "lead_new.Mego_Reviews": 13,
+    "lead_read.Deals3alMashy": 3680,
     "lead_new.Deals3alMashy": 7,
-    "lead_read.EgyDiscounts": 3254,
+    "lead_read.EgyDiscounts": 3270,
     "lead_new.EgyDiscounts": 7,
-    "lead_read.AmazonEgyptOffers": 3660,
-    "lead_new.AmazonEgyptOffers": 30,
-    "direct_image_source": 29,
+    "lead_read.AmazonEgyptOffers": 3680,
+    "lead_new.AmazonEgyptOffers": 33,
+    "direct_image_source": 31,
     "lead_published.Deals3alMashy": 5,
     "direct_grouped": 5,
-    "fb_skipped_cap": 30,
-    "lead_published.Mego_Reviews": 10,
-    "direct_single": 27,
-    "lead_published.AmazonEgyptOffers": 14,
-    "skip_on_channel": 7,
-    "direct_deferred_run_cap": 12,
+    "fb_skipped_cap": 32,
+    "lead_published.Mego_Reviews": 11,
+    "direct_single": 29,
+    "lead_published.AmazonEgyptOffers": 15,
+    "skip_on_channel": 8,
+    "direct_deferred_run_cap": 13,
     "direct_skip_duplicate_product": 4,
     "direct_skip_quiet": 1,
     "direct_split": 10,
@@ -22125,17 +22133,23 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T15:00:25+02:00",
+   "at": "2027-01-01T15:05:52+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 1,
-    "skip_on_channel": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 3,
+    "skip_on_channel": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -33731,6 +33745,18 @@
    "EgyDiscounts/14769": {
     "h": "03edb80b25f21613",
     "t": 1798808421.5920773
+   },
+   "Mego_Reviews/35297": {
+    "h": "6a2dfad5311eb352",
+    "t": 1798808719.0734818
+   },
+   "AmazonEgyptOffers/24872": {
+    "h": "5bf597fc3281bd35",
+    "t": 1798808719.0734818
+   },
+   "AmazonEgyptOffers/24873": {
+    "h": "3f9a8797e09e5f4e",
+    "t": 1798808719.0734818
    }
   },
   "done": {
@@ -53472,6 +53498,33 @@
       "price": 867.0
      }
     }
+   },
+   "Mego_Reviews/35297": {
+    "t": 1798808719.0734818,
+    "deals": {
+     "B0HRS95BL7": {
+      "seg": "99144ed1911d0be7",
+      "price": 260.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24872": {
+    "t": 1798808719.0734818,
+    "deals": {
+     "B0HRS95BL7": {
+      "seg": "40253e9bfe7f8e39",
+      "price": 260.09
+     }
+    }
+   },
+   "AmazonEgyptOffers/24873": {
+    "t": 1798808719.0734818,
+    "deals": {
+     "B0D2XZ542G": {
+      "seg": "301c207973f8508c",
+      "price": 481.23
+     }
+    }
    }
   },
   "repairs": {
@@ -53511,28 +53564,6 @@
    }
   },
   "published": {
-   "4495": {
-    "fp": "شريط اضاءه led من اكسوافا، مع مقبس كهربايي|197.00",
-    "hash": "8dbeb38628fd292d",
-    "t": 1798547742.3399804,
-    "asin": "B0H18F4F7S",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H18F4F7S?tag=offershunte0f-21",
-    "price": 197.0,
-    "list_price": 699.0,
-    "disc": 71
-   },
-   "4496": {
-    "fp": "بلوفر بيسيك برقبه دايريه وقصه عادي ه للرجال|299.00",
-    "hash": "509e4b5d19185626",
-    "t": 1798547742.3399804,
-    "asin": "B0BCYYW5LN",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BCYYW5LN?tag=offershunte0f-21",
-    "price": 299.0,
-    "list_price": 520.0,
-    "disc": 42
-   },
    "4497": {
     "fp": "جل ملابس اول رينول 2 كجم|99.00",
     "hash": "883c6c56472ed14a",
@@ -59008,6 +59039,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FQFK93TR?th=1&tag=offershunte0f-21",
     "price": 88888.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4995": {
+    "fp": "شاحن 45 وات و gan موديل jr tcg13|260.00",
+    "hash": "34e496c66f624d25",
+    "t": 1798808719.0734818,
+    "asin": "B0HRS95BL7",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HRS95BL7?th=1&tag=offershunte0f-21",
+    "price": 260.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4996": {
+    "fp": "جوارب طويله لمرضي السكري من ميجو، مقاس 42|481.23",
+    "hash": "0bcb9afaef867b28",
+    "t": 1798808719.0734818,
+    "asin": "B0D2XZ542G",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D2XZ542G?tag=offershunte0f-21",
+    "price": 481.23,
     "list_price": null,
     "disc": 0
    }
@@ -80200,6 +80253,43 @@
    "price": 88888.0,
    "t": 1798807841.2162635,
    "asin": "B0FQFK93TR"
+  },
+  "B0HRS95BL7": {
+   "tokens": [
+    "شاحن",
+    "45",
+    "وات",
+    "gan",
+    "موديل",
+    "jr",
+    "tcg13",
+    "مع",
+    "كابل",
+    "60w",
+    "من",
+    "joyroom"
+   ],
+   "price": 260.0,
+   "t": 1798808719.0734818,
+   "asin": "B0HRS95BL7"
+  },
+  "B0D2XZ542G": {
+   "tokens": [
+    "جوارب",
+    "طويله",
+    "لمرضي",
+    "السكري",
+    "من",
+    "ميجو",
+    "مقاس",
+    "42",
+    "44",
+    "من",
+    "اريكس"
+   ],
+   "price": 481.23,
+   "t": 1798808719.0734818,
+   "asin": "B0D2XZ542G"
   }
  },
  "price_history": {
