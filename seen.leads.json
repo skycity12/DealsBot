@@ -9141,8 +9141,8 @@
    "t": 1797324030.248525
   },
   "B0DZ2G9HZD": {
-   "price": 116.0,
-   "t": 1797324641.165667
+   "price": 99.0,
+   "t": 1798816840.8986127
   },
   "B0971JKDWD": {
    "price": 8028.0,
@@ -15807,6 +15807,10 @@
   "B091NXKJX7": {
    "price": 119.99,
    "t": 1798816229.9264655
+  },
+  "grp:32b5a0b98b33aedd": {
+   "price": 1.0,
+   "t": 1798816825.8840718
   }
  },
  "fps": {
@@ -19486,13 +19490,12 @@
   "قلايه هواييه مزدوجه 8 لتر 2500 وات موديل|5999.00": 1798814427.6291227,
   "قطاعه من تورنيدو ch 400b ابيض احمر 400|1049.00": 1798815319.3987577,
   "شامبو اطفال من جونسون 500 مل|119.99": 1798816222.338739,
-  "حليب للنمو نستوجين 200 جرام 1 3 سنوات|89.00": 1798816520.2740924
+  "حليب للنمو نستوجين 200 جرام 1 3 سنوات|89.00": 1798816520.2740924,
+  "فوط صحيه الويز 40 فوطه|99.00": 1798816820.4159598
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14677": 1798562731.247263,
-   "EgyDiscounts/14679": 1798557342.5896199,
-   "AmazonEgyptOffers/24705": 1798557644.394542,
    "Mego_Reviews/35173": 1798560628.615548,
    "EgyDiscounts/14680": 1798559428.528431,
    "Deals3alMashy/20067": 1798559729.8061674,
@@ -20145,7 +20148,9 @@
    "AmazonEgyptOffers/24886": 1798815319.3987577,
    "AmazonEgyptOffers/24887": 1798815319.3987577,
    "AmazonEgyptOffers/24888": 1798816222.338739,
-   "AmazonEgyptOffers/24889": 1798816520.2740924
+   "AmazonEgyptOffers/24889": 1798816520.2740924,
+   "Mego_Reviews/35309": 1798816820.4159598,
+   "AmazonEgyptOffers/24890": 1798816820.4159598
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22173,21 +22178,21 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4200,
-    "lead_new.Mego_Reviews": 25,
-    "lead_read.Deals3alMashy": 4200,
+    "lead_read.Mego_Reviews": 4220,
+    "lead_new.Mego_Reviews": 26,
+    "lead_read.Deals3alMashy": 4220,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 3702,
+    "lead_read.EgyDiscounts": 3719,
     "lead_new.EgyDiscounts": 11,
-    "lead_read.AmazonEgyptOffers": 4200,
-    "lead_new.AmazonEgyptOffers": 57,
-    "direct_image_source": 50,
+    "lead_read.AmazonEgyptOffers": 4220,
+    "lead_new.AmazonEgyptOffers": 58,
+    "direct_image_source": 52,
     "lead_published.Deals3alMashy": 8,
-    "direct_grouped": 7,
-    "fb_skipped_cap": 54,
-    "lead_published.Mego_Reviews": 19,
-    "direct_single": 51,
-    "lead_published.AmazonEgyptOffers": 24,
+    "direct_grouped": 8,
+    "fb_skipped_cap": 56,
+    "lead_published.Mego_Reviews": 20,
+    "direct_single": 52,
+    "lead_published.AmazonEgyptOffers": 25,
     "skip_on_channel": 30,
     "direct_deferred_run_cap": 27,
     "direct_skip_duplicate_product": 5,
@@ -22202,20 +22207,22 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T17:15:33+02:00",
+   "at": "2027-01-01T17:20:48+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 1,
     "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1
+    "direct_single": 1
    }
   },
   "block_log": [
@@ -33963,6 +33970,14 @@
    "AmazonEgyptOffers/24889": {
     "h": "cd7a5607c395cff2",
     "t": 1798816520.2740924
+   },
+   "Mego_Reviews/35309": {
+    "h": "b685ca90432d9844",
+    "t": 1798816820.4159598
+   },
+   "AmazonEgyptOffers/24890": {
+    "h": "7a6d0d780ea86888",
+    "t": 1798816820.4159598
    }
   },
   "done": {
@@ -54081,6 +54096,24 @@
       "price": 89.0
      }
     }
+   },
+   "Mego_Reviews/35309": {
+    "t": 1798816820.4159598,
+    "deals": {
+     "grp:32b5a0b98b33aedd": {
+      "seg": "b9ebe4e640485ab8",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24890": {
+    "t": 1798816820.4159598,
+    "deals": {
+     "B0DZ2G9HZD": {
+      "seg": "b6fbf0bf09d538a9",
+      "price": 99.0
+     }
+    }
    }
   },
   "repairs": {
@@ -54120,28 +54153,6 @@
    }
   },
   "published": {
-   "4521": {
-    "fp": "ماكينه صنع القهوه ديكا ستايل موديل ec 685|8399.00",
-    "hash": "90f3079744b53066",
-    "t": 1798553128.6802483,
-    "asin": "B0915K949D",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0915K949D?tag=offershunte0f-21",
-    "price": 8399.0,
-    "list_price": 14499.0,
-    "disc": 42
-   },
-   "4522": {
-    "fp": "واقي شمس من ميلاتايم بعامل حمايه 50 بتركيبه|149.00",
-    "hash": "c6ccac52d69c38fc",
-    "t": 1798553128.6802483,
-    "asin": "B0FNKMJ2GC",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FNKMJ2GC?tag=offershunte0f-21",
-    "price": 149.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4523": {
     "fp": "توب طبقه اساسيه سيلينا للنساء من سيلفي celina|182.00",
     "hash": "6a348536b08580d6",
@@ -59617,6 +59628,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08WJJH2RL?tag=offershunte0f-21",
     "price": 89.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5021": {
+    "fp": null,
+    "hash": "83be8fd12baf32f9",
+    "t": 1798816820.4159598,
+    "asin": "grp:32b5a0b98b33aedd",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=B0DZ2G9HZD%7CB00V75WDFC%7CB08Y8YMBGJ&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "5022": {
+    "fp": "فوط صحيه الويز 40 فوطه|99.00",
+    "hash": "e5674a49e9a58e2c",
+    "t": 1798816820.4159598,
+    "asin": "B0DZ2G9HZD",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DZ2G9HZD?th=1&tag=offershunte0f-21",
+    "price": 99.0,
     "list_price": null,
     "disc": 0
    }
@@ -81031,6 +81064,18 @@
    "price": 119.99,
    "t": 1798816222.338739,
    "asin": "B091NXKJX7"
+  },
+  "B0DZ2G9HZD": {
+   "tokens": [
+    "فوط",
+    "صحيه",
+    "الويز",
+    "40",
+    "فوطه"
+   ],
+   "price": 99.0,
+   "t": 1798816820.4159598,
+   "asin": "B0DZ2G9HZD"
   }
  },
  "price_history": {
