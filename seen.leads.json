@@ -1093,8 +1093,8 @@
    "t": 1795467957.3477046
   },
   "B0FCK5JGJ6": {
-   "price": 2779.0,
-   "t": 1795474790.3572114
+   "price": 2002.31,
+   "t": 1798810527.6582375
   },
   "B0FHQR4SB5": {
    "price": 839.0,
@@ -19444,7 +19444,8 @@
   "شويبس كانز 320 مل|12.00": 1798809621.87843,
   "طقم حلل جرانيت جلوري، 11قطعه، 9 5 كجم،|4999.00": 1798809933.172627,
   "كوتشي لايت ريسر 4 0 من اديداس بنعل|2065.00": 1798810219.534838,
-  "منظف ارضيات مع بقوه الاكسجين ومنظف الملابس ضد|128.00": 1798810219.534838
+  "منظف ارضيات مع بقوه الاكسجين ومنظف الملابس ضد|128.00": 1798810219.534838,
+  "حذاء لايت ريسر 4 0 رجالي من اديداس|2002.31": 1798810518.713706
  },
  "leads": {
   "posts": {
@@ -20099,7 +20100,12 @@
    "Mego_Reviews/35298": 1798809933.172627,
    "Mego_Reviews/35299": 1798809933.172627,
    "Mego_Reviews/35300": 1798810219.534838,
-   "Deals3alMashy/20326": 1798810219.534838
+   "Deals3alMashy/20326": 1798810219.534838,
+   "Deals3alMashy/20327": 1798810518.713706,
+   "Deals3alMashy/20328": 1798810518.713706,
+   "Deals3alMashy/20329": 1798810518.713706,
+   "AmazonEgyptOffers/24880": 1798810518.713706,
+   "AmazonEgyptOffers/24881": 1798810518.713706
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22127,22 +22133,22 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 3780,
+    "lead_read.Mego_Reviews": 3800,
     "lead_new.Mego_Reviews": 16,
-    "lead_read.Deals3alMashy": 3780,
-    "lead_new.Deals3alMashy": 9,
-    "lead_read.EgyDiscounts": 3350,
+    "lead_read.Deals3alMashy": 3800,
+    "lead_new.Deals3alMashy": 12,
+    "lead_read.EgyDiscounts": 3366,
     "lead_new.EgyDiscounts": 7,
-    "lead_read.AmazonEgyptOffers": 3780,
-    "lead_new.AmazonEgyptOffers": 40,
-    "direct_image_source": 39,
+    "lead_read.AmazonEgyptOffers": 3800,
+    "lead_new.AmazonEgyptOffers": 42,
+    "direct_image_source": 40,
     "lead_published.Deals3alMashy": 6,
     "direct_grouped": 7,
-    "fb_skipped_cap": 39,
+    "fb_skipped_cap": 40,
     "lead_published.Mego_Reviews": 14,
-    "direct_single": 35,
-    "lead_published.AmazonEgyptOffers": 19,
-    "skip_on_channel": 9,
+    "direct_single": 36,
+    "lead_published.AmazonEgyptOffers": 20,
+    "skip_on_channel": 13,
     "direct_deferred_run_cap": 15,
     "direct_skip_duplicate_product": 4,
     "direct_skip_quiet": 1,
@@ -22155,22 +22161,21 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T15:30:51+02:00",
+   "at": "2027-01-01T15:35:33+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "lead_published.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 3,
+    "skip_on_channel": 4,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 1
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -33818,6 +33823,26 @@
    "Deals3alMashy/20326": {
     "h": "7263377c25ffed2b",
     "t": 1798810219.534838
+   },
+   "Deals3alMashy/20327": {
+    "h": "65bfdf46cb8e7596",
+    "t": 1798810518.713706
+   },
+   "Deals3alMashy/20328": {
+    "h": "1eeb189d7c0ce77e",
+    "t": 1798810518.713706
+   },
+   "Deals3alMashy/20329": {
+    "h": "a09f0e6c791e8ad1",
+    "t": 1798810518.713706
+   },
+   "AmazonEgyptOffers/24880": {
+    "h": "feea2a2d87658237",
+    "t": 1798810518.713706
+   },
+   "AmazonEgyptOffers/24881": {
+    "h": "4f36478ffa855df9",
+    "t": 1798810518.713706
    }
   },
   "done": {
@@ -53680,6 +53705,51 @@
       "price": 128.0
      }
     }
+   },
+   "Deals3alMashy/20327": {
+    "t": 1798810518.713706,
+    "deals": {
+     "B0BPS4RNWW": {
+      "seg": "764a3cec7aa1a250",
+      "price": 6999.0
+     }
+    }
+   },
+   "Deals3alMashy/20328": {
+    "t": 1798810518.713706,
+    "deals": {
+     "B08CVSN8T1": {
+      "seg": "db8738394658bfe5",
+      "price": 250.0
+     }
+    }
+   },
+   "Deals3alMashy/20329": {
+    "t": 1798810518.713706,
+    "deals": {
+     "B0CTKFNLL9": {
+      "seg": "6201ed80d13ffec1",
+      "price": 75.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24880": {
+    "t": 1798810518.713706,
+    "deals": {
+     "B0D967CXLX": {
+      "seg": "5909c68ab76a045f",
+      "price": 71.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24881": {
+    "t": 1798810518.713706,
+    "deals": {
+     "B0FCK5JGJ6": {
+      "seg": "1afba17eb51ba032",
+      "price": 2002.31
+     }
+    }
    }
   },
   "repairs": {
@@ -53719,17 +53789,6 @@
    }
   },
   "published": {
-   "4505": {
-    "fp": "فرشاه مجفف ومصفف شعر كهرباييه وان ستيب 3|249.00",
-    "hash": "87b435728acf0334",
-    "t": 1798549249.0897229,
-    "asin": "B0FKHPTJ8P",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FKHPTJ8P?tag=offershunte0f-21",
-    "price": 249.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4506": {
     "fp": "بلش سايل ذا تشيك اوف ات برايحه الزنجبيل|1365.00",
     "hash": "14aaeb1031d16e01",
@@ -59218,6 +59277,17 @@
     "price": 128.0,
     "list_price": 191.0,
     "disc": 32
+   },
+   "5005": {
+    "fp": "حذاء لايت ريسر 4 0 رجالي من اديداس|2002.31",
+    "hash": "6b1a44f291af839d",
+    "t": 1798810518.713706,
+    "asin": "B0FCK5JGJ6",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FCK5JGJ6?tag=offershunte0f-21",
+    "price": 2002.31,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -80502,6 +80572,21 @@
    "price": 2065.0,
    "t": 1798810219.534838,
    "asin": "B0DHGKKN2Q"
+  },
+  "B0FCK5JGJ6": {
+   "tokens": [
+    "حذاء",
+    "لايت",
+    "ريسر",
+    "رجالي",
+    "من",
+    "اديداس",
+    "مقاس",
+    "45"
+   ],
+   "price": 2002.31,
+   "t": 1798810518.713706,
+   "asin": "B0FCK5JGJ6"
   }
  },
  "price_history": {
