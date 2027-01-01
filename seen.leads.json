@@ -14965,8 +14965,8 @@
    "t": 1798632034.8211033
   },
   "B0H8ZRRZXV": {
-   "price": 44.65,
-   "t": 1798632937.4082432
+   "price": 37.5,
+   "t": 1798836929.3947873
   },
   "B0F6NC5TGM": {
    "price": 95.0,
@@ -19684,14 +19684,11 @@
   "عوامه ماييه قابله للنفخ من بلاستيك بي في|133.00": 1798834830.2714334,
   "معطر جو بخاخ من فريدا، تشيل اوت 460|58.00": 1798836024.8210638,
   "غلايه برايم تك 1 7 لتر 1500 واط|499.00": 1798836024.8210638,
-  "قلايه هواييه 1550 وات سعه 4 لتر من|3348.00": 1798836334.2603111
+  "قلايه هواييه 1550 وات سعه 4 لتر من|3348.00": 1798836334.2603111,
+  "لبن بيتي 0 9 لتر|37.50": 1798836921.8863623
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20129": 1798577427.0115118,
-   "Deals3alMashy/20130": 1798577427.0115118,
-   "Mego_Reviews/35185": 1798577727.6947303,
-   "Mego_Reviews/35186": 1798577727.6947303,
    "Mego_Reviews/35187": 1798578034.177666,
    "Deals3alMashy/20131": 1798578034.177666,
    "Deals3alMashy/20134": 1798578034.177666,
@@ -20303,7 +20300,9 @@
    "Deals3alMashy/20336": 1798835420.6695056,
    "Deals3alMashy/20337": 1798836024.8210638,
    "Mego_Reviews/35327": 1798836334.2603111,
-   "EgyDiscounts/14793": 1798836334.2603111
+   "EgyDiscounts/14793": 1798836334.2603111,
+   "Mego_Reviews/35328": 1798836921.8863623,
+   "EgyDiscounts/14794": 1798836921.8863623
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22331,22 +22330,22 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 5560,
-    "lead_new.Mego_Reviews": 47,
-    "lead_read.Deals3alMashy": 5560,
+    "lead_read.Mego_Reviews": 5580,
+    "lead_new.Mego_Reviews": 48,
+    "lead_read.Deals3alMashy": 5580,
     "lead_new.Deals3alMashy": 23,
-    "lead_read.EgyDiscounts": 4974,
-    "lead_new.EgyDiscounts": 42,
-    "lead_read.AmazonEgyptOffers": 5560,
+    "lead_read.EgyDiscounts": 4994,
+    "lead_new.EgyDiscounts": 43,
+    "lead_read.AmazonEgyptOffers": 5580,
     "lead_new.AmazonEgyptOffers": 102,
-    "direct_image_source": 89,
+    "direct_image_source": 90,
     "lead_published.Deals3alMashy": 12,
     "direct_grouped": 11,
-    "fb_skipped_cap": 106,
-    "lead_published.Mego_Reviews": 34,
-    "direct_single": 100,
+    "fb_skipped_cap": 107,
+    "lead_published.Mego_Reviews": 35,
+    "direct_single": 101,
     "lead_published.AmazonEgyptOffers": 40,
-    "skip_on_channel": 65,
+    "skip_on_channel": 66,
     "direct_deferred_run_cap": 50,
     "direct_skip_duplicate_product": 7,
     "direct_skip_quiet": 1,
@@ -22361,14 +22360,19 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T22:50:24+02:00",
+   "at": "2027-01-01T22:55:40+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "skip_on_channel": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -34418,6 +34422,14 @@
    "EgyDiscounts/14793": {
     "h": "d84009a05b1fb7cf",
     "t": 1798836334.2603111
+   },
+   "Mego_Reviews/35328": {
+    "h": "aa296663f744471f",
+    "t": 1798836921.8863623
+   },
+   "EgyDiscounts/14794": {
+    "h": "caf953ca4e15bf29",
+    "t": 1798836921.8863623
    }
   },
   "done": {
@@ -55266,6 +55278,24 @@
       "price": 3348.0
      }
     }
+   },
+   "Mego_Reviews/35328": {
+    "t": 1798836921.8863623,
+    "deals": {
+     "B0H8ZRRZXV": {
+      "seg": "20b607232790f5e0",
+      "price": 37.5
+     }
+    }
+   },
+   "EgyDiscounts/14794": {
+    "t": 1798836921.8863623,
+    "deals": {
+     "B0H8ZRRZXV": {
+      "seg": "33e04ae3ab447a87",
+      "price": 38.0
+     }
+    }
    }
   },
   "repairs": {
@@ -55305,17 +55335,6 @@
    }
   },
   "published": {
-   "4574": {
-    "fp": "طاسه قلي هواييه ميكانيكيه من ميديا، سعه 4|2999.00",
-    "hash": "1cd0b7e37af816f9",
-    "t": 1798568145.7615921,
-    "asin": "B0CVNH19PJ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CVNH19PJ?th=1&psc=1&tag=offershunte0f-21",
-    "price": 2999.0,
-    "list_price": 4999.0,
-    "disc": 40
-   },
    "4575": {
     "fp": "شنطه رياضيه شبكيه متينه وانيقه من فورس، شنطه|299.00",
     "hash": "b4b646d64d9f4c5f",
@@ -60802,6 +60821,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CQVST8JP?tag=offershunte0f-21",
     "price": 3348.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5074": {
+    "fp": "لبن بيتي 0 9 لتر|37.50",
+    "hash": "7984705b27f1f056",
+    "t": 1798836921.8863623,
+    "asin": "B0H8ZRRZXV",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H8ZRRZXV?tag=offershunte0f-21",
+    "price": 37.5,
     "list_price": null,
     "disc": 0
    }
@@ -78267,15 +78297,12 @@
   },
   "B0H8ZRRZXV": {
    "tokens": [
-    "حليب",
-    "كومبي",
-    "من",
+    "لبن",
     "بيتي",
-    "900",
-    "مل"
+    "لتر"
    ],
-   "price": 44.65,
-   "t": 1798632929.4977126,
+   "price": 37.5,
+   "t": 1798836921.8863623,
    "asin": "B0H8ZRRZXV"
   },
   "B00KK6QFTE": {
