@@ -457,8 +457,8 @@
    "t": 1795345738.0228305
   },
   "B0FM4GVBJ2": {
-   "price": 5849.1,
-   "t": 1795797662.7928066
+   "price": 5999.0,
+   "t": 1798814433.8164163
   },
   "B015QFJ4IC": {
    "price": 11499.0,
@@ -19474,13 +19474,12 @@
   "لوشن الشمس للاطفال وللبشره الحساسه بحمايه عاليه 50|261.00": 1798812920.0161746,
   "مشترك كهرباء يونيفرسال|371.00": 1798813216.4039073,
   "مشترك طاقه 3 منافذ من اي لوك|119.00": 1798813518.8975742,
-  "لو مقاسك 40|1834.00": 1798813819.2790956
+  "لو مقاسك 40|1834.00": 1798813819.2790956,
+  "قلايه هواييه مزدوجه 8 لتر 2500 وات موديل|5999.00": 1798814427.6291227
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20062": 1798554933.692028,
    "Mego_Reviews/35171": 1798555840.9923897,
-   "Deals3alMashy/20063": 1798555229.2447555,
    "Deals3alMashy/20064": 1798555533.9153461,
    "Deals3alMashy/20065": 1798555533.9153461,
    "Deals3alMashy/20066": 1798555533.9153461,
@@ -20134,7 +20133,9 @@
    "AmazonEgyptOffers/24884": 1798813216.4039073,
    "Mego_Reviews/35304": 1798813518.8975742,
    "Mego_Reviews/35305": 1798813819.2790956,
-   "Mego_Reviews/35306": 1798814119.7000089
+   "Mego_Reviews/35306": 1798814119.7000089,
+   "Mego_Reviews/35307": 1798814427.6291227,
+   "Mego_Reviews/35308": 1798814427.6291227
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22162,40 +22163,47 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4040,
-    "lead_new.Mego_Reviews": 23,
-    "lead_read.Deals3alMashy": 4040,
+    "lead_read.Mego_Reviews": 4060,
+    "lead_new.Mego_Reviews": 25,
+    "lead_read.Deals3alMashy": 4060,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 3566,
+    "lead_read.EgyDiscounts": 3583,
     "lead_new.EgyDiscounts": 11,
-    "lead_read.AmazonEgyptOffers": 4040,
+    "lead_read.AmazonEgyptOffers": 4060,
     "lead_new.AmazonEgyptOffers": 52,
     "direct_image_source": 47,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 7,
-    "fb_skipped_cap": 51,
-    "lead_published.Mego_Reviews": 18,
-    "direct_single": 47,
+    "fb_skipped_cap": 52,
+    "lead_published.Mego_Reviews": 19,
+    "direct_single": 48,
     "lead_published.AmazonEgyptOffers": 21,
-    "skip_on_channel": 27,
+    "skip_on_channel": 28,
     "direct_deferred_run_cap": 27,
-    "direct_skip_duplicate_product": 4,
+    "direct_skip_duplicate_product": 5,
     "direct_skip_quiet": 1,
-    "direct_split": 38,
+    "direct_split": 42,
     "direct_skip_review": 6,
     "direct_skip_no_product": 1,
-    "direct_image_source_split": 7,
+    "direct_image_source_split": 8,
     "lead_published.EgyDiscounts": 7,
-    "direct_skip_duplicate_caption": 3,
+    "direct_skip_duplicate_caption": 4,
     "direct_edited_reprocess": 1
    }
   },
   "last_run": {
-   "at": "2027-01-01T16:35:22+02:00",
+   "at": "2027-01-01T16:40:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
+    "lead_new.Mego_Reviews": 2,
+    "direct_split": 4,
+    "direct_skip_duplicate_product": 1,
     "skip_on_channel": 1,
+    "direct_image_source_split": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "direct_skip_duplicate_caption": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
@@ -33921,6 +33929,14 @@
    "Mego_Reviews/35306": {
     "h": "99561529fcd0f3c5",
     "t": 1798814119.7000089
+   },
+   "Mego_Reviews/35307": {
+    "h": "0082c996ae2245cc",
+    "t": 1798814427.6291227
+   },
+   "Mego_Reviews/35308": {
+    "h": "dc8f30ed487e4f58",
+    "t": 1798814427.6291227
    }
   },
   "done": {
@@ -53973,6 +53989,32 @@
       "price": 299.0
      }
     }
+   },
+   "Mego_Reviews/35307": {
+    "t": 1798814427.6291227,
+    "deals": {
+     "B0DGF9NGNT": {
+      "seg": "1746e970f0b3e4c7",
+      "price": 1649.0
+     },
+     "B09LMNRMB5": {
+      "seg": "0239e9480a369082",
+      "price": 589.0
+     }
+    }
+   },
+   "Mego_Reviews/35308": {
+    "t": 1798814427.6291227,
+    "deals": {
+     "B0FM4GVBJ2": {
+      "seg": "c65325b1af898f80",
+      "price": 5999.0
+     },
+     "B0DXLJL5K6": {
+      "seg": "e6e495056e0b937a",
+      "price": 5999.0
+     }
+    }
    }
   },
   "repairs": {
@@ -54012,17 +54054,6 @@
    }
   },
   "published": {
-   "4517": {
-    "fp": null,
-    "hash": "6e7c91213a35a8a8",
-    "t": 1798551933.3365455,
-    "asin": "grp:49c441c9ea018dc3",
-    "img": "source",
-    "link": "https://www.amazon.eg/-/ar/promotion/psp/A1Q4VRGQD00451?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4518": {
     "fp": "طقم 5 اقلام بسن رفيع بريما برونزو ،|28.00",
     "hash": "3896b41747add7bf",
@@ -59509,6 +59540,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FCHVDGCQ?th=1&psc=1&tag=offershunte0f-21",
     "price": 1834.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5017": {
+    "fp": "قلايه هواييه مزدوجه 8 لتر 2500 وات موديل|5999.00",
+    "hash": "fa8c2d3eb167b3cc",
+    "t": 1798814427.6291227,
+    "asin": "B0FM4GVBJ2",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FM4GVBJ2?tag=offershunte0f-21",
+    "price": 5999.0,
     "list_price": null,
     "disc": 0
    }
@@ -80881,6 +80923,24 @@
    "price": 1834.0,
    "t": 1798813819.2790956,
    "asin": "B0FCHVDGCQ"
+  },
+  "B0FM4GVBJ2": {
+   "tokens": [
+    "قلايه",
+    "هواييه",
+    "مزدوجه",
+    "لتر",
+    "2500",
+    "وات",
+    "موديل",
+    "thf",
+    "2508du",
+    "من",
+    "تورنيدو"
+   ],
+   "price": 5999.0,
+   "t": 1798814427.6291227,
+   "asin": "B0FM4GVBJ2"
   }
  },
  "price_history": {
