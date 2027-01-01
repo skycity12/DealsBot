@@ -15787,6 +15787,10 @@
   "B0B3DVX3RH": {
    "price": 261.0,
    "t": 1798812939.8346188
+  },
+  "B09X63C672": {
+   "price": 371.0,
+   "t": 1798813222.5039098
   }
  },
  "fps": {
@@ -19459,7 +19463,8 @@
   "اقراص غساله الاطباق دايموند بلس 30 4 من|317.00": 1798812622.9102037,
   "شامبو الارجان وجوز الهند للشعر الجاف والتالف 350|80.00": 1798812622.9102037,
   "واقي شمس من ميلاتايم ، 150 مليلتر|149.00": 1798812920.0161746,
-  "لوشن الشمس للاطفال وللبشره الحساسه بحمايه عاليه 50|261.00": 1798812920.0161746
+  "لوشن الشمس للاطفال وللبشره الحساسه بحمايه عاليه 50|261.00": 1798812920.0161746,
+  "مشترك كهرباء يونيفرسال|371.00": 1798813216.4039073
  },
  "leads": {
   "posts": {
@@ -20115,7 +20120,10 @@
    "Deals3alMashy/20332": 1798812322.753309,
    "Mego_Reviews/35302": 1798812622.9102037,
    "Mego_Reviews/35303": 1798812920.0161746,
-   "EgyDiscounts/14770": 1798812920.0161746
+   "EgyDiscounts/14770": 1798812920.0161746,
+   "AmazonEgyptOffers/24882": 1798813216.4039073,
+   "AmazonEgyptOffers/24883": 1798813216.4039073,
+   "AmazonEgyptOffers/24884": 1798813216.4039073
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22143,22 +22151,22 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 3960,
+    "lead_read.Mego_Reviews": 3980,
     "lead_new.Mego_Reviews": 20,
-    "lead_read.Deals3alMashy": 3960,
+    "lead_read.Deals3alMashy": 3980,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 3498,
+    "lead_read.EgyDiscounts": 3515,
     "lead_new.EgyDiscounts": 11,
-    "lead_read.AmazonEgyptOffers": 3960,
-    "lead_new.AmazonEgyptOffers": 49,
-    "direct_image_source": 44,
+    "lead_read.AmazonEgyptOffers": 3980,
+    "lead_new.AmazonEgyptOffers": 52,
+    "direct_image_source": 45,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 7,
-    "fb_skipped_cap": 48,
+    "fb_skipped_cap": 49,
     "lead_published.Mego_Reviews": 16,
-    "direct_single": 44,
-    "lead_published.AmazonEgyptOffers": 20,
-    "skip_on_channel": 24,
+    "direct_single": 45,
+    "lead_published.AmazonEgyptOffers": 21,
+    "skip_on_channel": 26,
     "direct_deferred_run_cap": 27,
     "direct_skip_duplicate_product": 4,
     "direct_skip_quiet": 1,
@@ -22172,25 +22180,21 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T16:15:49+02:00",
+   "at": "2027-01-01T16:20:29+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 6,
-    "skip_on_channel": 5,
-    "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 3,
-    "direct_deferred_run_cap": 3
+    "skip_on_channel": 2,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -33886,6 +33890,18 @@
    "EgyDiscounts/14770": {
     "h": "2361154c9bf6e74e",
     "t": 1798812920.0161746
+   },
+   "AmazonEgyptOffers/24882": {
+    "h": "f25a2c396f1cd647",
+    "t": 1798813216.4039073
+   },
+   "AmazonEgyptOffers/24883": {
+    "h": "b3af982767b13f5e",
+    "t": 1798813216.4039073
+   },
+   "AmazonEgyptOffers/24884": {
+    "h": "83bd83f942432ce2",
+    "t": 1798813216.4039073
    }
   },
   "done": {
@@ -53884,6 +53900,33 @@
       "price": 149.0
      }
     }
+   },
+   "AmazonEgyptOffers/24882": {
+    "t": 1798813216.4039073,
+    "deals": {
+     "B0FNKMJ2GC": {
+      "seg": "e809c08bcf6141dc",
+      "price": 149.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24883": {
+    "t": 1798813216.4039073,
+    "deals": {
+     "B09X63C672": {
+      "seg": "4b289046db94e4e3",
+      "price": 371.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24884": {
+    "t": 1798813216.4039073,
+    "deals": {
+     "B0BTMJ6S8J": {
+      "seg": "127d6b30546abb04",
+      "price": 119.0
+     }
+    }
    }
   },
   "repairs": {
@@ -53923,17 +53966,6 @@
    }
   },
   "published": {
-   "4514": {
-    "fp": "مغرفه قهوه 7 بوصه مع مشبك كيس، قياس|199.00",
-    "hash": "6801501adb7fa54d",
-    "t": 1798550729.4582477,
-    "asin": "B086GK6WGC",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B086GK6WGC?psc=1&tag=offershunte0f-21",
-    "price": 199.0,
-    "list_price": 295.0,
-    "disc": 32
-   },
    "4515": {
     "fp": "منظف ارضيات مع بقوه الاكسجين ومنظف الملابس ضد|115.00",
     "hash": "4ef9ac855224efc4",
@@ -59420,6 +59452,17 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0B3DVX3RH?th=1&tag=offershunte0f-21",
     "price": 261.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5014": {
+    "fp": "مشترك كهرباء يونيفرسال|371.00",
+    "hash": "b24383ae02681de4",
+    "t": 1798813216.4039073,
+    "asin": "B09X63C672",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09X63C672?th=1&tag=offershunte0f-21",
+    "price": 371.0,
     "list_price": null,
     "disc": 0
    }
@@ -80759,6 +80802,16 @@
    "price": 261.0,
    "t": 1798812920.0161746,
    "asin": "B0B3DVX3RH"
+  },
+  "B09X63C672": {
+   "tokens": [
+    "مشترك",
+    "كهرباء",
+    "يونيفرسال"
+   ],
+   "price": 371.0,
+   "t": 1798813216.4039073,
+   "asin": "B09X63C672"
   }
  },
  "price_history": {
