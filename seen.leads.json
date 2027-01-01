@@ -14822,7 +14822,7 @@
   },
   "B0FRN772YC": {
    "price": 368.0,
-   "t": 1798581336.5067246
+   "t": 1798821945.2179737
   },
   "B091DJ8LC5": {
    "price": 1318.0,
@@ -15839,6 +15839,10 @@
   "B0D6BTL98H": {
    "price": 310.0,
    "t": 1798821625.690438
+  },
+  "B0H4G84JVR": {
+   "price": 271.0,
+   "t": 1798821955.234172
   }
  },
  "fps": {
@@ -19210,7 +19214,7 @@
   "نظام مراقبه نسبه الجلوكوز في الدم الترا لايف|177.93": 1798580744.680678,
   "دقيق فول سوداني عضوي من ايزيس، وزن 500|35.97": 1798580744.680678,
   "ارز مصري من المطبخ 1 كيلو جرام|32.79": 1798581041.1788054,
-  "طقم عشاء مصنوع من الزجاج يتضمن كوبين و3|368.00": 1798581329.5622501,
+  "طقم عشاء مصنوع من الزجاج يتضمن كوبين و3|368.00": 1798821937.891764,
   "مروحه ستاند من كاسل من كاسل، لون ابيض،|1318.00": 1798581329.5622501,
   "بنص سعرها|768.00": 1798581644.4263368,
   "جل لتغذيه وتهديه البشره من جلامور 50 جرام|77.00": 1798581931.0447054,
@@ -19529,11 +19533,11 @@
   "سخان مياه كهربايي ريلاكس من فريش 50 لتر|3070.00": 1798821042.3786137,
   "مسحوق اريال جل 3 6 لتر|289.00": 1798821320.392819,
   "مصباح تخييم منزلي عصري يعمل بالبطاريه|310.00": 1798821619.2872994,
-  "هايسينس موقد مدمج 90 سم غاز امان كامل|11825.00": 1798821619.2872994
+  "هايسينس موقد مدمج 90 سم غاز امان كامل|11825.00": 1798821619.2872994,
+  "تيشرت شبابي من اكتيڤ|271.00": 1798821937.891764
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14677": 1798562731.247263,
    "Mego_Reviews/35177": 1798563325.994069,
    "EgyDiscounts/14685": 1798563629.1887312,
    "EgyDiscounts/14686": 1798564233.1231937,
@@ -20190,7 +20194,9 @@
    "AmazonEgyptOffers/24897": 1798821320.392819,
    "AmazonEgyptOffers/24898": 1798821320.392819,
    "AmazonEgyptOffers/24899": 1798821619.2872994,
-   "AmazonEgyptOffers/24900": 1798821619.2872994
+   "AmazonEgyptOffers/24900": 1798821619.2872994,
+   "AmazonEgyptOffers/24901": 1798821937.891764,
+   "AmazonEgyptOffers/24902": 1798821937.891764
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22218,21 +22224,21 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4540,
+    "lead_read.Mego_Reviews": 4560,
     "lead_new.Mego_Reviews": 30,
-    "lead_read.Deals3alMashy": 4540,
+    "lead_read.Deals3alMashy": 4560,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 3991,
+    "lead_read.EgyDiscounts": 4008,
     "lead_new.EgyDiscounts": 21,
-    "lead_read.AmazonEgyptOffers": 4540,
-    "lead_new.AmazonEgyptOffers": 69,
-    "direct_image_source": 61,
+    "lead_read.AmazonEgyptOffers": 4560,
+    "lead_new.AmazonEgyptOffers": 71,
+    "direct_image_source": 63,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 8,
-    "fb_skipped_cap": 66,
+    "fb_skipped_cap": 68,
     "lead_published.Mego_Reviews": 23,
-    "direct_single": 62,
-    "lead_published.AmazonEgyptOffers": 31,
+    "direct_single": 64,
+    "lead_published.AmazonEgyptOffers": 33,
     "skip_on_channel": 39,
     "direct_deferred_run_cap": 28,
     "direct_skip_duplicate_product": 5,
@@ -22248,7 +22254,7 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T18:40:46+02:00",
+   "at": "2027-01-01T18:46:02+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -34101,6 +34107,14 @@
    "AmazonEgyptOffers/24900": {
     "h": "4041e63821b8ab36",
     "t": 1798821619.2872994
+   },
+   "AmazonEgyptOffers/24901": {
+    "h": "f8e9429a1419b2f7",
+    "t": 1798821937.891764
+   },
+   "AmazonEgyptOffers/24902": {
+    "h": "362d328517357de4",
+    "t": 1798821937.891764
    }
   },
   "done": {
@@ -54425,6 +54439,24 @@
       "price": 11825.0
      }
     }
+   },
+   "AmazonEgyptOffers/24901": {
+    "t": 1798821937.891764,
+    "deals": {
+     "B0FRN772YC": {
+      "seg": "3e71c255084a77d6",
+      "price": 368.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24902": {
+    "t": 1798821937.891764,
+    "deals": {
+     "B0H4G84JVR": {
+      "seg": "4a1eb258a9f55788",
+      "price": 271.0
+     }
+    }
    }
   },
   "repairs": {
@@ -54464,28 +54496,6 @@
    }
   },
   "published": {
-   "4533": {
-    "fp": "معطر جو ماجيك ماكسيل|36.00",
-    "hash": "40570b975b223d29",
-    "t": 1798556130.1484077,
-    "asin": "B08WJN65HC",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B08WJN65HC?tag=offershunte0f-21",
-    "price": 36.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4534": {
-    "fp": "ساعه جست كافالي الاصليه ستانلس ستيل للنساء موديل|8209.00",
-    "hash": "0ce441a3e8323e86",
-    "t": 1798557342.5896199,
-    "asin": "B08WBRBPQL",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WBRBPQL?tag=offershunte0f-21",
-    "price": 8209.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4535": {
     "fp": "زيت الطهي من حلوا، زيت نباتي مخلوط في|762.00",
     "hash": "d343937bd563a50f",
@@ -59961,6 +59971,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DPDLXT1W?tag=offershunte0f-21",
     "price": 11825.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5033": {
+    "fp": "طقم عشاء مصنوع من الزجاج يتضمن كوبين و3|368.00",
+    "hash": "62f907ad78246867",
+    "t": 1798821937.891764,
+    "asin": "B0FRN772YC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FRN772YC?tag=offershunte0f-21",
+    "price": 368.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5034": {
+    "fp": "تيشرت شبابي من اكتيڤ|271.00",
+    "hash": "683a7483d6cc4dbe",
+    "t": 1798821937.891764,
+    "asin": "B0H4G84JVR",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0H4G84JVR?th=1&psc=1&tag=offershunte0f-21",
+    "price": 271.0,
     "list_price": null,
     "disc": 0
    }
@@ -76808,13 +76840,10 @@
     "من",
     "جلوك",
     "ازرق",
-    "شفاف",
-    "موديل",
-    "gg",
-    "1076"
+    "شفاف"
    ],
    "price": 368.0,
-   "t": 1798581329.5622501,
+   "t": 1798821937.891764,
    "asin": "B0FRN772YC"
   },
   "B091DJ8LC5": {
@@ -81497,6 +81526,17 @@
    "price": 310.0,
    "t": 1798821619.2872994,
    "asin": "B0D6BTL98H"
+  },
+  "B0H4G84JVR": {
+   "tokens": [
+    "تيشرت",
+    "شبابي",
+    "من",
+    "اكتيڤ"
+   ],
+   "price": 271.0,
+   "t": 1798821937.891764,
+   "asin": "B0H4G84JVR"
   }
  },
  "price_history": {
