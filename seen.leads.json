@@ -2545,8 +2545,8 @@
    "t": 1796078802.9107432
   },
   "B08WJQ2LM6": {
-   "price": 702.0,
-   "t": 1798639558.9461014
+   "price": 779.0,
+   "t": 1798818942.4165916
   },
   "B0932QJ2JZ": {
    "price": 3899.0,
@@ -15819,6 +15819,10 @@
   "B0GWMG7XMS": {
    "price": 2999.0,
    "t": 1798818025.203677
+  },
+  "B0H8429X31": {
+   "price": 11199.0,
+   "t": 1798818928.5128593
   }
  },
  "fps": {
@@ -19501,14 +19505,14 @@
   "حليب للنمو نستوجين 200 جرام 1 3 سنوات|89.00": 1798816520.2740924,
   "فوط صحيه الويز 40 فوطه|99.00": 1798816820.4159598,
   "بيبسي كولا مشروب غازي، علبه 355 مل|12.50": 1798817419.0182364,
-  "بيركس طقم 10 مستطيل|2999.00": 1798818019.0430477
+  "بيركس طقم 10 مستطيل|2999.00": 1798818019.0430477,
+  "موبايل infinix hot 70 نسخه ال 6 رام|11199.00": 1798818919.9721055,
+  "مجموعه مسحوق تنظيف لغساله الاطباق من فينيش، 1|779.00": 1798818919.9721055
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14677": 1798562731.247263,
    "Mego_Reviews/35173": 1798560628.615548,
-   "Deals3alMashy/20067": 1798559729.8061674,
-   "Deals3alMashy/20068": 1798559729.8061674,
    "Mego_Reviews/35174": 1798560334.0185893,
    "Deals3alMashy/20069": 1798560628.615548,
    "Deals3alMashy/20070": 1798560628.615548,
@@ -20167,7 +20171,9 @@
    "Mego_Reviews/35310": 1798818019.0430477,
    "EgyDiscounts/14774": 1798818319.9993083,
    "EgyDiscounts/14775": 1798818019.0430477,
-   "EgyDiscounts/14776": 1798818627.1725643
+   "EgyDiscounts/14776": 1798818627.1725643,
+   "EgyDiscounts/14777": 1798818919.9721055,
+   "AmazonEgyptOffers/24892": 1798818919.9721055
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22195,48 +22201,55 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4340,
+    "lead_read.Mego_Reviews": 4360,
     "lead_new.Mego_Reviews": 28,
-    "lead_read.Deals3alMashy": 4340,
+    "lead_read.Deals3alMashy": 4360,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 3821,
-    "lead_new.EgyDiscounts": 19,
-    "lead_read.AmazonEgyptOffers": 4340,
-    "lead_new.AmazonEgyptOffers": 59,
-    "direct_image_source": 54,
+    "lead_read.EgyDiscounts": 3838,
+    "lead_new.EgyDiscounts": 20,
+    "lead_read.AmazonEgyptOffers": 4360,
+    "lead_new.AmazonEgyptOffers": 61,
+    "direct_image_source": 55,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 8,
-    "fb_skipped_cap": 58,
+    "fb_skipped_cap": 60,
     "lead_published.Mego_Reviews": 21,
-    "direct_single": 54,
-    "lead_published.AmazonEgyptOffers": 26,
+    "direct_single": 56,
+    "lead_published.AmazonEgyptOffers": 27,
     "skip_on_channel": 35,
-    "direct_deferred_run_cap": 27,
+    "direct_deferred_run_cap": 28,
     "direct_skip_duplicate_product": 5,
     "direct_skip_quiet": 1,
-    "direct_split": 46,
-    "direct_skip_review": 8,
+    "direct_split": 48,
+    "direct_skip_review": 9,
     "direct_skip_no_product": 4,
-    "direct_image_source_split": 8,
-    "lead_published.EgyDiscounts": 7,
+    "direct_image_source_split": 9,
+    "lead_published.EgyDiscounts": 8,
     "direct_skip_duplicate_caption": 4,
     "direct_edited_reprocess": 4,
     "direct_skip_fingerprint": 1
    }
   },
   "last_run": {
-   "at": "2027-01-01T17:50:31+02:00",
+   "at": "2027-01-01T17:55:50+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "direct_edited_reprocess": 1,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 1,
-    "direct_skip_no_product": 1,
+    "direct_split": 2,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_skip_review": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_deferred_run_cap": 1
    }
   },
   "block_log": [
@@ -34024,6 +34037,14 @@
    "EgyDiscounts/14776": {
     "h": "95d49a14b1c286c8",
     "t": 1798818627.1725643
+   },
+   "EgyDiscounts/14777": {
+    "h": "539d852d7bdf8fad",
+    "t": 1798818919.9721055
+   },
+   "AmazonEgyptOffers/24892": {
+    "h": "1a799b99f8761f63",
+    "t": 1798818919.9721055
    }
   },
   "done": {
@@ -54223,6 +54244,28 @@
       "price": null
      }
     }
+   },
+   "EgyDiscounts/14777": {
+    "t": 1798818919.9721055,
+    "deals": {
+     "B0H8429X31": {
+      "seg": "d352da40b6baa528",
+      "price": 11199.0
+     },
+     "B0H83X8MGX": {
+      "seg": "bf4148007c8c510f",
+      "price": 11750.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24892": {
+    "t": 1798818919.9721055,
+    "deals": {
+     "B08WJQ2LM6": {
+      "seg": "e2433fd91494d5a4",
+      "price": 779.0
+     }
+    }
    }
   },
   "repairs": {
@@ -54262,28 +54305,6 @@
    }
   },
   "published": {
-   "4525": {
-    "fp": "طقم ملابس داخليه ساده للرجال|181.00",
-    "hash": "75a1b80fbb00f129",
-    "t": 1798554030.2740357,
-    "asin": "B0FX7YQDDW",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FX7YQDDW?th=1&psc=1&tag=offershunte0f-21",
-    "price": 181.0,
-    "list_price": 278.0,
-    "disc": 34
-   },
-   "4526": {
-    "fp": "جل اكسجين باور من فيلفيتا 3 لتر|135.00",
-    "hash": "2615b0861daec1ab",
-    "t": 1798555229.2447555,
-    "asin": "B08WJMM3N2",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJMM3N2?th=1&tag=offershunte0f-21",
-    "price": 135.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4527": {
     "fp": "جهاز طهي الارز المعدني سعه 2 8 لتر|2719.00",
     "hash": "d250b5a1f7532baa",
@@ -59761,6 +59782,28 @@
     "price": 2999.0,
     "list_price": null,
     "disc": 0
+   },
+   "5025": {
+    "fp": "موبايل infinix hot 70 نسخه ال 6 رام|11199.00",
+    "hash": "44ae4da48bce44cc",
+    "t": 1798818919.9721055,
+    "asin": "B0H8429X31",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0H8429X31?th=1&tag=offershunte0f-21",
+    "price": 11199.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5026": {
+    "fp": "مجموعه مسحوق تنظيف لغساله الاطباق من فينيش، 1|779.00",
+    "hash": "9cc618eaf2142ca7",
+    "t": 1798818919.9721055,
+    "asin": "B08WJQ2LM6",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJQ2LM6?th=1&tag=offershunte0f-21",
+    "price": 779.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -61363,11 +61406,10 @@
     "الاطباق",
     "من",
     "فينيش",
-    "كجم",
-    "قطع"
+    "كجم"
    ],
-   "price": 702.0,
-   "t": 1798639531.6043658,
+   "price": 779.0,
+   "t": 1798818919.9721055,
    "asin": "B08WJQ2LM6"
   },
   "B093GQJ1X4": {
@@ -81210,6 +81252,22 @@
    "price": 2999.0,
    "t": 1798818019.0430477,
    "asin": "B0GWMG7XMS"
+  },
+  "B0H8429X31": {
+   "tokens": [
+    "موبايل",
+    "infinix",
+    "hot",
+    "70",
+    "نسخه",
+    "ال",
+    "رام",
+    "128",
+    "جيجا"
+   ],
+   "price": 11199.0,
+   "t": 1798818919.9721055,
+   "asin": "B0H8429X31"
   }
  },
  "price_history": {
