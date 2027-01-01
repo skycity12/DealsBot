@@ -5581,8 +5581,8 @@
    "t": 1796579774.225065
   },
   "B0D87F5DLF": {
-   "price": 1700.79,
-   "t": 1796579802.283409
+   "price": 1598.0,
+   "t": 1798828484.8200896
   },
   "B0H1HBDMQC": {
    "price": 153.8,
@@ -19615,14 +19615,11 @@
   "ماوس سلكي rapoo n200 بضمان سنه|90.00": 1798826439.875734,
   "كابل ugreen cat6 ethernet بطول 5 متر|129.00": 1798826439.875734,
   "كابل ugreen cat8 s ftp rj45 ethernet موديل|233.00": 1798826720.5724783,
-  "تورنيدو مكواه بخار ستاند 1650 1960 واط، طاوله|4999.00": 1798827622.4096465
+  "تورنيدو مكواه بخار ستاند 1650 1960 واط، طاوله|4999.00": 1798827622.4096465,
+  "بروتين مصل اللبن ريد ريكس بيج واي 1020|1598.00": 1798828479.305517
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35182": 1798569031.9974613,
-   "Deals3alMashy/20099": 1798569031.9974613,
-   "Deals3alMashy/20100": 1798569031.9974613,
-   "Deals3alMashy/20101": 1798569031.9974613,
    "Deals3alMashy/20102": 1798569326.6390226,
    "EgyDiscounts/14688": 1798569326.6390226,
    "AmazonEgyptOffers/24714": 1798569326.6390226,
@@ -20267,7 +20264,8 @@
    "AmazonEgyptOffers/24910": 1798827622.4096465,
    "AmazonEgyptOffers/24911": 1798827622.4096465,
    "AmazonEgyptOffers/24912": 1798827929.9650948,
-   "EgyDiscounts/14785": 1798828228.9282362
+   "EgyDiscounts/14785": 1798828228.9282362,
+   "Mego_Reviews/35323": 1798828479.305517
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22295,20 +22293,20 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4980,
-    "lead_new.Mego_Reviews": 42,
-    "lead_read.Deals3alMashy": 4980,
+    "lead_read.Mego_Reviews": 5000,
+    "lead_new.Mego_Reviews": 43,
+    "lead_read.Deals3alMashy": 5000,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 4402,
+    "lead_read.EgyDiscounts": 4421,
     "lead_new.EgyDiscounts": 31,
-    "lead_read.AmazonEgyptOffers": 4980,
+    "lead_read.AmazonEgyptOffers": 5000,
     "lead_new.AmazonEgyptOffers": 88,
-    "direct_image_source": 78,
+    "direct_image_source": 79,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 9,
-    "fb_skipped_cap": 86,
-    "lead_published.Mego_Reviews": 30,
-    "direct_single": 82,
+    "fb_skipped_cap": 87,
+    "lead_published.Mego_Reviews": 31,
+    "direct_single": 83,
     "lead_published.AmazonEgyptOffers": 39,
     "skip_on_channel": 50,
     "direct_deferred_run_cap": 37,
@@ -22325,15 +22323,18 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T20:30:31+02:00",
+   "at": "2027-01-01T20:34:53+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 1,
-    "skip_on_channel": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -34291,6 +34292,10 @@
    "EgyDiscounts/14785": {
     "h": "c24345a6adf7e237",
     "t": 1798828228.9282362
+   },
+   "Mego_Reviews/35323": {
+    "h": "2e6f12d8a9d956b1",
+    "t": 1798828479.305517
    }
   },
   "done": {
@@ -54892,6 +54897,15 @@
       "price": 160.0
      }
     }
+   },
+   "Mego_Reviews/35323": {
+    "t": 1798828479.305517,
+    "deals": {
+     "B0D87F5DLF": {
+      "seg": "637cc44b57e606d1",
+      "price": 1598.0
+     }
+    }
    }
   },
   "repairs": {
@@ -54931,17 +54945,6 @@
    }
   },
   "published": {
-   "4554": {
-    "fp": null,
-    "hash": "1eddcdc61e0c250b",
-    "t": 1798564233.1231937,
-    "asin": "grp:c54369648563fc2f",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=Diva+Shower+Gel+4+Liter&rh=p_36%3A26000-26500%2Cp_123%3A18619658%2Cp_6%3AA1ZVRGNO5AYLOV&dc=&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4555": {
     "fp": "ارز مصري من الضحي 1 كجم|35.00",
     "hash": "7f621433309a905f",
@@ -60430,6 +60433,17 @@
     "price": 4999.0,
     "list_price": null,
     "disc": 0
+   },
+   "5054": {
+    "fp": "بروتين مصل اللبن ريد ريكس بيج واي 1020|1598.00",
+    "hash": "d918d1125209553c",
+    "t": 1798828479.305517,
+    "asin": "B0D87F5DLF",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D87F5DLF?tag=offershunte0f-21",
+    "price": 1598.0,
+    "list_price": 2890.0,
+    "disc": 44
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -82177,6 +82191,23 @@
    "price": 4999.0,
    "t": 1798827622.4096465,
    "asin": "B0F199GFHV"
+  },
+  "B0D87F5DLF": {
+   "tokens": [
+    "بروتين",
+    "مصل",
+    "اللبن",
+    "ريد",
+    "ريكس",
+    "بيج",
+    "واي",
+    "1020",
+    "جم",
+    "فراوله"
+   ],
+   "price": 1598.0,
+   "t": 1798828479.305517,
+   "asin": "B0D87F5DLF"
   }
  },
  "price_history": {
