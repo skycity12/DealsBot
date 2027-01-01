@@ -6193,8 +6193,8 @@
    "t": 1796665549.4185202
   },
   "B08WJM8JS7": {
-   "price": 1439.0,
-   "t": 1797777876.9966867
+   "price": 1199.0,
+   "t": 1798809088.2964175
   },
   "B097DXZ5B8": {
    "price": 73155.0,
@@ -15763,6 +15763,10 @@
   "B0D2XZ542G": {
    "price": 481.23,
    "t": 1798808740.5050793
+  },
+  "grp:1b82a35b7e76114e": {
+   "price": 1.0,
+   "t": 1798809046.7407925
   }
  },
  "fps": {
@@ -19422,14 +19426,11 @@
   "بوكسر داخلي مريح للرجال من قطونيل|81.00": 1798806920.0806856,
   "ضمان سنتين مدفوع الضريبيه|88888.00": 1798807841.2162635,
   "شاحن 45 وات و gan موديل jr tcg13|260.00": 1798808719.0734818,
-  "جوارب طويله لمرضي السكري من ميجو، مقاس 42|481.23": 1798808719.0734818
+  "جوارب طويله لمرضي السكري من ميجو، مقاس 42|481.23": 1798808719.0734818,
+  "مفرمه متعدده الاستخدامات مولينيت 3 في 1 500|1199.00": 1798809037.3093936
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14672": 1798549830.4463534,
-   "AmazonEgyptOffers/24696": 1798549830.4463534,
-   "AmazonEgyptOffers/24698": 1798549830.4463534,
-   "AmazonEgyptOffers/24699": 1798549830.4463534,
    "Deals3alMashy/20052": 1798550129.0931797,
    "Deals3alMashy/20053": 1798550129.0931797,
    "Deals3alMashy/20054": 1798550430.2889504,
@@ -20077,7 +20078,10 @@
    "EgyDiscounts/14769": 1798808421.5920773,
    "Mego_Reviews/35297": 1798808719.0734818,
    "AmazonEgyptOffers/24872": 1798808719.0734818,
-   "AmazonEgyptOffers/24873": 1798808719.0734818
+   "AmazonEgyptOffers/24873": 1798808719.0734818,
+   "Deals3alMashy/20325": 1798809037.3093936,
+   "AmazonEgyptOffers/24874": 1798809037.3093936,
+   "AmazonEgyptOffers/24875": 1798809037.3093936
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22105,22 +22109,22 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 3680,
+    "lead_read.Mego_Reviews": 3700,
     "lead_new.Mego_Reviews": 13,
-    "lead_read.Deals3alMashy": 3680,
-    "lead_new.Deals3alMashy": 7,
-    "lead_read.EgyDiscounts": 3270,
+    "lead_read.Deals3alMashy": 3700,
+    "lead_new.Deals3alMashy": 8,
+    "lead_read.EgyDiscounts": 3286,
     "lead_new.EgyDiscounts": 7,
-    "lead_read.AmazonEgyptOffers": 3680,
-    "lead_new.AmazonEgyptOffers": 33,
-    "direct_image_source": 31,
+    "lead_read.AmazonEgyptOffers": 3700,
+    "lead_new.AmazonEgyptOffers": 35,
+    "direct_image_source": 33,
     "lead_published.Deals3alMashy": 5,
-    "direct_grouped": 5,
-    "fb_skipped_cap": 32,
+    "direct_grouped": 6,
+    "fb_skipped_cap": 33,
     "lead_published.Mego_Reviews": 11,
-    "direct_single": 29,
-    "lead_published.AmazonEgyptOffers": 15,
-    "skip_on_channel": 8,
+    "direct_single": 30,
+    "lead_published.AmazonEgyptOffers": 17,
+    "skip_on_channel": 9,
     "direct_deferred_run_cap": 13,
     "direct_skip_duplicate_product": 4,
     "direct_skip_quiet": 1,
@@ -22133,23 +22137,22 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T15:05:52+02:00",
+   "at": "2027-01-01T15:11:34+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 16,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3,
-    "skip_on_channel": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_deferred_run_cap": 1
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_grouped": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -33757,6 +33760,18 @@
    "AmazonEgyptOffers/24873": {
     "h": "3f9a8797e09e5f4e",
     "t": 1798808719.0734818
+   },
+   "Deals3alMashy/20325": {
+    "h": "4932c2f0adba51e1",
+    "t": 1798809037.3093936
+   },
+   "AmazonEgyptOffers/24874": {
+    "h": "f97a8a4549528bc2",
+    "t": 1798809037.3093936
+   },
+   "AmazonEgyptOffers/24875": {
+    "h": "6e465e14a226309d",
+    "t": 1798809037.3093936
    }
   },
   "done": {
@@ -53525,6 +53540,33 @@
       "price": 481.23
      }
     }
+   },
+   "Deals3alMashy/20325": {
+    "t": 1798809037.3093936,
+    "deals": {
+     "B0CYLVY99Y": {
+      "seg": "6044a50761d68de8",
+      "price": 1892.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24874": {
+    "t": 1798809037.3093936,
+    "deals": {
+     "grp:1b82a35b7e76114e": {
+      "seg": "4bff780123cb1ee8",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24875": {
+    "t": 1798809037.3093936,
+    "deals": {
+     "B08WJM8JS7": {
+      "seg": "6bed1b2e38c2747d",
+      "price": 1199.0
+     }
+    }
    }
   },
   "repairs": {
@@ -53564,28 +53606,6 @@
    }
   },
   "published": {
-   "4497": {
-    "fp": "جل ملابس اول رينول 2 كجم|99.00",
-    "hash": "883c6c56472ed14a",
-    "t": 1798548028.9094253,
-    "asin": "B09TPZ29YR",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B09TPZ29YR?tag=offershunte0f-21",
-    "price": 99.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4498": {
-    "fp": "ايفلين كوزمتيكس كريم مرطب احترافي للوجه بعامل حمايه|239.00",
-    "hash": "37d295694300f5af",
-    "t": 1798548028.9094253,
-    "asin": "B0D6724631",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D6724631?tag=offershunte0f-21",
-    "price": 239.0,
-    "list_price": 499.0,
-    "disc": 52
-   },
    "4499": {
     "fp": "ديفاكتو تيشرت بولو كاجوال للنساء بقصه ضيقه واكمام|240.00",
     "hash": "2299113a19e5e2fa",
@@ -59061,6 +59081,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0D2XZ542G?tag=offershunte0f-21",
     "price": 481.23,
+    "list_price": null,
+    "disc": 0
+   },
+   "4997": {
+    "fp": null,
+    "hash": "5a3ee78be40d2704",
+    "t": 1798809037.3093936,
+    "asin": "grp:1b82a35b7e76114e",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=B0CGRNX16Y%7CB08YY2SR1K%7CB09DVYFS39B0FHKWMXN8%7CB07MVY1KJF&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "4998": {
+    "fp": "مفرمه متعدده الاستخدامات مولينيت 3 في 1 500|1199.00",
+    "hash": "2a8a69e419b0028f",
+    "t": 1798809037.3093936,
+    "asin": "B08WJM8JS7",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJM8JS7?th=1&tag=offershunte0f-21",
+    "price": 1199.0,
     "list_price": null,
     "disc": 0
    }
@@ -80290,6 +80332,22 @@
    "price": 481.23,
    "t": 1798808719.0734818,
    "asin": "B0D2XZ542G"
+  },
+  "B08WJM8JS7": {
+   "tokens": [
+    "مفرمه",
+    "متعدده",
+    "الاستخدامات",
+    "مولينيت",
+    "في",
+    "500",
+    "وات",
+    "500",
+    "مل"
+   ],
+   "price": 1199.0,
+   "t": 1798809037.3093936,
+   "asin": "B08WJM8JS7"
   }
  },
  "price_history": {
