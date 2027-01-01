@@ -6629,8 +6629,8 @@
    "t": 1796748346.2648716
   },
   "B0GSKTWZYH": {
-   "price": 20922.0,
-   "t": 1797493532.5948145
+   "price": 21828.0,
+   "t": 1798804858.4895363
   },
   "B0FN3N9T14": {
    "price": 576.0,
@@ -15743,6 +15743,10 @@
   "B0D2Y2Z99J": {
    "price": 86.13,
    "t": 1798802740.4640517
+  },
+  "B0GSKYT9P2": {
+   "price": 34562.0,
+   "t": 1798804845.2340534
   }
  },
  "fps": {
@@ -19396,14 +19400,12 @@
   "مربي بنكهه التين من فيتراك، وزن 850 جم|66.99": 1798802128.78998,
   "قهوه تركيه متوسطه التحميص من ابو عوف، 100|84.99": 1798802421.757079,
   "الويز وسادات ناعمه 2 في 1 من دريمزز|99.00": 1798802720.1282756,
-  "شريط سيلك بلاست من ميجو، عرض 5 سم|86.13": 1798802720.1282756
+  "شريط سيلك بلاست من ميجو، عرض 5 سم|86.13": 1798802720.1282756,
+  "تكييف جري 2 25 حصان بارد ساخن موديل|34562.00": 1798804838.4320695,
+  "تكييف جري انفرتر 1 5 حصان بارد فقط|21828.00": 1798804838.4320695
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20038": 1798545329.9385033,
-   "Deals3alMashy/20039": 1798545329.9385033,
-   "AmazonEgyptOffers/24688": 1798545633.0913682,
-   "AmazonEgyptOffers/24689": 1798545633.0913682,
    "Mego_Reviews/35167": 1798546234.471415,
    "Deals3alMashy/20040": 1798547131.278424,
    "Deals3alMashy/20041": 1798547131.278424,
@@ -20067,7 +20069,8 @@
    "AmazonEgyptOffers/24870": 1798802421.757079,
    "Mego_Reviews/35291": 1798802720.1282756,
    "AmazonEgyptOffers/24871": 1798802720.1282756,
-   "EgyDiscounts/14765": 1798803919.5490985
+   "EgyDiscounts/14765": 1798803919.5490985,
+   "EgyDiscounts/14766": 1798804838.4320695
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22095,39 +22098,46 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 3400,
+    "lead_read.Mego_Reviews": 3420,
     "lead_new.Mego_Reviews": 8,
-    "lead_read.Deals3alMashy": 3400,
+    "lead_read.Deals3alMashy": 3420,
     "lead_new.Deals3alMashy": 7,
-    "lead_read.EgyDiscounts": 3046,
-    "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 3400,
+    "lead_read.EgyDiscounts": 3062,
+    "lead_new.EgyDiscounts": 5,
+    "lead_read.AmazonEgyptOffers": 3420,
     "lead_new.AmazonEgyptOffers": 30,
     "direct_image_source": 26,
     "lead_published.Deals3alMashy": 5,
     "direct_grouped": 3,
-    "fb_skipped_cap": 24,
+    "fb_skipped_cap": 26,
     "lead_published.Mego_Reviews": 7,
-    "direct_single": 23,
+    "direct_single": 25,
     "lead_published.AmazonEgyptOffers": 14,
     "skip_on_channel": 5,
     "direct_deferred_run_cap": 12,
     "direct_skip_duplicate_product": 3,
     "direct_skip_quiet": 1,
-    "direct_split": 2,
+    "direct_split": 4,
     "direct_skip_review": 2,
-    "direct_skip_no_product": 1
+    "direct_skip_no_product": 1,
+    "direct_image_source_split": 2,
+    "lead_published.EgyDiscounts": 2
    }
   },
   "last_run": {
-   "at": "2027-01-01T13:55:22+02:00",
+   "at": "2027-01-01T14:01:05+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 17,
-    "lead_new.EgyDiscounts": 0,
+    "lead_read.EgyDiscounts": 16,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
+    "direct_image_source_split": 2,
+    "lead_published.EgyDiscounts": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -33697,6 +33707,10 @@
    "EgyDiscounts/14765": {
     "h": "270120b51a1e369e",
     "t": 1798803919.5490985
+   },
+   "EgyDiscounts/14766": {
+    "h": "6fff6a347b41ed11",
+    "t": 1798804838.4320695
    }
   },
   "done": {
@@ -53355,6 +53369,19 @@
       "price": 500.0
      }
     }
+   },
+   "EgyDiscounts/14766": {
+    "t": 1798804838.4320695,
+    "deals": {
+     "B0GSKYT9P2": {
+      "seg": "3858fbd2f87ce3c6",
+      "price": 34562.0
+     },
+     "B0GSKTWZYH": {
+      "seg": "74118a56f437dc20",
+      "price": 21828.0
+     }
+    }
    }
   },
   "repairs": {
@@ -53394,28 +53421,6 @@
    }
   },
   "published": {
-   "4489": {
-    "fp": null,
-    "hash": "12ccd801c22ad03f",
-    "t": 1798545633.0913682,
-    "asin": "grp:d78fdab008b67f7d",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=B0BLLXC7GX%7CB0CLDWVKZY%7CB0CLDWWZ27%7CB0CLDYDY7B%7CB0FLB37HLS%7CB0FLBB4L1X&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&hidden-keywords=B0BLLXC7GX%7CB0CLDWVKZY%7CB0CLDWWZ27%7CB0CLDYDY7B%7CB0FLB37HLS%7CB0FLBB4L1X&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
-   "4490": {
-    "fp": "سويت شيرت للاولاد من اندورا|161.00",
-    "hash": "28f8e607d25baeeb",
-    "t": 1798546234.471415,
-    "asin": "B0G6GCYLHF",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0G6GCYLHF?th=1&psc=1&tag=offershunte0f-21",
-    "price": 161.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4491": {
     "fp": "قهوه تركي وسط بالحبهان من توركيش كوفي، حجم|145.00",
     "hash": "7136797c6c0027c0",
@@ -58891,6 +58896,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0D2Y2Z99J?tag=offershunte0f-21",
     "price": 86.13,
+    "list_price": null,
+    "disc": 0
+   },
+   "4989": {
+    "fp": "تكييف جري 2 25 حصان بارد ساخن موديل|34562.00",
+    "hash": "c4338879262c16f8",
+    "t": 1798804838.4320695,
+    "asin": "B0GSKYT9P2",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0GSKYT9P2?th=1&tag=offershunte0f-21",
+    "price": 34562.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4990": {
+    "fp": "تكييف جري انفرتر 1 5 حصان بارد فقط|21828.00",
+    "hash": "740bd4f7be1bbafc",
+    "t": 1798804838.4320695,
+    "asin": "B0GSKTWZYH",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0GSKTWZYH?th=1&tag=offershunte0f-21",
+    "price": 21828.0,
     "list_price": null,
     "disc": 0
    }
@@ -80027,6 +80054,38 @@
    "price": 86.13,
    "t": 1798802720.1282756,
    "asin": "B0D2Y2Z99J"
+  },
+  "B0GSKYT9P2": {
+   "tokens": [
+    "تكييف",
+    "جري",
+    "25",
+    "حصان",
+    "بارد",
+    "ساخن",
+    "موديل",
+    "gwh18atdxb",
+    "k6dna1b"
+   ],
+   "price": 34562.0,
+   "t": 1798804838.4320695,
+   "asin": "B0GSKYT9P2"
+  },
+  "B0GSKTWZYH": {
+   "tokens": [
+    "تكييف",
+    "جري",
+    "انفرتر",
+    "حصان",
+    "بارد",
+    "فقط",
+    "موديل",
+    "gwc12atbxb",
+    "k6dna1a"
+   ],
+   "price": 21828.0,
+   "t": 1798804838.4320695,
+   "asin": "B0GSKTWZYH"
   }
  },
  "price_history": {
