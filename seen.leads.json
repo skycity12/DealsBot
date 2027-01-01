@@ -15871,6 +15871,10 @@
   "B0GQZGJ2YT": {
    "price": 194.0,
    "t": 1798823143.6997683
+  },
+  "B0DWSYPSVH": {
+   "price": 97.0,
+   "t": 1798823428.5016496
   }
  },
  "fps": {
@@ -19570,13 +19574,11 @@
   "بوتاجاز هوفر بلت ان 90 60 5 شعله|12919.00": 1798822838.5400283,
   "او اكس اي منعم معطر مركز 1 5|149.00": 1798822838.5400283,
   "هيرو عسل زهور الموالح 650 جم|149.00": 1798823120.1405537,
-  "جونيور بطانيه اطفال مطبوعه بالكامل للبنات البيبي، ابيض|194.00": 1798823120.1405537
+  "جونيور بطانيه اطفال مطبوعه بالكامل للبنات البيبي، ابيض|194.00": 1798823120.1405537,
+  "تشيرت رياضي حريمي|97.00": 1798823421.0828063
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14686": 1798564233.1231937,
-   "AmazonEgyptOffers/24706": 1798564233.1231937,
-   "AmazonEgyptOffers/24707": 1798564233.1231937,
    "Deals3alMashy/20078": 1798564528.1065562,
    "Deals3alMashy/20079": 1798564528.1065562,
    "Deals3alMashy/20080": 1798564837.7353265,
@@ -20239,7 +20241,9 @@
    "EgyDiscounts/14780": 1798822838.5400283,
    "AmazonEgyptOffers/24907": 1798822838.5400283,
    "AmazonEgyptOffers/24908": 1798823120.1405537,
-   "AmazonEgyptOffers/24909": 1798823120.1405537
+   "AmazonEgyptOffers/24909": 1798823120.1405537,
+   "Mego_Reviews/35314": 1798823421.0828063,
+   "EgyDiscounts/14781": 1798823421.0828063
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22267,22 +22271,22 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4640,
-    "lead_new.Mego_Reviews": 31,
-    "lead_read.Deals3alMashy": 4640,
+    "lead_read.Mego_Reviews": 4660,
+    "lead_new.Mego_Reviews": 32,
+    "lead_read.Deals3alMashy": 4660,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 4080,
-    "lead_new.EgyDiscounts": 23,
-    "lead_read.AmazonEgyptOffers": 4640,
+    "lead_read.EgyDiscounts": 4098,
+    "lead_new.EgyDiscounts": 24,
+    "lead_read.AmazonEgyptOffers": 4660,
     "lead_new.AmazonEgyptOffers": 85,
-    "direct_image_source": 70,
+    "direct_image_source": 71,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 8,
-    "fb_skipped_cap": 76,
-    "lead_published.Mego_Reviews": 24,
-    "direct_single": 72,
+    "fb_skipped_cap": 77,
+    "lead_published.Mego_Reviews": 25,
+    "direct_single": 73,
     "lead_published.AmazonEgyptOffers": 38,
-    "skip_on_channel": 41,
+    "skip_on_channel": 42,
     "direct_deferred_run_cap": 35,
     "direct_skip_duplicate_product": 5,
     "direct_skip_quiet": 1,
@@ -22297,20 +22301,21 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T19:05:51+02:00",
+   "at": "2027-01-01T19:10:39+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "skip_on_channel": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "direct_image_source": 2,
-    "lead_published.AmazonEgyptOffers": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -34198,6 +34203,14 @@
    "AmazonEgyptOffers/24909": {
     "h": "ec65f3815684acde",
     "t": 1798823120.1405537
+   },
+   "Mego_Reviews/35314": {
+    "h": "5ad0b57c34e8db49",
+    "t": 1798823421.0828063
+   },
+   "EgyDiscounts/14781": {
+    "h": "6d3bb12c2aeceee1",
+    "t": 1798823421.0828063
    }
   },
   "done": {
@@ -54634,6 +54647,24 @@
       "price": 194.0
      }
     }
+   },
+   "Mego_Reviews/35314": {
+    "t": 1798823421.0828063,
+    "deals": {
+     "B0DWSYPSVH": {
+      "seg": "2b10f892f5766ba8",
+      "price": 97.0
+     }
+    }
+   },
+   "EgyDiscounts/14781": {
+    "t": 1798823421.0828063,
+    "deals": {
+     "B0F4DCJ7K6": {
+      "seg": "95bb969de92fc150",
+      "price": 22999.0
+     }
+    }
    }
   },
   "repairs": {
@@ -54673,17 +54704,6 @@
    }
   },
   "published": {
-   "4543": {
-    "fp": "كيلو سكر زمزم|29.00",
-    "hash": "70c925c91f851907",
-    "t": 1798560334.0185893,
-    "asin": "B018QZ9HHM",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B018QZ9HHM?th=1&tag=offershunte0f-21",
-    "price": 29.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4544": {
     "fp": "فرشاه اسنان كهرباييه سونيك نيكومي usb قابله لاعاده|182.00",
     "hash": "b3ab8829f351932c",
@@ -60170,6 +60190,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0GQZGJ2YT?tag=offershunte0f-21",
     "price": 194.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5043": {
+    "fp": "تشيرت رياضي حريمي|97.00",
+    "hash": "6019c6d685f542c0",
+    "t": 1798823421.0828063,
+    "asin": "B0DWSYPSVH",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DWSYPSVH?th=1&psc=1&tag=offershunte0f-21",
+    "price": 97.0,
     "list_price": null,
     "disc": 0
    }
@@ -81812,6 +81843,16 @@
    "price": 194.0,
    "t": 1798823120.1405537,
    "asin": "B0GQZGJ2YT"
+  },
+  "B0DWSYPSVH": {
+   "tokens": [
+    "تشيرت",
+    "رياضي",
+    "حريمي"
+   ],
+   "price": 97.0,
+   "t": 1798823421.0828063,
+   "asin": "B0DWSYPSVH"
   }
  },
  "price_history": {
