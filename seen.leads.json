@@ -2317,8 +2317,8 @@
    "t": 1796043332.8559098
   },
   "B0HJ9SHXBS": {
-   "price": 115224.56,
-   "t": 1796044537.765673
+   "price": 109999.0,
+   "t": 1798796727.8855727
   },
   "B0GJMDZXHH": {
    "price": 444.0,
@@ -19349,7 +19349,8 @@
   "بيبي ليس مكواه موجات عميقه طلاء سيراميك، 3|2637.32": 1798761023.6823463,
   "مرتبه بسوست من كونيج دتوتشي ماتراتزن|7248.78": 1798761337.477518,
   "جهاز قياس السكر يويل 660|143.00": 1798792518.3490047,
-  "مناديل وايت 500 منديل 3 طبقات عبوه 3|71.00": 1798796119.4181669
+  "مناديل وايت 500 منديل 3 طبقات عبوه 3|71.00": 1798796119.4181669,
+  "موبايل apple iphone 18 pro max، 256 جيجابايت،|109999.00": 1798796721.4397364
  },
  "leads": {
   "posts": {
@@ -20014,7 +20015,8 @@
    "AmazonEgyptOffers/24859": 1798766447.4397979,
    "Mego_Reviews/35285": 1798781136.8969822,
    "Mego_Reviews/35286": 1798792518.3490047,
-   "Mego_Reviews/35287": 1798796119.4181669
+   "Mego_Reviews/35287": 1798796119.4181669,
+   "Mego_Reviews/35288": 1798796721.4397364
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22042,20 +22044,20 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 2840,
-    "lead_new.Mego_Reviews": 4,
-    "lead_read.Deals3alMashy": 2840,
+    "lead_read.Mego_Reviews": 2860,
+    "lead_new.Mego_Reviews": 5,
+    "lead_read.Deals3alMashy": 2860,
     "lead_new.Deals3alMashy": 7,
-    "lead_read.EgyDiscounts": 2556,
+    "lead_read.EgyDiscounts": 2574,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 2840,
+    "lead_read.AmazonEgyptOffers": 2860,
     "lead_new.AmazonEgyptOffers": 14,
-    "direct_image_source": 13,
+    "direct_image_source": 14,
     "lead_published.Deals3alMashy": 5,
     "direct_grouped": 1,
-    "fb_skipped_cap": 12,
-    "lead_published.Mego_Reviews": 3,
-    "direct_single": 12,
+    "fb_skipped_cap": 13,
+    "lead_published.Mego_Reviews": 4,
+    "direct_single": 13,
     "lead_published.AmazonEgyptOffers": 5,
     "skip_on_channel": 2,
     "direct_deferred_run_cap": 8,
@@ -22064,10 +22066,14 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T11:40:24+02:00",
+   "at": "2027-01-01T11:45:39+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
@@ -33561,6 +33567,10 @@
    "Mego_Reviews/35287": {
     "h": "650db9bec3f2de62",
     "t": 1798796119.4181669
+   },
+   "Mego_Reviews/35288": {
+    "h": "f704460e95764c6f",
+    "t": 1798796721.4397364
    }
   },
   "done": {
@@ -53044,6 +53054,15 @@
       "price": 71.0
      }
     }
+   },
+   "Mego_Reviews/35288": {
+    "t": 1798796721.4397364,
+    "deals": {
+     "B0HJ9SHXBS": {
+      "seg": "0be32c328b1482f9",
+      "price": 109999.0
+     }
+    }
    }
   },
   "repairs": {
@@ -53083,17 +53102,6 @@
    }
   },
   "published": {
-   "4476": {
-    "fp": null,
-    "hash": "45da23628b425b1e",
-    "t": 1798535129.6185694,
-    "asin": "grp:034c77ff5d2f1c10",
-    "img": "source",
-    "link": "https://www.amazon.eg/gp/goldbox?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4477": {
     "fp": null,
     "hash": "e59ea8eb26e1f426",
@@ -58580,6 +58588,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0D967CXLX?tag=offershunte0f-21",
     "price": 71.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4976": {
+    "fp": "موبايل apple iphone 18 pro max، 256 جيجابايت،|109999.00",
+    "hash": "27576f040a6219a1",
+    "t": 1798796721.4397364,
+    "asin": "B0HJ9SHXBS",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HJ9SHXBS?th=1&tag=offershunte0f-21",
+    "price": 109999.0,
     "list_price": null,
     "disc": 0
    }
@@ -79549,6 +79568,22 @@
    "price": 7248.78,
    "t": 1798761337.477518,
    "asin": "B0BL228SHW"
+  },
+  "B0HJ9SHXBS": {
+   "tokens": [
+    "موبايل",
+    "apple",
+    "iphone",
+    "18",
+    "pro",
+    "max",
+    "256",
+    "جيجابايت",
+    "عنابي"
+   ],
+   "price": 109999.0,
+   "t": 1798796721.4397364,
+   "asin": "B0HJ9SHXBS"
   }
  },
  "price_history": {
