@@ -15803,6 +15803,10 @@
   "B08Y8YMBGJ": {
    "price": 1049.0,
    "t": 1798815329.0821362
+  },
+  "B091NXKJX7": {
+   "price": 119.99,
+   "t": 1798816229.9264655
   }
  },
  "fps": {
@@ -19480,12 +19484,12 @@
   "مشترك طاقه 3 منافذ من اي لوك|119.00": 1798813518.8975742,
   "لو مقاسك 40|1834.00": 1798813819.2790956,
   "قلايه هواييه مزدوجه 8 لتر 2500 وات موديل|5999.00": 1798814427.6291227,
-  "قطاعه من تورنيدو ch 400b ابيض احمر 400|1049.00": 1798815319.3987577
+  "قطاعه من تورنيدو ch 400b ابيض احمر 400|1049.00": 1798815319.3987577,
+  "شامبو اطفال من جونسون 500 مل|119.99": 1798816222.338739
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14677": 1798562731.247263,
-   "EgyDiscounts/14678": 1798557030.352088,
    "EgyDiscounts/14679": 1798557342.5896199,
    "AmazonEgyptOffers/24705": 1798557644.394542,
    "Mego_Reviews/35173": 1798560628.615548,
@@ -20138,7 +20142,8 @@
    "Mego_Reviews/35308": 1798814427.6291227,
    "AmazonEgyptOffers/24885": 1798815020.4349349,
    "AmazonEgyptOffers/24886": 1798815319.3987577,
-   "AmazonEgyptOffers/24887": 1798815319.3987577
+   "AmazonEgyptOffers/24887": 1798815319.3987577,
+   "AmazonEgyptOffers/24888": 1798816222.338739
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22166,21 +22171,21 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4160,
+    "lead_read.Mego_Reviews": 4180,
     "lead_new.Mego_Reviews": 25,
-    "lead_read.Deals3alMashy": 4160,
+    "lead_read.Deals3alMashy": 4180,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 3668,
+    "lead_read.EgyDiscounts": 3685,
     "lead_new.EgyDiscounts": 11,
-    "lead_read.AmazonEgyptOffers": 4160,
-    "lead_new.AmazonEgyptOffers": 55,
-    "direct_image_source": 48,
+    "lead_read.AmazonEgyptOffers": 4180,
+    "lead_new.AmazonEgyptOffers": 56,
+    "direct_image_source": 49,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 7,
     "fb_skipped_cap": 53,
     "lead_published.Mego_Reviews": 19,
-    "direct_single": 49,
-    "lead_published.AmazonEgyptOffers": 22,
+    "direct_single": 50,
+    "lead_published.AmazonEgyptOffers": 23,
     "skip_on_channel": 30,
     "direct_deferred_run_cap": 27,
     "direct_skip_duplicate_product": 5,
@@ -22195,7 +22200,7 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T17:05:21+02:00",
+   "at": "2027-01-01T17:11:07+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -22204,7 +22209,10 @@
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1
    }
   },
   "block_log": [
@@ -33944,6 +33952,10 @@
    "AmazonEgyptOffers/24887": {
     "h": "606c272631d912de",
     "t": 1798815319.3987577
+   },
+   "AmazonEgyptOffers/24888": {
+    "h": "77c2ac89035d9530",
+    "t": 1798816222.338739
    }
   },
   "done": {
@@ -54044,6 +54056,15 @@
       "price": 1049.0
      }
     }
+   },
+   "AmazonEgyptOffers/24888": {
+    "t": 1798816222.338739,
+    "deals": {
+     "B091NXKJX7": {
+      "seg": "816b219a2d73748c",
+      "price": 119.99
+     }
+    }
    }
   },
   "repairs": {
@@ -54083,17 +54104,6 @@
    }
   },
   "published": {
-   "4519": {
-    "fp": "غساله اطباق فريش 60 سم 13 فرد موديل|669.00",
-    "hash": "20a0c4e7d9cfbd21",
-    "t": 1798552831.3535643,
-    "asin": "B0H9Z17SBP",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H9Z17SBP?tag=offershunte0f-21",
-    "price": 669.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4520": {
     "fp": "دفايه كهرباييه كوارتز بمقبض سهل الحمل من فيرست،|265.05",
     "hash": "63a8a6441e6e5274",
@@ -59580,6 +59590,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08Y8YMBGJ?tag=offershunte0f-21",
     "price": 1049.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5019": {
+    "fp": "شامبو اطفال من جونسون 500 مل|119.99",
+    "hash": "4adfaf1e478e973b",
+    "t": 1798816222.338739,
+    "asin": "B091NXKJX7",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B091NXKJX7?th=1&tag=offershunte0f-21",
+    "price": 119.99,
     "list_price": null,
     "disc": 0
    }
@@ -80988,6 +81009,19 @@
    "price": 1049.0,
    "t": 1798815319.3987577,
    "asin": "B08Y8YMBGJ"
+  },
+  "B091NXKJX7": {
+   "tokens": [
+    "شامبو",
+    "اطفال",
+    "من",
+    "جونسون",
+    "500",
+    "مل"
+   ],
+   "price": 119.99,
+   "t": 1798816222.338739,
+   "asin": "B091NXKJX7"
   }
  },
  "price_history": {
