@@ -6838,7 +6838,7 @@
   },
   "B0FNKMJ2GC": {
    "price": 149.0,
-   "t": 1798553146.3778832
+   "t": 1798812924.9345386
   },
   "B0D6TJ3RXL": {
    "price": 96.0,
@@ -15783,6 +15783,10 @@
   "B0H1SN19S6": {
    "price": 80.0,
    "t": 1798812648.1665058
+  },
+  "B0B3DVX3RH": {
+   "price": 261.0,
+   "t": 1798812939.8346188
   }
  },
  "fps": {
@@ -19453,11 +19457,12 @@
   "كوتشي ultimashow 2 0 للرجال من اديداس|1892.00": 1798812023.3068938,
   "شاور جل ديفا الاستحمام عطر الطبيعه 250 مل|30.00": 1798812322.753309,
   "اقراص غساله الاطباق دايموند بلس 30 4 من|317.00": 1798812622.9102037,
-  "شامبو الارجان وجوز الهند للشعر الجاف والتالف 350|80.00": 1798812622.9102037
+  "شامبو الارجان وجوز الهند للشعر الجاف والتالف 350|80.00": 1798812622.9102037,
+  "واقي شمس من ميلاتايم ، 150 مليلتر|149.00": 1798812920.0161746,
+  "لوشن الشمس للاطفال وللبشره الحساسه بحمايه عاليه 50|261.00": 1798812920.0161746
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24704": 1798553735.4847343,
    "Deals3alMashy/20060": 1798554030.2740357,
    "Deals3alMashy/20061": 1798554343.7395833,
    "Deals3alMashy/20062": 1798554933.692028,
@@ -20108,7 +20113,9 @@
    "Mego_Reviews/35301": 1798812322.753309,
    "Deals3alMashy/20331": 1798812322.753309,
    "Deals3alMashy/20332": 1798812322.753309,
-   "Mego_Reviews/35302": 1798812622.9102037
+   "Mego_Reviews/35302": 1798812622.9102037,
+   "Mego_Reviews/35303": 1798812920.0161746,
+   "EgyDiscounts/14770": 1798812920.0161746
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22136,52 +22143,54 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 3940,
-    "lead_new.Mego_Reviews": 19,
-    "lead_read.Deals3alMashy": 3940,
+    "lead_read.Mego_Reviews": 3960,
+    "lead_new.Mego_Reviews": 20,
+    "lead_read.Deals3alMashy": 3960,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 3481,
-    "lead_new.EgyDiscounts": 10,
-    "lead_read.AmazonEgyptOffers": 3940,
-    "lead_new.AmazonEgyptOffers": 46,
-    "direct_image_source": 43,
+    "lead_read.EgyDiscounts": 3498,
+    "lead_new.EgyDiscounts": 11,
+    "lead_read.AmazonEgyptOffers": 3960,
+    "lead_new.AmazonEgyptOffers": 49,
+    "direct_image_source": 44,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 7,
-    "fb_skipped_cap": 46,
-    "lead_published.Mego_Reviews": 15,
-    "direct_single": 42,
+    "fb_skipped_cap": 48,
+    "lead_published.Mego_Reviews": 16,
+    "direct_single": 44,
     "lead_published.AmazonEgyptOffers": 20,
-    "skip_on_channel": 19,
-    "direct_deferred_run_cap": 24,
+    "skip_on_channel": 24,
+    "direct_deferred_run_cap": 27,
     "direct_skip_duplicate_product": 4,
     "direct_skip_quiet": 1,
-    "direct_split": 32,
+    "direct_split": 38,
     "direct_skip_review": 6,
     "direct_skip_no_product": 1,
-    "direct_image_source_split": 6,
-    "lead_published.EgyDiscounts": 6,
+    "direct_image_source_split": 7,
+    "lead_published.EgyDiscounts": 7,
     "direct_skip_duplicate_caption": 3,
     "direct_edited_reprocess": 1
    }
   },
   "last_run": {
-   "at": "2027-01-01T16:10:58+02:00",
+   "at": "2027-01-01T16:15:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 4,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 1,
     "direct_split": 6,
-    "direct_image_source_split": 2,
-    "lead_published.EgyDiscounts": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 3,
+    "skip_on_channel": 5,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2
+    "lead_new.AmazonEgyptOffers": 3,
+    "direct_deferred_run_cap": 3
    }
   },
   "block_log": [
@@ -33869,6 +33878,14 @@
    "Mego_Reviews/35302": {
     "h": "ffc2bcb7387ecd79",
     "t": 1798812622.9102037
+   },
+   "Mego_Reviews/35303": {
+    "h": "c25046457c87f784",
+    "t": 1798812920.0161746
+   },
+   "EgyDiscounts/14770": {
+    "h": "2361154c9bf6e74e",
+    "t": 1798812920.0161746
    }
   },
   "done": {
@@ -53822,27 +53839,31 @@
     }
    },
    "EgyDiscounts/14770": {
-    "t": 1798812622.9102037,
+    "t": 1798812920.0161746,
     "deals": {
      "B0BTMJ6S8J": {
-      "seg": "d9d4a7bd7cf30098",
+      "seg": "4b26af6788ad1653",
       "price": 120.0
      },
      "B0DWLZ36R2": {
-      "seg": "1af1456bc59b6c99",
+      "seg": "ab792e0d9c86dd62",
       "price": 30.0
      },
      "B08MVSFDMY": {
-      "seg": "0a65bb2fe8b4f997",
+      "seg": "8d263874a517a617",
       "price": 317.0
      },
      "B0C19HF8Y9": {
-      "seg": "edf74976b5eb1a0b",
+      "seg": "6fa14a46daf1d9d9",
       "price": 128.0
      },
      "B0H1SN19S6": {
-      "seg": "75a7d160a78745a6",
+      "seg": "cea380fd2222f37b",
       "price": 80.0
+     },
+     "B0B3DVX3RH": {
+      "seg": "32f996df493d34cf",
+      "price": 261.0
      }
     }
    },
@@ -53852,6 +53873,15 @@
      "B0BTMJ6S8J": {
       "seg": "78b67203ac1c4e68",
       "price": 119.0
+     }
+    }
+   },
+   "Mego_Reviews/35303": {
+    "t": 1798812920.0161746,
+    "deals": {
+     "B0FNKMJ2GC": {
+      "seg": "a1ad34a803e1e323",
+      "price": 149.0
      }
     }
    }
@@ -53893,28 +53923,6 @@
    }
   },
   "published": {
-   "4512": {
-    "fp": "تكييف تورنيدو اسبليت 1 5 حصان بارد ساخن|19199.00",
-    "hash": "a76bb6f1b8dd7d41",
-    "t": 1798550430.2889504,
-    "asin": "B09MC6CX2W",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09MC6CX2W?tag=offershunte0f-21",
-    "price": 19199.0,
-    "list_price": 27356.0,
-    "disc": 29
-   },
-   "4513": {
-    "fp": "بسكويت نوتيلا بنكهه النوتيلا، وزن 5 6 اونصه|368.00",
-    "hash": "57edcb572c9d5919",
-    "t": 1798550430.2889504,
-    "asin": "B089VXX4JX",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B089VXX4JX?th=1&psc=1&tag=offershunte0f-21",
-    "price": 368.0,
-    "list_price": 435.0,
-    "disc": 15
-   },
    "4514": {
     "fp": "مغرفه قهوه 7 بوصه مع مشبك كيس، قياس|199.00",
     "hash": "6801501adb7fa54d",
@@ -59390,6 +59398,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0H1SN19S6?tag=offershunte0f-21",
     "price": 80.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5012": {
+    "fp": "واقي شمس من ميلاتايم ، 150 مليلتر|149.00",
+    "hash": "6c3ad2e8a235d7d4",
+    "t": 1798812920.0161746,
+    "asin": "B0FNKMJ2GC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FNKMJ2GC?tag=offershunte0f-21",
+    "price": 149.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5013": {
+    "fp": "لوشن الشمس للاطفال وللبشره الحساسه بحمايه عاليه 50|261.00",
+    "hash": "78b49c917ad54824",
+    "t": 1798812920.0161746,
+    "asin": "B0B3DVX3RH",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0B3DVX3RH?th=1&tag=offershunte0f-21",
+    "price": 261.0,
     "list_price": null,
     "disc": 0
    }
@@ -74215,20 +74245,11 @@
     "شمس",
     "من",
     "ميلاتايم",
-    "بعامل",
-    "حمايه",
-    "50",
-    "بتركيبه",
-    "بخاخ",
-    "للجسم",
-    "لجميع",
-    "انواع",
-    "البشره",
     "150",
     "مليلتر"
    ],
    "price": 149.0,
-   "t": 1798553128.6802483,
+   "t": 1798812920.0161746,
    "asin": "B0FNKMJ2GC"
   },
   "B0BST6NH3K": {
@@ -80715,6 +80736,29 @@
    "price": 80.0,
    "t": 1798812622.9102037,
    "asin": "B0H1SN19S6"
+  },
+  "B0B3DVX3RH": {
+   "tokens": [
+    "لوشن",
+    "الشمس",
+    "للاطفال",
+    "وللبشره",
+    "الحساسه",
+    "بحمايه",
+    "عاليه",
+    "50",
+    "بفيتامين",
+    "اي",
+    "وغير",
+    "معطر",
+    "من",
+    "اورجاكيرا",
+    "350",
+    "مل"
+   ],
+   "price": 261.0,
+   "t": 1798812920.0161746,
+   "asin": "B0B3DVX3RH"
   }
  },
  "price_history": {
