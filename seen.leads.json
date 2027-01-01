@@ -15823,6 +15823,10 @@
   "B0H8429X31": {
    "price": 11199.0,
    "t": 1798818928.5128593
+  },
+  "B07T4Y3CZB": {
+   "price": 175.0,
+   "t": 1798819539.1213636
   }
  },
  "fps": {
@@ -19507,13 +19511,13 @@
   "بيبسي كولا مشروب غازي، علبه 355 مل|12.50": 1798817419.0182364,
   "بيركس طقم 10 مستطيل|2999.00": 1798818019.0430477,
   "موبايل infinix hot 70 نسخه ال 6 رام|11199.00": 1798818919.9721055,
-  "مجموعه مسحوق تنظيف لغساله الاطباق من فينيش، 1|779.00": 1798818919.9721055
+  "مجموعه مسحوق تنظيف لغساله الاطباق من فينيش، 1|779.00": 1798818919.9721055,
+  "شامبو ضد القشره من هيد اند شولدرز 600|175.00": 1798819534.465941
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14677": 1798562731.247263,
    "Mego_Reviews/35173": 1798560628.615548,
-   "Mego_Reviews/35174": 1798560334.0185893,
    "Deals3alMashy/20069": 1798560628.615548,
    "Deals3alMashy/20070": 1798560628.615548,
    "Deals3alMashy/20071": 1798560948.289965,
@@ -20175,7 +20179,8 @@
    "EgyDiscounts/14777": 1798818919.9721055,
    "AmazonEgyptOffers/24892": 1798818919.9721055,
    "AmazonEgyptOffers/24893": 1798819235.3327982,
-   "AmazonEgyptOffers/24894": 1798819235.3327982
+   "AmazonEgyptOffers/24894": 1798819235.3327982,
+   "Mego_Reviews/35311": 1798819534.465941
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22203,20 +22208,20 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4380,
-    "lead_new.Mego_Reviews": 28,
-    "lead_read.Deals3alMashy": 4380,
+    "lead_read.Mego_Reviews": 4400,
+    "lead_new.Mego_Reviews": 29,
+    "lead_read.Deals3alMashy": 4400,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 3855,
+    "lead_read.EgyDiscounts": 3872,
     "lead_new.EgyDiscounts": 20,
-    "lead_read.AmazonEgyptOffers": 4380,
+    "lead_read.AmazonEgyptOffers": 4400,
     "lead_new.AmazonEgyptOffers": 63,
-    "direct_image_source": 55,
+    "direct_image_source": 56,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 8,
-    "fb_skipped_cap": 60,
-    "lead_published.Mego_Reviews": 21,
-    "direct_single": 56,
+    "fb_skipped_cap": 61,
+    "lead_published.Mego_Reviews": 22,
+    "direct_single": 57,
     "lead_published.AmazonEgyptOffers": 27,
     "skip_on_channel": 37,
     "direct_deferred_run_cap": 28,
@@ -22233,17 +22238,20 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T18:00:37+02:00",
+   "at": "2027-01-01T18:05:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "skip_on_channel": 2
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -34047,6 +34055,10 @@
    "AmazonEgyptOffers/24894": {
     "h": "6dbac9a8f273ba19",
     "t": 1798819235.3327982
+   },
+   "Mego_Reviews/35311": {
+    "h": "7bb19c85955f8986",
+    "t": 1798819534.465941
    }
   },
   "done": {
@@ -54286,6 +54298,15 @@
       "price": 99.0
      }
     }
+   },
+   "Mego_Reviews/35311": {
+    "t": 1798819534.465941,
+    "deals": {
+     "B07T4Y3CZB": {
+      "seg": "e67f704eefeb8e69",
+      "price": 175.0
+     }
+    }
    }
   },
   "repairs": {
@@ -54325,17 +54346,6 @@
    }
   },
   "published": {
-   "4527": {
-    "fp": "جهاز طهي الارز المعدني سعه 2 8 لتر|2719.00",
-    "hash": "d250b5a1f7532baa",
-    "t": 1798555229.2447555,
-    "asin": "B098W2DZB1",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B098W2DZB1?tag=offershunte0f-21",
-    "price": 2719.0,
-    "list_price": 3499.0,
-    "disc": 22
-   },
    "4528": {
     "fp": "غطاء مقبض باب سيليكون بقاعده لاصقه، واقي مقبض|64.00",
     "hash": "5cb73cd73886a99c",
@@ -59822,6 +59832,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B08WJQ2LM6?th=1&tag=offershunte0f-21",
     "price": 779.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5027": {
+    "fp": "شامبو ضد القشره من هيد اند شولدرز 600|175.00",
+    "hash": "c7530a2349d61a42",
+    "t": 1798819534.465941,
+    "asin": "B07T4Y3CZB",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B07T4Y3CZB?tag=offershunte0f-21",
+    "price": 175.0,
     "list_price": null,
     "disc": 0
    }
@@ -81288,6 +81309,22 @@
    "price": 11199.0,
    "t": 1798818919.9721055,
    "asin": "B0H8429X31"
+  },
+  "B07T4Y3CZB": {
+   "tokens": [
+    "شامبو",
+    "ضد",
+    "القشره",
+    "من",
+    "هيد",
+    "اند",
+    "شولدرز",
+    "600",
+    "مل"
+   ],
+   "price": 175.0,
+   "t": 1798819534.465941,
+   "asin": "B07T4Y3CZB"
   }
  },
  "price_history": {
