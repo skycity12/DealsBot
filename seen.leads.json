@@ -12310,7 +12310,7 @@
   },
   "B0GZCWKQMZ": {
    "price": 204.0,
-   "t": 1798108538.38923
+   "t": 1798839929.7629845
   },
   "B0H1CVG5N6": {
    "price": 155.0,
@@ -18543,7 +18543,7 @@
   "ممسحه مع دلو تصريف ذاتي من سيواج متعدد|399.00": 1798107952.0447624,
   "رف حمام معلق من لوكسانسا، رف معدني لاصق|55.00": 1798107952.0447624,
   "لقطه زجاجه مايونيز ترافل توب داون سكويزي من|114.00": 1798108227.9524202,
-  "مجموعه لعب عروسات لزوجان الموضه ستار جيرل لافلي|204.00": 1798108531.2703993,
+  "مجموعه لعب عروسات لزوجان الموضه ستار جيرل لافلي|204.00": 1798839922.8336334,
   "كريم مرطب سكين اكتيف، 4 فيتامين سي ونياسيناميد،|155.00": 1798109440.1800854,
   "جارنييه سكين اكتيف، كريم مرطب فريش و بلامب،|135.00": 1798109440.1800854,
   "محول قابس عالمي z4 من بلاستيك ايه بي|99.00": 1798110031.1922107,
@@ -19691,7 +19691,6 @@
   "posts": {
    "Mego_Reviews/35197": 1798586746.9290092,
    "Mego_Reviews/35198": 1798586746.9290092,
-   "Deals3alMashy/20138": 1798580437.325357,
    "Mego_Reviews/35199": 1798580744.680678,
    "AmazonEgyptOffers/24738": 1798580744.680678,
    "AmazonEgyptOffers/24739": 1798580744.680678,
@@ -20286,7 +20285,8 @@
    "EgyDiscounts/14795": 1798837220.787644,
    "Mego_Reviews/35329": 1798837821.4275858,
    "Mego_Reviews/35330": 1798838418.67124,
-   "Mego_Reviews/35331": 1798838418.67124
+   "Mego_Reviews/35331": 1798838418.67124,
+   "Mego_Reviews/35332": 1798839922.8336334
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22314,20 +22314,20 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 5760,
-    "lead_new.Mego_Reviews": 53,
-    "lead_read.Deals3alMashy": 5760,
+    "lead_read.Mego_Reviews": 5780,
+    "lead_new.Mego_Reviews": 54,
+    "lead_read.Deals3alMashy": 5780,
     "lead_new.Deals3alMashy": 23,
-    "lead_read.EgyDiscounts": 5174,
+    "lead_read.EgyDiscounts": 5194,
     "lead_new.EgyDiscounts": 45,
-    "lead_read.AmazonEgyptOffers": 5760,
+    "lead_read.AmazonEgyptOffers": 5780,
     "lead_new.AmazonEgyptOffers": 102,
-    "direct_image_source": 90,
+    "direct_image_source": 91,
     "lead_published.Deals3alMashy": 12,
     "direct_grouped": 11,
-    "fb_skipped_cap": 107,
-    "lead_published.Mego_Reviews": 35,
-    "direct_single": 101,
+    "fb_skipped_cap": 108,
+    "lead_published.Mego_Reviews": 36,
+    "direct_single": 102,
     "lead_published.AmazonEgyptOffers": 40,
     "skip_on_channel": 71,
     "direct_deferred_run_cap": 50,
@@ -22344,10 +22344,14 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T23:40:23+02:00",
+   "at": "2027-01-01T23:45:40+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
@@ -34425,6 +34429,10 @@
    "Mego_Reviews/35331": {
     "h": "124a24b2f0a2a68d",
     "t": 1798838418.67124
+   },
+   "Mego_Reviews/35332": {
+    "h": "9c6063e124d95291",
+    "t": 1798839922.8336334
    }
   },
   "done": {
@@ -55327,6 +55335,15 @@
       "price": 172.0
      }
     }
+   },
+   "Mego_Reviews/35332": {
+    "t": 1798839922.8336334,
+    "deals": {
+     "B0GZCWKQMZ": {
+      "seg": "bd1e5c1bff3ce907",
+      "price": 204.0
+     }
+    }
    }
   },
   "repairs": {
@@ -55366,17 +55383,6 @@
    }
   },
   "published": {
-   "4575": {
-    "fp": "شنطه رياضيه شبكيه متينه وانيقه من فورس، شنطه|299.00",
-    "hash": "b4b646d64d9f4c5f",
-    "t": 1798568432.1268659,
-    "asin": "B0CZHP9VDV",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CZHP9VDV?th=1&psc=1&tag=offershunte0f-21",
-    "price": 299.0,
-    "list_price": 499.0,
-    "disc": 40
-   },
    "4576": {
     "fp": "الحق 3 قطع من جديد لكل رايحه|809.00",
     "hash": "f9c63c8b5999c0b9",
@@ -60865,6 +60871,17 @@
     "price": 37.5,
     "list_price": null,
     "disc": 0
+   },
+   "5075": {
+    "fp": "مجموعه لعب عروسات لزوجان الموضه ستار جيرل لافلي|204.00",
+    "hash": "32368c9dfe58705e",
+    "t": 1798839922.8336334,
+    "asin": "B0GZCWKQMZ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GZCWKQMZ?tag=offershunte0f-21",
+    "price": 204.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -64537,15 +64554,10 @@
     "اكثر",
     "من",
     "12",
-    "فستانا",
-    "وحذاء",
-    "واكسسوارات",
-    "تجميل",
-    "من",
-    "زين"
+    "فستانا"
    ],
    "price": 204.0,
-   "t": 1798108531.2703993,
+   "t": 1798839922.8336334,
    "asin": "B0GZCWKQMZ"
   },
   "B0H1CVG5N6": {
