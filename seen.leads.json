@@ -14777,8 +14777,8 @@
    "t": 1798579245.5000267
   },
   "B0DPDLXT1W": {
-   "price": 13139.0,
-   "t": 1798579539.9959998
+   "price": 11825.0,
+   "t": 1798821638.8964784
   },
   "B0F2B7GQJK": {
    "price": 1806.0,
@@ -15835,6 +15835,10 @@
   "B01KVAXKAU": {
    "price": 3070.0,
    "t": 1798821051.4788983
+  },
+  "B0D6BTL98H": {
+   "price": 310.0,
+   "t": 1798821625.690438
   }
  },
  "fps": {
@@ -19523,14 +19527,13 @@
   "شامبو ضد القشره من هيد اند شولدرز 600|175.00": 1798819534.465941,
   "صابون استحمام فانتازي 110 جم، عبوه من 4|49.99": 1798820435.4268353,
   "سخان مياه كهربايي ريلاكس من فريش 50 لتر|3070.00": 1798821042.3786137,
-  "مسحوق اريال جل 3 6 لتر|289.00": 1798821320.392819
+  "مسحوق اريال جل 3 6 لتر|289.00": 1798821320.392819,
+  "مصباح تخييم منزلي عصري يعمل بالبطاريه|310.00": 1798821619.2872994,
+  "هايسينس موقد مدمج 90 سم غاز امان كامل|11825.00": 1798821619.2872994
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14677": 1798562731.247263,
-   "Deals3alMashy/20076": 1798562430.494075,
-   "Deals3alMashy/20077": 1798562430.494075,
-   "EgyDiscounts/14684": 1798562430.494075,
    "Mego_Reviews/35177": 1798563325.994069,
    "EgyDiscounts/14685": 1798563629.1887312,
    "EgyDiscounts/14686": 1798564233.1231937,
@@ -20185,7 +20188,9 @@
    "AmazonEgyptOffers/24896": 1798821042.3786137,
    "Mego_Reviews/35312": 1798821320.392819,
    "AmazonEgyptOffers/24897": 1798821320.392819,
-   "AmazonEgyptOffers/24898": 1798821320.392819
+   "AmazonEgyptOffers/24898": 1798821320.392819,
+   "AmazonEgyptOffers/24899": 1798821619.2872994,
+   "AmazonEgyptOffers/24900": 1798821619.2872994
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22213,21 +22218,21 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4520,
+    "lead_read.Mego_Reviews": 4540,
     "lead_new.Mego_Reviews": 30,
-    "lead_read.Deals3alMashy": 4520,
+    "lead_read.Deals3alMashy": 4540,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 3974,
+    "lead_read.EgyDiscounts": 3991,
     "lead_new.EgyDiscounts": 21,
-    "lead_read.AmazonEgyptOffers": 4520,
-    "lead_new.AmazonEgyptOffers": 67,
-    "direct_image_source": 59,
+    "lead_read.AmazonEgyptOffers": 4540,
+    "lead_new.AmazonEgyptOffers": 69,
+    "direct_image_source": 61,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 8,
-    "fb_skipped_cap": 64,
+    "fb_skipped_cap": 66,
     "lead_published.Mego_Reviews": 23,
-    "direct_single": 60,
-    "lead_published.AmazonEgyptOffers": 29,
+    "direct_single": 62,
+    "lead_published.AmazonEgyptOffers": 31,
     "skip_on_channel": 39,
     "direct_deferred_run_cap": 28,
     "direct_skip_duplicate_product": 5,
@@ -22243,21 +22248,20 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T18:35:37+02:00",
+   "at": "2027-01-01T18:40:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 2,
-    "skip_on_channel": 2
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2
    }
   },
   "block_log": [
@@ -34089,6 +34093,14 @@
    "AmazonEgyptOffers/24898": {
     "h": "2d89f3a773d2f199",
     "t": 1798821320.392819
+   },
+   "AmazonEgyptOffers/24899": {
+    "h": "be155b4d2d90bd07",
+    "t": 1798821619.2872994
+   },
+   "AmazonEgyptOffers/24900": {
+    "h": "4041e63821b8ab36",
+    "t": 1798821619.2872994
    }
   },
   "done": {
@@ -54395,6 +54407,24 @@
       "price": 289.0
      }
     }
+   },
+   "AmazonEgyptOffers/24899": {
+    "t": 1798821619.2872994,
+    "deals": {
+     "B0D6BTL98H": {
+      "seg": "c75c24c9dce2734f",
+      "price": 310.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24900": {
+    "t": 1798821619.2872994,
+    "deals": {
+     "B0DPDLXT1W": {
+      "seg": "4dd4f99804368ce0",
+      "price": 11825.0
+     }
+    }
    }
   },
   "repairs": {
@@ -54434,28 +54464,6 @@
    }
   },
   "published": {
-   "4531": {
-    "fp": "توت ب 189ج|189.00",
-    "hash": "8971ca129fcfe174",
-    "t": 1798555840.9923897,
-    "asin": "B08WJMJMVW",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B08WJMJMVW?th=1&tag=offershunte0f-21",
-    "price": 189.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4532": {
-    "fp": "شاور جل نيتشر من ديفا 2 لتر|126.00",
-    "hash": "7f3eaf9101e01bdd",
-    "t": 1798556130.1484077,
-    "asin": "B0CGFBPSZL",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0CGFBPSZL?tag=offershunte0f-21",
-    "price": 126.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4533": {
     "fp": "معطر جو ماجيك ماكسيل|36.00",
     "hash": "40570b975b223d29",
@@ -59931,6 +59939,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DPWT5MZD?th=1&tag=offershunte0f-21",
     "price": 289.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5031": {
+    "fp": "مصباح تخييم منزلي عصري يعمل بالبطاريه|310.00",
+    "hash": "be7152d0d5185084",
+    "t": 1798821619.2872994,
+    "asin": "B0D6BTL98H",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D6BTL98H?tag=offershunte0f-21",
+    "price": 310.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5032": {
+    "fp": "هايسينس موقد مدمج 90 سم غاز امان كامل|11825.00",
+    "hash": "48e0418bc206c121",
+    "t": 1798821619.2872994,
+    "asin": "B0DPDLXT1W",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DPDLXT1W?tag=offershunte0f-21",
+    "price": 11825.0,
     "list_price": null,
     "disc": 0
    }
@@ -76625,22 +76655,18 @@
   },
   "B0DPDLXT1W": {
    "tokens": [
-    "بوتجاز",
-    "غاز",
-    "مسطح",
-    "built",
-    "in",
-    "مقاس",
+    "هايسينس",
+    "موقد",
+    "مدمج",
     "90",
     "سم",
-    "شعله",
-    "موديل",
-    "hhu90gass01",
-    "من",
-    "hisense"
+    "غاز",
+    "امان",
+    "كامل",
+    "فضي"
    ],
-   "price": 13139.0,
-   "t": 1798579533.9714105,
+   "price": 11825.0,
+   "t": 1798821619.2872994,
    "asin": "B0DPDLXT1W"
   },
   "B0F2B7GQJK": {
@@ -81458,6 +81484,19 @@
    "price": 289.0,
    "t": 1798821320.392819,
    "asin": "B0DPWT5MZD"
+  },
+  "B0D6BTL98H": {
+   "tokens": [
+    "مصباح",
+    "تخييم",
+    "منزلي",
+    "عصري",
+    "يعمل",
+    "بالبطاريه"
+   ],
+   "price": 310.0,
+   "t": 1798821619.2872994,
+   "asin": "B0D6BTL98H"
   }
  },
  "price_history": {
