@@ -3546,7 +3546,7 @@
   },
   "B089429W8S": {
    "price": 58.0,
-   "t": 1796318950.0794084
+   "t": 1798836031.069085
   },
   "B0BTBBF9X8": {
    "price": 2399.0,
@@ -15955,6 +15955,10 @@
   "B0F846YSJD": {
    "price": 133.0,
    "t": 1798834837.8067713
+  },
+  "B0HMRXX465": {
+   "price": 499.0,
+   "t": 1798836044.7864888
   }
  },
  "fps": {
@@ -19677,12 +19681,12 @@
   "مربي فراوله فيتراك 850 جرام|66.00": 1798833025.4855516,
   "ساعه infinix xwatch n4 pro موديل xw4e|1899.00": 1798833921.674558,
   "تلفزيون سامسونج ميني ليد 4k سمارت 65 بوصه|27499.00": 1798834219.137041,
-  "عوامه ماييه قابله للنفخ من بلاستيك بي في|133.00": 1798834830.2714334
+  "عوامه ماييه قابله للنفخ من بلاستيك بي في|133.00": 1798834830.2714334,
+  "معطر جو بخاخ من فريدا، تشيل اوت 460|58.00": 1798836024.8210638,
+  "غلايه برايم تك 1 7 لتر 1500 واط|499.00": 1798836024.8210638
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20127": 1798576535.227846,
-   "Deals3alMashy/20128": 1798576535.227846,
    "Deals3alMashy/20129": 1798577427.0115118,
    "Deals3alMashy/20130": 1798577427.0115118,
    "Mego_Reviews/35185": 1798577727.6947303,
@@ -20295,7 +20299,8 @@
    "Mego_Reviews/35326": 1798834219.137041,
    "EgyDiscounts/14791": 1798834219.137041,
    "EgyDiscounts/14792": 1798834830.2714334,
-   "Deals3alMashy/20336": 1798835420.6695056
+   "Deals3alMashy/20336": 1798835420.6695056,
+   "Deals3alMashy/20337": 1798836024.8210638
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22323,44 +22328,52 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 5500,
+    "lead_read.Mego_Reviews": 5520,
     "lead_new.Mego_Reviews": 46,
-    "lead_read.Deals3alMashy": 5500,
-    "lead_new.Deals3alMashy": 22,
-    "lead_read.EgyDiscounts": 4914,
-    "lead_new.EgyDiscounts": 40,
-    "lead_read.AmazonEgyptOffers": 5500,
+    "lead_read.Deals3alMashy": 5520,
+    "lead_new.Deals3alMashy": 23,
+    "lead_read.EgyDiscounts": 4934,
+    "lead_new.EgyDiscounts": 41,
+    "lead_read.AmazonEgyptOffers": 5520,
     "lead_new.AmazonEgyptOffers": 102,
-    "direct_image_source": 87,
-    "lead_published.Deals3alMashy": 11,
+    "direct_image_source": 88,
+    "lead_published.Deals3alMashy": 12,
     "direct_grouped": 11,
-    "fb_skipped_cap": 103,
+    "fb_skipped_cap": 105,
     "lead_published.Mego_Reviews": 33,
-    "direct_single": 97,
+    "direct_single": 99,
     "lead_published.AmazonEgyptOffers": 40,
     "skip_on_channel": 63,
-    "direct_deferred_run_cap": 49,
+    "direct_deferred_run_cap": 50,
     "direct_skip_duplicate_product": 7,
     "direct_skip_quiet": 1,
-    "direct_split": 83,
+    "direct_split": 85,
     "direct_skip_review": 18,
     "direct_skip_no_product": 4,
-    "direct_image_source_split": 21,
-    "lead_published.EgyDiscounts": 24,
+    "direct_image_source_split": 22,
+    "lead_published.EgyDiscounts": 25,
     "direct_skip_duplicate_caption": 4,
     "direct_edited_reprocess": 7,
     "direct_skip_fingerprint": 1
    }
   },
   "last_run": {
-   "at": "2027-01-01T22:35:23+02:00",
+   "at": "2027-01-01T22:40:52+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -34398,6 +34411,10 @@
    "Deals3alMashy/20336": {
     "h": "f19ccf8fb9c405fe",
     "t": 1798835420.6695056
+   },
+   "Deals3alMashy/20337": {
+    "h": "a089aece042dabd8",
+    "t": 1798836024.8210638
    }
   },
   "done": {
@@ -55215,6 +55232,24 @@
       "price": 49.0
      }
     }
+   },
+   "Deals3alMashy/20337": {
+    "t": 1798836024.8210638,
+    "deals": {
+     "B089429W8S": {
+      "seg": "b08d4e4145ba75ee",
+      "price": 58.0
+     }
+    }
+   },
+   "EgyDiscounts/14793": {
+    "t": 1798836024.8210638,
+    "deals": {
+     "B0HMRXX465": {
+      "seg": "0519a1b986dc2e48",
+      "price": 499.0
+     }
+    }
    }
   },
   "repairs": {
@@ -55254,28 +55289,6 @@
    }
   },
   "published": {
-   "4571": {
-    "fp": "طقم فانلات بدون اكمام من قطونيل، 6 قطع،|694.00",
-    "hash": "0f0c01de904ea3c0",
-    "t": 1798567830.5859797,
-    "asin": "B09LMNRMB5",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09LMNRMB5?th=1&psc=1&tag=offershunte0f-21",
-    "price": 694.0,
-    "list_price": 1182.0,
-    "disc": 41
-   },
-   "4572": {
-    "fp": "دندونه لعبه موسيقيه تفاعليه باللمس للاطفال والكبار من|299.00",
-    "hash": "0cf0663942257942",
-    "t": 1798567830.5859797,
-    "asin": "B0HJWQW71C",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0HJWQW71C?th=1&psc=1&tag=offershunte0f-21",
-    "price": 299.0,
-    "list_price": 649.0,
-    "disc": 53
-   },
    "4573": {
     "fp": "مكيف هواء اس بلس للتدفيه والتبريد مزود بضاغط|26063.00",
     "hash": "b1355cc73df97b00",
@@ -60751,6 +60764,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0F846YSJD?th=1&tag=offershunte0f-21",
     "price": 133.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5071": {
+    "fp": "معطر جو بخاخ من فريدا، تشيل اوت 460|58.00",
+    "hash": "584cec63ae3e0d60",
+    "t": 1798836024.8210638,
+    "asin": "B089429W8S",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B089429W8S?th=1&tag=offershunte0f-21",
+    "price": 58.0,
+    "list_price": 84.0,
+    "disc": 30
+   },
+   "5072": {
+    "fp": "غلايه برايم تك 1 7 لتر 1500 واط|499.00",
+    "hash": "8c18b94a81142e1c",
+    "t": 1798836024.8210638,
+    "asin": "B0HMRXX465",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0HMRXX465?tag=offershunte0f-21",
+    "price": 499.0,
     "list_price": null,
     "disc": 0
    }
@@ -82734,6 +82769,38 @@
    "price": 133.0,
    "t": 1798834830.2714334,
    "asin": "B0F846YSJD"
+  },
+  "B089429W8S": {
+   "tokens": [
+    "معطر",
+    "جو",
+    "بخاخ",
+    "من",
+    "فريدا",
+    "تشيل",
+    "اوت",
+    "460",
+    "مل"
+   ],
+   "price": 58.0,
+   "t": 1798836024.8210638,
+   "asin": "B089429W8S"
+  },
+  "B0HMRXX465": {
+   "tokens": [
+    "غلايه",
+    "برايم",
+    "تك",
+    "لتر",
+    "1500",
+    "واط",
+    "موديل",
+    "pt",
+    "018"
+   ],
+   "price": 499.0,
+   "t": 1798836024.8210638,
+   "asin": "B0HMRXX465"
   }
  },
  "price_history": {
