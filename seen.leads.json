@@ -15947,6 +15947,10 @@
   "B0FHK7Z6XT": {
    "price": 1899.0,
    "t": 1798833930.9037054
+  },
+  "B0GRBND7VB": {
+   "price": 27499.0,
+   "t": 1798834224.9494824
   }
  },
  "fps": {
@@ -19667,12 +19671,11 @@
   "كابل سريع oraimo type c 100w بطول 1|190.00": 1798831233.5485694,
   "لفه ورق طعام 175 جرام، مقاس 30 سم|41.00": 1798831521.082064,
   "مربي فراوله فيتراك 850 جرام|66.00": 1798833025.4855516,
-  "ساعه infinix xwatch n4 pro موديل xw4e|1899.00": 1798833921.674558
+  "ساعه infinix xwatch n4 pro موديل xw4e|1899.00": 1798833921.674558,
+  "تلفزيون سامسونج ميني ليد 4k سمارت 65 بوصه|27499.00": 1798834219.137041
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20121": 1798574742.9293256,
-   "Deals3alMashy/20122": 1798575030.87469,
    "Deals3alMashy/20123": 1798575329.6244044,
    "Mego_Reviews/35184": 1798575643.4243605,
    "Deals3alMashy/20124": 1798575944.2395282,
@@ -20288,7 +20291,9 @@
    "AmazonEgyptOffers/24916": 1798831818.0853124,
    "EgyDiscounts/14789": 1798833025.4855516,
    "AmazonEgyptOffers/24917": 1798833631.3788352,
-   "EgyDiscounts/14790": 1798833921.674558
+   "EgyDiscounts/14790": 1798833921.674558,
+   "Mego_Reviews/35326": 1798834219.137041,
+   "EgyDiscounts/14791": 1798834219.137041
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22316,22 +22321,22 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 5380,
-    "lead_new.Mego_Reviews": 45,
-    "lead_read.Deals3alMashy": 5380,
+    "lead_read.Mego_Reviews": 5400,
+    "lead_new.Mego_Reviews": 46,
+    "lead_read.Deals3alMashy": 5400,
     "lead_new.Deals3alMashy": 21,
-    "lead_read.EgyDiscounts": 4794,
-    "lead_new.EgyDiscounts": 38,
-    "lead_read.AmazonEgyptOffers": 5380,
+    "lead_read.EgyDiscounts": 4814,
+    "lead_new.EgyDiscounts": 39,
+    "lead_read.AmazonEgyptOffers": 5400,
     "lead_new.AmazonEgyptOffers": 102,
-    "direct_image_source": 86,
+    "direct_image_source": 87,
     "lead_published.Deals3alMashy": 11,
     "direct_grouped": 11,
-    "fb_skipped_cap": 101,
-    "lead_published.Mego_Reviews": 32,
-    "direct_single": 95,
+    "fb_skipped_cap": 102,
+    "lead_published.Mego_Reviews": 33,
+    "direct_single": 96,
     "lead_published.AmazonEgyptOffers": 40,
-    "skip_on_channel": 61,
+    "skip_on_channel": 62,
     "direct_deferred_run_cap": 49,
     "direct_skip_duplicate_product": 7,
     "direct_skip_quiet": 1,
@@ -22346,19 +22351,18 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T22:05:37+02:00",
+   "at": "2027-01-01T22:10:33+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 1,
-    "direct_split": 2,
-    "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
     "skip_on_channel": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
@@ -34381,6 +34385,14 @@
    "EgyDiscounts/14790": {
     "h": "e764f2f2e1441cfc",
     "t": 1798833921.674558
+   },
+   "Mego_Reviews/35326": {
+    "h": "0e5c725880494aff",
+    "t": 1798834219.137041
+   },
+   "EgyDiscounts/14791": {
+    "h": "6a15f1f318913979",
+    "t": 1798834219.137041
    }
   },
   "done": {
@@ -55158,6 +55170,24 @@
       "price": 1055.0
      }
     }
+   },
+   "Mego_Reviews/35326": {
+    "t": 1798834219.137041,
+    "deals": {
+     "B0GRBND7VB": {
+      "seg": "c167c62f318a4372",
+      "price": 27499.0
+     }
+    }
+   },
+   "EgyDiscounts/14791": {
+    "t": 1798834219.137041,
+    "deals": {
+     "B0GRBND7VB": {
+      "seg": "4ebe899fded99ff7",
+      "price": 27499.0
+     }
+    }
    }
   },
   "repairs": {
@@ -55197,17 +55227,6 @@
    }
   },
   "published": {
-   "4569": {
-    "fp": "تيشرت رياضي بلون اسود للنساء من اديداس|560.00",
-    "hash": "e16782f6daff4f70",
-    "t": 1798566943.9842346,
-    "asin": "B0CZP3Y351",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CZP3Y351?th=1&psc=1&tag=offershunte0f-21",
-    "price": 560.0,
-    "list_price": 1999.0,
-    "disc": 71
-   },
    "4570": {
     "fp": "طقم ملابس داخليه طويله من القطن الستريتش للنساء،|399.00",
     "hash": "db0eb5ef261e9095",
@@ -60694,6 +60713,17 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0FHK7Z6XT?tag=offershunte0f-21",
     "price": 1899.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5069": {
+    "fp": "تلفزيون سامسونج ميني ليد 4k سمارت 65 بوصه|27499.00",
+    "hash": "104f5c00e8a90779",
+    "t": 1798834219.137041,
+    "asin": "B0GRBND7VB",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GRBND7VB?th=1&tag=offershunte0f-21",
+    "price": 27499.0,
     "list_price": null,
     "disc": 0
    }
@@ -82645,6 +82675,21 @@
    "price": 1899.0,
    "t": 1798833921.674558,
    "asin": "B0FHK7Z6XT"
+  },
+  "B0GRBND7VB": {
+   "tokens": [
+    "تلفزيون",
+    "سامسونج",
+    "ميني",
+    "ليد",
+    "4k",
+    "سمارت",
+    "65",
+    "بوصه"
+   ],
+   "price": 27499.0,
+   "t": 1798834219.137041,
+   "asin": "B0GRBND7VB"
   }
  },
  "price_history": {
