@@ -15943,6 +15943,10 @@
   "B08WJNFTMM": {
    "price": 66.0,
    "t": 1798833033.7257586
+  },
+  "B0FHK7Z6XT": {
+   "price": 1899.0,
+   "t": 1798833930.9037054
   }
  },
  "fps": {
@@ -19662,7 +19666,8 @@
   "كابل cardoo usb c 100w pd|121.00": 1798831233.5485694,
   "كابل سريع oraimo type c 100w بطول 1|190.00": 1798831233.5485694,
   "لفه ورق طعام 175 جرام، مقاس 30 سم|41.00": 1798831521.082064,
-  "مربي فراوله فيتراك 850 جرام|66.00": 1798833025.4855516
+  "مربي فراوله فيتراك 850 جرام|66.00": 1798833025.4855516,
+  "ساعه infinix xwatch n4 pro موديل xw4e|1899.00": 1798833921.674558
  },
  "leads": {
   "posts": {
@@ -20282,7 +20287,8 @@
    "AmazonEgyptOffers/24915": 1798831521.082064,
    "AmazonEgyptOffers/24916": 1798831818.0853124,
    "EgyDiscounts/14789": 1798833025.4855516,
-   "AmazonEgyptOffers/24917": 1798833631.3788352
+   "AmazonEgyptOffers/24917": 1798833631.3788352,
+   "EgyDiscounts/14790": 1798833921.674558
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22310,47 +22316,52 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 5360,
+    "lead_read.Mego_Reviews": 5380,
     "lead_new.Mego_Reviews": 45,
-    "lead_read.Deals3alMashy": 5360,
+    "lead_read.Deals3alMashy": 5380,
     "lead_new.Deals3alMashy": 21,
-    "lead_read.EgyDiscounts": 4774,
-    "lead_new.EgyDiscounts": 37,
-    "lead_read.AmazonEgyptOffers": 5360,
+    "lead_read.EgyDiscounts": 4794,
+    "lead_new.EgyDiscounts": 38,
+    "lead_read.AmazonEgyptOffers": 5380,
     "lead_new.AmazonEgyptOffers": 102,
     "direct_image_source": 86,
     "lead_published.Deals3alMashy": 11,
     "direct_grouped": 11,
-    "fb_skipped_cap": 100,
+    "fb_skipped_cap": 101,
     "lead_published.Mego_Reviews": 32,
-    "direct_single": 94,
+    "direct_single": 95,
     "lead_published.AmazonEgyptOffers": 40,
-    "skip_on_channel": 60,
+    "skip_on_channel": 61,
     "direct_deferred_run_cap": 49,
     "direct_skip_duplicate_product": 7,
     "direct_skip_quiet": 1,
-    "direct_split": 79,
+    "direct_split": 81,
     "direct_skip_review": 17,
     "direct_skip_no_product": 4,
-    "direct_image_source_split": 19,
-    "lead_published.EgyDiscounts": 22,
+    "direct_image_source_split": 20,
+    "lead_published.EgyDiscounts": 23,
     "direct_skip_duplicate_caption": 4,
     "direct_edited_reprocess": 7,
     "direct_skip_fingerprint": 1
    }
   },
   "last_run": {
-   "at": "2027-01-01T22:00:35+02:00",
+   "at": "2027-01-01T22:05:37+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "skip_on_channel": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "skip_on_channel": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -34366,6 +34377,10 @@
    "AmazonEgyptOffers/24917": {
     "h": "6324a51f26df3760",
     "t": 1798833631.3788352
+   },
+   "EgyDiscounts/14790": {
+    "h": "e764f2f2e1441cfc",
+    "t": 1798833921.674558
    }
   },
   "done": {
@@ -55130,6 +55145,19 @@
       "price": null
      }
     }
+   },
+   "EgyDiscounts/14790": {
+    "t": 1798833921.674558,
+    "deals": {
+     "B0FHK7Z6XT": {
+      "seg": "ad9d98b58662b3d6",
+      "price": 1899.0
+     },
+     "B0DM9F26QH": {
+      "seg": "db0352c6feeb349b",
+      "price": 1055.0
+     }
+    }
    }
   },
   "repairs": {
@@ -55169,17 +55197,6 @@
    }
   },
   "published": {
-   "4568": {
-    "fp": "ارفف تخزين قابله للطي من 5 طبقات ،|1394.00",
-    "hash": "25d517418d900c73",
-    "t": 1798566632.711948,
-    "asin": "B09K79F9XZ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09K79F9XZ?th=1&tag=offershunte0f-21",
-    "price": 1394.0,
-    "list_price": 3317.0,
-    "disc": 57
-   },
    "4569": {
     "fp": "تيشرت رياضي بلون اسود للنساء من اديداس|560.00",
     "hash": "e16782f6daff4f70",
@@ -60666,6 +60683,17 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B08WJNFTMM?th=1&tag=offershunte0f-21",
     "price": 66.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5068": {
+    "fp": "ساعه infinix xwatch n4 pro موديل xw4e|1899.00",
+    "hash": "8846f61f527ae00d",
+    "t": 1798833921.674558,
+    "asin": "B0FHK7Z6XT",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FHK7Z6XT?tag=offershunte0f-21",
+    "price": 1899.0,
     "list_price": null,
     "disc": 0
    }
@@ -82603,6 +82631,20 @@
    "price": 66.0,
    "t": 1798833025.4855516,
    "asin": "B08WJNFTMM"
+  },
+  "B0FHK7Z6XT": {
+   "tokens": [
+    "ساعه",
+    "infinix",
+    "xwatch",
+    "n4",
+    "pro",
+    "موديل",
+    "xw4e"
+   ],
+   "price": 1899.0,
+   "t": 1798833921.674558,
+   "asin": "B0FHK7Z6XT"
   }
  },
  "price_history": {
