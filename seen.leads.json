@@ -15715,6 +15715,14 @@
   "B0FKJZXQF1": {
    "price": 99.98,
    "t": 1798800974.1075222
+  },
+  "B0FHKWMXN8": {
+   "price": 199.98,
+   "t": 1798801245.240259
+  },
+  "B0DJZD3BSJ": {
+   "price": 1828.94,
+   "t": 1798801256.210414
   }
  },
  "fps": {
@@ -19361,7 +19369,9 @@
   "موبايل apple iphone 18 pro max، 256 جيجابايت،|109999.00": 1798796721.4397364,
   "حلاوه طحينيه من الميزان، 900 جرام|119.00": 1798797921.71227,
   "فوج سلبريت عطر بخاخ للجسم للرجال يدوم طويلا|99.99": 1798800920.6448367,
-  "نيفيا كريم مرطب، منعش ناعم، برطمان 100 مل|99.98": 1798800920.6448367
+  "نيفيا كريم مرطب، منعش ناعم، برطمان 100 مل|99.98": 1798800920.6448367,
+  "بخاخ عطر مونارك للرجال من فوج 120 مل،|199.98": 1798801234.1633022,
+  "لطافه بخاخ او دي بارفان برايد كاشان للجنسين،|1828.94": 1798801234.1633022
  },
  "leads": {
   "posts": {
@@ -20028,7 +20038,11 @@
    "EgyDiscounts/14761": 1798800619.2574325,
    "EgyDiscounts/14763": 1798800920.6448367,
    "AmazonEgyptOffers/24860": 1798800920.6448367,
-   "AmazonEgyptOffers/24861": 1798800920.6448367
+   "AmazonEgyptOffers/24861": 1798800920.6448367,
+   "EgyDiscounts/14764": 1798801234.1633022,
+   "AmazonEgyptOffers/24862": 1798801234.1633022,
+   "AmazonEgyptOffers/24863": 1798801234.1633022,
+   "AmazonEgyptOffers/24864": 1798801234.1633022
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22056,31 +22070,32 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 3160,
+    "lead_read.Mego_Reviews": 3180,
     "lead_new.Mego_Reviews": 6,
-    "lead_read.Deals3alMashy": 3160,
+    "lead_read.Deals3alMashy": 3180,
     "lead_new.Deals3alMashy": 7,
-    "lead_read.EgyDiscounts": 2842,
-    "lead_new.EgyDiscounts": 2,
-    "lead_read.AmazonEgyptOffers": 3160,
-    "lead_new.AmazonEgyptOffers": 19,
-    "direct_image_source": 17,
+    "lead_read.EgyDiscounts": 2859,
+    "lead_new.EgyDiscounts": 3,
+    "lead_read.AmazonEgyptOffers": 3180,
+    "lead_new.AmazonEgyptOffers": 22,
+    "direct_image_source": 19,
     "lead_published.Deals3alMashy": 5,
     "direct_grouped": 1,
-    "fb_skipped_cap": 15,
+    "fb_skipped_cap": 17,
     "lead_published.Mego_Reviews": 5,
-    "direct_single": 16,
-    "lead_published.AmazonEgyptOffers": 7,
+    "direct_single": 18,
+    "lead_published.AmazonEgyptOffers": 9,
     "skip_on_channel": 4,
     "direct_deferred_run_cap": 11,
-    "direct_skip_duplicate_product": 1,
+    "direct_skip_duplicate_product": 2,
     "direct_skip_quiet": 1,
     "direct_split": 2,
-    "direct_skip_review": 1
+    "direct_skip_review": 1,
+    "direct_skip_no_product": 1
    }
   },
   "last_run": {
-   "at": "2027-01-01T12:56:26+02:00",
+   "at": "2027-01-01T13:01:03+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -22088,14 +22103,14 @@
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 1,
-    "skip_on_channel": 1,
+    "direct_skip_no_product": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 5,
+    "lead_new.AmazonEgyptOffers": 3,
+    "direct_skip_duplicate_product": 1,
     "direct_image_source": 2,
     "lead_published.AmazonEgyptOffers": 2,
     "direct_single": 2,
-    "fb_skipped_cap": 1,
-    "direct_deferred_run_cap": 3
+    "fb_skipped_cap": 2
    }
   },
   "block_log": [
@@ -33607,6 +33622,22 @@
    "AmazonEgyptOffers/24861": {
     "h": "2849a21d44ad0539",
     "t": 1798800920.6448367
+   },
+   "EgyDiscounts/14764": {
+    "h": "eb2a39dfb2eb8400",
+    "t": 1798801234.1633022
+   },
+   "AmazonEgyptOffers/24862": {
+    "h": "3ef6a3c6943b687f",
+    "t": 1798801234.1633022
+   },
+   "AmazonEgyptOffers/24863": {
+    "h": "96365a965b884827",
+    "t": 1798801234.1633022
+   },
+   "AmazonEgyptOffers/24864": {
+    "h": "e5ce13d3036dcc3d",
+    "t": 1798801234.1633022
    }
   },
   "done": {
@@ -53148,6 +53179,33 @@
       "price": 99.98
      }
     }
+   },
+   "AmazonEgyptOffers/24862": {
+    "t": 1798801234.1633022,
+    "deals": {
+     "B07MVY1KJF": {
+      "seg": "f9561577bc130b86",
+      "price": 99.99
+     }
+    }
+   },
+   "AmazonEgyptOffers/24863": {
+    "t": 1798801234.1633022,
+    "deals": {
+     "B0FHKWMXN8": {
+      "seg": "c46e620e21f218d3",
+      "price": 199.98
+     }
+    }
+   },
+   "AmazonEgyptOffers/24864": {
+    "t": 1798801234.1633022,
+    "deals": {
+     "B0DJZD3BSJ": {
+      "seg": "2fa171b236a11811",
+      "price": 1828.94
+     }
+    }
    }
   },
   "repairs": {
@@ -53187,28 +53245,6 @@
    }
   },
   "published": {
-   "4480": {
-    "fp": "هارد ssd خارجي هيك فيجن 512 جيجا type|3260.00",
-    "hash": "8a7c6ab3bf314508",
-    "t": 1798541731.2503986,
-    "asin": "B08T713Y58",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08T713Y58?tag=offershunte0f-21",
-    "price": 3260.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4481": {
-    "fp": "غلايه كهرباييه زجاجيه 2 لتر 1500 واط من|399.00",
-    "hash": "0130828b555f078c",
-    "t": 1798542648.121917,
-    "asin": "B0GSRM9LQN",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GSRM9LQN?tag=offershunte0f-21",
-    "price": 399.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4482": {
     "fp": "ربع كيلو شاي ناعم العروسه|51.00",
     "hash": "b81058995c69ad40",
@@ -58684,6 +58720,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FKJZXQF1?tag=offershunte0f-21",
     "price": 99.98,
+    "list_price": null,
+    "disc": 0
+   },
+   "4980": {
+    "fp": "بخاخ عطر مونارك للرجال من فوج 120 مل،|199.98",
+    "hash": "0e3963e41b722abc",
+    "t": 1798801234.1633022,
+    "asin": "B0FHKWMXN8",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FHKWMXN8?tag=offershunte0f-21",
+    "price": 199.98,
+    "list_price": null,
+    "disc": 0
+   },
+   "4981": {
+    "fp": "لطافه بخاخ او دي بارفان برايد كاشان للجنسين،|1828.94",
+    "hash": "2f11ec5932e5d892",
+    "t": 1798801234.1633022,
+    "asin": "B0DJZD3BSJ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DJZD3BSJ?tag=offershunte0f-21",
+    "price": 1828.94,
     "list_price": null,
     "disc": 0
    }
@@ -79706,6 +79764,40 @@
    "price": 99.98,
    "t": 1798800920.6448367,
    "asin": "B0FKJZXQF1"
+  },
+  "B0FHKWMXN8": {
+   "tokens": [
+    "بخاخ",
+    "عطر",
+    "مونارك",
+    "للرجال",
+    "من",
+    "فوج",
+    "120",
+    "مل",
+    "قطعتان"
+   ],
+   "price": 199.98,
+   "t": 1798801234.1633022,
+   "asin": "B0FHKWMXN8"
+  },
+  "B0DJZD3BSJ": {
+   "tokens": [
+    "لطافه",
+    "بخاخ",
+    "او",
+    "دي",
+    "بارفان",
+    "برايد",
+    "كاشان",
+    "للجنسين",
+    "اونصه",
+    "100",
+    "مل"
+   ],
+   "price": 1828.94,
+   "t": 1798801234.1633022,
+   "asin": "B0DJZD3BSJ"
   }
  },
  "price_history": {
