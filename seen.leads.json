@@ -8577,8 +8577,8 @@
    "t": 1797112606.2446775
   },
   "B0D967CXLX": {
-   "price": 72.0,
-   "t": 1798456547.942546
+   "price": 71.0,
+   "t": 1798796125.130743
   },
   "B0D8JQNNM3": {
    "price": 150.0,
@@ -19348,11 +19348,11 @@
   "بيبي ليس كيرل سيكريت لايت مكواه تجعيد الي،|2986.56": 1798761023.6823463,
   "بيبي ليس مكواه موجات عميقه طلاء سيراميك، 3|2637.32": 1798761023.6823463,
   "مرتبه بسوست من كونيج دتوتشي ماتراتزن|7248.78": 1798761337.477518,
-  "جهاز قياس السكر يويل 660|143.00": 1798792518.3490047
+  "جهاز قياس السكر يويل 660|143.00": 1798792518.3490047,
+  "مناديل وايت 500 منديل 3 طبقات عبوه 3|71.00": 1798796119.4181669
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35160": 1798536929.39508,
    "Mego_Reviews/35161": 1798539344.1695302,
    "Mego_Reviews/35162": 1798539955.2710874,
    "Mego_Reviews/35163": 1798539955.2710874,
@@ -20013,7 +20013,8 @@
    "AmazonEgyptOffers/24858": 1798761337.477518,
    "AmazonEgyptOffers/24859": 1798766447.4397979,
    "Mego_Reviews/35285": 1798781136.8969822,
-   "Mego_Reviews/35286": 1798792518.3490047
+   "Mego_Reviews/35286": 1798792518.3490047,
+   "Mego_Reviews/35287": 1798796119.4181669
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22041,20 +22042,20 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 2800,
-    "lead_new.Mego_Reviews": 3,
-    "lead_read.Deals3alMashy": 2800,
+    "lead_read.Mego_Reviews": 2820,
+    "lead_new.Mego_Reviews": 4,
+    "lead_read.Deals3alMashy": 2820,
     "lead_new.Deals3alMashy": 7,
-    "lead_read.EgyDiscounts": 2520,
+    "lead_read.EgyDiscounts": 2538,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 2800,
+    "lead_read.AmazonEgyptOffers": 2820,
     "lead_new.AmazonEgyptOffers": 14,
-    "direct_image_source": 12,
+    "direct_image_source": 13,
     "lead_published.Deals3alMashy": 5,
     "direct_grouped": 1,
-    "fb_skipped_cap": 11,
-    "lead_published.Mego_Reviews": 2,
-    "direct_single": 11,
+    "fb_skipped_cap": 12,
+    "lead_published.Mego_Reviews": 3,
+    "direct_single": 12,
     "lead_published.AmazonEgyptOffers": 5,
     "skip_on_channel": 2,
     "direct_deferred_run_cap": 8,
@@ -22063,10 +22064,14 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T11:30:22+02:00",
+   "at": "2027-01-01T11:35:33+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 18,
@@ -33556,6 +33561,10 @@
    "Mego_Reviews/35286": {
     "h": "c4d89129a03aa029",
     "t": 1798792518.3490047
+   },
+   "Mego_Reviews/35287": {
+    "h": "650db9bec3f2de62",
+    "t": 1798796119.4181669
    }
   },
   "done": {
@@ -53030,6 +53039,15 @@
       "price": 143.0
      }
     }
+   },
+   "Mego_Reviews/35287": {
+    "t": 1798796119.4181669,
+    "deals": {
+     "B0D967CXLX": {
+      "seg": "1977d7290e703561",
+      "price": 71.0
+     }
+    }
    }
   },
   "repairs": {
@@ -53069,17 +53087,6 @@
    }
   },
   "published": {
-   "4475": {
-    "fp": "بنص السعر شوكلت كادبوري 160 جم ب 89|160.00",
-    "hash": "994adc1b73f3dc12",
-    "t": 1798525532.3273602,
-    "asin": "B0FSKZ78BL",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0FSKZ78BL?tag=offershunte0f-21",
-    "price": 160.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4476": {
     "fp": null,
     "hash": "45da23628b425b1e",
@@ -58566,6 +58573,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0H5RJ6F91?tag=offershunte0f-21",
     "price": 143.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "4975": {
+    "fp": "مناديل وايت 500 منديل 3 طبقات عبوه 3|71.00",
+    "hash": "e98eb183cad79502",
+    "t": 1798796119.4181669,
+    "asin": "B0D967CXLX",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D967CXLX?tag=offershunte0f-21",
+    "price": 71.0,
     "list_price": null,
     "disc": 0
    }
@@ -71354,17 +71372,15 @@
   "B0D967CXLX": {
    "tokens": [
     "مناديل",
-    "بيضاء",
-    "فليكسي",
-    "عبوه",
-    "من",
-    "قطع",
+    "وايت",
     "500",
     "منديل",
-    "تضيف"
+    "طبقات",
+    "عبوه",
+    "قطع"
    ],
-   "price": 72.0,
-   "t": 1798456529.8870592,
+   "price": 71.0,
+   "t": 1798796119.4181669,
    "asin": "B0D967CXLX"
   },
   "B0FKK4R9TR": {
