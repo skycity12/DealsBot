@@ -15883,6 +15883,14 @@
   "B0FHBN9D4R": {
    "price": 99.0,
    "t": 1798824937.8092651
+  },
+  "B0FLB53R2K": {
+   "price": 135.0,
+   "t": 1798825526.9120498
+  },
+  "B0CT62PF4F": {
+   "price": 159.0,
+   "t": 1798825537.0347855
   }
  },
  "fps": {
@@ -19080,7 +19088,7 @@
   "lc واكيكي بنطلون بكسرات بقصه عاديه للنساء|199.00": 1798492239.9222178,
   "كاميرا مراقبه منزليه c110 2k 3mp من تابو،|999.00": 1798492530.506955,
   "شاحن نكسود برو سريع بقدره 100 واط و3|1799.00": 1798712422.761683,
-  "جل اوتوماتيك برايحه اللافندر 3 لتر من فيلفيتا|135.00": 1798493429.9654198,
+  "جل اوتوماتيك برايحه اللافندر 3 لتر من فيلفيتا|135.00": 1798825520.481666,
   "خرطوشه بديله لمنقي المياه من باناسونيك طراز tk|845.00": 1798496429.2921731,
   "بلوزه للنساء من اندورا، موديل 35s23w30330|249.00": 1798496429.2921731,
   "طقم ملابس داخليه لوسي مكون من توب بنصف|123.05": 1798496742.8133218,
@@ -19586,13 +19594,11 @@
   "تشيرت رياضي حريمي|97.00": 1798823421.0828063,
   "تشيرت رجالي|70.00": 1798823748.651414,
   "الحق بسعر ممتاز|2549.00": 1798823748.651414,
-  "سايل غسيل الصحون برايحه الليمون من باسيل 5|99.00": 1798824931.680841
+  "سايل غسيل الصحون برايحه الليمون من باسيل 5|99.00": 1798824931.680841,
+  "منعم الاقمشه المركز من داوني، فالي ديو، 1|159.00": 1798825520.481666
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35181": 1798566330.7807586,
-   "Deals3alMashy/20089": 1798566330.7807586,
-   "AmazonEgyptOffers/24712": 1798566330.7807586,
    "Deals3alMashy/20090": 1798566632.711948,
    "Deals3alMashy/20091": 1798566943.9842346,
    "Deals3alMashy/20092": 1798567232.7933278,
@@ -20241,7 +20247,9 @@
    "Mego_Reviews/35315": 1798823748.651414,
    "EgyDiscounts/14782": 1798823748.651414,
    "Mego_Reviews/35316": 1798825228.406093,
-   "Mego_Reviews/35317": 1798824931.680841
+   "Mego_Reviews/35317": 1798824931.680841,
+   "Mego_Reviews/35318": 1798825520.481666,
+   "Mego_Reviews/35319": 1798825520.481666
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22269,23 +22277,23 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4780,
-    "lead_new.Mego_Reviews": 36,
-    "lead_read.Deals3alMashy": 4780,
+    "lead_read.Mego_Reviews": 4800,
+    "lead_new.Mego_Reviews": 39,
+    "lead_read.Deals3alMashy": 4800,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 4212,
+    "lead_read.EgyDiscounts": 4231,
     "lead_new.EgyDiscounts": 25,
-    "lead_read.AmazonEgyptOffers": 4780,
+    "lead_read.AmazonEgyptOffers": 4800,
     "lead_new.AmazonEgyptOffers": 85,
-    "direct_image_source": 74,
+    "direct_image_source": 76,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 8,
-    "fb_skipped_cap": 79,
-    "lead_published.Mego_Reviews": 27,
-    "direct_single": 76,
+    "fb_skipped_cap": 81,
+    "lead_published.Mego_Reviews": 29,
+    "direct_single": 78,
     "lead_published.AmazonEgyptOffers": 38,
     "skip_on_channel": 44,
-    "direct_deferred_run_cap": 35,
+    "direct_deferred_run_cap": 36,
     "direct_skip_duplicate_product": 5,
     "direct_skip_quiet": 1,
     "direct_split": 52,
@@ -22299,12 +22307,15 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T19:40:31+02:00",
+   "at": "2027-01-01T19:45:48+02:00",
    "stats": {
-    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "lead_new.Mego_Reviews": 3,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -34222,6 +34233,14 @@
    "Mego_Reviews/35317": {
     "h": "4ab8c13c895e6bd9",
     "t": 1798824931.680841
+   },
+   "Mego_Reviews/35318": {
+    "h": "9b67020e7e020e78",
+    "t": 1798825520.481666
+   },
+   "Mego_Reviews/35319": {
+    "h": "dfb19f05e2fd1126",
+    "t": 1798825520.481666
    }
   },
   "done": {
@@ -54712,6 +54731,24 @@
       "price": 1905.0
      }
     }
+   },
+   "Mego_Reviews/35318": {
+    "t": 1798825520.481666,
+    "deals": {
+     "B0FLB53R2K": {
+      "seg": "20ebda9b2a11090e",
+      "price": 135.0
+     }
+    }
+   },
+   "Mego_Reviews/35319": {
+    "t": 1798825520.481666,
+    "deals": {
+     "B0CT62PF4F": {
+      "seg": "d967a792ab255823",
+      "price": 159.0
+     }
+    }
    }
   },
   "repairs": {
@@ -54751,28 +54788,6 @@
    }
   },
   "published": {
-   "4547": {
-    "fp": "جل باور بالاكسجين من فيلفيتا، وزن 1 5|100.00",
-    "hash": "425c6d8f21e41fe9",
-    "t": 1798560948.289965,
-    "asin": "B08WJLF4L1",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJLF4L1?tag=offershunte0f-21",
-    "price": 100.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4548": {
-    "fp": "للبشره العاديه برايحه مارشملو|88.00",
-    "hash": "69bd6d0484a22274",
-    "t": 1798561228.2072227,
-    "asin": "B0F7GDW45Q",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0F7GDW45Q?tag=offershunte0f-21",
-    "price": 88.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4549": {
     "fp": "غساله اوتوماتيك بيرلاماكس ، تحميل امامي، الاصدار الجديد،|16099.00",
     "hash": "fbd1d09c300e0dd5",
@@ -60248,6 +60263,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FHBN9D4R?language=ar_AE&tag=offershunte0f-21",
     "price": 99.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5047": {
+    "fp": "جل اوتوماتيك برايحه اللافندر 3 لتر من فيلفيتا|135.00",
+    "hash": "dbbaace3c508e517",
+    "t": 1798825520.481666,
+    "asin": "B0FLB53R2K",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FLB53R2K?th=1&tag=offershunte0f-21",
+    "price": 135.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5048": {
+    "fp": "منعم الاقمشه المركز من داوني، فالي ديو، 1|159.00",
+    "hash": "1824a5b479e765db",
+    "t": 1798825520.481666,
+    "asin": "B0CT62PF4F",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CT62PF4F?th=1&tag=offershunte0f-21",
+    "price": 159.0,
     "list_price": null,
     "disc": 0
    }
@@ -81908,6 +81945,35 @@
    "price": 99.0,
    "t": 1798824931.680841,
    "asin": "B0FHBN9D4R"
+  },
+  "B0FLB53R2K": {
+   "tokens": [
+    "جل",
+    "اوتوماتيك",
+    "برايحه",
+    "اللافندر",
+    "لتر",
+    "من",
+    "فيلفيتا"
+   ],
+   "price": 135.0,
+   "t": 1798825520.481666,
+   "asin": "B0FLB53R2K"
+  },
+  "B0CT62PF4F": {
+   "tokens": [
+    "منعم",
+    "الاقمشه",
+    "المركز",
+    "من",
+    "داوني",
+    "فالي",
+    "ديو",
+    "لتر"
+   ],
+   "price": 159.0,
+   "t": 1798825520.481666,
+   "asin": "B0CT62PF4F"
   }
  },
  "price_history": {
