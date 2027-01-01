@@ -15799,6 +15799,10 @@
   "B0FCHVDGCQ": {
    "price": 1834.0,
    "t": 1798813824.3373392
+  },
+  "B08Y8YMBGJ": {
+   "price": 1049.0,
+   "t": 1798815329.0821362
   }
  },
  "fps": {
@@ -19475,11 +19479,11 @@
   "مشترك كهرباء يونيفرسال|371.00": 1798813216.4039073,
   "مشترك طاقه 3 منافذ من اي لوك|119.00": 1798813518.8975742,
   "لو مقاسك 40|1834.00": 1798813819.2790956,
-  "قلايه هواييه مزدوجه 8 لتر 2500 وات موديل|5999.00": 1798814427.6291227
+  "قلايه هواييه مزدوجه 8 لتر 2500 وات موديل|5999.00": 1798814427.6291227,
+  "قطاعه من تورنيدو ch 400b ابيض احمر 400|1049.00": 1798815319.3987577
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35171": 1798555840.9923897,
    "EgyDiscounts/14677": 1798562731.247263,
    "Mego_Reviews/35172": 1798556442.6298094,
    "EgyDiscounts/14678": 1798557030.352088,
@@ -20133,7 +20137,9 @@
    "Mego_Reviews/35306": 1798814119.7000089,
    "Mego_Reviews/35307": 1798814427.6291227,
    "Mego_Reviews/35308": 1798814427.6291227,
-   "AmazonEgyptOffers/24885": 1798815020.4349349
+   "AmazonEgyptOffers/24885": 1798815020.4349349,
+   "AmazonEgyptOffers/24886": 1798815319.3987577,
+   "AmazonEgyptOffers/24887": 1798815319.3987577
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22161,28 +22167,28 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 4100,
+    "lead_read.Mego_Reviews": 4120,
     "lead_new.Mego_Reviews": 25,
-    "lead_read.Deals3alMashy": 4100,
+    "lead_read.Deals3alMashy": 4120,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 3617,
+    "lead_read.EgyDiscounts": 3634,
     "lead_new.EgyDiscounts": 11,
-    "lead_read.AmazonEgyptOffers": 4100,
-    "lead_new.AmazonEgyptOffers": 53,
-    "direct_image_source": 47,
+    "lead_read.AmazonEgyptOffers": 4120,
+    "lead_new.AmazonEgyptOffers": 55,
+    "direct_image_source": 48,
     "lead_published.Deals3alMashy": 8,
     "direct_grouped": 7,
-    "fb_skipped_cap": 52,
+    "fb_skipped_cap": 53,
     "lead_published.Mego_Reviews": 19,
-    "direct_single": 48,
-    "lead_published.AmazonEgyptOffers": 21,
+    "direct_single": 49,
+    "lead_published.AmazonEgyptOffers": 22,
     "skip_on_channel": 30,
     "direct_deferred_run_cap": 27,
     "direct_skip_duplicate_product": 5,
     "direct_skip_quiet": 1,
     "direct_split": 44,
     "direct_skip_review": 6,
-    "direct_skip_no_product": 1,
+    "direct_skip_no_product": 2,
     "direct_image_source_split": 8,
     "lead_published.EgyDiscounts": 7,
     "direct_skip_duplicate_caption": 4,
@@ -22190,7 +22196,7 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T16:50:25+02:00",
+   "at": "2027-01-01T16:55:36+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -22199,9 +22205,12 @@
     "lead_read.EgyDiscounts": 17,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_split": 2,
-    "skip_on_channel": 2
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "direct_skip_no_product": 1
    }
   },
   "block_log": [
@@ -33933,6 +33942,14 @@
    "AmazonEgyptOffers/24885": {
     "h": "87ce75eff394109f",
     "t": 1798815020.4349349
+   },
+   "AmazonEgyptOffers/24886": {
+    "h": "d54b6aa07d636837",
+    "t": 1798815319.3987577
+   },
+   "AmazonEgyptOffers/24887": {
+    "h": "606c272631d912de",
+    "t": 1798815319.3987577
    }
   },
   "done": {
@@ -54024,6 +54041,15 @@
       "price": 399.0
      }
     }
+   },
+   "AmazonEgyptOffers/24886": {
+    "t": 1798815319.3987577,
+    "deals": {
+     "B08Y8YMBGJ": {
+      "seg": "241da6eef1e54db6",
+      "price": 1049.0
+     }
+    }
    }
   },
   "repairs": {
@@ -54063,17 +54089,6 @@
    }
   },
   "published": {
-   "4518": {
-    "fp": "طقم 5 اقلام بسن رفيع بريما برونزو ،|28.00",
-    "hash": "3896b41747add7bf",
-    "t": 1798552539.69712,
-    "asin": "B0DT1MT4Q7",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DT1MT4Q7?tag=offershunte0f-21",
-    "price": 28.0,
-    "list_price": 59.0,
-    "disc": 52
-   },
    "4519": {
     "fp": "غساله اطباق فريش 60 سم 13 فرد موديل|669.00",
     "hash": "20a0c4e7d9cfbd21",
@@ -59560,6 +59575,17 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0FM4GVBJ2?tag=offershunte0f-21",
     "price": 5999.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5018": {
+    "fp": "قطاعه من تورنيدو ch 400b ابيض احمر 400|1049.00",
+    "hash": "1c24fe82a29190be",
+    "t": 1798815319.3987577,
+    "asin": "B08Y8YMBGJ",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08Y8YMBGJ?tag=offershunte0f-21",
+    "price": 1049.0,
     "list_price": null,
     "disc": 0
    }
@@ -80950,6 +80976,24 @@
    "price": 5999.0,
    "t": 1798814427.6291227,
    "asin": "B0FM4GVBJ2"
+  },
+  "B08Y8YMBGJ": {
+   "tokens": [
+    "قطاعه",
+    "من",
+    "تورنيدو",
+    "ch",
+    "400b",
+    "ابيض",
+    "احمر",
+    "400",
+    "واط",
+    "سطح",
+    "الطاوله"
+   ],
+   "price": 1049.0,
+   "t": 1798815319.3987577,
+   "asin": "B08Y8YMBGJ"
   }
  },
  "price_history": {
