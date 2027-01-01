@@ -15723,6 +15723,10 @@
   "B0DJZD3BSJ": {
    "price": 1828.94,
    "t": 1798801256.210414
+  },
+  "grp:558948559dda17d7": {
+   "price": 1.0,
+   "t": 1798801827.1892626
   }
  },
  "fps": {
@@ -20042,7 +20046,8 @@
    "EgyDiscounts/14764": 1798801234.1633022,
    "AmazonEgyptOffers/24862": 1798801234.1633022,
    "AmazonEgyptOffers/24863": 1798801234.1633022,
-   "AmazonEgyptOffers/24864": 1798801234.1633022
+   "AmazonEgyptOffers/24864": 1798801234.1633022,
+   "Mego_Reviews/35290": 1798801821.3085127
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22070,19 +22075,19 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 3200,
-    "lead_new.Mego_Reviews": 6,
-    "lead_read.Deals3alMashy": 3200,
+    "lead_read.Mego_Reviews": 3220,
+    "lead_new.Mego_Reviews": 7,
+    "lead_read.Deals3alMashy": 3220,
     "lead_new.Deals3alMashy": 7,
-    "lead_read.EgyDiscounts": 2876,
+    "lead_read.EgyDiscounts": 2893,
     "lead_new.EgyDiscounts": 3,
-    "lead_read.AmazonEgyptOffers": 3200,
+    "lead_read.AmazonEgyptOffers": 3220,
     "lead_new.AmazonEgyptOffers": 22,
-    "direct_image_source": 19,
+    "direct_image_source": 20,
     "lead_published.Deals3alMashy": 5,
-    "direct_grouped": 1,
-    "fb_skipped_cap": 17,
-    "lead_published.Mego_Reviews": 5,
+    "direct_grouped": 2,
+    "fb_skipped_cap": 18,
+    "lead_published.Mego_Reviews": 6,
     "direct_single": 18,
     "lead_published.AmazonEgyptOffers": 9,
     "skip_on_channel": 4,
@@ -22095,10 +22100,14 @@
    }
   },
   "last_run": {
-   "at": "2027-01-01T13:05:23+02:00",
+   "at": "2027-01-01T13:10:38+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 17,
@@ -33632,6 +33641,10 @@
    "AmazonEgyptOffers/24864": {
     "h": "e5ce13d3036dcc3d",
     "t": 1798801234.1633022
+   },
+   "Mego_Reviews/35290": {
+    "h": "bd2e43008212eb69",
+    "t": 1798801821.3085127
    }
   },
   "done": {
@@ -53200,6 +53213,15 @@
       "price": 1828.94
      }
     }
+   },
+   "Mego_Reviews/35290": {
+    "t": 1798801821.3085127,
+    "deals": {
+     "grp:558948559dda17d7": {
+      "seg": "81f07d7f96cc3365",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -53239,17 +53261,6 @@
    }
   },
   "published": {
-   "4482": {
-    "fp": "ربع كيلو شاي ناعم العروسه|51.00",
-    "hash": "b81058995c69ad40",
-    "t": 1798543528.7785735,
-    "asin": "B087TTC9SN",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B087TTC9SN?th=1&tag=offershunte0f-21",
-    "price": 51.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4483": {
     "fp": "طقم اكل الصيني من تيفال مقاس 18 20|4999.00",
     "hash": "24abee2169961eb8",
@@ -58736,6 +58747,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DJZD3BSJ?tag=offershunte0f-21",
     "price": 1828.94,
+    "list_price": null,
+    "disc": 0
+   },
+   "4982": {
+    "fp": null,
+    "hash": "091ea6ab57b89e55",
+    "t": 1798801821.3085127,
+    "asin": "grp:558948559dda17d7",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=B08WJJMDB6%7CB08WJJMDB6%7CB08WJJMDB6%7CB0FTXRYST7%7CB089CX78BZ&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&hidden-keywords=B08WJJMDB6%7CB08WJJMDB6%7CB08WJJMDB6%7CB0FTXRYST7%7CB089CX78BZ&tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
