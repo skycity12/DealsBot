@@ -15915,6 +15915,14 @@
   "grp:a7e52adf00f3475f": {
    "price": 1.0,
    "t": 1798830028.2920585
+  },
+  "B00F3BFHYK": {
+   "price": 750.0,
+   "t": 1798830628.4945893
+  },
+  "B0D9HP4Z6S": {
+   "price": 99.0,
+   "t": 1798830643.8519094
   }
  },
  "fps": {
@@ -19626,17 +19634,12 @@
   "تورنيدو مكواه بخار ستاند 1650 1960 واط، طاوله|4999.00": 1798827622.4096465,
   "بروتين مصل اللبن ريد ريكس بيج واي 1020|1598.00": 1798828479.305517,
   "خلاط حوض بروسباريو بلس khc29 a0si مضغوط 4|7554.00": 1798828820.2351038,
-  "كابل من انكر بطول 1 83 متر نوع|355.00": 1798828820.2351038
+  "كابل من انكر بطول 1 83 متر نوع|355.00": 1798828820.2351038,
+  "ترمس هيليوس اليجانس اسود 1 لتر|750.00": 1798830622.9689748,
+  "كابل g power usb c to lightning 27w|99.00": 1798830622.9689748
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14689": 1798571152.7771802,
-   "AmazonEgyptOffers/24721": 1798571152.7771802,
-   "AmazonEgyptOffers/24722": 1798571152.7771802,
-   "AmazonEgyptOffers/24723": 1798571152.7771802,
-   "AmazonEgyptOffers/24724": 1798571433.6353428,
-   "AmazonEgyptOffers/24725": 1798571433.6353428,
-   "AmazonEgyptOffers/24726": 1798571433.6353428,
    "AmazonEgyptOffers/24727": 1798571731.0488865,
    "AmazonEgyptOffers/24728": 1798571731.0488865,
    "AmazonEgyptOffers/24729": 1798572030.4877527,
@@ -20265,7 +20268,8 @@
    "Deals3alMashy/20335": 1798829128.3559382,
    "AmazonEgyptOffers/24913": 1798829128.3559382,
    "AmazonEgyptOffers/24914": 1798829128.3559382,
-   "EgyDiscounts/14786": 1798830020.9820402
+   "EgyDiscounts/14786": 1798830020.9820402,
+   "Mego_Reviews/35324": 1798830622.9689748
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22293,46 +22297,54 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 5140,
-    "lead_new.Mego_Reviews": 43,
-    "lead_read.Deals3alMashy": 5140,
+    "lead_read.Mego_Reviews": 5160,
+    "lead_new.Mego_Reviews": 44,
+    "lead_read.Deals3alMashy": 5160,
     "lead_new.Deals3alMashy": 21,
-    "lead_read.EgyDiscounts": 4554,
-    "lead_new.EgyDiscounts": 32,
-    "lead_read.AmazonEgyptOffers": 5140,
-    "lead_new.AmazonEgyptOffers": 92,
-    "direct_image_source": 83,
+    "lead_read.EgyDiscounts": 4574,
+    "lead_new.EgyDiscounts": 33,
+    "lead_read.AmazonEgyptOffers": 5160,
+    "lead_new.AmazonEgyptOffers": 94,
+    "direct_image_source": 84,
     "lead_published.Deals3alMashy": 11,
     "direct_grouped": 10,
-    "fb_skipped_cap": 91,
-    "lead_published.Mego_Reviews": 31,
-    "direct_single": 86,
+    "fb_skipped_cap": 93,
+    "lead_published.Mego_Reviews": 32,
+    "direct_single": 88,
     "lead_published.AmazonEgyptOffers": 39,
     "skip_on_channel": 52,
-    "direct_deferred_run_cap": 40,
+    "direct_deferred_run_cap": 43,
     "direct_skip_duplicate_product": 7,
     "direct_skip_quiet": 1,
-    "direct_split": 60,
+    "direct_split": 65,
     "direct_skip_review": 15,
     "direct_skip_no_product": 4,
-    "direct_image_source_split": 13,
-    "lead_published.EgyDiscounts": 15,
+    "direct_image_source_split": 14,
+    "lead_published.EgyDiscounts": 16,
     "direct_skip_duplicate_caption": 4,
     "direct_edited_reprocess": 7,
     "direct_skip_fingerprint": 1
    }
   },
   "last_run": {
-   "at": "2027-01-01T21:05:36+02:00",
+   "at": "2027-01-01T21:10:53+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_read.EgyDiscounts": 20,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 5,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_deferred_run_cap": 3,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2
    }
   },
   "block_log": [
@@ -34316,6 +34328,10 @@
    "EgyDiscounts/14786": {
     "h": "c6ad90405886f43d",
     "t": 1798830020.9820402
+   },
+   "Mego_Reviews/35324": {
+    "h": "801c29dd24f1cf49",
+    "t": 1798830622.9689748
    }
   },
   "done": {
@@ -54980,6 +54996,24 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35324": {
+    "t": 1798830622.9689748,
+    "deals": {
+     "B00F3BFHYK": {
+      "seg": "0bc8028278048e4c",
+      "price": 750.0
+     }
+    }
+   },
+   "EgyDiscounts/14787": {
+    "t": 1798830622.9689748,
+    "deals": {
+     "B0D9HP4Z6S": {
+      "seg": "a2076fdcb793eda0",
+      "price": 99.0
+     }
+    }
    }
   },
   "repairs": {
@@ -55019,28 +55053,6 @@
    }
   },
   "published": {
-   "4559": {
-    "fp": "كارينا طقم بيجامه للنساء بحواف من الدانتيل|728.00",
-    "hash": "06134e5b3869ed23",
-    "t": 1798564837.7353265,
-    "asin": "B0GNMVV27Y",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GNMVV27Y?th=1&psc=1&tag=offershunte0f-21",
-    "price": 728.0,
-    "list_price": 1699.0,
-    "disc": 57
-   },
-   "4560": {
-    "fp": "بطاقه ذاكره d1 128gb مايكرو sd عاليه السرعه|999.00",
-    "hash": "39067237db7c63df",
-    "t": 1798565143.7667387,
-    "asin": "B0BN66KLQY",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BN66KLQY?tag=offershunte0f-21",
-    "price": 999.0,
-    "list_price": 1749.0,
-    "disc": 42
-   },
    "4561": {
     "fp": "سماعات راس لاسلكيه فوق الاذن لايف 770nc من|6400.00",
     "hash": "a26d6105fdb7052b",
@@ -60516,6 +60528,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/s?k=B00V75WDFC%7CB0H7CLFG1G%7CB0H7CSQJPG&tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "5059": {
+    "fp": "ترمس هيليوس اليجانس اسود 1 لتر|750.00",
+    "hash": "5eb00d6c49fe32ec",
+    "t": 1798830622.9689748,
+    "asin": "B00F3BFHYK",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B00F3BFHYK?tag=offershunte0f-21",
+    "price": 750.0,
+    "list_price": 1299.0,
+    "disc": 42
+   },
+   "5060": {
+    "fp": "كابل g power usb c to lightning 27w|99.00",
+    "hash": "6534586de8dc711a",
+    "t": 1798830622.9689748,
+    "asin": "B0D9HP4Z6S",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0D9HP4Z6S?th=1&tag=offershunte0f-21",
+    "price": 99.0,
     "list_price": null,
     "disc": 0
    }
@@ -82333,6 +82367,36 @@
    "price": 355.0,
    "t": 1798828820.2351038,
    "asin": "B0CV5VSX3T"
+  },
+  "B00F3BFHYK": {
+   "tokens": [
+    "ترمس",
+    "هيليوس",
+    "اليجانس",
+    "اسود",
+    "لتر"
+   ],
+   "price": 750.0,
+   "t": 1798830622.9689748,
+   "asin": "B00F3BFHYK"
+  },
+  "B0D9HP4Z6S": {
+   "tokens": [
+    "كابل",
+    "power",
+    "usb",
+    "to",
+    "lightning",
+    "27w",
+    "بطول",
+    "متر",
+    "موديل",
+    "gp",
+    "c33"
+   ],
+   "price": 99.0,
+   "t": 1798830622.9689748,
+   "asin": "B0D9HP4Z6S"
   }
  },
  "price_history": {
