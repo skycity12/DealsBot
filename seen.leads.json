@@ -2093,8 +2093,8 @@
    "t": 1797973872.500278
   },
   "B0FQFK93TR": {
-   "price": 89427.35,
-   "t": 1796424033.294095
+   "price": 88888.0,
+   "t": 1798807848.6711304
   },
   "B0101RZ9CA": {
    "price": 36380.0,
@@ -19411,16 +19411,11 @@
   "شريط سيلك بلاست من ميجو، عرض 5 سم|86.13": 1798802720.1282756,
   "تكييف جري 2 25 حصان بارد ساخن موديل|34562.00": 1798804838.4320695,
   "تكييف جري انفرتر 1 5 حصان بارد فقط|21828.00": 1798804838.4320695,
-  "بوكسر داخلي مريح للرجال من قطونيل|81.00": 1798806920.0806856
+  "بوكسر داخلي مريح للرجال من قطونيل|81.00": 1798806920.0806856,
+  "ضمان سنتين مدفوع الضريبيه|88888.00": 1798807841.2162635
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20047": 1798548324.8497667,
-   "Deals3alMashy/20048": 1798548324.8497667,
-   "Deals3alMashy/20049": 1798548648.4188235,
-   "Deals3alMashy/20050": 1798548648.4188235,
-   "AmazonEgyptOffers/24690": 1798548648.4188235,
-   "AmazonEgyptOffers/24697": 1798548648.4188235,
    "AmazonEgyptOffers/24691": 1798548928.6944015,
    "AmazonEgyptOffers/24692": 1798548928.6944015,
    "Mego_Reviews/35169": 1798549249.0897229,
@@ -20074,7 +20069,8 @@
    "Mego_Reviews/35293": 1798805722.3558218,
    "Mego_Reviews/35294": 1798805722.3558218,
    "Mego_Reviews/35295": 1798806620.462451,
-   "Mego_Reviews/35296": 1798806920.0806856
+   "Mego_Reviews/35296": 1798806920.0806856,
+   "EgyDiscounts/14768": 1798807841.2162635
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22102,20 +22098,20 @@
     "direct_skip_no_title": 1
    },
    "2027-01-01": {
-    "lead_read.Mego_Reviews": 3600,
+    "lead_read.Mego_Reviews": 3620,
     "lead_new.Mego_Reviews": 12,
-    "lead_read.Deals3alMashy": 3600,
+    "lead_read.Deals3alMashy": 3620,
     "lead_new.Deals3alMashy": 7,
-    "lead_read.EgyDiscounts": 3206,
-    "lead_new.EgyDiscounts": 5,
-    "lead_read.AmazonEgyptOffers": 3600,
+    "lead_read.EgyDiscounts": 3222,
+    "lead_new.EgyDiscounts": 6,
+    "lead_read.AmazonEgyptOffers": 3620,
     "lead_new.AmazonEgyptOffers": 30,
-    "direct_image_source": 28,
+    "direct_image_source": 29,
     "lead_published.Deals3alMashy": 5,
     "direct_grouped": 5,
-    "fb_skipped_cap": 29,
+    "fb_skipped_cap": 30,
     "lead_published.Mego_Reviews": 10,
-    "direct_single": 26,
+    "direct_single": 27,
     "lead_published.AmazonEgyptOffers": 14,
     "skip_on_channel": 6,
     "direct_deferred_run_cap": 12,
@@ -22125,19 +22121,23 @@
     "direct_skip_review": 2,
     "direct_skip_no_product": 1,
     "direct_image_source_split": 3,
-    "lead_published.EgyDiscounts": 2,
+    "lead_published.EgyDiscounts": 3,
     "direct_skip_duplicate_caption": 3
    }
   },
   "last_run": {
-   "at": "2027-01-01T14:45:24+02:00",
+   "at": "2027-01-01T14:50:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 16,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -33727,6 +33727,10 @@
    "Mego_Reviews/35296": {
     "h": "98bc9d6ddd872a81",
     "t": 1798806920.0806856
+   },
+   "EgyDiscounts/14768": {
+    "h": "fb64c25e8ab38d97",
+    "t": 1798807841.2162635
    }
   },
   "done": {
@@ -53450,6 +53454,15 @@
       "price": 81.0
      }
     }
+   },
+   "EgyDiscounts/14768": {
+    "t": 1798807841.2162635,
+    "deals": {
+     "B0FQFK93TR": {
+      "seg": "43be7df62b8e953f",
+      "price": 88888.0
+     }
+    }
    }
   },
   "repairs": {
@@ -53489,17 +53502,6 @@
    }
   },
   "published": {
-   "4494": {
-    "fp": "منظف متعدد الاغراض اكوا من ديتول، 1 3|353.00",
-    "hash": "942f73f31d70b9af",
-    "t": 1798547433.3092208,
-    "asin": "B08WJLG52N",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJLG52N?tag=offershunte0f-21",
-    "price": 353.0,
-    "list_price": 460.0,
-    "disc": 23
-   },
    "4495": {
     "fp": "شريط اضاءه led من اكسوافا، مع مقبس كهربايي|197.00",
     "hash": "8dbeb38628fd292d",
@@ -58988,6 +58990,17 @@
     "price": 81.0,
     "list_price": 145.0,
     "disc": 44
+   },
+   "4994": {
+    "fp": "ضمان سنتين مدفوع الضريبيه|88888.00",
+    "hash": "02fc7b37650c1f30",
+    "t": 1798807841.2162635,
+    "asin": "B0FQFK93TR",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FQFK93TR?th=1&tag=offershunte0f-21",
+    "price": 88888.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -80167,6 +80180,17 @@
    "price": 81.0,
    "t": 1798806920.0806856,
    "asin": "B0976FWMXR"
+  },
+  "B0FQFK93TR": {
+   "tokens": [
+    "ضمان",
+    "سنتين",
+    "مدفوع",
+    "الضريبيه"
+   ],
+   "price": 88888.0,
+   "t": 1798807841.2162635,
+   "asin": "B0FQFK93TR"
   }
  },
  "price_history": {
