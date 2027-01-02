@@ -16071,6 +16071,10 @@
   "grp:150f6b675f064c7e": {
    "price": 1.0,
    "t": 1798890928.3143446
+  },
+  "B077GD631J": {
+   "price": 106.0,
+   "t": 1798891527.9277625
   }
  },
  "fps": {
@@ -19823,12 +19827,11 @@
   "تايد 8 كيلو|400.00": 1798889720.261356,
   "امواج البحر|182.00": 1798889720.261356,
   "توت ب 187ج|187.00": 1798890039.609135,
-  "طقم ملابس داخليه للاطفال من الجنسين من جونيور|144.00": 1798890321.20218
+  "طقم ملابس داخليه للاطفال من الجنسين من جونيور|144.00": 1798890321.20218,
+  "فوط صحيه طويله فريش دايز 48 قطعه قياس|106.00": 1798891520.132635
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35219": 1798632029.0296683,
-   "AmazonEgyptOffers/24756": 1798632329.200002,
    "Mego_Reviews/35220": 1798632640.1920948,
    "AmazonEgyptOffers/24757": 1798632929.4977126,
    "EgyDiscounts/14701": 1798633243.2557585,
@@ -20403,7 +20406,9 @@
    "Mego_Reviews/35368": 1798890638.4333339,
    "AmazonEgyptOffers/24920": 1798890638.4333339,
    "AmazonEgyptOffers/24921": 1798890638.4333339,
-   "Mego_Reviews/35369": 1798890921.3609824
+   "Mego_Reviews/35369": 1798890921.3609824,
+   "EgyDiscounts/14806": 1798891520.132635,
+   "AmazonEgyptOffers/24922": 1798891520.132635
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22431,21 +22436,21 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3400,
+    "lead_read.Mego_Reviews": 3420,
     "lead_new.Mego_Reviews": 41,
-    "lead_read.Deals3alMashy": 3400,
+    "lead_read.Deals3alMashy": 3420,
     "lead_new.Deals3alMashy": 2,
-    "lead_read.EgyDiscounts": 3373,
-    "lead_new.EgyDiscounts": 15,
-    "lead_read.AmazonEgyptOffers": 3400,
-    "lead_new.AmazonEgyptOffers": 4,
+    "lead_read.EgyDiscounts": 3392,
+    "lead_new.EgyDiscounts": 16,
+    "lead_read.AmazonEgyptOffers": 3420,
+    "lead_new.AmazonEgyptOffers": 5,
     "direct_split": 42,
-    "skip_on_channel": 26,
+    "skip_on_channel": 27,
     "direct_skip_review": 3,
-    "direct_image_source": 24,
+    "direct_image_source": 25,
     "lead_published.Mego_Reviews": 28,
-    "direct_single": 30,
-    "fb_skipped_cap": 33,
+    "direct_single": 31,
+    "fb_skipped_cap": 34,
     "direct_image_source_split": 13,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 4,
@@ -22454,20 +22459,26 @@
     "direct_grouped": 6,
     "direct_edited_reprocess": 2,
     "direct_skip_duplicate_caption": 1,
-    "lead_published.EgyDiscounts": 8
+    "lead_published.EgyDiscounts": 8,
+    "lead_published.AmazonEgyptOffers": 1
    }
   },
   "last_run": {
-   "at": "2027-01-02T14:00:26+02:00",
+   "at": "2027-01-02T14:05:37+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "skip_on_channel": 1,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -34747,6 +34758,14 @@
    "Mego_Reviews/35369": {
     "h": "9ce22c94a594375b",
     "t": 1798890921.3609824
+   },
+   "EgyDiscounts/14806": {
+    "h": "99c1a6381f2de3d1",
+    "t": 1798891520.132635
+   },
+   "AmazonEgyptOffers/24922": {
+    "h": "731344563ff44e7e",
+    "t": 1798891520.132635
    }
   },
   "done": {
@@ -56149,6 +56168,24 @@
       "price": null
      }
     }
+   },
+   "EgyDiscounts/14806": {
+    "t": 1798891520.132635,
+    "deals": {
+     "B0DZ2G9HZD": {
+      "seg": "d327dc5fdb5f17ca",
+      "price": 99.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24922": {
+    "t": 1798891520.132635,
+    "deals": {
+     "B077GD631J": {
+      "seg": "03364958c92ff38d",
+      "price": 106.0
+     }
+    }
    }
   },
   "repairs": {
@@ -56188,17 +56225,6 @@
    }
   },
   "published": {
-   "4612": {
-    "fp": "كابل من انكر بطول 900 مليمتر نوع usb|179.00",
-    "hash": "4c653c37096104ce",
-    "t": 1798574431.8570163,
-    "asin": "B0CD7YXKBR",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CD7YXKBR?tag=offershunte0f-21",
-    "price": 179.0,
-    "list_price": 250.0,
-    "disc": 28
-   },
    "4613": {
     "fp": "صندوق موسيقي مزخرف بنمط ماكينه خياطه كلاسيكيه معتقه|459.00",
     "hash": "333e7db6cafe033c",
@@ -61685,6 +61711,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/s?k=B07SMJHF6B%7CB077GD631J%7CB073QQZ7SC%7CB077GD631J&rh=p_6%3AA1ZVRGNO5AYLOV&s=relevanceblender&hidden-keywords=B07SMJHF6B%7CB077GD631J%7CB073QQZ7SC%7CB077GD631J&tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "5112": {
+    "fp": "فوط صحيه طويله فريش دايز 48 قطعه قياس|106.00",
+    "hash": "0852b0c8e1f14252",
+    "t": 1798891520.132635,
+    "asin": "B077GD631J",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B077GD631J?th=1&tag=offershunte0f-21",
+    "price": 106.0,
     "list_price": null,
     "disc": 0
    }
@@ -84053,6 +84090,22 @@
    "price": 144.0,
    "t": 1798890321.20218,
    "asin": "B0CRPRB97J"
+  },
+  "B077GD631J": {
+   "tokens": [
+    "فوط",
+    "صحيه",
+    "طويله",
+    "فريش",
+    "دايز",
+    "48",
+    "قطعه",
+    "قياس",
+    "واحد"
+   ],
+   "price": 106.0,
+   "t": 1798891520.132635,
+   "asin": "B077GD631J"
   }
  },
  "price_history": {
