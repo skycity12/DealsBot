@@ -2949,8 +2949,8 @@
    "t": 1796223271.4434237
   },
   "B08WJS8BD1": {
-   "price": 64.0,
-   "t": 1798697451.3606617
+   "price": 63.0,
+   "t": 1798899322.657992
   },
   "B0HHP3RYG1": {
    "price": 177.99,
@@ -19907,7 +19907,8 @@
   "كوتشي دورامو rc2 من اديداس|1753.00": 1798896919.659955,
   "جراب سيليكون|249.00": 1798896919.659955,
   "تيشيرت اولاد بمقاس كبير عبوه قطعه واحده|96.62": 1798897221.4399695,
-  "ايرفراير سعه 3 8 لتر1 74 كجم من|3942.00": 1798898118.3694398
+  "ايرفراير سعه 3 8 لتر1 74 كجم من|3942.00": 1798898118.3694398,
+  "لبن خالي الدسم من جهينه، 1 5 لتر|63.00": 1798899317.6942816
  },
  "leads": {
   "posts": {
@@ -20480,7 +20481,9 @@
    "Mego_Reviews/35377": 1798897819.510397,
    "Mego_Reviews/35378": 1798898118.3694398,
    "Deals3alMashy/20354": 1798898420.6720996,
-   "EgyDiscounts/14813": 1798899039.4381173
+   "EgyDiscounts/14813": 1798899039.4381173,
+   "Deals3alMashy/20355": 1798899317.6942816,
+   "EgyDiscounts/14814": 1798899317.6942816
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22508,21 +22511,21 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3940,
+    "lead_read.Mego_Reviews": 3960,
     "lead_new.Mego_Reviews": 50,
-    "lead_read.Deals3alMashy": 3940,
-    "lead_new.Deals3alMashy": 18,
-    "lead_read.EgyDiscounts": 3886,
-    "lead_new.EgyDiscounts": 26,
-    "lead_read.AmazonEgyptOffers": 3940,
+    "lead_read.Deals3alMashy": 3960,
+    "lead_new.Deals3alMashy": 19,
+    "lead_read.EgyDiscounts": 3905,
+    "lead_new.EgyDiscounts": 27,
+    "lead_read.AmazonEgyptOffers": 3960,
     "lead_new.AmazonEgyptOffers": 21,
     "direct_split": 58,
     "skip_on_channel": 48,
-    "direct_skip_review": 4,
-    "direct_image_source": 46,
+    "direct_skip_review": 5,
+    "direct_image_source": 47,
     "lead_published.Mego_Reviews": 32,
-    "direct_single": 53,
-    "fb_skipped_cap": 56,
+    "direct_single": 54,
+    "fb_skipped_cap": 57,
     "direct_image_source_split": 14,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 8,
@@ -22533,22 +22536,25 @@
     "direct_skip_duplicate_caption": 1,
     "lead_published.EgyDiscounts": 11,
     "lead_published.AmazonEgyptOffers": 10,
-    "lead_published.Deals3alMashy": 7,
+    "lead_published.Deals3alMashy": 8,
     "direct_skip_no_product": 2,
     "direct_image_none": 1
    }
   },
   "last_run": {
-   "at": "2027-01-02T16:10:45+02:00",
+   "at": "2027-01-02T16:15:29+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
-    "direct_edited_reprocess": 1,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
+    "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 1,
-    "skip_on_channel": 1,
+    "direct_skip_review": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -35014,6 +35020,14 @@
    "EgyDiscounts/14813": {
     "h": "ee471e07063c6e3e",
     "t": 1798899039.4381173
+   },
+   "Deals3alMashy/20355": {
+    "h": "77a2b2bf271b8333",
+    "t": 1798899317.6942816
+   },
+   "EgyDiscounts/14814": {
+    "h": "e5892a203f4d001b",
+    "t": 1798899317.6942816
    }
   },
   "done": {
@@ -56840,6 +56854,24 @@
       "price": 25499.0
      }
     }
+   },
+   "Deals3alMashy/20355": {
+    "t": 1798899317.6942816,
+    "deals": {
+     "B08WJS8BD1": {
+      "seg": "a1914ff1be844e38",
+      "price": 63.0
+     }
+    }
+   },
+   "EgyDiscounts/14814": {
+    "t": 1798899317.6942816,
+    "deals": {
+     "B0FHQPN7XY": {
+      "seg": "4ac87d45d9e3267e",
+      "price": 2799.0
+     }
+    }
    }
   },
   "repairs": {
@@ -56885,17 +56917,6 @@
    }
   },
   "published": {
-   "4636": {
-    "fp": "دراجه سترادا 500 باطار الومنيوم|6890.84",
-    "hash": "4f94bc619b8af5db",
-    "t": 1798578927.9565141,
-    "asin": "B0D2HY731Y",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D2HY731Y?tag=offershunte0f-21",
-    "price": 6890.84,
-    "list_price": null,
-    "disc": 0
-   },
    "4637": {
     "fp": "مبرد مايي 360mm موديل ccw 3014 من redragon|2918.00",
     "hash": "349000e8cf5af2e7",
@@ -62382,6 +62403,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B095HR3T63?th=1&tag=offershunte0f-21",
     "price": 3942.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5136": {
+    "fp": "لبن خالي الدسم من جهينه، 1 5 لتر|63.00",
+    "hash": "bdd1126820d93f6a",
+    "t": 1798899317.6942816,
+    "asin": "B08WJS8BD1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJS8BD1?th=1&tag=offershunte0f-21",
+    "price": 63.0,
     "list_price": null,
     "disc": 0
    }
@@ -72241,8 +72273,8 @@
     "جهينه",
     "لتر"
    ],
-   "price": 64.0,
-   "t": 1798697445.2041502,
+   "price": 63.0,
+   "t": 1798899317.6942816,
    "asin": "B08WJS8BD1"
   },
   "B0FL9SMK3K": {
