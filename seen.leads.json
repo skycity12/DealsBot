@@ -15995,6 +15995,14 @@
   "grp:0626f116ed1df59d": {
    "price": 1.0,
    "t": 1798876839.7319777
+  },
+  "B07G86SNYJ": {
+   "price": 378.0,
+   "t": 1798880728.5135264
+  },
+  "B07G87DN28": {
+   "price": 529.0,
+   "t": 1798880738.4304943
   }
  },
  "fps": {
@@ -19727,12 +19735,13 @@
   "مشترك كهربي 4 عيون 2 شوكو 2 يونيفرسال|299.00": 1798874718.9567635,
   "خلاط متعدد الاغراض 4 1 350 وات 1|1782.00": 1798874718.9567635,
   "فنش ملح لغسالات الاطباق 2 كجم|612.00": 1798875918.9183896,
-  "زيت موتور ليكوي مولي سبيشيال تك aa 5w|2094.00": 1798875918.9183896
+  "زيت موتور ليكوي مولي سبيشيال تك aa 5w|2094.00": 1798875918.9183896,
+  "زيت خليط من حلوه 4 5 لتر|378.00": 1798880722.056361,
+  "زيت عباد الشمس كريستال 5 لتر|529.00": 1798880722.056361
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14694": 1798622430.842533,
-   "Mego_Reviews/35213": 1798621230.393103,
    "Mego_Reviews/35214": 1798623925.2714796,
    "Mego_Reviews/35215": 1798624242.519486,
    "EgyDiscounts/14695": 1798626032.8696766,
@@ -20298,7 +20307,8 @@
    "Mego_Reviews/35346": 1798875918.9183896,
    "Mego_Reviews/35347": 1798875918.9183896,
    "Mego_Reviews/35348": 1798876833.5942073,
-   "Mego_Reviews/35349": 1798880423.9958162
+   "Mego_Reviews/35349": 1798880423.9958162,
+   "Mego_Reviews/35350": 1798880722.056361
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22326,22 +22336,22 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 2680,
-    "lead_new.Mego_Reviews": 20,
-    "lead_read.Deals3alMashy": 2680,
+    "lead_read.Mego_Reviews": 2700,
+    "lead_new.Mego_Reviews": 21,
+    "lead_read.Deals3alMashy": 2700,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 2680,
+    "lead_read.EgyDiscounts": 2700,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 2680,
+    "lead_read.AmazonEgyptOffers": 2700,
     "lead_new.AmazonEgyptOffers": 1,
-    "direct_split": 10,
+    "direct_split": 12,
     "skip_on_channel": 5,
     "direct_skip_review": 2,
     "direct_image_source": 9,
-    "lead_published.Mego_Reviews": 10,
-    "direct_single": 7,
-    "fb_skipped_cap": 9,
-    "direct_image_source_split": 2,
+    "lead_published.Mego_Reviews": 12,
+    "direct_single": 9,
+    "fb_skipped_cap": 11,
+    "direct_image_source_split": 4,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 1,
     "direct_deferred_run_cap": 1,
@@ -22351,11 +22361,15 @@
    }
   },
   "last_run": {
-   "at": "2027-01-02T11:00:28+02:00",
+   "at": "2027-01-02T11:05:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "direct_split": 2,
+    "direct_image_source_split": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
@@ -34509,6 +34523,10 @@
    "Mego_Reviews/35349": {
     "h": "253025a2d9bc9526",
     "t": 1798880423.9958162
+   },
+   "Mego_Reviews/35350": {
+    "h": "42c0d1cd836cd837",
+    "t": 1798880722.056361
    }
   },
   "done": {
@@ -55566,6 +55584,19 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35350": {
+    "t": 1798880722.056361,
+    "deals": {
+     "B07G86SNYJ": {
+      "seg": "954632e56dc0ec28",
+      "price": 378.0
+     },
+     "B07G87DN28": {
+      "seg": "19be62c4092e931d",
+      "price": 529.0
+     }
+    }
    }
   },
   "repairs": {
@@ -55605,28 +55636,6 @@
    }
   },
   "published": {
-   "4586": {
-    "fp": null,
-    "hash": "385eb2b9468c9621",
-    "t": 1798569935.4309459,
-    "asin": "grp:2a5bf87b4f00cae6",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=Nibbles&rh=p_36%3A7200-7300&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
-   "4587": {
-    "fp": "راوتر لاسلكي هالو h30g شبكي ac1300 للمنزل بالكامل|1700.00",
-    "hash": "f9c8afe746510b94",
-    "t": 1798570228.3613145,
-    "asin": "B0BC9XB9ZH",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BC9XB9ZH?th=1&psc=1&tag=offershunte0f-21",
-    "price": 1700.0,
-    "list_price": 2947.0,
-    "disc": 42
-   },
    "4588": {
     "fp": "ايسيس شاي عشبي طبيعي بالكركم 20 ظرف|45.00",
     "hash": "cf7042f46137a64e",
@@ -61102,6 +61111,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/s?k=B08WJNCJ9V%7CB09KC5H164%7CB0B5VDBVDC&rh=p_6%3AA1ZVRGNO5AYLOV&s=relevanceblender&hidden-keywords=B08WJNCJ9V%7CB09KC5H164%7CB0B5VDBVDC&tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "5086": {
+    "fp": "زيت خليط من حلوه 4 5 لتر|378.00",
+    "hash": "831642c6142d2689",
+    "t": 1798880722.056361,
+    "asin": "B07G86SNYJ",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B07G86SNYJ?th=1&tag=offershunte0f-21",
+    "price": 378.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5087": {
+    "fp": "زيت عباد الشمس كريستال 5 لتر|529.00",
+    "hash": "d231a55277f0080b",
+    "t": 1798880722.056361,
+    "asin": "B07G87DN28",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B07G87DN28?th=1&tag=offershunte0f-21",
+    "price": 529.0,
     "list_price": null,
     "disc": 0
    }
@@ -83206,6 +83237,30 @@
    "price": 2094.0,
    "t": 1798875918.9183896,
    "asin": "B0847R3J5D"
+  },
+  "B07G86SNYJ": {
+   "tokens": [
+    "زيت",
+    "خليط",
+    "من",
+    "حلوه",
+    "لتر"
+   ],
+   "price": 378.0,
+   "t": 1798880722.056361,
+   "asin": "B07G86SNYJ"
+  },
+  "B07G87DN28": {
+   "tokens": [
+    "زيت",
+    "عباد",
+    "الشمس",
+    "كريستال",
+    "لتر"
+   ],
+   "price": 529.0,
+   "t": 1798880722.056361,
+   "asin": "B07G87DN28"
   }
  },
  "price_history": {
