@@ -16039,6 +16039,10 @@
   "B0756S4BM7": {
    "price": 1300.0,
    "t": 1798884928.5140023
+  },
+  "B0FRSXRKHK": {
+   "price": 156.0,
+   "t": 1798887648.6052504
   }
  },
  "fps": {
@@ -19782,14 +19786,11 @@
   "سكر ابيض من الضحي 1 كجم|30.00": 1798883720.8082254,
   "راديو جيب fm am موديل rf p50 من|1300.00": 1798884921.14258,
   "كبه تورنيدو 400 وات 1 لتر موديل ch|949.00": 1798884921.14258,
-  "سماعات بلوتوث لاسلكيه ، من سوني|1169.00": 1798887021.4415214
+  "سماعات بلوتوث لاسلكيه ، من سوني|1169.00": 1798887021.4415214,
+  "احمر شفاه من افون|156.00": 1798887642.345588
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20155": 1798628142.819302,
-   "Deals3alMashy/20156": 1798628142.819302,
-   "Mego_Reviews/35217": 1798628431.0909634,
-   "EgyDiscounts/14698": 1798628431.0909634,
    "Deals3alMashy/20157": 1798629025.173912,
    "Deals3alMashy/20158": 1798629025.173912,
    "Deals3alMashy/20159": 1798629338.9367669,
@@ -20364,7 +20365,8 @@
    "Deals3alMashy/20338": 1798886420.7798572,
    "Deals3alMashy/20339": 1798886721.0276,
    "Mego_Reviews/35360": 1798887021.4415214,
-   "Mego_Reviews/35361": 1798887320.5165582
+   "Mego_Reviews/35361": 1798887320.5165582,
+   "Mego_Reviews/35362": 1798887642.345588
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22392,21 +22394,21 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3140,
-    "lead_new.Mego_Reviews": 33,
-    "lead_read.Deals3alMashy": 3140,
+    "lead_read.Mego_Reviews": 3160,
+    "lead_new.Mego_Reviews": 34,
+    "lead_read.Deals3alMashy": 3160,
     "lead_new.Deals3alMashy": 2,
-    "lead_read.EgyDiscounts": 3126,
+    "lead_read.EgyDiscounts": 3145,
     "lead_new.EgyDiscounts": 11,
-    "lead_read.AmazonEgyptOffers": 3140,
+    "lead_read.AmazonEgyptOffers": 3160,
     "lead_new.AmazonEgyptOffers": 1,
     "direct_split": 26,
     "skip_on_channel": 13,
     "direct_skip_review": 2,
-    "direct_image_source": 17,
-    "lead_published.Mego_Reviews": 20,
-    "direct_single": 19,
-    "fb_skipped_cap": 22,
+    "direct_image_source": 18,
+    "lead_published.Mego_Reviews": 21,
+    "direct_single": 20,
+    "fb_skipped_cap": 23,
     "direct_image_source_split": 8,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 4,
@@ -22419,11 +22421,14 @@
    }
   },
   "last_run": {
-   "at": "2027-01-02T12:55:23+02:00",
+   "at": "2027-01-02T13:00:58+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -34653,6 +34658,10 @@
    "Mego_Reviews/35361": {
     "h": "06dc843481735434",
     "t": 1798887320.5165582
+   },
+   "Mego_Reviews/35362": {
+    "h": "a2d6304331fd6c41",
+    "t": 1798887642.345588
    }
   },
   "done": {
@@ -55901,6 +55910,15 @@
       "price": 1005.0
      }
     }
+   },
+   "Mego_Reviews/35362": {
+    "t": 1798887642.345588,
+    "deals": {
+     "B0FRSXRKHK": {
+      "seg": "5b9bb205028ecb19",
+      "price": 156.0
+     }
+    }
    }
   },
   "repairs": {
@@ -55940,17 +55958,6 @@
    }
   },
   "published": {
-   "4600": {
-    "fp": "تمر صحاري بالشوكولاته الغمقه ومحشي باللوز من ابو|173.00",
-    "hash": "5d55be03bd60ead0",
-    "t": 1798572030.4877527,
-    "asin": "B0F3XMB9XF",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0F3XMB9XF?tag=offershunte0f-21",
-    "price": 173.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4601": {
     "fp": null,
     "hash": "45da23628b425b1e",
@@ -61437,6 +61444,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B09YKYJX7Y?th=1&tag=offershunte0f-21",
     "price": 1169.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5100": {
+    "fp": "احمر شفاه من افون|156.00",
+    "hash": "42cf9e6fca0da036",
+    "t": 1798887642.345588,
+    "asin": "B0FRSXRKHK",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FRSXRKHK?psc=1&tag=offershunte0f-21",
+    "price": 156.0,
     "list_price": null,
     "disc": 0
    }
@@ -83711,6 +83729,17 @@
    "price": 1169.0,
    "t": 1798887021.4415214,
    "asin": "B09YKYJX7Y"
+  },
+  "B0FRSXRKHK": {
+   "tokens": [
+    "احمر",
+    "شفاه",
+    "من",
+    "افون"
+   ],
+   "price": 156.0,
+   "t": 1798887642.345588,
+   "asin": "B0FRSXRKHK"
   }
  },
  "price_history": {
