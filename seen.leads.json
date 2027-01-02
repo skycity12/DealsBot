@@ -16087,6 +16087,10 @@
   "B0BN8MX7HC": {
    "price": 60.0,
    "t": 1798892126.1363468
+  },
+  "B0CWL14141": {
+   "price": 169.0,
+   "t": 1798892733.8616207
   }
  },
  "fps": {
@@ -19843,13 +19847,11 @@
   "فوط صحيه طويله فريش دايز 48 قطعه قياس|106.00": 1798891520.132635,
   "صنع في البرازيل محتويات العبوه 1 سكين خضروات|999.00": 1798891819.4903686,
   "راس دش عالي الضغط من امازون اسود|50.01": 1798891819.4903686,
-  "زيت حبوبه خليط 700 مل|60.00": 1798892118.636118
+  "زيت حبوبه خليط 700 مل|60.00": 1798892118.636118,
+  "منديل وجه بابيا 4 طبقات 500 6 عبوه|169.00": 1798892726.1538012
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14701": 1798633243.2557585,
-   "AmazonEgyptOffers/24758": 1798633243.2557585,
-   "EgyDiscounts/14702": 1798633531.352164,
    "AmazonEgyptOffers/24759": 1798633828.1041143,
    "EgyDiscounts/14703": 1798634429.2866302,
    "AmazonEgyptOffers/24760": 1798634429.2866302,
@@ -20429,7 +20431,9 @@
    "AmazonEgyptOffers/24925": 1798892118.636118,
    "Deals3alMashy/20340": 1798892419.1750875,
    "Deals3alMashy/20341": 1798892419.1750875,
-   "Deals3alMashy/20342": 1798892419.1750875
+   "Deals3alMashy/20342": 1798892419.1750875,
+   "AmazonEgyptOffers/24926": 1798892726.1538012,
+   "AmazonEgyptOffers/24927": 1798892726.1538012
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22457,21 +22461,21 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3480,
+    "lead_read.Mego_Reviews": 3500,
     "lead_new.Mego_Reviews": 42,
-    "lead_read.Deals3alMashy": 3480,
+    "lead_read.Deals3alMashy": 3500,
     "lead_new.Deals3alMashy": 5,
-    "lead_read.EgyDiscounts": 3449,
+    "lead_read.EgyDiscounts": 3468,
     "lead_new.EgyDiscounts": 17,
-    "lead_read.AmazonEgyptOffers": 3480,
-    "lead_new.AmazonEgyptOffers": 10,
+    "lead_read.AmazonEgyptOffers": 3500,
+    "lead_new.AmazonEgyptOffers": 12,
     "direct_split": 42,
-    "skip_on_channel": 32,
+    "skip_on_channel": 33,
     "direct_skip_review": 3,
-    "direct_image_source": 28,
+    "direct_image_source": 29,
     "lead_published.Mego_Reviews": 28,
-    "direct_single": 34,
-    "fb_skipped_cap": 37,
+    "direct_single": 35,
+    "fb_skipped_cap": 38,
     "direct_image_source_split": 13,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 4,
@@ -22481,21 +22485,25 @@
     "direct_edited_reprocess": 2,
     "direct_skip_duplicate_caption": 1,
     "lead_published.EgyDiscounts": 9,
-    "lead_published.AmazonEgyptOffers": 3
+    "lead_published.AmazonEgyptOffers": 4
    }
   },
   "last_run": {
-   "at": "2027-01-02T14:20:23+02:00",
+   "at": "2027-01-02T14:25:40+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
-    "skip_on_channel": 3,
+    "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2,
+    "skip_on_channel": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1
    }
   },
   "block_log": [
@@ -34815,6 +34823,14 @@
    "Deals3alMashy/20342": {
     "h": "c2381325f96623fb",
     "t": 1798892419.1750875
+   },
+   "AmazonEgyptOffers/24926": {
+    "h": "34853a3b34d65801",
+    "t": 1798892726.1538012
+   },
+   "AmazonEgyptOffers/24927": {
+    "h": "9dd21b1f33a25129",
+    "t": 1798892726.1538012
    }
   },
   "done": {
@@ -56307,6 +56323,24 @@
       "price": 119.0
      }
     }
+   },
+   "AmazonEgyptOffers/24926": {
+    "t": 1798892726.1538012,
+    "deals": {
+     "B09DVYFS39": {
+      "seg": "1d9f41a7c2fafe04",
+      "price": 99.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24927": {
+    "t": 1798892726.1538012,
+    "deals": {
+     "B0CWL14141": {
+      "seg": "e3b5782f278370bf",
+      "price": 169.0
+     }
+    }
    }
   },
   "repairs": {
@@ -56346,17 +56380,6 @@
    }
   },
   "published": {
-   "4616": {
-    "fp": "مبرد مياه، 3 حنفيات، ساخن بارد عادي موديل|4508.00",
-    "hash": "8af882121ae458a7",
-    "t": 1798575643.4243605,
-    "asin": "B0DVZQCKCS",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DVZQCKCS?psc=1&tag=offershunte0f-21",
-    "price": 4508.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4617": {
     "fp": "سماعات للراس لاسلكيه تدعم خاصيه الغاء الضوضاء الفايقه|2249.00",
     "hash": "4cef0271760bc85d",
@@ -61843,6 +61866,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0BN8MX7HC?psc=1&tag=offershunte0f-21",
     "price": 60.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5116": {
+    "fp": "منديل وجه بابيا 4 طبقات 500 6 عبوه|169.00",
+    "hash": "e2ac5d83d064ee32",
+    "t": 1798892726.1538012,
+    "asin": "B0CWL14141",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CWL14141?tag=offershunte0f-21",
+    "price": 169.0,
     "list_price": null,
     "disc": 0
    }
@@ -84286,6 +84320,19 @@
    "price": 60.0,
    "t": 1798892118.636118,
    "asin": "B0BN8MX7HC"
+  },
+  "B0CWL14141": {
+   "tokens": [
+    "منديل",
+    "وجه",
+    "بابيا",
+    "طبقات",
+    "500",
+    "عبوه"
+   ],
+   "price": 169.0,
+   "t": 1798892726.1538012,
+   "asin": "B0CWL14141"
   }
  },
  "price_history": {
