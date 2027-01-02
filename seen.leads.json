@@ -4990,7 +4990,7 @@
   },
   "B0DBLYMRMP": {
    "price": 18.0,
-   "t": 1798633253.5028126
+   "t": 1798884028.749636
   },
   "B0B37QFHPN": {
    "price": 497.5,
@@ -19151,7 +19151,7 @@
   "كريم الطفح الجلدي الناتج عن الحفاض من بلانكي|49.99": 1798414231.0629265,
   "جونسون سايل استحمام وقت النوم للاطفال، 300 مل،|92.57": 1798414231.0629265,
   "سايل تنظيف لجميع الاغراض من فيبا، 3 كجم،|116.55": 1798414539.890759,
-  "مكرونه بالبيستو سوز بالكريمه 158 جرام من الضحي|18.00": 1798633243.2557585,
+  "مكرونه بالبيستو سوز بالكريمه 158 جرام من الضحي|18.00": 1798884021.776612,
   "شعيريه الضحي 400 جرام|21.00": 1798415430.0547304,
   "علبه تريتس المراعي|13.00": 1798436128.6700592,
   "2 لتر شاور لونا نسيم قطن بيري|96.00": 1798438527.3951674,
@@ -20352,7 +20352,9 @@
    "EgyDiscounts/14796": 1798883424.0837126,
    "Mego_Reviews/35357": 1798883720.8082254,
    "Mego_Reviews/35358": 1798883720.8082254,
-   "EgyDiscounts/14797": 1798883720.8082254
+   "EgyDiscounts/14797": 1798883720.8082254,
+   "EgyDiscounts/14798": 1798884021.776612,
+   "EgyDiscounts/14800": 1798884021.776612
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22380,22 +22382,22 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 2900,
+    "lead_read.Mego_Reviews": 2920,
     "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 2900,
+    "lead_read.Deals3alMashy": 2920,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 2898,
-    "lead_new.EgyDiscounts": 7,
-    "lead_read.AmazonEgyptOffers": 2900,
+    "lead_read.EgyDiscounts": 2917,
+    "lead_new.EgyDiscounts": 9,
+    "lead_read.AmazonEgyptOffers": 2920,
     "lead_new.AmazonEgyptOffers": 1,
-    "direct_split": 22,
-    "skip_on_channel": 8,
+    "direct_split": 24,
+    "skip_on_channel": 10,
     "direct_skip_review": 2,
     "direct_image_source": 14,
     "lead_published.Mego_Reviews": 18,
-    "direct_single": 15,
-    "fb_skipped_cap": 18,
-    "direct_image_source_split": 7,
+    "direct_single": 16,
+    "fb_skipped_cap": 19,
+    "direct_image_source_split": 8,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 2,
     "direct_deferred_run_cap": 7,
@@ -22403,27 +22405,24 @@
     "direct_grouped": 5,
     "direct_edited_reprocess": 1,
     "direct_skip_duplicate_caption": 1,
-    "lead_published.EgyDiscounts": 2
+    "lead_published.EgyDiscounts": 3
    }
   },
   "last_run": {
-   "at": "2027-01-02T11:55:49+02:00",
+   "at": "2027-01-02T12:00:37+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 2,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "skip_on_channel": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 3,
+    "lead_new.EgyDiscounts": 2,
     "direct_split": 2,
+    "skip_on_channel": 2,
     "direct_image_source_split": 1,
     "lead_published.EgyDiscounts": 1,
-    "direct_deferred_run_cap": 2,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -34613,6 +34612,14 @@
    "EgyDiscounts/14797": {
     "h": "67c9f7aaccf54206",
     "t": 1798883720.8082254
+   },
+   "EgyDiscounts/14798": {
+    "h": "838d7d079da9fb94",
+    "t": 1798884021.776612
+   },
+   "EgyDiscounts/14800": {
+    "h": "fde7ac78f592b414",
+    "t": 1798884021.776612
    }
   },
   "done": {
@@ -55774,11 +55781,24 @@
     }
    },
    "EgyDiscounts/14798": {
-    "t": 1798883720.8082254,
+    "t": 1798884021.776612,
     "deals": {
      "B00UEMFGJO": {
-      "seg": "7fa4ab06a1237607",
+      "seg": "da5dc2f051253607",
       "price": 30.0
+     },
+     "B0DBLYMRMP": {
+      "seg": "c4060a8a7f7dda59",
+      "price": 18.0
+     }
+    }
+   },
+   "EgyDiscounts/14800": {
+    "t": 1798884021.776612,
+    "deals": {
+     "B0H8ZRRZXV": {
+      "seg": "75212aec257204c3",
+      "price": 38.0
      }
     }
    }
@@ -55820,17 +55840,6 @@
    }
   },
   "published": {
-   "4596": {
-    "fp": "طقم طاسات قلي تفلون من تروفال 4 قطع،|731.00",
-    "hash": "d794d8be1ad6e214",
-    "t": 1798571433.6353428,
-    "asin": "B0965LF719",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0965LF719?th=1&tag=offershunte0f-21",
-    "price": 731.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4597": {
     "fp": "مسحوق تنظيف 2000 لافندر من باهي|145.00",
     "hash": "a5700daf63cb0e2a",
@@ -61317,6 +61326,17 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B00UEMFGJO?tag=offershunte0f-21",
     "price": 30.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5096": {
+    "fp": "مكرونه بالبيستو سوز بالكريمه 158 جرام من الضحي|18.00",
+    "hash": "8e76a4b4ee354ab8",
+    "t": 1798884021.776612,
+    "asin": "B0DBLYMRMP",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0DBLYMRMP?tag=offershunte0f-21",
+    "price": 18.0,
     "list_price": null,
     "disc": 0
    }
@@ -73854,7 +73874,7 @@
     "الضحي"
    ],
    "price": 18.0,
-   "t": 1798633243.2557585,
+   "t": 1798884021.776612,
    "asin": "B0DBLYMRMP"
   },
   "B07BYDJ3L6": {
