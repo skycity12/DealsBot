@@ -16,9 +16,14 @@ S = {**SETTINGS, "quality": QUALITY, "max_alerts_per_day": 30,
 def page(posts):
     now = datetime.now(timezone.utc).isoformat()
     out = []
-    for pid, text in posts:
+    for post in posts:
+        pid, text = post[0], post[1]
+        photo = post[2] if len(post) > 2 else None
+        wrap = (f'<a class="tgme_widget_message_photo_wrap" '
+                f'style="width:100px;background-image:url(\'{photo}\')"></a>'
+                if photo else "")
         out.append(
-            f'<div class="tgme_widget_message" data-post="{pid}">'
+            f'<div class="tgme_widget_message" data-post="{pid}">{wrap}'
             f'<div class="tgme_widget_message_text">{text}</div>'
             f'<a class="tgme_widget_message_date"><time datetime="{now}"></time></a></div>')
     return "\n".join(out)
@@ -104,9 +109,11 @@ def test_no_morning_burst_after_quiet():
 
 def test_grouped_needs_real_discount_or_coupon():
     weak = ("Chan/5", "تشكيلة عروض خصم 10% على البرفيوم<br>"
-            '<a href="https://www.amazon.eg/s?k=perfume&rh=p_36%3A1000">العروض</a>')
+            '<a href="https://www.amazon.eg/s?k=perfume&rh=p_36%3A1000">العروض</a>',
+            "https://cdn.example/perfume.jpg")
     strong = ("Chan/6", "تشكيلة عروض خصم 40% على البرفيوم<br>"
-              '<a href="https://www.amazon.eg/s?k=perfume&rh=p_36%3A2000">العروض</a>')
+              '<a href="https://www.amazon.eg/s?k=perfume&rh=p_36%3A2000">العروض</a>',
+              "https://cdn.example/perfume.jpg")
     n, sent, seen = run([weak, strong])
     assert n == 1
 

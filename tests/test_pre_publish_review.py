@@ -8,11 +8,18 @@ from test_direct import SETTINGS, ctx, make_sc
 
 def page(posts):
     now = datetime.now(timezone.utc).isoformat()
-    return "\n".join(
-        f'<div class="tgme_widget_message" data-post="{pid}">'
-        f'<div class="tgme_widget_message_text">{text}</div>'
-        f'<a class="tgme_widget_message_date"><time datetime="{now}"></time></a></div>'
-        for pid, text in posts)
+    out = []
+    for post in posts:
+        pid, text = post[0], post[1]
+        photo = post[2] if len(post) > 2 else None
+        wrap = (f'<a class="tgme_widget_message_photo_wrap" '
+                f'style="width:100px;background-image:url(\'{photo}\')"></a>'
+                if photo else "")
+        out.append(
+            f'<div class="tgme_widget_message" data-post="{pid}">{wrap}'
+            f'<div class="tgme_widget_message_text">{text}</div>'
+            f'<a class="tgme_widget_message_date"><time datetime="{now}"></time></a></div>')
+    return "\n".join(out)
 
 
 def run(posts, settings=None):
@@ -44,7 +51,8 @@ def test_single_deal_without_price_is_held():
 
 def test_grouped_collection_without_price_still_publishes():
     grouped = ("Chan/9", "تشكيلة عروض على الشباشب والشنط<br>"
-               '<a href="https://www.amazon.eg/s?rh=p_89%3AOX">كل العروض</a>')
+               '<a href="https://www.amazon.eg/s?rh=p_89%3AOX">كل العروض</a>',
+               "https://cdn.example/grouped.jpg")
     n, sent, seen = run([grouped])
     assert n == 1
 

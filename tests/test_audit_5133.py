@@ -92,7 +92,23 @@ def test_duplicate_grouped_caption_held():
             '<a href="https://www.amazon.eg/s?k=B09KC5H164%7CB0B5VDBVDC">كل</a>')
     post2 = ("Chan/2", "مربي فيتراك تين/فراولة 850جم<br>"
              '<a href="https://www.amazon.eg/s?k=B08WJNCJ9V%7CB09KC5H164%7CB0B5VDBVDC">كل</a>')
-    n, sent, seen = run([post, post2])
+    # with a source picture on both (a grouped post without one is now
+    # held for no product image, which is a different rule)
+    from datetime import datetime, timezone
+    now = datetime.now(timezone.utc).isoformat()
+    html = "".join(
+        f'<div class="tgme_widget_message" data-post="{pid}">'
+        '<a class="tgme_widget_message_photo_wrap" '
+        'style="width:100px;background-image:url(\'https://cdn.example/p.jpg\')"></a>'
+        f'<div class="tgme_widget_message_text">{text}</div>'
+        f'<a class="tgme_widget_message_date"><time datetime="{now}"></time></a></div>'
+        for pid, text in (post, post2))
+    sent, seen = [], {"asins": {}, "fps": {}}
+    from test_direct import ctx as make_ctx
+    n = direct.run(make_sc(sent), SETTINGS, seen, make_ctx(),
+                   fetch=lambda ch: direct.parse_posts(html),
+                   resolver=lambda u: (direct.leads.asin_from(u), None),
+                   sleep=lambda x: None)
     assert n == 1 and len(sent) == 1
 
 
@@ -121,3 +137,55 @@ def test_amazon_image_more_url_variants():
     sc = SimpleNamespace(download_image=grab)
     img = direct.amazon_image(sc, "B0CXQ37R7D", SETTINGS)
     assert img is not None and any("LZZZZZZZ" in u for u in urls)
+
+
+def test_post_5133_shape_no_image_held_then_retried():
+    # owner, Jan 2 2027: a post with no real product picture after every
+    # fetch attempt is held, never published with the logo card; it stays
+    # unread so a later run retries the picture
+    from PIL import Image
+
+    from test_direct import ctx as make_ctx
+
+    post = ("Chan/5133", "ماكينة صنع الزبادي من سيتي موديل HMA-1003<br>"
+            "السعر: 399 جنيه<br>"
+            '<a href="https://www.amazon.eg/dp/B0CXQ37R7D">اشتري</a>')
+    sent, seen, c = [], {"asins": {}, "fps": {}}, make_ctx()
+    sc = make_sc(sent, download_image=lambda url: None)
+    n = direct.run(sc, SETTINGS, seen, c,
+                   fetch=lambda ch: direct.parse_posts(page([post])),
+                   resolver=lambda u: (direct.leads.asin_from(u), None),
+                   sleep=lambda x: None)
+    assert n == 0 and not sent                       # nothing went out
+    book = seen["leads"]
+    assert "Chan/5133" not in book["posts"]          # unread: retry next run
+    assert "B0CXQ37R7D" not in seen["asins"]         # not recorded as posted
+    hold = book["image_holds"]["Chan/5133|B0CXQ37R7D"]
+    assert hold["reason"] == "no_product_image" and hold["tries"] == 1
+    assert c["stats"]["direct_hold_no_image"] == 1
+    # the picture turns up on a later run: the same post now publishes
+    sc2 = make_sc(sent, download_image=lambda url: Image.new("RGB", (600, 600)))
+    n2 = direct.run(sc2, SETTINGS, seen, c,
+                    fetch=lambda ch: direct.parse_posts(page([post])),
+                    resolver=lambda u: (direct.leads.asin_from(u), None),
+                    sleep=lambda x: None)
+    assert n2 == 1 and len(sent) == 1
+    assert "Chan/5133|B0CXQ37R7D" not in book["image_holds"]
+
+
+def test_sound_post_with_product_image_still_publishes():
+    from PIL import Image
+
+    from test_direct import ctx as make_ctx
+
+    post = ("Chan/7", "ماكينة صنع الزبادي من سيتي موديل HMA-1003<br>"
+            "السعر: 399 جنيه<br>"
+            '<a href="https://www.amazon.eg/dp/B0CXQ37R7D">اشتري</a>')
+    sent, seen, c = [], {"asins": {}, "fps": {}}, make_ctx()
+    sc = make_sc(sent, download_image=lambda url: Image.new("RGB", (600, 600)))
+    n = direct.run(sc, SETTINGS, seen, c,
+                   fetch=lambda ch: direct.parse_posts(page([post])),
+                   resolver=lambda u: (direct.leads.asin_from(u), None),
+                   sleep=lambda x: None)
+    assert n == 1 and len(sent) == 1
+    assert sent[0]["link"].endswith("tag=mytag-21")

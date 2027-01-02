@@ -8,7 +8,10 @@ collection/search link — goes out on our channel, without opening a single Ama
   * the link on our post is built from that ASIN with our own affiliate tag, so the
     source channel's tag never reaches our readers;
   * title, price and "was" price are read from the post's text, the picture is
-    Amazon's own image by ASIN (our logo if there is none; never the source's photo), and the post is laid out with our template;
+    a real product image (source picture, or Amazon's own image by ASIN);
+    a post with no product picture after every fetch attempt is held and
+    retried on later runs, never published with our logo card (owner,
+    Jan 2 2027, post 5133), and the post is laid out with our template;
   * nothing about the seller or the shipping is claimed, because nothing was checked.
 
 No Amazon request means no robot-check page. The cost is that the price is the source
@@ -1156,6 +1159,10 @@ def _cleanup_book(book, seen, now):
         for pid in [k for k, v in recs.items()
                     if isinstance(v, dict) and float(v.get("t") or 0) < cutoff]:
             recs.pop(pid, None)
+    holds = book.setdefault("image_holds", {})
+    for k in [k for k, v in holds.items()
+              if not isinstance(v, dict) or float(v.get("t") or 0) < cutoff]:
+        holds.pop(k, None)
     fps = seen.setdefault("fps", {})
     for fp in [k for k, t in fps.items()
                if not isinstance(t, (int, float)) or t < now - 60 * 86400]:
@@ -2325,6 +2332,42 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
                                 img_kind = "amazon" if img is not None else "none"
                                 sc.bump(ctx, "direct_image_ok" if img is not None
                                         else "direct_image_none")
+                            else:
+                                # grouped: no source picture -> try Amazon's
+                                # picture for an ASIN named in the collection
+                                # link before holding the post
+                                for cand in re.findall(
+                                        r"\bB[0-9A-Z]{9}\b",
+                                        str(deal.get("url") or ""))[:3]:
+                                    img = amazon_image(sc, cand, s)
+                                    if img is not None:
+                                        break
+                                img_kind = "amazon" if img is not None else "none"
+                                sc.bump(ctx, "direct_image_ok" if img is not None
+                                        else "direct_image_none")
+                        if img_kind == "none":
+                            # Owner, Jan 2 2027 (post 5133 went out with the
+                            # channel logo): no real product picture after
+                            # every fetch attempt -> hold, never publish the
+                            # logo card. Not recorded done and the source post
+                            # stays unread (complete=False), so later runs
+                            # retry the picture until the age limit discards
+                            # it like any other stale deal.
+                            holds = book.setdefault("image_holds", {})
+                            hkey = f"{pid}|{asin}"
+                            prev_hold = holds.get(hkey) or {}
+                            holds[hkey] = {
+                                "reason": "no_product_image", "asin": asin,
+                                "title": title, "t": now,
+                                "tries": int(prev_hold.get("tries") or 0) + 1}
+                            sc.bump(ctx, "direct_hold_no_image")
+                            print(f"[direct] {pid}: {asin} held: no product "
+                                  f"image after all fetch attempts "
+                                  f"(reason=no_product_image, "
+                                  f"try {holds[hkey]['tries']}) -> not "
+                                  f"published, retry next run")
+                            complete = False
+                            continue
                         card = _card(sc, img, disc, price, list_price, s)
                     try:
                         mode = sc.send_deal(caption, None, card, link,
@@ -2371,6 +2414,7 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
                     _register_published(book, _mid, fp, caption, now, extra={
                         "asin": asin, "img": img_kind, "link": link,
                         "price": price, "list_price": list_price, "disc": disc})
+                    (book.get("image_holds") or {}).pop(f"{pid}|{asin}", None)
                     self_review(sc, s, book, _mid, caption, link, grouped, fp, now)
                     sc.save_seen(seen)
                     facebook_mirror(sc, s, ctx, asin, title, price, list_price, link, caption, card)

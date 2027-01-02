@@ -2,6 +2,8 @@ import time
 from datetime import datetime, timezone
 from types import SimpleNamespace
 
+from PIL import Image
+
 import direct
 import scanner
 
@@ -72,7 +74,7 @@ def test_source_picture_goes_into_our_own_card():
     assert sent[0]["image"] is None
 
 
-def test_no_amazon_picture_means_a_card_with_our_logo_not_the_source_photo():
+def test_no_product_picture_means_held_not_a_logo_card():
     from PIL import Image
     sent, c, seen = [], ctx(), {"asins": {}, "fps": {}}
     cards = []
@@ -80,7 +82,9 @@ def test_no_amazon_picture_means_a_card_with_our_logo_not_the_source_photo():
                  make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
     n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
                    resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-    assert n == 3 and cards == [None, None, None] and sent[0]["image"] is None
+    # owner, Jan 2 2027: no product picture -> held for retry, no logo card
+    assert n == 0 and cards == [] and not sent
+    assert c["stats"]["direct_hold_no_image"] == 3
 
 
 def test_parse_posts_reads_photo_time_and_links():
@@ -98,7 +102,11 @@ def make_sc(sent, **over):
         headline=scanner.headline, _money=scanner._money, disclosure_text=scanner.disclosure_text,
         affiliate_on=scanner.affiliate_on, product_link=scanner.product_link,
         repost_blocked=scanner.repost_blocked, channel_recent_asins=lambda *a, **k: {},
-        make_card=lambda *a, **k: b"card", download_image=lambda url: None, save_seen=lambda seen: None,
+        make_card=lambda *a, **k: b"card",
+        # a real product picture by default: since Jan 2 2027 a post with
+        # no product image is held instead of going out with the logo card
+        download_image=lambda url: Image.new("RGB", (600, 600), "red"),
+        save_seen=lambda seen: None,
         send_deal=lambda caption, image, card, link, handle, buttons=None:
             (sent.append({"caption": caption, "image": image, "card": card, "link": link}) or "card"),
     )
@@ -262,7 +270,9 @@ def test_source_picture_too_small_counts_as_no_picture():
                  make_card=lambda img, *a, **k: (cards.append(img), b"card")[1])
     n = direct.run(sc, SETTINGS, seen, c, fetch=lambda ch: direct.parse_posts(page()),
                    resolver=lambda u: (direct.leads.asin_from(u), None), sleep=lambda x: None)
-    assert n == 3 and cards == [None, None, None] and c["stats"]["direct_image_none"] == 3
+    assert n == 0 and cards == [] and not sent
+    assert c["stats"]["direct_image_none"] == 3
+    assert c["stats"]["direct_hold_no_image"] == 3
 
 
 def test_screenshot_sources_are_trimmed_and_collage_sources_get_the_edge_zoom():
