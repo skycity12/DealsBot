@@ -15967,6 +15967,14 @@
   "B0H5J6H9G6": {
    "price": 130.0,
    "t": 1798841430.5835793
+  },
+  "B09XQWGH5R": {
+   "price": 299.0,
+   "t": 1798874726.672837
+  },
+  "B0DVRLHJ9N": {
+   "price": 1782.0,
+   "t": 1798874771.0413723
   }
  },
  "fps": {
@@ -19695,7 +19703,9 @@
   "قلايه هواييه 1550 وات سعه 4 لتر من|3348.00": 1798836334.2603111,
   "لبن بيتي 0 9 لتر|37.50": 1798836921.8863623,
   "قميص رجالي من فايروود|156.00": 1798841137.5130177,
-  "زجاجه مياه بلاستيك تريتان سعه 800 مل من|122.00": 1798842020.0309331
+  "زجاجه مياه بلاستيك تريتان سعه 800 مل من|122.00": 1798842020.0309331,
+  "مشترك كهربي 4 عيون 2 شوكو 2 يونيفرسال|299.00": 1798874718.9567635,
+  "خلاط متعدد الاغراض 4 1 350 وات 1|1782.00": 1798874718.9567635
  },
  "leads": {
   "posts": {
@@ -20260,7 +20270,9 @@
    "Mego_Reviews/35338": 1798860017.273515,
    "Mego_Reviews/35339": 1798861843.0390887,
    "Mego_Reviews/35340": 1798863635.2637033,
-   "Mego_Reviews/35341": 1798868119.84543
+   "Mego_Reviews/35341": 1798868119.84543,
+   "Mego_Reviews/35342": 1798874718.9567635,
+   "Mego_Reviews/35343": 1798874718.9567635
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22288,31 +22300,40 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 2280,
-    "lead_new.Mego_Reviews": 10,
-    "lead_read.Deals3alMashy": 2280,
+    "lead_read.Mego_Reviews": 2300,
+    "lead_new.Mego_Reviews": 13,
+    "lead_read.Deals3alMashy": 2300,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 2280,
+    "lead_read.EgyDiscounts": 2300,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 2280,
+    "lead_read.AmazonEgyptOffers": 2300,
     "lead_new.AmazonEgyptOffers": 1,
-    "direct_split": 4,
-    "skip_on_channel": 2,
+    "direct_split": 8,
+    "skip_on_channel": 3,
     "direct_skip_review": 2,
-    "direct_image_source": 3,
-    "lead_published.Mego_Reviews": 3,
-    "direct_single": 3,
-    "fb_skipped_cap": 3,
-    "direct_image_source_split": 1,
+    "direct_image_source": 4,
+    "lead_published.Mego_Reviews": 5,
+    "direct_single": 5,
+    "fb_skipped_cap": 4,
+    "direct_image_source_split": 2,
     "direct_skip_quiet": 4,
-    "direct_skip_duplicate_product": 1
+    "direct_skip_duplicate_product": 1,
+    "direct_deferred_run_cap": 1
    }
   },
   "last_run": {
-   "at": "2027-01-02T09:20:22+02:00",
+   "at": "2027-01-02T09:26:21+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 3,
+    "direct_split": 4,
+    "direct_image_source_split": 1,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "skip_on_channel": 1,
+    "direct_image_source": 1,
+    "fb_skipped_cap": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
@@ -34434,6 +34455,14 @@
    "Mego_Reviews/35341": {
     "h": "a2ab3132e95c8dc7",
     "t": 1798868119.84543
+   },
+   "Mego_Reviews/35342": {
+    "h": "f6d4b4f91f6b144a",
+    "t": 1798874718.9567635
+   },
+   "Mego_Reviews/35343": {
+    "h": "63c7152c05cf9946",
+    "t": 1798874718.9567635
    }
   },
   "done": {
@@ -55407,6 +55436,28 @@
       "price": 100.0
      }
     }
+   },
+   "Mego_Reviews/35342": {
+    "t": 1798874718.9567635,
+    "deals": {
+     "B09XQWGH5R": {
+      "seg": "0148e61e49419759",
+      "price": 299.0
+     },
+     "B0CLKQB375": {
+      "seg": "07198e2ca2b5af9f",
+      "price": 119.0
+     }
+    }
+   },
+   "Mego_Reviews/35343": {
+    "t": 1798874718.9567635,
+    "deals": {
+     "B0DVRLHJ9N": {
+      "seg": "12ce48365ff5d230",
+      "price": 1782.0
+     }
+    }
    }
   },
   "repairs": {
@@ -55446,28 +55497,6 @@
    }
   },
   "published": {
-   "4579": {
-    "fp": "مزيل وبر كهربايي من الملابس من سوكاني sk|249.00",
-    "hash": "6f9238d6cfde492a",
-    "t": 1798569031.9974613,
-    "asin": "B0BS1K37D1",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BS1K37D1?tag=offershunte0f-21",
-    "price": 249.0,
-    "list_price": 393.0,
-    "disc": 36
-   },
-   "4580": {
-    "fp": "منظم حمام معدني اسود، رف تخزين للتثبيت علي|183.00",
-    "hash": "cf28eaf7ff9292b8",
-    "t": 1798569031.9974613,
-    "asin": "B0G35LRVJF",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0G35LRVJF?tag=offershunte0f-21",
-    "price": 183.0,
-    "list_price": 260.0,
-    "disc": 29
-   },
    "4581": {
     "fp": "جهاز كاريوكي صغير للاطفال بمكبر صوت محمول من|216.00",
     "hash": "3bb553a6a93cf4ab",
@@ -60945,6 +60974,28 @@
     "price": 122.0,
     "list_price": null,
     "disc": 0
+   },
+   "5079": {
+    "fp": "مشترك كهربي 4 عيون 2 شوكو 2 يونيفرسال|299.00",
+    "hash": "72678a80df038fc6",
+    "t": 1798874718.9567635,
+    "asin": "B09XQWGH5R",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B09XQWGH5R?th=1&tag=offershunte0f-21",
+    "price": 299.0,
+    "list_price": 400.0,
+    "disc": 25
+   },
+   "5080": {
+    "fp": "خلاط متعدد الاغراض 4 1 350 وات 1|1782.00",
+    "hash": "9f4ac1019c03fb0b",
+    "t": 1798874718.9567635,
+    "asin": "B0DVRLHJ9N",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DVRLHJ9N?tag=offershunte0f-21",
+    "price": 1782.0,
+    "list_price": 2542.0,
+    "disc": 29
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -82986,6 +83037,37 @@
    "price": 122.0,
    "t": 1798842020.0309331,
    "asin": "B0DDYBT1V2"
+  },
+  "B09XQWGH5R": {
+   "tokens": [
+    "مشترك",
+    "كهربي",
+    "عيون",
+    "شوكو",
+    "يونيفرسال",
+    "متر"
+   ],
+   "price": 299.0,
+   "t": 1798874718.9567635,
+   "asin": "B09XQWGH5R"
+  },
+  "B0DVRLHJ9N": {
+   "tokens": [
+    "خلاط",
+    "متعدد",
+    "الاغراض",
+    "350",
+    "وات",
+    "8لتر",
+    "winning",
+    "star",
+    "موديل",
+    "st",
+    "5376"
+   ],
+   "price": 1782.0,
+   "t": 1798874718.9567635,
+   "asin": "B0DVRLHJ9N"
   }
  },
  "price_history": {
