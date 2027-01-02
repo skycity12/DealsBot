@@ -20477,7 +20477,8 @@
    "Deals3alMashy/20353": 1798894519.71854,
    "EgyDiscounts/14809": 1798894519.71854,
    "AmazonEgyptOffers/24930": 1798894519.71854,
-   "AmazonEgyptOffers/24931": 1798894519.71854
+   "AmazonEgyptOffers/24931": 1798894519.71854,
+   "EgyDiscounts/14810": 1798895120.477289
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22505,17 +22506,17 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3640,
+    "lead_read.Mego_Reviews": 3660,
     "lead_new.Mego_Reviews": 46,
-    "lead_read.Deals3alMashy": 3640,
+    "lead_read.Deals3alMashy": 3660,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 3601,
-    "lead_new.EgyDiscounts": 20,
-    "lead_read.AmazonEgyptOffers": 3640,
+    "lead_read.EgyDiscounts": 3620,
+    "lead_new.EgyDiscounts": 21,
+    "lead_read.AmazonEgyptOffers": 3660,
     "lead_new.AmazonEgyptOffers": 17,
-    "direct_split": 50,
-    "skip_on_channel": 42,
-    "direct_skip_review": 3,
+    "direct_split": 52,
+    "skip_on_channel": 43,
+    "direct_skip_review": 4,
     "direct_image_source": 40,
     "lead_published.Mego_Reviews": 30,
     "direct_single": 45,
@@ -22535,14 +22536,17 @@
    }
   },
   "last_run": {
-   "at": "2027-01-02T15:00:47+02:00",
+   "at": "2027-01-02T15:05:24+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
+    "direct_skip_review": 1,
+    "skip_on_channel": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -34956,6 +34960,10 @@
    "AmazonEgyptOffers/24931": {
     "h": "a425782d64145d37",
     "t": 1798894519.71854
+   },
+   "EgyDiscounts/14810": {
+    "h": "e5fec9e681bce49a",
+    "t": 1798895120.477289
    }
   },
   "done": {
@@ -56651,6 +56659,19 @@
      "B085XMC34R": {
       "seg": "34516cd90bc93d38",
       "price": 105.0
+     }
+    }
+   },
+   "EgyDiscounts/14810": {
+    "t": 1798895120.477289,
+    "deals": {
+     "B0FR9TV8MZ": {
+      "seg": "49cd6b3b78d6e19a",
+      "price": 1115.0
+     },
+     "B0C2D9TWPM": {
+      "seg": "3888d86189573313",
+      "price": 1115.0
      }
     }
    }
