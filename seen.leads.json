@@ -16075,6 +16075,14 @@
   "B077GD631J": {
    "price": 106.0,
    "t": 1798891527.9277625
+  },
+  "B0CL7JNPND": {
+   "price": 999.0,
+   "t": 1798891827.4840815
+  },
+  "B0D8TJK8LP": {
+   "price": 50.01,
+   "t": 1798891839.4219418
   }
  },
  "fps": {
@@ -19828,11 +19836,12 @@
   "امواج البحر|182.00": 1798889720.261356,
   "توت ب 187ج|187.00": 1798890039.609135,
   "طقم ملابس داخليه للاطفال من الجنسين من جونيور|144.00": 1798890321.20218,
-  "فوط صحيه طويله فريش دايز 48 قطعه قياس|106.00": 1798891520.132635
+  "فوط صحيه طويله فريش دايز 48 قطعه قياس|106.00": 1798891520.132635,
+  "صنع في البرازيل محتويات العبوه 1 سكين خضروات|999.00": 1798891819.4903686,
+  "راس دش عالي الضغط من امازون اسود|50.01": 1798891819.4903686
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35220": 1798632640.1920948,
    "AmazonEgyptOffers/24757": 1798632929.4977126,
    "EgyDiscounts/14701": 1798633243.2557585,
    "AmazonEgyptOffers/24758": 1798633243.2557585,
@@ -20408,7 +20417,10 @@
    "AmazonEgyptOffers/24921": 1798890638.4333339,
    "Mego_Reviews/35369": 1798890921.3609824,
    "EgyDiscounts/14806": 1798891520.132635,
-   "AmazonEgyptOffers/24922": 1798891520.132635
+   "AmazonEgyptOffers/24922": 1798891520.132635,
+   "Mego_Reviews/35370": 1798891819.4903686,
+   "EgyDiscounts/14807": 1798891819.4903686,
+   "AmazonEgyptOffers/24923": 1798891819.4903686
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22436,49 +22448,51 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3420,
-    "lead_new.Mego_Reviews": 41,
-    "lead_read.Deals3alMashy": 3420,
+    "lead_read.Mego_Reviews": 3440,
+    "lead_new.Mego_Reviews": 42,
+    "lead_read.Deals3alMashy": 3440,
     "lead_new.Deals3alMashy": 2,
-    "lead_read.EgyDiscounts": 3392,
-    "lead_new.EgyDiscounts": 16,
-    "lead_read.AmazonEgyptOffers": 3420,
-    "lead_new.AmazonEgyptOffers": 5,
+    "lead_read.EgyDiscounts": 3411,
+    "lead_new.EgyDiscounts": 17,
+    "lead_read.AmazonEgyptOffers": 3440,
+    "lead_new.AmazonEgyptOffers": 8,
     "direct_split": 42,
-    "skip_on_channel": 27,
+    "skip_on_channel": 28,
     "direct_skip_review": 3,
-    "direct_image_source": 25,
+    "direct_image_source": 27,
     "lead_published.Mego_Reviews": 28,
-    "direct_single": 31,
-    "fb_skipped_cap": 34,
+    "direct_single": 33,
+    "fb_skipped_cap": 36,
     "direct_image_source_split": 13,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 4,
-    "direct_deferred_run_cap": 8,
+    "direct_deferred_run_cap": 10,
     "direct_skip_fingerprint": 1,
     "direct_grouped": 6,
     "direct_edited_reprocess": 2,
     "direct_skip_duplicate_caption": 1,
-    "lead_published.EgyDiscounts": 8,
-    "lead_published.AmazonEgyptOffers": 1
+    "lead_published.EgyDiscounts": 9,
+    "lead_published.AmazonEgyptOffers": 2
    }
   },
   "last_run": {
-   "at": "2027-01-02T14:05:37+02:00",
+   "at": "2027-01-02T14:10:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "skip_on_channel": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 1,
-    "skip_on_channel": 1,
+    "direct_image_source": 2,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "direct_image_source": 1,
+    "lead_new.AmazonEgyptOffers": 3,
     "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1
+    "direct_deferred_run_cap": 2
    }
   },
   "block_log": [
@@ -34766,6 +34780,18 @@
    "AmazonEgyptOffers/24922": {
     "h": "731344563ff44e7e",
     "t": 1798891520.132635
+   },
+   "Mego_Reviews/35370": {
+    "h": "6c9c74002e1e1d77",
+    "t": 1798891819.4903686
+   },
+   "EgyDiscounts/14807": {
+    "h": "152c1926d3497231",
+    "t": 1798891819.4903686
+   },
+   "AmazonEgyptOffers/24923": {
+    "h": "a0fe46ba601142fc",
+    "t": 1798891819.4903686
    }
   },
   "done": {
@@ -56186,6 +56212,33 @@
       "price": 106.0
      }
     }
+   },
+   "Mego_Reviews/35370": {
+    "t": 1798891819.4903686,
+    "deals": {
+     "B08F6XLZ4S": {
+      "seg": "3c6c6914d011522d",
+      "price": 399.0
+     }
+    }
+   },
+   "EgyDiscounts/14807": {
+    "t": 1798891819.4903686,
+    "deals": {
+     "B0CL7JNPND": {
+      "seg": "51399b10994d8270",
+      "price": 999.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24923": {
+    "t": 1798891819.4903686,
+    "deals": {
+     "B0D8TJK8LP": {
+      "seg": "b34e889a247ffc3f",
+      "price": 50.01
+     }
+    }
    }
   },
   "repairs": {
@@ -56225,28 +56278,6 @@
    }
   },
   "published": {
-   "4613": {
-    "fp": "صندوق موسيقي مزخرف بنمط ماكينه خياطه كلاسيكيه معتقه|459.00",
-    "hash": "333e7db6cafe033c",
-    "t": 1798574431.8570163,
-    "asin": "B01NBZRYGE",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B01NBZRYGE?tag=offershunte0f-21",
-    "price": 459.0,
-    "list_price": 699.0,
-    "disc": 34
-   },
-   "4614": {
-    "fp": "بلوفر للرجال باكمام قصيره وياقه مرتفعه من اندورا|204.00",
-    "hash": "5633a899da606034",
-    "t": 1798574742.9293256,
-    "asin": "B0FMQ3KNTF",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FMQ3KNTF?tag=offershunte0f-21",
-    "price": 204.0,
-    "list_price": 379.0,
-    "disc": 46
-   },
    "4615": {
     "fp": "سيروم من ناينتايمز لعلاج البشره الجافه وتوفير ترطيب|219.00",
     "hash": "027adcd656e85e68",
@@ -61722,6 +61753,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B077GD631J?th=1&tag=offershunte0f-21",
     "price": 106.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5113": {
+    "fp": "صنع في البرازيل محتويات العبوه 1 سكين خضروات|999.00",
+    "hash": "b822c4b49f3d87ad",
+    "t": 1798891819.4903686,
+    "asin": "B0CL7JNPND",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CL7JNPND?tag=offershunte0f-21",
+    "price": 999.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5114": {
+    "fp": "راس دش عالي الضغط من امازون اسود|50.01",
+    "hash": "23f4c172c2471cf5",
+    "t": 1798891819.4903686,
+    "asin": "B0D8TJK8LP",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D8TJK8LP?tag=offershunte0f-21",
+    "price": 50.01,
     "list_price": null,
     "disc": 0
    }
@@ -84106,6 +84159,53 @@
    "price": 106.0,
    "t": 1798891520.132635,
    "asin": "B077GD631J"
+  },
+  "B0CL7JNPND": {
+   "tokens": [
+    "صنع",
+    "في",
+    "البرازيل",
+    "محتويات",
+    "العبوه",
+    "سكين",
+    "خضروات",
+    "سم",
+    "سكين",
+    "خبز",
+    "18",
+    "سم",
+    "سكين",
+    "مطبخ",
+    "15",
+    "سم",
+    "سكين",
+    "شيف",
+    "18",
+    "سم",
+    "سكين",
+    "طماطم",
+    "13",
+    "سم",
+    "قاعده",
+    "سكاكين"
+   ],
+   "price": 999.0,
+   "t": 1798891819.4903686,
+   "asin": "B0CL7JNPND"
+  },
+  "B0D8TJK8LP": {
+   "tokens": [
+    "راس",
+    "دش",
+    "عالي",
+    "الضغط",
+    "من",
+    "امازون",
+    "اسود"
+   ],
+   "price": 50.01,
+   "t": 1798891819.4903686,
+   "asin": "B0D8TJK8LP"
   }
  },
  "price_history": {
