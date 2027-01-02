@@ -16011,6 +16011,14 @@
   "grp:51e81ca33486ec4e": {
    "price": 1.0,
    "t": 1798882526.5590742
+  },
+  "B09N7BXBLV": {
+   "price": 163.0,
+   "t": 1798883124.8017647
+  },
+  "B0FL2L14QW": {
+   "price": 307.0,
+   "t": 1798883137.380928
   }
  },
  "fps": {
@@ -19746,11 +19754,12 @@
   "زيت موتور ليكوي مولي سبيشيال تك aa 5w|2094.00": 1798875918.9183896,
   "زيت خليط من حلوه 4 5 لتر|378.00": 1798880722.056361,
   "زيت عباد الشمس كريستال 5 لتر|529.00": 1798880722.056361,
-  "خلاط يدوي تانك مع وعاء سعه 600 مل|1299.00": 1798881620.901061
+  "خلاط يدوي تانك مع وعاء سعه 600 مل|1299.00": 1798881620.901061,
+  "شنطه تبريد 8l من مينترا|163.00": 1798883118.0353053,
+  "جاكيت اولادي من اندورا|307.00": 1798883118.0353053
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35214": 1798623925.2714796,
    "Mego_Reviews/35215": 1798624242.519486,
    "EgyDiscounts/14695": 1798626032.8696766,
    "Mego_Reviews/35216": 1798626629.0220318,
@@ -20318,7 +20327,8 @@
    "Mego_Reviews/35349": 1798880423.9958162,
    "Mego_Reviews/35350": 1798880722.056361,
    "Mego_Reviews/35351": 1798881620.901061,
-   "Mego_Reviews/35352": 1798882520.9229307
+   "Mego_Reviews/35352": 1798882520.9229307,
+   "Mego_Reviews/35353": 1798883118.0353053
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22346,39 +22356,47 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 2840,
-    "lead_new.Mego_Reviews": 23,
-    "lead_read.Deals3alMashy": 2840,
+    "lead_read.Mego_Reviews": 2860,
+    "lead_new.Mego_Reviews": 25,
+    "lead_read.Deals3alMashy": 2860,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 2840,
-    "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 2840,
+    "lead_read.EgyDiscounts": 2860,
+    "lead_new.EgyDiscounts": 1,
+    "lead_read.AmazonEgyptOffers": 2860,
     "lead_new.AmazonEgyptOffers": 1,
-    "direct_split": 12,
+    "direct_split": 16,
     "skip_on_channel": 5,
     "direct_skip_review": 2,
     "direct_image_source": 11,
-    "lead_published.Mego_Reviews": 14,
-    "direct_single": 10,
-    "fb_skipped_cap": 13,
-    "direct_image_source_split": 4,
+    "lead_published.Mego_Reviews": 16,
+    "direct_single": 12,
+    "fb_skipped_cap": 15,
+    "direct_image_source_split": 6,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 1,
-    "direct_deferred_run_cap": 1,
+    "direct_deferred_run_cap": 3,
     "direct_skip_fingerprint": 1,
     "direct_grouped": 4,
-    "direct_edited_reprocess": 1
+    "direct_edited_reprocess": 1,
+    "direct_skip_duplicate_caption": 1
    }
   },
   "last_run": {
-   "at": "2027-01-02T11:40:21+02:00",
+   "at": "2027-01-02T11:45:48+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "direct_split": 4,
+    "direct_image_source_split": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_skip_duplicate_caption": 1,
+    "direct_deferred_run_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -34540,6 +34558,10 @@
    "Mego_Reviews/35352": {
     "h": "6953ba4606abf901",
     "t": 1798882520.9229307
+   },
+   "Mego_Reviews/35353": {
+    "h": "88b264f50fc61428",
+    "t": 1798883118.0353053
    }
   },
   "done": {
@@ -55628,6 +55650,28 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35353": {
+    "t": 1798883118.0353053,
+    "deals": {
+     "B09N7BXBLV": {
+      "seg": "5973c35d8b15de25",
+      "price": 163.0
+     },
+     "B09N7DMJJS": {
+      "seg": "bcd36602858ea584",
+      "price": 163.0
+     }
+    }
+   },
+   "Mego_Reviews/35354": {
+    "t": 1798883118.0353053,
+    "deals": {
+     "B0FL2L14QW": {
+      "seg": "0be86724193a0cf7",
+      "price": 307.0
+     }
+    }
    }
   },
   "repairs": {
@@ -55667,28 +55711,6 @@
    }
   },
   "published": {
-   "4590": {
-    "fp": "مكنسه كهرباييه بقوه 2000 وات من توتال، موديل|4377.00",
-    "hash": "e049dd136625c3a1",
-    "t": 1798570530.394422,
-    "asin": "B07QY946ZZ",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07QY946ZZ?th=1&psc=1&tag=offershunte0f-21",
-    "price": 4377.0,
-    "list_price": 5198.0,
-    "disc": 15
-   },
-   "4591": {
-    "fp": "غساله اطباق 13 فرد من ليفون سيلفر مع|14155.00",
-    "hash": "dbda992bd32fc850",
-    "t": 1798570839.4837115,
-    "asin": "B0GKCXJ337",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GKCXJ337?th=1&psc=1&tag=offershunte0f-21",
-    "price": 14155.0,
-    "list_price": 17899.0,
-    "disc": 20
-   },
    "4592": {
     "fp": "جالون مياه شرب طبيعيه 18 9 لتر، من|115.00",
     "hash": "d12e052452395394",
@@ -61164,6 +61186,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/s?k=marvel+chocolate&rh=p_6%3AA1ZVRGNO5AYLOV%2Cp_36%3A5000-&s=price-asc-rank&tag=offershunte0f-21",
     "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "5090": {
+    "fp": "شنطه تبريد 8l من مينترا|163.00",
+    "hash": "08bbb4412dbfbc60",
+    "t": 1798883118.0353053,
+    "asin": "B09N7BXBLV",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B09N7BXBLV?th=1&tag=offershunte0f-21",
+    "price": 163.0,
+    "list_price": 300.0,
+    "disc": 45
+   },
+   "5091": {
+    "fp": "جاكيت اولادي من اندورا|307.00",
+    "hash": "d43b046b23160b37",
+    "t": 1798883118.0353053,
+    "asin": "B0FL2L14QW",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0FL2L14QW?th=1&psc=1&tag=offershunte0f-21",
+    "price": 307.0,
     "list_price": null,
     "disc": 0
    }
@@ -83325,6 +83369,29 @@
    "price": 1299.0,
    "t": 1798881620.901061,
    "asin": "B0FGWN5K9S"
+  },
+  "B09N7BXBLV": {
+   "tokens": [
+    "شنطه",
+    "تبريد",
+    "8l",
+    "من",
+    "مينترا"
+   ],
+   "price": 163.0,
+   "t": 1798883118.0353053,
+   "asin": "B09N7BXBLV"
+  },
+  "B0FL2L14QW": {
+   "tokens": [
+    "جاكيت",
+    "اولادي",
+    "من",
+    "اندورا"
+   ],
+   "price": 307.0,
+   "t": 1798883118.0353053,
+   "asin": "B0FL2L14QW"
   }
  },
  "price_history": {
