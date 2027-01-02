@@ -16135,6 +16135,14 @@
   "B0GX6TT56Y": {
    "price": 96.62,
    "t": 1798897242.5285954
+  },
+  "B0G6ZM7YJD": {
+   "price": 349.0,
+   "t": 1798899938.7199419
+  },
+  "B0BXY4Y24D": {
+   "price": 740.0,
+   "t": 1798899950.9464438
   }
  },
  "fps": {
@@ -19908,16 +19916,13 @@
   "جراب سيليكون|249.00": 1798896919.659955,
   "تيشيرت اولاد بمقاس كبير عبوه قطعه واحده|96.62": 1798897221.4399695,
   "ايرفراير سعه 3 8 لتر1 74 كجم من|3942.00": 1798898118.3694398,
-  "لبن خالي الدسم من جهينه، 1 5 لتر|63.00": 1798899317.6942816
+  "لبن خالي الدسم من جهينه، 1 5 لتر|63.00": 1798899317.6942816,
+  "غلايه حراريه كبيره مفرغه من الهواء، ابريق ماء|349.00": 1798899934.1456468,
+  "ميزان حراره من كراون، ct44096|740.00": 1798899934.1456468
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20192": 1798640428.24332,
-   "AmazonEgyptOffers/24773": 1798640428.24332,
-   "AmazonEgyptOffers/24774": 1798640428.24332,
-   "AmazonEgyptOffers/24775": 1798640428.24332,
    "EgyDiscounts/14707": 1798641331.345656,
-   "AmazonEgyptOffers/24776": 1798640744.4781337,
    "Mego_Reviews/35227": 1798641030.181479,
    "AmazonEgyptOffers/24777": 1798641030.181479,
    "Deals3alMashy/20193": 1798642831.9657428,
@@ -20483,7 +20488,10 @@
    "Deals3alMashy/20355": 1798899317.6942816,
    "EgyDiscounts/14814": 1798899317.6942816,
    "Mego_Reviews/35379": 1798899621.1314719,
-   "Deals3alMashy/20356": 1798899621.1314719
+   "Deals3alMashy/20356": 1798899621.1314719,
+   "Deals3alMashy/20357": 1798899934.1456468,
+   "Deals3alMashy/20358": 1798899934.1456468,
+   "Deals3alMashy/20359": 1798899934.1456468
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22511,44 +22519,49 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3980,
+    "lead_read.Mego_Reviews": 4000,
     "lead_new.Mego_Reviews": 51,
-    "lead_read.Deals3alMashy": 3980,
-    "lead_new.Deals3alMashy": 20,
-    "lead_read.EgyDiscounts": 3924,
+    "lead_read.Deals3alMashy": 4000,
+    "lead_new.Deals3alMashy": 24,
+    "lead_read.EgyDiscounts": 3943,
     "lead_new.EgyDiscounts": 27,
-    "lead_read.AmazonEgyptOffers": 3980,
+    "lead_read.AmazonEgyptOffers": 4000,
     "lead_new.AmazonEgyptOffers": 21,
     "direct_split": 58,
-    "skip_on_channel": 50,
+    "skip_on_channel": 51,
     "direct_skip_review": 5,
-    "direct_image_source": 47,
+    "direct_image_source": 49,
     "lead_published.Mego_Reviews": 32,
-    "direct_single": 54,
-    "fb_skipped_cap": 57,
+    "direct_single": 56,
+    "fb_skipped_cap": 59,
     "direct_image_source_split": 14,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 8,
-    "direct_deferred_run_cap": 14,
+    "direct_deferred_run_cap": 15,
     "direct_skip_fingerprint": 3,
     "direct_grouped": 7,
     "direct_edited_reprocess": 3,
     "direct_skip_duplicate_caption": 1,
     "lead_published.EgyDiscounts": 11,
     "lead_published.AmazonEgyptOffers": 10,
-    "lead_published.Deals3alMashy": 8,
+    "lead_published.Deals3alMashy": 10,
     "direct_skip_no_product": 2,
     "direct_image_none": 1
    }
   },
   "last_run": {
-   "at": "2027-01-02T16:20:25+02:00",
+   "at": "2027-01-02T16:26:01+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 4,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "skip_on_channel": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -35032,6 +35045,18 @@
    "Deals3alMashy/20356": {
     "h": "d4ff13a76305dd11",
     "t": 1798899621.1314719
+   },
+   "Deals3alMashy/20357": {
+    "h": "9d7c77d89413f55a",
+    "t": 1798899934.1456468
+   },
+   "Deals3alMashy/20358": {
+    "h": "70889f5bc896b0a0",
+    "t": 1798899934.1456468
+   },
+   "Deals3alMashy/20359": {
+    "h": "2efd7f5970c9c8e1",
+    "t": 1798899934.1456468
    }
   },
   "done": {
@@ -56894,6 +56919,33 @@
       "price": 1753.0
      }
     }
+   },
+   "Deals3alMashy/20357": {
+    "t": 1798899934.1456468,
+    "deals": {
+     "B0G6ZM7YJD": {
+      "seg": "fd7d81f42748f489",
+      "price": 349.0
+     }
+    }
+   },
+   "Deals3alMashy/20358": {
+    "t": 1798899934.1456468,
+    "deals": {
+     "B0CXQ37R7D": {
+      "seg": "40f00e7722b97bac",
+      "price": 399.0
+     }
+    }
+   },
+   "Deals3alMashy/20359": {
+    "t": 1798899934.1456468,
+    "deals": {
+     "B0BXY4Y24D": {
+      "seg": "84b25a789c4eb2ea",
+      "price": 740.0
+     }
+    }
    }
   },
   "repairs": {
@@ -56939,28 +56991,6 @@
    }
   },
   "published": {
-   "4637": {
-    "fp": "مبرد مايي 360mm موديل ccw 3014 من redragon|2918.00",
-    "hash": "349000e8cf5af2e7",
-    "t": 1798579230.7252104,
-    "asin": "B0CJ29Y5YM",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CJ29Y5YM?th=1&tag=offershunte0f-21",
-    "price": 2918.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4638": {
-    "fp": "حلمه رضاعه مضاده للمغص بتدفق t4 للاطفال بعمر|182.00",
-    "hash": "5d7182a212213a5c",
-    "t": 1798579230.7252104,
-    "asin": "B0CKRTQPKH",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CKRTQPKH?tag=offershunte0f-21",
-    "price": 182.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4639": {
     "fp": "بوتجاز غاز مسطح built in مقاس 90 سم|13139.00",
     "hash": "2801e9ff40367b33",
@@ -62438,6 +62468,28 @@
     "price": 63.0,
     "list_price": null,
     "disc": 0
+   },
+   "5137": {
+    "fp": "غلايه حراريه كبيره مفرغه من الهواء، ابريق ماء|349.00",
+    "hash": "ec262b95c0122ede",
+    "t": 1798899934.1456468,
+    "asin": "B0G6ZM7YJD",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0G6ZM7YJD?tag=offershunte0f-21",
+    "price": 349.0,
+    "list_price": 499.0,
+    "disc": 30
+   },
+   "5138": {
+    "fp": "ميزان حراره من كراون، ct44096|740.00",
+    "hash": "bce91704200ba296",
+    "t": 1798899934.1456468,
+    "asin": "B0BXY4Y24D",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BXY4Y24D?th=1&psc=1&tag=offershunte0f-21",
+    "price": 740.0,
+    "list_price": 1451.0,
+    "disc": 49
    }
   },
   "reprocess_done_for": 1798025400.0,
@@ -85082,6 +85134,39 @@
    "price": 96.62,
    "t": 1798897221.4399695,
    "asin": "B0GX6TT56Y"
+  },
+  "B0G6ZM7YJD": {
+   "tokens": [
+    "غلايه",
+    "حراريه",
+    "كبيره",
+    "مفرغه",
+    "من",
+    "الهواء",
+    "ابريق",
+    "ماء",
+    "ولبن",
+    "حراري",
+    "معزول",
+    "للمنزل",
+    "والفندق",
+    "لتر"
+   ],
+   "price": 349.0,
+   "t": 1798899934.1456468,
+   "asin": "B0G6ZM7YJD"
+  },
+  "B0BXY4Y24D": {
+   "tokens": [
+    "ميزان",
+    "حراره",
+    "من",
+    "كراون",
+    "ct44096"
+   ],
+   "price": 740.0,
+   "t": 1798899934.1456468,
+   "asin": "B0BXY4Y24D"
   }
  },
  "price_history": {
