@@ -16143,6 +16143,14 @@
   "B0BXY4Y24D": {
    "price": 740.0,
    "t": 1798899950.9464438
+  },
+  "B09814NQXC": {
+   "price": 320.0,
+   "t": 1798900224.271435
+  },
+  "B0GV14RX4Z": {
+   "price": 639.0,
+   "t": 1798900235.3769448
   }
  },
  "fps": {
@@ -19918,13 +19926,13 @@
   "ايرفراير سعه 3 8 لتر1 74 كجم من|3942.00": 1798898118.3694398,
   "لبن خالي الدسم من جهينه، 1 5 لتر|63.00": 1798899317.6942816,
   "غلايه حراريه كبيره مفرغه من الهواء، ابريق ماء|349.00": 1798899934.1456468,
-  "ميزان حراره من كراون، ct44096|740.00": 1798899934.1456468
+  "ميزان حراره من كراون، ct44096|740.00": 1798899934.1456468,
+  "مسحوق غسيل برسيل يونيفرسال جل روز 35 غسله|320.00": 1798900219.0989041,
+  "حقيبه ظهر بتصميم ريال مدريد للاطفال من اديداس|639.00": 1798900219.0989041
  },
  "leads": {
   "posts": {
    "EgyDiscounts/14707": 1798641331.345656,
-   "Mego_Reviews/35227": 1798641030.181479,
-   "AmazonEgyptOffers/24777": 1798641030.181479,
    "Deals3alMashy/20193": 1798642831.9657428,
    "Deals3alMashy/20194": 1798642831.9657428,
    "AmazonEgyptOffers/24778": 1798642943.196382,
@@ -20491,7 +20499,10 @@
    "Deals3alMashy/20356": 1798899621.1314719,
    "Deals3alMashy/20357": 1798899934.1456468,
    "Deals3alMashy/20358": 1798899934.1456468,
-   "Deals3alMashy/20359": 1798899934.1456468
+   "Deals3alMashy/20359": 1798899934.1456468,
+   "Deals3alMashy/20360": 1798900219.0989041,
+   "Deals3alMashy/20361": 1798900219.0989041,
+   "Deals3alMashy/20363": 1798900219.0989041
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22519,38 +22530,39 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 4000,
+    "lead_read.Mego_Reviews": 4020,
     "lead_new.Mego_Reviews": 51,
-    "lead_read.Deals3alMashy": 4000,
-    "lead_new.Deals3alMashy": 24,
-    "lead_read.EgyDiscounts": 3943,
+    "lead_read.Deals3alMashy": 4020,
+    "lead_new.Deals3alMashy": 28,
+    "lead_read.EgyDiscounts": 3962,
     "lead_new.EgyDiscounts": 27,
-    "lead_read.AmazonEgyptOffers": 4000,
+    "lead_read.AmazonEgyptOffers": 4020,
     "lead_new.AmazonEgyptOffers": 21,
     "direct_split": 58,
     "skip_on_channel": 51,
     "direct_skip_review": 5,
-    "direct_image_source": 49,
+    "direct_image_source": 51,
     "lead_published.Mego_Reviews": 32,
-    "direct_single": 56,
-    "fb_skipped_cap": 59,
+    "direct_single": 58,
+    "fb_skipped_cap": 61,
     "direct_image_source_split": 14,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 8,
-    "direct_deferred_run_cap": 15,
+    "direct_deferred_run_cap": 16,
     "direct_skip_fingerprint": 3,
     "direct_grouped": 7,
     "direct_edited_reprocess": 3,
     "direct_skip_duplicate_caption": 1,
     "lead_published.EgyDiscounts": 11,
     "lead_published.AmazonEgyptOffers": 10,
-    "lead_published.Deals3alMashy": 10,
+    "lead_published.Deals3alMashy": 12,
     "direct_skip_no_product": 2,
-    "direct_image_none": 1
+    "direct_image_none": 1,
+    "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2027-01-02T16:26:01+02:00",
+   "at": "2027-01-02T16:30:44+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -22560,8 +22572,8 @@
     "lead_published.Deals3alMashy": 2,
     "direct_single": 2,
     "fb_skipped_cap": 2,
-    "skip_on_channel": 1,
     "direct_deferred_run_cap": 1,
+    "direct_skip_no_title": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -35057,6 +35069,18 @@
    "Deals3alMashy/20359": {
     "h": "2efd7f5970c9c8e1",
     "t": 1798899934.1456468
+   },
+   "Deals3alMashy/20360": {
+    "h": "62e6288629b77ca5",
+    "t": 1798900219.0989041
+   },
+   "Deals3alMashy/20361": {
+    "h": "3eff28ae1bea3ef7",
+    "t": 1798900219.0989041
+   },
+   "Deals3alMashy/20363": {
+    "h": "63baa93c1d39c25a",
+    "t": 1798900219.0989041
    }
   },
   "done": {
@@ -56946,6 +56970,33 @@
       "price": 740.0
      }
     }
+   },
+   "Deals3alMashy/20360": {
+    "t": 1798900219.0989041,
+    "deals": {
+     "B09814NQXC": {
+      "seg": "bc37c296ddd8f3d0",
+      "price": 320.0
+     }
+    }
+   },
+   "Deals3alMashy/20361": {
+    "t": 1798900219.0989041,
+    "deals": {
+     "B0GV14RX4Z": {
+      "seg": "c34566ea8cb4b619",
+      "price": 639.0
+     }
+    }
+   },
+   "Deals3alMashy/20363": {
+    "t": 1798900219.0989041,
+    "deals": {
+     "B0CXHRNVNW": {
+      "seg": "557f3779fc27e4e1",
+      "price": 1279.0
+     }
+    }
    }
   },
   "repairs": {
@@ -56991,28 +57042,6 @@
    }
   },
   "published": {
-   "4639": {
-    "fp": "بوتجاز غاز مسطح built in مقاس 90 سم|13139.00",
-    "hash": "2801e9ff40367b33",
-    "t": 1798579533.9714105,
-    "asin": "B0DPDLXT1W",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DPDLXT1W?tag=offershunte0f-21",
-    "price": 13139.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4640": {
-    "fp": "لايت شفت من اديداس|1806.00",
-    "hash": "7609d51c46a390a9",
-    "t": 1798579533.9714105,
-    "asin": "B0F2B7GQJK",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0F2B7GQJK?th=1&psc=1&tag=offershunte0f-21",
-    "price": 1806.0,
-    "list_price": 7999.0,
-    "disc": 77
-   },
    "4641": {
     "fp": "مضخه ثدي يدويه كلاسيكيه من شيكو|891.48",
     "hash": "8c213aca7921eb30",
@@ -62490,6 +62519,28 @@
     "price": 740.0,
     "list_price": 1451.0,
     "disc": 49
+   },
+   "5139": {
+    "fp": "مسحوق غسيل برسيل يونيفرسال جل روز 35 غسله|320.00",
+    "hash": "631e7853d4d0bbea",
+    "t": 1798900219.0989041,
+    "asin": "B09814NQXC",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09814NQXC?th=1&tag=offershunte0f-21",
+    "price": 320.0,
+    "list_price": 418.0,
+    "disc": 23
+   },
+   "5140": {
+    "fp": "حقيبه ظهر بتصميم ريال مدريد للاطفال من اديداس|639.00",
+    "hash": "45565e0a9b8073e4",
+    "t": 1798900219.0989041,
+    "asin": "B0GV14RX4Z",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GV14RX4Z?th=1&tag=offershunte0f-21",
+    "price": 639.0,
+    "list_price": 924.0,
+    "disc": 30
    }
   },
   "reprocess_done_for": 1798025400.0,
@@ -85167,6 +85218,43 @@
    "price": 740.0,
    "t": 1798899934.1456468,
    "asin": "B0BXY4Y24D"
+  },
+  "B09814NQXC": {
+   "tokens": [
+    "مسحوق",
+    "غسيل",
+    "برسيل",
+    "يونيفرسال",
+    "جل",
+    "روز",
+    "35",
+    "غسله",
+    "منظف",
+    "الغسيل",
+    "السايل",
+    "برسيل",
+    "بتقنيه",
+    "ديب",
+    "كلين"
+   ],
+   "price": 320.0,
+   "t": 1798900219.0989041,
+   "asin": "B09814NQXC"
+  },
+  "B0GV14RX4Z": {
+   "tokens": [
+    "حقيبه",
+    "ظهر",
+    "بتصميم",
+    "ريال",
+    "مدريد",
+    "للاطفال",
+    "من",
+    "اديداس"
+   ],
+   "price": 639.0,
+   "t": 1798900219.0989041,
+   "asin": "B0GV14RX4Z"
   }
  },
  "price_history": {
