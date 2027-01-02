@@ -16067,6 +16067,10 @@
   "B0CRPRB97J": {
    "price": 144.0,
    "t": 1798890326.204209
+  },
+  "grp:150f6b675f064c7e": {
+   "price": 1.0,
+   "t": 1798890928.3143446
   }
  },
  "fps": {
@@ -19823,8 +19827,6 @@
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20165": 1798631729.051903,
-   "AmazonEgyptOffers/24755": 1798631729.051903,
    "Mego_Reviews/35219": 1798632029.0296683,
    "AmazonEgyptOffers/24756": 1798632329.200002,
    "Mego_Reviews/35220": 1798632640.1920948,
@@ -20400,7 +20402,8 @@
    "AmazonEgyptOffers/24919": 1798890321.20218,
    "Mego_Reviews/35368": 1798890638.4333339,
    "AmazonEgyptOffers/24920": 1798890638.4333339,
-   "AmazonEgyptOffers/24921": 1798890638.4333339
+   "AmazonEgyptOffers/24921": 1798890638.4333339,
+   "Mego_Reviews/35369": 1798890921.3609824
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22428,48 +22431,47 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3360,
-    "lead_new.Mego_Reviews": 40,
-    "lead_read.Deals3alMashy": 3360,
+    "lead_read.Mego_Reviews": 3380,
+    "lead_new.Mego_Reviews": 41,
+    "lead_read.Deals3alMashy": 3380,
     "lead_new.Deals3alMashy": 2,
-    "lead_read.EgyDiscounts": 3335,
+    "lead_read.EgyDiscounts": 3354,
     "lead_new.EgyDiscounts": 15,
-    "lead_read.AmazonEgyptOffers": 3360,
+    "lead_read.AmazonEgyptOffers": 3380,
     "lead_new.AmazonEgyptOffers": 4,
     "direct_split": 42,
     "skip_on_channel": 26,
     "direct_skip_review": 3,
-    "direct_image_source": 23,
-    "lead_published.Mego_Reviews": 27,
+    "direct_image_source": 24,
+    "lead_published.Mego_Reviews": 28,
     "direct_single": 30,
-    "fb_skipped_cap": 32,
+    "fb_skipped_cap": 33,
     "direct_image_source_split": 13,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 4,
     "direct_deferred_run_cap": 8,
     "direct_skip_fingerprint": 1,
-    "direct_grouped": 5,
+    "direct_grouped": 6,
     "direct_edited_reprocess": 2,
     "direct_skip_duplicate_caption": 1,
     "lead_published.EgyDiscounts": 8
    }
   },
   "last_run": {
-   "at": "2027-01-02T13:50:54+02:00",
+   "at": "2027-01-02T13:55:36+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
     "direct_image_source": 1,
     "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
+    "direct_grouped": 1,
     "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "skip_on_channel": 2
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -34745,6 +34747,10 @@
    "AmazonEgyptOffers/24921": {
     "h": "dd56eff6bd4c4034",
     "t": 1798890638.4333339
+   },
+   "Mego_Reviews/35369": {
+    "h": "9ce22c94a594375b",
+    "t": 1798890921.3609824
    }
   },
   "done": {
@@ -56138,6 +56144,15 @@
       "price": 199.0
      }
     }
+   },
+   "Mego_Reviews/35369": {
+    "t": 1798890921.3609824,
+    "deals": {
+     "grp:150f6b675f064c7e": {
+      "seg": "372274f5e5e45c39",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -56177,17 +56192,6 @@
    }
   },
   "published": {
-   "4611": {
-    "fp": "صحن عميق مصنوع من ستانلس ستيل بتصميم حديث|396.00",
-    "hash": "9147c533f75d80d6",
-    "t": 1798573828.7122772,
-    "asin": "B0H83DC2T1",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H83DC2T1?th=1&tag=offershunte0f-21",
-    "price": 396.0,
-    "list_price": 585.0,
-    "disc": 32
-   },
    "4612": {
     "fp": "كابل من انكر بطول 900 مليمتر نوع usb|179.00",
     "hash": "4c653c37096104ce",
@@ -61674,6 +61678,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0F8JGNHST?tag=offershunte0f-21",
     "price": 150.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5111": {
+    "fp": null,
+    "hash": "37305f72c9112441",
+    "t": 1798890921.3609824,
+    "asin": "grp:150f6b675f064c7e",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=B07SMJHF6B%7CB077GD631J%7CB073QQZ7SC%7CB077GD631J&rh=p_6%3AA1ZVRGNO5AYLOV&s=relevanceblender&hidden-keywords=B07SMJHF6B%7CB077GD631J%7CB073QQZ7SC%7CB077GD631J&tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
