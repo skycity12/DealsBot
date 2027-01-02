@@ -16051,6 +16051,10 @@
   "B0H138LF7H": {
    "price": 3717.0,
    "t": 1798888538.8586433
+  },
+  "B0CJJ7RX9G": {
+   "price": 1898.0,
+   "t": 1798889135.813135
   }
  },
  "fps": {
@@ -19797,11 +19801,11 @@
   "سماعات بلوتوث لاسلكيه ، من سوني|1169.00": 1798887021.4415214,
   "احمر شفاه من افون|156.00": 1798887642.345588,
   "بنطلون جينز من اكتيف|509.00": 1798888217.9180803,
-  "طقم اواني جرانيت ايطالي غير لاصق مقاوم للخدش|3717.00": 1798888529.5701308
+  "طقم اواني جرانيت ايطالي غير لاصق مقاوم للخدش|3717.00": 1798888529.5701308,
+  "بروتين مصل الحليب المعزول بنكهه الفراوله 1 كيلو|1898.00": 1798889130.5198429
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20160": 1798629927.221021,
    "Deals3alMashy/20161": 1798630244.0875533,
    "Deals3alMashy/20162": 1798630244.0875533,
    "Deals3alMashy/20163": 1798630529.3443792,
@@ -20377,7 +20381,8 @@
    "Mego_Reviews/35363": 1798888217.9180803,
    "EgyDiscounts/14803": 1798888529.5701308,
    "Mego_Reviews/35364": 1798888837.2104135,
-   "EgyDiscounts/14804": 1798888837.2104135
+   "EgyDiscounts/14804": 1798888837.2104135,
+   "Mego_Reviews/35365": 1798889130.5198429
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22405,21 +22410,21 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3240,
-    "lead_new.Mego_Reviews": 36,
-    "lead_read.Deals3alMashy": 3240,
+    "lead_read.Mego_Reviews": 3260,
+    "lead_new.Mego_Reviews": 37,
+    "lead_read.Deals3alMashy": 3260,
     "lead_new.Deals3alMashy": 2,
-    "lead_read.EgyDiscounts": 3221,
+    "lead_read.EgyDiscounts": 3240,
     "lead_new.EgyDiscounts": 13,
-    "lead_read.AmazonEgyptOffers": 3240,
+    "lead_read.AmazonEgyptOffers": 3260,
     "lead_new.AmazonEgyptOffers": 1,
     "direct_split": 30,
     "skip_on_channel": 15,
     "direct_skip_review": 3,
-    "direct_image_source": 19,
-    "lead_published.Mego_Reviews": 23,
-    "direct_single": 23,
-    "fb_skipped_cap": 26,
+    "direct_image_source": 20,
+    "lead_published.Mego_Reviews": 24,
+    "direct_single": 24,
+    "fb_skipped_cap": 27,
     "direct_image_source_split": 10,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 4,
@@ -22432,20 +22437,18 @@
    }
   },
   "last_run": {
-   "at": "2027-01-02T13:20:52+02:00",
+   "at": "2027-01-02T13:25:44+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "direct_split": 2,
-    "direct_image_source_split": 1,
+    "direct_image_source": 1,
     "lead_published.Mego_Reviews": 1,
     "direct_single": 1,
     "fb_skipped_cap": 1,
-    "skip_on_channel": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -34691,6 +34694,10 @@
    "EgyDiscounts/14804": {
     "h": "8f65c4864abd44fc",
     "t": 1798888837.2104135
+   },
+   "Mego_Reviews/35365": {
+    "h": "51012d154c53890b",
+    "t": 1798889130.5198429
    }
   },
   "done": {
@@ -55992,6 +55999,15 @@
       "price": 116.0
      }
     }
+   },
+   "Mego_Reviews/35365": {
+    "t": 1798889130.5198429,
+    "deals": {
+     "B0CJJ7RX9G": {
+      "seg": "097adf40b152ca4e",
+      "price": 1898.0
+     }
+    }
    }
   },
   "repairs": {
@@ -56031,17 +56047,6 @@
    }
   },
   "published": {
-   "4604": {
-    "fp": "ولاعه ميكانيكيه من سبيلويش مصنوعه من المعدن بتصميم|75.00",
-    "hash": "43bab6668a8a65c5",
-    "t": 1798572642.1820147,
-    "asin": "B0CTKFNLL9",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CTKFNLL9?tag=offershunte0f-21",
-    "price": 75.0,
-    "list_price": 191.0,
-    "disc": 60
-   },
    "4605": {
     "fp": "حلقه موس من الفولاذ المقاوم للصدا لتقطيع طبقات|116.00",
     "hash": "8cfa126ae00c4dd0",
@@ -61530,6 +61535,17 @@
     "price": 67.0,
     "list_price": null,
     "disc": 0
+   },
+   "5104": {
+    "fp": "بروتين مصل الحليب المعزول بنكهه الفراوله 1 كيلو|1898.00",
+    "hash": "3213154642840fdd",
+    "t": 1798889130.5198429,
+    "asin": "B0CJJ7RX9G",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CJJ7RX9G?tag=offershunte0f-21",
+    "price": 1898.0,
+    "list_price": 2750.0,
+    "disc": 30
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -83838,6 +83854,21 @@
    "price": 3717.0,
    "t": 1798888529.5701308,
    "asin": "B0H138LF7H"
+  },
+  "B0CJJ7RX9G": {
+   "tokens": [
+    "بروتين",
+    "مصل",
+    "الحليب",
+    "المعزول",
+    "بنكهه",
+    "الفراوله",
+    "كيلو",
+    "جرام"
+   ],
+   "price": 1898.0,
+   "t": 1798889130.5198429,
+   "asin": "B0CJJ7RX9G"
   }
  },
  "price_history": {
