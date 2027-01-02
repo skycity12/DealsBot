@@ -20489,7 +20489,8 @@
    "Mego_Reviews/35376": 1798896919.659955,
    "EgyDiscounts/14811": 1798897221.4399695,
    "EgyDiscounts/14812": 1798897221.4399695,
-   "AmazonEgyptOffers/24935": 1798897221.4399695
+   "AmazonEgyptOffers/24935": 1798897221.4399695,
+   "Mego_Reviews/35377": 1798897819.510397
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22517,16 +22518,16 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3840,
-    "lead_new.Mego_Reviews": 48,
-    "lead_read.Deals3alMashy": 3840,
+    "lead_read.Mego_Reviews": 3860,
+    "lead_new.Mego_Reviews": 49,
+    "lead_read.Deals3alMashy": 3860,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 3791,
+    "lead_read.EgyDiscounts": 3810,
     "lead_new.EgyDiscounts": 24,
-    "lead_read.AmazonEgyptOffers": 3840,
+    "lead_read.AmazonEgyptOffers": 3860,
     "lead_new.AmazonEgyptOffers": 21,
     "direct_split": 58,
-    "skip_on_channel": 44,
+    "skip_on_channel": 45,
     "direct_skip_review": 4,
     "direct_image_source": 45,
     "lead_published.Mego_Reviews": 31,
@@ -22548,10 +22549,11 @@
    }
   },
   "last_run": {
-   "at": "2027-01-02T15:45:33+02:00",
+   "at": "2027-01-02T15:50:28+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "skip_on_channel": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
@@ -35005,6 +35007,10 @@
    "AmazonEgyptOffers/24935": {
     "h": "6e785cf4a013b7b8",
     "t": 1798897221.4399695
+   },
+   "Mego_Reviews/35377": {
+    "h": "9135b260c660b889",
+    "t": 1798897819.510397
    }
   },
   "done": {
@@ -56795,6 +56801,15 @@
       "price": 96.62
      }
     }
+   },
+   "Mego_Reviews/35377": {
+    "t": 1798897819.510397,
+    "deals": {
+     "B0CXQ37R7D": {
+      "seg": "91c23427e1379e92",
+      "price": 399.0
+     }
+    }
    }
   },
   "repairs": {
@@ -56833,9 +56848,9 @@
     "reason": "ok"
    },
    "img:5133": {
-    "attempts": 1,
+    "attempts": 2,
     "done": false,
-    "t": 1798897528.7112656,
+    "t": 1798897819.510397,
     "reason": "no_image"
    }
   },
