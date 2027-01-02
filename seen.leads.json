@@ -11722,7 +11722,7 @@
   },
   "B0CXQ37R7D": {
    "price": 399.0,
-   "t": 1798366237.718665
+   "t": 1798897230.5076876
   },
   "B07NF29SGT": {
    "price": 54.0,
@@ -16131,6 +16131,10 @@
   "B0DHXGDQ74": {
    "price": 1753.0,
    "t": 1798896924.5484188
+  },
+  "B0GX6TT56Y": {
+   "price": 96.62,
+   "t": 1798897242.5285954
   }
  },
  "fps": {
@@ -19148,7 +19152,7 @@
   "ملقط قمامه بمقبض طويل، اداه مخلبيه، بطول 83|199.00": 1798365329.0517275,
   "كريم لليدين من بوبانا لترطيب عميق وتقويه الاظافر،|46.00": 1798365639.9820702,
   "مشروب طاقه من ريد بول 250 مل|51.00": 1798365925.5182104,
-  "ماكينه صنع الزبادي من سيتي موديل hma 1003|399.00": 1798366229.6530328,
+  "ماكينه صنع الزبادي من سيتي موديل hma 1003|399.00": 1798897221.4399695,
   "سيروم ايتود للجنسين يدعم صحه الرموش بالبيوتين والبانثينول|193.00": 1798369230.710863,
   "تصل الي 1500 ميجابت ثانيه ax1500|1888.00": 1798369828.0598047,
   "لاقط بلوتوث من تي بي لينك موديل ub500|399.00": 1798370141.9692965,
@@ -19901,13 +19905,11 @@
   "بسله خضراء بالصلصه هارفست 400 جرام|19.87": 1798895433.3427477,
   "شاشه سامسونج 50 بوصه mini led 4k موديل|18499.00": 1798896632.9000802,
   "كوتشي دورامو rc2 من اديداس|1753.00": 1798896919.659955,
-  "جراب سيليكون|249.00": 1798896919.659955
+  "جراب سيليكون|249.00": 1798896919.659955,
+  "تيشيرت اولاد بمقاس كبير عبوه قطعه واحده|96.62": 1798897221.4399695
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20178": 1798638028.5471332,
-   "AmazonEgyptOffers/24767": 1798638028.5471332,
-   "AmazonEgyptOffers/24768": 1798638028.5471332,
    "Mego_Reviews/35224": 1798638331.0493004,
    "Deals3alMashy/20180": 1798638331.0493004,
    "Deals3alMashy/20181": 1798638628.3831766,
@@ -20486,7 +20488,10 @@
    "AmazonEgyptOffers/24933": 1798895433.3427477,
    "Mego_Reviews/35375": 1798896020.8641398,
    "AmazonEgyptOffers/24934": 1798896632.9000802,
-   "Mego_Reviews/35376": 1798896919.659955
+   "Mego_Reviews/35376": 1798896919.659955,
+   "EgyDiscounts/14811": 1798897221.4399695,
+   "EgyDiscounts/14812": 1798897221.4399695,
+   "AmazonEgyptOffers/24935": 1798897221.4399695
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22514,54 +22519,56 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3800,
+    "lead_read.Mego_Reviews": 3820,
     "lead_new.Mego_Reviews": 48,
-    "lead_read.Deals3alMashy": 3800,
+    "lead_read.Deals3alMashy": 3820,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 3753,
-    "lead_new.EgyDiscounts": 22,
-    "lead_read.AmazonEgyptOffers": 3800,
-    "lead_new.AmazonEgyptOffers": 20,
-    "direct_split": 55,
-    "skip_on_channel": 43,
+    "lead_read.EgyDiscounts": 3772,
+    "lead_new.EgyDiscounts": 24,
+    "lead_read.AmazonEgyptOffers": 3820,
+    "lead_new.AmazonEgyptOffers": 21,
+    "direct_split": 58,
+    "skip_on_channel": 44,
     "direct_skip_review": 4,
-    "direct_image_source": 44,
+    "direct_image_source": 45,
     "lead_published.Mego_Reviews": 31,
-    "direct_single": 50,
-    "fb_skipped_cap": 53,
+    "direct_single": 52,
+    "fb_skipped_cap": 55,
     "direct_image_source_split": 14,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 8,
     "direct_deferred_run_cap": 14,
-    "direct_skip_fingerprint": 1,
+    "direct_skip_fingerprint": 3,
     "direct_grouped": 7,
     "direct_edited_reprocess": 2,
     "direct_skip_duplicate_caption": 1,
-    "lead_published.EgyDiscounts": 10,
-    "lead_published.AmazonEgyptOffers": 9,
+    "lead_published.EgyDiscounts": 11,
+    "lead_published.AmazonEgyptOffers": 10,
     "lead_published.Deals3alMashy": 7,
-    "direct_skip_no_product": 2
+    "direct_skip_no_product": 2,
+    "direct_image_none": 1
    }
   },
   "last_run": {
-   "at": "2027-01-02T15:35:46+02:00",
+   "at": "2027-01-02T15:40:50+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 1,
+    "lead_new.EgyDiscounts": 2,
     "direct_split": 3,
-    "direct_image_source_split": 1,
+    "skip_on_channel": 1,
+    "direct_skip_fingerprint": 2,
+    "direct_image_none": 1,
     "lead_published.EgyDiscounts": 1,
-    "direct_deferred_run_cap": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -34997,6 +35004,18 @@
    "Mego_Reviews/35376": {
     "h": "9bb0dde97f743caf",
     "t": 1798896919.659955
+   },
+   "EgyDiscounts/14811": {
+    "h": "6e7c685b70fa9345",
+    "t": 1798897221.4399695
+   },
+   "EgyDiscounts/14812": {
+    "h": "1f2ec9f4a66742c5",
+    "t": 1798897221.4399695
+   },
+   "AmazonEgyptOffers/24935": {
+    "h": "6e785cf4a013b7b8",
+    "t": 1798897221.4399695
    }
   },
   "done": {
@@ -56754,11 +56773,37 @@
     }
    },
    "EgyDiscounts/14811": {
-    "t": 1798896919.659955,
+    "t": 1798897221.4399695,
     "deals": {
      "B0CMY8MZX2": {
-      "seg": "1f0d41055b938728",
+      "seg": "d4f837c58f8d6ddc",
       "price": 249.0
+     },
+     "B0DJN6Y2FR": {
+      "seg": "84d6682fad4727d0",
+      "price": 249.0
+     },
+     "B0F386LZ3T": {
+      "seg": "56a3fe2fdd13b735",
+      "price": 249.0
+     }
+    }
+   },
+   "EgyDiscounts/14812": {
+    "t": 1798897221.4399695,
+    "deals": {
+     "B0CXQ37R7D": {
+      "seg": "561b90e7c09b1b3b",
+      "price": 399.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24935": {
+    "t": 1798897221.4399695,
+    "deals": {
+     "B0GX6TT56Y": {
+      "seg": "1dbe53d71832b0aa",
+      "price": 96.62
      }
     }
    }
@@ -56800,28 +56845,6 @@
    }
   },
   "published": {
-   "4633": {
-    "fp": "تكييف فريش سمارت سبليت انفرتر بارد وساخن 1|21303.00",
-    "hash": "d48138656e5269e7",
-    "t": 1798578626.3254588,
-    "asin": "B0GHSMWQ3S",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GHSMWQ3S?tag=offershunte0f-21",
-    "price": 21303.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4634": {
-    "fp": "جاك اند جونز تي شيرت رجالي عصري برقبه|285.00",
-    "hash": "85eef53e1ebde0bd",
-    "t": 1798578626.3254588,
-    "asin": "B0CL7YVJPC",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CL7YVJPC?th=1&psc=1&tag=offershunte0f-21",
-    "price": 285.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4635": {
     "fp": "مجموعه من 3 تيشرتات مريحه بلون عاجي ديون|632.00",
     "hash": "22c2d7712c1cbe60",
@@ -62299,6 +62322,28 @@
     "price": 249.0,
     "list_price": 850.0,
     "disc": 70
+   },
+   "5133": {
+    "fp": "ماكينه صنع الزبادي من سيتي موديل hma 1003|399.00",
+    "hash": "a0a09612e7f5b5b1",
+    "t": 1798897221.4399695,
+    "asin": "B0CXQ37R7D",
+    "img": "none",
+    "link": "https://www.amazon.eg/dp/B0CXQ37R7D?tag=offershunte0f-21",
+    "price": 399.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5134": {
+    "fp": "تيشيرت اولاد بمقاس كبير عبوه قطعه واحده|96.62",
+    "hash": "a20eb9db151dfcc8",
+    "t": 1798897221.4399695,
+    "asin": "B0GX6TT56Y",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GX6TT56Y?th=1&psc=1&tag=offershunte0f-21",
+    "price": 96.62,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -62998,7 +63043,7 @@
     "1003"
    ],
    "price": 399.0,
-   "t": 1798366229.6530328,
+   "t": 1798897221.4399695,
    "asin": "B0CXQ37R7D"
   },
   "B07NF29SGT": {
@@ -84941,6 +84986,20 @@
    "price": 249.0,
    "t": 1798896919.659955,
    "asin": "B0CMY8MZX2"
+  },
+  "B0GX6TT56Y": {
+   "tokens": [
+    "تيشيرت",
+    "اولاد",
+    "بمقاس",
+    "كبير",
+    "عبوه",
+    "قطعه",
+    "واحده"
+   ],
+   "price": 96.62,
+   "t": 1798897221.4399695,
+   "asin": "B0GX6TT56Y"
   }
  },
  "price_history": {
