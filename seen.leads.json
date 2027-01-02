@@ -5705,8 +5705,8 @@
    "t": 1798374948.2818
   },
   "B08Y8XKKPR": {
-   "price": 1005.0,
-   "t": 1798373733.7849984
+   "price": 949.0,
+   "t": 1798884942.5899508
   },
   "B07W667LYY": {
    "price": 199.0,
@@ -16035,6 +16035,10 @@
   "B00UEMFGJO": {
    "price": 30.0,
    "t": 1798883740.081406
+  },
+  "B0756S4BM7": {
+   "price": 1300.0,
+   "t": 1798884928.5140023
   }
  },
  "fps": {
@@ -19775,7 +19779,9 @@
   "جاكيت اولادي من اندورا|307.00": 1798883118.0353053,
   "ضمان سنتين الشاشه 4k uhd 3840 2160 بمعدل|39999.00": 1798883424.0837126,
   "مقلاه هواييه xl من فيليبس، 6 2 لتر،|6384.00": 1798883720.8082254,
-  "سكر ابيض من الضحي 1 كجم|30.00": 1798883720.8082254
+  "سكر ابيض من الضحي 1 كجم|30.00": 1798883720.8082254,
+  "راديو جيب fm am موديل rf p50 من|1300.00": 1798884921.14258,
+  "كبه تورنيدو 400 وات 1 لتر موديل ch|949.00": 1798884921.14258
  },
  "leads": {
   "posts": {
@@ -20350,12 +20356,14 @@
    "Mego_Reviews/35354": 1798883424.0837126,
    "Mego_Reviews/35355": 1798883424.0837126,
    "EgyDiscounts/14796": 1798883424.0837126,
-   "Mego_Reviews/35357": 1798883720.8082254,
+   "Mego_Reviews/35357": 1798884921.14258,
    "Mego_Reviews/35358": 1798883720.8082254,
    "EgyDiscounts/14797": 1798883720.8082254,
    "EgyDiscounts/14798": 1798884021.776612,
    "EgyDiscounts/14800": 1798884021.776612,
-   "EgyDiscounts/14801": 1798884318.4214416
+   "EgyDiscounts/14801": 1798884318.4214416,
+   "Mego_Reviews/35359": 1798884921.14258,
+   "EgyDiscounts/14802": 1798884921.14258
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22383,41 +22391,49 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 2960,
-    "lead_new.Mego_Reviews": 29,
-    "lead_read.Deals3alMashy": 2960,
+    "lead_read.Mego_Reviews": 2980,
+    "lead_new.Mego_Reviews": 31,
+    "lead_read.Deals3alMashy": 2980,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 2955,
-    "lead_new.EgyDiscounts": 10,
-    "lead_read.AmazonEgyptOffers": 2960,
+    "lead_read.EgyDiscounts": 2974,
+    "lead_new.EgyDiscounts": 11,
+    "lead_read.AmazonEgyptOffers": 2980,
     "lead_new.AmazonEgyptOffers": 1,
-    "direct_split": 24,
-    "skip_on_channel": 11,
+    "direct_split": 26,
+    "skip_on_channel": 12,
     "direct_skip_review": 2,
-    "direct_image_source": 14,
-    "lead_published.Mego_Reviews": 18,
-    "direct_single": 16,
-    "fb_skipped_cap": 19,
+    "direct_image_source": 16,
+    "lead_published.Mego_Reviews": 19,
+    "direct_single": 18,
+    "fb_skipped_cap": 21,
     "direct_image_source_split": 8,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 2,
     "direct_deferred_run_cap": 7,
     "direct_skip_fingerprint": 1,
     "direct_grouped": 5,
-    "direct_edited_reprocess": 1,
+    "direct_edited_reprocess": 2,
     "direct_skip_duplicate_caption": 1,
-    "lead_published.EgyDiscounts": 3
+    "lead_published.EgyDiscounts": 4
    }
   },
   "last_run": {
-   "at": "2027-01-02T12:10:26+02:00",
+   "at": "2027-01-02T12:15:52+02:00",
    "stats": {
+    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "direct_split": 2,
+    "skip_on_channel": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "lead_published.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -34597,8 +34613,8 @@
     "t": 1798883424.0837126
    },
    "Mego_Reviews/35357": {
-    "h": "786f8b004d7e9da0",
-    "t": 1798883720.8082254
+    "h": "da728812f8422ced",
+    "t": 1798884921.14258
    },
    "Mego_Reviews/35358": {
     "h": "8d8b089b80cd7196",
@@ -34619,6 +34635,14 @@
    "EgyDiscounts/14801": {
     "h": "953132679b2c60b5",
     "t": 1798884318.4214416
+   },
+   "Mego_Reviews/35359": {
+    "h": "01865b732ce413b3",
+    "t": 1798884921.14258
+   },
+   "EgyDiscounts/14802": {
+    "h": "028aad1208ec9fd1",
+    "t": 1798884921.14258
    }
   },
   "done": {
@@ -55753,11 +55777,15 @@
     }
    },
    "Mego_Reviews/35357": {
-    "t": 1798883720.8082254,
+    "t": 1798884921.14258,
     "deals": {
      "B0D9W4RK25": {
       "seg": "88b99b9246b93e45",
       "price": 6384.0
+     },
+     "B0CQVST8JP": {
+      "seg": "7c9e16acfd1396fa",
+      "price": 3348.0
      }
     }
    },
@@ -55809,6 +55837,24 @@
       "price": 3349.0
      }
     }
+   },
+   "Mego_Reviews/35359": {
+    "t": 1798884921.14258,
+    "deals": {
+     "B0756S4BM7": {
+      "seg": "e7ad6afaf85afc85",
+      "price": 1300.0
+     }
+    }
+   },
+   "EgyDiscounts/14802": {
+    "t": 1798884921.14258,
+    "deals": {
+     "B08Y8XKKPR": {
+      "seg": "a04647b58b11ccfa",
+      "price": 949.0
+     }
+    }
    }
   },
   "repairs": {
@@ -55848,28 +55894,6 @@
    }
   },
   "published": {
-   "4597": {
-    "fp": "مسحوق تنظيف 2000 لافندر من باهي|145.00",
-    "hash": "a5700daf63cb0e2a",
-    "t": 1798571731.0488865,
-    "asin": "B0F54FCJC8",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0F54FCJC8?tag=offershunte0f-21",
-    "price": 145.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4598": {
-    "fp": null,
-    "hash": "b1a837973cbe245f",
-    "t": 1798571731.0488865,
-    "asin": "grp:111b8f38436e6061",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=Ludwik&rh=p_n_deal_type%3A26901035031%2Cp_6%3AA1ZVRGNO5AYLOV&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4599": {
     "fp": "سروال جينز للنساء من كوتون، عبوه من قطعه|363.00",
     "hash": "b47324febb6a8943",
@@ -61345,6 +61369,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0DBLYMRMP?tag=offershunte0f-21",
     "price": 18.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5097": {
+    "fp": "راديو جيب fm am موديل rf p50 من|1300.00",
+    "hash": "979dbea80730b244",
+    "t": 1798884921.14258,
+    "asin": "B0756S4BM7",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0756S4BM7?tag=offershunte0f-21",
+    "price": 1300.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5098": {
+    "fp": "كبه تورنيدو 400 وات 1 لتر موديل ch|949.00",
+    "hash": "edc9a693f11efad8",
+    "t": 1798884921.14258,
+    "asin": "B08Y8XKKPR",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08Y8XKKPR?tag=offershunte0f-21",
+    "price": 949.0,
     "list_price": null,
     "disc": 0
    }
@@ -66995,14 +67041,17 @@
   },
   "B08Y8XKKPR": {
    "tokens": [
-    "قطاعه",
+    "كبه",
+    "تورنيدو",
+    "400",
+    "وات",
+    "لتر",
+    "موديل",
     "ch",
-    "400m",
-    "من",
-    "تورنيدو"
+    "400m"
    ],
-   "price": 1005.0,
-   "t": 1798373728.923227,
+   "price": 949.0,
+   "t": 1798884921.14258,
    "asin": "B08Y8XKKPR"
   },
   "B0DKTTVCXF": {
@@ -83588,6 +83637,22 @@
    "price": 30.0,
    "t": 1798883720.8082254,
    "asin": "B00UEMFGJO"
+  },
+  "B0756S4BM7": {
+   "tokens": [
+    "راديو",
+    "جيب",
+    "fm",
+    "am",
+    "موديل",
+    "rf",
+    "p50",
+    "من",
+    "panasonic"
+   ],
+   "price": 1300.0,
+   "t": 1798884921.14258,
+   "asin": "B0756S4BM7"
   }
  },
  "price_history": {
