@@ -16163,6 +16163,14 @@
   "B08V8QT8CN": {
    "price": 179.0,
    "t": 1798901725.639846
+  },
+  "B0DHVT5CN9": {
+   "price": 1770.0,
+   "t": 1798902025.6449833
+  },
+  "B09KC5H164": {
+   "price": 94.0,
+   "t": 1798902036.0159738
   }
  },
  "fps": {
@@ -19943,12 +19951,12 @@
   "حقيبه ظهر بتصميم ريال مدريد للاطفال من اديداس|639.00": 1798900219.0989041,
   "قميص للرجال من astk|274.00": 1798900518.5865705,
   "شاشه لينوفو جيمينج كريفي 27 بوصه fhd 165hz|7992.00": 1798901138.487556,
-  "ترابيزه لاب توب قابله للطي، مكتب لاب توب|179.00": 1798901718.9200766
+  "ترابيزه لاب توب قابله للطي، مكتب لاب توب|179.00": 1798901718.9200766,
+  "حذاء تنس بيس رجالي ادفانتج من اديداس اسود|1770.00": 1798902020.62816,
+  "هيرو زبده الفول السوداني كرنشي 300 جم|94.00": 1798902020.62816
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20193": 1798642831.9657428,
-   "Deals3alMashy/20194": 1798642831.9657428,
    "AmazonEgyptOffers/24778": 1798642943.196382,
    "Deals3alMashy/20195": 1798643132.0532606,
    "Deals3alMashy/20196": 1798643445.5636766,
@@ -20520,7 +20528,9 @@
    "Mego_Reviews/35380": 1798900518.5865705,
    "Deals3alMashy/20362": 1798900518.5865705,
    "EgyDiscounts/14815": 1798901138.487556,
-   "Deals3alMashy/20364": 1798901718.9200766
+   "Deals3alMashy/20364": 1798901718.9200766,
+   "Deals3alMashy/20365": 1798902020.62816,
+   "Deals3alMashy/20366": 1798902020.62816
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22548,48 +22558,49 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 4120,
+    "lead_read.Mego_Reviews": 4140,
     "lead_new.Mego_Reviews": 52,
-    "lead_read.Deals3alMashy": 4120,
-    "lead_new.Deals3alMashy": 30,
-    "lead_read.EgyDiscounts": 4057,
+    "lead_read.Deals3alMashy": 4140,
+    "lead_new.Deals3alMashy": 33,
+    "lead_read.EgyDiscounts": 4076,
     "lead_new.EgyDiscounts": 28,
-    "lead_read.AmazonEgyptOffers": 4120,
+    "lead_read.AmazonEgyptOffers": 4140,
     "lead_new.AmazonEgyptOffers": 21,
     "direct_split": 58,
     "skip_on_channel": 52,
     "direct_skip_review": 5,
-    "direct_image_source": 54,
+    "direct_image_source": 56,
     "lead_published.Mego_Reviews": 33,
-    "direct_single": 61,
-    "fb_skipped_cap": 64,
+    "direct_single": 63,
+    "fb_skipped_cap": 66,
     "direct_image_source_split": 14,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 8,
-    "direct_deferred_run_cap": 16,
+    "direct_deferred_run_cap": 17,
     "direct_skip_fingerprint": 3,
     "direct_grouped": 7,
     "direct_edited_reprocess": 3,
     "direct_skip_duplicate_caption": 1,
     "lead_published.EgyDiscounts": 12,
     "lead_published.AmazonEgyptOffers": 10,
-    "lead_published.Deals3alMashy": 13,
+    "lead_published.Deals3alMashy": 15,
     "direct_skip_no_product": 2,
     "direct_image_none": 1,
     "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2027-01-02T16:55:35+02:00",
+   "at": "2027-01-02T17:00:45+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -35113,6 +35124,14 @@
    "Deals3alMashy/20364": {
     "h": "a3e0411d80965e12",
     "t": 1798901718.9200766
+   },
+   "Deals3alMashy/20365": {
+    "h": "14c38f9c7be20d60",
+    "t": 1798902020.62816
+   },
+   "Deals3alMashy/20366": {
+    "h": "b9e0ababbf12fdd4",
+    "t": 1798902020.62816
    }
   },
   "done": {
@@ -57065,6 +57084,24 @@
       "price": 179.0
      }
     }
+   },
+   "Deals3alMashy/20365": {
+    "t": 1798902020.62816,
+    "deals": {
+     "B0DHVT5CN9": {
+      "seg": "f9947acd2152526a",
+      "price": 1770.0
+     }
+    }
+   },
+   "Deals3alMashy/20366": {
+    "t": 1798902020.62816,
+    "deals": {
+     "B09KC5H164": {
+      "seg": "edfa9545d4e2d339",
+      "price": 94.0
+     }
+    }
    }
   },
   "repairs": {
@@ -57110,28 +57147,6 @@
    }
   },
   "published": {
-   "4644": {
-    "fp": "مكواه شعر سوكاني sk 1932 باللون الازرق|192.00",
-    "hash": "313c35a9ad7331ac",
-    "t": 1798580129.601733,
-    "asin": "B0CQYTWW7B",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CQYTWW7B?tag=offershunte0f-21",
-    "price": 192.0,
-    "list_price": 486.0,
-    "disc": 60
-   },
-   "4645": {
-    "fp": "3 بوكسرات من كوتون|273.00",
-    "hash": "07cb5ba27743e4e8",
-    "t": 1798580437.325357,
-    "asin": "B0DJ97RG8Y",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DJ97RG8Y?th=1&psc=1&tag=offershunte0f-21",
-    "price": 273.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4646": {
     "fp": "حامل ثلاثي متوافق مع كاميرا رقميه و كاميرا|499.00",
     "hash": "e180c5d6e5fe8a7e",
@@ -62609,6 +62624,28 @@
     "price": 179.0,
     "list_price": 213.0,
     "disc": 15
+   },
+   "5144": {
+    "fp": "حذاء تنس بيس رجالي ادفانتج من اديداس اسود|1770.00",
+    "hash": "a37c13c70be2e794",
+    "t": 1798902020.62816,
+    "asin": "B0DHVT5CN9",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DHVT5CN9?th=1&psc=1&tag=offershunte0f-21",
+    "price": 1770.0,
+    "list_price": 5017.0,
+    "disc": 64
+   },
+   "5145": {
+    "fp": "هيرو زبده الفول السوداني كرنشي 300 جم|94.00",
+    "hash": "314c110857021a8f",
+    "t": 1798902020.62816,
+    "asin": "B09KC5H164",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B09KC5H164?th=1&tag=offershunte0f-21",
+    "price": 94.0,
+    "list_price": 140.0,
+    "disc": 32
    }
   },
   "reprocess_done_for": 1798025400.0,
@@ -85375,6 +85412,37 @@
    "price": 179.0,
    "t": 1798901718.9200766,
    "asin": "B08V8QT8CN"
+  },
+  "B0DHVT5CN9": {
+   "tokens": [
+    "حذاء",
+    "تنس",
+    "بيس",
+    "رجالي",
+    "ادفانتج",
+    "من",
+    "اديداس",
+    "اسود",
+    "كور",
+    "رمادي"
+   ],
+   "price": 1770.0,
+   "t": 1798902020.62816,
+   "asin": "B0DHVT5CN9"
+  },
+  "B09KC5H164": {
+   "tokens": [
+    "هيرو",
+    "زبده",
+    "الفول",
+    "السوداني",
+    "كرنشي",
+    "300",
+    "جم"
+   ],
+   "price": 94.0,
+   "t": 1798902020.62816,
+   "asin": "B09KC5H164"
   }
  },
  "price_history": {
