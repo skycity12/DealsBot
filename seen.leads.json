@@ -16003,6 +16003,10 @@
   "B07G87DN28": {
    "price": 529.0,
    "t": 1798880738.4304943
+  },
+  "B0FGWN5K9S": {
+   "price": 1299.0,
+   "t": 1798881626.2717175
   }
  },
  "fps": {
@@ -19737,11 +19741,11 @@
   "فنش ملح لغسالات الاطباق 2 كجم|612.00": 1798875918.9183896,
   "زيت موتور ليكوي مولي سبيشيال تك aa 5w|2094.00": 1798875918.9183896,
   "زيت خليط من حلوه 4 5 لتر|378.00": 1798880722.056361,
-  "زيت عباد الشمس كريستال 5 لتر|529.00": 1798880722.056361
+  "زيت عباد الشمس كريستال 5 لتر|529.00": 1798880722.056361,
+  "خلاط يدوي تانك مع وعاء سعه 600 مل|1299.00": 1798881620.901061
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14694": 1798622430.842533,
    "Mego_Reviews/35214": 1798623925.2714796,
    "Mego_Reviews/35215": 1798624242.519486,
    "EgyDiscounts/14695": 1798626032.8696766,
@@ -20308,7 +20312,8 @@
    "Mego_Reviews/35347": 1798875918.9183896,
    "Mego_Reviews/35348": 1798876833.5942073,
    "Mego_Reviews/35349": 1798880423.9958162,
-   "Mego_Reviews/35350": 1798880722.056361
+   "Mego_Reviews/35350": 1798880722.056361,
+   "Mego_Reviews/35351": 1798881620.901061
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22336,21 +22341,21 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 2740,
-    "lead_new.Mego_Reviews": 21,
-    "lead_read.Deals3alMashy": 2740,
+    "lead_read.Mego_Reviews": 2760,
+    "lead_new.Mego_Reviews": 22,
+    "lead_read.Deals3alMashy": 2760,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 2740,
+    "lead_read.EgyDiscounts": 2760,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 2740,
+    "lead_read.AmazonEgyptOffers": 2760,
     "lead_new.AmazonEgyptOffers": 1,
     "direct_split": 12,
     "skip_on_channel": 5,
     "direct_skip_review": 2,
-    "direct_image_source": 9,
-    "lead_published.Mego_Reviews": 12,
-    "direct_single": 9,
-    "fb_skipped_cap": 11,
+    "direct_image_source": 10,
+    "lead_published.Mego_Reviews": 13,
+    "direct_single": 10,
+    "fb_skipped_cap": 12,
     "direct_image_source_split": 4,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 1,
@@ -22361,10 +22366,14 @@
    }
   },
   "last_run": {
-   "at": "2027-01-02T11:15:24+02:00",
+   "at": "2027-01-02T11:20:34+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
@@ -34522,6 +34531,10 @@
    "Mego_Reviews/35350": {
     "h": "42c0d1cd836cd837",
     "t": 1798880722.056361
+   },
+   "Mego_Reviews/35351": {
+    "h": "f1672e75c3c4b809",
+    "t": 1798881620.901061
    }
   },
   "done": {
@@ -55592,6 +55605,15 @@
       "price": 529.0
      }
     }
+   },
+   "Mego_Reviews/35351": {
+    "t": 1798881620.901061,
+    "deals": {
+     "B0FGWN5K9S": {
+      "seg": "b1527ba2db86e127",
+      "price": 1299.0
+     }
+    }
    }
   },
   "repairs": {
@@ -55631,17 +55653,6 @@
    }
   },
   "published": {
-   "4588": {
-    "fp": "ايسيس شاي عشبي طبيعي بالكركم 20 ظرف|45.00",
-    "hash": "cf7042f46137a64e",
-    "t": 1798570228.3613145,
-    "asin": "B0GF231XY5",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0GF231XY5?th=1&psc=1&tag=offershunte0f-21",
-    "price": 45.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4589": {
     "fp": "جهاز اومني بوك 5 جيل مقبل من الذكاء|49999.00",
     "hash": "bc7957d15ba84f27",
@@ -61128,6 +61139,17 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B07G87DN28?th=1&tag=offershunte0f-21",
     "price": 529.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5088": {
+    "fp": "خلاط يدوي تانك مع وعاء سعه 600 مل|1299.00",
+    "hash": "62d392f1c6d99eba",
+    "t": 1798881620.901061,
+    "asin": "B0FGWN5K9S",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FGWN5K9S?tag=offershunte0f-21",
+    "price": 1299.0,
     "list_price": null,
     "disc": 0
    }
@@ -83256,6 +83278,39 @@
    "price": 529.0,
    "t": 1798880722.056361,
    "asin": "B07G87DN28"
+  },
+  "B0FGWN5K9S": {
+   "tokens": [
+    "خلاط",
+    "يدوي",
+    "تانك",
+    "مع",
+    "وعاء",
+    "سعه",
+    "600",
+    "مل",
+    "خال",
+    "من",
+    "ماده",
+    "البيسفينول",
+    "و5",
+    "سرعات",
+    "للتحكم",
+    "مع",
+    "خاصيه",
+    "التيربو",
+    "بقوه",
+    "600",
+    "واط",
+    "ابيض",
+    "وذهبي",
+    "وردي",
+    "cm",
+    "6003"
+   ],
+   "price": 1299.0,
+   "t": 1798881620.901061,
+   "asin": "B0FGWN5K9S"
   }
  },
  "price_history": {
