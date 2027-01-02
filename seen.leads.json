@@ -16055,6 +16055,10 @@
   "B0CJJ7RX9G": {
    "price": 1898.0,
    "t": 1798889135.813135
+  },
+  "B0FDSFM23W": {
+   "price": 91.0,
+   "t": 1798889448.3545413
   }
  },
  "fps": {
@@ -19802,12 +19806,11 @@
   "احمر شفاه من افون|156.00": 1798887642.345588,
   "بنطلون جينز من اكتيف|509.00": 1798888217.9180803,
   "طقم اواني جرانيت ايطالي غير لاصق مقاوم للخدش|3717.00": 1798888529.5701308,
-  "بروتين مصل الحليب المعزول بنكهه الفراوله 1 كيلو|1898.00": 1798889130.5198429
+  "بروتين مصل الحليب المعزول بنكهه الفراوله 1 كيلو|1898.00": 1798889130.5198429,
+  "واقي الشمس صن روفا للاطفال من سوفيكو كوزماتيكس|91.00": 1798889441.8765275
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20161": 1798630244.0875533,
-   "Deals3alMashy/20162": 1798630244.0875533,
    "Deals3alMashy/20163": 1798630529.3443792,
    "Deals3alMashy/20164": 1798630529.3443792,
    "EgyDiscounts/14699": 1798630839.0067265,
@@ -20382,7 +20385,8 @@
    "EgyDiscounts/14803": 1798888529.5701308,
    "Mego_Reviews/35364": 1798888837.2104135,
    "EgyDiscounts/14804": 1798888837.2104135,
-   "Mego_Reviews/35365": 1798889130.5198429
+   "Mego_Reviews/35365": 1798889130.5198429,
+   "Mego_Reviews/35366": 1798889441.8765275
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22410,21 +22414,21 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3260,
-    "lead_new.Mego_Reviews": 37,
-    "lead_read.Deals3alMashy": 3260,
+    "lead_read.Mego_Reviews": 3280,
+    "lead_new.Mego_Reviews": 38,
+    "lead_read.Deals3alMashy": 3280,
     "lead_new.Deals3alMashy": 2,
-    "lead_read.EgyDiscounts": 3240,
+    "lead_read.EgyDiscounts": 3259,
     "lead_new.EgyDiscounts": 13,
-    "lead_read.AmazonEgyptOffers": 3260,
+    "lead_read.AmazonEgyptOffers": 3280,
     "lead_new.AmazonEgyptOffers": 1,
     "direct_split": 30,
     "skip_on_channel": 15,
     "direct_skip_review": 3,
-    "direct_image_source": 20,
-    "lead_published.Mego_Reviews": 24,
-    "direct_single": 24,
-    "fb_skipped_cap": 27,
+    "direct_image_source": 21,
+    "lead_published.Mego_Reviews": 25,
+    "direct_single": 25,
+    "fb_skipped_cap": 28,
     "direct_image_source_split": 10,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 4,
@@ -22437,7 +22441,7 @@
    }
   },
   "last_run": {
-   "at": "2027-01-02T13:25:44+02:00",
+   "at": "2027-01-02T13:30:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
@@ -34698,6 +34702,10 @@
    "Mego_Reviews/35365": {
     "h": "51012d154c53890b",
     "t": 1798889130.5198429
+   },
+   "Mego_Reviews/35366": {
+    "h": "b775807184944979",
+    "t": 1798889441.8765275
    }
   },
   "done": {
@@ -56008,6 +56016,15 @@
       "price": 1898.0
      }
     }
+   },
+   "Mego_Reviews/35366": {
+    "t": 1798889441.8765275,
+    "deals": {
+     "B0FDSFM23W": {
+      "seg": "130cdafc9cf674e0",
+      "price": 91.0
+     }
+    }
    }
   },
   "repairs": {
@@ -56047,17 +56064,6 @@
    }
   },
   "published": {
-   "4605": {
-    "fp": "حلقه موس من الفولاذ المقاوم للصدا لتقطيع طبقات|116.00",
-    "hash": "8cfa126ae00c4dd0",
-    "t": 1798572959.4750738,
-    "asin": "B091J6LNKM",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B091J6LNKM?tag=offershunte0f-21",
-    "price": 116.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4606": {
     "fp": "طاوله جانبيه متحركه 80 سم من كارل هوم،|1018.00",
     "hash": "baa99aedf653f3b2",
@@ -61546,6 +61552,17 @@
     "price": 1898.0,
     "list_price": 2750.0,
     "disc": 30
+   },
+   "5105": {
+    "fp": "واقي الشمس صن روفا للاطفال من سوفيكو كوزماتيكس|91.00",
+    "hash": "5034f6c6bf9fbed2",
+    "t": 1798889441.8765275,
+    "asin": "B0FDSFM23W",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FDSFM23W?psc=1&tag=offershunte0f-21",
+    "price": 91.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -83869,6 +83886,28 @@
    "price": 1898.0,
    "t": 1798889130.5198429,
    "asin": "B0CJJ7RX9G"
+  },
+  "B0FDSFM23W": {
+   "tokens": [
+    "واقي",
+    "الشمس",
+    "صن",
+    "روفا",
+    "للاطفال",
+    "من",
+    "سوفيكو",
+    "كوزماتيكس",
+    "بعامل",
+    "حمايه",
+    "من",
+    "الشمس",
+    "50",
+    "50",
+    "مل"
+   ],
+   "price": 91.0,
+   "t": 1798889441.8765275,
+   "asin": "B0FDSFM23W"
   }
  },
  "price_history": {
