@@ -16155,6 +16155,10 @@
   "B0FF558DM9": {
    "price": 274.0,
    "t": 1798900523.405595
+  },
+  "B0BCG3M9ZL": {
+   "price": 7992.0,
+   "t": 1798901143.4751034
   }
  },
  "fps": {
@@ -19933,7 +19937,8 @@
   "ميزان حراره من كراون، ct44096|740.00": 1798899934.1456468,
   "مسحوق غسيل برسيل يونيفرسال جل روز 35 غسله|320.00": 1798900219.0989041,
   "حقيبه ظهر بتصميم ريال مدريد للاطفال من اديداس|639.00": 1798900219.0989041,
-  "قميص للرجال من astk|274.00": 1798900518.5865705
+  "قميص للرجال من astk|274.00": 1798900518.5865705,
+  "شاشه لينوفو جيمينج كريفي 27 بوصه fhd 165hz|7992.00": 1798901138.487556
  },
  "leads": {
   "posts": {
@@ -20508,7 +20513,8 @@
    "Deals3alMashy/20361": 1798900219.0989041,
    "Deals3alMashy/20363": 1798900219.0989041,
    "Mego_Reviews/35380": 1798900518.5865705,
-   "Deals3alMashy/20362": 1798900518.5865705
+   "Deals3alMashy/20362": 1798900518.5865705,
+   "EgyDiscounts/14815": 1798901138.487556
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22536,21 +22542,21 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 4060,
+    "lead_read.Mego_Reviews": 4080,
     "lead_new.Mego_Reviews": 52,
-    "lead_read.Deals3alMashy": 4060,
+    "lead_read.Deals3alMashy": 4080,
     "lead_new.Deals3alMashy": 29,
-    "lead_read.EgyDiscounts": 4000,
-    "lead_new.EgyDiscounts": 27,
-    "lead_read.AmazonEgyptOffers": 4060,
+    "lead_read.EgyDiscounts": 4019,
+    "lead_new.EgyDiscounts": 28,
+    "lead_read.AmazonEgyptOffers": 4080,
     "lead_new.AmazonEgyptOffers": 21,
     "direct_split": 58,
     "skip_on_channel": 52,
     "direct_skip_review": 5,
-    "direct_image_source": 52,
+    "direct_image_source": 53,
     "lead_published.Mego_Reviews": 33,
-    "direct_single": 59,
-    "fb_skipped_cap": 62,
+    "direct_single": 60,
+    "fb_skipped_cap": 63,
     "direct_image_source_split": 14,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 8,
@@ -22559,7 +22565,7 @@
     "direct_grouped": 7,
     "direct_edited_reprocess": 3,
     "direct_skip_duplicate_caption": 1,
-    "lead_published.EgyDiscounts": 11,
+    "lead_published.EgyDiscounts": 12,
     "lead_published.AmazonEgyptOffers": 10,
     "lead_published.Deals3alMashy": 12,
     "direct_skip_no_product": 2,
@@ -22568,14 +22574,18 @@
    }
   },
   "last_run": {
-   "at": "2027-01-02T16:40:22+02:00",
+   "at": "2027-01-02T16:45:52+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_image_source": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -35089,6 +35099,10 @@
    "Deals3alMashy/20362": {
     "h": "ef31a6eb7f5583d2",
     "t": 1798900518.5865705
+   },
+   "EgyDiscounts/14815": {
+    "h": "15dbcfeba10a414b",
+    "t": 1798901138.487556
    }
   },
   "done": {
@@ -57023,6 +57037,15 @@
       "price": 11199.0
      }
     }
+   },
+   "EgyDiscounts/14815": {
+    "t": 1798901138.487556,
+    "deals": {
+     "B0BCG3M9ZL": {
+      "seg": "2cd6736e8b774af9",
+      "price": 7992.0
+     }
+    }
    }
   },
   "repairs": {
@@ -57068,17 +57091,6 @@
    }
   },
   "published": {
-   "4642": {
-    "fp": "ماكينه صنع الساندويتشات من ويننج ستار، st 9302|572.45",
-    "hash": "27eef637c645e993",
-    "t": 1798579829.6240332,
-    "asin": "B0DVT5QFW5",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DVT5QFW5?tag=offershunte0f-21",
-    "price": 572.45,
-    "list_price": null,
-    "disc": 0
-   },
    "4643": {
     "fp": "محضر طعام سوكاني ديجيتال 7 1 1500وات 2لتر|2706.00",
     "hash": "e008968e661af64b",
@@ -62565,6 +62577,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FF558DM9?th=1&psc=1&tag=offershunte0f-21",
     "price": 274.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5142": {
+    "fp": "شاشه لينوفو جيمينج كريفي 27 بوصه fhd 165hz|7992.00",
+    "hash": "8d1bfcc925ee47d7",
+    "t": 1798901138.487556,
+    "asin": "B0BCG3M9ZL",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0BCG3M9ZL?th=1&tag=offershunte0f-21",
+    "price": 7992.0,
     "list_price": null,
     "disc": 0
    }
@@ -85292,6 +85315,21 @@
    "price": 274.0,
    "t": 1798900518.5865705,
    "asin": "B0FF558DM9"
+  },
+  "B0BCG3M9ZL": {
+   "tokens": [
+    "شاشه",
+    "لينوفو",
+    "جيمينج",
+    "كريفي",
+    "27",
+    "بوصه",
+    "fhd",
+    "165hz"
+   ],
+   "price": 7992.0,
+   "t": 1798901138.487556,
+   "asin": "B0BCG3M9ZL"
   }
  },
  "price_history": {
