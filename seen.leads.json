@@ -20554,7 +20554,8 @@
    "Deals3alMashy/20371": 1798902921.9723477,
    "AmazonEgyptOffers/24936": 1798902921.9723477,
    "AmazonEgyptOffers/24937": 1798902921.9723477,
-   "AmazonEgyptOffers/24938": 1798902921.9723477
+   "AmazonEgyptOffers/24938": 1798902921.9723477,
+   "Deals3alMashy/20372": 1798903231.3784385
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22582,17 +22583,17 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 4200,
+    "lead_read.Mego_Reviews": 4220,
     "lead_new.Mego_Reviews": 55,
-    "lead_read.Deals3alMashy": 4200,
-    "lead_new.Deals3alMashy": 39,
-    "lead_read.EgyDiscounts": 4133,
+    "lead_read.Deals3alMashy": 4220,
+    "lead_new.Deals3alMashy": 40,
+    "lead_read.EgyDiscounts": 4152,
     "lead_new.EgyDiscounts": 28,
-    "lead_read.AmazonEgyptOffers": 4200,
+    "lead_read.AmazonEgyptOffers": 4220,
     "lead_new.AmazonEgyptOffers": 24,
     "direct_split": 60,
     "skip_on_channel": 60,
-    "direct_skip_review": 5,
+    "direct_skip_review": 6,
     "direct_image_source": 60,
     "lead_published.Mego_Reviews": 34,
     "direct_single": 67,
@@ -22614,21 +22615,17 @@
    }
   },
   "last_run": {
-   "at": "2027-01-02T17:15:46+02:00",
+   "at": "2027-01-02T17:20:33+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "skip_on_channel": 5,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Deals3alMashy": 1,
+    "direct_skip_review": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 3
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -35200,6 +35197,10 @@
    "AmazonEgyptOffers/24938": {
     "h": "a53c6fc5888a9ede",
     "t": 1798902921.9723477
+   },
+   "Deals3alMashy/20372": {
+    "h": "fce4b7955f3a2a11",
+    "t": 1798903231.3784385
    }
   },
   "done": {
@@ -57271,6 +57272,15 @@
      "B0H8ZRRZXV": {
       "seg": "2c6f7d0deca8dfe9",
       "price": 36.5
+     }
+    }
+   },
+   "Deals3alMashy/20372": {
+    "t": 1798903231.3784385,
+    "deals": {
+     "grp:539751e32df2c7a4": {
+      "seg": "3634f8efb3259805",
+      "price": null
      }
     }
    }
