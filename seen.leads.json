@@ -15991,6 +15991,10 @@
   "grp:539cba70ed9cd775": {
    "price": 1.0,
    "t": 1798876548.2712195
+  },
+  "grp:0626f116ed1df59d": {
+   "price": 1.0,
+   "t": 1798876839.7319777
   }
  },
  "fps": {
@@ -20295,7 +20299,7 @@
    "Mego_Reviews/35345": 1798875321.7895956,
    "Mego_Reviews/35346": 1798875918.9183896,
    "Mego_Reviews/35347": 1798875918.9183896,
-   "Mego_Reviews/35348": 1798876542.1629066
+   "Mego_Reviews/35348": 1798876833.5942073
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22323,32 +22327,34 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 2420,
-    "lead_new.Mego_Reviews": 18,
-    "lead_read.Deals3alMashy": 2420,
+    "lead_read.Mego_Reviews": 2440,
+    "lead_new.Mego_Reviews": 19,
+    "lead_read.Deals3alMashy": 2440,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 2420,
+    "lead_read.EgyDiscounts": 2440,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 2420,
+    "lead_read.AmazonEgyptOffers": 2440,
     "lead_new.AmazonEgyptOffers": 1,
     "direct_split": 10,
     "skip_on_channel": 4,
     "direct_skip_review": 2,
-    "direct_image_source": 8,
-    "lead_published.Mego_Reviews": 9,
+    "direct_image_source": 9,
+    "lead_published.Mego_Reviews": 10,
     "direct_single": 7,
-    "fb_skipped_cap": 8,
+    "fb_skipped_cap": 9,
     "direct_image_source_split": 2,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 1,
     "direct_deferred_run_cap": 1,
     "direct_skip_fingerprint": 1,
-    "direct_grouped": 2
+    "direct_grouped": 3,
+    "direct_edited_reprocess": 1
    }
   },
   "last_run": {
-   "at": "2027-01-02T09:55:58+02:00",
+   "at": "2027-01-02T10:00:50+02:00",
    "stats": {
+    "direct_edited_reprocess": 1,
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
     "direct_image_source": 1,
@@ -34502,8 +34508,8 @@
     "t": 1798875918.9183896
    },
    "Mego_Reviews/35348": {
-    "h": "c53e6ed6b54aed96",
-    "t": 1798876542.1629066
+    "h": "b6aec3bc73b698be",
+    "t": 1798876833.5942073
    }
   },
   "done": {
@@ -55541,10 +55547,14 @@
     }
    },
    "Mego_Reviews/35348": {
-    "t": 1798876542.1629066,
+    "t": 1798876833.5942073,
     "deals": {
      "grp:539cba70ed9cd775": {
       "seg": "bb6fad3e5541f1fd",
+      "price": null
+     },
+     "grp:0626f116ed1df59d": {
+      "seg": "283637b6e603b565",
       "price": null
      }
     }
@@ -55587,17 +55597,6 @@
    }
   },
   "published": {
-   "4585": {
-    "fp": "بلاور هواء ومكنسه كهرباييه 2 في 1 من|1275.66",
-    "hash": "85f54bd645f2e848",
-    "t": 1798569935.4309459,
-    "asin": "B08G8MJY42",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08G8MJY42?tag=offershunte0f-21",
-    "price": 1275.66,
-    "list_price": null,
-    "disc": 0
-   },
    "4586": {
     "fp": null,
     "hash": "385eb2b9468c9621",
@@ -61083,6 +61082,17 @@
     "asin": "grp:539cba70ed9cd775",
     "img": "source",
     "link": "https://www.amazon.eg/s?k=B09KC5H164%7CB0B5VDBVDC&rh=p_6%3AA1ZVRGNO5AYLOV&s=relevanceblender&hidden-keywords=B09KC5H164%7CB0B5VDBVDC&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "5085": {
+    "fp": null,
+    "hash": "0dc00c3ed3a9a3f7",
+    "t": 1798876833.5942073,
+    "asin": "grp:0626f116ed1df59d",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=B08WJNCJ9V%7CB09KC5H164%7CB0B5VDBVDC&rh=p_6%3AA1ZVRGNO5AYLOV&s=relevanceblender&hidden-keywords=B08WJNCJ9V%7CB09KC5H164%7CB0B5VDBVDC&tag=offershunte0f-21",
     "price": null,
     "list_price": null,
     "disc": 0
