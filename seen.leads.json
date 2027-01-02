@@ -16175,6 +16175,10 @@
   "B0B6SRXH5T": {
    "price": 899.0,
    "t": 1798902338.9241526
+  },
+  "B08WJMVXXG": {
+   "price": 109.0,
+   "t": 1798902630.2447374
   }
  },
  "fps": {
@@ -19959,7 +19963,8 @@
   "حذاء تنس بيس رجالي ادفانتج من اديداس اسود|1770.00": 1798902020.62816,
   "هيرو زبده الفول السوداني كرنشي 300 جم|94.00": 1798902020.62816,
   "كبسولات فيري لغساله الاطباق 80 كبسوله|759.00": 1798902321.7479892,
-  "جوهار طاوله كي خشبيه 2 ، بنفسجي، ib|899.00": 1798902321.7479892
+  "جوهار طاوله كي خشبيه 2 ، بنفسجي، ib|899.00": 1798902321.7479892,
+  "شراب كراميل من ماجيك، 700 جرام|109.00": 1798902622.5946202
  },
  "leads": {
   "posts": {
@@ -20536,7 +20541,10 @@
    "Deals3alMashy/20365": 1798902020.62816,
    "Deals3alMashy/20366": 1798902020.62816,
    "Mego_Reviews/35381": 1798902321.7479892,
-   "Deals3alMashy/20367": 1798902321.7479892
+   "Deals3alMashy/20367": 1798902321.7479892,
+   "Mego_Reviews/35382": 1798902622.5946202,
+   "Deals3alMashy/20368": 1798902622.5946202,
+   "Deals3alMashy/20369": 1798902622.5946202
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22564,21 +22572,21 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 4160,
-    "lead_new.Mego_Reviews": 53,
-    "lead_read.Deals3alMashy": 4160,
-    "lead_new.Deals3alMashy": 35,
-    "lead_read.EgyDiscounts": 4095,
+    "lead_read.Mego_Reviews": 4180,
+    "lead_new.Mego_Reviews": 54,
+    "lead_read.Deals3alMashy": 4180,
+    "lead_new.Deals3alMashy": 37,
+    "lead_read.EgyDiscounts": 4114,
     "lead_new.EgyDiscounts": 28,
-    "lead_read.AmazonEgyptOffers": 4160,
+    "lead_read.AmazonEgyptOffers": 4180,
     "lead_new.AmazonEgyptOffers": 21,
-    "direct_split": 58,
-    "skip_on_channel": 52,
+    "direct_split": 60,
+    "skip_on_channel": 55,
     "direct_skip_review": 5,
-    "direct_image_source": 58,
+    "direct_image_source": 59,
     "lead_published.Mego_Reviews": 34,
-    "direct_single": 65,
-    "fb_skipped_cap": 68,
+    "direct_single": 66,
+    "fb_skipped_cap": 69,
     "direct_image_source_split": 14,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 8,
@@ -22589,25 +22597,25 @@
     "direct_skip_duplicate_caption": 1,
     "lead_published.EgyDiscounts": 12,
     "lead_published.AmazonEgyptOffers": 10,
-    "lead_published.Deals3alMashy": 16,
+    "lead_published.Deals3alMashy": 17,
     "direct_skip_no_product": 2,
     "direct_image_none": 1,
     "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2027-01-02T17:05:49+02:00",
+   "at": "2027-01-02T17:10:39+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "direct_split": 2,
+    "skip_on_channel": 3,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 1,
     "lead_published.Deals3alMashy": 1,
-    "direct_deferred_run_cap": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -35147,6 +35155,18 @@
    "Deals3alMashy/20367": {
     "h": "0b778c4c7aabaceb",
     "t": 1798902321.7479892
+   },
+   "Mego_Reviews/35382": {
+    "h": "30cfc733f5d4e7b4",
+    "t": 1798902622.5946202
+   },
+   "Deals3alMashy/20368": {
+    "h": "4a74db2eb6a36f49",
+    "t": 1798902622.5946202
+   },
+   "Deals3alMashy/20369": {
+    "h": "82fdc879f6fbf3f2",
+    "t": 1798902622.5946202
    }
   },
   "done": {
@@ -57135,6 +57155,37 @@
       "price": 899.0
      }
     }
+   },
+   "Mego_Reviews/35382": {
+    "t": 1798902622.5946202,
+    "deals": {
+     "B07G86SNYJ": {
+      "seg": "ca6873c07bfa7b8c",
+      "price": 378.0
+     },
+     "B07G87DN28": {
+      "seg": "9c738005d0a51149",
+      "price": 529.0
+     }
+    }
+   },
+   "Deals3alMashy/20368": {
+    "t": 1798902622.5946202,
+    "deals": {
+     "B08WJMVXXG": {
+      "seg": "959c2168e13fbaff",
+      "price": 109.0
+     }
+    }
+   },
+   "Deals3alMashy/20369": {
+    "t": 1798902622.5946202,
+    "deals": {
+     "B07G86SNYJ": {
+      "seg": "cb44bfa6820e58b2",
+      "price": 378.0
+     }
+    }
    }
   },
   "repairs": {
@@ -57180,17 +57231,6 @@
    }
   },
   "published": {
-   "4648": {
-    "fp": "دقيق فول سوداني عضوي من ايزيس، وزن 500|35.97",
-    "hash": "5609643cc8a58e52",
-    "t": 1798580744.680678,
-    "asin": "B0FZ4VFLP4",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FZ4VFLP4?tag=offershunte0f-21",
-    "price": 35.97,
-    "list_price": null,
-    "disc": 0
-   },
    "4649": {
     "fp": null,
     "hash": "e2aa30c7f1056e0a",
@@ -62679,6 +62719,17 @@
     "price": 899.0,
     "list_price": 1123.0,
     "disc": 19
+   },
+   "5148": {
+    "fp": "شراب كراميل من ماجيك، 700 جرام|109.00",
+    "hash": "e00a34d56540ea7f",
+    "t": 1798902622.5946202,
+    "asin": "B08WJMVXXG",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08WJMVXXG?tag=offershunte0f-21",
+    "price": 109.0,
+    "list_price": 132.0,
+    "disc": 17
    }
   },
   "reprocess_done_for": 1798025400.0,
@@ -85503,6 +85554,19 @@
    "price": 899.0,
    "t": 1798902321.7479892,
    "asin": "B0B6SRXH5T"
+  },
+  "B08WJMVXXG": {
+   "tokens": [
+    "شراب",
+    "كراميل",
+    "من",
+    "ماجيك",
+    "700",
+    "جرام"
+   ],
+   "price": 109.0,
+   "t": 1798902622.5946202,
+   "asin": "B08WJMVXXG"
   }
  },
  "price_history": {
