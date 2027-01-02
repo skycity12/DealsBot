@@ -20024,7 +20024,6 @@
  "leads": {
   "posts": {
    "EgyDiscounts/14712": 1798652727.0616238,
-   "Mego_Reviews/35230": 1798651229.798603,
    "Deals3alMashy/20207": 1798651829.695803,
    "Deals3alMashy/20208": 1798651829.695803,
    "Deals3alMashy/20209": 1798651829.695803,
@@ -22623,15 +22622,15 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 4700,
-    "lead_new.Mego_Reviews": 61,
-    "lead_read.Deals3alMashy": 4780,
-    "lead_new.Deals3alMashy": 56,
-    "lead_read.EgyDiscounts": 4615,
+    "lead_read.Mego_Reviews": 4720,
+    "lead_new.Mego_Reviews": 64,
+    "lead_read.Deals3alMashy": 4800,
+    "lead_new.Deals3alMashy": 60,
+    "lead_read.EgyDiscounts": 4635,
     "lead_new.EgyDiscounts": 32,
-    "lead_read.AmazonEgyptOffers": 4700,
+    "lead_read.AmazonEgyptOffers": 4720,
     "lead_new.AmazonEgyptOffers": 24,
-    "direct_split": 74,
+    "direct_split": 77,
     "skip_on_channel": 66,
     "direct_skip_review": 7,
     "direct_image_source": 71,
@@ -22652,22 +22651,22 @@
     "direct_skip_no_product": 2,
     "direct_image_none": 1,
     "direct_skip_no_title": 1,
-    "direct_deferred_ranking_quota": 7
+    "direct_deferred_ranking_quota": 14
    }
   },
   "last_run": {
-   "at": "2027-01-02T19:20:27+02:00",
+   "at": "2027-01-02T19:25:30+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 2,
+    "lead_new.Mego_Reviews": 3,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 4,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0,
     "direct_split": 3,
-    "direct_deferred_ranking_quota": 3
+    "direct_deferred_ranking_quota": 7
    }
   },
   "block_log": [
@@ -124181,6 +124180,70 @@
     [
      1796548868.414332,
      453.75
+    ]
+   ]
+  },
+  "B0DNBK5TC6": {
+   "tokens": [
+    "حذاء",
+    "رياضي",
+    "مريح",
+    "مصنوع",
+    "بتقنيه",
+    "كلاود",
+    "فوم",
+    "للرجال",
+    "من",
+    "اديداس"
+   ],
+   "obs": [
+    [
+     1798910720.6881084,
+     1963.0
+    ]
+   ]
+  },
+  "B096L7J91D": {
+   "tokens": [
+    "طقم",
+    "ملابس",
+    "داخليه",
+    "ريلاكس",
+    "للرجال",
+    "من",
+    "قطونيل"
+   ],
+   "obs": [
+    [
+     1798910720.6881084,
+     202.0
+    ]
+   ]
+  },
+  "B09X6MJLKM": {
+   "tokens": [
+    "مشترك",
+    "كهربايي"
+   ],
+   "obs": [
+    [
+     1798910720.6881084,
+     375.0
+    ]
+   ]
+  },
+  "B0CMLW7FCX": {
+   "tokens": [
+    "سماد",
+    "نترات",
+    "الكالسيوم",
+    "زين",
+    "كيلو"
+   ],
+   "obs": [
+    [
+     1798910720.6881084,
+     185.0
     ]
    ]
   }
