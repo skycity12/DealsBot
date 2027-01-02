@@ -16151,6 +16151,10 @@
   "B0GV14RX4Z": {
    "price": 639.0,
    "t": 1798900235.3769448
+  },
+  "B0FF558DM9": {
+   "price": 274.0,
+   "t": 1798900523.405595
   }
  },
  "fps": {
@@ -19928,11 +19932,11 @@
   "غلايه حراريه كبيره مفرغه من الهواء، ابريق ماء|349.00": 1798899934.1456468,
   "ميزان حراره من كراون، ct44096|740.00": 1798899934.1456468,
   "مسحوق غسيل برسيل يونيفرسال جل روز 35 غسله|320.00": 1798900219.0989041,
-  "حقيبه ظهر بتصميم ريال مدريد للاطفال من اديداس|639.00": 1798900219.0989041
+  "حقيبه ظهر بتصميم ريال مدريد للاطفال من اديداس|639.00": 1798900219.0989041,
+  "قميص للرجال من astk|274.00": 1798900518.5865705
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14707": 1798641331.345656,
    "Deals3alMashy/20193": 1798642831.9657428,
    "Deals3alMashy/20194": 1798642831.9657428,
    "AmazonEgyptOffers/24778": 1798642943.196382,
@@ -20502,7 +20506,9 @@
    "Deals3alMashy/20359": 1798899934.1456468,
    "Deals3alMashy/20360": 1798900219.0989041,
    "Deals3alMashy/20361": 1798900219.0989041,
-   "Deals3alMashy/20363": 1798900219.0989041
+   "Deals3alMashy/20363": 1798900219.0989041,
+   "Mego_Reviews/35380": 1798900518.5865705,
+   "Deals3alMashy/20362": 1798900518.5865705
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22530,21 +22536,21 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 4020,
-    "lead_new.Mego_Reviews": 51,
-    "lead_read.Deals3alMashy": 4020,
-    "lead_new.Deals3alMashy": 28,
-    "lead_read.EgyDiscounts": 3962,
+    "lead_read.Mego_Reviews": 4040,
+    "lead_new.Mego_Reviews": 52,
+    "lead_read.Deals3alMashy": 4040,
+    "lead_new.Deals3alMashy": 29,
+    "lead_read.EgyDiscounts": 3981,
     "lead_new.EgyDiscounts": 27,
-    "lead_read.AmazonEgyptOffers": 4020,
+    "lead_read.AmazonEgyptOffers": 4040,
     "lead_new.AmazonEgyptOffers": 21,
     "direct_split": 58,
-    "skip_on_channel": 51,
+    "skip_on_channel": 52,
     "direct_skip_review": 5,
-    "direct_image_source": 51,
-    "lead_published.Mego_Reviews": 32,
-    "direct_single": 58,
-    "fb_skipped_cap": 61,
+    "direct_image_source": 52,
+    "lead_published.Mego_Reviews": 33,
+    "direct_single": 59,
+    "fb_skipped_cap": 62,
     "direct_image_source_split": 14,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 8,
@@ -22562,18 +22568,17 @@
    }
   },
   "last_run": {
-   "at": "2027-01-02T16:30:44+02:00",
+   "at": "2027-01-02T16:35:32+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 4,
-    "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1,
-    "direct_skip_no_title": 1,
+    "lead_new.Deals3alMashy": 1,
+    "skip_on_channel": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -35081,6 +35086,14 @@
    "Deals3alMashy/20363": {
     "h": "63baa93c1d39c25a",
     "t": 1798900219.0989041
+   },
+   "Mego_Reviews/35380": {
+    "h": "7c12410be6206629",
+    "t": 1798900518.5865705
+   },
+   "Deals3alMashy/20362": {
+    "h": "ef31a6eb7f5583d2",
+    "t": 1798900518.5865705
    }
   },
   "done": {
@@ -56997,6 +57010,24 @@
       "price": 1279.0
      }
     }
+   },
+   "Mego_Reviews/35380": {
+    "t": 1798900518.5865705,
+    "deals": {
+     "B0FF558DM9": {
+      "seg": "8e59caecf7b65a97",
+      "price": 274.0
+     }
+    }
+   },
+   "Deals3alMashy/20362": {
+    "t": 1798900518.5865705,
+    "deals": {
+     "B0H8429X31": {
+      "seg": "b35f9a373f4378e9",
+      "price": 11199.0
+     }
+    }
    }
   },
   "repairs": {
@@ -57042,17 +57073,6 @@
    }
   },
   "published": {
-   "4641": {
-    "fp": "مضخه ثدي يدويه كلاسيكيه من شيكو|891.48",
-    "hash": "8c213aca7921eb30",
-    "t": 1798579829.6240332,
-    "asin": "B0096MMOZM",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0096MMOZM?tag=offershunte0f-21",
-    "price": 891.48,
-    "list_price": null,
-    "disc": 0
-   },
    "4642": {
     "fp": "ماكينه صنع الساندويتشات من ويننج ستار، st 9302|572.45",
     "hash": "27eef637c645e993",
@@ -62541,6 +62561,17 @@
     "price": 639.0,
     "list_price": 924.0,
     "disc": 30
+   },
+   "5141": {
+    "fp": "قميص للرجال من astk|274.00",
+    "hash": "d5547b1bb16f58cc",
+    "t": 1798900518.5865705,
+    "asin": "B0FF558DM9",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FF558DM9?th=1&psc=1&tag=offershunte0f-21",
+    "price": 274.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0,
@@ -85255,6 +85286,17 @@
    "price": 639.0,
    "t": 1798900219.0989041,
    "asin": "B0GV14RX4Z"
+  },
+  "B0FF558DM9": {
+   "tokens": [
+    "قميص",
+    "للرجال",
+    "من",
+    "astk"
+   ],
+   "price": 274.0,
+   "t": 1798900518.5865705,
+   "asin": "B0FF558DM9"
   }
  },
  "price_history": {
