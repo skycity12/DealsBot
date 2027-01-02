@@ -16199,6 +16199,14 @@
   "B0842HKTMQ": {
    "price": 47.0,
    "t": 1798904432.2192671
+  },
+  "grp:30f1ea97afb4470c": {
+   "price": 1.0,
+   "t": 1798904744.2343004
+  },
+  "B0HRQ5CFTF": {
+   "price": 149.0,
+   "t": 1798904760.0379064
   }
  },
  "fps": {
@@ -19989,11 +19997,11 @@
   "بنسه كهرباء مرنه d6 3 من تولسن، 115|114.00": 1798903833.773102,
   "تروفال مقلاه جرانيت فاخره، مقاس 22، رمادي بسمك|299.00": 1798904121.8001533,
   "بلوفر محبوك للرجال من كوتون، مقاس xl|286.00": 1798904121.8001533,
-  "المراعي لبن كامل الدسم 1 لتر بلاستيك|47.00": 1798904427.0791233
+  "المراعي لبن كامل الدسم 1 لتر بلاستيك|47.00": 1798904427.0791233,
+  "ديفاكتو قبعه صغيره قطنيه للرجال|149.00": 1798904736.8621716
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35228": 1798645529.571183,
    "Deals3alMashy/20202": 1798645827.245573,
    "Deals3alMashy/20203": 1798645827.245573,
    "EgyDiscounts/14710": 1798646462.3781376,
@@ -20570,7 +20578,9 @@
    "Deals3alMashy/20373": 1798903833.773102,
    "Deals3alMashy/20374": 1798904121.8001533,
    "Deals3alMashy/20375": 1798904121.8001533,
-   "Deals3alMashy/20376": 1798904427.0791233
+   "Deals3alMashy/20376": 1798904427.0791233,
+   "Deals3alMashy/20377": 1798904736.8621716,
+   "Deals3alMashy/20378": 1798904736.8621716
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22598,48 +22608,49 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 4300,
+    "lead_read.Mego_Reviews": 4320,
     "lead_new.Mego_Reviews": 55,
-    "lead_read.Deals3alMashy": 4340,
-    "lead_new.Deals3alMashy": 45,
-    "lead_read.EgyDiscounts": 4228,
+    "lead_read.Deals3alMashy": 4380,
+    "lead_new.Deals3alMashy": 47,
+    "lead_read.EgyDiscounts": 4247,
     "lead_new.EgyDiscounts": 28,
-    "lead_read.AmazonEgyptOffers": 4300,
+    "lead_read.AmazonEgyptOffers": 4320,
     "lead_new.AmazonEgyptOffers": 24,
     "direct_split": 60,
     "skip_on_channel": 60,
     "direct_skip_review": 6,
-    "direct_image_source": 64,
+    "direct_image_source": 66,
     "lead_published.Mego_Reviews": 34,
-    "direct_single": 71,
-    "fb_skipped_cap": 74,
+    "direct_single": 72,
+    "fb_skipped_cap": 76,
     "direct_image_source_split": 14,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 8,
     "direct_deferred_run_cap": 19,
     "direct_skip_fingerprint": 3,
-    "direct_grouped": 7,
+    "direct_grouped": 8,
     "direct_edited_reprocess": 3,
     "direct_skip_duplicate_caption": 1,
     "lead_published.EgyDiscounts": 12,
     "lead_published.AmazonEgyptOffers": 10,
-    "lead_published.Deals3alMashy": 22,
+    "lead_published.Deals3alMashy": 24,
     "direct_skip_no_product": 2,
     "direct_image_none": 1,
     "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2027-01-02T17:40:42+02:00",
+   "at": "2027-01-02T17:46:09+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 40,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
+    "lead_new.Deals3alMashy": 2,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 2,
     "direct_single": 1,
-    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -35235,6 +35246,14 @@
    "Deals3alMashy/20376": {
     "h": "31f0ffff57e3755d",
     "t": 1798904427.0791233
+   },
+   "Deals3alMashy/20377": {
+    "h": "0f8d2988e5d919bd",
+    "t": 1798904736.8621716
+   },
+   "Deals3alMashy/20378": {
+    "h": "b946ac802ee93cb1",
+    "t": 1798904736.8621716
    }
   },
   "done": {
@@ -57353,6 +57372,24 @@
       "price": 47.0
      }
     }
+   },
+   "Deals3alMashy/20377": {
+    "t": 1798904736.8621716,
+    "deals": {
+     "grp:30f1ea97afb4470c": {
+      "seg": "399474fcdb4cdb49",
+      "price": null
+     }
+    }
+   },
+   "Deals3alMashy/20378": {
+    "t": 1798904736.8621716,
+    "deals": {
+     "B0HRQ5CFTF": {
+      "seg": "6d6edba472faf8bb",
+      "price": 149.0
+     }
+    }
    }
   },
   "repairs": {
@@ -57398,28 +57435,6 @@
    }
   },
   "published": {
-   "4654": {
-    "fp": "مفرمه 1 5 لتر من فريش، موديل ch|985.00",
-    "hash": "07fd658461c6be50",
-    "t": 1798581644.4263368,
-    "asin": "B08WJJHJMD",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08WJJHJMD?tag=offershunte0f-21",
-    "price": 985.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4655": {
-    "fp": "جل لتغذيه وتهديه البشره من جلامور 50 جرام|77.00",
-    "hash": "58fbce9ef03e46a7",
-    "t": 1798581931.0447054,
-    "asin": "B0GGJ4B84C",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0GGJ4B84C?tag=offershunte0f-21",
-    "price": 77.0,
-    "list_price": 350.0,
-    "disc": 78
-   },
    "4656": {
     "fp": "جيلي للجسم من سويت اوبال 150 جرام|129.00",
     "hash": "35322e922e80d787",
@@ -62897,6 +62912,28 @@
     "price": 47.0,
     "list_price": 60.0,
     "disc": 21
+   },
+   "5154": {
+    "fp": null,
+    "hash": "f30fa81cf6df3642",
+    "t": 1798904736.8621716,
+    "asin": "grp:30f1ea97afb4470c",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?i=grocery&rh=n%3A18020637031%2Cn%3A21840239031%2Cn%3A21840311031%2Cp_123%3A654135&s=popularity-rank&dc=&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "5155": {
+    "fp": "ديفاكتو قبعه صغيره قطنيه للرجال|149.00",
+    "hash": "ee18b50e62ffcf5e",
+    "t": 1798904736.8621716,
+    "asin": "B0HRQ5CFTF",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HRQ5CFTF?th=1&psc=1&tag=offershunte0f-21",
+    "price": 149.0,
+    "list_price": 199.0,
+    "disc": 25
    }
   },
   "reprocess_done_for": 1798025400.0,
@@ -85816,6 +85853,18 @@
    "price": 47.0,
    "t": 1798904427.0791233,
    "asin": "B0842HKTMQ"
+  },
+  "B0HRQ5CFTF": {
+   "tokens": [
+    "ديفاكتو",
+    "قبعه",
+    "صغيره",
+    "قطنيه",
+    "للرجال"
+   ],
+   "price": 149.0,
+   "t": 1798904736.8621716,
+   "asin": "B0HRQ5CFTF"
   }
  },
  "price_history": {
