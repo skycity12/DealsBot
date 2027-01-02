@@ -20024,12 +20024,6 @@
  "leads": {
   "posts": {
    "EgyDiscounts/14712": 1798652727.0616238,
-   "Deals3alMashy/20207": 1798651829.695803,
-   "Deals3alMashy/20208": 1798651829.695803,
-   "Deals3alMashy/20209": 1798651829.695803,
-   "Deals3alMashy/20210": 1798651829.695803,
-   "Deals3alMashy/20211": 1798652129.6647506,
-   "Deals3alMashy/20212": 1798652129.6647506,
    "Deals3alMashy/20213": 1798652430.5116131,
    "EgyDiscounts/14713": 1798652727.0616238,
    "EgyDiscounts/14714": 1798653630.8327765,
@@ -22622,15 +22616,15 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 4740,
-    "lead_new.Mego_Reviews": 67,
-    "lead_read.Deals3alMashy": 4820,
-    "lead_new.Deals3alMashy": 65,
-    "lead_read.EgyDiscounts": 4655,
+    "lead_read.Mego_Reviews": 4760,
+    "lead_new.Mego_Reviews": 70,
+    "lead_read.Deals3alMashy": 4840,
+    "lead_new.Deals3alMashy": 71,
+    "lead_read.EgyDiscounts": 4675,
     "lead_new.EgyDiscounts": 32,
-    "lead_read.AmazonEgyptOffers": 4740,
-    "lead_new.AmazonEgyptOffers": 24,
-    "direct_split": 80,
+    "lead_read.AmazonEgyptOffers": 4760,
+    "lead_new.AmazonEgyptOffers": 30,
+    "direct_split": 83,
     "skip_on_channel": 66,
     "direct_skip_review": 7,
     "direct_image_source": 71,
@@ -22651,22 +22645,22 @@
     "direct_skip_no_product": 2,
     "direct_image_none": 1,
     "direct_skip_no_title": 1,
-    "direct_deferred_ranking_quota": 22
+    "direct_deferred_ranking_quota": 37
    }
   },
   "last_run": {
-   "at": "2027-01-02T19:30:29+02:00",
+   "at": "2027-01-02T19:35:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 3,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 5,
+    "lead_new.Deals3alMashy": 6,
     "lead_read.EgyDiscounts": 20,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0,
+    "lead_new.AmazonEgyptOffers": 6,
     "direct_split": 3,
-    "direct_deferred_ranking_quota": 8
+    "direct_deferred_ranking_quota": 15
    }
   },
   "block_log": [
@@ -89015,7 +89009,19 @@
     [
      1796573173.9431324,
      1810.18
+    ],
+    [
+     1798911323.391659,
+     1820.96
     ]
+   ],
+   "tokens": [
+    "حذاء",
+    "لايت",
+    "ريسر",
+    "رجالي",
+    "من",
+    "اديداس"
    ]
   },
   "B00Y8D9RJU": {
@@ -124270,6 +124276,96 @@
     [
      1796549513.1888847,
      107.5
+    ]
+   ]
+  },
+  "B0FV8QT8ZT": {
+   "tokens": [
+    "فرش",
+    "شعر",
+    "صغيره",
+    "من",
+    "لابيل",
+    "اسود"
+   ],
+   "obs": [
+    [
+     1798911323.391659,
+     2450.0
+    ]
+   ]
+  },
+  "B0BL3YYSVG": {
+   "tokens": [
+    "شامبو",
+    "مع",
+    "بلسم",
+    "للعنايه",
+    "بالشعر",
+    "وغسول",
+    "للجسم",
+    "في",
+    "من",
+    "بلانكي",
+    "200",
+    "مل"
+   ],
+   "obs": [
+    [
+     1798911323.391659,
+     83.7
+    ]
+   ]
+  },
+  "B0CQJSNCR5": {
+   "tokens": [
+    "سويت",
+    "شيرت",
+    "بغطاء",
+    "للراس",
+    "بطبعه"
+   ],
+   "obs": [
+    [
+     1798911323.391659,
+     457.26
+    ]
+   ]
+  },
+  "B091NW1CM7": {
+   "tokens": [
+    "مبرد",
+    "مياه",
+    "ساخن",
+    "وبارد",
+    "بخزانه",
+    "من",
+    "سبيدsp",
+    "29",
+    "16",
+    "لتر",
+    "متعدد"
+   ],
+   "obs": [
+    [
+     1798911323.391659,
+     4499.1
+    ]
+   ]
+  },
+  "B0DFHLYWYY": {
+   "tokens": [
+    "سويت",
+    "شيرت",
+    "عصري",
+    "للرجال",
+    "من",
+    "استك"
+   ],
+   "obs": [
+    [
+     1798911323.391659,
+     434.45
     ]
    ]
   }
