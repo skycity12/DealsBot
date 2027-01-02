@@ -7305,8 +7305,8 @@
    "t": 1796837802.3694024
   },
   "B0HNKVL26F": {
-   "price": 18999.0,
-   "t": 1796838074.2362657
+   "price": 18499.0,
+   "t": 1798896638.1758893
   },
   "B0H3G5CG2H": {
    "price": 157.32,
@@ -19894,11 +19894,11 @@
   "غساله صحون ديجيتال من اوشن، 13 اعداد، 8|14600.00": 1798894519.71854,
   "مناديل فاين تواليت سمارت 2 طبقه 12 رول|105.00": 1798894519.71854,
   "مروحه حايط 18 بوصه touch elzenouki 40165b|1085.00": 1798895433.3427477,
-  "بسله خضراء بالصلصه هارفست 400 جرام|19.87": 1798895433.3427477
+  "بسله خضراء بالصلصه هارفست 400 جرام|19.87": 1798895433.3427477,
+  "شاشه سامسونج 50 بوصه mini led 4k موديل|18499.00": 1798896632.9000802
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24766": 1798637430.2224686,
    "Deals3alMashy/20176": 1798637728.7023842,
    "Deals3alMashy/20177": 1798637728.7023842,
    "Deals3alMashy/20178": 1798638028.5471332,
@@ -20480,7 +20480,8 @@
    "EgyDiscounts/14810": 1798895120.477289,
    "AmazonEgyptOffers/24932": 1798895433.3427477,
    "AmazonEgyptOffers/24933": 1798895433.3427477,
-   "Mego_Reviews/35375": 1798896020.8641398
+   "Mego_Reviews/35375": 1798896020.8641398,
+   "AmazonEgyptOffers/24934": 1798896632.9000802
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22508,20 +22509,20 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3760,
+    "lead_read.Mego_Reviews": 3780,
     "lead_new.Mego_Reviews": 47,
-    "lead_read.Deals3alMashy": 3760,
+    "lead_read.Deals3alMashy": 3780,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 3715,
+    "lead_read.EgyDiscounts": 3734,
     "lead_new.EgyDiscounts": 21,
-    "lead_read.AmazonEgyptOffers": 3760,
-    "lead_new.AmazonEgyptOffers": 19,
+    "lead_read.AmazonEgyptOffers": 3780,
+    "lead_new.AmazonEgyptOffers": 20,
     "direct_split": 52,
     "skip_on_channel": 43,
     "direct_skip_review": 4,
-    "direct_image_source": 42,
+    "direct_image_source": 43,
     "lead_published.Mego_Reviews": 30,
-    "direct_single": 47,
+    "direct_single": 48,
     "fb_skipped_cap": 51,
     "direct_image_source_split": 13,
     "direct_skip_quiet": 4,
@@ -22532,13 +22533,13 @@
     "direct_edited_reprocess": 2,
     "direct_skip_duplicate_caption": 1,
     "lead_published.EgyDiscounts": 9,
-    "lead_published.AmazonEgyptOffers": 8,
+    "lead_published.AmazonEgyptOffers": 9,
     "lead_published.Deals3alMashy": 7,
     "direct_skip_no_product": 2
    }
   },
   "last_run": {
-   "at": "2027-01-02T15:25:43+02:00",
+   "at": "2027-01-02T15:31:13+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -22547,7 +22548,10 @@
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "direct_image_source": 1,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_single": 1
    }
   },
   "block_log": [
@@ -34975,6 +34979,10 @@
    "Mego_Reviews/35375": {
     "h": "956693e8c926bf34",
     "t": 1798896020.8641398
+   },
+   "AmazonEgyptOffers/24934": {
+    "h": "b701a82fb27b0219",
+    "t": 1798896632.9000802
    }
   },
   "done": {
@@ -56712,6 +56720,15 @@
       "price": 1614.0
      }
     }
+   },
+   "AmazonEgyptOffers/24934": {
+    "t": 1798896632.9000802,
+    "deals": {
+     "B0HNKVL26F": {
+      "seg": "79f951c561a3748b",
+      "price": 18499.0
+     }
+    }
    }
   },
   "repairs": {
@@ -56751,17 +56768,6 @@
    }
   },
   "published": {
-   "4630": {
-    "fp": null,
-    "hash": "4db660d73b6557d9",
-    "t": 1798578034.177666,
-    "asin": "grp:c8d30839594f7d20",
-    "img": "source",
-    "link": "https://www.amazon.eg/deals?tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4631": {
     "fp": "ساعه جيمي للرجال بسوار باللون الاسود مصنوع من|4746.00",
     "hash": "bc8b8a1d1820a98b",
@@ -62248,6 +62254,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0DPL9F1NH?tag=offershunte0f-21",
     "price": 19.87,
+    "list_price": null,
+    "disc": 0
+   },
+   "5130": {
+    "fp": "شاشه سامسونج 50 بوصه mini led 4k موديل|18499.00",
+    "hash": "4cd809e195c967e3",
+    "t": 1798896632.9000802,
+    "asin": "B0HNKVL26F",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0HNKVL26F?th=1&tag=offershunte0f-21",
+    "price": 18499.0,
     "list_price": null,
     "disc": 0
    }
@@ -84855,6 +84872,22 @@
    "price": 19.87,
    "t": 1798895433.3427477,
    "asin": "B0DPL9F1NH"
+  },
+  "B0HNKVL26F": {
+   "tokens": [
+    "شاشه",
+    "سامسونج",
+    "50",
+    "بوصه",
+    "mini",
+    "led",
+    "4k",
+    "موديل",
+    "ua50m60hauxeg"
+   ],
+   "price": 18499.0,
+   "t": 1798896632.9000802,
+   "asin": "B0HNKVL26F"
   }
  },
  "price_history": {
