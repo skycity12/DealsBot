@@ -16095,6 +16095,14 @@
   "B0FGXMYW88": {
    "price": 1798.0,
    "t": 1798893325.4500282
+  },
+  "B0976ZNNPR": {
+   "price": 839.0,
+   "t": 1798893643.268448
+  },
+  "grp:16b8055fac96e87b": {
+   "price": 1.0,
+   "t": 1798893657.3154373
   }
  },
  "fps": {
@@ -19854,12 +19862,11 @@
   "زيت حبوبه خليط 700 مل|60.00": 1798892118.636118,
   "منديل وجه بابيا 4 طبقات 500 6 عبوه|169.00": 1798892726.1538012,
   "دراجه m8 gb للاطفال بعمر 10 سنوات، مقاس|2314.00": 1798893023.0361,
-  "غلايه زجاجيه باللمس امنه من تانك، بسعه 1|1798.00": 1798893319.3442874
+  "غلايه زجاجيه باللمس امنه من تانك، بسعه 1|1798.00": 1798893319.3442874,
+  "حقيبه سروال بامبرز، مقاس 6 مع غسول بزيت|839.00": 1798893637.4610186
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14703": 1798634429.2866302,
-   "AmazonEgyptOffers/24760": 1798634429.2866302,
    "Deals3alMashy/20166": 1798634724.7370677,
    "Deals3alMashy/20167": 1798634724.7370677,
    "Deals3alMashy/20168": 1798635032.8588333,
@@ -20442,7 +20449,12 @@
    "Mego_Reviews/35371": 1798893023.0361,
    "Deals3alMashy/20343": 1798893023.0361,
    "Deals3alMashy/20344": 1798893319.3442874,
-   "EgyDiscounts/14808": 1798893319.3442874
+   "EgyDiscounts/14808": 1798893319.3442874,
+   "Deals3alMashy/20345": 1798893637.4610186,
+   "Deals3alMashy/20346": 1798893637.4610186,
+   "Deals3alMashy/20347": 1798893637.4610186,
+   "AmazonEgyptOffers/24928": 1798893637.4610186,
+   "AmazonEgyptOffers/24929": 1798893637.4610186
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22470,51 +22482,53 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3540,
+    "lead_read.Mego_Reviews": 3560,
     "lead_new.Mego_Reviews": 43,
-    "lead_read.Deals3alMashy": 3540,
-    "lead_new.Deals3alMashy": 8,
-    "lead_read.EgyDiscounts": 3506,
+    "lead_read.Deals3alMashy": 3560,
+    "lead_new.Deals3alMashy": 11,
+    "lead_read.EgyDiscounts": 3525,
     "lead_new.EgyDiscounts": 18,
-    "lead_read.AmazonEgyptOffers": 3540,
-    "lead_new.AmazonEgyptOffers": 12,
+    "lead_read.AmazonEgyptOffers": 3560,
+    "lead_new.AmazonEgyptOffers": 14,
     "direct_split": 42,
-    "skip_on_channel": 33,
+    "skip_on_channel": 36,
     "direct_skip_review": 3,
-    "direct_image_source": 32,
+    "direct_image_source": 34,
     "lead_published.Mego_Reviews": 29,
-    "direct_single": 38,
-    "fb_skipped_cap": 41,
+    "direct_single": 39,
+    "fb_skipped_cap": 43,
     "direct_image_source_split": 13,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 4,
     "direct_deferred_run_cap": 11,
     "direct_skip_fingerprint": 1,
-    "direct_grouped": 6,
+    "direct_grouped": 7,
     "direct_edited_reprocess": 2,
     "direct_skip_duplicate_caption": 1,
     "lead_published.EgyDiscounts": 9,
-    "lead_published.AmazonEgyptOffers": 4,
-    "lead_published.Deals3alMashy": 2,
+    "lead_published.AmazonEgyptOffers": 5,
+    "lead_published.Deals3alMashy": 3,
     "direct_skip_no_product": 1
    }
   },
   "last_run": {
-   "at": "2027-01-02T14:35:36+02:00",
+   "at": "2027-01-02T14:41:06+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
+    "lead_new.Deals3alMashy": 3,
+    "skip_on_channel": 3,
+    "direct_image_source": 2,
     "lead_published.Deals3alMashy": 1,
     "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 1,
-    "direct_skip_no_product": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2,
+    "lead_published.AmazonEgyptOffers": 1,
+    "direct_grouped": 1
    }
   },
   "block_log": [
@@ -34858,6 +34872,26 @@
    "EgyDiscounts/14808": {
     "h": "9d5840aae0e23eef",
     "t": 1798893319.3442874
+   },
+   "Deals3alMashy/20345": {
+    "h": "79344415b2d6e7ea",
+    "t": 1798893637.4610186
+   },
+   "Deals3alMashy/20346": {
+    "h": "e243adef21cc8881",
+    "t": 1798893637.4610186
+   },
+   "Deals3alMashy/20347": {
+    "h": "633b601d42f3f3ea",
+    "t": 1798893637.4610186
+   },
+   "AmazonEgyptOffers/24928": {
+    "h": "edfdd488c488870b",
+    "t": 1798893637.4610186
+   },
+   "AmazonEgyptOffers/24929": {
+    "h": "bdca89fd9f10a704",
+    "t": 1798893637.4610186
    }
   },
   "done": {
@@ -56395,6 +56429,51 @@
       "price": 1798.0
      }
     }
+   },
+   "Deals3alMashy/20345": {
+    "t": 1798893637.4610186,
+    "deals": {
+     "B0D967CXLX": {
+      "seg": "424289ea42f7d618",
+      "price": 79.0
+     }
+    }
+   },
+   "Deals3alMashy/20346": {
+    "t": 1798893637.4610186,
+    "deals": {
+     "B0C2D9TWPM": {
+      "seg": "1a086e74b0a418ac",
+      "price": 867.0
+     }
+    }
+   },
+   "Deals3alMashy/20347": {
+    "t": 1798893637.4610186,
+    "deals": {
+     "B0976ZNNPR": {
+      "seg": "d612a9e5b859b645",
+      "price": 839.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24928": {
+    "t": 1798893637.4610186,
+    "deals": {
+     "B0F1Q6NWZT": {
+      "seg": "a45af9cb66f73edc",
+      "price": 2314.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24929": {
+    "t": 1798893637.4610186,
+    "deals": {
+     "grp:16b8055fac96e87b": {
+      "seg": "25dd124b698211f8",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -56434,28 +56513,6 @@
    }
   },
   "published": {
-   "4620": {
-    "fp": "تيشرت محاك بقصه واسعه ورقبه دايريه واكمام قصيره|157.00",
-    "hash": "a5ffa93dd5437de7",
-    "t": 1798576535.227846,
-    "asin": "B07X5XNVKP",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07X5XNVKP?tag=offershunte0f-21",
-    "price": 157.0,
-    "list_price": 479.0,
-    "disc": 67
-   },
-   "4621": {
-    "fp": "ل ترطيب الجسم بزبده الشيا 200 مل|79.00",
-    "hash": "ef44d7d7ae4038bb",
-    "t": 1798576829.0942628,
-    "asin": "B0F7XVKLFH",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0F7XVKLFH?tag=offershunte0f-21",
-    "price": 79.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4622": {
     "fp": "ل تقشير وتنعيم وترطيب الجسم بزبده الشيا 225|86.00",
     "hash": "5904ca3a12c9baa9",
@@ -61933,6 +61990,28 @@
     "price": 1798.0,
     "list_price": 2706.0,
     "disc": 33
+   },
+   "5120": {
+    "fp": "حقيبه سروال بامبرز، مقاس 6 مع غسول بزيت|839.00",
+    "hash": "7580da5e3b48d207",
+    "t": 1798893637.4610186,
+    "asin": "B0976ZNNPR",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0976ZNNPR?th=1&tag=offershunte0f-21",
+    "price": 839.0,
+    "list_price": 1154.0,
+    "disc": 27
+   },
+   "5121": {
+    "fp": null,
+    "hash": "981ea4cd9c6a87cc",
+    "t": 1798893637.4610186,
+    "asin": "grp:16b8055fac96e87b",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?rh=p_4%3A5%2BMinutes&s=price-asc-rank&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -84411,6 +84490,30 @@
    "price": 1798.0,
    "t": 1798893319.3442874,
    "asin": "B0FGXMYW88"
+  },
+  "B0976ZNNPR": {
+   "tokens": [
+    "حقيبه",
+    "سروال",
+    "بامبرز",
+    "مقاس",
+    "مع",
+    "غسول",
+    "بزيت",
+    "الزيتون",
+    "128",
+    "حفاضا",
+    "للاطفال",
+    "عبوه",
+    "من",
+    "64",
+    "قد",
+    "تختلف",
+    "العبوه"
+   ],
+   "price": 839.0,
+   "t": 1798893637.4610186,
+   "asin": "B0976ZNNPR"
   }
  },
  "price_history": {
