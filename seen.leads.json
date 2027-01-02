@@ -22613,15 +22613,15 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 4820,
-    "lead_new.Mego_Reviews": 80,
-    "lead_read.Deals3alMashy": 4900,
-    "lead_new.Deals3alMashy": 89,
-    "lead_read.EgyDiscounts": 4733,
-    "lead_new.EgyDiscounts": 34,
-    "lead_read.AmazonEgyptOffers": 4820,
-    "lead_new.AmazonEgyptOffers": 48,
-    "direct_split": 98,
+    "lead_read.Mego_Reviews": 4840,
+    "lead_new.Mego_Reviews": 84,
+    "lead_read.Deals3alMashy": 4920,
+    "lead_new.Deals3alMashy": 98,
+    "lead_read.EgyDiscounts": 4752,
+    "lead_new.EgyDiscounts": 35,
+    "lead_read.AmazonEgyptOffers": 4840,
+    "lead_new.AmazonEgyptOffers": 54,
+    "direct_split": 104,
     "skip_on_channel": 66,
     "direct_skip_review": 7,
     "direct_image_source": 71,
@@ -22642,22 +22642,22 @@
     "direct_skip_no_product": 2,
     "direct_image_none": 1,
     "direct_skip_no_title": 1,
-    "direct_deferred_ranking_quota": 85
+    "direct_deferred_ranking_quota": 105
    }
   },
   "last_run": {
-   "at": "2027-01-02T19:50:48+02:00",
+   "at": "2027-01-02T19:55:59+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 4,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 6,
+    "lead_new.Deals3alMashy": 9,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 6,
     "direct_split": 6,
-    "direct_deferred_ranking_quota": 17
+    "direct_deferred_ranking_quota": 20
    }
   },
   "block_log": [
@@ -88393,14 +88393,6 @@
     ]
    ]
   },
-  "B096FYLJ6M": {
-   "obs": [
-    [
-     1796551708.721735,
-     3884.37
-    ]
-   ]
-  },
   "B0BVY2N9C2": {
    "obs": [
     [
@@ -88977,6 +88969,14 @@
     ],
     [
      1798912220.6988516,
+     1820.96
+    ],
+    [
+     1798912519.7140245,
+     1820.0
+    ],
+    [
+     1798912519.7140245,
      1820.96
     ]
    ],
@@ -115869,6 +115869,25 @@
     ]
    ]
   },
+  "B07GQ4T7JX": {
+   "tokens": [
+    "احمر",
+    "شفاه",
+    "مات",
+    "بي",
+    "ون",
+    "من",
+    "بيلي",
+    "درجه",
+    "02"
+   ],
+   "obs": [
+    [
+     1798912220.6988516,
+     140.0
+    ]
+   ]
+  },
   "B0DNQLNNKD": {
    "obs": [
     [
@@ -124389,22 +124408,92 @@
     ]
    ]
   },
-  "B07GQ4T7JX": {
+  "B096FYLJ6M": {
+   "obs": [
+    [
+     1796551708.721735,
+     3884.37
+    ]
+   ]
+  },
+  "B0C542CX9J": {
    "tokens": [
-    "احمر",
-    "شفاه",
-    "مات",
-    "بي",
-    "ون",
+    "تيشرت",
+    "تدريب",
+    "اسنشيالز",
+    "مزين",
+    "بشعار",
+    "كبير",
+    "للنساء",
     "من",
-    "بيلي",
-    "درجه",
-    "02"
+    "اديداس"
    ],
    "obs": [
     [
-     1798912220.6988516,
-     140.0
+     1798912519.7140245,
+     490.0
+    ]
+   ]
+  },
+  "B0C9DMVDBS": {
+   "tokens": [
+    "منشفه",
+    "من",
+    "مورو",
+    "مورو",
+    "مصنوعه",
+    "من",
+    "الخيزران",
+    "رماديه",
+    "اللون",
+    "مقاس",
+    "27",
+    "94",
+    "27",
+    "94",
+    "سم",
+    "طقم",
+    "قطع",
+    "ناعمه",
+    "وعاليه",
+    "الامتصاص",
+    "للاطفال",
+    "حديثي",
+    "الولاده"
+   ],
+   "obs": [
+    [
+     1798912519.7140245,
+     261.0
+    ]
+   ]
+  },
+  "B0CVH9TTCF": {
+   "tokens": [
+    "سايل",
+    "مزيل",
+    "بقع",
+    "الغسيل",
+    "من",
+    "فانيش",
+    "للملابس",
+    "البيضاء",
+    "او",
+    "الملونه",
+    "يمكن",
+    "استخدامه",
+    "مع",
+    "او",
+    "بدون",
+    "منظفات",
+    "واضافات",
+    "900",
+    "مل"
+   ],
+   "obs": [
+    [
+     1798912519.7140245,
+     509.0
     ]
    ]
   }
