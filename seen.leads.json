@@ -13993,8 +13993,8 @@
    "t": 1798407641.9419317
   },
   "B0D6RY1XGN": {
-   "price": 16222.0,
-   "t": 1798407931.2047937
+   "price": 14600.0,
+   "t": 1798894524.8862195
   },
   "B0B6WHDS7S": {
    "price": 182.4,
@@ -16115,6 +16115,10 @@
   "B07GFFBCWP": {
    "price": 75.0,
    "t": 1798894237.831683
+  },
+  "B085XMC34R": {
+   "price": 105.0,
+   "t": 1798894538.0037205
   }
  },
  "fps": {
@@ -19878,12 +19882,12 @@
   "حقيبه سروال بامبرز، مقاس 6 مع غسول بزيت|839.00": 1798893637.4610186,
   "سماعات بلوتوث لاسلكيه wiwu p40 thunder|1067.00": 1798893936.288607,
   "شفرات حلاقه جيليت بلو 2 بلس للاستعمال مره|219.00": 1798893936.288607,
-  "شامبو من جونسونز لجميع انواع الشعر، تنظيف لطيف|75.00": 1798894229.8047924
+  "شامبو من جونسونز لجميع انواع الشعر، تنظيف لطيف|75.00": 1798894229.8047924,
+  "غساله صحون ديجيتال من اوشن، 13 اعداد، 8|14600.00": 1798894519.71854,
+  "مناديل فاين تواليت سمارت 2 طبقه 12 رول|105.00": 1798894519.71854
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20169": 1798635329.5047526,
-   "AmazonEgyptOffers/24762": 1798635329.5047526,
    "Deals3alMashy/20170": 1798635632.3284311,
    "AmazonEgyptOffers/24763": 1798635632.3284311,
    "Mego_Reviews/35221": 1798635930.1286101,
@@ -20471,7 +20475,11 @@
    "Mego_Reviews/35374": 1798894229.8047924,
    "Deals3alMashy/20350": 1798894229.8047924,
    "Deals3alMashy/20351": 1798894229.8047924,
-   "Deals3alMashy/20352": 1798894229.8047924
+   "Deals3alMashy/20352": 1798894229.8047924,
+   "Deals3alMashy/20353": 1798894519.71854,
+   "EgyDiscounts/14809": 1798894519.71854,
+   "AmazonEgyptOffers/24930": 1798894519.71854,
+   "AmazonEgyptOffers/24931": 1798894519.71854
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22499,21 +22507,21 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3600,
+    "lead_read.Mego_Reviews": 3620,
     "lead_new.Mego_Reviews": 46,
-    "lead_read.Deals3alMashy": 3600,
-    "lead_new.Deals3alMashy": 16,
-    "lead_read.EgyDiscounts": 3563,
-    "lead_new.EgyDiscounts": 19,
-    "lead_read.AmazonEgyptOffers": 3600,
-    "lead_new.AmazonEgyptOffers": 15,
-    "direct_split": 48,
-    "skip_on_channel": 39,
+    "lead_read.Deals3alMashy": 3620,
+    "lead_new.Deals3alMashy": 17,
+    "lead_read.EgyDiscounts": 3582,
+    "lead_new.EgyDiscounts": 20,
+    "lead_read.AmazonEgyptOffers": 3620,
+    "lead_new.AmazonEgyptOffers": 17,
+    "direct_split": 50,
+    "skip_on_channel": 42,
     "direct_skip_review": 3,
-    "direct_image_source": 38,
+    "direct_image_source": 40,
     "lead_published.Mego_Reviews": 30,
-    "direct_single": 43,
-    "fb_skipped_cap": 47,
+    "direct_single": 45,
+    "fb_skipped_cap": 49,
     "direct_image_source_split": 13,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 7,
@@ -22523,30 +22531,29 @@
     "direct_edited_reprocess": 2,
     "direct_skip_duplicate_caption": 1,
     "lead_published.EgyDiscounts": 9,
-    "lead_published.AmazonEgyptOffers": 5,
-    "lead_published.Deals3alMashy": 6,
+    "lead_published.AmazonEgyptOffers": 6,
+    "lead_published.Deals3alMashy": 7,
     "direct_skip_no_product": 2
    }
   },
   "last_run": {
-   "at": "2027-01-02T14:50:56+02:00",
+   "at": "2027-01-02T14:55:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_split": 6,
-    "direct_skip_duplicate_product": 3,
-    "skip_on_channel": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
+    "lead_new.Deals3alMashy": 1,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
+    "lead_published.Deals3alMashy": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 1,
-    "direct_deferred_run_cap": 2,
+    "direct_split": 2,
+    "skip_on_channel": 3,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1
+    "lead_new.AmazonEgyptOffers": 2,
+    "lead_published.AmazonEgyptOffers": 1
    }
   },
   "block_log": [
@@ -34942,6 +34949,22 @@
    "Deals3alMashy/20352": {
     "h": "d4d5599e18dc195e",
     "t": 1798894229.8047924
+   },
+   "Deals3alMashy/20353": {
+    "h": "599f500fb27dcb15",
+    "t": 1798894519.71854
+   },
+   "EgyDiscounts/14809": {
+    "h": "31cecaf817bd36a4",
+    "t": 1798894519.71854
+   },
+   "AmazonEgyptOffers/24930": {
+    "h": "f68229eb6613b575",
+    "t": 1798894519.71854
+   },
+   "AmazonEgyptOffers/24931": {
+    "h": "a425782d64145d37",
+    "t": 1798894519.71854
    }
   },
   "done": {
@@ -56599,6 +56622,46 @@
       "price": 237.0
      }
     }
+   },
+   "Deals3alMashy/20353": {
+    "t": 1798894519.71854,
+    "deals": {
+     "B0D6RY1XGN": {
+      "seg": "7f2aa2bab2c58ec8",
+      "price": 14600.0
+     }
+    }
+   },
+   "EgyDiscounts/14809": {
+    "t": 1798894519.71854,
+    "deals": {
+     "B0GSRM9LQN": {
+      "seg": "d51d4903283c2869",
+      "price": 460.0
+     },
+     "B0HMRXX465": {
+      "seg": "b3d9a8ce1ec7f3d8",
+      "price": 460.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24930": {
+    "t": 1798894519.71854,
+    "deals": {
+     "grp:034c77ff5d2f1c10": {
+      "seg": "1c88c3b55c6ddbf8",
+      "price": null
+     }
+    }
+   },
+   "AmazonEgyptOffers/24931": {
+    "t": 1798894519.71854,
+    "deals": {
+     "B085XMC34R": {
+      "seg": "34516cd90bc93d38",
+      "price": 105.0
+     }
+    }
    }
   },
   "repairs": {
@@ -56638,28 +56701,6 @@
    }
   },
   "published": {
-   "4626": {
-    "fp": "لفك تشابك ومرطب للشعر بزبده الشيا|91.00",
-    "hash": "68a080c10ae4a7ce",
-    "t": 1798577427.0115118,
-    "asin": "B0FM8GYQ2H",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0FM8GYQ2H?tag=offershunte0f-21",
-    "price": 91.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4627": {
-    "fp": "5ك رز من ريحانه|169.00",
-    "hash": "c26ece49d5f971e7",
-    "t": 1798577727.6947303,
-    "asin": "B07RRQY8F5",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07RRQY8F5?th=1&tag=offershunte0f-21",
-    "price": 169.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4628": {
     "fp": "مكنسه كهرباييه سمايل مكنسه كهرباييه، 2200 واط، سعه|2540.00",
     "hash": "11d2a8300ae459a9",
@@ -62137,6 +62178,28 @@
     "price": 237.0,
     "list_price": 475.0,
     "disc": 50
+   },
+   "5126": {
+    "fp": "غساله صحون ديجيتال من اوشن، 13 اعداد، 8|14600.00",
+    "hash": "118a48d86cb31f23",
+    "t": 1798894519.71854,
+    "asin": "B0D6RY1XGN",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D6RY1XGN?th=1&psc=1&tag=offershunte0f-21",
+    "price": 14600.0,
+    "list_price": 20490.0,
+    "disc": 28
+   },
+   "5127": {
+    "fp": "مناديل فاين تواليت سمارت 2 طبقه 12 رول|105.00",
+    "hash": "0d4a03f2610e4bb4",
+    "t": 1798894519.71854,
+    "asin": "B085XMC34R",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B085XMC34R?th=1&tag=offershunte0f-21",
+    "price": 105.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -74494,8 +74557,8 @@
     "في",
     "تركيا"
    ],
-   "price": 16222.0,
-   "t": 1798407925.792628,
+   "price": 14600.0,
+   "t": 1798894519.71854,
    "asin": "B0D6RY1XGN"
   },
   "B0B6WHDS7S": {
@@ -84701,6 +84764,20 @@
    "price": 75.0,
    "t": 1798894229.8047924,
    "asin": "B07GFFBCWP"
+  },
+  "B085XMC34R": {
+   "tokens": [
+    "مناديل",
+    "فاين",
+    "تواليت",
+    "سمارت",
+    "طبقه",
+    "12",
+    "رول"
+   ],
+   "price": 105.0,
+   "t": 1798894519.71854,
+   "asin": "B085XMC34R"
   }
  },
  "price_history": {
