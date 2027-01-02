@@ -16091,6 +16091,10 @@
   "B0CWL14141": {
    "price": 169.0,
    "t": 1798892733.8616207
+  },
+  "B0FGXMYW88": {
+   "price": 1798.0,
+   "t": 1798893325.4500282
   }
  },
  "fps": {
@@ -19849,7 +19853,8 @@
   "راس دش عالي الضغط من امازون اسود|50.01": 1798891819.4903686,
   "زيت حبوبه خليط 700 مل|60.00": 1798892118.636118,
   "منديل وجه بابيا 4 طبقات 500 6 عبوه|169.00": 1798892726.1538012,
-  "دراجه m8 gb للاطفال بعمر 10 سنوات، مقاس|2314.00": 1798893023.0361
+  "دراجه m8 gb للاطفال بعمر 10 سنوات، مقاس|2314.00": 1798893023.0361,
+  "غلايه زجاجيه باللمس امنه من تانك، بسعه 1|1798.00": 1798893319.3442874
  },
  "leads": {
   "posts": {
@@ -20435,7 +20440,9 @@
    "AmazonEgyptOffers/24926": 1798892726.1538012,
    "AmazonEgyptOffers/24927": 1798892726.1538012,
    "Mego_Reviews/35371": 1798893023.0361,
-   "Deals3alMashy/20343": 1798893023.0361
+   "Deals3alMashy/20343": 1798893023.0361,
+   "Deals3alMashy/20344": 1798893319.3442874,
+   "EgyDiscounts/14808": 1798893319.3442874
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22463,21 +22470,21 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3520,
+    "lead_read.Mego_Reviews": 3540,
     "lead_new.Mego_Reviews": 43,
-    "lead_read.Deals3alMashy": 3520,
-    "lead_new.Deals3alMashy": 7,
-    "lead_read.EgyDiscounts": 3487,
-    "lead_new.EgyDiscounts": 17,
-    "lead_read.AmazonEgyptOffers": 3520,
+    "lead_read.Deals3alMashy": 3540,
+    "lead_new.Deals3alMashy": 8,
+    "lead_read.EgyDiscounts": 3506,
+    "lead_new.EgyDiscounts": 18,
+    "lead_read.AmazonEgyptOffers": 3540,
     "lead_new.AmazonEgyptOffers": 12,
     "direct_split": 42,
     "skip_on_channel": 33,
     "direct_skip_review": 3,
-    "direct_image_source": 31,
+    "direct_image_source": 32,
     "lead_published.Mego_Reviews": 29,
-    "direct_single": 37,
-    "fb_skipped_cap": 40,
+    "direct_single": 38,
+    "fb_skipped_cap": 41,
     "direct_image_source_split": 13,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 4,
@@ -22488,24 +22495,24 @@
     "direct_skip_duplicate_caption": 1,
     "lead_published.EgyDiscounts": 9,
     "lead_published.AmazonEgyptOffers": 4,
-    "lead_published.Deals3alMashy": 1
+    "lead_published.Deals3alMashy": 2,
+    "direct_skip_no_product": 1
    }
   },
   "last_run": {
-   "at": "2027-01-02T14:30:47+02:00",
+   "at": "2027-01-02T14:35:36+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 2,
+    "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
     "lead_published.Deals3alMashy": 1,
-    "direct_deferred_run_cap": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_skip_no_product": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -34843,6 +34850,14 @@
    "Deals3alMashy/20343": {
     "h": "56a7be4a4f9eaf61",
     "t": 1798893023.0361
+   },
+   "Deals3alMashy/20344": {
+    "h": "1f7f3194cb73a8f3",
+    "t": 1798893319.3442874
+   },
+   "EgyDiscounts/14808": {
+    "h": "9d5840aae0e23eef",
+    "t": 1798893319.3442874
    }
   },
   "done": {
@@ -56371,6 +56386,15 @@
       "price": 26063.0
      }
     }
+   },
+   "Deals3alMashy/20344": {
+    "t": 1798893319.3442874,
+    "deals": {
+     "B0FGXMYW88": {
+      "seg": "042bd65767555eca",
+      "price": 1798.0
+     }
+    }
    }
   },
   "repairs": {
@@ -56410,17 +56434,6 @@
    }
   },
   "published": {
-   "4619": {
-    "fp": "موزع مياه pd001 مع 3 حنفيات وثلاجه مدمجه|5499.00",
-    "hash": "783f2a18fc7934d4",
-    "t": 1798576535.227846,
-    "asin": "B0FRN6QLRT",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FRN6QLRT?tag=offershunte0f-21",
-    "price": 5499.0,
-    "list_price": 6700.0,
-    "disc": 17
-   },
    "4620": {
     "fp": "تيشرت محاك بقصه واسعه ورقبه دايريه واكمام قصيره|157.00",
     "hash": "a5ffa93dd5437de7",
@@ -61908,6 +61921,17 @@
     "link": "https://www.amazon.eg/dp/B0CK72V25C?th=1&tag=offershunte0f-21",
     "price": 26063.0,
     "list_price": 39437.0,
+    "disc": 33
+   },
+   "5119": {
+    "fp": "غلايه زجاجيه باللمس امنه من تانك، بسعه 1|1798.00",
+    "hash": "fb1c65228ab84b92",
+    "t": 1798893319.3442874,
+    "asin": "B0FGXMYW88",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0FGXMYW88?th=1&tag=offershunte0f-21",
+    "price": 1798.0,
+    "list_price": 2706.0,
     "disc": 33
    }
   },
@@ -84364,6 +84388,29 @@
    "price": 169.0,
    "t": 1798892726.1538012,
    "asin": "B0CWL14141"
+  },
+  "B0FGXMYW88": {
+   "tokens": [
+    "غلايه",
+    "زجاجيه",
+    "باللمس",
+    "امنه",
+    "من",
+    "تانك",
+    "بسعه",
+    "لتر",
+    "وقدره",
+    "1500",
+    "واط",
+    "باطار",
+    "فضي",
+    "طراز",
+    "dg",
+    "2338s"
+   ],
+   "price": 1798.0,
+   "t": 1798893319.3442874,
+   "asin": "B0FGXMYW88"
   }
  },
  "price_history": {
