@@ -350,6 +350,11 @@ SPEC_DROP_RE = re.compile(
     # collection marketing, «جمعتلكم», restock of another product, half-price shout
     r"^(?:خصومات|تخفيضات|عروض)\s+(?:كويسة|كويسه|ممتازة|ممتازه|جيدة|جيده|حلوة|حلوه|قوية|قويه|كبيرة|كبيره)?\s*(?:جدا|جداً)?\s*(?:على|علي|لمنتجات|لمنتج)\b|"
     r"^جمعتلكم\b|^اتوفر\s+تاني\b|^توفر\s+تاني\b|"
+    # Jan 2 2027 audit (posts 5074/5082/5090/5093/5124/5131/5132): category
+    # banners and source patter that leaked into spec lines
+    r"^(?:خصومات|تخفيضات)\b|بخصومات\b|^بسعر\s+(?:ممتاز|كويس|حلو|رائع)\s*$|"
+    r"^اتوفر\s+كمية\b|^توفر\s+كمية\b|^نفس\s+(?:الأوفر|الاوفر|العرض|السعر)\s+متوفر\b|"
+    r"موصلش\s+الأصلي|موصلش\s+الاصلي|كلم\s+خدمة\s+العملاء\s+وهترجع|"
     r"https?://?\S*(?:…|\.\.\.)|"
     r"اشترك|اشتركوا|تابع|انضم|شارك(?:وا)?\s+القناة|قناتنا|جروب|"
     r"لينك|رابط|للشراء|اطلب|احجز|الحق|سارع|"
@@ -491,6 +496,13 @@ def read_specs(lines, title, price=None, list_price=None, condition=None):
             continue                                     # condition already in price lines
         if price is not None and "رسمي" not in core and re.match(r"(?:بسعر|السعر|سعر|بقى|بقي|كان|بدلا|بدلاً|بدل)\b", core) and re.search(r"\d", core):
             continue                                     # a price phrase, not a spec
+        if price is not None and re.search(r"(?:بسعر|سعر)\s*(?:بـ|ب)?\s*\d", n) \
+                and price in {_num(m) for m in re.findall(NUM, n)}:
+            continue            # «فيبا نزلت سعر ال2 كيلو بسعر 67» (5103): price repeated
+        _tc = re.search(r"(\d+)\s*(?:قطعة|قطع)", _norm(title or ""))
+        _sc = re.search(r"(\d+)\s*(?:قطعة|قطع)", n)
+        if _tc and _sc and _tc.group(1) != _sc.group(1) and _is_name_like(core):
+            continue            # «فوط يومية… 72 قطعة» under a 48-piece title (5112)
         if price is not None and re.search(r"(?:بدلا|بدلاً|بدل)\s*(?:من\s*)?\d", n):
             continue                                     # was-price phrase (maybe another product)
         if price is not None and re.search(r"(?:^|\s)(?:بـ|ب)\s*\d[\d,]*(?:\.\d+)?\s*(?:جنيه|ج\b|[:：]|$)", n) and len(core.split()) >= 3:
@@ -908,14 +920,15 @@ def amazon_image(sc, asin, s):
     tag = s.get("affiliate_tag") or ""
     urls = []
     for host in IMAGE_HOSTS:
-        for fmt in ("_SL600_", "_AC_SL600_", "_SL500_"):
+        for fmt in ("_SL600_", "_AC_SL600_", "_SL500_", "_AC_UL600_", "_SL1000_"):
             urls.append(f"https://{host}/widgets/q?_encoding=UTF8&ASIN={asin}&Format={fmt}"
                         f"&ID=AsinImage&MarketPlace=EG&ServiceVersion=20070822&WS=1&tag={tag}")
     # Amazon's static product-image pattern: works for ASINs the affiliate
     # widget only serves a placeholder for (owner report, Dec 23 2026: posts
     # went out with our logo instead of the product picture)
-    urls.append(f"https://images-na.ssl-images-amazon.com/images/P/{asin}.01._SL600_.jpg")
-    urls.append(f"https://images-eu.ssl-images-amazon.com/images/P/{asin}.01._SL600_.jpg")
+    for host in ("images-na.ssl-images-amazon.com", "images-eu.ssl-images-amazon.com"):
+        for suffix in ("01._SL600_", "01._AC_SL600_", "01.LZZZZZZZ", "01._SL500_"):
+            urls.append(f"https://{host}/images/P/{asin}.{suffix}.jpg")
     for url in urls:
         try:
             img = sc.download_image(url)
@@ -943,13 +956,14 @@ def source_image(sc, url, s):
     Returns None when the post has no picture or it cannot be fetched."""
     if not url:
         return None
-    try:
-        img = sc.download_image(url)
-    except Exception as e:                      # a failing image must never stop a post
-        print(f"[direct] source image failed: {str(e)[:90]}")
-        img = None
-    if img is not None and min(img.size) >= 150:
-        return img
+    for attempt in range(2):                    # one retry: a transient fetch
+        try:                                    # failure cost post 5133 its picture
+            img = sc.download_image(url)
+        except Exception as e:                  # a failing image must never stop a post
+            print(f"[direct] source image failed: {str(e)[:90]}")
+            img = None
+        if img is not None and min(img.size) >= 150:
+            return img
     return None
 
 
@@ -1322,7 +1336,8 @@ def _fetch(ch, max_age_minutes=90, max_pages=5, get=None, now=None):
 # fingerprint are kept in state so later runs can still reach the post.
 _MODEL_ONLY_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9\-]{2,}$")
 _PRICE_PREFIX_RE = re.compile(r"^(?:بـ|ب)\s*[\d,]+(?:\.\d+)?\s*(?:جنيه|ج)?\s*[:：]\s*")
-_LEAKED_PRICE_RE = re.compile(r"(?:^|\s)(?:بـ|ب)\s*\d[\d,]*(?:\.\d+)?\s*(?:جنيه|ج\b|[:：]|$)")
+_LEAKED_PRICE_RE = re.compile(
+    r"(?:^|\s)(?:بسعر|بـ|ب)\s*\d[\d,]*(?:\.\d+)?\s*(?:جنيه|ج\b|[:：]|$|في\s)")
 
 
 def clean_caption(caption, grouped=False):
@@ -1470,6 +1485,20 @@ def _title_name_problem(clean_t):
         return "marketing_title"
     if words and words[-1] in ("من", "في", "على", "علي", "الى", "إلى", "مع", "موديل"):
         return "truncated_title"
+    # Jan 2 2027 audit: «فيبا نزلت» (5103) is a brand + a restock shout, and
+    # «توت ب 187ج» (5108) is a fragment carrying its price, not a product name
+    if len(words) <= 3 and words and words[-1] in (
+            "نزلت", "نزل", "رجع", "رجعت", "اتوفرت", "توفرت", "وصل", "وصلت"):
+        return "marketing_title"
+    if re.search(r"(?:^|\s)(?:بـ|ب)\s*\d[\d,]*(?:\.\d+)?\s*(?:جنيه|ج)\s*$", t) \
+            and len([w for w in words if not re.fullmatch(r"[\d.,%ج]+", w)]) <= 3:
+        return "fragment_title"
+    # «ضمان سنتين - الشاشة 4K … ب» (5093) and «صنع فى البرازيل - محتويات
+    # العبوة: 1 × سكين…» (5113) are spec fragments, not names
+    if re.match(r"^(?:ضمان\s+\S+\s*-|صنع\s+ف[يى]\s+\S+\s*-|محتويات\s+العبوة)", t):
+        return "fragment_title"
+    if words and len(words[-1]) == 1 and re.search(r"[\u0600-\u06FF]", words[-1]):
+        return "truncated_title"
     if _TRAILING_ELLIPSIS_RE.search(clean_t or "") and len(words) < 5:
         return "truncated_title"   # ellipsis on a fragment, not a full name
     return None
@@ -1582,6 +1611,17 @@ def pre_publish_issues(caption, grouped, title, price, list_price, link,
     if grouped:
         if "تشكيلة عروض" not in text:
             issues.append("grouped_title_missing")
+        # Jan 2 2027 audit: a collection with no title at all (5081) or a
+        # title naming nothing («فرق سعر واضح عن الصيدلية», 5111) is a
+        # mistake; a collection naming its category/brand («خصومات كويسة
+        # جدا علي شوكلاتة مارفيل», 5089) stays publishable
+        if clean_t.strip() in ("", "تشكيلة عروض مجمعة", "تشكيلة عروض"):
+            issues.append("grouped_no_title")
+        elif (_title_name_problem(clean_t) or re.search(
+                r"فرق\s+سعر|أرخص\s+من|ارخص\s+من", _bare(_norm(clean_t)))) \
+                and not re.search(
+                r"(?:على|علي|لمنتجات|لمنتج)\s+\S+", _bare(_norm(clean_t))):
+            issues.append("grouped_marketing_title")
         # one named device with its specs is a single product misfiled as a
         # collection, and it carries no price (post 3637: an Infinix phone
         # under «تشكيلة عروض مجمعة»). A real collection title stays exempt.
@@ -2064,6 +2104,7 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
             s.get("channel_preview") or s.get("channel_handle") or "Offerhunter2026",
             s.get("repost_hard_days", 2))
     posted_run, posted_keys, posted_sigs, failures, published = set(), set(), [], 0, 0
+    posted_hashes = set()
     print(f"[direct] channels={chans} max_age={max_age / 60:.0f}min per_run={per_run}")
     for ch in chans:
         try:
@@ -2230,6 +2271,17 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
                     review = pre_publish_issues(
                         caption, grouped, title, price, list_price, link,
                         clean_issues=_issues, source_channels=chans)
+                    if grouped and not review:
+                        # 5084/5085: the same collection caption went out twice
+                        # under two grouped keys (one extra ASIN in the link);
+                        # the caption hash is the identity readers see
+                        _ch = _caption_fp(caption)
+                        _reg = book.get("published") or {}
+                        if _ch in posted_hashes or any(
+                                isinstance(r, dict) and r.get("hash") == _ch
+                                and now - float(r.get("t") or 0) < 2 * 86400
+                                for r in _reg.values()):
+                            review = ["grouped_duplicate_caption"]
                     if review:
                         sc.bump(ctx, "direct_skip_review")
                         print(f"[direct] {pid}: {asin} held by pre-publish review "
@@ -2286,7 +2338,7 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
                     if sc.DRY_RUN:
                         ctx["posted_new"]["telegram"][asin] = weekly._iso(now_l)
                         ctx["tg_added"] += 1
-                        posted_run.add(asin); posted_keys.add(dup_key)
+                        posted_run.add(asin); posted_keys.add(dup_key); posted_hashes.add(_caption_fp(caption))
                         if not grouped:
                             posted_sigs.append({"tokens": _title_tokens(title),
                                                 "price": price, "t": now})
@@ -2297,7 +2349,7 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
                         failures += 1
                         complete = False        # nothing went out: try again next run
                         continue
-                    posted_run.add(asin); posted_keys.add(dup_key)
+                    posted_run.add(asin); posted_keys.add(dup_key); posted_hashes.add(_caption_fp(caption))
                     _record_done(book, pid, asin, seg_hash, price, now)
                     if not grouped:
                         sig = {"tokens": _title_tokens(title), "price": price,
