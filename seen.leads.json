@@ -16063,6 +16063,10 @@
   "B08F6XLZ4S": {
    "price": 400.0,
    "t": 1798889728.0290375
+  },
+  "B0CRPRB97J": {
+   "price": 144.0,
+   "t": 1798890326.204209
   }
  },
  "fps": {
@@ -19814,11 +19818,11 @@
   "واقي الشمس صن روفا للاطفال من سوفيكو كوزماتيكس|91.00": 1798889441.8765275,
   "تايد 8 كيلو|400.00": 1798889720.261356,
   "امواج البحر|182.00": 1798889720.261356,
-  "توت ب 187ج|187.00": 1798890039.609135
+  "توت ب 187ج|187.00": 1798890039.609135,
+  "طقم ملابس داخليه للاطفال من الجنسين من جونيور|144.00": 1798890321.20218
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35218": 1798631130.7737336,
    "Deals3alMashy/20165": 1798631729.051903,
    "AmazonEgyptOffers/24755": 1798631729.051903,
    "Mego_Reviews/35219": 1798632029.0296683,
@@ -20391,7 +20395,9 @@
    "EgyDiscounts/14804": 1798888837.2104135,
    "Mego_Reviews/35365": 1798889130.5198429,
    "Mego_Reviews/35366": 1798889441.8765275,
-   "EgyDiscounts/14805": 1798890039.609135
+   "EgyDiscounts/14805": 1798890039.609135,
+   "Mego_Reviews/35367": 1798890321.20218,
+   "AmazonEgyptOffers/24919": 1798890321.20218
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22419,20 +22425,20 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3320,
-    "lead_new.Mego_Reviews": 38,
-    "lead_read.Deals3alMashy": 3320,
+    "lead_read.Mego_Reviews": 3340,
+    "lead_new.Mego_Reviews": 39,
+    "lead_read.Deals3alMashy": 3340,
     "lead_new.Deals3alMashy": 2,
-    "lead_read.EgyDiscounts": 3297,
+    "lead_read.EgyDiscounts": 3316,
     "lead_new.EgyDiscounts": 15,
-    "lead_read.AmazonEgyptOffers": 3320,
-    "lead_new.AmazonEgyptOffers": 1,
+    "lead_read.AmazonEgyptOffers": 3340,
+    "lead_new.AmazonEgyptOffers": 2,
     "direct_split": 42,
-    "skip_on_channel": 23,
+    "skip_on_channel": 24,
     "direct_skip_review": 3,
-    "direct_image_source": 21,
-    "lead_published.Mego_Reviews": 25,
-    "direct_single": 28,
+    "direct_image_source": 22,
+    "lead_published.Mego_Reviews": 26,
+    "direct_single": 29,
     "fb_skipped_cap": 31,
     "direct_image_source_split": 13,
     "direct_skip_quiet": 4,
@@ -22446,22 +22452,20 @@
    }
   },
   "last_run": {
-   "at": "2027-01-02T13:40:57+02:00",
+   "at": "2027-01-02T13:46:12+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 6,
-    "skip_on_channel": 5,
-    "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 1,
+    "skip_on_channel": 1
    }
   },
   "block_log": [
@@ -34717,6 +34721,14 @@
    "EgyDiscounts/14805": {
     "h": "308b8fa4b7cf0df3",
     "t": 1798890039.609135
+   },
+   "Mego_Reviews/35367": {
+    "h": "b9c00d88ccf49617",
+    "t": 1798890321.20218
+   },
+   "AmazonEgyptOffers/24919": {
+    "h": "2916b2c9a741a4f7",
+    "t": 1798890321.20218
    }
   },
   "done": {
@@ -56065,6 +56077,24 @@
       "price": 187.0
      }
     }
+   },
+   "Mego_Reviews/35367": {
+    "t": 1798890321.20218,
+    "deals": {
+     "B0CRPRB97J": {
+      "seg": "0333ec33e7c9f605",
+      "price": 144.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24919": {
+    "t": 1798890321.20218,
+    "deals": {
+     "B00UEMFGJO": {
+      "seg": "e32e0a497ff345a0",
+      "price": 29.0
+     }
+    }
    }
   },
   "repairs": {
@@ -56104,17 +56134,6 @@
    }
   },
   "published": {
-   "4609": {
-    "fp": "مولفيكس بريميوم حفاضات اطفال عبوه ميجا اكس لارج|440.00",
-    "hash": "89f5e887237b7d81",
-    "t": 1798573547.3421245,
-    "asin": "B0FTXRYST7",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0FTXRYST7?th=1&psc=1&tag=offershunte0f-21",
-    "price": 440.0,
-    "list_price": 599.0,
-    "disc": 26
-   },
    "4610": {
     "fp": "بابيليس مكواه فرد الشعر سليك كنترول للنساء بتقنيه|3008.00",
     "hash": "c73afbda061de6f5",
@@ -61601,6 +61620,17 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B08WJMJMVW?th=1&tag=offershunte0f-21",
     "price": 187.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5109": {
+    "fp": "طقم ملابس داخليه للاطفال من الجنسين من جونيور|144.00",
+    "hash": "f89610ad40dadae8",
+    "t": 1798890321.20218,
+    "asin": "B0CRPRB97J",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CRPRB97J?th=1&psc=1&tag=offershunte0f-21",
+    "price": 144.0,
     "list_price": null,
     "disc": 0
    }
@@ -83954,6 +83984,21 @@
    "price": 400.0,
    "t": 1798889720.261356,
    "asin": "B08F6XLZ4S"
+  },
+  "B0CRPRB97J": {
+   "tokens": [
+    "طقم",
+    "ملابس",
+    "داخليه",
+    "للاطفال",
+    "من",
+    "الجنسين",
+    "من",
+    "جونيور"
+   ],
+   "price": 144.0,
+   "t": 1798890321.20218,
+   "asin": "B0CRPRB97J"
   }
  },
  "price_history": {
