@@ -16215,6 +16215,10 @@
   "B0D9QVQXWT": {
    "price": 234.0,
    "t": 1798905039.7305415
+  },
+  "B0DMZWD4JP": {
+   "price": 1100.0,
+   "t": 1798905328.4300714
   }
  },
  "fps": {
@@ -20008,7 +20012,8 @@
   "المراعي لبن كامل الدسم 1 لتر بلاستيك|47.00": 1798904427.0791233,
   "ديفاكتو قبعه صغيره قطنيه للرجال|149.00": 1798904736.8621716,
   "شاحن سياره 36 وات 18 وات حد اقصي|281.00": 1798905020.7726705,
-  "تيشرت بولو بقصه ضيقه واكمام قصيره ورقبه بولو|234.00": 1798905020.7726705
+  "تيشرت بولو بقصه ضيقه واكمام قصيره ورقبه بولو|234.00": 1798905020.7726705,
+  "سماعات اذن لاسلكيه حقيقيه هاي تون ws209 s3|1100.00": 1798905321.537145
  },
  "leads": {
   "posts": {
@@ -20590,7 +20595,9 @@
    "Deals3alMashy/20377": 1798904736.8621716,
    "Deals3alMashy/20378": 1798904736.8621716,
    "Mego_Reviews/35384": 1798905020.7726705,
-   "Deals3alMashy/20379": 1798905020.7726705
+   "Deals3alMashy/20379": 1798905020.7726705,
+   "Mego_Reviews/35385": 1798905321.537145,
+   "Deals3alMashy/20380": 1798905321.537145
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22618,20 +22625,20 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 4340,
-    "lead_new.Mego_Reviews": 56,
-    "lead_read.Deals3alMashy": 4420,
-    "lead_new.Deals3alMashy": 48,
-    "lead_read.EgyDiscounts": 4266,
+    "lead_read.Mego_Reviews": 4360,
+    "lead_new.Mego_Reviews": 57,
+    "lead_read.Deals3alMashy": 4440,
+    "lead_new.Deals3alMashy": 49,
+    "lead_read.EgyDiscounts": 4285,
     "lead_new.EgyDiscounts": 28,
-    "lead_read.AmazonEgyptOffers": 4340,
+    "lead_read.AmazonEgyptOffers": 4360,
     "lead_new.AmazonEgyptOffers": 24,
     "direct_split": 60,
     "skip_on_channel": 60,
-    "direct_skip_review": 6,
-    "direct_image_source": 68,
+    "direct_skip_review": 7,
+    "direct_image_source": 69,
     "lead_published.Mego_Reviews": 35,
-    "direct_single": 74,
+    "direct_single": 75,
     "fb_skipped_cap": 78,
     "direct_image_source_split": 14,
     "direct_skip_quiet": 4,
@@ -22643,24 +22650,23 @@
     "direct_skip_duplicate_caption": 1,
     "lead_published.EgyDiscounts": 12,
     "lead_published.AmazonEgyptOffers": 10,
-    "lead_published.Deals3alMashy": 25,
+    "lead_published.Deals3alMashy": 26,
     "direct_skip_no_product": 2,
     "direct_image_none": 1,
     "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2027-01-02T17:50:50+02:00",
+   "at": "2027-01-02T17:56:11+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 2,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "lead_read.Deals3alMashy": 40,
+    "direct_skip_review": 1,
+    "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 1,
+    "direct_image_source": 1,
     "lead_published.Deals3alMashy": 1,
+    "direct_single": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -35272,6 +35278,14 @@
    "Deals3alMashy/20379": {
     "h": "b360a6ea9ad5d7a8",
     "t": 1798905020.7726705
+   },
+   "Mego_Reviews/35385": {
+    "h": "b164bdfbbcc3833b",
+    "t": 1798905321.537145
+   },
+   "Deals3alMashy/20380": {
+    "h": "77cc97820264b1fd",
+    "t": 1798905321.537145
    }
   },
   "done": {
@@ -57426,6 +57440,24 @@
       "price": 234.0
      }
     }
+   },
+   "Mego_Reviews/35385": {
+    "t": 1798905321.537145,
+    "deals": {
+     "B0G6RQHPC5": {
+      "seg": "7659f6e54782554c",
+      "price": null
+     }
+    }
+   },
+   "Deals3alMashy/20380": {
+    "t": 1798905321.537145,
+    "deals": {
+     "B0DMZWD4JP": {
+      "seg": "7a38d1d54b5c81c7",
+      "price": 1100.0
+     }
+    }
    }
   },
   "repairs": {
@@ -57471,17 +57503,6 @@
    }
   },
   "published": {
-   "4658": {
-    "fp": "خلاط احترافي مع مطحنه، سرعه 600 وات، سعه|1051.70",
-    "hash": "f214ab78f2363124",
-    "t": 1798582233.4021544,
-    "asin": "B0DSVBF3S6",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DSVBF3S6?tag=offershunte0f-21",
-    "price": 1051.7,
-    "list_price": null,
-    "disc": 0
-   },
    "4659": {
     "fp": "غساله اطباق تكفي 15 شخص من هوفر، 60|33599.00",
     "hash": "fa78b3241d49f0bc",
@@ -62970,6 +62991,17 @@
     "price": 234.0,
     "list_price": null,
     "disc": 0
+   },
+   "5158": {
+    "fp": "سماعات اذن لاسلكيه حقيقيه هاي تون ws209 s3|1100.00",
+    "hash": "c56ed1b4a1d74960",
+    "t": 1798905321.537145,
+    "asin": "B0DMZWD4JP",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DMZWD4JP?th=1&tag=offershunte0f-21",
+    "price": 1100.0,
+    "list_price": 1721.0,
+    "disc": 36
    }
   },
   "reprocess_done_for": 1798025400.0,
@@ -85944,6 +85976,25 @@
    "price": 234.0,
    "t": 1798905020.7726705,
    "asin": "B0D9QVQXWT"
+  },
+  "B0DMZWD4JP": {
+   "tokens": [
+    "سماعات",
+    "اذن",
+    "لاسلكيه",
+    "حقيقيه",
+    "هاي",
+    "تون",
+    "ws209",
+    "s3",
+    "من",
+    "يوجرين",
+    "لون",
+    "اسود"
+   ],
+   "price": 1100.0,
+   "t": 1798905321.537145,
+   "asin": "B0DMZWD4JP"
   }
  },
  "price_history": {
