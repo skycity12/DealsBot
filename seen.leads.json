@@ -16019,6 +16019,14 @@
   "B0FL2L14QW": {
    "price": 307.0,
    "t": 1798883137.380928
+  },
+  "grp:f18bd9b7ee5a625c": {
+   "price": 1.0,
+   "t": 1798883430.8813174
+  },
+  "B0GRBM2ZRK": {
+   "price": 39999.0,
+   "t": 1798883476.4981003
   }
  },
  "fps": {
@@ -19756,11 +19764,11 @@
   "زيت عباد الشمس كريستال 5 لتر|529.00": 1798880722.056361,
   "خلاط يدوي تانك مع وعاء سعه 600 مل|1299.00": 1798881620.901061,
   "شنطه تبريد 8l من مينترا|163.00": 1798883118.0353053,
-  "جاكيت اولادي من اندورا|307.00": 1798883118.0353053
+  "جاكيت اولادي من اندورا|307.00": 1798883118.0353053,
+  "ضمان سنتين الشاشه 4k uhd 3840 2160 بمعدل|39999.00": 1798883424.0837126
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35215": 1798624242.519486,
    "EgyDiscounts/14695": 1798626032.8696766,
    "Mego_Reviews/35216": 1798626629.0220318,
    "Deals3alMashy/20153": 1798627530.899505,
@@ -20328,7 +20336,10 @@
    "Mego_Reviews/35350": 1798880722.056361,
    "Mego_Reviews/35351": 1798881620.901061,
    "Mego_Reviews/35352": 1798882520.9229307,
-   "Mego_Reviews/35353": 1798883118.0353053
+   "Mego_Reviews/35353": 1798883118.0353053,
+   "Mego_Reviews/35354": 1798883424.0837126,
+   "Mego_Reviews/35355": 1798883424.0837126,
+   "EgyDiscounts/14796": 1798883424.0837126
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22356,47 +22367,51 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 2860,
-    "lead_new.Mego_Reviews": 25,
-    "lead_read.Deals3alMashy": 2860,
+    "lead_read.Mego_Reviews": 2880,
+    "lead_new.Mego_Reviews": 27,
+    "lead_read.Deals3alMashy": 2880,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 2860,
-    "lead_new.EgyDiscounts": 1,
-    "lead_read.AmazonEgyptOffers": 2860,
+    "lead_read.EgyDiscounts": 2879,
+    "lead_new.EgyDiscounts": 4,
+    "lead_read.AmazonEgyptOffers": 2880,
     "lead_new.AmazonEgyptOffers": 1,
-    "direct_split": 16,
-    "skip_on_channel": 5,
+    "direct_split": 20,
+    "skip_on_channel": 6,
     "direct_skip_review": 2,
-    "direct_image_source": 11,
-    "lead_published.Mego_Reviews": 16,
-    "direct_single": 12,
-    "fb_skipped_cap": 15,
+    "direct_image_source": 13,
+    "lead_published.Mego_Reviews": 17,
+    "direct_single": 13,
+    "fb_skipped_cap": 16,
     "direct_image_source_split": 6,
     "direct_skip_quiet": 4,
-    "direct_skip_duplicate_product": 1,
-    "direct_deferred_run_cap": 3,
+    "direct_skip_duplicate_product": 2,
+    "direct_deferred_run_cap": 5,
     "direct_skip_fingerprint": 1,
-    "direct_grouped": 4,
+    "direct_grouped": 5,
     "direct_edited_reprocess": 1,
-    "direct_skip_duplicate_caption": 1
+    "direct_skip_duplicate_caption": 1,
+    "lead_published.EgyDiscounts": 1
    }
   },
   "last_run": {
-   "at": "2027-01-02T11:45:48+02:00",
+   "at": "2027-01-02T11:51:27+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 2,
     "direct_split": 4,
-    "direct_image_source_split": 2,
-    "lead_published.Mego_Reviews": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_skip_duplicate_caption": 1,
-    "direct_deferred_run_cap": 2,
+    "skip_on_channel": 1,
+    "direct_skip_duplicate_product": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_grouped": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 20,
-    "lead_new.EgyDiscounts": 1,
+    "lead_read.EgyDiscounts": 19,
+    "lead_new.EgyDiscounts": 3,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "direct_deferred_run_cap": 2,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -34562,6 +34577,18 @@
    "Mego_Reviews/35353": {
     "h": "88b264f50fc61428",
     "t": 1798883118.0353053
+   },
+   "Mego_Reviews/35354": {
+    "h": "621658ec33567272",
+    "t": 1798883424.0837126
+   },
+   "Mego_Reviews/35355": {
+    "h": "6a2aeef27330de7e",
+    "t": 1798883424.0837126
+   },
+   "EgyDiscounts/14796": {
+    "h": "c02b0717c3648520",
+    "t": 1798883424.0837126
    }
   },
   "done": {
@@ -55665,11 +55692,33 @@
     }
    },
    "Mego_Reviews/35354": {
-    "t": 1798883118.0353053,
+    "t": 1798883424.0837126,
     "deals": {
      "B0FL2L14QW": {
-      "seg": "0be86724193a0cf7",
+      "seg": "45af667362b181de",
       "price": 307.0
+     },
+     "B0DKJTC7VS": {
+      "seg": "26e56c22dece4ec9",
+      "price": 549.0
+     }
+    }
+   },
+   "Mego_Reviews/35355": {
+    "t": 1798883424.0837126,
+    "deals": {
+     "grp:f18bd9b7ee5a625c": {
+      "seg": "eff9f1c4de3f2701",
+      "price": null
+     }
+    }
+   },
+   "EgyDiscounts/14796": {
+    "t": 1798883424.0837126,
+    "deals": {
+     "B0GRBM2ZRK": {
+      "seg": "46fb3f2626e2e58d",
+      "price": 39999.0
      }
     }
    }
@@ -55711,28 +55760,6 @@
    }
   },
   "published": {
-   "4592": {
-    "fp": "جالون مياه شرب طبيعيه 18 9 لتر، من|115.00",
-    "hash": "d12e052452395394",
-    "t": 1798570839.4837115,
-    "asin": "B08Z48211M",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B08Z48211M?th=1&tag=offershunte0f-21",
-    "price": 115.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4593": {
-    "fp": "ساعه هواوي باند 10 الذكيه، اسود|1499.00",
-    "hash": "78991a8c9b628677",
-    "t": 1798571152.7771802,
-    "asin": "B0DWFQCY3V",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DWFQCY3V?th=1&tag=offershunte0f-21",
-    "price": 1499.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4594": {
     "fp": "حلاوه طحينيه من الميزان، 900 جرام|129.00",
     "hash": "236adb9d05f8a0f6",
@@ -61208,6 +61235,28 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B0FL2L14QW?th=1&psc=1&tag=offershunte0f-21",
     "price": 307.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5092": {
+    "fp": null,
+    "hash": "da6d833fab54180d",
+    "t": 1798883424.0837126,
+    "asin": "grp:f18bd9b7ee5a625c",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?dc=&k=%D8%B1%D8%A7%D9%81%D9%8A%D9%86&page=1&rh=p_n_g-101015233022111%3A96332615031%2Cp_123%3A4343467%257C3353851&s=price-asc-rank&tag=offershunte0f-21",
+    "price": null,
+    "list_price": null,
+    "disc": 0
+   },
+   "5093": {
+    "fp": "ضمان سنتين الشاشه 4k uhd 3840 2160 بمعدل|39999.00",
+    "hash": "d0ffa68ecc0f1584",
+    "t": 1798883424.0837126,
+    "asin": "B0GRBM2ZRK",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0GRBM2ZRK?th=1&tag=offershunte0f-21",
+    "price": 39999.0,
     "list_price": null,
     "disc": 0
    }
@@ -83392,6 +83441,23 @@
    "price": 307.0,
    "t": 1798883118.0353053,
    "asin": "B0FL2L14QW"
+  },
+  "B0GRBM2ZRK": {
+   "tokens": [
+    "ضمان",
+    "سنتين",
+    "الشاشه",
+    "4k",
+    "uhd",
+    "3840",
+    "2160",
+    "بمعدل",
+    "تحديث",
+    "50hz"
+   ],
+   "price": 39999.0,
+   "t": 1798883424.0837126,
+   "asin": "B0GRBM2ZRK"
   }
  },
  "price_history": {
