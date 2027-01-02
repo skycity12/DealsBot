@@ -16119,6 +16119,14 @@
   "B085XMC34R": {
    "price": 105.0,
    "t": 1798894538.0037205
+  },
+  "B08GL9FN3S": {
+   "price": 1085.0,
+   "t": 1798895443.9929512
+  },
+  "B0DPL9F1NH": {
+   "price": 19.87,
+   "t": 1798895457.536262
   }
  },
  "fps": {
@@ -19884,15 +19892,12 @@
   "شفرات حلاقه جيليت بلو 2 بلس للاستعمال مره|219.00": 1798893936.288607,
   "شامبو من جونسونز لجميع انواع الشعر، تنظيف لطيف|75.00": 1798894229.8047924,
   "غساله صحون ديجيتال من اوشن، 13 اعداد، 8|14600.00": 1798894519.71854,
-  "مناديل فاين تواليت سمارت 2 طبقه 12 رول|105.00": 1798894519.71854
+  "مناديل فاين تواليت سمارت 2 طبقه 12 رول|105.00": 1798894519.71854,
+  "مروحه حايط 18 بوصه touch elzenouki 40165b|1085.00": 1798895433.3427477,
+  "بسله خضراء بالصلصه هارفست 400 جرام|19.87": 1798895433.3427477
  },
  "leads": {
   "posts": {
-   "Mego_Reviews/35221": 1798635930.1286101,
-   "Deals3alMashy/20171": 1798635930.1286101,
-   "Deals3alMashy/20172": 1798636232.002002,
-   "Deals3alMashy/20173": 1798636232.002002,
-   "AmazonEgyptOffers/24764": 1798636232.002002,
    "Deals3alMashy/20174": 1798636530.5292273,
    "Deals3alMashy/20175": 1798636530.5292273,
    "AmazonEgyptOffers/24765": 1798636530.5292273,
@@ -20478,7 +20483,9 @@
    "EgyDiscounts/14809": 1798894519.71854,
    "AmazonEgyptOffers/24930": 1798894519.71854,
    "AmazonEgyptOffers/24931": 1798894519.71854,
-   "EgyDiscounts/14810": 1798895120.477289
+   "EgyDiscounts/14810": 1798895120.477289,
+   "AmazonEgyptOffers/24932": 1798895433.3427477,
+   "AmazonEgyptOffers/24933": 1798895433.3427477
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22506,21 +22513,21 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3660,
+    "lead_read.Mego_Reviews": 3680,
     "lead_new.Mego_Reviews": 46,
-    "lead_read.Deals3alMashy": 3660,
+    "lead_read.Deals3alMashy": 3680,
     "lead_new.Deals3alMashy": 17,
-    "lead_read.EgyDiscounts": 3620,
+    "lead_read.EgyDiscounts": 3639,
     "lead_new.EgyDiscounts": 21,
-    "lead_read.AmazonEgyptOffers": 3660,
-    "lead_new.AmazonEgyptOffers": 17,
+    "lead_read.AmazonEgyptOffers": 3680,
+    "lead_new.AmazonEgyptOffers": 19,
     "direct_split": 52,
     "skip_on_channel": 43,
     "direct_skip_review": 4,
-    "direct_image_source": 40,
+    "direct_image_source": 42,
     "lead_published.Mego_Reviews": 30,
-    "direct_single": 45,
-    "fb_skipped_cap": 49,
+    "direct_single": 47,
+    "fb_skipped_cap": 51,
     "direct_image_source_split": 13,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 7,
@@ -22530,25 +22537,26 @@
     "direct_edited_reprocess": 2,
     "direct_skip_duplicate_caption": 1,
     "lead_published.EgyDiscounts": 9,
-    "lead_published.AmazonEgyptOffers": 6,
+    "lead_published.AmazonEgyptOffers": 8,
     "lead_published.Deals3alMashy": 7,
     "direct_skip_no_product": 2
    }
   },
   "last_run": {
-   "at": "2027-01-02T15:05:24+02:00",
+   "at": "2027-01-02T15:11:06+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 1,
-    "direct_split": 2,
-    "direct_skip_review": 1,
-    "skip_on_channel": 1,
+    "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 0
+    "lead_new.AmazonEgyptOffers": 2,
+    "direct_image_source": 2,
+    "lead_published.AmazonEgyptOffers": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2
    }
   },
   "block_log": [
@@ -34964,6 +34972,14 @@
    "EgyDiscounts/14810": {
     "h": "e5fec9e681bce49a",
     "t": 1798895120.477289
+   },
+   "AmazonEgyptOffers/24932": {
+    "h": "14e3a3a7f5e5fcf2",
+    "t": 1798895433.3427477
+   },
+   "AmazonEgyptOffers/24933": {
+    "h": "8334b28f720698ae",
+    "t": 1798895433.3427477
    }
   },
   "done": {
@@ -56674,6 +56690,24 @@
       "price": 1115.0
      }
     }
+   },
+   "AmazonEgyptOffers/24932": {
+    "t": 1798895433.3427477,
+    "deals": {
+     "B08GL9FN3S": {
+      "seg": "1b82c862c6b62a7b",
+      "price": 1085.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24933": {
+    "t": 1798895433.3427477,
+    "deals": {
+     "B0DPL9F1NH": {
+      "seg": "1c38b824f8263216",
+      "price": 19.87
+     }
+    }
    }
   },
   "repairs": {
@@ -56713,28 +56747,6 @@
    }
   },
   "published": {
-   "4628": {
-    "fp": "مكنسه كهرباييه سمايل مكنسه كهرباييه، 2200 واط، سعه|2540.00",
-    "hash": "11d2a8300ae459a9",
-    "t": 1798577727.6947303,
-    "asin": "B0D6PX1LSN",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D6PX1LSN?tag=offershunte0f-21",
-    "price": 2540.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4629": {
-    "fp": "مفرمه 1000 وات 3 لتر موديل spd 8016|971.00",
-    "hash": "e9e517afebaad23d",
-    "t": 1798578034.177666,
-    "asin": "B0FGDN18MS",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FGDN18MS?tag=offershunte0f-21",
-    "price": 971.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4630": {
     "fp": null,
     "hash": "4db660d73b6557d9",
@@ -62210,6 +62222,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B085XMC34R?th=1&tag=offershunte0f-21",
     "price": 105.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5128": {
+    "fp": "مروحه حايط 18 بوصه touch elzenouki 40165b|1085.00",
+    "hash": "8f455f9a940ec0d8",
+    "t": 1798895433.3427477,
+    "asin": "B08GL9FN3S",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08GL9FN3S?tag=offershunte0f-21",
+    "price": 1085.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5129": {
+    "fp": "بسله خضراء بالصلصه هارفست 400 جرام|19.87",
+    "hash": "4d94420816a52e9c",
+    "t": 1798895433.3427477,
+    "asin": "B0DPL9F1NH",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DPL9F1NH?tag=offershunte0f-21",
+    "price": 19.87,
     "list_price": null,
     "disc": 0
    }
@@ -84790,6 +84824,33 @@
    "price": 105.0,
    "t": 1798894519.71854,
    "asin": "B085XMC34R"
+  },
+  "B08GL9FN3S": {
+   "tokens": [
+    "مروحه",
+    "حايط",
+    "18",
+    "بوصه",
+    "touch",
+    "elzenouki",
+    "40165b"
+   ],
+   "price": 1085.0,
+   "t": 1798895433.3427477,
+   "asin": "B08GL9FN3S"
+  },
+  "B0DPL9F1NH": {
+   "tokens": [
+    "بسله",
+    "خضراء",
+    "بالصلصه",
+    "هارفست",
+    "400",
+    "جرام"
+   ],
+   "price": 19.87,
+   "t": 1798895433.3427477,
+   "asin": "B0DPL9F1NH"
   }
  },
  "price_history": {
