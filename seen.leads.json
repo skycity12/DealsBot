@@ -16007,6 +16007,10 @@
   "B0FGWN5K9S": {
    "price": 1299.0,
    "t": 1798881626.2717175
+  },
+  "grp:51e81ca33486ec4e": {
+   "price": 1.0,
+   "t": 1798882526.5590742
   }
  },
  "fps": {
@@ -20313,7 +20317,8 @@
    "Mego_Reviews/35348": 1798876833.5942073,
    "Mego_Reviews/35349": 1798880423.9958162,
    "Mego_Reviews/35350": 1798880722.056361,
-   "Mego_Reviews/35351": 1798881620.901061
+   "Mego_Reviews/35351": 1798881620.901061,
+   "Mego_Reviews/35352": 1798882520.9229307
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22341,35 +22346,39 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 2800,
-    "lead_new.Mego_Reviews": 22,
-    "lead_read.Deals3alMashy": 2800,
+    "lead_read.Mego_Reviews": 2820,
+    "lead_new.Mego_Reviews": 23,
+    "lead_read.Deals3alMashy": 2820,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 2800,
+    "lead_read.EgyDiscounts": 2820,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 2800,
+    "lead_read.AmazonEgyptOffers": 2820,
     "lead_new.AmazonEgyptOffers": 1,
     "direct_split": 12,
     "skip_on_channel": 5,
     "direct_skip_review": 2,
-    "direct_image_source": 10,
-    "lead_published.Mego_Reviews": 13,
+    "direct_image_source": 11,
+    "lead_published.Mego_Reviews": 14,
     "direct_single": 10,
-    "fb_skipped_cap": 12,
+    "fb_skipped_cap": 13,
     "direct_image_source_split": 4,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 1,
     "direct_deferred_run_cap": 1,
     "direct_skip_fingerprint": 1,
-    "direct_grouped": 3,
+    "direct_grouped": 4,
     "direct_edited_reprocess": 1
    }
   },
   "last_run": {
-   "at": "2027-01-02T11:30:26+02:00",
+   "at": "2027-01-02T11:35:35+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_grouped": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
@@ -34531,6 +34540,10 @@
    "Mego_Reviews/35351": {
     "h": "f1672e75c3c4b809",
     "t": 1798881620.901061
+   },
+   "Mego_Reviews/35352": {
+    "h": "6953ba4606abf901",
+    "t": 1798882520.9229307
    }
   },
   "done": {
@@ -55610,6 +55623,15 @@
       "price": 1299.0
      }
     }
+   },
+   "Mego_Reviews/35352": {
+    "t": 1798882520.9229307,
+    "deals": {
+     "grp:51e81ca33486ec4e": {
+      "seg": "d7c605908a79a14e",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -55649,17 +55671,6 @@
    }
   },
   "published": {
-   "4589": {
-    "fp": "جهاز اومني بوك 5 جيل مقبل من الذكاء|49999.00",
-    "hash": "bc7957d15ba84f27",
-    "t": 1798570530.394422,
-    "asin": "B0H6JRV63L",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H6JRV63L?th=1&tag=offershunte0f-21",
-    "price": 49999.0,
-    "list_price": 61999.0,
-    "disc": 19
-   },
    "4590": {
     "fp": "مكنسه كهرباييه بقوه 2000 وات من توتال، موديل|4377.00",
     "hash": "e049dd136625c3a1",
@@ -61146,6 +61157,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FGWN5K9S?tag=offershunte0f-21",
     "price": 1299.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5089": {
+    "fp": null,
+    "hash": "3386410210c2c195",
+    "t": 1798882520.9229307,
+    "asin": "grp:51e81ca33486ec4e",
+    "img": "source",
+    "link": "https://www.amazon.eg/s?k=marvel+chocolate&rh=p_6%3AA1ZVRGNO5AYLOV%2Cp_36%3A5000-&s=price-asc-rank&tag=offershunte0f-21",
+    "price": null,
     "list_price": null,
     "disc": 0
    }
