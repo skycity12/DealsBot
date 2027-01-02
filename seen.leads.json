@@ -16207,6 +16207,14 @@
   "B0HRQ5CFTF": {
    "price": 149.0,
    "t": 1798904760.0379064
+  },
+  "B0C1GZRNS8": {
+   "price": 281.0,
+   "t": 1798905026.7163653
+  },
+  "B0D9QVQXWT": {
+   "price": 234.0,
+   "t": 1798905039.7305415
   }
  },
  "fps": {
@@ -19998,12 +20006,12 @@
   "تروفال مقلاه جرانيت فاخره، مقاس 22، رمادي بسمك|299.00": 1798904121.8001533,
   "بلوفر محبوك للرجال من كوتون، مقاس xl|286.00": 1798904121.8001533,
   "المراعي لبن كامل الدسم 1 لتر بلاستيك|47.00": 1798904427.0791233,
-  "ديفاكتو قبعه صغيره قطنيه للرجال|149.00": 1798904736.8621716
+  "ديفاكتو قبعه صغيره قطنيه للرجال|149.00": 1798904736.8621716,
+  "شاحن سياره 36 وات 18 وات حد اقصي|281.00": 1798905020.7726705,
+  "تيشرت بولو بقصه ضيقه واكمام قصيره ورقبه بولو|234.00": 1798905020.7726705
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20202": 1798645827.245573,
-   "Deals3alMashy/20203": 1798645827.245573,
    "EgyDiscounts/14710": 1798646462.3781376,
    "AmazonEgyptOffers/24783": 1798646728.2900982,
    "EgyDiscounts/14711": 1798647030.998725,
@@ -20580,7 +20588,9 @@
    "Deals3alMashy/20375": 1798904121.8001533,
    "Deals3alMashy/20376": 1798904427.0791233,
    "Deals3alMashy/20377": 1798904736.8621716,
-   "Deals3alMashy/20378": 1798904736.8621716
+   "Deals3alMashy/20378": 1798904736.8621716,
+   "Mego_Reviews/35384": 1798905020.7726705,
+   "Deals3alMashy/20379": 1798905020.7726705
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22608,21 +22618,21 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 4320,
-    "lead_new.Mego_Reviews": 55,
-    "lead_read.Deals3alMashy": 4380,
-    "lead_new.Deals3alMashy": 47,
-    "lead_read.EgyDiscounts": 4247,
+    "lead_read.Mego_Reviews": 4340,
+    "lead_new.Mego_Reviews": 56,
+    "lead_read.Deals3alMashy": 4420,
+    "lead_new.Deals3alMashy": 48,
+    "lead_read.EgyDiscounts": 4266,
     "lead_new.EgyDiscounts": 28,
-    "lead_read.AmazonEgyptOffers": 4320,
+    "lead_read.AmazonEgyptOffers": 4340,
     "lead_new.AmazonEgyptOffers": 24,
     "direct_split": 60,
     "skip_on_channel": 60,
     "direct_skip_review": 6,
-    "direct_image_source": 66,
-    "lead_published.Mego_Reviews": 34,
-    "direct_single": 72,
-    "fb_skipped_cap": 76,
+    "direct_image_source": 68,
+    "lead_published.Mego_Reviews": 35,
+    "direct_single": 74,
+    "fb_skipped_cap": 78,
     "direct_image_source_split": 14,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 8,
@@ -22633,24 +22643,24 @@
     "direct_skip_duplicate_caption": 1,
     "lead_published.EgyDiscounts": 12,
     "lead_published.AmazonEgyptOffers": 10,
-    "lead_published.Deals3alMashy": 24,
+    "lead_published.Deals3alMashy": 25,
     "direct_skip_no_product": 2,
     "direct_image_none": 1,
     "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2027-01-02T17:46:09+02:00",
+   "at": "2027-01-02T17:50:50+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 40,
-    "lead_new.Deals3alMashy": 2,
+    "lead_new.Mego_Reviews": 1,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
-    "direct_grouped": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
     "fb_skipped_cap": 2,
-    "direct_single": 1,
+    "lead_read.Deals3alMashy": 40,
+    "lead_new.Deals3alMashy": 1,
+    "lead_published.Deals3alMashy": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -35254,6 +35264,14 @@
    "Deals3alMashy/20378": {
     "h": "b946ac802ee93cb1",
     "t": 1798904736.8621716
+   },
+   "Mego_Reviews/35384": {
+    "h": "0e8b0f3a76d2827a",
+    "t": 1798905020.7726705
+   },
+   "Deals3alMashy/20379": {
+    "h": "b360a6ea9ad5d7a8",
+    "t": 1798905020.7726705
    }
   },
   "done": {
@@ -57390,6 +57408,24 @@
       "price": 149.0
      }
     }
+   },
+   "Mego_Reviews/35384": {
+    "t": 1798905020.7726705,
+    "deals": {
+     "B0C1GZRNS8": {
+      "seg": "6d8bc0c90bea9d45",
+      "price": 281.0
+     }
+    }
+   },
+   "Deals3alMashy/20379": {
+    "t": 1798905020.7726705,
+    "deals": {
+     "B0D9QVQXWT": {
+      "seg": "b82f7d9b3c2f984c",
+      "price": 234.0
+     }
+    }
    }
   },
   "repairs": {
@@ -57435,28 +57471,6 @@
    }
   },
   "published": {
-   "4656": {
-    "fp": "جيلي للجسم من سويت اوبال 150 جرام|129.00",
-    "hash": "35322e922e80d787",
-    "t": 1798581931.0447054,
-    "asin": "B0GGJ714Q1",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0GGJ714Q1?tag=offershunte0f-21",
-    "price": 129.0,
-    "list_price": 475.0,
-    "disc": 72
-   },
-   "4657": {
-    "fp": "مرتبه ارضيه قابله للطي، سرير ضيوف مدمج ومحمول|1780.00",
-    "hash": "9e26162d001e4985",
-    "t": 1798582233.4021544,
-    "asin": "B0DSM226DF",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0DSM226DF?th=1&tag=offershunte0f-21",
-    "price": 1780.0,
-    "list_price": 2399.0,
-    "disc": 25
-   },
    "4658": {
     "fp": "خلاط احترافي مع مطحنه، سرعه 600 وات، سعه|1051.70",
     "hash": "f214ab78f2363124",
@@ -62934,6 +62948,28 @@
     "price": 149.0,
     "list_price": 199.0,
     "disc": 25
+   },
+   "5156": {
+    "fp": "شاحن سياره 36 وات 18 وات حد اقصي|281.00",
+    "hash": "4dfaf91c132a9b23",
+    "t": 1798905020.7726705,
+    "asin": "B0C1GZRNS8",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0C1GZRNS8?tag=offershunte0f-21",
+    "price": 281.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5157": {
+    "fp": "تيشرت بولو بقصه ضيقه واكمام قصيره ورقبه بولو|234.00",
+    "hash": "cb7b27047f397848",
+    "t": 1798905020.7726705,
+    "asin": "B0D9QVQXWT",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D9QVQXWT?th=1&psc=1&tag=offershunte0f-21",
+    "price": 234.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0,
@@ -85865,6 +85901,49 @@
    "price": 149.0,
    "t": 1798904736.8621716,
    "asin": "B0HRQ5CFTF"
+  },
+  "B0C1GZRNS8": {
+   "tokens": [
+    "شاحن",
+    "سياره",
+    "36",
+    "وات",
+    "18",
+    "وات",
+    "حد",
+    "اقصي",
+    "للمنفذ",
+    "مع",
+    "كابل",
+    "lightning",
+    "من",
+    "ldnio",
+    "موديل",
+    "c511q"
+   ],
+   "price": 281.0,
+   "t": 1798905020.7726705,
+   "asin": "B0C1GZRNS8"
+  },
+  "B0D9QVQXWT": {
+   "tokens": [
+    "تيشرت",
+    "بولو",
+    "بقصه",
+    "ضيقه",
+    "واكمام",
+    "قصيره",
+    "ورقبه",
+    "بولو",
+    "كاجوال",
+    "x2594az",
+    "للرجال",
+    "من",
+    "ديفاكتو"
+   ],
+   "price": 234.0,
+   "t": 1798905020.7726705,
+   "asin": "B0D9QVQXWT"
   }
  },
  "price_history": {
