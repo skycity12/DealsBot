@@ -11202,7 +11202,7 @@
   },
   "B0F8JGNHST": {
    "price": 150.0,
-   "t": 1798624247.6031528
+   "t": 1798890644.334476
   },
   "B08WJMM3N2": {
    "price": 135.0,
@@ -19464,7 +19464,7 @@
   "16 كجم اريال|865.00": 1798614330.1748316,
   "شنطه تبريد 8l من مينترا|152.00": 1798618530.6448295,
   "كيس احذيه للسفر شفاف من كيدزون|25.00": 1798621230.393103,
-  "مسحوق غسيل من فيلفيتا، جل برايحه العود الشرقي،|150.00": 1798624242.519486,
+  "مسحوق غسيل من فيلفيتا، جل برايحه العود الشرقي،|150.00": 1798890638.4333339,
   "طقم اواني طهي جرانيت 14 قطعه من master|4940.00": 1798626629.0220318,
   "مناشف الوجه اليوميه من ديلفا، 3 قطع، 150|28.00": 1798627530.899505,
   "sk 2304 ماكينه زبادي 7كوب|904.00": 1798627530.899505,
@@ -20397,7 +20397,10 @@
    "Mego_Reviews/35366": 1798889441.8765275,
    "EgyDiscounts/14805": 1798890039.609135,
    "Mego_Reviews/35367": 1798890321.20218,
-   "AmazonEgyptOffers/24919": 1798890321.20218
+   "AmazonEgyptOffers/24919": 1798890321.20218,
+   "Mego_Reviews/35368": 1798890638.4333339,
+   "AmazonEgyptOffers/24920": 1798890638.4333339,
+   "AmazonEgyptOffers/24921": 1798890638.4333339
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22425,21 +22428,21 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3340,
-    "lead_new.Mego_Reviews": 39,
-    "lead_read.Deals3alMashy": 3340,
+    "lead_read.Mego_Reviews": 3360,
+    "lead_new.Mego_Reviews": 40,
+    "lead_read.Deals3alMashy": 3360,
     "lead_new.Deals3alMashy": 2,
-    "lead_read.EgyDiscounts": 3316,
+    "lead_read.EgyDiscounts": 3335,
     "lead_new.EgyDiscounts": 15,
-    "lead_read.AmazonEgyptOffers": 3340,
-    "lead_new.AmazonEgyptOffers": 2,
+    "lead_read.AmazonEgyptOffers": 3360,
+    "lead_new.AmazonEgyptOffers": 4,
     "direct_split": 42,
-    "skip_on_channel": 24,
+    "skip_on_channel": 26,
     "direct_skip_review": 3,
-    "direct_image_source": 22,
-    "lead_published.Mego_Reviews": 26,
-    "direct_single": 29,
-    "fb_skipped_cap": 31,
+    "direct_image_source": 23,
+    "lead_published.Mego_Reviews": 27,
+    "direct_single": 30,
+    "fb_skipped_cap": 32,
     "direct_image_source_split": 13,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 4,
@@ -22452,20 +22455,21 @@
    }
   },
   "last_run": {
-   "at": "2027-01-02T13:46:12+02:00",
+   "at": "2027-01-02T13:50:54+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 1,
     "direct_image_source": 1,
     "lead_published.Mego_Reviews": 1,
     "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 1,
-    "skip_on_channel": 1
+    "lead_new.AmazonEgyptOffers": 2,
+    "skip_on_channel": 2
    }
   },
   "block_log": [
@@ -34729,6 +34733,18 @@
    "AmazonEgyptOffers/24919": {
     "h": "2916b2c9a741a4f7",
     "t": 1798890321.20218
+   },
+   "Mego_Reviews/35368": {
+    "h": "ed78aa18f29aef8c",
+    "t": 1798890638.4333339
+   },
+   "AmazonEgyptOffers/24920": {
+    "h": "24031df7e148fde1",
+    "t": 1798890638.4333339
+   },
+   "AmazonEgyptOffers/24921": {
+    "h": "dd56eff6bd4c4034",
+    "t": 1798890638.4333339
    }
   },
   "done": {
@@ -56095,6 +56111,33 @@
       "price": 29.0
      }
     }
+   },
+   "Mego_Reviews/35368": {
+    "t": 1798890638.4333339,
+    "deals": {
+     "B0F8JGNHST": {
+      "seg": "b102cdcffabb882a",
+      "price": 150.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24920": {
+    "t": 1798890638.4333339,
+    "deals": {
+     "B0CJJ7RX9G": {
+      "seg": "69042cf5bc001a8f",
+      "price": 1898.0
+     }
+    }
+   },
+   "AmazonEgyptOffers/24921": {
+    "t": 1798890638.4333339,
+    "deals": {
+     "B0F8JGNHST": {
+      "seg": "4c9358f873868ec4",
+      "price": 199.0
+     }
+    }
    }
   },
   "repairs": {
@@ -56134,17 +56177,6 @@
    }
   },
   "published": {
-   "4610": {
-    "fp": "بابيليس مكواه فرد الشعر سليك كنترول للنساء بتقنيه|3008.00",
-    "hash": "c73afbda061de6f5",
-    "t": 1798573828.7122772,
-    "asin": "B07W863RWR",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B07W863RWR?th=1&psc=1&tag=offershunte0f-21",
-    "price": 3008.0,
-    "list_price": 4531.0,
-    "disc": 33
-   },
    "4611": {
     "fp": "صحن عميق مصنوع من ستانلس ستيل بتصميم حديث|396.00",
     "hash": "9147c533f75d80d6",
@@ -61631,6 +61663,17 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0CRPRB97J?th=1&psc=1&tag=offershunte0f-21",
     "price": 144.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5110": {
+    "fp": "مسحوق غسيل من فيلفيتا، جل برايحه العود الشرقي،|150.00",
+    "hash": "61cf0ef3ecf4e7ea",
+    "t": 1798890638.4333339,
+    "asin": "B0F8JGNHST",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F8JGNHST?tag=offershunte0f-21",
+    "price": 150.0,
     "list_price": null,
     "disc": 0
    }
@@ -68687,7 +68730,7 @@
     "لتر"
    ],
    "price": 150.0,
-   "t": 1798624242.519486,
+   "t": 1798890638.4333339,
    "asin": "B0F8JGNHST"
   },
   "B07YF5RD8V": {
