@@ -5721,8 +5721,8 @@
    "t": 1796584883.211841
   },
   "B0GRBJNKP6": {
-   "price": 66999.0,
-   "t": 1798731330.8990495
+   "price": 64998.0,
+   "t": 1798906830.6134834
   },
   "B08WJMZHDY": {
    "price": 130.0,
@@ -20014,7 +20014,8 @@
   "شاحن سياره 36 وات 18 وات حد اقصي|281.00": 1798905020.7726705,
   "تيشرت بولو بقصه ضيقه واكمام قصيره ورقبه بولو|234.00": 1798905020.7726705,
   "سماعات اذن لاسلكيه حقيقيه هاي تون ws209 s3|1100.00": 1798905321.537145,
-  "حليب كامل الدسم من جهينه، 1 5 لتر|63.00": 1798905937.3360183
+  "حليب كامل الدسم من جهينه، 1 5 لتر|63.00": 1798905937.3360183,
+  "شاشه سامسونج 85 بوصه mini led 4k موديل|64998.00": 1798906822.354189
  },
  "leads": {
   "posts": {
@@ -20595,7 +20596,8 @@
    "Mego_Reviews/35385": 1798905321.537145,
    "Deals3alMashy/20380": 1798905321.537145,
    "Deals3alMashy/20381": 1798905937.3360183,
-   "EgyDiscounts/14816": 1798905937.3360183
+   "EgyDiscounts/14816": 1798905937.3360183,
+   "EgyDiscounts/14817": 1798906822.354189
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22623,30 +22625,30 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 4440,
+    "lead_read.Mego_Reviews": 4460,
     "lead_new.Mego_Reviews": 57,
-    "lead_read.Deals3alMashy": 4520,
+    "lead_read.Deals3alMashy": 4540,
     "lead_new.Deals3alMashy": 50,
-    "lead_read.EgyDiscounts": 4361,
-    "lead_new.EgyDiscounts": 29,
-    "lead_read.AmazonEgyptOffers": 4440,
+    "lead_read.EgyDiscounts": 4380,
+    "lead_new.EgyDiscounts": 30,
+    "lead_read.AmazonEgyptOffers": 4460,
     "lead_new.AmazonEgyptOffers": 24,
-    "direct_split": 62,
+    "direct_split": 65,
     "skip_on_channel": 62,
     "direct_skip_review": 7,
     "direct_image_source": 70,
     "lead_published.Mego_Reviews": 35,
-    "direct_single": 76,
-    "fb_skipped_cap": 79,
-    "direct_image_source_split": 14,
+    "direct_single": 77,
+    "fb_skipped_cap": 80,
+    "direct_image_source_split": 15,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 8,
     "direct_deferred_run_cap": 19,
     "direct_skip_fingerprint": 3,
     "direct_grouped": 8,
     "direct_edited_reprocess": 3,
-    "direct_skip_duplicate_caption": 1,
-    "lead_published.EgyDiscounts": 12,
+    "direct_skip_duplicate_caption": 3,
+    "lead_published.EgyDiscounts": 13,
     "lead_published.AmazonEgyptOffers": 10,
     "lead_published.Deals3alMashy": 27,
     "direct_skip_no_product": 2,
@@ -22655,14 +22657,20 @@
    }
   },
   "last_run": {
-   "at": "2027-01-02T18:15:38+02:00",
+   "at": "2027-01-02T18:20:40+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 3,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "direct_skip_duplicate_caption": 2,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -35288,6 +35296,10 @@
    "EgyDiscounts/14816": {
     "h": "792798808aad811c",
     "t": 1798905937.3360183
+   },
+   "EgyDiscounts/14817": {
+    "h": "dd3c0ecec8ae1f2b",
+    "t": 1798906822.354189
    }
   },
   "done": {
@@ -57482,6 +57494,23 @@
       "price": 65.0
      }
     }
+   },
+   "EgyDiscounts/14817": {
+    "t": 1798906822.354189,
+    "deals": {
+     "B0GRBJNKP6": {
+      "seg": "d1916b880b0d093f",
+      "price": 64998.0
+     },
+     "B0GRBM2ZRK": {
+      "seg": "a6f4a7bb606f22cf",
+      "price": 64998.0
+     },
+     "B0GRBND7VB": {
+      "seg": "ba1464d136f720ca",
+      "price": 64998.0
+     }
+    }
    }
   },
   "repairs": {
@@ -57527,17 +57556,6 @@
    }
   },
   "published": {
-   "4660": {
-    "fp": "سماعه راس لاسلكيه sd 1102 من سودو تعمل|499.00",
-    "hash": "bea5215bf76df635",
-    "t": 1798582548.3494766,
-    "asin": "B0D6WJDSDW",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0D6WJDSDW?th=1&tag=offershunte0f-21",
-    "price": 499.0,
-    "list_price": 599.0,
-    "disc": 16
-   },
    "4661": {
     "fp": null,
     "hash": "b5e41a2c065f215d",
@@ -63026,6 +63044,17 @@
     "price": 63.0,
     "list_price": 89.0,
     "disc": 29
+   },
+   "5160": {
+    "fp": "شاشه سامسونج 85 بوصه mini led 4k موديل|64998.00",
+    "hash": "9d2e4ca5846688c5",
+    "t": 1798906822.354189,
+    "asin": "B0GRBJNKP6",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0GRBJNKP6?th=1&tag=offershunte0f-21",
+    "price": 64998.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0,
@@ -83404,21 +83433,18 @@
   "B0GRBJNKP6": {
    "tokens": [
     "شاشه",
-    "سمارت",
-    "led",
-    "بحجم",
+    "سامسونج",
     "85",
     "بوصه",
-    "بدقه",
+    "mini",
+    "led",
     "4k",
+    "موديل",
     "ua85m70hauxeg",
-    "اصدار",
-    "2026",
-    "من",
-    "سامسونج"
+    "2026"
    ],
-   "price": 66999.0,
-   "t": 1798731326.3264666,
+   "price": 64998.0,
+   "t": 1798906822.354189,
    "asin": "B0GRBJNKP6"
   },
   "B0GP979QXV": {
