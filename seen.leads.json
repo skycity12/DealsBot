@@ -16187,6 +16187,14 @@
   "B06Y4G1X8N": {
    "price": 114.0,
    "t": 1798903838.2803853
+  },
+  "B0D9466H7D": {
+   "price": 299.0,
+   "t": 1798904128.3846798
+  },
+  "B0DT7G98LS": {
+   "price": 286.0,
+   "t": 1798904142.2521577
   }
  },
  "fps": {
@@ -19974,14 +19982,12 @@
   "جوهار طاوله كي خشبيه 2 ، بنفسجي، ib|899.00": 1798902321.7479892,
   "شراب كراميل من ماجيك، 700 جرام|109.00": 1798902622.5946202,
   "كيبورد ريد دراجون usb موديل k617 فيز ماجنتيك|1799.00": 1798902921.9723477,
-  "بنسه كهرباء مرنه d6 3 من تولسن، 115|114.00": 1798903833.773102
+  "بنسه كهرباء مرنه d6 3 من تولسن، 115|114.00": 1798903833.773102,
+  "تروفال مقلاه جرانيت فاخره، مقاس 22، رمادي بسمك|299.00": 1798904121.8001533,
+  "بلوفر محبوك للرجال من كوتون، مقاس xl|286.00": 1798904121.8001533
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20197": 1798644929.5842423,
-   "Deals3alMashy/20198": 1798644929.5842423,
-   "Deals3alMashy/20199": 1798644929.5842423,
-   "AmazonEgyptOffers/24781": 1798644929.5842423,
    "Deals3alMashy/20200": 1798645230.6475918,
    "Deals3alMashy/20201": 1798645230.6475918,
    "EgyDiscounts/14708": 1798645230.6475918,
@@ -20559,7 +20565,9 @@
    "AmazonEgyptOffers/24937": 1798902921.9723477,
    "AmazonEgyptOffers/24938": 1798902921.9723477,
    "Deals3alMashy/20372": 1798903231.3784385,
-   "Deals3alMashy/20373": 1798903833.773102
+   "Deals3alMashy/20373": 1798903833.773102,
+   "Deals3alMashy/20374": 1798904121.8001533,
+   "Deals3alMashy/20375": 1798904121.8001533
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22587,48 +22595,49 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 4260,
+    "lead_read.Mego_Reviews": 4280,
     "lead_new.Mego_Reviews": 55,
-    "lead_read.Deals3alMashy": 4260,
-    "lead_new.Deals3alMashy": 41,
-    "lead_read.EgyDiscounts": 4190,
+    "lead_read.Deals3alMashy": 4300,
+    "lead_new.Deals3alMashy": 44,
+    "lead_read.EgyDiscounts": 4209,
     "lead_new.EgyDiscounts": 28,
-    "lead_read.AmazonEgyptOffers": 4260,
+    "lead_read.AmazonEgyptOffers": 4280,
     "lead_new.AmazonEgyptOffers": 24,
     "direct_split": 60,
     "skip_on_channel": 60,
     "direct_skip_review": 6,
-    "direct_image_source": 61,
+    "direct_image_source": 63,
     "lead_published.Mego_Reviews": 34,
-    "direct_single": 68,
-    "fb_skipped_cap": 71,
+    "direct_single": 70,
+    "fb_skipped_cap": 73,
     "direct_image_source_split": 14,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 8,
-    "direct_deferred_run_cap": 18,
+    "direct_deferred_run_cap": 19,
     "direct_skip_fingerprint": 3,
     "direct_grouped": 7,
     "direct_edited_reprocess": 3,
     "direct_skip_duplicate_caption": 1,
     "lead_published.EgyDiscounts": 12,
     "lead_published.AmazonEgyptOffers": 10,
-    "lead_published.Deals3alMashy": 19,
+    "lead_published.Deals3alMashy": 21,
     "direct_skip_no_product": 2,
     "direct_image_none": 1,
     "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2027-01-02T17:30:47+02:00",
+   "at": "2027-01-02T17:35:52+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 1,
-    "direct_image_source": 1,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_read.Deals3alMashy": 40,
+    "lead_new.Deals3alMashy": 3,
+    "direct_image_source": 2,
+    "lead_published.Deals3alMashy": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
@@ -35212,6 +35221,14 @@
    "Deals3alMashy/20373": {
     "h": "e8ac4e61e058c440",
     "t": 1798903833.773102
+   },
+   "Deals3alMashy/20374": {
+    "h": "493cd52bdfeae478",
+    "t": 1798904121.8001533
+   },
+   "Deals3alMashy/20375": {
+    "h": "22808bd211385481",
+    "t": 1798904121.8001533
    }
   },
   "done": {
@@ -57303,6 +57320,24 @@
       "price": 114.0
      }
     }
+   },
+   "Deals3alMashy/20374": {
+    "t": 1798904121.8001533,
+    "deals": {
+     "B0D9466H7D": {
+      "seg": "4c5827d57f6e42da",
+      "price": 299.0
+     }
+    }
+   },
+   "Deals3alMashy/20375": {
+    "t": 1798904121.8001533,
+    "deals": {
+     "B0DT7G98LS": {
+      "seg": "35a512052176b408",
+      "price": 286.0
+     }
+    }
    }
   },
   "repairs": {
@@ -57348,28 +57383,6 @@
    }
   },
   "published": {
-   "4651": {
-    "fp": "طقم عشاء مصنوع من الزجاج يتضمن كوبين و3|368.00",
-    "hash": "58bf642dd19a3815",
-    "t": 1798581329.5622501,
-    "asin": "B0FRN772YC",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0FRN772YC?tag=offershunte0f-21",
-    "price": 368.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4652": {
-    "fp": "مروحه ستاند من كاسل من كاسل، لون ابيض،|1318.00",
-    "hash": "ec208a51aeae44a4",
-    "t": 1798581329.5622501,
-    "asin": "B091DJ8LC5",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B091DJ8LC5?tag=offershunte0f-21",
-    "price": 1318.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4653": {
     "fp": "بنص سعرها|768.00",
     "hash": "e79e3c09506a30a7",
@@ -62845,6 +62858,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B06Y4G1X8N?th=1&psc=1&tag=offershunte0f-21",
     "price": 114.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5151": {
+    "fp": "تروفال مقلاه جرانيت فاخره، مقاس 22، رمادي بسمك|299.00",
+    "hash": "b7f5e06e9b741543",
+    "t": 1798904121.8001533,
+    "asin": "B0D9466H7D",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D9466H7D?th=1&psc=1&tag=offershunte0f-21",
+    "price": 299.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5152": {
+    "fp": "بلوفر محبوك للرجال من كوتون، مقاس xl|286.00",
+    "hash": "d75e2afde597b165",
+    "t": 1798904121.8001533,
+    "asin": "B0DT7G98LS",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0DT7G98LS?th=1&psc=1&tag=offershunte0f-21",
+    "price": 286.0,
     "list_price": null,
     "disc": 0
    }
@@ -85723,6 +85758,36 @@
    "price": 114.0,
    "t": 1798903833.773102,
    "asin": "B06Y4G1X8N"
+  },
+  "B0D9466H7D": {
+   "tokens": [
+    "تروفال",
+    "مقلاه",
+    "جرانيت",
+    "فاخره",
+    "مقاس",
+    "22",
+    "رمادي",
+    "بسمك",
+    "مل"
+   ],
+   "price": 299.0,
+   "t": 1798904121.8001533,
+   "asin": "B0D9466H7D"
+  },
+  "B0DT7G98LS": {
+   "tokens": [
+    "بلوفر",
+    "محبوك",
+    "للرجال",
+    "من",
+    "كوتون",
+    "مقاس",
+    "xl"
+   ],
+   "price": 286.0,
+   "t": 1798904121.8001533,
+   "asin": "B0DT7G98LS"
   }
  },
  "price_history": {
