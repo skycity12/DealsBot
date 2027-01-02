@@ -5101,8 +5101,8 @@
    "t": 1797450332.673605
   },
   "B08WJL9LYJ": {
-   "price": 116.55,
-   "t": 1798414549.6515424
+   "price": 67.0,
+   "t": 1798888842.8436863
   },
   "B08WJJ61WM": {
    "price": 136.99,
@@ -18794,7 +18794,7 @@
   "شوكولاته داكنه بالبندق الفرعوني من ايفري مومنت|37.00": 1798185645.510418,
   "شاشه 43 بوصه led سمارت موديل h43k75ffx من|10999.00": 1798185928.8236141,
   "اقراص غساله الاطباق لودفيك الكل في واحد ماكس|247.00": 1798483831.0519624,
-  "فيبا نزلت|67.00": 1798631130.7737336,
+  "فيبا نزلت|67.00": 1798888837.2104135,
   "خزنه معدنيه كبيره cb 2 مع قفل ولوحه|1756.00": 1798189528.8584535,
   "جل ملابس ملون من فيلفيتا 3 لتر|120.00": 1798191328.5572748,
   "جهاز بدالات تمرين صغير بشاشه lcd لتمارين الذراعين|1530.00": 1798191328.5572748,
@@ -20375,7 +20375,9 @@
    "Mego_Reviews/35361": 1798887320.5165582,
    "Mego_Reviews/35362": 1798887642.345588,
    "Mego_Reviews/35363": 1798888217.9180803,
-   "EgyDiscounts/14803": 1798888529.5701308
+   "EgyDiscounts/14803": 1798888529.5701308,
+   "Mego_Reviews/35364": 1798888837.2104135,
+   "EgyDiscounts/14804": 1798888837.2104135
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22403,22 +22405,22 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3220,
-    "lead_new.Mego_Reviews": 35,
-    "lead_read.Deals3alMashy": 3220,
+    "lead_read.Mego_Reviews": 3240,
+    "lead_new.Mego_Reviews": 36,
+    "lead_read.Deals3alMashy": 3240,
     "lead_new.Deals3alMashy": 2,
-    "lead_read.EgyDiscounts": 3202,
-    "lead_new.EgyDiscounts": 12,
-    "lead_read.AmazonEgyptOffers": 3220,
+    "lead_read.EgyDiscounts": 3221,
+    "lead_new.EgyDiscounts": 13,
+    "lead_read.AmazonEgyptOffers": 3240,
     "lead_new.AmazonEgyptOffers": 1,
-    "direct_split": 28,
-    "skip_on_channel": 13,
+    "direct_split": 30,
+    "skip_on_channel": 15,
     "direct_skip_review": 3,
     "direct_image_source": 19,
-    "lead_published.Mego_Reviews": 22,
-    "direct_single": 22,
-    "fb_skipped_cap": 25,
-    "direct_image_source_split": 9,
+    "lead_published.Mego_Reviews": 23,
+    "direct_single": 23,
+    "fb_skipped_cap": 26,
+    "direct_image_source_split": 10,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 4,
     "direct_deferred_run_cap": 7,
@@ -22430,20 +22432,20 @@
    }
   },
   "last_run": {
-   "at": "2027-01-02T13:15:49+02:00",
+   "at": "2027-01-02T13:20:52+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_split": 2,
+    "direct_image_source_split": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "skip_on_channel": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 1,
-    "direct_split": 2,
-    "direct_image_source_split": 1,
-    "lead_published.EgyDiscounts": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
-    "direct_skip_review": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -34681,6 +34683,14 @@
    "EgyDiscounts/14803": {
     "h": "eaab32f23e9bc9ee",
     "t": 1798888529.5701308
+   },
+   "Mego_Reviews/35364": {
+    "h": "81bca40ce79dc48e",
+    "t": 1798888837.2104135
+   },
+   "EgyDiscounts/14804": {
+    "h": "8f65c4864abd44fc",
+    "t": 1798888837.2104135
    }
   },
   "done": {
@@ -55960,6 +55970,28 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35364": {
+    "t": 1798888837.2104135,
+    "deals": {
+     "B08WJL9LYJ": {
+      "seg": "c393d723555ee8fc",
+      "price": 67.0
+     },
+     "B08WJJG76M": {
+      "seg": "99510e2ff802dc89",
+      "price": null
+     }
+    }
+   },
+   "EgyDiscounts/14804": {
+    "t": 1798888837.2104135,
+    "deals": {
+     "B08WJL9LYJ": {
+      "seg": "7a651aff112769fa",
+      "price": 116.0
+     }
+    }
    }
   },
   "repairs": {
@@ -55999,17 +56031,6 @@
    }
   },
   "published": {
-   "4603": {
-    "fp": "مقلاه هواييه محموله كريسبي، 3 8 لتر، 4|11399.00",
-    "hash": "976d9df88e09db09",
-    "t": 1798572642.1820147,
-    "asin": "B0F99K7DS9",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0F99K7DS9?tag=offershunte0f-21",
-    "price": 11399.0,
-    "list_price": 19717.0,
-    "disc": 42
-   },
    "4604": {
     "fp": "ولاعه ميكانيكيه من سبيلويش مصنوعه من المعدن بتصميم|75.00",
     "hash": "43bab6668a8a65c5",
@@ -61498,6 +61519,17 @@
     "price": 3717.0,
     "list_price": 6400.0,
     "disc": 41
+   },
+   "5103": {
+    "fp": "فيبا نزلت|67.00",
+    "hash": "dfbb63693e7eabb6",
+    "t": 1798888837.2104135,
+    "asin": "B08WJL9LYJ",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B08WJL9LYJ?th=1&tag=offershunte0f-21",
+    "price": 67.0,
+    "list_price": null,
+    "disc": 0
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -70296,18 +70328,11 @@
   },
   "B08WJL9LYJ": {
    "tokens": [
-    "سايل",
-    "تنظيف",
-    "لجميع",
-    "الاغراض",
-    "من",
     "فيبا",
-    "كجم",
-    "برايحه",
-    "الليمون"
+    "نزلت"
    ],
-   "price": 116.55,
-   "t": 1798414539.890759,
+   "price": 67.0,
+   "t": 1798888837.2104135,
    "asin": "B08WJL9LYJ"
   },
   "B0CYY61S2V": {
