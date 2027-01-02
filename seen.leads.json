@@ -15979,6 +15979,14 @@
   "grp:bb737d0e24fc3787": {
    "price": 1.0,
    "t": 1798875327.0782132
+  },
+  "B077SMG73C": {
+   "price": 612.0,
+   "t": 1798875923.931234
+  },
+  "B0847R3J5D": {
+   "price": 2094.0,
+   "t": 1798875935.2812815
   }
  },
  "fps": {
@@ -19709,7 +19717,9 @@
   "قميص رجالي من فايروود|156.00": 1798841137.5130177,
   "زجاجه مياه بلاستيك تريتان سعه 800 مل من|122.00": 1798842020.0309331,
   "مشترك كهربي 4 عيون 2 شوكو 2 يونيفرسال|299.00": 1798874718.9567635,
-  "خلاط متعدد الاغراض 4 1 350 وات 1|1782.00": 1798874718.9567635
+  "خلاط متعدد الاغراض 4 1 350 وات 1|1782.00": 1798874718.9567635,
+  "فنش ملح لغسالات الاطباق 2 كجم|612.00": 1798875918.9183896,
+  "زيت موتور ليكوي مولي سبيشيال تك aa 5w|2094.00": 1798875918.9183896
  },
  "leads": {
   "posts": {
@@ -20278,7 +20288,9 @@
    "Mego_Reviews/35342": 1798874718.9567635,
    "Mego_Reviews/35343": 1798874718.9567635,
    "Mego_Reviews/35344": 1798875021.0736606,
-   "Mego_Reviews/35345": 1798875321.7895956
+   "Mego_Reviews/35345": 1798875321.7895956,
+   "Mego_Reviews/35346": 1798875918.9183896,
+   "Mego_Reviews/35347": 1798875918.9183896
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22306,21 +22318,21 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 2360,
-    "lead_new.Mego_Reviews": 15,
-    "lead_read.Deals3alMashy": 2360,
+    "lead_read.Mego_Reviews": 2380,
+    "lead_new.Mego_Reviews": 17,
+    "lead_read.Deals3alMashy": 2380,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 2360,
+    "lead_read.EgyDiscounts": 2380,
     "lead_new.EgyDiscounts": 0,
-    "lead_read.AmazonEgyptOffers": 2360,
+    "lead_read.AmazonEgyptOffers": 2380,
     "lead_new.AmazonEgyptOffers": 1,
     "direct_split": 10,
     "skip_on_channel": 4,
     "direct_skip_review": 2,
-    "direct_image_source": 5,
-    "lead_published.Mego_Reviews": 6,
-    "direct_single": 5,
-    "fb_skipped_cap": 5,
+    "direct_image_source": 7,
+    "lead_published.Mego_Reviews": 8,
+    "direct_single": 7,
+    "fb_skipped_cap": 7,
     "direct_image_source_split": 2,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 1,
@@ -22330,10 +22342,14 @@
    }
   },
   "last_run": {
-   "at": "2027-01-02T09:40:24+02:00",
+   "at": "2027-01-02T09:45:46+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 2,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 20,
@@ -34471,6 +34487,14 @@
    "Mego_Reviews/35345": {
     "h": "e5cbfc485f026bfa",
     "t": 1798875321.7895956
+   },
+   "Mego_Reviews/35346": {
+    "h": "d11fd472d5de671b",
+    "t": 1798875918.9183896
+   },
+   "Mego_Reviews/35347": {
+    "h": "c1d4468b588b09b8",
+    "t": 1798875918.9183896
    }
   },
   "done": {
@@ -55488,6 +55512,24 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35346": {
+    "t": 1798875918.9183896,
+    "deals": {
+     "B077SMG73C": {
+      "seg": "a0a451d4617d17e3",
+      "price": 612.0
+     }
+    }
+   },
+   "Mego_Reviews/35347": {
+    "t": 1798875918.9183896,
+    "deals": {
+     "B0847R3J5D": {
+      "seg": "278229a858b46d28",
+      "price": 2094.0
+     }
+    }
    }
   },
   "repairs": {
@@ -55527,28 +55569,6 @@
    }
   },
   "published": {
-   "4582": {
-    "fp": null,
-    "hash": "45da23628b425b1e",
-    "t": 1798569326.6390226,
-    "asin": "grp:b1e5be4e995ff907",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=Corona&rh=p_6%3AA1ZVRGNO5AYLOV&s=price-asc-rank&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
-   "4583": {
-    "fp": "كريم مضاد للقشره من بندولين 150 مل|107.00",
-    "hash": "e1fdf3c112883b98",
-    "t": 1798569627.948154,
-    "asin": "B0BSH33PW7",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0BSH33PW7?tag=offershunte0f-21",
-    "price": 107.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4584": {
     "fp": "شامبو بندولي 65 مل|48.00",
     "hash": "c5e00116be68f342",
@@ -61026,6 +61046,28 @@
     "price": null,
     "list_price": null,
     "disc": 0
+   },
+   "5082": {
+    "fp": "فنش ملح لغسالات الاطباق 2 كجم|612.00",
+    "hash": "0b9bd0b94924c857",
+    "t": 1798875918.9183896,
+    "asin": "B077SMG73C",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B077SMG73C?th=1&tag=offershunte0f-21",
+    "price": 612.0,
+    "list_price": 720.0,
+    "disc": 15
+   },
+   "5083": {
+    "fp": "زيت موتور ليكوي مولي سبيشيال تك aa 5w|2094.00",
+    "hash": "a1e87704c433655d",
+    "t": 1798875918.9183896,
+    "asin": "B0847R3J5D",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0847R3J5D?tag=offershunte0f-21",
+    "price": 2094.0,
+    "list_price": 2800.0,
+    "disc": 25
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -83098,6 +83140,36 @@
    "price": 1782.0,
    "t": 1798874718.9567635,
    "asin": "B0DVRLHJ9N"
+  },
+  "B077SMG73C": {
+   "tokens": [
+    "فنش",
+    "ملح",
+    "لغسالات",
+    "الاطباق",
+    "كجم"
+   ],
+   "price": 612.0,
+   "t": 1798875918.9183896,
+   "asin": "B077SMG73C"
+  },
+  "B0847R3J5D": {
+   "tokens": [
+    "زيت",
+    "موتور",
+    "ليكوي",
+    "مولي",
+    "سبيشيال",
+    "تك",
+    "aa",
+    "5w",
+    "30",
+    "لتر",
+    "7616"
+   ],
+   "price": 2094.0,
+   "t": 1798875918.9183896,
+   "asin": "B0847R3J5D"
   }
  },
  "price_history": {
