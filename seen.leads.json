@@ -16027,6 +16027,14 @@
   "B0GRBM2ZRK": {
    "price": 39999.0,
    "t": 1798883476.4981003
+  },
+  "B0D9W4RK25": {
+   "price": 6384.0,
+   "t": 1798883725.2634964
+  },
+  "B00UEMFGJO": {
+   "price": 30.0,
+   "t": 1798883740.081406
   }
  },
  "fps": {
@@ -19765,7 +19773,9 @@
   "خلاط يدوي تانك مع وعاء سعه 600 مل|1299.00": 1798881620.901061,
   "شنطه تبريد 8l من مينترا|163.00": 1798883118.0353053,
   "جاكيت اولادي من اندورا|307.00": 1798883118.0353053,
-  "ضمان سنتين الشاشه 4k uhd 3840 2160 بمعدل|39999.00": 1798883424.0837126
+  "ضمان سنتين الشاشه 4k uhd 3840 2160 بمعدل|39999.00": 1798883424.0837126,
+  "مقلاه هواييه xl من فيليبس، 6 2 لتر،|6384.00": 1798883720.8082254,
+  "سكر ابيض من الضحي 1 كجم|30.00": 1798883720.8082254
  },
  "leads": {
   "posts": {
@@ -20339,7 +20349,10 @@
    "Mego_Reviews/35353": 1798883118.0353053,
    "Mego_Reviews/35354": 1798883424.0837126,
    "Mego_Reviews/35355": 1798883424.0837126,
-   "EgyDiscounts/14796": 1798883424.0837126
+   "EgyDiscounts/14796": 1798883424.0837126,
+   "Mego_Reviews/35357": 1798883720.8082254,
+   "Mego_Reviews/35358": 1798883720.8082254,
+   "EgyDiscounts/14797": 1798883720.8082254
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22367,50 +22380,49 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 2880,
-    "lead_new.Mego_Reviews": 27,
-    "lead_read.Deals3alMashy": 2880,
+    "lead_read.Mego_Reviews": 2900,
+    "lead_new.Mego_Reviews": 29,
+    "lead_read.Deals3alMashy": 2900,
     "lead_new.Deals3alMashy": 0,
-    "lead_read.EgyDiscounts": 2879,
-    "lead_new.EgyDiscounts": 4,
-    "lead_read.AmazonEgyptOffers": 2880,
+    "lead_read.EgyDiscounts": 2898,
+    "lead_new.EgyDiscounts": 7,
+    "lead_read.AmazonEgyptOffers": 2900,
     "lead_new.AmazonEgyptOffers": 1,
-    "direct_split": 20,
-    "skip_on_channel": 6,
+    "direct_split": 22,
+    "skip_on_channel": 8,
     "direct_skip_review": 2,
-    "direct_image_source": 13,
-    "lead_published.Mego_Reviews": 17,
-    "direct_single": 13,
-    "fb_skipped_cap": 16,
-    "direct_image_source_split": 6,
+    "direct_image_source": 14,
+    "lead_published.Mego_Reviews": 18,
+    "direct_single": 15,
+    "fb_skipped_cap": 18,
+    "direct_image_source_split": 7,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 2,
-    "direct_deferred_run_cap": 5,
+    "direct_deferred_run_cap": 7,
     "direct_skip_fingerprint": 1,
     "direct_grouped": 5,
     "direct_edited_reprocess": 1,
     "direct_skip_duplicate_caption": 1,
-    "lead_published.EgyDiscounts": 1
+    "lead_published.EgyDiscounts": 2
    }
   },
   "last_run": {
-   "at": "2027-01-02T11:51:27+02:00",
+   "at": "2027-01-02T11:55:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 2,
-    "direct_split": 4,
-    "skip_on_channel": 1,
-    "direct_skip_duplicate_product": 1,
-    "direct_image_source": 2,
+    "direct_image_source": 1,
     "lead_published.Mego_Reviews": 1,
-    "direct_grouped": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "skip_on_channel": 2,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 3,
+    "direct_split": 2,
+    "direct_image_source_split": 1,
     "lead_published.EgyDiscounts": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
     "direct_deferred_run_cap": 2,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
@@ -34589,6 +34601,18 @@
    "EgyDiscounts/14796": {
     "h": "c02b0717c3648520",
     "t": 1798883424.0837126
+   },
+   "Mego_Reviews/35357": {
+    "h": "786f8b004d7e9da0",
+    "t": 1798883720.8082254
+   },
+   "Mego_Reviews/35358": {
+    "h": "8d8b089b80cd7196",
+    "t": 1798883720.8082254
+   },
+   "EgyDiscounts/14797": {
+    "h": "67c9f7aaccf54206",
+    "t": 1798883720.8082254
    }
   },
   "done": {
@@ -55721,6 +55745,42 @@
       "price": 39999.0
      }
     }
+   },
+   "Mego_Reviews/35357": {
+    "t": 1798883720.8082254,
+    "deals": {
+     "B0D9W4RK25": {
+      "seg": "88b99b9246b93e45",
+      "price": 6384.0
+     }
+    }
+   },
+   "Mego_Reviews/35358": {
+    "t": 1798883720.8082254,
+    "deals": {
+     "B0H8ZRRZXV": {
+      "seg": "2360424799b13c5b",
+      "price": 36.5
+     }
+    }
+   },
+   "EgyDiscounts/14797": {
+    "t": 1798883720.8082254,
+    "deals": {
+     "B0GRBND7VB": {
+      "seg": "41a2971810a1dfef",
+      "price": 26999.0
+     }
+    }
+   },
+   "EgyDiscounts/14798": {
+    "t": 1798883720.8082254,
+    "deals": {
+     "B00UEMFGJO": {
+      "seg": "7fa4ab06a1237607",
+      "price": 30.0
+     }
+    }
    }
   },
   "repairs": {
@@ -55760,28 +55820,6 @@
    }
   },
   "published": {
-   "4594": {
-    "fp": "حلاوه طحينيه من الميزان، 900 جرام|129.00",
-    "hash": "236adb9d05f8a0f6",
-    "t": 1798571152.7771802,
-    "asin": "B0BTMJ6S8J",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0BTMJ6S8J?psc=1&tag=offershunte0f-21",
-    "price": 129.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4595": {
-    "fp": null,
-    "hash": "e365bb9753a9d8b3",
-    "t": 1798571433.6353428,
-    "asin": "grp:250fc289357e6594",
-    "img": "source",
-    "link": "https://www.amazon.eg/s?k=Daria&rh=p_n_deal_type%3A26901035031&tag=offershunte0f-21",
-    "price": null,
-    "list_price": null,
-    "disc": 0
-   },
    "4596": {
     "fp": "طقم طاسات قلي تفلون من تروفال 4 قطع،|731.00",
     "hash": "d794d8be1ad6e214",
@@ -61257,6 +61295,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0GRBM2ZRK?th=1&tag=offershunte0f-21",
     "price": 39999.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5094": {
+    "fp": "مقلاه هواييه xl من فيليبس، 6 2 لتر،|6384.00",
+    "hash": "7b5441583582500a",
+    "t": 1798883720.8082254,
+    "asin": "B0D9W4RK25",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0D9W4RK25?tag=offershunte0f-21",
+    "price": 6384.0,
+    "list_price": 9540.0,
+    "disc": 33
+   },
+   "5095": {
+    "fp": "سكر ابيض من الضحي 1 كجم|30.00",
+    "hash": "6f4a5d0402136273",
+    "t": 1798883720.8082254,
+    "asin": "B00UEMFGJO",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B00UEMFGJO?tag=offershunte0f-21",
+    "price": 30.0,
     "list_price": null,
     "disc": 0
    }
@@ -83458,6 +83518,48 @@
    "price": 39999.0,
    "t": 1798883424.0837126,
    "asin": "B0GRBM2ZRK"
+  },
+  "B0D9W4RK25": {
+   "tokens": [
+    "مقلاه",
+    "هواييه",
+    "xl",
+    "من",
+    "فيليبس",
+    "لتر",
+    "1700",
+    "واط",
+    "نافذه",
+    "طهي",
+    "شفافه",
+    "16",
+    "وظيفه",
+    "طهي",
+    "شاشه",
+    "لمس",
+    "تقنيه",
+    "رابيد",
+    "اير",
+    "بلس",
+    "اسود",
+    "na332",
+    "00"
+   ],
+   "price": 6384.0,
+   "t": 1798883720.8082254,
+   "asin": "B0D9W4RK25"
+  },
+  "B00UEMFGJO": {
+   "tokens": [
+    "سكر",
+    "ابيض",
+    "من",
+    "الضحي",
+    "كجم"
+   ],
+   "price": 30.0,
+   "t": 1798883720.8082254,
+   "asin": "B00UEMFGJO"
   }
  },
  "price_history": {
