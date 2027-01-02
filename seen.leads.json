@@ -16103,6 +16103,14 @@
   "grp:16b8055fac96e87b": {
    "price": 1.0,
    "t": 1798893657.3154373
+  },
+  "B0834LKGBT": {
+   "price": 1067.0,
+   "t": 1798893942.4967017
+  },
+  "B0869BCJV1": {
+   "price": 219.0,
+   "t": 1798893953.1944323
   }
  },
  "fps": {
@@ -19863,12 +19871,12 @@
   "منديل وجه بابيا 4 طبقات 500 6 عبوه|169.00": 1798892726.1538012,
   "دراجه m8 gb للاطفال بعمر 10 سنوات، مقاس|2314.00": 1798893023.0361,
   "غلايه زجاجيه باللمس امنه من تانك، بسعه 1|1798.00": 1798893319.3442874,
-  "حقيبه سروال بامبرز، مقاس 6 مع غسول بزيت|839.00": 1798893637.4610186
+  "حقيبه سروال بامبرز، مقاس 6 مع غسول بزيت|839.00": 1798893637.4610186,
+  "سماعات بلوتوث لاسلكيه wiwu p40 thunder|1067.00": 1798893936.288607,
+  "شفرات حلاقه جيليت بلو 2 بلس للاستعمال مره|219.00": 1798893936.288607
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20166": 1798634724.7370677,
-   "Deals3alMashy/20167": 1798634724.7370677,
    "Deals3alMashy/20168": 1798635032.8588333,
    "EgyDiscounts/14700": 1798635032.8588333,
    "EgyDiscounts/14704": 1798635032.8588333,
@@ -20454,7 +20462,11 @@
    "Deals3alMashy/20346": 1798893637.4610186,
    "Deals3alMashy/20347": 1798893637.4610186,
    "AmazonEgyptOffers/24928": 1798893637.4610186,
-   "AmazonEgyptOffers/24929": 1798893637.4610186
+   "AmazonEgyptOffers/24929": 1798893637.4610186,
+   "Mego_Reviews/35372": 1798893936.288607,
+   "Mego_Reviews/35373": 1798893936.288607,
+   "Deals3alMashy/20348": 1798893936.288607,
+   "Deals3alMashy/20349": 1798893936.288607
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22482,21 +22494,21 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3560,
-    "lead_new.Mego_Reviews": 43,
-    "lead_read.Deals3alMashy": 3560,
-    "lead_new.Deals3alMashy": 11,
-    "lead_read.EgyDiscounts": 3525,
+    "lead_read.Mego_Reviews": 3580,
+    "lead_new.Mego_Reviews": 45,
+    "lead_read.Deals3alMashy": 3580,
+    "lead_new.Deals3alMashy": 13,
+    "lead_read.EgyDiscounts": 3544,
     "lead_new.EgyDiscounts": 18,
-    "lead_read.AmazonEgyptOffers": 3560,
+    "lead_read.AmazonEgyptOffers": 3580,
     "lead_new.AmazonEgyptOffers": 14,
     "direct_split": 42,
-    "skip_on_channel": 36,
+    "skip_on_channel": 37,
     "direct_skip_review": 3,
-    "direct_image_source": 34,
-    "lead_published.Mego_Reviews": 29,
-    "direct_single": 39,
-    "fb_skipped_cap": 43,
+    "direct_image_source": 36,
+    "lead_published.Mego_Reviews": 30,
+    "direct_single": 41,
+    "fb_skipped_cap": 45,
     "direct_image_source_split": 13,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 4,
@@ -22507,28 +22519,28 @@
     "direct_skip_duplicate_caption": 1,
     "lead_published.EgyDiscounts": 9,
     "lead_published.AmazonEgyptOffers": 5,
-    "lead_published.Deals3alMashy": 3,
-    "direct_skip_no_product": 1
+    "lead_published.Deals3alMashy": 4,
+    "direct_skip_no_product": 2
    }
   },
   "last_run": {
-   "at": "2027-01-02T14:41:06+02:00",
+   "at": "2027-01-02T14:46:00+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
-    "skip_on_channel": 3,
+    "lead_new.Mego_Reviews": 2,
+    "direct_skip_no_product": 1,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 1,
-    "direct_single": 1,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
     "fb_skipped_cap": 2,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 2,
+    "skip_on_channel": 1,
+    "lead_published.Deals3alMashy": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_grouped": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -34892,6 +34904,22 @@
    "AmazonEgyptOffers/24929": {
     "h": "bdca89fd9f10a704",
     "t": 1798893637.4610186
+   },
+   "Mego_Reviews/35372": {
+    "h": "5489c4be3fd56cc6",
+    "t": 1798893936.288607
+   },
+   "Mego_Reviews/35373": {
+    "h": "efdd2ed71b2551e1",
+    "t": 1798893936.288607
+   },
+   "Deals3alMashy/20348": {
+    "h": "3103133148899ca6",
+    "t": 1798893936.288607
+   },
+   "Deals3alMashy/20349": {
+    "h": "6af9bd2212843b5e",
+    "t": 1798893936.288607
    }
   },
   "done": {
@@ -56474,6 +56502,33 @@
       "price": null
      }
     }
+   },
+   "Mego_Reviews/35373": {
+    "t": 1798893936.288607,
+    "deals": {
+     "B0834LKGBT": {
+      "seg": "e73dc0a35251b7b5",
+      "price": 1067.0
+     }
+    }
+   },
+   "Deals3alMashy/20348": {
+    "t": 1798893936.288607,
+    "deals": {
+     "B0GRBND7VB": {
+      "seg": "df0bb062330bf972",
+      "price": 26999.0
+     }
+    }
+   },
+   "Deals3alMashy/20349": {
+    "t": 1798893936.288607,
+    "deals": {
+     "B0869BCJV1": {
+      "seg": "f496c66868a5170a",
+      "price": 219.0
+     }
+    }
    }
   },
   "repairs": {
@@ -56513,28 +56568,6 @@
    }
   },
   "published": {
-   "4622": {
-    "fp": "ل تقشير وتنعيم وترطيب الجسم بزبده الشيا 225|86.00",
-    "hash": "5904ca3a12c9baa9",
-    "t": 1798576829.0942628,
-    "asin": "B0FJRSK81N",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0FJRSK81N?tag=offershunte0f-21",
-    "price": 86.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4623": {
-    "fp": "ل ترطيب عميق واشراقه للجسم بزبده الشيا 250|91.00",
-    "hash": "68ab0cb9376d9126",
-    "t": 1798577130.2393699,
-    "asin": "B0F7XS13P4",
-    "img": "source-split",
-    "link": "https://www.amazon.eg/dp/B0F7XS13P4?tag=offershunte0f-21",
-    "price": 91.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4624": {
     "fp": "مرطب للجسم بزبده الشيا والجلسرين|70.00",
     "hash": "50e6f3693495b4eb",
@@ -62012,6 +62045,28 @@
     "price": null,
     "list_price": null,
     "disc": 0
+   },
+   "5122": {
+    "fp": "سماعات بلوتوث لاسلكيه wiwu p40 thunder|1067.00",
+    "hash": "b36e3a43ff382bde",
+    "t": 1798893936.288607,
+    "asin": "B0834LKGBT",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0834LKGBT?tag=offershunte0f-21",
+    "price": 1067.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5123": {
+    "fp": "شفرات حلاقه جيليت بلو 2 بلس للاستعمال مره|219.00",
+    "hash": "1c05807bec4b1f02",
+    "t": 1798893936.288607,
+    "asin": "B0869BCJV1",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0869BCJV1?th=1&tag=offershunte0f-21",
+    "price": 219.0,
+    "list_price": 322.0,
+    "disc": 31
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -84514,6 +84569,39 @@
    "price": 839.0,
    "t": 1798893637.4610186,
    "asin": "B0976ZNNPR"
+  },
+  "B0834LKGBT": {
+   "tokens": [
+    "سماعات",
+    "بلوتوث",
+    "لاسلكيه",
+    "wiwu",
+    "p40",
+    "thunder"
+   ],
+   "price": 1067.0,
+   "t": 1798893936.288607,
+   "asin": "B0834LKGBT"
+  },
+  "B0869BCJV1": {
+   "tokens": [
+    "شفرات",
+    "حلاقه",
+    "جيليت",
+    "بلو",
+    "بلس",
+    "للاستعمال",
+    "مره",
+    "واحده",
+    "شفره",
+    "15",
+    "شفرات",
+    "حلاقه",
+    "مجانيه"
+   ],
+   "price": 219.0,
+   "t": 1798893936.288607,
+   "asin": "B0869BCJV1"
   }
  },
  "price_history": {
