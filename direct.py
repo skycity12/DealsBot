@@ -2045,6 +2045,69 @@ def _published_this_hour(book, tz, now):
                if isinstance(rec, dict) and float(rec.get("t") or 0) >= hour_start)
 
 
+# ---------- importance ranking + daily distribution (owner, Jan 2 2027) ----------
+# Replaces open publishing: at most 30 posts/day, spread over the
+# non-quiet hours, most important first. Importance points:
+#   discount % (x0.5) + saving in EGP (log scale, capped)
+#   + price drop vs observed history (x2, strongest signal)
+#   + category weight (electronics/appliances > consumables)
+# Quotas (Cairo): 07-12 one/hour, 13-23 two/hour, 00-01 one/hour
+# = 6 + 22 + 2 = 30. Over-quota deals are deferred unread and retry
+# on later runs until the normal age limit discards them.
+_CATEGORY_WEIGHTS = [
+    (12, ("شاشة", "تلفزيون", "لابتوب", "موبايل", "ايفون", "ثلاجة", "غسالة",
+          "تكييف", "بلايستيشن", "تابلت", "ساعة ذكية")),
+    (8, ("خلاط", "مكنسة", "اير فراير", "قلاية", "ميكروويف", "سماعة",
+         "عجان", "سخان", "مروحة", "كاميرا")),
+    (3, ("شوكولاتة", "قهوة", "شاي", "سناكس", "حفاضات", "مناديل", "شامبو")),
+]
+
+def _ranking_cfg(s):
+    r = s.get("direct_ranking") or {}
+    return r if r.get("enabled") else None
+
+def importance_score(s, seen, asin, title, price, list_price, condition,
+                     seg_text, grouped):
+    if grouped:
+        m = re.search(r"(?:خصم|تخفيض)\s*(\d{1,3})\s*[%٪]", seg_text or "")
+        pct = int(m.group(1)) if m else 0
+        coupon = bool(re.search(r"كوبون|coupon|كود\s*خصم", seg_text or "", re.I))
+        return pct * 0.8 + (15 if coupon else 0)
+    disc = (1 - price / list_price) * 100 if price and list_price and list_price > price else 0.0
+    saving = (list_price - price) if price and list_price and list_price > price else 0.0
+    score = disc * 0.5 + (min(45.0, math.log10(saving + 1) * 14) if saving else 0)
+    if condition:
+        score += 5
+    hist = _history_prices(seen, asin, title) if price else []
+    if hist:
+        ordered = sorted(hist)
+        median = ordered[len(ordered) // 2]
+        drop = (1 - price / median) * 100 if median else 0.0
+        score += max(0.0, drop) * 2 + (20 if price <= ordered[0] * 1.02 else 0)
+    low = (title or "").lower()
+    for weight, words in _CATEGORY_WEIGHTS:
+        if any(w in low for w in words):
+            score += weight
+            break
+    return score
+
+def _hour_quota(r, hour):
+    quotas = r.get("hourly_quotas") or {}
+    if str(hour) in quotas:
+        return int(quotas[str(hour)])
+    if 13 <= hour <= 23:
+        return 2
+    if 7 <= hour <= 12 or hour in (0, 1):
+        return 1
+    return 0
+
+def _published_today(book, tz, now):
+    day_start = datetime.fromtimestamp(now, tz).replace(
+        hour=0, minute=0, second=0, microsecond=0).timestamp()
+    return sum(1 for rec in (book.get("published") or {}).values()
+               if isinstance(rec, dict) and float(rec.get("t") or 0) >= day_start)
+
+
 
 def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None):
     """Read the lead channels once and publish what is new. Never raises a post's
@@ -2073,7 +2136,7 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
     # never queued for a morning burst.
     quiet_now = weekly.in_quiet_hours(now_l, s.get("quiet_hours"))
     _cleanup_book(book, seen, now)
-    if _quality_cfg(s):
+    if _quality_cfg(s) or _ranking_cfg(s):
         _seed_price_history(seen)
     repair_known_posts(sc, s, book, now)
     repair_image_posts(sc, s, book, now)
@@ -2113,6 +2176,7 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
     posted_run, posted_keys, posted_sigs, failures, published = set(), set(), [], 0, 0
     posted_hashes = set()
     print(f"[direct] channels={chans} max_age={max_age / 60:.0f}min per_run={per_run}")
+    all_candidates = []
     for ch in chans:
         try:
             if fetch is _fetch:
@@ -2123,311 +2187,364 @@ def run(sc, s, seen, ctx, fetch=None, resolver=None, sleep=time.sleep, now=None)
         except Exception as e:
             print(f"[direct] {ch}: {e}")
             continue
-        candidates, edited = [], set()
+        candidates = []
         for p in posts:
             pid, phash = p["pid"], _post_hash(p)
             stored = _stored_hash(book, pid)
             if pid not in book["posts"]:
-                candidates.append(p)                 # new, or a retry not yet done
+                candidates.append(p)
             elif stored is None:
-                book["hashes"][pid] = {"h": phash, "t": now}   # legacy: adopt, don't redo
+                book["hashes"][pid] = {"h": phash, "t": now}
             elif stored != phash:
-                candidates.append(p)                 # edited since it was read
-                edited.add(pid)
+                candidates.append(p)
                 sc.bump(ctx, "direct_edited_reprocess")
         print(f"[direct] {ch}: {len(posts)} posts read, {len(candidates)} new/edited")
         sc.bump(ctx, f"lead_read.{ch}", len(posts))
         sc.bump(ctx, f"lead_new.{ch}", len(candidates))
-        for p in sorted(candidates, key=lambda x: x["time"]):
-            pid, phash = p["pid"], _post_hash(p)
-
-            def mark_read():
-                book["posts"][pid] = now
-                book["hashes"][pid] = {"h": phash, "t": now}
-                quiet_held.pop(pid, None)
-
-            if quiet_now or pid in quiet_held:
-                # discard permanently: no posting in quiet hours and no
-                # backlog afterwards (legacy quiet-held posts included)
-                sc.bump(ctx, "direct_skip_quiet")
-                mark_read()
-                continue
-            if p["time"] and now - p["time"] > max_age:
-                sc.bump(ctx, "direct_skip_old")
-                mark_read()
-                continue
+        all_candidates.extend(candidates)
+    # Importance ranking (owner, Jan 2 2027): most important first.
+    if _ranking_cfg(s) and not quiet_now:
+        def _post_score(p):
             try:
-                deals, reasons = classify_posts(p["urls"], s, resolver)
+                deals, _r = classify_posts(p["urls"], s, resolver)
                 if not deals:
-                    sc.bump(ctx, "direct_skip_no_product")
-                    print(f"[direct] {pid}: no product link ({', '.join(sorted(reasons)) or 'none'})")
-                    mark_read()
-                    continue
-                if len(deals) > 1:
-                    sc.bump(ctx, "direct_split", len(deals))
-                segments = split_segments(p["lines"], deals)
-                complete = True
-                for deal, seg_lines in zip(deals, segments):
+                    return -1.0
+                segs = split_segments(p["lines"], deals)
+                best = -1.0
+                for deal, seg_lines in zip(deals, segs):
                     grouped = deal["kind"] == "grouped"
-                    asin = deal["key"]          # dedup key: ASIN, or grp:<hash>
-                    seg_text = "\n".join(seg_lines)
-                    seg_hash = hashlib.sha1(
-                        (asin + "\n" + seg_text + "\n" + str(deal.get("url") or ""))
-                        .encode("utf-8", "replace")).hexdigest()[:16]
-                    if _done_seg(book, pid, asin) == seg_hash:
-                        continue                # this exact deal already has an outcome
                     title = read_title(seg_lines) or fallback_title(seg_lines, grouped)
-                    price, list_price, condition = read_price(seg_text)
+                    price, list_price, condition = read_price("\n".join(seg_lines))
                     if grouped:
-                        # no single price speaks for a collection; per-item prices stay
-                        # in the description lines, the card carries no invented price
                         price = list_price = condition = None
-                    if not title:
-                        sc.bump(ctx, "direct_skip_no_title")
-                        print(f"[direct] {pid}: {asin} has no readable name -> skipped")
+                    best = max(best, importance_score(
+                        s, seen, deal["key"], title, price, list_price,
+                        condition, "\n".join(seg_lines), grouped))
+                return best
+            except Exception:
+                return -1.0
+        all_candidates.sort(key=lambda p: (-_post_score(p), p["time"]))
+    else:
+        all_candidates.sort(key=lambda x: x["time"])
+    for p in all_candidates:
+        pid, phash = p["pid"], _post_hash(p)
+
+        def mark_read():
+            book["posts"][pid] = now
+            book["hashes"][pid] = {"h": phash, "t": now}
+            quiet_held.pop(pid, None)
+
+        if quiet_now or pid in quiet_held:
+            # discard permanently: no posting in quiet hours and no
+            # backlog afterwards (legacy quiet-held posts included)
+            sc.bump(ctx, "direct_skip_quiet")
+            mark_read()
+            continue
+        if p["time"] and now - p["time"] > max_age:
+            sc.bump(ctx, "direct_skip_old")
+            mark_read()
+            continue
+        try:
+            deals, reasons = classify_posts(p["urls"], s, resolver)
+            if not deals:
+                sc.bump(ctx, "direct_skip_no_product")
+                print(f"[direct] {pid}: no product link ({', '.join(sorted(reasons)) or 'none'})")
+                mark_read()
+                continue
+            if len(deals) > 1:
+                sc.bump(ctx, "direct_split", len(deals))
+            segments = split_segments(p["lines"], deals)
+            if _ranking_cfg(s) and len(deals) > 1:
+                def _seg_score(ds):
+                    deal, seg_lines = ds
+                    grouped = deal["kind"] == "grouped"
+                    title = read_title(seg_lines) or fallback_title(seg_lines, grouped)
+                    price, list_price, condition = (None, None, None) if grouped else read_price("\n".join(seg_lines))
+                    return -importance_score(s, seen, deal["key"], title, price,
+                                             list_price, condition,
+                                             "\n".join(seg_lines), grouped)
+                paired = sorted(zip(deals, segments), key=_seg_score)
+                deals = [d for d, _sg in paired]
+                segments = [sg for _d, sg in paired]
+            complete = True
+            for deal, seg_lines in zip(deals, segments):
+                grouped = deal["kind"] == "grouped"
+                asin = deal["key"]          # dedup key: ASIN, or grp:<hash>
+                seg_text = "\n".join(seg_lines)
+                seg_hash = hashlib.sha1(
+                    (asin + "\n" + seg_text + "\n" + str(deal.get("url") or ""))
+                    .encode("utf-8", "replace")).hexdigest()[:16]
+                if _done_seg(book, pid, asin) == seg_hash:
+                    continue                # this exact deal already has an outcome
+                title = read_title(seg_lines) or fallback_title(seg_lines, grouped)
+                price, list_price, condition = read_price(seg_text)
+                if grouped:
+                    # no single price speaks for a collection; per-item prices stay
+                    # in the description lines, the card carries no invented price
+                    price = list_price = condition = None
+                if not title:
+                    sc.bump(ctx, "direct_skip_no_title")
+                    print(f"[direct] {pid}: {asin} has no readable name -> skipped")
+                    _record_done(book, pid, asin, seg_hash, price, now)
+                    continue
+                # a conditional price (coupon / card / quantity / installment /
+                # starting-from) is shown WITH its condition in the caption
+                if failures >= 3:
+                    complete = False        # not tried: read again next run
+                    break
+                if published >= per_run:
+                    complete = False
+                    sc.bump(ctx, "direct_deferred_run_cap")
+                    break
+                now_l = datetime.fromtimestamp(now, tz)
+                q = _quality_cfg(s)
+                if q:
+                    passes, qscore, qlabel, qreason = quality_decision(
+                        s, seen, asin, title, price, list_price,
+                        condition, seg_text, grouped)
+                    _record_observation(seen, asin, title, price, now)
+                    if not passes:
+                        sc.bump(ctx, "direct_skip_quality")
+                        print(f"[direct] {pid}: {asin} below quality gate "
+                              f"({qreason}) -> discarded")
                         _record_done(book, pid, asin, seg_hash, price, now)
                         continue
-                    # a conditional price (coupon / card / quantity / installment /
-                    # starting-from) is shown WITH its condition in the caption
-                    if failures >= 3:
-                        complete = False        # not tried: read again next run
-                        break
-                    if published >= per_run:
+                    daily_cap = min(int(s["max_alerts_per_day"]),
+                                    int(q.get("daily_cap", 30)))
+                    if ctx["base_tg"] + ctx["tg_added"] >= daily_cap:
+                        sc.bump(ctx, "direct_skip_daily_cap")
+                        print(f"[direct] {pid}: {asin} daily cap "
+                              f"{daily_cap} reached -> discarded, not queued")
+                        _record_done(book, pid, asin, seg_hash, price, now)
+                        continue
+                    hourly_cap = int(q.get("hourly_cap", 2))
+                    if max(_published_this_hour(book, tz, now), published) >= hourly_cap:
+                        sc.bump(ctx, "direct_skip_hourly_cap")
+                        print(f"[direct] {pid}: {asin} hourly cap "
+                              f"{hourly_cap} reached -> discarded, not queued")
+                        _record_done(book, pid, asin, seg_hash, price, now)
+                        continue
+                    print(f"[direct] {pid}: {asin} quality {qlabel} "
+                          f"score={qscore:.0f} ({qreason})")
+                elif ctx["base_tg"] + ctx["tg_added"] >= s["max_alerts_per_day"]:
+                    complete = False
+                    sc.bump(ctx, "direct_deferred_daily_cap")
+                    break
+                rank = _ranking_cfg(s)
+                if rank:
+                    _record_observation(seen, asin, title, price, now)
+                    daily_cap = int(rank.get("daily_cap", 30))
+                    today = max(_published_today(book, tz, now),
+                                ctx["base_tg"] + ctx["tg_added"])
+                    quota = _hour_quota(rank, now_l.hour)
+                    this_hour = max(_published_this_hour(book, tz, now), published)
+                    if today >= daily_cap or this_hour >= quota:
                         complete = False
-                        sc.bump(ctx, "direct_deferred_run_cap")
+                        sc.bump(ctx, "direct_deferred_ranking_quota")
+                        print(f"[direct] {pid}: {asin} deferred by ranking quota "
+                              f"(today {today}/{daily_cap}, hour {now_l.hour} "
+                              f"{this_hour}/{quota}) -> waits for a later slot")
                         break
-                    now_l = datetime.fromtimestamp(now, tz)
-                    q = _quality_cfg(s)
-                    if q:
-                        passes, qscore, qlabel, qreason = quality_decision(
-                            s, seen, asin, title, price, list_price,
-                            condition, seg_text, grouped)
-                        _record_observation(seen, asin, title, price, now)
-                        if not passes:
-                            sc.bump(ctx, "direct_skip_quality")
-                            print(f"[direct] {pid}: {asin} below quality gate "
-                                  f"({qreason}) -> discarded")
-                            _record_done(book, pid, asin, seg_hash, price, now)
-                            continue
-                        daily_cap = min(int(s["max_alerts_per_day"]),
-                                        int(q.get("daily_cap", 30)))
-                        if ctx["base_tg"] + ctx["tg_added"] >= daily_cap:
-                            sc.bump(ctx, "direct_skip_daily_cap")
-                            print(f"[direct] {pid}: {asin} daily cap "
-                                  f"{daily_cap} reached -> discarded, not queued")
-                            _record_done(book, pid, asin, seg_hash, price, now)
-                            continue
-                        hourly_cap = int(q.get("hourly_cap", 2))
-                        if max(_published_this_hour(book, tz, now), published) >= hourly_cap:
-                            sc.bump(ctx, "direct_skip_hourly_cap")
-                            print(f"[direct] {pid}: {asin} hourly cap "
-                                  f"{hourly_cap} reached -> discarded, not queued")
-                            _record_done(book, pid, asin, seg_hash, price, now)
-                            continue
-                        print(f"[direct] {pid}: {asin} quality {qlabel} "
-                              f"score={qscore:.0f} ({qreason})")
-                    elif ctx["base_tg"] + ctx["tg_added"] >= s["max_alerts_per_day"]:
-                        complete = False
-                        sc.bump(ctx, "direct_deferred_daily_cap")
-                        break
-                    prev = (seen.get("asins") or {}).get(asin)
-                    ref_price = price if price is not None else (prev or {}).get("price")
-                    held = bool(prev) and sc.repost_blocked(prev.get("price"), prev.get("t"),
-                                                            ref_price or 0, s)
-                    on_channel = (not grouped and asin in (ctx.get("channel_asins") or {})
-                                  and (not prev or held))
-                    dup_key = (_norm(title).strip(), price)
-                    if price is not None and dup_key in posted_keys:
-                        sc.bump(ctx, "direct_skip_duplicate_caption")
-                        print(f"[direct] {pid}: same title+price already posted this run")
-                        _record_done(book, pid, asin, seg_hash, price, now)
-                        continue
-                    fp = _fingerprint(sc, title, price) if price is not None and not grouped else None
-                    fp_recent = bool(fp) and float(seen["fps"].get(fp) or 0) > \
-                        now - float(s.get("repost_after_days", 1)) * 86400
-                    if asin in posted_run or held or on_channel:
-                        sc.bump(ctx, "skip_on_channel")
-                        print(f"[direct] {asin}: already on the channel inside the repost window")
-                        _record_done(book, pid, asin, seg_hash, price, now)
-                        continue
-                    if fp_recent:
-                        sc.bump(ctx, "direct_skip_fingerprint")
-                        print(f"[direct] {asin}: same title+price already posted (fingerprint)")
-                        _record_done(book, pid, asin, seg_hash, price, now)
-                        continue
-                    # same product from another channel under another
-                    # ASIN/variant, reworded title or slightly different
-                    # price: one post only (owner, Dec 22 2026)
-                    dup_sig = None if grouped else _duplicate_product(
-                        seen, posted_sigs, title, price, s, now)
-                    if dup_sig is not None:
-                        sc.bump(ctx, "direct_skip_duplicate_product")
-                        print(f"[direct] {asin}: same product already posted "
-                              f"({' '.join(dup_sig.get('tokens') or [])[:60]})")
-                        _record_done(book, pid, asin, seg_hash, price, now)
-                        continue
-                    link = deal["link"] or _product_link(sc, asin, s, deal.get("url"))
-                    if list_price and price and list_price <= price:
-                        list_price = None   # a "was" price at/below today's is an error, drop it
-                    caption = caption_for(sc, s, title, price, list_price,
-                                          read_specs(seg_lines, title, price, list_price, condition)
-                                          if s.get("direct_specs", True) else None,
-                                          read_reference(seg_text) if not grouped else None,
-                                          condition, grouped)
-                    caption, _issues = clean_caption(caption, grouped)
-                    review = pre_publish_issues(
-                        caption, grouped, title, price, list_price, link,
-                        clean_issues=_issues, source_channels=chans)
-                    if grouped and not review:
-                        # 5084/5085: the same collection caption went out twice
-                        # under two grouped keys (one extra ASIN in the link);
-                        # the caption hash is the identity readers see
-                        _ch = _caption_fp(caption)
-                        _reg = book.get("published") or {}
-                        if _ch in posted_hashes or any(
-                                isinstance(r, dict) and r.get("hash") == _ch
-                                and now - float(r.get("t") or 0) < 2 * 86400
-                                for r in _reg.values()):
-                            review = ["grouped_duplicate_caption"]
-                    if review:
-                        sc.bump(ctx, "direct_skip_review")
-                        print(f"[direct] {pid}: {asin} held by pre-publish review "
-                              f"({', '.join(review)}) -> not published")
-                        _record_done(book, pid, asin, seg_hash, price, now)
-                        continue
-                    card, img_kind, disc = None, "none", 0
-                    text_only = pid.split("/")[0].lower() in {
-                        str(c).lstrip("@").lower()
-                        for c in (s.get("direct_text_only_channels") or [])}
-                    if not sc.DRY_RUN and not text_only:
-                        disc = min(99, math.floor((1 - price / list_price) * 100)) \
-                            if price and list_price else 0
-                        img = None
-                        if len(deals) > 1 and not grouped:
-                            # split product: its own Amazon picture first. If
-                            # Amazon serves none, the source post's picture is
-                            # still better than our logo placeholder (owner,
-                            # Dec 23 2026); the card cover-zooms past the
-                            # source corner logo.
-                            img = amazon_image(sc, asin, s)
-                            if img is not None:
-                                img_kind = "amazon"
-                                sc.bump(ctx, "direct_image_ok")
-                            else:
-                                img = source_image(sc, p.get("photo"), s)
-                                if img is not None:
-                                    img_kind = "source-split"
-                                    sc.bump(ctx, "direct_image_source_split")
-                                else:
-                                    sc.bump(ctx, "direct_image_none")
+                    print(f"[direct] {pid}: {asin} importance "
+                          f"{importance_score(s, seen, asin, title, price, list_price, condition, seg_text, grouped):.0f}")
+                prev = (seen.get("asins") or {}).get(asin)
+                ref_price = price if price is not None else (prev or {}).get("price")
+                held = bool(prev) and sc.repost_blocked(prev.get("price"), prev.get("t"),
+                                                        ref_price or 0, s)
+                on_channel = (not grouped and asin in (ctx.get("channel_asins") or {})
+                              and (not prev or held))
+                dup_key = (_norm(title).strip(), price)
+                if price is not None and dup_key in posted_keys:
+                    sc.bump(ctx, "direct_skip_duplicate_caption")
+                    print(f"[direct] {pid}: same title+price already posted this run")
+                    _record_done(book, pid, asin, seg_hash, price, now)
+                    continue
+                fp = _fingerprint(sc, title, price) if price is not None and not grouped else None
+                fp_recent = bool(fp) and float(seen["fps"].get(fp) or 0) > \
+                    now - float(s.get("repost_after_days", 1)) * 86400
+                if asin in posted_run or held or on_channel:
+                    sc.bump(ctx, "skip_on_channel")
+                    print(f"[direct] {asin}: already on the channel inside the repost window")
+                    _record_done(book, pid, asin, seg_hash, price, now)
+                    continue
+                if fp_recent:
+                    sc.bump(ctx, "direct_skip_fingerprint")
+                    print(f"[direct] {asin}: same title+price already posted (fingerprint)")
+                    _record_done(book, pid, asin, seg_hash, price, now)
+                    continue
+                # same product from another channel under another
+                # ASIN/variant, reworded title or slightly different
+                # price: one post only (owner, Dec 22 2026)
+                dup_sig = None if grouped else _duplicate_product(
+                    seen, posted_sigs, title, price, s, now)
+                if dup_sig is not None:
+                    sc.bump(ctx, "direct_skip_duplicate_product")
+                    print(f"[direct] {asin}: same product already posted "
+                          f"({' '.join(dup_sig.get('tokens') or [])[:60]})")
+                    _record_done(book, pid, asin, seg_hash, price, now)
+                    continue
+                link = deal["link"] or _product_link(sc, asin, s, deal.get("url"))
+                if list_price and price and list_price <= price:
+                    list_price = None   # a "was" price at/below today's is an error, drop it
+                caption = caption_for(sc, s, title, price, list_price,
+                                      read_specs(seg_lines, title, price, list_price, condition)
+                                      if s.get("direct_specs", True) else None,
+                                      read_reference(seg_text) if not grouped else None,
+                                      condition, grouped)
+                caption, _issues = clean_caption(caption, grouped)
+                review = pre_publish_issues(
+                    caption, grouped, title, price, list_price, link,
+                    clean_issues=_issues, source_channels=chans)
+                if grouped and not review:
+                    # 5084/5085: the same collection caption went out twice
+                    # under two grouped keys (one extra ASIN in the link);
+                    # the caption hash is the identity readers see
+                    _ch = _caption_fp(caption)
+                    _reg = book.get("published") or {}
+                    if _ch in posted_hashes or any(
+                            isinstance(r, dict) and r.get("hash") == _ch
+                            and now - float(r.get("t") or 0) < 2 * 86400
+                            for r in _reg.values()):
+                        review = ["grouped_duplicate_caption"]
+                if review:
+                    sc.bump(ctx, "direct_skip_review")
+                    print(f"[direct] {pid}: {asin} held by pre-publish review "
+                          f"({', '.join(review)}) -> not published")
+                    _record_done(book, pid, asin, seg_hash, price, now)
+                    continue
+                card, img_kind, disc = None, "none", 0
+                text_only = pid.split("/")[0].lower() in {
+                    str(c).lstrip("@").lower()
+                    for c in (s.get("direct_text_only_channels") or [])}
+                if not sc.DRY_RUN and not text_only:
+                    disc = min(99, math.floor((1 - price / list_price) * 100)) \
+                        if price and list_price else 0
+                    img = None
+                    if len(deals) > 1 and not grouped:
+                        # split product: its own Amazon picture first. If
+                        # Amazon serves none, the source post's picture is
+                        # still better than our logo placeholder (owner,
+                        # Dec 23 2026); the card cover-zooms past the
+                        # source corner logo.
+                        img = amazon_image(sc, asin, s)
+                        if img is not None:
+                            img_kind = "amazon"
+                            sc.bump(ctx, "direct_image_ok")
                         else:
                             img = source_image(sc, p.get("photo"), s)
                             if img is not None:
-                                img_kind = "source"
-                                # _cover zooms 10% past the full-picture fit,
-                                # anchored top-right (owner, Dec 22 2026).
-                                sc.bump(ctx, "direct_image_source")
-                            elif not grouped:
-                                img = amazon_image(sc, asin, s)
-                                img_kind = "amazon" if img is not None else "none"
-                                sc.bump(ctx, "direct_image_ok" if img is not None
-                                        else "direct_image_none")
+                                img_kind = "source-split"
+                                sc.bump(ctx, "direct_image_source_split")
                             else:
-                                # grouped: no source picture -> try Amazon's
-                                # picture for an ASIN named in the collection
-                                # link before holding the post
-                                for cand in re.findall(
-                                        r"\bB[0-9A-Z]{9}\b",
-                                        str(deal.get("url") or ""))[:3]:
-                                    img = amazon_image(sc, cand, s)
-                                    if img is not None:
-                                        break
-                                img_kind = "amazon" if img is not None else "none"
-                                sc.bump(ctx, "direct_image_ok" if img is not None
-                                        else "direct_image_none")
-                        if img_kind == "none":
-                            # Owner, Jan 2 2027 (post 5133 went out with the
-                            # channel logo): no real product picture after
-                            # every fetch attempt -> hold, never publish the
-                            # logo card. Not recorded done and the source post
-                            # stays unread (complete=False), so later runs
-                            # retry the picture until the age limit discards
-                            # it like any other stale deal.
-                            holds = book.setdefault("image_holds", {})
-                            hkey = f"{pid}|{asin}"
-                            prev_hold = holds.get(hkey) or {}
-                            holds[hkey] = {
-                                "reason": "no_product_image", "asin": asin,
-                                "title": title, "t": now,
-                                "tries": int(prev_hold.get("tries") or 0) + 1}
-                            sc.bump(ctx, "direct_hold_no_image")
-                            print(f"[direct] {pid}: {asin} held: no product "
-                                  f"image after all fetch attempts "
-                                  f"(reason=no_product_image, "
-                                  f"try {holds[hkey]['tries']}) -> not "
-                                  f"published, retry next run")
-                            complete = False
-                            continue
-                        card = _card(sc, img, disc, price, list_price, s)
-                    try:
-                        mode = sc.send_deal(caption, None, card, link,
-                                            s.get("channel_handle", ""))
-                    except Exception as e:
-                        failures += 1
+                                sc.bump(ctx, "direct_image_none")
+                    else:
+                        img = source_image(sc, p.get("photo"), s)
+                        if img is not None:
+                            img_kind = "source"
+                            # _cover zooms 10% past the full-picture fit,
+                            # anchored top-right (owner, Dec 22 2026).
+                            sc.bump(ctx, "direct_image_source")
+                        elif not grouped:
+                            img = amazon_image(sc, asin, s)
+                            img_kind = "amazon" if img is not None else "none"
+                            sc.bump(ctx, "direct_image_ok" if img is not None
+                                    else "direct_image_none")
+                        else:
+                            # grouped: no source picture -> try Amazon's
+                            # picture for an ASIN named in the collection
+                            # link before holding the post
+                            for cand in re.findall(
+                                    r"\bB[0-9A-Z]{9}\b",
+                                    str(deal.get("url") or ""))[:3]:
+                                img = amazon_image(sc, cand, s)
+                                if img is not None:
+                                    break
+                            img_kind = "amazon" if img is not None else "none"
+                            sc.bump(ctx, "direct_image_ok" if img is not None
+                                    else "direct_image_none")
+                    if img_kind == "none":
+                        # Owner, Jan 2 2027 (post 5133 went out with the
+                        # channel logo): no real product picture after
+                        # every fetch attempt -> hold, never publish the
+                        # logo card. Not recorded done and the source post
+                        # stays unread (complete=False), so later runs
+                        # retry the picture until the age limit discards
+                        # it like any other stale deal.
+                        holds = book.setdefault("image_holds", {})
+                        hkey = f"{pid}|{asin}"
+                        prev_hold = holds.get(hkey) or {}
+                        holds[hkey] = {
+                            "reason": "no_product_image", "asin": asin,
+                            "title": title, "t": now,
+                            "tries": int(prev_hold.get("tries") or 0) + 1}
+                        sc.bump(ctx, "direct_hold_no_image")
+                        print(f"[direct] {pid}: {asin} held: no product "
+                              f"image after all fetch attempts "
+                              f"(reason=no_product_image, "
+                              f"try {holds[hkey]['tries']}) -> not "
+                              f"published, retry next run")
                         complete = False
-                        print(f"[direct] {pid}: {asin} send raised {str(e)[:90]} -> retry")
                         continue
-                    print(f"[post][telegram] {asin} mode={mode} | {title[:60]} | {pid}")
-                    if sc.DRY_RUN:
-                        ctx["posted_new"]["telegram"][asin] = weekly._iso(now_l)
-                        ctx["tg_added"] += 1
-                        posted_run.add(asin); posted_keys.add(dup_key); posted_hashes.add(_caption_fp(caption))
-                        if not grouped:
-                            posted_sigs.append({"tokens": _title_tokens(title),
-                                                "price": price, "t": now})
-                        _record_done(book, pid, asin, seg_hash, price, now)
-                        published += 1
-                        continue
-                    if mode in ("failed", "none"):
-                        failures += 1
-                        complete = False        # nothing went out: try again next run
-                        continue
-                    posted_run.add(asin); posted_keys.add(dup_key); posted_hashes.add(_caption_fp(caption))
-                    _record_done(book, pid, asin, seg_hash, price, now)
-                    if not grouped:
-                        sig = {"tokens": _title_tokens(title), "price": price,
-                               "t": now, "asin": asin}
-                        posted_sigs.append(sig)
-                        seen["products"][asin] = sig
-                    if fp:
-                        seen["fps"][fp] = now
-                    seen["asins"][asin] = {"price": price if price is not None else 1.0,
-                                           "t": time.time()}
-                    sc.save_seen(seen)          # remember at once, even if the run dies later
-                    sc.bump(ctx, f"lead_published.{pid.split('/')[0]}")
-                    sc.bump(ctx, "direct_grouped" if grouped else "direct_single")
+                    card = _card(sc, img, disc, price, list_price, s)
+                try:
+                    mode = sc.send_deal(caption, None, card, link,
+                                        s.get("channel_handle", ""))
+                except Exception as e:
+                    failures += 1
+                    complete = False
+                    print(f"[direct] {pid}: {asin} send raised {str(e)[:90]} -> retry")
+                    continue
+                print(f"[post][telegram] {asin} mode={mode} | {title[:60]} | {pid}")
+                if sc.DRY_RUN:
                     ctx["posted_new"]["telegram"][asin] = weekly._iso(now_l)
                     ctx["tg_added"] += 1
+                    posted_run.add(asin); posted_keys.add(dup_key); posted_hashes.add(_caption_fp(caption))
+                    if not grouped:
+                        posted_sigs.append({"tokens": _title_tokens(title),
+                                            "price": price, "t": now})
+                    _record_done(book, pid, asin, seg_hash, price, now)
                     published += 1
-                    print(f"[direct] {pid}: published #{sc.LAST_SENT.get('message_id')}")
-                    _mid = sc.LAST_SENT.get("message_id")
-                    _register_published(book, _mid, fp, caption, now, extra={
-                        "asin": asin, "img": img_kind, "link": link,
-                        "price": price, "list_price": list_price, "disc": disc})
-                    (book.get("image_holds") or {}).pop(f"{pid}|{asin}", None)
-                    self_review(sc, s, book, _mid, caption, link, grouped, fp, now)
-                    sc.save_seen(seen)
-                    facebook_mirror(sc, s, ctx, asin, title, price, list_price, link, caption, card)
-                    lo, hi = s.get("direct_delay_between_posts") or s.get("delay_between_posts", [15, 15])
-                    sleep(random.uniform(lo, hi))
-                if complete:
-                    mark_read()
-                else:
-                    book["posts"].pop(pid, None)   # retry the remainder next run
-            except Exception as e:
-                failures += 1
-                book["posts"].pop(pid, None)
-                print(f"[direct] {pid}: {str(e)[:120]} -> left unread for next run")
+                    continue
+                if mode in ("failed", "none"):
+                    failures += 1
+                    complete = False        # nothing went out: try again next run
+                    continue
+                posted_run.add(asin); posted_keys.add(dup_key); posted_hashes.add(_caption_fp(caption))
+                _record_done(book, pid, asin, seg_hash, price, now)
+                if not grouped:
+                    sig = {"tokens": _title_tokens(title), "price": price,
+                           "t": now, "asin": asin}
+                    posted_sigs.append(sig)
+                    seen["products"][asin] = sig
+                if fp:
+                    seen["fps"][fp] = now
+                seen["asins"][asin] = {"price": price if price is not None else 1.0,
+                                       "t": time.time()}
+                sc.save_seen(seen)          # remember at once, even if the run dies later
+                sc.bump(ctx, f"lead_published.{pid.split('/')[0]}")
+                sc.bump(ctx, "direct_grouped" if grouped else "direct_single")
+                ctx["posted_new"]["telegram"][asin] = weekly._iso(now_l)
+                ctx["tg_added"] += 1
+                published += 1
+                print(f"[direct] {pid}: published #{sc.LAST_SENT.get('message_id')}")
+                _mid = sc.LAST_SENT.get("message_id")
+                _register_published(book, _mid, fp, caption, now, extra={
+                    "asin": asin, "img": img_kind, "link": link,
+                    "price": price, "list_price": list_price, "disc": disc})
+                (book.get("image_holds") or {}).pop(f"{pid}|{asin}", None)
+                self_review(sc, s, book, _mid, caption, link, grouped, fp, now)
+                sc.save_seen(seen)
+                facebook_mirror(sc, s, ctx, asin, title, price, list_price, link, caption, card)
+                lo, hi = s.get("direct_delay_between_posts") or s.get("delay_between_posts", [15, 15])
+                sleep(random.uniform(lo, hi))
+            if complete:
+                mark_read()
+            else:
+                book["posts"].pop(pid, None)   # retry the remainder next run
+        except Exception as e:
+            failures += 1
+            book["posts"].pop(pid, None)
+            print(f"[direct] {pid}: {str(e)[:120]} -> left unread for next run")
 
     print(f"[direct] published {published} posts this run")
     return published

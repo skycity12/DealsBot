@@ -107,6 +107,11 @@
       "history_min_saving": 100,
       "grouped_min_discount": 25,
       "_note": "Quality gate DISABLED by owner Dec 23 2026: publish source-channel deals like before, no daily/hourly caps. Thresholds kept for possible re-enable."
+    },
+    "direct_ranking": {
+      "enabled": true,
+      "daily_cap": 30,
+      "_note": "Owner Jan 2 2027: max 30 posts/day spread over non-quiet hours (07-12: 1/h, 13-23: 2/h, 00-01: 1/h = 30), most important first by discount/saving/price-history/category points; over-quota deals wait for a later slot until the age limit."
     }
   },
   "sources": [
