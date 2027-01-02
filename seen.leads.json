@@ -11765,8 +11765,8 @@
    "t": 1798726546.5021071
   },
   "B0F1Q6NWZT": {
-   "price": 2857.45,
-   "t": 1798023355.872852
+   "price": 2314.0,
+   "t": 1798893028.3405423
   },
   "B09BDLP7ZD": {
    "price": 499.0,
@@ -14614,7 +14614,7 @@
   },
   "B0CK72V25C": {
    "price": 26063.0,
-   "t": 1798568150.7940688
+   "t": 1798893039.395103
   },
   "B0CVNH19PJ": {
    "price": 2999.0,
@@ -19394,7 +19394,7 @@
   "طقم ملابس داخليه طويله من القطن الستريتش للنساء،|399.00": 1798567232.7933278,
   "طقم فانلات بدون اكمام من قطونيل، 6 قطع،|694.00": 1798567830.5859797,
   "دندونه لعبه موسيقيه تفاعليه باللمس للاطفال والكبار من|299.00": 1798567830.5859797,
-  "مكيف هواء اس بلس للتدفيه والتبريد مزود بضاغط|26063.00": 1798568145.7615921,
+  "مكيف هواء اس بلس للتدفيه والتبريد مزود بضاغط|26063.00": 1798893023.0361,
   "طاسه قلي هواييه ميكانيكيه من ميديا، سعه 4|2999.00": 1798568145.7615921,
   "شنطه رياضيه شبكيه متينه وانيقه من فورس، شنطه|299.00": 1798568432.1268659,
   "الحق 3 قطع من جديد لكل رايحه|809.00": 1798568432.1268659,
@@ -19848,11 +19848,11 @@
   "صنع في البرازيل محتويات العبوه 1 سكين خضروات|999.00": 1798891819.4903686,
   "راس دش عالي الضغط من امازون اسود|50.01": 1798891819.4903686,
   "زيت حبوبه خليط 700 مل|60.00": 1798892118.636118,
-  "منديل وجه بابيا 4 طبقات 500 6 عبوه|169.00": 1798892726.1538012
+  "منديل وجه بابيا 4 طبقات 500 6 عبوه|169.00": 1798892726.1538012,
+  "دراجه m8 gb للاطفال بعمر 10 سنوات، مقاس|2314.00": 1798893023.0361
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24759": 1798633828.1041143,
    "EgyDiscounts/14703": 1798634429.2866302,
    "AmazonEgyptOffers/24760": 1798634429.2866302,
    "Deals3alMashy/20166": 1798634724.7370677,
@@ -20433,7 +20433,9 @@
    "Deals3alMashy/20341": 1798892419.1750875,
    "Deals3alMashy/20342": 1798892419.1750875,
    "AmazonEgyptOffers/24926": 1798892726.1538012,
-   "AmazonEgyptOffers/24927": 1798892726.1538012
+   "AmazonEgyptOffers/24927": 1798892726.1538012,
+   "Mego_Reviews/35371": 1798893023.0361,
+   "Deals3alMashy/20343": 1798893023.0361
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22461,49 +22463,51 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3500,
-    "lead_new.Mego_Reviews": 42,
-    "lead_read.Deals3alMashy": 3500,
-    "lead_new.Deals3alMashy": 5,
-    "lead_read.EgyDiscounts": 3468,
+    "lead_read.Mego_Reviews": 3520,
+    "lead_new.Mego_Reviews": 43,
+    "lead_read.Deals3alMashy": 3520,
+    "lead_new.Deals3alMashy": 7,
+    "lead_read.EgyDiscounts": 3487,
     "lead_new.EgyDiscounts": 17,
-    "lead_read.AmazonEgyptOffers": 3500,
+    "lead_read.AmazonEgyptOffers": 3520,
     "lead_new.AmazonEgyptOffers": 12,
     "direct_split": 42,
     "skip_on_channel": 33,
     "direct_skip_review": 3,
-    "direct_image_source": 29,
-    "lead_published.Mego_Reviews": 28,
-    "direct_single": 35,
-    "fb_skipped_cap": 38,
+    "direct_image_source": 31,
+    "lead_published.Mego_Reviews": 29,
+    "direct_single": 37,
+    "fb_skipped_cap": 40,
     "direct_image_source_split": 13,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 4,
-    "direct_deferred_run_cap": 10,
+    "direct_deferred_run_cap": 11,
     "direct_skip_fingerprint": 1,
     "direct_grouped": 6,
     "direct_edited_reprocess": 2,
     "direct_skip_duplicate_caption": 1,
     "lead_published.EgyDiscounts": 9,
-    "lead_published.AmazonEgyptOffers": 4
+    "lead_published.AmazonEgyptOffers": 4,
+    "lead_published.Deals3alMashy": 1
    }
   },
   "last_run": {
-   "at": "2027-01-02T14:25:40+02:00",
+   "at": "2027-01-02T14:30:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
+    "lead_new.Mego_Reviews": 1,
+    "direct_image_source": 2,
+    "lead_published.Mego_Reviews": 1,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
     "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 0,
+    "lead_new.Deals3alMashy": 2,
+    "lead_published.Deals3alMashy": 1,
+    "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
     "lead_read.AmazonEgyptOffers": 20,
-    "lead_new.AmazonEgyptOffers": 2,
-    "skip_on_channel": 1,
-    "direct_image_source": 1,
-    "lead_published.AmazonEgyptOffers": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1
+    "lead_new.AmazonEgyptOffers": 0
    }
   },
   "block_log": [
@@ -34831,6 +34835,14 @@
    "AmazonEgyptOffers/24927": {
     "h": "9dd21b1f33a25129",
     "t": 1798892726.1538012
+   },
+   "Mego_Reviews/35371": {
+    "h": "213df2af80cf8ebf",
+    "t": 1798893023.0361
+   },
+   "Deals3alMashy/20343": {
+    "h": "56a7be4a4f9eaf61",
+    "t": 1798893023.0361
    }
   },
   "done": {
@@ -56341,6 +56353,24 @@
       "price": 169.0
      }
     }
+   },
+   "Mego_Reviews/35371": {
+    "t": 1798893023.0361,
+    "deals": {
+     "B0F1Q6NWZT": {
+      "seg": "67ecb4de3ef2b26a",
+      "price": 2314.0
+     }
+    }
+   },
+   "Deals3alMashy/20343": {
+    "t": 1798893023.0361,
+    "deals": {
+     "B0CK72V25C": {
+      "seg": "f789c7dd24598742",
+      "price": 26063.0
+     }
+    }
    }
   },
   "repairs": {
@@ -56380,28 +56410,6 @@
    }
   },
   "published": {
-   "4617": {
-    "fp": "سماعات للراس لاسلكيه تدعم خاصيه الغاء الضوضاء الفايقه|2249.00",
-    "hash": "4cef0271760bc85d",
-    "t": 1798576231.2507374,
-    "asin": "B0CWV5LG6M",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CWV5LG6M?th=1&tag=offershunte0f-21",
-    "price": 2249.0,
-    "list_price": 3998.0,
-    "disc": 43
-   },
-   "4618": {
-    "fp": "طقم ملابس داخليه حراريه للبنات الصغار والرضع من|340.00",
-    "hash": "d3f47332c9680502",
-    "t": 1798576231.2507374,
-    "asin": "B0CRPT6YVT",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CRPT6YVT?th=1&psc=1&tag=offershunte0f-21",
-    "price": 340.0,
-    "list_price": 850.0,
-    "disc": 60
-   },
    "4619": {
     "fp": "موزع مياه pd001 مع 3 حنفيات وثلاجه مدمجه|5499.00",
     "hash": "783f2a18fc7934d4",
@@ -61879,6 +61887,28 @@
     "price": 169.0,
     "list_price": null,
     "disc": 0
+   },
+   "5117": {
+    "fp": "دراجه m8 gb للاطفال بعمر 10 سنوات، مقاس|2314.00",
+    "hash": "ee4215cc3faa9f5e",
+    "t": 1798893023.0361,
+    "asin": "B0F1Q6NWZT",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0F1Q6NWZT?tag=offershunte0f-21",
+    "price": 2314.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5118": {
+    "fp": "مكيف هواء اس بلس للتدفيه والتبريد مزود بضاغط|26063.00",
+    "hash": "b1355cc73df97b00",
+    "t": 1798893023.0361,
+    "asin": "B0CK72V25C",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0CK72V25C?th=1&tag=offershunte0f-21",
+    "price": 26063.0,
+    "list_price": 39437.0,
+    "disc": 33
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -62792,10 +62822,11 @@
     "متعدده",
     "الالوان",
     "من",
-    "هاب"
+    "هابي",
+    "كيدو"
    ],
-   "price": 2857.45,
-   "t": 1798023329.181818,
+   "price": 2314.0,
+   "t": 1798893023.0361,
    "asin": "B0F1Q6NWZT"
   },
   "B09BDLP7ZD": {
@@ -77486,7 +77517,7 @@
     "جي"
    ],
    "price": 26063.0,
-   "t": 1798568145.7615921,
+   "t": 1798893023.0361,
    "asin": "B0CK72V25C"
   },
   "B0CVNH19PJ": {
