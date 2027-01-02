@@ -16047,6 +16047,10 @@
   "B0H4G98QFH": {
    "price": 509.0,
    "t": 1798888224.26159
+  },
+  "B0H138LF7H": {
+   "price": 3717.0,
+   "t": 1798888538.8586433
   }
  },
  "fps": {
@@ -19792,11 +19796,11 @@
   "كبه تورنيدو 400 وات 1 لتر موديل ch|949.00": 1798884921.14258,
   "سماعات بلوتوث لاسلكيه ، من سوني|1169.00": 1798887021.4415214,
   "احمر شفاه من افون|156.00": 1798887642.345588,
-  "بنطلون جينز من اكتيف|509.00": 1798888217.9180803
+  "بنطلون جينز من اكتيف|509.00": 1798888217.9180803,
+  "طقم اواني جرانيت ايطالي غير لاصق مقاوم للخدش|3717.00": 1798888529.5701308
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20159": 1798629338.9367669,
    "Deals3alMashy/20160": 1798629927.221021,
    "Deals3alMashy/20161": 1798630244.0875533,
    "Deals3alMashy/20162": 1798630244.0875533,
@@ -20370,7 +20374,8 @@
    "Mego_Reviews/35360": 1798887021.4415214,
    "Mego_Reviews/35361": 1798887320.5165582,
    "Mego_Reviews/35362": 1798887642.345588,
-   "Mego_Reviews/35363": 1798888217.9180803
+   "Mego_Reviews/35363": 1798888217.9180803,
+   "EgyDiscounts/14803": 1798888529.5701308
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22398,22 +22403,22 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3200,
+    "lead_read.Mego_Reviews": 3220,
     "lead_new.Mego_Reviews": 35,
-    "lead_read.Deals3alMashy": 3200,
+    "lead_read.Deals3alMashy": 3220,
     "lead_new.Deals3alMashy": 2,
-    "lead_read.EgyDiscounts": 3183,
-    "lead_new.EgyDiscounts": 11,
-    "lead_read.AmazonEgyptOffers": 3200,
+    "lead_read.EgyDiscounts": 3202,
+    "lead_new.EgyDiscounts": 12,
+    "lead_read.AmazonEgyptOffers": 3220,
     "lead_new.AmazonEgyptOffers": 1,
-    "direct_split": 26,
+    "direct_split": 28,
     "skip_on_channel": 13,
-    "direct_skip_review": 2,
+    "direct_skip_review": 3,
     "direct_image_source": 19,
     "lead_published.Mego_Reviews": 22,
-    "direct_single": 21,
-    "fb_skipped_cap": 24,
-    "direct_image_source_split": 8,
+    "direct_single": 22,
+    "fb_skipped_cap": 25,
+    "direct_image_source_split": 9,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 4,
     "direct_deferred_run_cap": 7,
@@ -22421,22 +22426,24 @@
     "direct_grouped": 5,
     "direct_edited_reprocess": 2,
     "direct_skip_duplicate_caption": 1,
-    "lead_published.EgyDiscounts": 4
+    "lead_published.EgyDiscounts": 5
    }
   },
   "last_run": {
-   "at": "2027-01-02T13:10:32+02:00",
+   "at": "2027-01-02T13:15:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 2,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
+    "direct_skip_review": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -34670,6 +34677,10 @@
    "Mego_Reviews/35363": {
     "h": "74e822b58dd2303e",
     "t": 1798888217.9180803
+   },
+   "EgyDiscounts/14803": {
+    "h": "eaab32f23e9bc9ee",
+    "t": 1798888529.5701308
    }
   },
   "done": {
@@ -55936,6 +55947,19 @@
       "price": 509.0
      }
     }
+   },
+   "EgyDiscounts/14803": {
+    "t": 1798888529.5701308,
+    "deals": {
+     "B0H138LF7H": {
+      "seg": "21358bc0407484fe",
+      "price": 3717.0
+     },
+     "B0H133S2FK": {
+      "seg": "32f29a3ee8fdc4c8",
+      "price": null
+     }
+    }
    }
   },
   "repairs": {
@@ -55975,17 +55999,6 @@
    }
   },
   "published": {
-   "4602": {
-    "fp": "صابون بوبانا المغربي بزيت الزيتون الطبيعي 500 جرام|48.00",
-    "hash": "0209baea1bb0f6d1",
-    "t": 1798572331.533795,
-    "asin": "B0114E4SW6",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0114E4SW6?th=1&tag=offershunte0f-21",
-    "price": 48.0,
-    "list_price": null,
-    "disc": 0
-   },
    "4603": {
     "fp": "مقلاه هواييه محموله كريسبي، 3 8 لتر، 4|11399.00",
     "hash": "976d9df88e09db09",
@@ -61474,6 +61487,17 @@
     "price": 509.0,
     "list_price": null,
     "disc": 0
+   },
+   "5102": {
+    "fp": "طقم اواني جرانيت ايطالي غير لاصق مقاوم للخدش|3717.00",
+    "hash": "bbcb4f0fe92d3909",
+    "t": 1798888529.5701308,
+    "asin": "B0H138LF7H",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B0H138LF7H?tag=offershunte0f-21",
+    "price": 3717.0,
+    "list_price": 6400.0,
+    "disc": 41
    }
   },
   "reprocess_done_for": 1798025400.0
@@ -83768,6 +83792,27 @@
    "price": 509.0,
    "t": 1798888217.9180803,
    "asin": "B0H4G98QFH"
+  },
+  "B0H138LF7H": {
+   "tokens": [
+    "طقم",
+    "اواني",
+    "جرانيت",
+    "ايطالي",
+    "غير",
+    "لاصق",
+    "مقاوم",
+    "للخدش",
+    "من",
+    "nuvira",
+    "pro",
+    "عدد",
+    "10",
+    "قطع"
+   ],
+   "price": 3717.0,
+   "t": 1798888529.5701308,
+   "asin": "B0H138LF7H"
   }
  },
  "price_history": {
