@@ -7073,8 +7073,8 @@
    "t": 1796820209.8847678
   },
   "B08YY1F31V": {
-   "price": 188.0,
-   "t": 1798555846.936989
+   "price": 182.0,
+   "t": 1798889739.9970212
   },
   "B07D21F98L": {
    "price": 1890.0,
@@ -16059,6 +16059,10 @@
   "B0FDSFM23W": {
    "price": 91.0,
    "t": 1798889448.3545413
+  },
+  "B08F6XLZ4S": {
+   "price": 400.0,
+   "t": 1798889728.0290375
   }
  },
  "fps": {
@@ -19807,12 +19811,12 @@
   "بنطلون جينز من اكتيف|509.00": 1798888217.9180803,
   "طقم اواني جرانيت ايطالي غير لاصق مقاوم للخدش|3717.00": 1798888529.5701308,
   "بروتين مصل الحليب المعزول بنكهه الفراوله 1 كيلو|1898.00": 1798889130.5198429,
-  "واقي الشمس صن روفا للاطفال من سوفيكو كوزماتيكس|91.00": 1798889441.8765275
+  "واقي الشمس صن روفا للاطفال من سوفيكو كوزماتيكس|91.00": 1798889441.8765275,
+  "تايد 8 كيلو|400.00": 1798889720.261356,
+  "امواج البحر|182.00": 1798889720.261356
  },
  "leads": {
   "posts": {
-   "Deals3alMashy/20163": 1798630529.3443792,
-   "Deals3alMashy/20164": 1798630529.3443792,
    "EgyDiscounts/14699": 1798630839.0067265,
    "Mego_Reviews/35218": 1798631130.7737336,
    "Deals3alMashy/20165": 1798631729.051903,
@@ -22414,45 +22418,48 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3280,
+    "lead_read.Mego_Reviews": 3300,
     "lead_new.Mego_Reviews": 38,
-    "lead_read.Deals3alMashy": 3280,
+    "lead_read.Deals3alMashy": 3300,
     "lead_new.Deals3alMashy": 2,
-    "lead_read.EgyDiscounts": 3259,
-    "lead_new.EgyDiscounts": 13,
-    "lead_read.AmazonEgyptOffers": 3280,
+    "lead_read.EgyDiscounts": 3278,
+    "lead_new.EgyDiscounts": 14,
+    "lead_read.AmazonEgyptOffers": 3300,
     "lead_new.AmazonEgyptOffers": 1,
-    "direct_split": 30,
-    "skip_on_channel": 15,
+    "direct_split": 36,
+    "skip_on_channel": 18,
     "direct_skip_review": 3,
     "direct_image_source": 21,
     "lead_published.Mego_Reviews": 25,
-    "direct_single": 25,
-    "fb_skipped_cap": 28,
-    "direct_image_source_split": 10,
+    "direct_single": 27,
+    "fb_skipped_cap": 30,
+    "direct_image_source_split": 12,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 4,
-    "direct_deferred_run_cap": 7,
+    "direct_deferred_run_cap": 8,
     "direct_skip_fingerprint": 1,
     "direct_grouped": 5,
     "direct_edited_reprocess": 2,
     "direct_skip_duplicate_caption": 1,
-    "lead_published.EgyDiscounts": 5
+    "lead_published.EgyDiscounts": 7
    }
   },
   "last_run": {
-   "at": "2027-01-02T13:30:59+02:00",
+   "at": "2027-01-02T13:35:47+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 1,
-    "direct_image_source": 1,
-    "lead_published.Mego_Reviews": 1,
-    "direct_single": 1,
-    "fb_skipped_cap": 1,
+    "lead_new.Mego_Reviews": 0,
     "lead_read.Deals3alMashy": 20,
     "lead_new.Deals3alMashy": 0,
     "lead_read.EgyDiscounts": 19,
-    "lead_new.EgyDiscounts": 0,
+    "lead_new.EgyDiscounts": 1,
+    "direct_split": 6,
+    "skip_on_channel": 3,
+    "direct_image_source_split": 2,
+    "lead_published.EgyDiscounts": 2,
+    "direct_single": 2,
+    "fb_skipped_cap": 2,
+    "direct_deferred_run_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -56025,6 +56032,31 @@
       "price": 91.0
      }
     }
+   },
+   "EgyDiscounts/14805": {
+    "t": 1798889720.261356,
+    "deals": {
+     "B08F7H8P96": {
+      "seg": "d026cd51693cae92",
+      "price": null
+     },
+     "B08F6XLZ4S": {
+      "seg": "671cf4e296861894",
+      "price": 400.0
+     },
+     "B0DBR5D8VS": {
+      "seg": "54f3b322f9d2d94b",
+      "price": 300.0
+     },
+     "B08WJLG52N": {
+      "seg": "b255f19ac9270107",
+      "price": 353.0
+     },
+     "B08YY1F31V": {
+      "seg": "08fa29acd5efdde3",
+      "price": 182.0
+     }
+    }
    }
   },
   "repairs": {
@@ -56064,28 +56096,6 @@
    }
   },
   "published": {
-   "4606": {
-    "fp": "طاوله جانبيه متحركه 80 سم من كارل هوم،|1018.00",
-    "hash": "baa99aedf653f3b2",
-    "t": 1798573227.7946086,
-    "asin": "B0CG6BWJFC",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0CG6BWJFC?th=1&tag=offershunte0f-21",
-    "price": 1018.0,
-    "list_price": 1574.0,
-    "disc": 35
-   },
-   "4607": {
-    "fp": "حذاء باليه فلات 1123 للنساء من فورتين|222.00",
-    "hash": "540d1efa67a99c8a",
-    "t": 1798573227.7946086,
-    "asin": "B0FS23FDBX",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0FS23FDBX?th=1&psc=1&tag=offershunte0f-21",
-    "price": 222.0,
-    "list_price": 650.0,
-    "disc": 65
-   },
    "4608": {
     "fp": "غسول الشعر والجسم فارما للرجال من انفينيتي كلينك،|199.00",
     "hash": "a01c618930a2373a",
@@ -61561,6 +61571,28 @@
     "img": "source",
     "link": "https://www.amazon.eg/dp/B0FDSFM23W?psc=1&tag=offershunte0f-21",
     "price": 91.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5106": {
+    "fp": "تايد 8 كيلو|400.00",
+    "hash": "459959404e3cf9ca",
+    "t": 1798889720.261356,
+    "asin": "B08F6XLZ4S",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B08F6XLZ4S?th=1&tag=offershunte0f-21",
+    "price": 400.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5107": {
+    "fp": "امواج البحر|182.00",
+    "hash": "49dfffd8c3b76bc9",
+    "t": 1798889720.261356,
+    "asin": "B08YY1F31V",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B08YY1F31V?th=1&tag=offershunte0f-21",
+    "price": 182.0,
     "list_price": null,
     "disc": 0
    }
@@ -76475,14 +76507,11 @@
   },
   "B08YY1F31V": {
    "tokens": [
-    "منظف",
-    "ومطهر",
-    "ارضيات",
-    "فريدا",
-    "لتر"
+    "امواج",
+    "البحر"
    ],
-   "price": 188.0,
-   "t": 1798555840.9923897,
+   "price": 182.0,
+   "t": 1798889720.261356,
    "asin": "B08YY1F31V"
   },
   "B08WJMJMVW": {
@@ -83908,6 +83937,15 @@
    "price": 91.0,
    "t": 1798889441.8765275,
    "asin": "B0FDSFM23W"
+  },
+  "B08F6XLZ4S": {
+   "tokens": [
+    "تايد",
+    "كيلو"
+   ],
+   "price": 400.0,
+   "t": 1798889720.261356,
+   "asin": "B08F6XLZ4S"
   }
  },
  "price_history": {
