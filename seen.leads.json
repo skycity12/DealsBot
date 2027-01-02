@@ -5817,8 +5817,8 @@
    "t": 1796595181.2229733
   },
   "B08F7TFN33": {
-   "price": 774.25,
-   "t": 1797672661.8292599
+   "price": 759.0,
+   "t": 1798902327.0749645
   },
   "B08WJMKD28": {
    "price": 120.0,
@@ -16171,6 +16171,10 @@
   "B09KC5H164": {
    "price": 94.0,
    "t": 1798902036.0159738
+  },
+  "B0B6SRXH5T": {
+   "price": 899.0,
+   "t": 1798902338.9241526
   }
  },
  "fps": {
@@ -19953,12 +19957,12 @@
   "شاشه لينوفو جيمينج كريفي 27 بوصه fhd 165hz|7992.00": 1798901138.487556,
   "ترابيزه لاب توب قابله للطي، مكتب لاب توب|179.00": 1798901718.9200766,
   "حذاء تنس بيس رجالي ادفانتج من اديداس اسود|1770.00": 1798902020.62816,
-  "هيرو زبده الفول السوداني كرنشي 300 جم|94.00": 1798902020.62816
+  "هيرو زبده الفول السوداني كرنشي 300 جم|94.00": 1798902020.62816,
+  "كبسولات فيري لغساله الاطباق 80 كبسوله|759.00": 1798902321.7479892,
+  "جوهار طاوله كي خشبيه 2 ، بنفسجي، ib|899.00": 1798902321.7479892
  },
  "leads": {
   "posts": {
-   "AmazonEgyptOffers/24778": 1798642943.196382,
-   "Deals3alMashy/20195": 1798643132.0532606,
    "Deals3alMashy/20196": 1798643445.5636766,
    "AmazonEgyptOffers/24779": 1798644330.2227423,
    "AmazonEgyptOffers/24780": 1798644630.2676144,
@@ -20530,7 +20534,9 @@
    "EgyDiscounts/14815": 1798901138.487556,
    "Deals3alMashy/20364": 1798901718.9200766,
    "Deals3alMashy/20365": 1798902020.62816,
-   "Deals3alMashy/20366": 1798902020.62816
+   "Deals3alMashy/20366": 1798902020.62816,
+   "Mego_Reviews/35381": 1798902321.7479892,
+   "Deals3alMashy/20367": 1798902321.7479892
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22558,48 +22564,49 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 4140,
-    "lead_new.Mego_Reviews": 52,
-    "lead_read.Deals3alMashy": 4140,
-    "lead_new.Deals3alMashy": 33,
-    "lead_read.EgyDiscounts": 4076,
+    "lead_read.Mego_Reviews": 4160,
+    "lead_new.Mego_Reviews": 53,
+    "lead_read.Deals3alMashy": 4160,
+    "lead_new.Deals3alMashy": 35,
+    "lead_read.EgyDiscounts": 4095,
     "lead_new.EgyDiscounts": 28,
-    "lead_read.AmazonEgyptOffers": 4140,
+    "lead_read.AmazonEgyptOffers": 4160,
     "lead_new.AmazonEgyptOffers": 21,
     "direct_split": 58,
     "skip_on_channel": 52,
     "direct_skip_review": 5,
-    "direct_image_source": 56,
-    "lead_published.Mego_Reviews": 33,
-    "direct_single": 63,
-    "fb_skipped_cap": 66,
+    "direct_image_source": 58,
+    "lead_published.Mego_Reviews": 34,
+    "direct_single": 65,
+    "fb_skipped_cap": 68,
     "direct_image_source_split": 14,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 8,
-    "direct_deferred_run_cap": 17,
+    "direct_deferred_run_cap": 18,
     "direct_skip_fingerprint": 3,
     "direct_grouped": 7,
     "direct_edited_reprocess": 3,
     "direct_skip_duplicate_caption": 1,
     "lead_published.EgyDiscounts": 12,
     "lead_published.AmazonEgyptOffers": 10,
-    "lead_published.Deals3alMashy": 15,
+    "lead_published.Deals3alMashy": 16,
     "direct_skip_no_product": 2,
     "direct_image_none": 1,
     "direct_skip_no_title": 1
    }
   },
   "last_run": {
-   "at": "2027-01-02T17:00:45+02:00",
+   "at": "2027-01-02T17:05:49+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
-    "lead_new.Mego_Reviews": 0,
-    "lead_read.Deals3alMashy": 20,
-    "lead_new.Deals3alMashy": 3,
+    "lead_new.Mego_Reviews": 1,
     "direct_image_source": 2,
-    "lead_published.Deals3alMashy": 2,
+    "lead_published.Mego_Reviews": 1,
     "direct_single": 2,
     "fb_skipped_cap": 2,
+    "lead_read.Deals3alMashy": 20,
+    "lead_new.Deals3alMashy": 2,
+    "lead_published.Deals3alMashy": 1,
     "direct_deferred_run_cap": 1,
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 0,
@@ -35132,6 +35139,14 @@
    "Deals3alMashy/20366": {
     "h": "b9e0ababbf12fdd4",
     "t": 1798902020.62816
+   },
+   "Mego_Reviews/35381": {
+    "h": "58e8172f9f685ebf",
+    "t": 1798902321.7479892
+   },
+   "Deals3alMashy/20367": {
+    "h": "0b778c4c7aabaceb",
+    "t": 1798902321.7479892
    }
   },
   "done": {
@@ -57102,6 +57117,24 @@
       "price": 94.0
      }
     }
+   },
+   "Mego_Reviews/35381": {
+    "t": 1798902321.7479892,
+    "deals": {
+     "B08F7TFN33": {
+      "seg": "0263663de65d82b0",
+      "price": 759.0
+     }
+    }
+   },
+   "Deals3alMashy/20367": {
+    "t": 1798902321.7479892,
+    "deals": {
+     "B0B6SRXH5T": {
+      "seg": "8371fd8200ecde6a",
+      "price": 899.0
+     }
+    }
    }
   },
   "repairs": {
@@ -57147,28 +57180,6 @@
    }
   },
   "published": {
-   "4646": {
-    "fp": "حامل ثلاثي متوافق مع كاميرا رقميه و كاميرا|499.00",
-    "hash": "e180c5d6e5fe8a7e",
-    "t": 1798580437.325357,
-    "asin": "B09237817C",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B09237817C?th=1&psc=1&tag=offershunte0f-21",
-    "price": 499.0,
-    "list_price": null,
-    "disc": 0
-   },
-   "4647": {
-    "fp": "نظام مراقبه نسبه الجلوكوز في الدم الترا لايف|177.93",
-    "hash": "9e18afffc0918fa0",
-    "t": 1798580744.680678,
-    "asin": "B0H4RQFDHK",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0H4RQFDHK?tag=offershunte0f-21",
-    "price": 177.93,
-    "list_price": null,
-    "disc": 0
-   },
    "4648": {
     "fp": "دقيق فول سوداني عضوي من ايزيس، وزن 500|35.97",
     "hash": "5609643cc8a58e52",
@@ -62646,6 +62657,28 @@
     "price": 94.0,
     "list_price": 140.0,
     "disc": 32
+   },
+   "5146": {
+    "fp": "كبسولات فيري لغساله الاطباق 80 كبسوله|759.00",
+    "hash": "3862878e96bd814d",
+    "t": 1798902321.7479892,
+    "asin": "B08F7TFN33",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B08F7TFN33?th=1&tag=offershunte0f-21",
+    "price": 759.0,
+    "list_price": 1024.0,
+    "disc": 25
+   },
+   "5147": {
+    "fp": "جوهار طاوله كي خشبيه 2 ، بنفسجي، ib|899.00",
+    "hash": "294b2f4fa8453a91",
+    "t": 1798902321.7479892,
+    "asin": "B0B6SRXH5T",
+    "img": "source",
+    "link": "https://www.amazon.eg/dp/B0B6SRXH5T?th=1&psc=1&tag=offershunte0f-21",
+    "price": 899.0,
+    "list_price": 1123.0,
+    "disc": 19
    }
   },
   "reprocess_done_for": 1798025400.0,
@@ -85443,6 +85476,33 @@
    "price": 94.0,
    "t": 1798902020.62816,
    "asin": "B09KC5H164"
+  },
+  "B08F7TFN33": {
+   "tokens": [
+    "كبسولات",
+    "فيري",
+    "لغساله",
+    "الاطباق",
+    "80",
+    "كبسوله"
+   ],
+   "price": 759.0,
+   "t": 1798902321.7479892,
+   "asin": "B08F7TFN33"
+  },
+  "B0B6SRXH5T": {
+   "tokens": [
+    "جوهار",
+    "طاوله",
+    "كي",
+    "خشبيه",
+    "بنفسجي",
+    "ib",
+    "jl"
+   ],
+   "price": 899.0,
+   "t": 1798902321.7479892,
+   "asin": "B0B6SRXH5T"
   }
  },
  "price_history": {
