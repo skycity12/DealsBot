@@ -5733,8 +5733,8 @@
    "t": 1796585180.8233528
   },
   "B08WJMJMVW": {
-   "price": 189.0,
-   "t": 1798555859.064689
+   "price": 187.0,
+   "t": 1798890048.2897751
   },
   "B0D8WHQMHT": {
    "price": 4258.0,
@@ -19813,11 +19813,11 @@
   "بروتين مصل الحليب المعزول بنكهه الفراوله 1 كيلو|1898.00": 1798889130.5198429,
   "واقي الشمس صن روفا للاطفال من سوفيكو كوزماتيكس|91.00": 1798889441.8765275,
   "تايد 8 كيلو|400.00": 1798889720.261356,
-  "امواج البحر|182.00": 1798889720.261356
+  "امواج البحر|182.00": 1798889720.261356,
+  "توت ب 187ج|187.00": 1798890039.609135
  },
  "leads": {
   "posts": {
-   "EgyDiscounts/14699": 1798630839.0067265,
    "Mego_Reviews/35218": 1798631130.7737336,
    "Deals3alMashy/20165": 1798631729.051903,
    "AmazonEgyptOffers/24755": 1798631729.051903,
@@ -20390,7 +20390,8 @@
    "Mego_Reviews/35364": 1798888837.2104135,
    "EgyDiscounts/14804": 1798888837.2104135,
    "Mego_Reviews/35365": 1798889130.5198429,
-   "Mego_Reviews/35366": 1798889441.8765275
+   "Mego_Reviews/35366": 1798889441.8765275,
+   "EgyDiscounts/14805": 1798890039.609135
   },
   "asins": {
    "B0B5P6GNNJ": {
@@ -22418,22 +22419,22 @@
     "direct_skip_fingerprint": 1
    },
    "2027-01-02": {
-    "lead_read.Mego_Reviews": 3300,
+    "lead_read.Mego_Reviews": 3320,
     "lead_new.Mego_Reviews": 38,
-    "lead_read.Deals3alMashy": 3300,
+    "lead_read.Deals3alMashy": 3320,
     "lead_new.Deals3alMashy": 2,
-    "lead_read.EgyDiscounts": 3278,
-    "lead_new.EgyDiscounts": 14,
-    "lead_read.AmazonEgyptOffers": 3300,
+    "lead_read.EgyDiscounts": 3297,
+    "lead_new.EgyDiscounts": 15,
+    "lead_read.AmazonEgyptOffers": 3320,
     "lead_new.AmazonEgyptOffers": 1,
-    "direct_split": 36,
-    "skip_on_channel": 18,
+    "direct_split": 42,
+    "skip_on_channel": 23,
     "direct_skip_review": 3,
     "direct_image_source": 21,
     "lead_published.Mego_Reviews": 25,
-    "direct_single": 27,
-    "fb_skipped_cap": 30,
-    "direct_image_source_split": 12,
+    "direct_single": 28,
+    "fb_skipped_cap": 31,
+    "direct_image_source_split": 13,
     "direct_skip_quiet": 4,
     "direct_skip_duplicate_product": 4,
     "direct_deferred_run_cap": 8,
@@ -22441,11 +22442,11 @@
     "direct_grouped": 5,
     "direct_edited_reprocess": 2,
     "direct_skip_duplicate_caption": 1,
-    "lead_published.EgyDiscounts": 7
+    "lead_published.EgyDiscounts": 8
    }
   },
   "last_run": {
-   "at": "2027-01-02T13:35:47+02:00",
+   "at": "2027-01-02T13:40:57+02:00",
    "stats": {
     "lead_read.Mego_Reviews": 20,
     "lead_new.Mego_Reviews": 0,
@@ -22454,12 +22455,11 @@
     "lead_read.EgyDiscounts": 19,
     "lead_new.EgyDiscounts": 1,
     "direct_split": 6,
-    "skip_on_channel": 3,
-    "direct_image_source_split": 2,
-    "lead_published.EgyDiscounts": 2,
-    "direct_single": 2,
-    "fb_skipped_cap": 2,
-    "direct_deferred_run_cap": 1,
+    "skip_on_channel": 5,
+    "direct_image_source_split": 1,
+    "lead_published.EgyDiscounts": 1,
+    "direct_single": 1,
+    "fb_skipped_cap": 1,
     "lead_read.AmazonEgyptOffers": 20,
     "lead_new.AmazonEgyptOffers": 0
    }
@@ -34713,6 +34713,10 @@
    "Mego_Reviews/35366": {
     "h": "b775807184944979",
     "t": 1798889441.8765275
+   },
+   "EgyDiscounts/14805": {
+    "h": "308b8fa4b7cf0df3",
+    "t": 1798890039.609135
    }
   },
   "done": {
@@ -56034,27 +56038,31 @@
     }
    },
    "EgyDiscounts/14805": {
-    "t": 1798889720.261356,
+    "t": 1798890039.609135,
     "deals": {
      "B08F7H8P96": {
-      "seg": "d026cd51693cae92",
+      "seg": "d9f2e8552df8a51a",
       "price": null
      },
      "B08F6XLZ4S": {
-      "seg": "671cf4e296861894",
+      "seg": "98644c48f7176c90",
       "price": 400.0
      },
      "B0DBR5D8VS": {
-      "seg": "54f3b322f9d2d94b",
+      "seg": "f5f714cfd98de997",
       "price": 300.0
      },
      "B08WJLG52N": {
-      "seg": "b255f19ac9270107",
+      "seg": "47513c48dd53976d",
       "price": 353.0
      },
      "B08YY1F31V": {
-      "seg": "08fa29acd5efdde3",
+      "seg": "1b122c7bad41be2e",
       "price": 182.0
+     },
+     "B08WJMJMVW": {
+      "seg": "89d37ff3da2293a5",
+      "price": 187.0
      }
     }
    }
@@ -56096,17 +56104,6 @@
    }
   },
   "published": {
-   "4608": {
-    "fp": "غسول الشعر والجسم فارما للرجال من انفينيتي كلينك،|199.00",
-    "hash": "a01c618930a2373a",
-    "t": 1798573547.3421245,
-    "asin": "B0G1JRN2LX",
-    "img": "source",
-    "link": "https://www.amazon.eg/dp/B0G1JRN2LX?tag=offershunte0f-21",
-    "price": 199.0,
-    "list_price": 320.0,
-    "disc": 37
-   },
    "4609": {
     "fp": "مولفيكس بريميوم حفاضات اطفال عبوه ميجا اكس لارج|440.00",
     "hash": "89f5e887237b7d81",
@@ -61593,6 +61590,17 @@
     "img": "source-split",
     "link": "https://www.amazon.eg/dp/B08YY1F31V?th=1&tag=offershunte0f-21",
     "price": 182.0,
+    "list_price": null,
+    "disc": 0
+   },
+   "5108": {
+    "fp": "توت ب 187ج|187.00",
+    "hash": "930dacfdefefe58d",
+    "t": 1798890039.609135,
+    "asin": "B08WJMJMVW",
+    "img": "source-split",
+    "link": "https://www.amazon.eg/dp/B08WJMJMVW?th=1&tag=offershunte0f-21",
+    "price": 187.0,
     "list_price": null,
     "disc": 0
    }
@@ -76517,10 +76525,10 @@
   "B08WJMJMVW": {
    "tokens": [
     "توت",
-    "189ج"
+    "187ج"
    ],
-   "price": 189.0,
-   "t": 1798555840.9923897,
+   "price": 187.0,
+   "t": 1798890039.609135,
    "asin": "B08WJMJMVW"
   },
   "B0CGFBPSZL": {
